@@ -409,6 +409,19 @@ async def google_login(request: Request, redirect_uri: str = None, code_challeng
     
     if code_challenge and code_challenge_method != "S256":
         raise HTTPException(400, "pkce_s256_required")
+    if not code_challenge:
+        from urllib.parse import urlparse
+        if urlparse(redirect_uri).path == "/auth/google-callback-mobile":
+            # App 1.0.2 and older start Google sign-in without PKCE and expected
+            # tokens in the callback URL, which this server no longer issues.
+            # They show `detail` verbatim, so tell them to update before the
+            # browser opens instead of failing after the account is chosen.
+            raise HTTPException(
+                426,
+                "ILM AI ilovasining eski versiyasi. Google Play'dan ilovani "
+                "yangilab, qayta kiring. / Устаревшая версия приложения: "
+                "обновите ILM AI в Google Play.",
+            )
     if code_challenge:
         from urllib.parse import urlparse
         import os

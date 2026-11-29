@@ -38,6 +38,28 @@ def test_google_consent_cancel_is_distinct_and_consumes_state(setup, monkeypatch
     assert "error=oauth_failed" in response.headers["location"]
 
 
+def test_old_app_without_pkce_is_told_to_update_before_the_browser_opens(setup, monkeypatch):
+    client, _ = setup
+    monkeypatch.setattr(auth, "is_google_oauth_enabled", lambda: True)
+    response = client.get(
+        "/auth/google-login?redirect_uri=https://testserver/auth/google-callback-mobile")
+    assert response.status_code == 426
+    assert "Google Play" in response.json()["detail"]
+
+
+def test_web_login_without_pkce_is_unchanged(setup, monkeypatch):
+    client, _ = setup
+    monkeypatch.setattr(auth, "is_google_oauth_enabled", lambda: True)
+
+    async def auth_url(request, redirect_uri, challenge=None):
+        assert challenge is None and redirect_uri.endswith("/auth/google-callback")
+        return "https://accounts.google.com/o/oauth2/auth?x=1", "web-state"
+
+    monkeypatch.setattr(auth, "get_google_auth_url", auth_url)
+    response = client.get("/auth/google-login?redirect_uri=https://site.example/auth/google-callback")
+    assert response.status_code == 200 and response.json()["state"] == "web-state"
+
+
 def test_mobile_redirect_configuration_is_public_but_credentials_are_not(setup, monkeypatch):
     client, _ = setup
     monkeypatch.setenv("MOBILE_OAUTH_REDIRECT_URI", "https://staging.example.test/auth/google-callback-mobile")
