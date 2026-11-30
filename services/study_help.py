@@ -42,8 +42,44 @@ _lock = threading.Lock()
 _requests = {}
 
 
+_key_status = {'at': None, 'value': None}
+KEY_STATUS_TTL_SECONDS = 600
+GEMINI_MODELS_URL = 'https://generativelanguage.googleapis.com/v1beta/models'
+
+
+def ai_key_status(now=None):
+    """Public, secret-free health of the configured AI provider key.
+
+    Lists models with the key (free; no generation quota). The result is cached
+    for ten minutes so this public route cannot be used to spam Google.
+    """
+    import requests
+    now = time.monotonic() if now is None else now
+    with _lock:
+        at, cached = _key_status['at'], _key_status['value']
+        if at is not None and cached is not None and now - at < KEY_STATUS_TTL_SECONDS:
+            return dict(cached)
+    provider = _provider
+    if provider is None:
+        value = {'configured': False, 'provider': None, 'key_ok': None}
+    elif getattr(provider, 'provider_name', None) != 'gemini':
+        value = {'configured': True, 'provider': getattr(provider, 'provider_name', None), 'key_ok': None}
+    else:
+        try:
+            response = requests.get(GEMINI_MODELS_URL, params={'pageSize': 1}, timeout=10,
+                                    headers={'x-goog-api-key': provider._keys[0]})
+            ok = response.status_code == 200
+        except requests.RequestException:
+            ok = False
+        value = {'configured': True, 'provider': 'gemini', 'key_ok': ok}
+    with _lock:
+        _key_status.update(at=now, value=value)
+    return dict(value)
+
+
 def configure_provider(filename=None):
     global _provider
+    _key_status.update(at=None, value=None)
     _provider = None
     if filename is None:
         return

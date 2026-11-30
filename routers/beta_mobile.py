@@ -102,6 +102,12 @@ def create_router(prefix, db_dependency):
         # take any Gemini model so a busy model is not a dead end.
         return (request.headers.get('x-ilm-ai-models') if request else None) == 'gemini-any'
 
+    @router.get('/ai-status')
+    def ai_status():
+        # Secret-free: whether the configured AI key still works (cached 10 min).
+        from services.study_help import ai_key_status
+        return ai_key_status()
+
     @router.post('/ai-answer-report')
     def report_ai_answer(data: AnswerReport, db: DB, uid: UID):
         return save_answer_report(db, uid, data)
