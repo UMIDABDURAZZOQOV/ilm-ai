@@ -308,13 +308,6 @@ def _translate_lesson_content(lesson_id: int, language: str, theory: list, quest
     return _translate_theory(lesson_id, language, theory), _translate_questions(questions, language)
 
 
-def _subject_and_grade(db: Session, lesson: SkillLesson) -> tuple[str, int | None]:
-    from services.curriculum import grade_for_unit
-    unit = db.get(SkillUnit, lesson.unit_id)
-    subject = db.get(SkillSubject, unit.subject_id)
-    return subject.slug, grade_for_unit(db, unit.id)
-
-
 @router.post("/lessons/{lesson_id}/start")
 def start_lesson(
     lesson_id: int,
@@ -326,39 +319,22 @@ def start_lesson(
     user = db.query(User).filter(User.id == data.user_id).first()
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
-    # Lesson -id is the scientists part of split first lesson id
-    # (services/intro_policy.py); lesson id itself is served without it.
-    from services import intro_policy
-    part = None
-    base_id = -lesson_id if lesson_id < 0 else lesson_id
-    content_key = intro_policy.bio_content_key(db, base_id)
-    if content_key:
-        part = "olimlar" if lesson_id < 0 else "main"
-    elif lesson_id < 0:
-        raise HTTPException(status_code=404, detail="Lesson not found")
-    lesson = db.query(SkillLesson).filter(SkillLesson.id == base_id).first()
+    lesson = db.query(SkillLesson).filter(SkillLesson.id == lesson_id).first()
     if not lesson:
         raise HTTPException(status_code=404, detail="Lesson not found")
 
-    if part == "olimlar":
-        tree = build_tree(db, data.user_id, *_subject_and_grade(db, lesson))
-        status = next((l["status"] for u in (tree or {}).get("units", [])
-                       for l in u["lessons"] if l["id"] == lesson_id), "locked")
-    else:
-        status = lesson_status(db, data.user_id, lesson)
+    status = lesson_status(db, data.user_id, lesson)
     if status == "locked":
         raise HTTPException(status_code=403, detail="locked")
 
-    # The scientists part has no attempt row of its own: it borrows an attempt
-    # id of its base lesson that is never completed, so it earns no lesson XP.
-    attempt = SkillLessonAttempt(user_id=data.user_id, lesson_id=base_id)
+    attempt = SkillLessonAttempt(user_id=data.user_id, lesson_id=lesson_id)
     db.add(attempt)
     db.commit()
     db.refresh(attempt)
 
     questions = (
         db.query(SkillQuestion)
-        .filter(SkillQuestion.lesson_id == base_id)
+        .filter(SkillQuestion.lesson_id == lesson_id)
         .order_by(SkillQuestion.order_index)
         .all()
     )
@@ -376,18 +352,13 @@ def start_lesson(
     ]
     # Serve the lesson in the learner's language (translated + cached for ru/en).
     from services.models import CurriculumLessonSource
-    source = db.get(CurriculumLessonSource, base_id)
+    source = db.get(CurriculumLessonSource, lesson_id)
     if source:
         for q in q_list:
             q["source"] = source.question_references.get(str(q["id"]))
     else:
         theory, q_list = _translate_lesson_content(lesson_id, data.language, theory, q_list)
-    if part:
-        theory, q_list = intro_policy.bio_split(db, base_id, content_key, part, theory, q_list)
-    if part == "olimlar":
-        issue(db, data.user_id, intro_policy.BIO_KIND, str(base_id), q_list, f"olimlar:{attempt.id}")
-    else:
-        issue(db, data.user_id, "lesson", str(lesson_id), q_list, f"lesson:{attempt.id}")
+    issue(db, data.user_id, "lesson", str(lesson_id), q_list, f"lesson:{attempt.id}")
     return {
         "attempt_id": attempt.id,
         # Duolingo-style: the client shows these teaching cards first, THEN the questions.
@@ -429,10 +400,6 @@ def complete_lesson(
     db: Session = Depends(get_db),
 ):
     ensure_own_user(data.user_id, auth_user_id)
-    if lesson_id < 0:
-        # The scientists part of a split first lesson (services/intro_policy.py).
-        from services.intro_policy import BIO_KIND
-        return complete_study(db, data.user_id, BIO_KIND, data.results, scope=str(-lesson_id), attempt_id=f"olimlar:{data.attempt_id}")
     return complete_study(db, data.user_id, "lesson", data.results, scope=str(lesson_id), attempt_id=f"lesson:{data.attempt_id}")
 
 

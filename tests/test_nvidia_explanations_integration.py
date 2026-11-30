@@ -167,6 +167,19 @@ def test_actual_five_subject_catalogue_post_answer_generation_and_failure_preser
         root = f"/beta/v2/{subject}"
         catalog = client.get(root + "/catalog", params={"grade": grade}).json()
         key = catalog["lessons"][0]["key"]
+        from services import intro_policy
+        if key in intro_policy.SPLITS:
+            # The shortened first lesson has a single multiple-choice question
+            # (services/intro_policy.py); exercise the next textbook lesson.
+            from services.beta_curriculum import adapter
+            from services.study import utcnow
+            with factory.begin() as db:
+                progress = adapter(db, subject)[2]
+                db.add(progress(user_id=uid, lesson_key=key, completed_at=utcnow(),
+                                best_score_pct=100, attempts=1, xp_earned=0))
+            catalog = client.get(root + "/catalog", params={"grade": grade}).json()
+            key = next(l["key"] for l in catalog["lessons"]
+                       if l["state"] == "available" and not intro_policy.is_part(l["key"]))
         issued = client.post(root + f"/lessons/{key}/start", json={"assessment_version": 2, "request_id": str(uuid4())}).json()
         lessons.append(dict(lesson_key=key, title=issued['title'], actual_catalogue=True))
         with factory() as db:
@@ -186,7 +199,8 @@ def test_actual_five_subject_catalogue_post_answer_generation_and_failure_preser
                 from tests.test_physics_course import new_answer
                 answer = new_answer(lesson_metadata, raw)
             else:
-                answer = correct_answer(raw)
+                answer = ({"value": raw["grading_spec"]["expected"]} if raw["kind"] == "numeric_value"
+                          else correct_answer(raw))
             correct = True
             if raw["kind"] == "concept_selection" and not wrong_done:
                 answer["choice_id"] = next(o["id"] for o in raw["public"]["options"] if o["id"] != answer["choice_id"])
@@ -222,7 +236,8 @@ def test_actual_five_subject_catalogue_post_answer_generation_and_failure_preser
             if subject == 'fizika':
                 answer = new_answer(lesson_metadata, raw)
             else:
-                answer = correct_answer(raw)
+                answer = ({"value": raw["grading_spec"]["expected"]} if raw["kind"] == "numeric_value"
+                          else correct_answer(raw))
             written = raw['kind'] in written_kinds
             if written:
                 answer['value'] = '99999999' if raw['kind'] in {'numeric_quantity','numeric_value'} else 'PRIVATE-WRITTEN-ANSWER'

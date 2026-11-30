@@ -336,7 +336,92 @@ def create_router(prefix, db_dependency):
         return completion_presentation(db, runtime.complete(db, uid, sid))
 
 
+    # Biology's split first lessons (services/intro_policy.py). Registered
+    # before the shared skills routes, which stay byte-identical: lesson id is
+    # served without its scientists part, and lesson -id is that part.
+    @router.post('/skills/lessons/{lesson_id}/start', dependencies=[Depends(mobile_publication)])
+    def bio_lesson_start(lesson_id: int, data: skills.StartLessonRequest, db: DB,
+                         auth_user_id: int = Depends(get_authenticated_user_id)):
+        from services import intro_policy
+        content_key = intro_policy.bio_content_key(db, abs(lesson_id))
+        if lesson_id >= 0:
+            result = skills.start_lesson(lesson_id, data, auth_user_id, db)
+            return result if content_key is None else _bio_main_part(db, lesson_id, content_key, result)
+        if content_key is None:
+            raise HTTPException(404, 'Lesson not found')
+        return _bio_start_part(db, data, auth_user_id, -lesson_id, content_key)
+
+    @router.post('/skills/lessons/{lesson_id}/complete', dependencies=[Depends(mobile_publication)])
+    def bio_lesson_complete(lesson_id: int, data: skills.CompleteLessonRequest, db: DB,
+                            auth_user_id: int = Depends(get_authenticated_user_id)):
+        if lesson_id >= 0:
+            return skills.complete_lesson(lesson_id, data, auth_user_id, db)
+        from services.auth_deps import ensure_own_user
+        from services.intro_policy import BIO_KIND
+        from services.study import complete as complete_study
+        ensure_own_user(data.user_id, auth_user_id)
+        return complete_study(db, data.user_id, BIO_KIND, data.results,
+                              scope=str(-lesson_id), attempt_id=f'olimlar:{data.attempt_id}')
+
     router.include_router(skills.router, dependencies=[Depends(mobile_publication)])
     return router
+
+
+def _bio_main_part(db, lesson_id, content_key, result):
+    """Serve, and grade, a split first lesson without its scientists part."""
+    from services import intro_policy
+    from services.models import StudySession
+    theory, questions = intro_policy.bio_split(
+        db, lesson_id, content_key, 'main', result['theory'], result['questions'])
+    row = db.get(StudySession, f"lesson:{result['attempt_id']}")
+    keep = {q['id'] for q in questions}
+    row.questions = [q for q in row.questions if q['id'] in keep]
+    db.commit()
+    return dict(result, theory=theory, questions=questions)
+
+
+def _bio_start_part(db, data, auth_user_id, lesson_id, content_key):
+    """Start the scientists part of a split first Biology lesson."""
+    from services import intro_policy
+    from services.auth_deps import ensure_own_user
+    from services.models import (CurriculumLessonSource, SkillLesson, SkillLessonAttempt,
+                                 SkillQuestion)
+    from services.skill_tree import build_tree
+    from services.study import issue
+    ensure_own_user(data.user_id, auth_user_id)
+    if db.get(User, data.user_id) is None:
+        raise HTTPException(404, 'User not found')
+    lesson = db.get(SkillLesson, lesson_id)
+    if lesson is None:
+        raise HTTPException(404, 'Lesson not found')
+    from services.curriculum import grade_for_unit
+    from services.models import SkillSubject, SkillUnit
+    unit = db.get(SkillUnit, lesson.unit_id)
+    subject = db.get(SkillSubject, unit.subject_id)
+    tree = build_tree(db, data.user_id, subject.slug, grade_for_unit(db, unit.id))
+    status = next((l['status'] for u in (tree or {}).get('units', [])
+                   for l in u['lessons'] if l['id'] == -lesson_id), 'locked')
+    if status == 'locked':
+        raise HTTPException(403, 'locked')
+    # Borrow an attempt id of the base lesson that is never completed: the
+    # part earns its own XP once, never the lesson's.
+    attempt = SkillLessonAttempt(user_id=data.user_id, lesson_id=lesson_id)
+    db.add(attempt)
+    db.commit()
+    db.refresh(attempt)
+    source = db.get(CurriculumLessonSource, lesson_id)
+    questions = [
+        dict(id=q.id, question_text=q.question_text, options=q.options,
+             correct_answer=q.correct_answer, explanation=q.explanation,
+             order_index=q.order_index, source=source.question_references.get(str(q.id)))
+        for q in db.query(SkillQuestion).filter(SkillQuestion.lesson_id == lesson_id)
+        .order_by(SkillQuestion.order_index)
+    ]
+    theory, questions = intro_policy.bio_split(
+        db, lesson_id, content_key, 'olimlar', lesson.theory or [], questions)
+    issue(db, data.user_id, intro_policy.BIO_KIND, str(lesson_id), questions,
+          f'olimlar:{attempt.id}')
+    return {'attempt_id': attempt.id, 'theory': theory, 'questions': questions,
+            'content_language': 'uz', 'sources': source.references}
 
 router = create_router("/beta", beta_db)
