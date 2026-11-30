@@ -348,6 +348,29 @@ async def ilm_access_endpoint(request: Request, db=Depends(get_db)):
     )
 
 
+@router.post("/guest", include_in_schema=False)
+async def guest_start(request: Request, db=Depends(get_db)):
+    """Start learning without Google; the device keeps a random key."""
+    from services import guest_accounts
+    if not guest_accounts.enabled():
+        raise HTTPException(404, "not_found")
+    data = await ilm_access.read_request(request, {"key"})
+    client = request.client.host if request.client else "unknown"
+    return await run_in_threadpool(guest_accounts.start, db, data["key"], client)
+
+
+@router.post("/guest/claim", include_in_schema=False)
+async def guest_claim(request: Request, db=Depends(get_db),
+                      auth_user_id: int = Depends(get_authenticated_user_id)):
+    """After Google sign-in, keep the guest's progress on the Google account."""
+    from services import guest_accounts
+    if not guest_accounts.enabled():
+        raise HTTPException(404, "not_found")
+    data = await ilm_access.read_request(request, {"guest_refresh_token"})
+    return await run_in_threadpool(
+        guest_accounts.claim, db, auth_user_id, data["guest_refresh_token"])
+
+
 class OnboardingRequest(BaseModel):
     user_id: int
     name: str

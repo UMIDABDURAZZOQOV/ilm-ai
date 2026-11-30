@@ -82,6 +82,17 @@ def validated(slug, operation, data):
         raise HTTPException(422, 'invalid_assessment_request') from None
 
 
+async def _is_guest(db, uid):
+    from services import guest_accounts
+    return guest_accounts.enabled() and await _thread(guest_accounts.is_guest, db, uid)
+
+
+async def _require_signed_in(db, uid):
+    """Guests learn freely, but the AI tutor chat needs a Google account."""
+    if await _is_guest(db, uid):
+        raise HTTPException(403, 'login_required_for_ai')
+
+
 def completion_presentation(db, result):
     from services.models import StudySession
     from services.study import aware
@@ -120,6 +131,7 @@ def create_router(prefix, db_dependency):
         from functools import partial
         from starlette.concurrency import run_in_threadpool
         help_service.throttle(uid)
+        await _require_signed_in(db, uid)
         report_capability = request.headers.get('x-ilm-ai-report') if request else None
         row, cached = tutor.begin(uid, data)
         if cached is not None:
@@ -152,6 +164,8 @@ def create_router(prefix, db_dependency):
         from services import study_help as help_service
         from starlette.concurrency import run_in_threadpool
         help_service.throttle(uid)
+        # Guests still get the reviewed textbook explanation, never AI generation.
+        guest = await _is_guest(db, uid)
         # Database work is synchronous: keep it off the event loop (see _thread).
         if data.subject == 'biologiya':
             async with bio_scope(request, db):
@@ -164,7 +178,7 @@ def create_router(prefix, db_dependency):
         # Return the read-only connection before a slow provider can hold the pool.
         from services.reliability import release_read_transaction
         await _thread(release_read_transaction, db)
-        allow_generation = help_service.supports_generation(request.headers.get('x-ilm-study-help'))
+        allow_generation = not guest and help_service.supports_generation(request.headers.get('x-ilm-study-help'))
         if allow_generation:
             # Socket timeouts do not bound every resolver/driver stall. Stop
             # waiting for optional inference, without cancelling grading or
