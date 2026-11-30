@@ -239,7 +239,10 @@ def create_router(prefix, db_dependency):
     async def tree(subject: str, grade: int, request: Request, db: DB, user_id: OWNER):
         if subject == 'biologiya':
             async with bio_scope(request, db):
-                return await _thread(skills.get_tree, subject, grade, user_id, db)
+                result = await _thread(skills.get_tree, subject, grade, user_id, db)
+                # Scientists parts of split first lessons (services/intro_policy.py).
+                from services.intro_policy import bio_add_parts
+                return await _thread(bio_add_parts, db, user_id, result)
         return await _thread(beta.tree, db, user_id, subject, grade)
 
 
@@ -386,7 +389,6 @@ def _bio_start_part(db, data, auth_user_id, lesson_id, content_key):
     from services.auth_deps import ensure_own_user
     from services.models import (CurriculumLessonSource, SkillLesson, SkillLessonAttempt,
                                  SkillQuestion)
-    from services.skill_tree import build_tree
     from services.study import issue
     ensure_own_user(data.user_id, auth_user_id)
     if db.get(User, data.user_id) is None:
@@ -394,14 +396,11 @@ def _bio_start_part(db, data, auth_user_id, lesson_id, content_key):
     lesson = db.get(SkillLesson, lesson_id)
     if lesson is None:
         raise HTTPException(404, 'Lesson not found')
-    from services.curriculum import grade_for_unit
-    from services.models import SkillSubject, SkillUnit
-    unit = db.get(SkillUnit, lesson.unit_id)
-    subject = db.get(SkillSubject, unit.subject_id)
-    tree = build_tree(db, data.user_id, subject.slug, grade_for_unit(db, unit.id))
-    status = next((l['status'] for u in (tree or {}).get('units', [])
-                   for l in u['lessons'] if l['id'] == -lesson_id), 'locked')
-    if status == 'locked':
+    from services.models import UserLessonProgress
+    base_done = db.query(UserLessonProgress).filter(
+        UserLessonProgress.user_id == data.user_id, UserLessonProgress.lesson_id == lesson_id,
+        UserLessonProgress.completed_at.isnot(None)).first() is not None
+    if intro_policy.bio_part_node(db, data.user_id, lesson_id, lesson.order_index, base_done)['status'] == 'locked':
         raise HTTPException(403, 'locked')
     # Borrow an attempt id of the base lesson that is never completed: the
     # part earns its own XP once, never the lesson's.

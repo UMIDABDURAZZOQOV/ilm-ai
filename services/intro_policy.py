@@ -245,23 +245,35 @@ def bio_sessions(db, uid, lesson_id, content_key, exclude=None):
     ]
 
 
-def bio_part_node(db, uid, lesson, base_done):
+def bio_part_node(db, uid, lesson_id, order_index, base_done):
     """Tree node of a split Biology lesson's scientists part, or None."""
-    content_key = bio_content_key(db, lesson.id)
+    content_key = bio_content_key(db, lesson_id)
     if content_key is None:
         return None
-    sessions = bio_sessions(db, uid, lesson.id, content_key)
+    sessions = bio_sessions(db, uid, lesson_id, content_key)
     done = part_completed(sessions, content_key)
     best = max((r.get("score_pct", 0) for scope, _, r in sessions
                 if scope == part_key(content_key) and isinstance(r, dict)), default=None)
     stars = 0 if best is None else 3 if best >= 90 else 2 if best >= 80 else 1 if best >= 60 else 0
     return {
-        "id": -lesson.id, "slug": part_key(content_key),
+        "id": -lesson_id, "slug": part_key(content_key),
         "title_uz": PART_TITLE, "title_ru": PART_TITLE, "title_en": PART_TITLE,
-        "order_index": lesson.order_index, "xp_reward": PART_XP,
+        "order_index": order_index, "xp_reward": PART_XP,
         "status": "completed" if done else ("unlocked" if base_done else "locked"),
         "stars": stars, "best_score_pct": best,
     }
+
+
+def bio_add_parts(db, uid, tree):
+    """Close each chapter with the scientists part of its split first lesson.
+    The part never blocks a lesson or the chapter checkpoint."""
+    if tree.get("grade") is None:
+        return tree
+    for unit in tree.get("units", []):
+        parts = [bio_part_node(db, uid, l["id"], l["order_index"], l["status"] == "completed")
+                 for l in unit["lessons"] if l["id"] > 0]
+        unit["lessons"] = unit["lessons"] + [p for p in parts if p]
+    return tree
 
 
 def part_completed(sessions, base):

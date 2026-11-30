@@ -39,27 +39,27 @@
       "original_baselines": {
         "uzbekistan_history": "dfd48af68135655baa2a43d6af41107c79587fd616a8e70c4f8e4f7fa48cbb08"
       },
-      "current_lf_sha256": "40d818ac9bd736f54a09383c4bddbf5d97a06faedb213e0d1e8b844800d6d9b2",
-      "reviewed_source_commit": "578af20ca5241b4fd3155dbf2f2854892da5d424",
-      "reason": "Withhold laboratory and practical lessons on the published app routes only (services/lab_policy.py, owner decision 2026-11-26): the catalogue skips them when the request session carries the app flag, so they cannot be started and never block the next lesson; grade_content_complete still compares every imported sequence. Without the flag (authoring previews, coverage checks) behaviour and bytes of every other path are unchanged. No grading/source/content/ID/XP changes."
+      "current_lf_sha256": "ee0461b0830e07b70bf5ec41532f7225fc3f33866e026899eeb13c7176b7691a",
+      "reviewed_source_commit": "57e5f35814580d9b42c3be8b093c6b86e304cabb",
+      "reason": "Owner decision 2026-11-30 (services/intro_policy.py): on the published app routes only, Fizika 6 sections 2 and 3 (history/scientists) no longer block the next lesson and open once section 7 is done; their own state is settled after the catalogue loop. Without the app flag every path is unchanged. No grading/source/content/ID/XP changes."
     },
     {
       "path": "services/chemistry_runtime.py",
       "original_baselines": {
         "world_history": "aa450ce09bd1f6ca1fbdb4cdd0b94ed870b8a4d039234d1da67c5cb3178ff572"
       },
-      "current_lf_sha256": "279fcb7d525ec89364dc9a92cf935a618bc1206e200472a166ef4749b0d9e499",
-      "reviewed_source_commit": "578af20ca5241b4fd3155dbf2f2854892da5d424",
-      "reason": "Withhold laboratory and practical lessons on the published app routes only (services/lab_policy.py, owner decision 2026-11-26): the catalogue skips them when the request session carries the app flag, so they cannot be started and never block the next lesson; grade_content_complete still compares every imported sequence. Without the flag (authoring previews, coverage checks) behaviour and bytes of every other path are unchanged. No grading/source/content/ID/XP changes."
+      "current_lf_sha256": "12b6dfa1d06e32ba4606d86e54914d16d180d4c890371961cdb620d781dee57b",
+      "reviewed_source_commit": "57e5f35814580d9b42c3be8b093c6b86e304cabb",
+      "reason": "Owner decision 2026-11-30 (services/intro_policy.py): on the published app routes only, the first lessons of Kimyo 7 and 10 are issued without their scientist cards and the questions those cards teach, which form a separate '<key>~olimlar' lesson listed after the catalogue sections. That part has no progress row; its completion is a passed session of it or an earlier whole-lesson session that asked its questions, and it earns 10 XP once. Grading of each issued question, lesson rows, IDs and the progress of every real lesson are unchanged."
     },
     {
       "path": "services/study.py",
       "original_baselines": {
         "world_history": "73c75fe451c03dadd434c00543238a93b9ee01ba7d6a7c200c8d3ea397565aaa"
       },
-      "current_lf_sha256": "f4a3310806d6854bf5883cc5acd259ca6969a3ae298ae8347601029bd0a4ce68",
-      "reviewed_source_commit": "95847462f6c24aabc7c4d469be4940498f17bca5",
-      "reason": "Adds only pure iso_utc(value), which normalizes a timestamp's wire timezone without changing its instant. All existing grading, replay, transaction and reward functions remain byte-identical to the parent; no source material changed."
+      "current_lf_sha256": "1fcb6ad8fdb96ee6933357d67a3ec9e8f5a4f9f63108b828dd4158c3d09aa504",
+      "reviewed_source_commit": "57e5f35814580d9b42c3be8b093c6b86e304cabb",
+      "reason": "Owner decision 2026-11-30 (services/intro_policy.py): adds the study kind 'olimlar' for the scientists part of a split first Biology lesson. It grades the issued questions like any session, records no lesson progress, and awards 10 XP only on the first pass (none if the whole lesson was already passed with those questions). Existing kinds, grading, replay, transaction and reward paths are unchanged."
     }
   ]
 }

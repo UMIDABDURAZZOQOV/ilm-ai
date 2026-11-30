@@ -6,7 +6,7 @@ Original manifests are never rewritten. Unknown byte changes fail closed.
 import hashlib
 import json
 
-REVIEW_SHA256 = "8cc6ca6132897e99f29a623b2dd5008a38bc44b9bc168c9effbb91155f85142c"
+REVIEW_SHA256 = "28d49972240cf79d4aa68a06ba36f04e87a822c4b0f96b961131b234a8e1df03"
 REVIEW_PATH = "docs/beta/shared_runtime_review_20261107.json"
 RUNTIME_PATHS = {
     "services/curriculum.py", "services/db.py", "main.py",
