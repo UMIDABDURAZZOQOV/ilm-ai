@@ -8,6 +8,7 @@ from uuid import uuid4
 
 import pytest
 from scripts import serve_mobile_beta as server
+from services import intro_policy
 
 
 @pytest.fixture(scope='module', params=['sqlite','postgres'])
@@ -105,12 +106,18 @@ def test_all_1230_units_use_normal_path_and_exact_source_order(beta_api):
             response=client.get(f"/beta/skills/{account['user_id']}/tree",params={'subject':slug,'grade':grade['grade']})
             assert response.status_code==200,(slug,grade,response.text)
             tree=response.json()
-            lessons=[lesson for unit in tree['units'] for lesson in unit['lessons']]
+            listed=[lesson for unit in tree['units'] for lesson in unit['lessons']]
+            # A split first lesson's scientists part is an extra presentation
+            # node, not a textbook unit (services/intro_policy.py).
+            lessons=[l for l in listed if not intro_policy.is_part(l['slug'])]
+            assert len(listed)-len(lessons)==sum(
+                1 for key in intro_policy.SPLITS if any(l['slug']==key for l in lessons))
             assert len(lessons)==grade['ready_lessons']
             total+=len(lessons)
             if slug!='biologiya':
                 # Source order is kept; withheld laboratory sections leave gaps.
-                order=[l['order_index'] for l in lessons]
+                # History/scientists lessons are listed after their anchor.
+                order=[l['order_index'] for l in lessons if l['slug'] not in intro_policy.OPTIONAL]
                 assert order==sorted(set(order)) and order[0]==1
                 assert len({l['assessment_key'] for l in lessons})==len(lessons)
                 assert all(l['source_refs'] and l['assessment_subject']==slug for l in lessons)

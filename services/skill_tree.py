@@ -115,6 +115,14 @@ def build_tree(db: Session, user_id: int, subject_slug: str, grade: int | None =
                 "stars": p.stars if p else 0,
                 "best_score_pct": p.best_score_pct if p else None,
             })
+        if grade is not None:
+            # A split first lesson's scientists part closes its chapter. It
+            # never blocks a lesson or the checkpoint (services/intro_policy.py).
+            from services.intro_policy import bio_part_node
+            for l in u_lessons:
+                node = bio_part_node(db, user_id, l, l.id in completed_ids)
+                if node:
+                    unit_lessons.append(node)
         coverage_complete = coverage_by_unit.get(u.id, True)
         all_done = coverage_complete and bool(u_lessons) and all(l.id in completed_ids for l in u_lessons)
         ex = exam_map.get(u.id)

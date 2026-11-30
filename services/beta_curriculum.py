@@ -18,6 +18,7 @@ from services.world_history_models import WorldHistoryLesson, WorldHistoryProgre
 from services.uzbekistan_history_models import HistoryLesson, HistoryProgress
 from services.models import User
 from services.lab_policy import is_withheld
+from services import intro_policy
 
 ROOT = Path(__file__).resolve().parents[1] / 'scripts/curriculum'
 SUBJECTS = {
@@ -102,7 +103,9 @@ def tree(db, uid, slug, grade):
     units = {}
     ids = set()
     for entry in catalog['lessons']:
-        row = lessons[entry['key']]
+        # A scientists part is presented with its base lesson's chapter and
+        # sources (services/intro_policy.py).
+        row = lessons[intro_policy.split_base(entry['key'])[0]]
         refs = row.content['source_refs']
         record = chapters.get(row.topic_id, {})
         chapter = record.get('chapter_id') or refs[0].get('chapter_id')
@@ -113,7 +116,7 @@ def tree(db, uid, slug, grade):
         if chapter not in chapters:
             raise HTTPException(503, 'reviewed_chapter_metadata_missing')
         # Stable presentation IDs only; the real action always uses the opaque key.
-        ident = -int(hashlib.sha256(row.key.encode()).hexdigest()[:12], 16)
+        ident = -int(hashlib.sha256(entry['key'].encode()).hexdigest()[:12], 16)
         if ident in ids:
             raise HTTPException(503, 'presentation_identifier_collision')
         ids.add(ident)
@@ -123,12 +126,17 @@ def tree(db, uid, slug, grade):
                 title_en=title, order_index=len(units)+1, exam={'status': 'none'},
                 coverage_complete=True, lessons=[])
         score = entry.get('best_score_pct') or 0
-        units[chapter]['lessons'].append(dict(id=ident, slug=row.key, assessment_key=row.key,
-            assessment_subject=slug, grade=grade, title_uz=row.title, title_ru=row.title, title_en=row.title,
-            order_index=row.sequence, xp_reward=row.content.get('xp_reward', 10 if slug in {'fizika', 'ozbekiston_tarixi'} else 20),
+        part = intro_policy.is_part(entry['key'])
+        title = entry['title'] if part else row.title
+        units[chapter]['lessons'].append(dict(id=ident, slug=entry['key'], assessment_key=entry['key'],
+            assessment_subject=slug, grade=grade, title_uz=title, title_ru=title, title_en=title,
+            order_index=row.sequence, xp_reward=intro_policy.PART_XP if part else
+                row.content.get('xp_reward', 10 if slug in {'fizika', 'ozbekiston_tarixi'} else 20),
             status={'available':'unlocked'}.get(entry['state'], entry['state']),
             stars=(3 if score >= 90 else 2 if score >= 80 else 1 if score >= 60 else 0),
             best_score_pct=score, source_refs=refs))
+    for unit in units.values():
+        unit['lessons'] = intro_policy.arrange(unit['lessons'], lambda lesson: lesson['assessment_key'])
     from routers.skills import _gamification_block
     user = db.get(User, uid)
     if user is None:

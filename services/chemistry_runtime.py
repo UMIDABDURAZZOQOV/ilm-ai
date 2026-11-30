@@ -13,6 +13,7 @@ from sqlalchemy import inspect, update
 from sqlalchemy.exc import IntegrityError
 
 from services.lab_policy import is_withheld
+from services import intro_policy
 from services.chemistry_grading import grade_answer, normalized_text
 from services.chemistry_models import (
     ChemistryBase,
@@ -91,6 +92,10 @@ def catalog(db, uid, grade=7):
             }
         )
         ready = ready and done
+    # The scientists part of a split first lesson (services/intro_policy.py).
+    # It is not a textbook section, so the section counts below ignore it.
+    sections = len(result)
+    result += intro_policy.v2_part_entries(db, uid, KIND, result)
     return {
         "assessment_version": 2,
         "subject": "kimyo",
@@ -98,7 +103,7 @@ def catalog(db, uid, grade=7):
         "language": "uz",
         "publication": "local_test_preview_only",
         "source_sections": SOURCE_SECTIONS[grade],
-        "implemented_sections": len(result),
+        "implemented_sections": sections,
         "course_complete": False,
         "source_review_pending": bool(review_issues),
         "source_review_issue_count": len(review_issues),
@@ -181,7 +186,11 @@ def start(db, uid, key, request_id):
         if row.scope != key:
             raise HTTPException(409, "request_id_reused_for_different_lesson")
         return public_attempt(db, row)
-    lesson = db.get(ChemistryLesson, key)
+    # A split first lesson is served in two parts (services/intro_policy.py).
+    base, part = intro_policy.split_base(key)
+    if not intro_policy.active(db):
+        base, part = key, None
+    lesson = db.get(ChemistryLesson, base)
     if not lesson or lesson.subject != "kimyo" or lesson.grade not in SOURCE_SECTIONS:
         raise HTTPException(404, "lesson_not_found")
     state = next(
@@ -198,12 +207,22 @@ def start(db, uid, key, request_id):
         raise HTTPException(404, "user_not_found")
     questions = (
         db.query(ChemistryAssessment)
-        .filter_by(lesson_key=key)
+        .filter_by(lesson_key=base)
         .order_by(ChemistryAssessment.order_index)
         .all()
     )
     if not questions:
         raise HTTPException(409, "lesson_not_imported")
+    content, assessments = intro_policy.v2_snapshot(base, part, deepcopy(lesson.content), [
+        {
+            "key": q.key,
+            "kind": q.response_kind,
+            "public": deepcopy(q.public_prompt),
+            "grading_spec": deepcopy(q.grading_spec),
+            "source_refs": q.source_refs,
+        }
+        for q in questions
+    ])
     row = StudySession(
         id=sid,
         user_id=uid,
@@ -213,18 +232,9 @@ def start(db, uid, key, request_id):
         questions={
             "revision": lesson.revision,
             "content_sha256": lesson.content_sha256,
-            "title": lesson.title,
-            "content": deepcopy(lesson.content),
-            "assessments": [
-                {
-                    "key": q.key,
-                    "kind": q.response_kind,
-                    "public": deepcopy(q.public_prompt),
-                    "grading_spec": deepcopy(q.grading_spec),
-                    "source_refs": q.source_refs,
-                }
-                for q in questions
-            ],
+            "title": intro_policy.PART_TITLE if part == "olimlar" else lesson.title,
+            "content": content,
+            "assessments": assessments,
         },
     )
     db.add(row)
@@ -318,21 +328,30 @@ def complete(db, uid, sid):
     score = sum(a.response["is_correct"] for a in responses)
     total = len(responses)
     passed = score * 100 >= total * 60
-    progress = db.get(ChemistryProgress, (uid, row.scope))
-    if progress is None:
-        progress = ChemistryProgress(
-            user_id=uid, lesson_key=row.scope, attempts=0, best_score_pct=0, xp_earned=0
-        )
-        db.add(progress)
-    first_pass = passed and progress.completed_at is None
     now = utcnow()
-    xp = int(row.questions["content"]["xp_reward"]) if first_pass else 0
-    if first_pass:
-        progress.completed_at = now
-        progress.xp_earned += xp
-    progress.attempts += 1
     pct = score * 100 / total
-    progress.best_score_pct = max(progress.best_score_pct, pct)
+    base, part = intro_policy.split_base(row.scope)
+    if part == "olimlar":
+        # The scientists part has no progress row (services/intro_policy.py):
+        # its completion is this passed session. XP only for the first pass,
+        # and none if the whole lesson was already done with these questions.
+        earlier = intro_policy.v2_sessions(db, uid, KIND, base, exclude=sid)
+        first_pass = passed and not intro_policy.part_completed(earlier, base)
+        xp = int(row.questions["content"]["xp_reward"]) if first_pass else 0
+    else:
+        progress = db.get(ChemistryProgress, (uid, row.scope))
+        if progress is None:
+            progress = ChemistryProgress(
+                user_id=uid, lesson_key=row.scope, attempts=0, best_score_pct=0, xp_earned=0
+            )
+            db.add(progress)
+        first_pass = passed and progress.completed_at is None
+        xp = int(row.questions["content"]["xp_reward"]) if first_pass else 0
+        if first_pass:
+            progress.completed_at = now
+            progress.xp_earned += xp
+        progress.attempts += 1
+        progress.best_score_pct = max(progress.best_score_pct, pct)
     user.xp_total = int(user.xp_total or 0) + xp
     record_activity(db, user, now)
     db.add(

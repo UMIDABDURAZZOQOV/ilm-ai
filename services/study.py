@@ -443,6 +443,22 @@ def complete(db, user_id, kind, submitted, scope=None, attempt_id=None):
         response.update(
             resolved=eligible_correct, graduated=graduated, remaining=remaining
         )
+    elif kind == "olimlar":
+        # The scientists part of a split first Biology lesson
+        # (services/intro_policy.py). Its passed session is its completion;
+        # XP only for the first pass and none if the whole lesson already
+        # asked these questions.
+        from services import intro_policy
+        lesson_id = int(row.scope)
+        content_key = intro_policy.bio_content_key(db, lesson_id)
+        if content_key is None:
+            raise HTTPException(404, "Attempt not found")
+        earlier = intro_policy.bio_sessions(db, user_id, lesson_id, content_key, exclude=row.id)
+        stars = 3 if pct >= 90 else 2 if pct >= 80 else 1 if pct >= 60 else 0
+        first = stars > 0 and not intro_policy.part_completed(earlier, content_key)
+        xp = intro_policy.PART_XP if first else 0
+        response.update(passed=stars > 0, pass_threshold_pct=60, stars=stars,
+                        newly_unlocked_lesson_ids=[])
     elif kind == "subject_exam":
         xp = min(score, 40)
         by_id = {q["id"]: q for q in row.questions}

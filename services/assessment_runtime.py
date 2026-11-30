@@ -13,6 +13,7 @@ from sqlalchemy import inspect, update
 from sqlalchemy.exc import IntegrityError
 
 from services.lab_policy import is_withheld
+from services import intro_policy
 from services.assessment_grading import grade_answer
 from services.assessment_models import (
     AssessmentBase,
@@ -97,7 +98,17 @@ def catalog(db, uid, grade=6):
                 "source_refs": lesson.content["source_refs"],
             }
         )
+        if intro_policy.active(db) and lesson.key in intro_policy.OPTIONAL:
+            # A history/scientists lesson never blocks the next lesson
+            # (services/intro_policy.py); its own state is settled below.
+            result[-1]["done"] = done
+            continue
         ready = ready and done
+    states = {entry["key"]: entry["state"] for entry in result}
+    for entry in result:
+        if "done" in entry:
+            entry["state"] = intro_policy.optional_state(
+                db, entry["key"], entry.pop("done"), states)
     return {
         "assessment_version": 2,
         "subject": "fizika",
