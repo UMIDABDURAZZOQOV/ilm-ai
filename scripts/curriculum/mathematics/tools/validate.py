@@ -36,7 +36,11 @@ LATEX_COMMANDS = {
     "rvert", "vert", "lfloor", "rfloor", "sin", "cos", "tan", "cot", "log", "ln", "lg", "max", "min",
 }
 LATEX_ENVIRONMENTS = {"array", "cases", "aligned", "matrix", "pmatrix"}
-FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value"}
+FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value", "cubes"}
+# The learner never sees the textbook: questions must stand on their own.
+# "kitoblar" alone is fine (books as the subject of a word problem); "kitobdagi" is not.
+BOOK_REFERENCE = re.compile(r"\b(darslik\w*|kitobdagi|kitobda\b)", re.I)
+PICTURE_REFERENCE = re.compile(r"\b(rasm\w*|chizmadagi|chizmada\b)", re.I)
 PHASES = {"guided", "independent"}
 KINDS = {"choice", "number", "expression"}
 MIN_QUOTE = 12
@@ -129,6 +133,7 @@ def figure(where: str, fig: dict, problems: Problems) -> None:
         "graph": ["x_range", "y_range"],
         "geometry": ["points"],
         "place_value": ["columns", "digits"],
+        "cubes": ["cubes"],
     }[kind]
     for key in need:
         if key not in fig:
@@ -141,6 +146,12 @@ def figure(where: str, fig: dict, problems: Problems) -> None:
                 parse_expression(function.get("expr", ""), ["x"])
             except AnswerError as error:
                 problems.add(where, f"graph function {function.get('expr')!r}: {error}")
+    if kind == "cubes":
+        cubes = fig.get("cubes", [])
+        if not cubes or not all(isinstance(c, list) and len(c) == 3 and all(isinstance(v, int) and 0 <= v < 8 for v in c) for c in cubes):
+            problems.add(where, "cubes needs a list of [x, y, z] integer cells, each 0..7")
+        elif len({tuple(c) for c in cubes}) != len(cubes):
+            problems.add(where, "cubes lists the same cell twice")
     if kind == "geometry":
         points = fig.get("points", {})
         for group in ("segments", "polygons"):
@@ -164,6 +175,11 @@ def assessment(where: str, q: dict, lesson_key: str, figures: set, problems: Pro
         problems.add(where, f"kind must be one of {sorted(KINDS)}")
         return
     text_fields(f"{where}.prompt", q.get("prompt", ""), problems)
+    prompt = q.get("prompt", "")
+    if BOOK_REFERENCE.search(prompt):
+        problems.add(where, "prompt mentions the textbook; the learner cannot see it, so give every number and fact in the question")
+    if PICTURE_REFERENCE.search(prompt) and not q.get("figure"):
+        problems.add(where, "prompt refers to a picture/shape but has no figure; attach a figure or describe it fully")
     if q.get("figure") and q["figure"] not in figures:
         problems.add(where, f"unknown figure {q['figure']!r}")
     answer = q.get("answer", {})
@@ -250,6 +266,10 @@ def lesson(path: Path, data: dict, index: int, les: dict, fill: bool, problems: 
         spot = f"{where}.examples[{e_index}]"
         for field in ("title", "problem", "answer"):
             text_fields(f"{spot}.{field}", example.get(field, ""), problems)
+        if BOOK_REFERENCE.search(example.get("problem", "")):
+            problems.add(spot, "problem mentions the textbook; state the task fully instead")
+        if PICTURE_REFERENCE.search(example.get("problem", "")) and not example.get("figure"):
+            problems.add(spot, "problem refers to a picture but has no figure")
         steps = example.get("steps", [])
         if not steps:
             problems.add(spot, "needs steps")

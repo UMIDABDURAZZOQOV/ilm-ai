@@ -48,6 +48,13 @@ numbers printed on the pages.
    - Never invent a new task type the book does not practise.
 5. If the PDF text of a page is unreadable, for example a picture-only table, skip that
    material rather than guess. Note it in `PROGRESS.md`.
+6. **Every question must be answerable from the app screen alone.** The learner never sees
+   the textbook. So:
+   - never write "darslikdagi", "kitobdagi", "rasmdagi" or "darslik misolida" in a question;
+   - put every number and fact in the prompt, or draw it with a figure attached to that
+     question;
+   - never let a figure or table simply show the answer to the question it sits next to.
+   The validator rejects book and picture references.
 
 ## Lesson plan
 
@@ -59,13 +66,16 @@ numbers printed on the pages.
   - "TAKRORLASH" becomes a review lesson that only reuses tasks from those review pages.
 - **Lesson keys:** `math-<grade>-p<part>-<nn>-r1`, for example `math-5-p1-01-r1`. Number the
   lessons `nn` = 01, 02, … continuously across the whole book part, not per chapter.
-- **Size of each lesson:**
-  - 2–6 `cards`: short theory, one idea per card, 1–3 sentences each.
-  - 1–4 worked `examples`, with `steps`.
-  - 5–10 `assessments`.
+- **Size of each lesson.** The validator's minimums are a floor, not a target. A
+  Duolingo-style lesson needs enough practice. Aim for:
+  - 3–4 `cards`: short theory, one idea per card, 1–3 sentences each.
+  - 2 worked `examples`, with `steps`.
+  - 7–8 `assessments`.
     - Use a mix of `"phase": "guided"` (first) and `"independent"`.
     - At least 2 must be typed answers (`number` or `expression`).
-    - At most half may be `choice`.
+    - At most half may be `choice`, but include at least 1–2 `choice` questions per lesson
+      so the practice is varied. Good uses: spotting the right method, a common mistake,
+      or the right rule.
 - **xp_reward:** always 20.
 
 ## File format
@@ -184,8 +194,23 @@ it by `id` from a card, example or question.
  "lengths": [{"from": "A", "to": "B", "label": "4 cm"}]}
 ```
 
+```json
+{"id": "f8", "kind": "cubes", "cubes": [[0, 0, 0], [1, 0, 0], [2, 0, 0], [0, 1, 0], [0, 0, 1]],
+ "caption": "5 ta birlik kubdan tuzilgan jism"}
+```
+
 The fraction model `shape` is `bar` or `circle`. Geometry coordinates are free units,
 and the app scales them to fit.
+
+`cubes` draws a solid made of unit cubes in 3D (isometric).
+- Each cell is `[x, y, z]`: x to the right, y towards the viewer, z up. Integers 0–7,
+  no duplicates.
+- Use it for "Hajm", counting cubes, and views from the top, front and side.
+- The book's cube pictures are not in the PDF text, so build a solid with the same task
+  type, mark the question `"variant_of_book_task": true`, and quote the book's task as
+  evidence.
+- Work the answer out from your cells: count the cubes, or count the squares seen from
+  the top, front or side.
 
 ## Workflow for each chapter
 
