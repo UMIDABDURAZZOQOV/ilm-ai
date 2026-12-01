@@ -20,3 +20,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g6-p1 ch04 Foizlar — 4 chapter lessons and II takrorlash (17–21), PDF 87–118 read. Skipped unreadable graph points and used the challenge statement’s 20% starting share on PDF 116 because the margin says 10%.
 - math-uz-g6-p1 ch05 Geometrik shakllardagi burchaklar — 2 lessons (22–23), PDF 119–130 read. Skipped exercises with unrecoverable diagram labels. The challenge uses an explicit external equilateral triangle placement.
 - math-uz-g6-p1 ch06 Doira va aylana — 7 chapter lessons and III takrorlash (24–31), PDF 131–172 read. Skipped diagram-only dimensions or shaded boundaries when their roles were unclear. The PDF 166 challenge uses explicit inner and outer arc variants.
+- math-uz-g6-p2 ch07 Tezlik — 6 lessons (01–06), PDF 5–30 read. Used the textbook’s stated distances and times and reconstructed its route models as tables.
