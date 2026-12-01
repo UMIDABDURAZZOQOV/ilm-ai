@@ -62,6 +62,8 @@ def _cache_put(key, value):
             _catalog_cache[key] = (_time.monotonic() + ttl, _copy.deepcopy(value))
     return value
 SCHEMAS = dict(fizika=physics_preview, kimyo=chemistry_preview, jahon_tarixi=world_history_preview, ozbekiston_tarixi=uzbekistan_history_preview)
+# Matematika answers are a choice_id or a typed value: the same request shapes.
+SCHEMAS['matematika'] = physics_preview
 
 def beta_db(db: Session = Depends(get_db)):
     beta.gate(db)
@@ -218,6 +220,8 @@ def create_router(prefix, db_dependency):
                                ready_lessons=sum(g['ready_lessons'] for g in rows)))
         for slug, names in [('matematika', ('Matematika', 'Математика', 'Mathematics')),
                             ('ona_tili', ('Ona tili', 'Родной язык', 'Native language'))]:
+            if slug in beta.SUBJECTS:
+                continue  # released subjects are listed above with real grades
             result.append(dict(id=-len(result)-1, slug=slug, name_uz=names[0], name_ru=names[1], name_en=names[2],
                                color='#8D879F', icon='menu_book', grades=[], available=False, ready_lessons=0))
         return result

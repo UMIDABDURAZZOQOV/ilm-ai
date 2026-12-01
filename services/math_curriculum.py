@@ -1,0 +1,198 @@
+"""Matematika lessons from the committed, textbook-validated lesson files.
+
+The files under scripts/curriculum/mathematics/grade*/ were checked against the
+school textbooks by tools/validate.py (every quote on its cited PDF page, page
+text hashes in source_refs). The PDFs are not in Git, so this loader does not
+re-read them; it rebuilds the same rows deterministically and checks only what
+it can without the books: structure, unique keys and well-formed answers.
+
+Public and private parts are separated here: a question's expected answer,
+accepted forms, feedback and solution only ever live in `grading_spec`.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from functools import lru_cache
+from pathlib import Path
+
+from services.math_answers import AnswerError, parse_expression, parse_number
+
+SUBJECT = "matematika"
+DIRECTORY = Path(__file__).resolve().parents[1] / "scripts/curriculum/mathematics"
+KEY = re.compile(r"math-(\d+)-p(\d)-(\d\d)-r(\d+)")
+
+
+def fingerprint(document) -> str:
+    return hashlib.sha256(
+        json.dumps(document, sort_keys=True, ensure_ascii=False).encode()
+    ).hexdigest()
+
+
+def _files():
+    return sorted(DIRECTORY.glob("grade*/g*p*-ch*.json"))
+
+
+@lru_cache(maxsize=1)
+def registry() -> dict:
+    return json.loads((DIRECTORY / "books.json").read_text(encoding="utf-8"))
+
+
+def _book(book_id: str) -> dict:
+    return next(b for b in registry()["books"] if b["book_id"] == book_id)
+
+
+def _figure(figures: dict, ident):
+    if ident is None:
+        return None
+    if ident not in figures:
+        raise ValueError(f"math_unknown_figure:{ident}")
+    return {k: v for k, v in figures[ident].items() if k != "id"}
+
+
+def _refs(refs, chapter_id):
+    # tree/outline read chapter_id and printed_pages; math refs cite PDF pages.
+    return [dict(ref, chapter_id=chapter_id, printed_pages=[]) for ref in refs]
+
+
+def _question(q, figures, chapter_id):
+    public = {"phase": q["phase"], "prompt": q["prompt"]}
+    figure = _figure(figures, q.get("figure"))
+    if figure:
+        public["figure"] = figure
+    solution = [{"body": step} for step in q["solution"]]
+    feedback = {"correct": q["feedback"]["correct"], "incorrect": q["feedback"]["incorrect"]}
+    if q["kind"] == "choice":
+        options = [{"id": o["id"], "label": o["label"]} for o in q["options"]]
+        public["options"] = options
+        ids = [o["id"] for o in options]
+        if q["answer"]["choice"] not in ids:
+            raise ValueError(f"math_choice_answer_not_an_option:{q['key']}")
+        return "concept_selection", public, {
+            "kind": "choice", "choice_ids": ids, "expected_choice": q["answer"]["choice"],
+            "feedback": feedback, "solution": solution,
+        }
+    answer = dict(q["answer"])
+    try:
+        if answer["type"] == "number":
+            value = parse_number(answer["value"], unit=answer.get("unit"))
+            if any(parse_number(f, unit=answer.get("unit")) != value for f in answer.get("accept", [])):
+                raise ValueError(f"math_accepted_form_differs:{q['key']}")
+        elif answer["type"] == "expression":
+            parse_expression(answer["value"], answer["variables"])
+        else:
+            raise ValueError(f"math_unknown_answer_type:{q['key']}")
+    except AnswerError as error:
+        raise ValueError(f"math_invalid_answer:{q['key']}:{error}") from None
+    public["answer_format"] = answer["type"]
+    if answer.get("unit"):
+        public["unit"] = answer["unit"]
+    if answer["type"] == "expression":
+        public["variables"] = list(answer["variables"])
+    return "math_value", public, {
+        "kind": "math_value",
+        "answer": {k: answer[k] for k in ("type", "value", "accept", "unit", "variables") if k in answer},
+        "feedback": feedback, "solution": solution,
+    }
+
+
+@lru_cache(maxsize=1)
+def load_course() -> tuple:
+    """Every lesson as an import document, numbered per grade in book order."""
+    documents, keys, question_keys = [], set(), set()
+    next_sequence: dict[int, int] = {}
+    for path in _files():
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data.get("schema_version") != 1 or data.get("subject") != SUBJECT:
+            raise ValueError(f"math_bad_file:{path.name}")
+        grade, chapter = data["grade"], data["chapter"]
+        book = _book(data["book_id"])
+        for lesson in data["lessons"]:
+            match = KEY.fullmatch(lesson["key"])
+            if not match or int(match[1]) != grade or lesson["key"] in keys:
+                raise ValueError(f"math_bad_lesson_key:{lesson['key']}")
+            keys.add(lesson["key"])
+            figures = {f["id"]: f for f in lesson.get("figures", [])}
+            sequence = next_sequence.get(grade, 0) + 1
+            next_sequence[grade] = sequence
+            # Same shape as the other subjects' teaching cards, so the app's
+            # lesson screen shows them unchanged: title, body, steps, sources.
+            cards = []
+            for card in lesson["cards"]:
+                item = {"title": card["title"], "body": card["body"],
+                        "source_refs": _refs(card["source_refs"], chapter["id"])}
+                if card.get("figure"):
+                    item["figure"] = _figure(figures, card["figure"])
+                cards.append(item)
+            examples = []
+            for example in lesson["examples"]:
+                steps = [{"body": step} for step in example["steps"]]
+                steps.append({"body": "Javob: " + example["answer"]})
+                item = {"title": example["title"], "body": example["problem"], "steps": steps,
+                        "source_refs": _refs(example["source_refs"], chapter["id"])}
+                if example.get("figure"):
+                    item["figure"] = _figure(figures, example["figure"])
+                examples.append(item)
+            assessments = []
+            for q in lesson["assessments"]:
+                if q["key"] in question_keys or not q["key"].startswith(lesson["key"] + ":q"):
+                    raise ValueError(f"math_bad_question_key:{q['key']}")
+                question_keys.add(q["key"])
+                kind, public, grading = _question(q, figures, chapter["id"])
+                assessments.append({
+                    "key": q["key"], "phase": q["phase"], "response_kind": kind,
+                    "public": public, "grading_spec": grading,
+                    "source_refs": _refs(q["source_refs"], chapter["id"]),
+                })
+            documents.append({
+                "key": lesson["key"],
+                "grade": grade,
+                "sequence": sequence,
+                "revision": int(match[4]),
+                "topic_id": lesson["key"],
+                "title": lesson["title"],
+                "content": {
+                    "cards": cards,
+                    "examples": examples,
+                    "formulas": [],
+                    "source_refs": _refs(lesson["source_refs"], chapter["id"]),
+                    "xp_reward": lesson["xp_reward"],
+                    "chapter": {"id": chapter["id"], "title": chapter["title"]},
+                    "book": {"title": book["title"], "part": book["part"]},
+                },
+                "assessments": assessments,
+            })
+    return tuple(documents)
+
+
+@lru_cache(maxsize=16)
+def public_book(grade: int) -> dict:
+    """Textbook metadata and chapter list for one grade (both parts)."""
+    books = [b for b in registry()["books"] if b["grade"] == grade]
+    if not books:
+        return {}
+    chapters, seen = [], set()
+    for path in _files():
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data["grade"] == grade and data["chapter"]["id"] not in seen:
+            seen.add(data["chapter"]["id"])
+            chapters.append({"id": data["chapter"]["id"], "title": data["chapter"]["title"]})
+    first = books[0]
+    return {
+        "id": f"math-uz-g{grade}",
+        "grade": grade,
+        "title": f"Matematika {grade}-sinf",
+        "authors": first["authors"],
+        "publisher": first["publisher"],
+        "year": first["edition_year"],
+        "file_name": ", ".join(b["file_name"] for b in books),
+        "chapters": chapters,
+    }
+
+
+def sources_document() -> dict:
+    """The shape services.beta_curriculum.book() reads for every subject."""
+    grades = sorted({d["grade"] for d in load_course()})
+    return {"books": [public_book(g) for g in grades]}

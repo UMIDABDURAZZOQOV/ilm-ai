@@ -1,0 +1,222 @@
+"""Matematika: loader, exact grading, attempt rules and the release switch."""
+
+from uuid import uuid4
+
+import pytest
+from fastapi import HTTPException
+
+from test_release_hardening import setup as setup  # noqa: F401,PLC0414 - pytest fixture export
+from tests.test_reviewed_mobile_release import released  # noqa: F401
+from tests.test_integrated_beta import beta_api  # noqa: F401
+
+from services import beta_curriculum, math_runtime
+from services.math_curriculum import load_course
+from services.math_models import MathAnswer, MathBase, MathLesson, MathProgress
+from services.models import StudySession, User
+
+
+def correct_answer(q):
+    spec = q["grading_spec"]
+    if spec["kind"] == "choice":
+        return {"choice_id": spec["expected_choice"]}
+    return {"value": spec["answer"]["value"]}
+
+
+@pytest.fixture
+def math_db(setup):  # noqa: F811
+    _, factory = setup
+    with factory() as db:
+        MathBase.metadata.create_all(db.get_bind())
+        assert math_runtime.import_lessons(db) > 0
+        db.commit()
+    return factory
+
+
+def first_keys(grade=5, count=2):
+    return [d["key"] for d in load_course() if d["grade"] == grade][:count]
+
+
+def test_loader_keeps_answers_private_and_numbers_lessons_in_book_order():
+    documents = load_course()
+    grade5 = [d for d in documents if d["grade"] == 5]
+    assert [d["sequence"] for d in grade5] == list(range(1, len(grade5) + 1))
+    assert grade5[0]["key"] == "math-5-p1-01-r1"
+    assert len(grade5) >= 78
+    for document in documents:
+        for q in document["assessments"]:
+            text = str(q["public"])
+            assert "grading_spec" not in q["public"] and "solution" not in text
+            if q["response_kind"] == "math_value":
+                assert q["grading_spec"]["answer"]["value"] not in ("", None)
+                assert "answer" not in q["public"]
+            else:
+                assert "expected_choice" not in text
+        refs = document["content"]["source_refs"]
+        assert refs and all(r["chapter_id"] == document["content"]["chapter"]["id"] for r in refs)
+
+
+@pytest.mark.parametrize("given,expected", [
+    ("0,5", True), ("0.5", True), ("2/4", True), ("1/2", True), ("1/3", False),
+])
+def test_number_answers_are_compared_exactly(given, expected):
+    spec = {"kind": "math_value", "answer": {"type": "number", "value": "1/2"}}
+    assert math_runtime.grade(spec, {"value": given}) == ("correct" if expected else "incorrect")
+
+
+def test_expression_and_format_codes():
+    spec = {"kind": "math_value", "answer": {"type": "expression", "value": "2*(a+3)", "variables": ["a"]}}
+    assert math_runtime.grade(spec, {"value": "2a+6"}) == "correct"
+    assert math_runtime.grade(spec, {"value": "2a+5"}) == "incorrect"
+    assert math_runtime.grade(spec, {"value": "2b+6"}) == "unknown_symbol"
+    assert math_runtime.grade(spec, {"value": "__import__('os')"}) == "invalid_expression"
+    assert math_runtime.grade(spec, {"value": "  "}) == "answer_required"
+    number = {"kind": "math_value", "answer": {"type": "number", "value": "12"}}
+    assert math_runtime.grade(number, {"value": "o‘n ikki"}) == "not_a_number"
+
+
+def test_lessons_unlock_in_order_and_xp_is_awarded_once(math_db):
+    first, second = first_keys()
+    with math_db() as db:
+        states = {l["key"]: l["state"] for l in math_runtime.catalog(db, 1, 5)["lessons"]}
+        assert states[first] == "available" and states[second] == "locked"
+        with pytest.raises(HTTPException) as locked:
+            math_runtime.start(db, 1, second, str(uuid4()))
+        assert locked.value.status_code == 403
+
+    def run_lesson(right=True):
+        with math_db() as db:
+            attempt = math_runtime.start(db, 1, first, str(uuid4()))
+            assert "grading_spec" not in str(attempt)
+            questions = db.get(StudySession, attempt["attempt_id"]).questions["assessments"]
+            for q in questions:
+                answer = correct_answer(q) if right else (
+                    {"choice_id": next(i for i in q["grading_spec"]["choice_ids"]
+                                       if i != q["grading_spec"]["expected_choice"])}
+                    if q["grading_spec"]["kind"] == "choice" else {"value": "999999"})
+                result = math_runtime.submit(db, 1, attempt["attempt_id"], q["key"], answer)
+                assert result["is_correct"] is right
+                assert result["solution"]
+            return math_runtime.complete(db, 1, attempt["attempt_id"])
+
+    failed = run_lesson(right=False)
+    assert failed["passed"] is False and failed["xp_awarded"] == 0
+    passed = run_lesson()
+    assert passed["passed"] is True and passed["xp_awarded"] == 20
+    again = run_lesson()
+    assert again["xp_awarded"] == 0
+    with math_db() as db:
+        assert db.get(User, 1).xp_total == 20
+        assert db.get(MathProgress, (1, first)).attempts == 3
+        states = {l["key"]: l["state"] for l in math_runtime.catalog(db, 1, 5)["lessons"]}
+        assert states[first] == "completed" and states[second] == "available"
+        # Another learner's progress is untouched.
+        assert db.query(MathProgress).filter_by(user_id=2).count() == 0
+
+
+def test_format_errors_are_not_recorded_and_answers_go_in_order(math_db):
+    first = first_keys(count=1)[0]
+    with math_db() as db:
+        attempt = math_runtime.start(db, 1, first, str(uuid4()))
+        questions = db.get(StudySession, attempt["attempt_id"]).questions["assessments"]
+        typed = next(q for q in questions if q["grading_spec"]["kind"] == "math_value")
+        for q in questions[: questions.index(typed)]:
+            math_runtime.submit(db, 1, attempt["attempt_id"], q["key"], correct_answer(q))
+        with pytest.raises(HTTPException) as bad:
+            math_runtime.submit(db, 1, attempt["attempt_id"], typed["key"], {"value": "abc"})
+        assert bad.value.status_code == 422 and bad.value.detail["code"] == "not_a_number"
+        assert db.get(MathAnswer, (attempt["attempt_id"], typed["key"])) is None
+        later = questions[questions.index(typed) + 1]
+        with pytest.raises(HTTPException) as order:
+            math_runtime.submit(db, 1, attempt["attempt_id"], later["key"], correct_answer(later))
+        assert order.value.status_code == 409
+        with pytest.raises(HTTPException) as other:
+            math_runtime.submit(db, 2, attempt["attempt_id"], typed["key"], correct_answer(typed))
+        assert other.value.status_code == 404
+
+
+def test_import_refuses_changed_content(math_db):
+    with math_db() as db:
+        assert math_runtime.import_lessons(db) == 0  # idempotent
+        row = db.get(MathLesson, first_keys(count=1)[0])
+        row.title = "boshqa"
+        db.flush()
+        with pytest.raises(ValueError, match="math_existing_content_requires_review"):
+            math_runtime.import_lessons(db)
+        db.rollback()
+
+
+def test_release_switch_controls_the_subject_list(monkeypatch):
+    monkeypatch.delenv("MATH_RELEASE", raising=False)
+    beta_curriculum.sync_math_release()
+    assert "matematika" not in beta_curriculum.SUBJECTS
+    monkeypatch.setenv("MATH_RELEASE", "true")
+    beta_curriculum.sync_math_release()
+    try:
+        assert "matematika" in beta_curriculum.ADAPTERS
+        book = beta_curriculum.book("matematika", 5)
+        assert book["chapters"][0]["title"] == "Natural sonlar"
+    finally:
+        monkeypatch.delenv("MATH_RELEASE")
+        beta_curriculum.sync_math_release()
+        beta_curriculum.book.cache_clear()
+    assert "matematika" not in beta_curriculum.SUBJECTS
+
+
+def test_preview_is_closed_without_its_flag(math_db, monkeypatch):
+    monkeypatch.delenv("MATH_PREVIEW_ENABLED", raising=False)
+    with math_db() as db:
+        with pytest.raises(HTTPException) as closed:
+            math_runtime.preview_gate(db)
+        assert closed.value.status_code == 404
+
+
+def test_released_api_lists_and_runs_math_and_fails_closed_without_rows(released, monkeypatch, request):  # noqa: F811
+    """Whole /mobile flow, as the app calls it, once MATH_RELEASE is on."""
+    from services import reviewed_mobile_release
+
+    monkeypatch.setenv("MATH_RELEASE", "true")
+    beta_curriculum.sync_math_release()
+    reviewed_mobile_release.expected_rows.cache_clear()
+
+    def restore():
+        monkeypatch.delenv("MATH_RELEASE", raising=False)
+        beta_curriculum.sync_math_release()
+        reviewed_mobile_release.expected_rows.cache_clear()
+        beta_curriculum.book.cache_clear()
+
+    request.addfinalizer(restore)
+    client, factory, account = released
+    # Flag on but Matematika rows not imported yet: every /mobile request fails closed.
+    with factory() as db:
+        MathBase.metadata.create_all(db.get_bind())
+    assert client.get("/mobile/skills/subjects").status_code == 503
+    with factory() as db:
+        math_runtime.import_lessons(db)
+        db.commit()
+    subjects = {s["slug"]: s for s in client.get("/mobile/skills/subjects").json()}
+    assert subjects["matematika"]["available"] is True and 5 in subjects["matematika"]["grades"]
+    tree = client.get(f"/mobile/skills/{account['user_id']}/tree", params={"subject": "matematika", "grade": 5})
+    assert tree.status_code == 200, tree.text
+    units = tree.json()["units"]
+    assert units[0]["title_uz"] == "Natural sonlar"
+    key = units[0]["lessons"][0]["assessment_key"]
+    issued = client.post(f"/mobile/v2/matematika/lessons/{key}/start",
+                         json={"assessment_version": 2, "request_id": str(uuid4())})
+    assert issued.status_code == 200, issued.text
+    payload = issued.json()
+    assert "grading_spec" not in issued.text and "expected_choice" not in issued.text
+    assert payload["content"]["cards"] and payload["questions"][0]["response_kind"] in {
+        "concept_selection", "math_value"}
+    with factory() as db:
+        questions = db.get(StudySession, payload["attempt_id"]).questions["assessments"]
+    for q in questions:
+        answer = client.post(f"/mobile/v2/matematika/attempts/{payload['attempt_id']}/answers",
+                             json={"assessment_version": 2, "assessment_key": q["key"],
+                                   "answer": correct_answer(q)})
+        assert answer.status_code == 200 and answer.json()["is_correct"] is True, answer.text
+    result = client.post(f"/mobile/v2/matematika/attempts/{payload['attempt_id']}/complete",
+                         json={"assessment_version": 2})
+    assert result.status_code == 200 and result.json()["xp_awarded"] == 20, result.text
+    profile = client.get(f"/mobile/skills/{account['user_id']}/profile").json()
+    math_row = next(s for s in profile["subjects"] if s["slug"] == "matematika")
+    assert math_row["completed"] == 1

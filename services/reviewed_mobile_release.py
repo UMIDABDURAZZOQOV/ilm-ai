@@ -134,6 +134,16 @@ def expected_rows():
                 history_hash(row),
                 phase=True,
             )
+    # Matematika has its own tables, so it is covered only once released
+    # (MATH_RELEASE=true after its rows are imported); other subjects never change.
+    from services import math_runtime
+    if math_runtime.release_enabled():
+        from services.math_models import MathAssessment, MathBase, MathLesson
+
+        specs["matematika"] = (MathBase, MathLesson, MathAssessment)
+        math_lessons, math_questions = math_runtime.expected_rows()
+        lessons[MathLesson] = math_lessons
+        questions[MathAssessment] = math_questions
     return specs, lessons, questions
 
 

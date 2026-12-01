@@ -35,6 +35,25 @@ ADAPTERS = {
     'ozbekiston_tarixi': (uzbekistan_history_runtime, HistoryLesson, HistoryProgress, 'uzbekistan_history/sources.json'),
 }
 
+# Matematika joins only when MATH_RELEASE=true, after its rows are imported.
+# Until then it stays the app's closed placeholder and nothing else changes.
+from services import math_runtime
+
+
+def sync_math_release():
+    """Add or remove Matematika to match MATH_RELEASE (read once at startup)."""
+    if math_runtime.release_enabled():
+        from services.math_curriculum import sources_document
+        from services.math_models import MathLesson, MathProgress
+        SUBJECTS['matematika'] = ('Matematika', 'Математика', 'Mathematics', '#4F7CF7', 'calculate')
+        ADAPTERS['matematika'] = (math_runtime, MathLesson, MathProgress, sources_document)
+    else:
+        SUBJECTS.pop('matematika', None)
+        ADAPTERS.pop('matematika', None)
+
+
+sync_math_release()
+
 
 def gate(db):
     url = db.get_bind().url
@@ -63,7 +82,8 @@ def metadata(slug):
 
 @lru_cache(maxsize=32)
 def book(slug, grade):
-    data = json.loads((ROOT / ADAPTERS[slug][3]).read_text(encoding='utf8'))
+    source = ADAPTERS[slug][3]
+    data = source() if callable(source) else json.loads((ROOT / source).read_text(encoding='utf8'))
     result = next((b for b in data['books'] if b['grade'] == grade), None)
     if result is None:
         raise HTTPException(404, 'grade_not_available')
