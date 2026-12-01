@@ -12,3 +12,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g5-p2 ch09 Foizlar — 7 lessons (13–19), PDF 55–81 read. Unreadable shaded counts on PDF 58–59 were skipped. Tax and bank rates are the textbook’s exercise values.
 - math-uz-g5-p2 ch10 O‘rtacha qiymat — 3 lessons (20–22), PDF 82–93 read. Skipped chart-only savings and picture-only measurements on PDF 86, 90 and 91. Recreated readable data tables.
 - math-uz-g5-p2 ch11 Burchaklar — 5 lessons (23–27), PDF 94–113 read. Skipped drawings whose angle placements or protractor readings could not be recovered from the text. Used the individually stated 30° and 150° values to avoid the concatenated 1500° on PDF 97.
+- math-uz-g5-p2 ch12 Uchburchakning xossalari — 4 lessons (28–31), PDF 114–135 read. Skipped picture-only classifications and hidden angle placements. Used explicitly specified variants of the PDF 135 challenge.
