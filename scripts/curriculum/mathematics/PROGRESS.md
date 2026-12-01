@@ -9,3 +9,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g5-p1 ch06 Nisbatlar — 8 lessons (36–43), PDF 143–176 read. Skipped picture-only counts and diagram measurements on PDF 149, 154, 160, 168 and 175 where labels or bar heights were unavailable. Used other exercises in place of the inconsistent currency units on PDF 173.
 - math-uz-g5-p2 ch07 O‘nli kasrlar — 7 lessons (01–07), PDF 5–36 read. Reconstructed readable place-value examples and skipped picture-only details where extracted glyphs were unreadable.
 - math-uz-g5-p2 ch08 Me’yor — 5 lessons (08–12), PDF 37–54 read. Skipped graph-only values on PDF 41 and 53 because the plotted lines were absent from extracted text.
+- math-uz-g5-p2 ch09 Foizlar — 7 lessons (13–19), PDF 55–81 read. Unreadable shaded counts on PDF 58–59 were skipped. Tax and bank rates are the textbook’s exercise values.

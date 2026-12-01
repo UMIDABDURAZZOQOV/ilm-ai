@@ -1,0 +1,3223 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 5,
+  "book_id": "math-uz-g5-p2",
+  "chapter": {
+    "id": "math-5-p2-ch09",
+    "order": 9,
+    "title": "Foizlar"
+  },
+  "lessons": [
+    {
+      "key": "math-5-p2-13-r1",
+      "sequence": 13,
+      "title": "Foiz tushunchasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "fraction_model",
+          "shape": "bar",
+          "parts": 4,
+          "shaded": 1,
+          "caption": "Yuz katakdan 25 tasi butunning choragini bildiradi"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Eslang. Yuzdan bir ulush",
+          "body": "100 ta teng katakdan 25 tasi bo‘yalgan bo‘lsa, bo‘yalgan qism $\\frac{25}{100} = 0{,}25$ ga teng.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Kvadrat 100 ta bir xil katakka bo‘lingan va ulardan 25 tasi bo‘yalgan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "13871346660befdbd139acd46fc6ba13900060606f2f2aea614aec9d1c08d0d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Foiz nima?",
+          "body": "Bir butun $100\\%$ deb olinadi. Bir foiz butunning yuzdan biriga teng.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Bir butun 100% deb olinadi. 1% bu 1 100 yoki yuzdan birni bildiradi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "7053fd1964ed239807e4f51d9319882dc9b208ac566bac650b835b46e478c105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qolgan foiz",
+          "body": "Bo‘yalmagan foizni topish uchun 100 dan bo‘yalgan foizni ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "100% – 12% = 88% Butun kvadratning 88% i bo‘yalmagan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "7053fd1964ed239807e4f51d9319882dc9b208ac566bac650b835b46e478c105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bo‘yalgan ulush",
+          "problem": "100 ta katakdan 35 tasi bo‘yalgan. Kvadratning necha foizi bo‘yalgan?",
+          "steps": [
+            "$\\frac{35}{100} = 35\\%$."
+          ],
+          "answer": "$35\\%$",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "100 tadan 35 ta = 35 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "7053fd1964ed239807e4f51d9319882dc9b208ac566bac650b835b46e478c105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tomoshabinlarning qolgan qismi",
+          "problem": "100 tomoshabindan 62 nafari erkak, qolganlari ayollar. Ayollar jami tomoshabinlarning necha foizi?",
+          "steps": [
+            "$\\frac{62}{100} = 62\\%$.",
+            "$100\\% - 62\\% = 38\\%$."
+          ],
+          "answer": "$38\\%$",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "100% – 62% = 38% Ayollar esa 38% ni tashkil etadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a9400087c468b87a774a74e4f501f7d9b2c9514dd4d72327f04bda0a38dcf39e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-13-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$\\frac{2}{100}$ necha foiz? Faqat sonni yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2"
+            },
+            {
+              "id": "o2",
+              "label": "20"
+            },
+            {
+              "id": "o3",
+              "label": "98"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{2}{100} = 2\\%$.",
+            "incorrect": "Suratni o‘qing."
+          },
+          "solution": [
+            "$\\frac{2}{100} = 2\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "a) 2 100 b) 42 100 c) 100 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-13-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\frac{42}{100}$ necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "42"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{42}{100} = 42\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$\\frac{42}{100} = 42\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "a) 2 100 b) 42 100 c) 100 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-13-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{100}{100}$ necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{100}{100} = 100\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$\\frac{100}{100} = 100\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "a) 2 100 b) 42 100 c) 100 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-13-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "0,43 necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "43"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}43 = \\frac{43}{100} = 43\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$0{,}43 = \\frac{43}{100} = 43\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "a) 0,43 b) 0,04 c) 0,89"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "0,04 necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}04 = \\frac{4}{100} = 4\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$0{,}04 = \\frac{4}{100} = 4\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "a) 0,43 b) 0,04 c) 0,89"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jamila 100 000 so‘mdan 15 000 so‘m sarfladi. Pulining necha foizini sarfladi? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{15000}{100000} = \\frac{15}{100} = 15\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$\\frac{15000}{100000} = \\frac{15}{100} = 15\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Jamilaning 100 000 so‘m puli bor edi. U 15 000 so‘mni ishlatdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jamila 100 000 so‘mdan 15 000 so‘m sarfladi. Pulining necha foizi qoldi? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "85"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100\\% - 15\\% = 85\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$\\frac{15000}{100000} = \\frac{15}{100} = 15\\%$.",
+            "$100\\% - 15\\% = 85\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Unda jami pulining necha foizi qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            56,
+            57,
+            58,
+            59
+          ],
+          "page_text_sha256": [
+            "13871346660befdbd139acd46fc6ba13900060606f2f2aea614aec9d1c08d0d4",
+            "7053fd1964ed239807e4f51d9319882dc9b208ac566bac650b835b46e478c105",
+            "a9400087c468b87a774a74e4f501f7d9b2c9514dd4d72327f04bda0a38dcf39e",
+            "b2675b02508b7eb3e706787b1d53e8e17c7c3985d9982bd1cb783e5a5b36844c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-14-r1",
+      "sequence": 14,
+      "title": "Oddiy kasr, o‘nli kasr va foizlar orasidagi munosabatlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "fraction_model",
+          "shape": "bar",
+          "parts": 5,
+          "shaded": 3,
+          "caption": "Bo‘yalgan ulush yuzdan oltmishga teng"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Oddiy kasrdan foizga",
+          "body": "Kasrni maxraji 100 bo‘lgan teng kuchli kasrga aylantiring. Hosil bo‘lgan surat foiz miqdorini bildiradi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Berilgan kasrni maxraji 100 bo‘lgan oddiy kasrga aylantiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "154e588f78a2f3884863f23831121627d840ed900948784df41362841288b572"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘nli kasrdan foizga",
+          "body": "O‘nli kasrni yuzdan ulushlar bilan yozing yoki 100 ga ko‘paytiring. Natijani foiz bilan ifodalang.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "0,7 = 7 10 = 70 100 = 70%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "14a85b8347f9230c7ac249972942f08a64f6c6793e5d88379c4b8372b71a6676"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Foizdan oddiy kasrga",
+          "body": "Foiz sonini 100 maxrajli kasrning surati qilib yozing. Keyin kasrni qisqartiring.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Foizni qisqarmas oddiy kasr ko‘rinishida ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "14a85b8347f9230c7ac249972942f08a64f6c6793e5d88379c4b8372b71a6676"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Foizdan o‘nli kasrga",
+          "body": "Foizning son qiymatini 100 ga bo‘ling. Natijani o‘nli kasr bilan yozing.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "52% = 52 100 = 0,52"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "14a85b8347f9230c7ac249972942f08a64f6c6793e5d88379c4b8372b71a6676"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Maxrajni 100 ga keltiring",
+          "problem": "$\\frac{3}{5}$ ni foiz ko‘rinishida yozing.",
+          "steps": [
+            "$3 \\times 20 = 60$.",
+            "$5 \\times 20 = 100$.",
+            "$\\frac{3}{5} = \\frac{60}{100} = 60\\%$."
+          ],
+          "answer": "$60\\%$",
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "3 5 = 60 100 = 60%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "154e588f78a2f3884863f23831121627d840ed900948784df41362841288b572"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Foizni qisqartiring",
+          "problem": "$75\\%$ ni qisqarmas kasr ko‘rinishida yozing.",
+          "steps": [
+            "$75\\% = \\frac{75}{100}$.",
+            "$\\frac{75}{100} = \\frac{3}{4}$."
+          ],
+          "answer": "$\\frac{3}{4}$",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "75% = 75 100 ÷ 25 ÷ 25 75 100 = 3 4"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "14a85b8347f9230c7ac249972942f08a64f6c6793e5d88379c4b8372b71a6676"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$\\frac{13}{20}$ necha foiz? Faqat sonni yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "13"
+            },
+            {
+              "id": "o2",
+              "label": "26"
+            },
+            {
+              "id": "o3",
+              "label": "65"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{13}{20} = \\frac{65}{100} = 65\\%$.",
+            "incorrect": "Surat va maxrajni 5 ga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{13}{20} = \\frac{65}{100} = 65\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "a) 13 20 b) 7 10 c) 1 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\frac{9}{25}$ necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{9}{25} = \\frac{36}{100} = 36\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$\\frac{9}{25} = \\frac{36}{100} = 36\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "d) 13 50 e) 3 4 f) 9 25"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-14-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{32}{200}$ necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{32}{200} = \\frac{16}{100} = 16\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$\\frac{32}{200} = \\frac{16}{100} = 16\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "g) 32 200 h) 75 500 i) 64 400"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "0,26 necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}26 = \\frac{26}{100} = 26\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$0{,}26 = \\frac{26}{100} = 26\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "a) 0,03 b) 0,26 c) 0,82"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$40\\%$ ni qisqarmas oddiy kasr bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "2/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40\\% = \\frac{40}{100} = \\frac{2}{5}$.",
+            "incorrect": "40 ni 100 maxrajli kasrning suratiga yozing."
+          },
+          "solution": [
+            "$40\\% = \\frac{40}{100} = \\frac{2}{5}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "d) 40% e) 85% f) 74%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-14-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$14\\%$ ni qisqarmas oddiy kasr bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "7/50"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $14\\% = \\frac{14}{100} = \\frac{7}{50}$.",
+            "incorrect": "14 va 100 ni 2 ga bo‘ling."
+          },
+          "solution": [
+            "$14\\% = \\frac{14}{100} = \\frac{7}{50}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "a) 1% b) 14% c) 27%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-14-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$5\\%$ ni o‘nli kasr bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "0.05"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\% = \\frac{5}{100} = 0{,}05$.",
+            "incorrect": "5 ni 100 ga bo‘ling."
+          },
+          "solution": [
+            "$5\\% = \\frac{5}{100} = 0{,}05$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "a) 34% b) 90% c) 5%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            60,
+            62,
+            65
+          ],
+          "page_text_sha256": [
+            "154e588f78a2f3884863f23831121627d840ed900948784df41362841288b572",
+            "14a85b8347f9230c7ac249972942f08a64f6c6793e5d88379c4b8372b71a6676",
+            "31492df7e53d5ed422bd02facbdf991098074597d2488c19986250c589fdfd84"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-15-r1",
+      "sequence": 15,
+      "title": "Miqdorning foizi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "fraction_model",
+          "shape": "bar",
+          "parts": 20,
+          "shaded": 11,
+          "caption": "O‘quvchilarning 55 foizi qizlar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Foizni kasrga aylantiring",
+          "body": "Berilgan miqdorning 55 foizini topish uchun miqdorni $\\frac{55}{100}$ ga ko‘paytiring.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "55% = 55 100 600 ning 55 100 qismi = 55 100 × 600 = 330"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "0207da80630ec191cd6cd92f1a8b716790bc0bd7399d6ee85e0141f2a376932b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir foizdan boshlang",
+          "body": "Avval miqdorni 100 ga bo‘lib bir foizini toping. So‘ng kerakli foizlar soniga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "1% 600 ÷ 100 = 6 55% 55 × 6 = 330"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "0207da80630ec191cd6cd92f1a8b716790bc0bd7399d6ee85e0141f2a376932b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qism necha foiz?",
+          "body": "Qismni butunga bo‘ling va natijani 100 ga ko‘paytirib foizda yozing.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "60 80 × 100% = 3 4 × 100% = 75%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "63ed76fed5d2ec76ed09c01a7e02dbbe5181ba559b4f642551774e724bc4b3ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Maktabdagi qizlar",
+          "problem": "600 o‘quvchining 55 foizi qiz. Nechta qiz bor?",
+          "steps": [
+            "$600 \\div 100 = 6$.",
+            "$6 \\times 55 = 330$."
+          ],
+          "answer": "330 nafar",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Maktabda 600 nafar o‘quvchi bor. Ularning 55 foizi – qizlar."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "0207da80630ec191cd6cd92f1a8b716790bc0bd7399d6ee85e0141f2a376932b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hajmlarni foizda taqqoslang",
+          "problem": "300 ml 800 ml ning necha foizi?",
+          "steps": [
+            "$\\frac{300}{800} = \\frac{3}{8}$.",
+            "$\\frac{3}{8} \\times 100\\% = 37{,}5\\%$."
+          ],
+          "answer": "$37{,}5\\%$",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "300 ml 800 ml ning necha foizini tashkil etadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "63ed76fed5d2ec76ed09c01a7e02dbbe5181ba559b4f642551774e724bc4b3ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-15-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "150 ning 30 foizini toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "30"
+            },
+            {
+              "id": "o2",
+              "label": "45"
+            },
+            {
+              "id": "o3",
+              "label": "50"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{30}{100} \\times 150 = 45$.",
+            "incorrect": "Foizni 100 maxrajli kasr sifatida yozib, miqdorga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{30}{100} \\times 150 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "a) 150 ning 30 foizi b) 300 ning 55 foizi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "300 ning 55 foizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "165"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{55}{100} \\times 300 = 165$.",
+            "incorrect": "Foizni 100 maxrajli kasr sifatida yozib, miqdorga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{55}{100} \\times 300 = 165$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "a) 150 ning 30 foizi b) 300 ning 55 foizi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-15-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "480 g ning 90 foizi necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "432"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{90}{100} \\times 480 = 432$.",
+            "incorrect": "Foizni 100 maxrajli kasr sifatida yozib, miqdorga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{90}{100} \\times 480 = 432$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "c) 75 kg ning 62 foizi d) 480 g ning 90 foizi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "750 ml ning 82 foizi necha millilitr?",
+          "answer": {
+            "type": "number",
+            "value": "615"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{82}{100} \\times 750 = 615$.",
+            "incorrect": "Foizni 100 maxrajli kasr sifatida yozib, miqdorga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{82}{100} \\times 750 = 615$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "e ) 45 litrning 78 foizi f) 750 ml ning 82 foizi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "20 metrning necha foizi 9 metr? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{9}{20} \\times 100\\% = 45\\%$.",
+            "incorrect": "9 ni 20 ga bo‘ling."
+          },
+          "solution": [
+            "$\\frac{9}{20} \\times 100\\% = 45\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "20 metrning necha foizi 9 m ga teng?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "200 ta tugmaning 56 tasi dumaloq. Necha foizi dumaloq? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{56}{200} \\times 100\\% = 28\\%$.",
+            "incorrect": "Yuzdan nechta ulush borligini toping."
+          },
+          "solution": [
+            "$\\frac{56}{200} \\times 100\\% = 28\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Layloda 200 ta tugma bor. Ularning 56 tasi dumaloq."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Testda eng ko‘pi 120 ball. Po‘lat uning 60 foizini to‘pladi. U necha ball to‘plagan?",
+          "answer": {
+            "type": "number",
+            "value": "72"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{60}{100} \\times 120 = 72$.",
+            "incorrect": "Foizni 100 maxrajli kasr sifatida yozib, miqdorga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{60}{100} \\times 120 = 72$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Po‘lat umumiy ballning 60 foizini to‘pladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            66,
+            67,
+            68
+          ],
+          "page_text_sha256": [
+            "0207da80630ec191cd6cd92f1a8b716790bc0bd7399d6ee85e0141f2a376932b",
+            "63ed76fed5d2ec76ed09c01a7e02dbbe5181ba559b4f642551774e724bc4b3ed",
+            "a89bea1f1c9e9e72c94c47c8de1c697191f8e0f54e25eede470f6f5e34e8427f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-16-r1",
+      "sequence": 16,
+      "title": "Matnli masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "fraction_model",
+          "shape": "bar",
+          "parts": 4,
+          "shaded": 1,
+          "caption": "Sarflangan chorak bo‘yalgan"
+        },
+        {
+          "id": "f2",
+          "kind": "table",
+          "header": [
+            "Sinf",
+            "O‘quvchilar"
+          ],
+          "rows": [
+            [
+              "5-A",
+              "42"
+            ],
+            [
+              "5-B",
+              "38"
+            ],
+            [
+              "5-D",
+              "40"
+            ],
+            [
+              "5-E",
+              "?"
+            ],
+            [
+              "Jami",
+              "160"
+            ]
+          ],
+          "caption": "To‘rtta sinf"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qolgan ulush",
+          "body": "Sarflangan foizni 100 foizdan ayiring. Qolgan miqdorni hisoblash uchun shu foizni dastlabki pulga qo‘llang.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "100% – 25% = 75%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "189687011bb16c097a69c4c5f6f2312c6be38f81ac116e10626ad180b86dc66e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki guruh orasidagi farq",
+          "body": "Ikki guruh foizlari farqini toping. Farq foizini jami miqdorga qo‘llang.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "an. 56 – 20 = 36 2-usul 70% – 25% = 45% 45 100 × 80 = 45 5 × 4"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "52aefade3161710ec8e81dd8454c0cfd22e8ab726106ca212849190d0b5cd008"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Avval noma’lum qismni toping",
+          "body": "Ma’lum qismlarni jamidan ayiring. So‘ng topilgan qismning jamiga nisbatini foizda ifodalang.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "160 – (42 + 38 + 40) = 160 – 120 = 40"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "52aefade3161710ec8e81dd8454c0cfd22e8ab726106ca212849190d0b5cd008"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Xariddan keyingi pul",
+          "problem": "750 000 so‘mning 25 foizi sarflandi. Necha so‘m qoldi?",
+          "steps": [
+            "$100\\% - 25\\% = 75\\%$.",
+            "$\\frac{75}{100} \\times 750\\,000 = 562\\,500$."
+          ],
+          "answer": "562 500 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "750 000 so‘m – 187 500 so‘m = 562 500 so‘m"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "189687011bb16c097a69c4c5f6f2312c6be38f81ac116e10626ad180b86dc66e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘rgazmadagi hayvonlar",
+          "problem": "80 ta hayvonning 70 foizi kuchuk, 25 foizi mushuk. Kuchuklar nechta ko‘p?",
+          "steps": [
+            "$70\\% - 25\\% = 45\\%$.",
+            "$\\frac{45}{100} \\times 80 = 36$."
+          ],
+          "answer": "36 ta",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "45 100 × 80 = 45 5 × 4 4 5 9 1 = 36"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "52aefade3161710ec8e81dd8454c0cfd22e8ab726106ca212849190d0b5cd008"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-16-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "360 tomoshabinning 45 foizi erkak, 30 foizi ayol. Qolganlari bolalar. Bolalar necha foiz? Faqat sonni yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "25"
+            },
+            {
+              "id": "o2",
+              "label": "30"
+            },
+            {
+              "id": "o3",
+              "label": "75"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100\\% - (45\\% + 30\\%) = 25\\%$.",
+            "incorrect": "Ikki foizni qo‘shib, 100 dan ayiring."
+          },
+          "solution": [
+            "$100\\% - (45\\% + 30\\%) = 25\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Basketbol o‘yinini 360 nafar tomoshabin kuzatmoqda. Ularning 45% i erkaklar, 30% i ayollar va qolganlari bolalar."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "360 tomoshabinning 45 foizi erkak, 30 foizi ayol. Katta yoshdagilar necha nafar?",
+          "answer": {
+            "type": "number",
+            "value": "270"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{75}{100} \\times 360 = 270$.",
+            "incorrect": "Kattalar foizini qo‘shing."
+          },
+          "solution": [
+            "$45\\% + 30\\% = 75\\%$.",
+            "$\\frac{75}{100} \\times 360 = 270$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "b) Katta yoshdagi tomoshabinlar necha nafar? c) Bolalar necha nafar?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-16-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "1 500 000 so‘m maoshdan 210 000 so‘m yo‘lkiraga ketadi. Bu maoshning necha foizi? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{210000}{1500000} \\times 100\\% = 14\\%$.",
+            "incorrect": "Sarflangan pulni maoshga bo‘ling."
+          },
+          "solution": [
+            "$\\frac{210000}{1500000} \\times 100\\% = 14\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "U bir oyda yo‘lkira uchun 210 000 so‘m, ovqatlanish uchun 450 000 so‘m sarflaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "1 500 000 so‘m maoshdan 210 000 so‘m yo‘lkiraga, 450 000 so‘m ovqatga sarflandi. Qolgani jamg‘arildi. Maoshning necha foizi jamg‘arildi? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "56"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{840000}{1500000} \\times 100\\% = 56\\%$.",
+            "incorrect": "Jamg‘arilgan summani topib, maoshga bo‘ling."
+          },
+          "solution": [
+            "$1\\,500\\,000 - 210\\,000 - 450\\,000 = 840\\,000$.",
+            "$\\frac{840000}{1500000} \\times 100\\% = 56\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "c) U oylik maoshining necha foizini jamg‘aradi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-16-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "4000 chiptadan 800 tasi chiptaxonada, $\\frac{11}{20}$ qismi onlayn sotildi. Necha foizi sotilmadi? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100\\% - 20\\% - 55\\% = 25\\%$.",
+            "incorrect": "Sotishning ikkala turini foizda yozing."
+          },
+          "solution": [
+            "$\\frac{800}{4000} \\times 100\\% = 20\\%$.",
+            "$\\frac{11}{20} \\times 100\\% = 55\\%$.",
+            "$100\\% - 20\\% - 55\\% = 25\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Konsert uchun 4000 ta chipta sotuvga qo‘yildi. Ularning 800 tasi chiptaxonada, 11 20 qismi esa onlayn tarzda sotildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-16-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "420 o‘quvchining 55 foizi o‘g‘il bola, qolgani qiz. O‘g‘il bolalar nechta ko‘p?",
+          "answer": {
+            "type": "number",
+            "value": "42"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{10}{100} \\times 420 = 42$.",
+            "incorrect": "Foizlar farqini hisoblang."
+          },
+          "solution": [
+            "$55\\% - 45\\% = 10\\%$.",
+            "$\\frac{10}{100} \\times 420 = 42$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "5-sinf o‘quvchilarining 55% i o‘g‘il bolalar."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-16-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "1250 o‘quvchidan 750 nafari qiz. Qolgan o‘g‘il bolalar necha foizni tashkil etadi? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{500}{1250} \\times 100\\% = 40\\%$.",
+            "incorrect": "Avval o‘g‘il bolalar sonini toping."
+          },
+          "solution": [
+            "$1250 - 750 = 500$.",
+            "$\\frac{500}{1250} \\times 100\\% = 40\\%$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sport to‘garagiga 1250 nafar o‘quvchi qatnashadi. Ularning 750 nafari qizlar."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            69,
+            70,
+            72
+          ],
+          "page_text_sha256": [
+            "189687011bb16c097a69c4c5f6f2312c6be38f81ac116e10626ad180b86dc66e",
+            "52aefade3161710ec8e81dd8454c0cfd22e8ab726106ca212849190d0b5cd008",
+            "13d9605fa7cc3f0f251385aaae384b6107436b73bdce6f8078b630053b4b8f65"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-17-r1",
+      "sequence": 17,
+      "title": "QQS (qo‘shilgan qiymat solig‘i), chegirma va omonat foizi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Omonat, AQSH dollari",
+            "Bir yillik foiz"
+          ],
+          "rows": [
+            [
+              "5000–9999",
+              "0,5%"
+            ],
+            [
+              "10 000–15 000",
+              "1%"
+            ],
+            [
+              "15 000 dan ortiq",
+              "2%"
+            ]
+          ],
+          "caption": "Darslikdagi A bank tarifi"
+        }
+      ],
+      "cards": [
+        {
+          "title": "QQS narxga qo‘shiladi",
+          "body": "Masalada berilgan QQS foizini QQSsiz narxdan hisoblang. Jami narx uchun soliqni qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "QQS (qo‘shilgan qiymat solig‘i) mahsulot va xizmatlar uchun belgilangan soliq bo‘lib, uni 12% ga teng deb olamiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "6938c29f9cfcbdbc64071b3fbfab513830831a32e36e414bc2544943bd9675da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chegirma narxdan ayriladi",
+          "body": "Chegirma miqdorini asl narxdan hisoblang. Qancha to‘lanishini topish uchun uni narxdan ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Chegirmadan keyingi narx = 136 000 so‘m – 34 000 so‘m = 102 000 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "265cabc0803cf31eafbacc653cccb63c5bfc6c717e24e82d12913f75f25e14b4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Omonat foizini tanlang",
+          "body": "Jadvaldan omonat miqdoriga mos bir yillik foizni toping. Omonatning shu foizi yillik qo‘shimcha mablag‘ bo‘ladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Omonat miqdori (AQSH dollarida) Muddat 5 000–9 999 10 000–15 000 15 000 dan ko‘p 1 yil 0,5% 1% 2%"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "cb1ad11bf2b5f9e5df79d7e93f72f4b4f905db7a005c1f5d45e5f43ccf12531f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Televizorning QQSi",
+          "problem": "880 000 so‘mlik televizorga 12 foiz QQS belgilandi. Soliq necha so‘m?",
+          "steps": [
+            "$\\frac{12}{100} \\times 880\\,000 = 105\\,600$."
+          ],
+          "answer": "105 600 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Belgilangan QQS miqdorini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "6938c29f9cfcbdbc64071b3fbfab513830831a32e36e414bc2544943bd9675da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Futbolkaning yangi narxi",
+          "problem": "136 000 so‘mlik futbolkaga 25 foiz chegirma berildi. Narxi necha so‘m bo‘ladi?",
+          "steps": [
+            "$\\frac{25}{100} \\times 136\\,000 = 34\\,000$.",
+            "$136\\,000 - 34\\,000 = 102\\,000$."
+          ],
+          "answer": "102 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Po‘lat kiyim do‘konidan 25% lik chegirma bilan futbolka sotib oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "265cabc0803cf31eafbacc653cccb63c5bfc6c717e24e82d12913f75f25e14b4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-17-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "QQSsiz narx 1 500 000 so‘m. 12 foiz QQS necha so‘m?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "125000"
+            },
+            {
+              "id": "o2",
+              "label": "180000"
+            },
+            {
+              "id": "o3",
+              "label": "1680000"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{12}{100} \\times 1\\,500\\,000 = 180\\,000$.",
+            "incorrect": "Narxning 12 foizini toping."
+          },
+          "solution": [
+            "$\\frac{12}{100} \\times 1\\,500\\,000 = 180\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "QQS 12% bo‘lsa, quyidagi mahsulotlarni xarid qilganingizda qancha QQS to‘laysiz? a) 1 500 000 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "cb1ad11bf2b5f9e5df79d7e93f72f4b4f905db7a005c1f5d45e5f43ccf12531f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-17-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "455 000 so‘mlik buyumga 30 foiz chegirma berildi. Chegirma necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "136500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{30}{100} \\times 455\\,000 = 136\\,500$.",
+            "incorrect": "Asl narxning 30 foizini hisoblang."
+          },
+          "solution": [
+            "$\\frac{30}{100} \\times 455\\,000 = 136\\,500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "455 000 so‘m (chegirma 30%)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "cb1ad11bf2b5f9e5df79d7e93f72f4b4f905db7a005c1f5d45e5f43ccf12531f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-17-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 500 000 so‘mga 15 foiz chegirma berildi. Chegirma necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "825000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{15}{100} \\times 5\\,500\\,000 = 825\\,000$.",
+            "incorrect": "Asl narxning 15 foizini hisoblang."
+          },
+          "solution": [
+            "$\\frac{15}{100} \\times 5\\,500\\,000 = 825\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "5 500 000 so‘m (chegirma 15%)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "cb1ad11bf2b5f9e5df79d7e93f72f4b4f905db7a005c1f5d45e5f43ccf12531f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-17-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadval bo‘yicha 15 000 dollarlik omonatga bir yilda necha dollar qo‘shiladi?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "150"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{1}{100} \\times 15\\,000 = 150$.",
+            "incorrect": "15 000 dollar tushadigan oraliqni tanlang."
+          },
+          "solution": [
+            "$\\frac{1}{100} \\times 15\\,000 = 150$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Aziza opa A bankka 15 000 AQSH dollar omonat qo‘ydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "cb1ad11bf2b5f9e5df79d7e93f72f4b4f905db7a005c1f5d45e5f43ccf12531f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-17-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadval bo‘yicha 8000 dollarlik omonatga bir yilda necha dollar qo‘shiladi?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(0{,}5 \\div 100) \\times 8000 = 40$.",
+            "incorrect": "8000 dollar uchun jadvaldagi foizni toping."
+          },
+          "solution": [
+            "$(0{,}5 \\div 100) \\times 8000 = 40$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Laziza opa A bankka 8000 AQSH dollar omonat qo‘ydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "cb1ad11bf2b5f9e5df79d7e93f72f4b4f905db7a005c1f5d45e5f43ccf12531f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-17-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "450 000 so‘mlik sumkaga 12 foiz QQS qo‘shiladi. Jami narx necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "504000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $450\\,000 + 54\\,000 = 504\\,000$.",
+            "incorrect": "QQSni hisoblab narxga qo‘shing."
+          },
+          "solution": [
+            "$\\frac{12}{100} \\times 450\\,000 = 54\\,000$.",
+            "$450\\,000 + 54\\,000 = 504\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "450 000 so‘m + 54 000 so‘m = 504 000 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "6938c29f9cfcbdbc64071b3fbfab513830831a32e36e414bc2544943bd9675da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-17-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "12 000 dollar bir yilga 1 foizli omonatga qo‘yildi. Necha dollar qo‘shiladi?",
+          "answer": {
+            "type": "number",
+            "value": "120"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{1}{100} \\times 12\\,000 = 120$.",
+            "incorrect": "12 000 ning 1 foizini toping."
+          },
+          "solution": [
+            "$\\frac{1}{100} \\times 12\\,000 = 120$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Bir yilda uning mablag‘iga 120$ qo‘shiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "265cabc0803cf31eafbacc653cccb63c5bfc6c717e24e82d12913f75f25e14b4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            73,
+            74,
+            76
+          ],
+          "page_text_sha256": [
+            "6938c29f9cfcbdbc64071b3fbfab513830831a32e36e414bc2544943bd9675da",
+            "265cabc0803cf31eafbacc653cccb63c5bfc6c717e24e82d12913f75f25e14b4",
+            "cb1ad11bf2b5f9e5df79d7e93f72f4b4f905db7a005c1f5d45e5f43ccf12531f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-18-r1",
+      "sequence": 18,
+      "title": "Matnli masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "fraction_model",
+          "shape": "bar",
+          "parts": 10,
+          "shaded": 3,
+          "caption": "Asl narxdan uchta o‘ndan bir ulush chegiriladi"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Soliq bilan jami narx",
+          "body": "Asl narx 100 foiz. QQS 12 foiz bo‘lsa, to‘lov asl narxning 112 foizini tashkil etadi.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "1 200 000 so‘m + 144 000 so‘m = 1 344 000 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "48de0a4fa0034d3863b2d1423db98e29d1a234672255d0b1dace544f0a18663a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chegirmadan keyingi foiz",
+          "body": "30 foiz chegirmadan keyin narxning 70 foizi qoladi. Shu ulushni asl narxdan hisoblang.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "chegirmadan keyin uning narxi avvalgi narxining 70% iga teng bo‘lishini bildiradi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "3c43c69d4117f515f85c61ed49c378d953a77a86aab3f8fd34b43239af95fc5b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yil oxiridagi mablag‘",
+          "body": "Bir yillik foydani toping. Yil oxiridagi mablag‘ uchun uni boshlang‘ich omonatga qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "20 000 + 400 = 20 400 ($)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "9d72f4a43d9502c0d4ba7480f37d47042abf93fa8ff35f90a362104460f8bc0e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Televizorga chegirma",
+          "problem": "2 500 000 so‘mlik televizor 30 foiz chegirmada. Yangi narxi qancha?",
+          "steps": [
+            "$100\\% - 30\\% = 70\\%$.",
+            "$\\frac{70}{100} \\times 2\\,500\\,000 = 1\\,750\\,000$."
+          ],
+          "answer": "1 750 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Televizorning chegirmadan oldingi narxi 2 500 000 so‘m."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "3c43c69d4117f515f85c61ed49c378d953a77a86aab3f8fd34b43239af95fc5b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir yillik omonat",
+          "problem": "20 000 dollar yillik 2 foizli omonatga qo‘yildi. Bir yildan keyin qancha bo‘ladi?",
+          "steps": [
+            "$\\frac{2}{100} \\times 20\\,000 = 400$.",
+            "$20\\,000 + 400 = 20\\,400$."
+          ],
+          "answer": "20 400 dollar",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Zamira opa bankka 20 000$ omonat qo‘ydi. Bankning omonat foizi yiliga 2%."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "9d72f4a43d9502c0d4ba7480f37d47042abf93fa8ff35f90a362104460f8bc0e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-18-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "1 650 000 so‘mlik videokameraga 20 foiz chegirma berildi. Yangi narxi necha so‘m?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "330000"
+            },
+            {
+              "id": "o2",
+              "label": "1320000"
+            },
+            {
+              "id": "o3",
+              "label": "1980000"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{80}{100} \\times 1\\,650\\,000 = 1\\,320\\,000$.",
+            "incorrect": "Asl narxning 80 foizini toping."
+          },
+          "solution": [
+            "$\\frac{80}{100} \\times 1\\,650\\,000 = 1\\,320\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Videokameraning narxi 1 650 000 so‘m. Akmal uni 20% chegirma bilan sotib oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "52320d543fa76970cb5552ff2d46d06725fd401cd5135a760e83cb63e622290e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "300 000 so‘mlik ko‘ylakka 12 foiz QQS qo‘shildi. Jami necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "336000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $300\\,000 + 36\\,000 = 336\\,000$.",
+            "incorrect": "Asl narxga 12 foizini qo‘shing."
+          },
+          "solution": [
+            "$\\frac{12}{100} \\times 300\\,000 = 36\\,000$.",
+            "$300\\,000 + 36\\,000 = 336\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Ko‘ylakning QQSsiz narxi 300 000 so‘m. Diyora ko‘ylak uchun 12% QQS to‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "52320d543fa76970cb5552ff2d46d06725fd401cd5135a760e83cb63e622290e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-18-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "2986 dollar bir yilga 1,5 foizli omonatga qo‘yildi. Yil oxirida necha dollar bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "3030.79"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2986 + 44{,}79 = 3030{,}79$.",
+            "incorrect": "Omonatning 1,5 foizini hisoblab boshlang‘ich miqdorga qo‘shing."
+          },
+          "solution": [
+            "$(1{,}5 \\div 100) \\times 2986 = 44{,}79$.",
+            "$2986 + 44{,}79 = 3030{,}79$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Omina opa bankka bir yilga 2986$ omonat qo‘ydi. Uning omonatiga bir yilda 1,5% foyda qo‘shiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "52320d543fa76970cb5552ff2d46d06725fd401cd5135a760e83cb63e622290e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7000 dollar yillik 4 foiz foyda keltiradi. Bir yillik foyda necha dollar?",
+          "answer": {
+            "type": "number",
+            "value": "280"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{4}{100} \\times 7000 = 280$.",
+            "incorrect": "7000 ning 4 foizini toping."
+          },
+          "solution": [
+            "$\\frac{4}{100} \\times 7000 = 280$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Qo‘yilgan sarmoya unga yiliga 4% foyda keltiradi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "52320d543fa76970cb5552ff2d46d06725fd401cd5135a760e83cb63e622290e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tushlik 25 000 so‘m. Dushanbadan jumagacha 10 foiz chegirma bor. Juma va yakshanba tushliklari uchun jami necha so‘m to‘lanadi?",
+          "answer": {
+            "type": "number",
+            "value": "47500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22\\,500 + 25\\,000 = 47\\,500$.",
+            "incorrect": "Faqat juma kungi narxni kamaytiring."
+          },
+          "solution": [
+            "$\\frac{90}{100} \\times 25\\,000 = 22\\,500$.",
+            "$22\\,500 + 25\\,000 = 47\\,500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Po‘lat amaki juma va yakshanba kuni restoranda tushlik qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "52320d543fa76970cb5552ff2d46d06725fd401cd5135a760e83cb63e622290e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "A do‘konda telefon 6 800 000 so‘m va chegirma 12 foiz. Yangi narx necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "5984000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{88}{100} \\times 6\\,800\\,000 = 5\\,984\\,000$.",
+            "incorrect": "Asl narxning 88 foizini hisoblang."
+          },
+          "solution": [
+            "$\\frac{88}{100} \\times 6\\,800\\,000 = 5\\,984\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Narxi: 6 800 000 so‘m Chegirma: 12% A do‘kon"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "B do‘konda telefon 8 000 000 so‘m va chegirma 25 foiz. Yangi narx necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "6000000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{75}{100} \\times 8\\,000\\,000 = 6\\,000\\,000$.",
+            "incorrect": "Asl narxning 75 foizini hisoblang."
+          },
+          "solution": [
+            "$\\frac{75}{100} \\times 8\\,000\\,000 = 6\\,000\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Narxi: 8 000 000 so‘m Chegirma: 25% B do‘kon"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            77,
+            78,
+            79,
+            80,
+            81
+          ],
+          "page_text_sha256": [
+            "48de0a4fa0034d3863b2d1423db98e29d1a234672255d0b1dace544f0a18663a",
+            "3c43c69d4117f515f85c61ed49c378d953a77a86aab3f8fd34b43239af95fc5b",
+            "9d72f4a43d9502c0d4ba7480f37d47042abf93fa8ff35f90a362104460f8bc0e",
+            "52320d543fa76970cb5552ff2d46d06725fd401cd5135a760e83cb63e622290e",
+            "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-19-r1",
+      "sequence": 19,
+      "title": "O‘ylab ko‘ring. Muammoli topshiriq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Oy",
+            "Chegirma",
+            "Asl narx"
+          ],
+          "rows": [
+            [
+              "Yanvar",
+              "20%",
+              "64 000 so‘m"
+            ],
+            [
+              "Iyun",
+              "30%",
+              "64 000 so‘m"
+            ]
+          ],
+          "caption": "Bir xil guldonlar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Asl narxni asos qiling",
+          "body": "Bir xil guldonlarning asl narxi teng. Har ikki chegirmani shu narxdan hisoblang.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Guldonning narxi 64 000 so‘m. Yanvar oyida Aziza guldonni 20% chegirma bilan xarid qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki chegirma",
+          "body": "20 foiz chegirmada narxning 80 foizi, 30 foiz chegirmada 70 foizi to‘lanadi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Iyun oyidagi katta chegirmalar vaqtida esa u xuddi shunday guldonni 30% chegirma bilan xarid qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shimcha tejash",
+          "body": "Ikkinchi guldonga ikkala holatda ham iyun chegirmasi qo‘llanadi. Qo‘shimcha tejash birinchi guldonning ikki narxi orasidagi farqqa teng.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Agar Aziza har ikki guldonni iyundagi chegirma vaqtida sotib olganida, qancha mablag‘ tejashi mumkin edi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yanvar narxi",
+          "problem": "64 000 so‘mlik guldon 20 foiz chegirmada qancha turadi?",
+          "steps": [
+            "$100\\% - 20\\% = 80\\%$.",
+            "$\\frac{80}{100} \\times 64\\,000 = 51\\,200$."
+          ],
+          "answer": "51 200 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Guldonning narxi 64 000 so‘m. Yanvar oyida Aziza guldonni 20% chegirma bilan xarid qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikkalasini iyunda olish",
+          "problem": "Guldonning asl narxi 64 000 so‘m. Yanvarda 20 foiz, iyunda 30 foiz chegirma bor. Birini yanvarda va birini iyunda olish o‘rniga ikkalasini iyunda olsangiz, necha so‘m tejaysiz?",
+          "steps": [
+            "$30\\% - 20\\% = 10\\%$.",
+            "$\\frac{10}{100} \\times 64\\,000 = 6400$."
+          ],
+          "answer": "6400 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Agar Aziza har ikki guldonni iyundagi chegirma vaqtida sotib olganida, qancha mablag‘ tejashi mumkin edi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-19-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "64 000 so‘mlik guldon iyun oyida 30 foiz chegirma bilan necha so‘m turadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "19200"
+            },
+            {
+              "id": "o2",
+              "label": "44800"
+            },
+            {
+              "id": "o3",
+              "label": "51200"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{70}{100} \\times 64\\,000 = 44\\,800$.",
+            "incorrect": "Asl narxning 70 foizini hisoblang."
+          },
+          "solution": [
+            "$\\frac{70}{100} \\times 64\\,000 = 44\\,800$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Iyun oyidagi katta chegirmalar vaqtida esa u xuddi shunday guldonni 30% chegirma bilan xarid qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-19-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Har biri 64 000 so‘mlik ikki guldondan biriga 20 foiz, ikkinchisiga 30 foiz chegirma qo‘llandi. Ular birga necha so‘m turdi?",
+          "answer": {
+            "type": "number",
+            "value": "96000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $51\\,200 + 44\\,800 = 96\\,000$.",
+            "incorrect": "Ikkita narxni alohida hisoblab qo‘shing."
+          },
+          "solution": [
+            "$\\frac{80}{100} \\times 64\\,000 = 51\\,200$.",
+            "$\\frac{70}{100} \\times 64\\,000 = 44\\,800$.",
+            "$51\\,200 + 44\\,800 = 96\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Guldonning narxi 64 000 so‘m. Yanvar oyida Aziza guldonni 20% chegirma bilan xarid qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-19-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkita 64 000 so‘mlik guldonning har biriga 30 foiz chegirma berildi. Ikkalasi necha so‘m turadi?",
+          "answer": {
+            "type": "number",
+            "value": "89600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2 \\times 44\\,800 = 89\\,600$.",
+            "incorrect": "Bitta chegirmali narxni ikki marta oling."
+          },
+          "solution": [
+            "$\\frac{70}{100} \\times 64\\,000 = 44\\,800$.",
+            "$2 \\times 44\\,800 = 89\\,600$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Agar Aziza har ikki guldonni iyundagi chegirma vaqtida sotib olganida, qancha mablag‘ tejashi mumkin edi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkita bir xil guldonning har biri 80000 so‘m. Birini 20 foiz, boshqasini 30 foiz chegirma bilan sotib oldilar. Ikkalasini ham 30 foiz chegirmada olsalar, yana necha so‘m tejashadi?",
+          "answer": {
+            "type": "number",
+            "value": "8000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(30 - 20) \\div 100 \\times 80000 = 8000$.",
+            "incorrect": "Ikkinchi guldon narxi o‘zgarmaydi. Birinchi guldondagi qo‘shimcha chegirmani toping."
+          },
+          "solution": [
+            "$(30 - 20) \\div 100 \\times 80000 = 8000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Agar Aziza har ikki guldonni iyundagi chegirma vaqtida sotib olganida, qancha mablag‘ tejashi mumkin edi?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkita bir xil guldonning har biri 72000 so‘m. Birini 15 foiz, boshqasini 25 foiz chegirma bilan sotib oldilar. Ikkalasini ham 25 foiz chegirmada olsalar, yana necha so‘m tejashadi?",
+          "answer": {
+            "type": "number",
+            "value": "7200"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(25 - 15) \\div 100 \\times 72000 = 7200$.",
+            "incorrect": "Ikkinchi guldon narxi o‘zgarmaydi. Birinchi guldondagi qo‘shimcha chegirmani toping."
+          },
+          "solution": [
+            "$(25 - 15) \\div 100 \\times 72000 = 7200$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Agar Aziza har ikki guldonni iyundagi chegirma vaqtida sotib olganida, qancha mablag‘ tejashi mumkin edi?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkita bir xil guldonning har biri 50000 so‘m. Birini 10 foiz, boshqasini 30 foiz chegirma bilan sotib oldilar. Ikkalasini ham 30 foiz chegirmada olsalar, yana necha so‘m tejashadi?",
+          "answer": {
+            "type": "number",
+            "value": "10000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(30 - 10) \\div 100 \\times 50000 = 10000$.",
+            "incorrect": "Ikkinchi guldon narxi o‘zgarmaydi. Birinchi guldondagi qo‘shimcha chegirmani toping."
+          },
+          "solution": [
+            "$(30 - 10) \\div 100 \\times 50000 = 10000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Agar Aziza har ikki guldonni iyundagi chegirma vaqtida sotib olganida, qancha mablag‘ tejashi mumkin edi?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkita bir xil guldonning har biri 90000 so‘m. Birini 20 foiz, boshqasini 35 foiz chegirma bilan sotib oldilar. Ikkalasini ham 35 foiz chegirmada olsalar, yana necha so‘m tejashadi?",
+          "answer": {
+            "type": "number",
+            "value": "13500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(35 - 20) \\div 100 \\times 90000 = 13500$.",
+            "incorrect": "Ikkinchi guldon narxi o‘zgarmaydi. Birinchi guldondagi qo‘shimcha chegirmani toping."
+          },
+          "solution": [
+            "$(35 - 20) \\div 100 \\times 90000 = 13500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Agar Aziza har ikki guldonni iyundagi chegirma vaqtida sotib olganida, qancha mablag‘ tejashi mumkin edi?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            81
+          ],
+          "page_text_sha256": [
+            "dd3989b992519a6844a3bb069f522cf73b5ef3b5255a0dd81ba6006b2f5cf333"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
