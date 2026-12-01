@@ -696,6 +696,833 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-5-p1-02-r1",
+      "sequence": 2,
+      "title": "10 milliongacha bo‘lgan sonlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "number_line",
+          "min": 0,
+          "max": 10000000,
+          "step": 1000000,
+          "marks": [
+            {
+              "value": 1000000,
+              "label": "1 000 000"
+            },
+            {
+              "value": 2000000,
+              "label": "2 000 000"
+            },
+            {
+              "value": 10000000,
+              "label": "10 000 000"
+            }
+          ],
+          "caption": "Millionlab sanaymiz"
+        },
+        {
+          "id": "f2",
+          "kind": "place_value",
+          "columns": [
+            "Millionlar",
+            "Yuz minglar",
+            "O‘n minglar",
+            "Minglar",
+            "Yuzlar",
+            "O‘nlar",
+            "Birlar"
+          ],
+          "digits": [
+            3,
+            5,
+            9,
+            4,
+            6,
+            2,
+            7
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "place_value",
+          "columns": [
+            "Millionlar",
+            "Yuz minglar",
+            "O‘n minglar",
+            "Minglar",
+            "Yuzlar",
+            "O‘nlar",
+            "Birlar"
+          ],
+          "digits": [
+            4,
+            2,
+            0,
+            5,
+            1,
+            3,
+            6
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Millionlab sanaymiz",
+          "body": "Har safar 1 000 000 qo‘shib sanang. O‘nta million 10 000 000 bo‘ladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "10 million = 10 000 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "dec8f5d407acbde6c338ceb30171eaae125739e9b99ef6672ae53ef1e68198c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Millionlar xonasi",
+          "body": "3 594 627 sonida 3 millionlar xonasida, 5 esa yuz minglar xonasida turadi.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "5 – yuz minglar xonasida. 3 – millionlar xonasida."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "dec8f5d407acbde6c338ceb30171eaae125739e9b99ef6672ae53ef1e68198c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sonni qismlarga ajrating",
+          "body": "4 205 136 ni o‘qish uchun millionlar, minglar va qolgan qismni ajrating. Avval to‘rt million, so‘ng ikki yuz besh ming, oxirida bir yuz o‘ttiz olti deb o‘qing.",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "4 205 136 = 4 000 000 + 205 000 + 136"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "627498ac773410e18847db742110a38222255fcf12ccd952ea446c72dd39bc7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yetti xonali son tuzing",
+          "body": "Yettita raqamdan yetti xonali son tuzishda birinchi o‘ringa 0 qo‘ymang.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Sonni “0” bilan boshlamang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "e90b313034713df168ec96f51db6913a3eed3fe93919b51659d860397bbc56b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Xona qiymatlarini qo‘shing",
+          "problem": "4 205 136 ni xona qo‘shiluvchilari yig‘indisi shaklida yozing.",
+          "steps": [
+            "4 millionlar, 2 yuz minglar xonasida turibdi.",
+            "O‘n minglar xonasida 0 bor. Qolgan raqamlar 5000, 100, 30 va 6 ni bildiradi."
+          ],
+          "answer": "$4\\,000\\,000+200\\,000+5000+100+30+6$",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "4 205 136 = 4 000 000 + 200 000 + 5000 + 100 + 30 + 6"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "627498ac773410e18847db742110a38222255fcf12ccd952ea446c72dd39bc7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-02-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "3 594 627 sonining o‘n minglar xonasida qaysi raqam turibdi?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘n minglar xonasida 9 turibdi.",
+            "incorrect": "Millionlar va yuz minglardan keyingi xonaga qarang."
+          },
+          "solution": [
+            "Millionlar xonasida 3, yuz minglar xonasida 5 turibdi.",
+            "O‘n minglar xonasida 9 turibdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Qaysi raqam o‘n minglar xonasida joylashgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "dec8f5d407acbde6c338ceb30171eaae125739e9b99ef6672ae53ef1e68198c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-02-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir million besh yuz mingni raqamlar bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "1500000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\,000\\,000+500\\,000=1\\,500\\,000$.",
+            "incorrect": "Bir millionga 500 000 ni qo‘shing."
+          },
+          "solution": [
+            "$1\\,000\\,000+500\\,000=1\\,500\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "a) Bir million besh yuz ming"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "c86bb3893e42b6bb7e77cbe50af88cf9162c4aa0fa67a5471d6c7db0f62c02aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-02-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sakkiz million bir ming o‘nni raqamlar bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "8001010"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8\\,000\\,000+1000+10=8\\,001\\,010$.",
+            "incorrect": "Million, ming va o‘nning qiymatini alohida yozing."
+          },
+          "solution": [
+            "$8\\,000\\,000+1000+10=8\\,001\\,010$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "c) Sakkiz million bir ming o‘n"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "c86bb3893e42b6bb7e77cbe50af88cf9162c4aa0fa67a5471d6c7db0f62c02aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-02-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘sh joyni to‘ldiring. $3\\,000\\,175=3\\,000\\,000+\\square$",
+          "answer": {
+            "type": "number",
+            "value": "175"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 3 000 175 sonining millionlar qismi 3 000 000, qolgan qismi 175.",
+            "incorrect": "Millionlarni ajrating va qolgan qismini yozing."
+          },
+          "solution": [
+            "3 000 175 sonining millionlar qismi 3 000 000, qolgan qismi 175."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "b) 3 000 175 = 3 000 000 +"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "c86bb3893e42b6bb7e77cbe50af88cf9162c4aa0fa67a5471d6c7db0f62c02aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-02-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘sh joyni to‘ldiring. $7\\,040\\,005=7\\,000\\,000+\\square+5$",
+          "answer": {
+            "type": "number",
+            "value": "40000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\,040\\,005=7\\,000\\,000+40\\,000+5$.",
+            "incorrect": "O‘n minglar xonasidagi 4 ning qiymatini toping."
+          },
+          "solution": [
+            "$7\\,040\\,005=7\\,000\\,000+40\\,000+5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "d) 7 040 005 = 7 000 000 + + 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "c86bb3893e42b6bb7e77cbe50af88cf9162c4aa0fa67a5471d6c7db0f62c02aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-02-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "6 000 180 soni qanday o‘qiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "olti million bir yuz sakson ming"
+            },
+            {
+              "id": "o2",
+              "label": "olti million bir yuz sakson"
+            },
+            {
+              "id": "o3",
+              "label": "olti million o‘n sakkiz"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 6 millionga 180 qo‘shilgan. Son olti million bir yuz sakson deb o‘qiladi.",
+            "incorrect": "Millionlardan keyin minglar guruhi 000. Oxirgi uch raqamni o‘qing."
+          },
+          "solution": [
+            "6 millionga 180 qo‘shilgan. Son olti million bir yuz sakson deb o‘qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "a) 2 360 500 b) 6 000 180"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "c86bb3893e42b6bb7e77cbe50af88cf9162c4aa0fa67a5471d6c7db0f62c02aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "page_text_sha256": [
+            "dec8f5d407acbde6c338ceb30171eaae125739e9b99ef6672ae53ef1e68198c5",
+            "627498ac773410e18847db742110a38222255fcf12ccd952ea446c72dd39bc7f",
+            "e90b313034713df168ec96f51db6913a3eed3fe93919b51659d860397bbc56b2",
+            "c86bb3893e42b6bb7e77cbe50af88cf9162c4aa0fa67a5471d6c7db0f62c02aa"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-03-r1",
+      "sequence": 3,
+      "title": "O‘ylab ko‘ring. Muammoli topshiriq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Mamlakat",
+            "Aholi soni"
+          ],
+          "rows": [
+            [
+              "Belarus Respublikasi",
+              "9 000 000"
+            ],
+            [
+              "Lyuksemburg",
+              "650 000"
+            ],
+            [
+              "Avstriya",
+              "8 960 000"
+            ],
+            [
+              "Norvegiya",
+              "5 470 000"
+            ],
+            [
+              "Islandiya",
+              "380 000"
+            ],
+            [
+              "Shveytsariya",
+              "8 800 000"
+            ]
+          ],
+          "caption": "2023-yilgi taqribiy aholi soni (darslik jadvali)"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Jadvalni o‘qing",
+          "body": "Har bir qator mamlakat va uning taqribiy aholi sonini ko‘rsatadi. Savolga javob berishda shu qatordagi ikkala ustunga qarang.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Jadvaldan foydalanib quyidagi savollarga javob bering."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sonlarni taqqoslang",
+          "body": "Jadvaldagi sonni 1 000 000 bilan solishtiring. Masalan, Lyuksemburg uchun 650 000 berilgan, bu 1 milliondan kam.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "b) Qaysi mamlakatlar aholisi 1 milliondan kam?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Eng kichik son",
+          "problem": "Qaysi mamlakatda eng kam aholi yashaydi?",
+          "steps": [
+            "Bir milliondan kichik sonlar 650 000 va 380 000.",
+            "$380\\,000<650\\,000$. Jadvalda 380 000 Islandiyaga tegishli."
+          ],
+          "answer": "Islandiya",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Belarus Respublikasi 9 000 000 Lyuksemburg 650 000 Avstriya 8 960 000 Norvegiya 5 470 000 Islandiya 380 000 Shveytsariya 8 800 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-03-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvalda qaysi mamlakat aholisi 5 millionga eng yaqin?",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Islandiya"
+            },
+            {
+              "id": "o2",
+              "label": "Norvegiya"
+            },
+            {
+              "id": "o3",
+              "label": "Avstriya"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Norvegiyaning aholisi 5 470 000. Bu qiymat jadvalda 5 millionga eng yaqin.",
+            "incorrect": "5 000 000 atrofidagi sonni qidiring."
+          },
+          "solution": [
+            "Norvegiyaning aholisi 5 470 000. Bu qiymat jadvalda 5 millionga eng yaqin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "a) Qaysi mamlakat aholisi 5 millionga yaqin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-03-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvaldagi nechta mamlakatning aholisi 1 milliondan kam?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jadvalda bunday 2 ta mamlakat bor.",
+            "incorrect": "1 000 000 dan kichik sonlar turgan qatorlarni sanang."
+          },
+          "solution": [
+            "650 000 va 380 000 1 milliondan kam.",
+            "Jadvalda bunday 2 ta mamlakat bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "b) Qaysi mamlakatlar aholisi 1 milliondan kam?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-03-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvaldagi aholisi eng kam mamlakat uchun nechta kishi ko‘rsatilgan?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "380000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichik son Islandiya qatoridagi 380 000.",
+            "incorrect": "Aholi soni ustunidan eng kichik sonni toping."
+          },
+          "solution": [
+            "Eng kichik son Islandiya qatoridagi 380 000."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "c) Qaysi mamlakatda eng kam aholi yashaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-03-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalda aholisi 7 milliondan ko‘p nechta mamlakat bor?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bunday 3 ta mamlakat bor.",
+            "incorrect": "7 000 000 dan katta sonlar turgan qatorlarni sanang."
+          },
+          "solution": [
+            "Belarus Respublikasi, Avstriya va Shveytsariyaning aholisi 7 milliondan ko‘p.",
+            "Bunday 3 ta mamlakat bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "d) Qaysi mamlakatlar aholisi 7 milliondan ko‘p?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-03-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jadvalda qaysi mamlakat aholisi 10 millionga eng yaqin?",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Avstriya"
+            },
+            {
+              "id": "o2",
+              "label": "Shveytsariya"
+            },
+            {
+              "id": "o3",
+              "label": "Belarus Respublikasi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 10 millionga eng yaqin son Belarus Respublikasi qatoridagi 9 000 000.",
+            "incorrect": "Jadvaldagi barcha sonlar 10 milliondan kichik. Eng katta sonni qidiring."
+          },
+          "solution": [
+            "$9\\,000\\,000>8\\,960\\,000>8\\,800\\,000$.",
+            "10 millionga eng yaqin son Belarus Respublikasi qatoridagi 9 000 000."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "e) Qaysi mamlakat aholisi 10 millionga yaqin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            16
+          ],
+          "page_text_sha256": [
+            "eabcd471d1e8065178cb6b98ea874933b7d8e6e52296cc949f627d884d1f9acd"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
