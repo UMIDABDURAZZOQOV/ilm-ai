@@ -48,13 +48,14 @@ numbers printed on the pages.
    - Never invent a new task type the book does not practise.
 5. If the PDF text of a page is unreadable, for example a picture-only table, skip that
    material rather than guess. Note it in `PROGRESS.md`.
-6. **Every question must be answerable from the app screen alone.** The learner never sees
-   the textbook. So:
-   - never write "darslikdagi", "kitobdagi", "rasmdagi" or "darslik misolida" in a question;
-   - put every number and fact in the prompt, or draw it with a figure attached to that
-     question;
-   - never let a figure or table simply show the answer to the question it sits next to.
-   The validator rejects book and picture references.
+6. **Every question must be answerable from the app screen alone.** The learner has the
+   lesson in the app, not the textbook's pictures.
+   - Mentioning the textbook is fine: the lessons openly follow it.
+   - Every number and fact the learner needs must be in the prompt, or drawn in a figure
+     attached to that question.
+   - A question that says "rasmdagi" or "chizmadagi" must have a figure. The validator
+     checks this.
+   - Never let a figure or table simply show the answer to the question it sits next to.
 
 ## Lesson plan
 
