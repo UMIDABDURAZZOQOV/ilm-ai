@@ -5,3 +5,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g5-p1 ch02 Sonlar ustida to‘rt amal — 8 lessons (04–11), PDF 17–48 read. Omitted the PDF 24 table cells whose columns could not be recovered from the text.
 - math-uz-g5-p1 ch03 Oddiy kasrlar — 12 lessons (12–23), PDF 49–92 read. Used the readable text and labels for the partition models.
 - math-uz-g5-p1 ch04 Uchburchakning yuzi — 4 lessons (24–27), PDF 93–112 read. Skipped diagram-only measurements and exact layouts on PDF 97–99, 102–103, 106 and 109–112 where labels could not be placed from extracted text. PDF 112 uses explicitly dimensioned variants.
+- math-uz-g5-p1 ch05 Hajm — 8 lessons (28–35), PDF 113–142 read. Skipped picture-only cube arrangements and projections on PDF 117–118, 122–123 and 126–128 where exact layouts were unavailable. PDF 137 gives 320 in a subtraction where the converted quantity is 3200; used other exercises.
