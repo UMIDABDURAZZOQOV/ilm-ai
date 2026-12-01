@@ -247,8 +247,10 @@ class NvidiaExplanationProvider(EvidenceSelector):
         return self.request_options
 
     def _generate(self, body, context):
+        from services.math_curriculum import ai_style
         payload = {"model": self.explanation_model, "messages": [
-            {"role": "system", "content": self.system_prompt(context) + self.system_suffix}, {"role": "user", "content": body}],
+            {"role": "system", "content": self.system_prompt(context) + self.system_suffix + ai_style(context)},
+            {"role": "user", "content": body}],
             **self.generation_options(context)}
         deadline = time.monotonic() + 16
         fallback = False

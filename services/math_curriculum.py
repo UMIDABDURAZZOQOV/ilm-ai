@@ -25,6 +25,23 @@ DIRECTORY = Path(__file__).resolve().parents[1] / "scripts/curriculum/mathematic
 KEY = re.compile(r"math-(\d+)-p(\d)-(\d\d)-r(\d+)")
 
 
+# No backslash commands: inside JSON strings "\f" of "\frac" is a form feed,
+# so the model writes plain forms the app's renderer understands.
+AI_STYLE = (
+    " MATEMATIKA: har bir ifoda, kasr, daraja va tenglamani $...$ ichida yozing, "
+    "masalan $3/4$, $x^2$, $2x + 1 = 7$, $(8 - 3) * 4$. Teskari chiziq (\\) "
+    "ishlatmang. Burchakni 60° ko'rinishida yozing. Ilova $...$ ni formula qilib "
+    "chizadi. Iqtiboslarni (quotes) esa evidence dagi kabi aynan, o'zgartirmasdan "
+    "ko'chiring. Yechimni qadamma-qadam, darslik usulida tushuntiring; yangi usul "
+    "yoki son qo'shmang."
+)
+
+
+def ai_style(context) -> str:
+    """Extra AI instruction for Matematika so formulas render, else nothing."""
+    return AI_STYLE if isinstance(context, dict) and context.get("subject") == SUBJECT else ""
+
+
 def fingerprint(document) -> str:
     return hashlib.sha256(
         json.dumps(document, sort_keys=True, ensure_ascii=False).encode()
