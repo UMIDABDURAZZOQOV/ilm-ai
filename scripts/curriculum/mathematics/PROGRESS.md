@@ -15,3 +15,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g5-p2 ch12 Uchburchakning xossalari — 4 lessons (28–31), PDF 114–135 read. Skipped picture-only classifications and hidden angle placements. Used explicitly specified variants of the PDF 135 challenge.
 - math-uz-g5-p2 ch13 Parallelogramm, romb va trapetsiya — 4 lessons (32–35), PDF 136–160 read. Skipped unreadable illustrated constructions and angle placements. Used explicitly specified variants of the PDF 160 challenge.
 - math-uz-g6-p1 ch01 Algebra — 5 lessons (01–05), PDF 5–28 read. Rebuilt the magic-square tables as labeled variants because the extracted text lost the original cell positions.
+- math-uz-g6-p1 ch02 Oddiy kasrlar — 5 chapter lessons and I takrorlash (06–11), PDF 29–54 read. Kept the review after the chapter challenge in printed order. Used readable models and exercises in place of diagram-only layouts.
