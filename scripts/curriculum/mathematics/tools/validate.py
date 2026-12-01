@@ -73,6 +73,8 @@ def text_fields(where: str, value: str, problems: Problems) -> None:
         for command in re.findall(r"\\([A-Za-z]+|.)", latex):
             if command not in LATEX_COMMANDS:
                 problems.add(where, f"LaTeX \\{command} is not supported by the app renderer")
+        if re.search(r"(?<!\^)(?<!\^\{)\\circ", latex):
+            problems.add(where, f"write degrees as 60^\\circ (with ^), not 60\\circ: ${latex}$")
         for env in re.findall(r"\\begin\{(\w+)\}", latex):
             if env not in LATEX_ENVIRONMENTS:
                 problems.add(where, f"LaTeX environment {env} is not supported")
