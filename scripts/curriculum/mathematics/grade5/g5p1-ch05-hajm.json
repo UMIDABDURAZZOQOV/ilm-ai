@@ -1024,32 +1024,354 @@
       "figures": [
         {
           "id": "f1",
-          "kind": "table",
-          "header": [
-            "Ko‘rinish",
-            "Kvadrat yuzlar"
-          ],
-          "rows": [
+          "kind": "cubes",
+          "cubes": [
             [
-              "Yuqoridan",
-              3
+              0,
+              0,
+              0
             ],
             [
-              "Olddan",
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "f6",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "f7",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "f8",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "f9",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
               2
             ],
             [
-              "Yondan",
-              4
+              1,
+              2,
+              1
             ]
-          ],
-          "caption": "Darslikdagi bir jismning uch ko‘rinishi"
+          ]
         }
       ],
       "cards": [
         {
-          "title": "Uch yo‘nalishdan qarang",
-          "body": "Birlik kublardan tuzilgan jismni yuqoridan, olddan va yondan kuzating. Har bir ko‘rinishni kvadratli panjaraga alohida chizing.",
+          "title": "Yuqoridan ko‘rinish",
+          "body": "Jismga tepadan tik qarang. Kvadratli panjarada har bir kub ustunining o‘rniga bittadan katak belgilang.",
+          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 122,
@@ -1072,13 +1394,37 @@
           ]
         },
         {
-          "title": "Ko‘rinadigan yuzlarni belgilang",
-          "body": "Har bir ko‘rinishdagi kvadrat yuzlarni sanang. Darslikdagi misolda olddan 2 ta kvadrat yuz ko‘rinadi.",
-          "figure": "f1",
+          "title": "Olddan ko‘rinish",
+          "body": "Jismga old tomondan tik qarang. Bir-birining ortida, bir xil balandlikda turgan kublar panjarada bitta katakka tushadi.",
+          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 122,
-              "quote": "Men olddan qaraganimda 2 ta kvadrat yuzni ko‘raman."
+              "quote": "Kvadratli panjarada har bir jismning yuqoridan, olddan va yondan ko‘rinishini chizing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yondan ko‘rinish",
+          "body": "Jismga yon tomondan tik qarang. Yon tomondan ko‘rinadigan kvadrat yuzlarning har biri uchun bittadan katak belgilang.",
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "Kvadratli panjarada har bir jismning yuqoridan, olddan va yondan ko‘rinishini chizing."
             }
           ],
           "source_refs": [
@@ -1099,18 +1445,48 @@
       ],
       "examples": [
         {
-          "title": "Yon tomondan ko‘rinish",
-          "problem": "Darslik misolida yon tomondan qaralganda nechta kvadrat yuz ko‘rinadi?",
+          "title": "Tepadagi o‘rinlar",
+          "problem": "Jismning yuqoridan ko‘rinishini chizish uchun nechta katak belgilanadi?",
           "steps": [
-            "Yon tomondan ko‘ringan yuzlarni sanang.",
-            "Kvadratli panjarada 4 ta kvadrat katak ishlatiladi."
+            "Pastki qatlamda kublar uchta turli o‘rinda turibdi.",
+            "Tepadagi kub ulardan birining ustida. Yuqoridan 3 ta katak ko‘rinadi."
           ],
-          "answer": "4 ta",
+          "answer": "3 ta",
           "figure": "f1",
           "evidence": [
             {
               "pdf_page": 122,
-              "quote": "Men yondan qaraganimda 4 ta kvadrat yuzni ko‘raman."
+              "quote": "Kvadratli panjarada har bir jismning yuqoridan, olddan va yondan ko‘rinishini chizing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Olddagi qatorlar",
+          "problem": "Jismni olddan ko‘rish uchun uning eniga va balandligiga qarang. Nechta katak belgilanadi?",
+          "steps": [
+            "Kubchalar bir ustunda, chuqurlik bo‘ylab joylashgan.",
+            "Eng baland joyda uchta kub ustma-ust turibdi. Olddan bitta ustunda 3 ta katak belgilanadi."
+          ],
+          "answer": "3 ta",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "Kvadratli panjarada har bir jismning yuqoridan, olddan va yondan ko‘rinishini chizing."
             }
           ],
           "source_refs": [
@@ -1133,36 +1509,51 @@
         {
           "key": "math-5-p1-30-r1:q1",
           "phase": "guided",
-          "kind": "number",
-          "prompt": "Darslikdagi jismga yuqoridan qaralganda nechta kvadrat yuz ko‘rinadi?",
-          "figure": "f1",
+          "kind": "choice",
+          "prompt": "Jismga yuqoridan qarasangiz, kvadratli panjarada nechta kvadrat katakni belgilaysiz?",
+          "figure": "f3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "3"
+            },
+            {
+              "id": "o2",
+              "label": "4"
+            },
+            {
+              "id": "o3",
+              "label": "2"
+            }
+          ],
           "answer": {
-            "type": "number",
-            "value": "3"
+            "choice": "o1"
           },
           "feedback": {
-            "correct": "To‘g‘ri! Yuqoridan 3 ta kvadrat yuz ko‘rinadi.",
-            "incorrect": "Yuqoridan ko‘rinish qatoriga qarang."
+            "correct": "To‘g‘ri! Yuqoridagi ikki kub shu o‘rinlardan birining ustida turibdi. Tepadan 3 ta kvadrat ko‘rinadi.",
+            "incorrect": "Ustma-ust turgan kublarning o‘rnini bir marta sanang."
           },
           "solution": [
-            "Yuqoridan 3 ta kvadrat yuz ko‘rinadi."
+            "Pastki qatlamda 3 ta turli o‘rin bor.",
+            "Yuqoridagi ikki kub shu o‘rinlardan birining ustida turibdi. Tepadan 3 ta kvadrat ko‘rinadi."
           ],
           "evidence": [
             {
-              "pdf_page": 122,
-              "quote": "Men yuqoridan qaraganimda 3 ta kvadrat yuzni ko‘raman."
+              "pdf_page": 123,
+              "quote": "Har bir jismning yuqoridan, olddan va yondan ko‘rinishini kvadrat panjarada chizing."
             }
           ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
               "file_name": "matematika-5-sinf-uz-1-qism.pdf",
               "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
               "pdf_pages": [
-                122
+                123
               ],
               "page_text_sha256": [
-                "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+                "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1172,35 +1563,37 @@
           "key": "math-5-p1-30-r1:q2",
           "phase": "guided",
           "kind": "number",
-          "prompt": "Darslikdagi jismga olddan qaralganda nechta kvadrat yuz ko‘rinadi?",
-          "figure": "f1",
+          "prompt": "Jismga olddan qarasangiz, kvadratli panjarada nechta kvadrat katakni belgilaysiz?",
+          "figure": "f4",
           "answer": {
             "type": "number",
-            "value": "2"
+            "value": "3"
           },
           "feedback": {
-            "correct": "To‘g‘ri! Olddan 2 ta kvadrat yuz ko‘rinadi.",
-            "incorrect": "Olddan ko‘rinish qatoriga qarang."
+            "correct": "To‘g‘ri! Ikkinchi qatlamda bitta katak bor. Olddan jami 3 ta kvadrat ko‘rinadi.",
+            "incorrect": "Bir-birining ortida turgan kublar olddan bitta o‘rinni egallaydi."
           },
           "solution": [
-            "Olddan 2 ta kvadrat yuz ko‘rinadi."
+            "Pastki qatlamda chapdan o‘ngga ikkita katak ko‘rinadi.",
+            "Ikkinchi qatlamda bitta katak bor. Olddan jami 3 ta kvadrat ko‘rinadi."
           ],
           "evidence": [
             {
-              "pdf_page": 122,
-              "quote": "Men olddan qaraganimda 2 ta kvadrat yuzni ko‘raman."
+              "pdf_page": 123,
+              "quote": "Har bir jismning yuqoridan, olddan va yondan ko‘rinishini kvadrat panjarada chizing."
             }
           ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
               "file_name": "matematika-5-sinf-uz-1-qism.pdf",
               "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
               "pdf_pages": [
-                122
+                123
               ],
               "page_text_sha256": [
-                "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+                "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1210,35 +1603,37 @@
           "key": "math-5-p1-30-r1:q3",
           "phase": "independent",
           "kind": "number",
-          "prompt": "Darslikdagi jismning yon ko‘rinishini chizishda nechta kvadrat katakdan foydalanasiz?",
-          "figure": "f1",
+          "prompt": "Jismga yondan qarasangiz, kvadratli panjarada nechta kvadrat katakni belgilaysiz?",
+          "figure": "f5",
           "answer": {
             "type": "number",
-            "value": "4"
+            "value": "5"
           },
           "feedback": {
-            "correct": "To‘g‘ri! Yon ko‘rinishga 4 ta katak kerak.",
-            "incorrect": "Yondan ko‘rinadigan yuzlar sonini oling."
+            "correct": "To‘g‘ri! Ikkinchi qatlamda ikkita chuqurlik o‘rni bor. Yondan jami 5 ta kvadrat ko‘rinadi.",
+            "incorrect": "Har balandlikda olddan orqaga qarab nechta katak ko‘rinishini sanang."
           },
           "solution": [
-            "Yon ko‘rinishga 4 ta katak kerak."
+            "Pastki qatlamda uchta chuqurlik o‘rni bor.",
+            "Ikkinchi qatlamda ikkita chuqurlik o‘rni bor. Yondan jami 5 ta kvadrat ko‘rinadi."
           ],
           "evidence": [
             {
-              "pdf_page": 122,
-              "quote": "Men yondan qaraganimda 4 ta kvadrat yuzni ko‘raman."
+              "pdf_page": 123,
+              "quote": "Har bir jismning yuqoridan, olddan va yondan ko‘rinishini kvadrat panjarada chizing."
             }
           ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
               "file_name": "matematika-5-sinf-uz-1-qism.pdf",
               "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
               "pdf_pages": [
-                122
+                123
               ],
               "page_text_sha256": [
-                "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+                "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1247,49 +1642,38 @@
         {
           "key": "math-5-p1-30-r1:q4",
           "phase": "independent",
-          "kind": "choice",
-          "prompt": "Darslik misolida ikki katakli ko‘rinish qaysi tomondan olingan?",
-          "figure": "f1",
-          "options": [
-            {
-              "id": "o1",
-              "label": "Yuqoridan"
-            },
-            {
-              "id": "o2",
-              "label": "Olddan"
-            },
-            {
-              "id": "o3",
-              "label": "Yondan"
-            }
-          ],
+          "kind": "number",
+          "prompt": "Jismga yuqoridan qarasangiz, kvadratli panjarada nechta kvadrat katakni belgilaysiz?",
+          "figure": "f6",
           "answer": {
-            "choice": "o2"
+            "type": "number",
+            "value": "6"
           },
           "feedback": {
-            "correct": "To‘g‘ri! Ikki kvadrat yuz olddan ko‘rinadi.",
-            "incorrect": "Ikki kvadrat yuz yozilgan qatorni toping."
+            "correct": "To‘g‘ri! Tepasidagi kublar yangi o‘rin hosil qilmaydi. Yuqoridan 6 ta kvadrat ko‘rinadi.",
+            "incorrect": "Yuqoridan har bir poydevor o‘rniga bittadan kvadrat to‘g‘ri keladi."
           },
           "solution": [
-            "Ikki kvadrat yuz olddan ko‘rinadi."
+            "Pastki qatlamda har birida 3 tadan kub bor ikkita qator bor.",
+            "Tepasidagi kublar yangi o‘rin hosil qilmaydi. Yuqoridan 6 ta kvadrat ko‘rinadi."
           ],
           "evidence": [
             {
-              "pdf_page": 122,
-              "quote": "Men olddan qaraganimda 2 ta kvadrat yuzni ko‘raman."
+              "pdf_page": 123,
+              "quote": "Har bir jismning yuqoridan, olddan va yondan ko‘rinishini kvadrat panjarada chizing."
             }
           ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
               "file_name": "matematika-5-sinf-uz-1-qism.pdf",
               "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
               "pdf_pages": [
-                122
+                123
               ],
               "page_text_sha256": [
-                "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+                "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1299,48 +1683,130 @@
           "key": "math-5-p1-30-r1:q5",
           "phase": "independent",
           "kind": "choice",
-          "prompt": "Darslik misolida uch katakli ko‘rinish qaysi tomondan olingan?",
-          "figure": "f1",
+          "prompt": "Jismga yuqoridan qarasangiz, kvadratli panjarada nechta kvadrat katakni belgilaysiz?",
+          "figure": "f7",
           "options": [
             {
               "id": "o1",
-              "label": "Yuqoridan"
+              "label": "7"
             },
             {
               "id": "o2",
-              "label": "Olddan"
+              "label": "5"
             },
             {
               "id": "o3",
-              "label": "Yondan"
+              "label": "6"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
-            "correct": "To‘g‘ri! Uch kvadrat yuz yuqoridan ko‘rinadi.",
-            "incorrect": "Uchta kvadrat yuz yozilgan qatorni toping."
+            "correct": "To‘g‘ri! Yuqoridan 6 ta kvadrat ko‘rinadi.",
+            "incorrect": "Balandlikni hisobga olmasdan, pastdagi o‘rinlarni sanang."
           },
           "solution": [
-            "Uch kvadrat yuz yuqoridan ko‘rinadi."
+            "Pastki qatlamda 3 ta qatorda 2 tadan o‘rin bor.",
+            "Yuqoridan 6 ta kvadrat ko‘rinadi."
           ],
           "evidence": [
             {
-              "pdf_page": 122,
-              "quote": "Men yuqoridan qaraganimda 3 ta kvadrat yuzni ko‘raman."
+              "pdf_page": 123,
+              "quote": "Har bir jismning yuqoridan, olddan va yondan ko‘rinishini kvadrat panjarada chizing."
             }
           ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
               "file_name": "matematika-5-sinf-uz-1-qism.pdf",
               "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
               "pdf_pages": [
-                122
+                123
               ],
               "page_text_sha256": [
-                "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+                "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-30-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jismga olddan qarasangiz, kvadratli panjarada nechta kvadrat katakni belgilaysiz?",
+          "figure": "f8",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olddan jami 6 ta kvadrat ko‘rinadi.",
+            "incorrect": "Chuqurlikdagi kublar ortda qoladi. Har balandlikda chapdan o‘ngga sanang."
+          },
+          "solution": [
+            "Pastki qatlamda 3 ta, keyingisida 2 ta, eng yuqorisida 1 ta kvadrat ko‘rinadi.",
+            "Olddan jami 6 ta kvadrat ko‘rinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Har bir jismning yuqoridan, olddan va yondan ko‘rinishini kvadrat panjarada chizing."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-30-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jismga yondan qarasangiz, kvadratli panjarada nechta kvadrat katakni belgilaysiz?",
+          "figure": "f9",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yondan jami 6 ta kvadrat ko‘rinadi.",
+            "incorrect": "Yon ko‘rinishda har bir chuqurlik qatorining eng baland ustunini toping."
+          },
+          "solution": [
+            "Chuqurlik bo‘yicha uch qatorning balandligi 2, 1 va 3 kubga teng.",
+            "Yondan jami 6 ta kvadrat ko‘rinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Har bir jismning yuqoridan, olddan va yondan ko‘rinishini kvadrat panjarada chizing."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1353,10 +1819,12 @@
           "file_name": "matematika-5-sinf-uz-1-qism.pdf",
           "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
           "pdf_pages": [
-            122
+            122,
+            123
           ],
           "page_text_sha256": [
-            "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c"
+            "f83adb4c4e2b7798d9a8699a9467cbaa55c2f4776d0c2f3a9f4486c0bbed827c",
+            "42e8f24a04e25821ca411acb8759aa316373d6c795db25f51ab5809b294ca1df"
           ],
           "verification": "pdf_text_quote_checked"
         }
