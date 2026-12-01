@@ -1,0 +1,2168 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 5,
+  "book_id": "math-uz-g5-p2",
+  "chapter": {
+    "id": "math-5-p2-ch13",
+    "order": 13,
+    "title": "Parallelogramm, romb va trapetsiya"
+  },
+  "lessons": [
+    {
+      "key": "math-5-p2-32-r1",
+      "sequence": 32,
+      "title": "Parallelogramm, romb va trapetsiyaning xossalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "W": [
+              1,
+              3
+            ],
+            "X": [
+              0,
+              0
+            ],
+            "Y": [
+              5,
+              0
+            ],
+            "Z": [
+              6,
+              3
+            ]
+          },
+          "polygons": [
+            [
+              "W",
+              "X",
+              "Y",
+              "Z"
+            ]
+          ],
+          "segments": [],
+          "lengths": [],
+          "angles": []
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "P": [
+              1.5,
+              2
+            ],
+            "Q": [
+              0,
+              0
+            ],
+            "R": [
+              2.5,
+              0
+            ],
+            "S": [
+              4,
+              2
+            ]
+          },
+          "polygons": [
+            [
+              "P",
+              "Q",
+              "R",
+              "S"
+            ]
+          ],
+          "segments": [],
+          "lengths": [],
+          "angles": []
+        },
+        {
+          "id": "f3",
+          "kind": "geometry",
+          "points": {
+            "P": [
+              1,
+              3
+            ],
+            "Q": [
+              0,
+              0
+            ],
+            "R": [
+              8,
+              0
+            ],
+            "S": [
+              6,
+              3
+            ]
+          },
+          "polygons": [
+            [
+              "P",
+              "Q",
+              "R",
+              "S"
+            ]
+          ],
+          "segments": [],
+          "lengths": [
+            {
+              "from": "P",
+              "to": "S",
+              "label": "5 cm"
+            },
+            {
+              "from": "Q",
+              "to": "R",
+              "label": "8 cm"
+            }
+          ],
+          "angles": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Eslang. Kvadrat va to‘g‘ri to‘rtburchak",
+          "body": "Ikkalasining ham to‘rtta to‘g‘ri burchagi bor. Kvadratning hamma tomoni teng, to‘g‘ri to‘rtburchakning qarama-qarshi tomonlari teng.",
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "Kvadratning xossalari: a) 4 ta to‘g‘ri burchagi bor; b) 4 ta teng tomoni bor; c) qarama-qarshi tomonlari parallel."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "fd214ded4793b99ec2cba073bfb5660b28a9f30e34f7396b0e030360f3ce7aa1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallelogramm",
+          "body": "Qarama-qarshi tomonlari parallel va teng. Qarama-qarshi burchaklari teng, bir tomonga tutash burchaklari yig‘indisi 180 daraja.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Qarama-qarshi tomonlari teng. AB = DC AD = BC Qarama-qarshi tomonlari parallel."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "df478f169f6530a62fc6e8050528832a58ba8628a9a2c661cf5fe054299dc2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Romb",
+          "body": "Rombning to‘rtta tomoni teng. Qarama-qarshi tomonlari parallel va qarama-qarshi burchaklari teng.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "4 ta tomoni teng. EF = FG = GH = EH"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "78ac5c28e5e6b1f33a8459f2ad864cced313d37e31fa7c0292ddc78e70dcce6e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Trapetsiya",
+          "body": "Trapetsiyada bir juft qarama-qarshi tomon parallel. Har bir yon tomondagi ikki burchak yig‘indisi 180 daraja.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Trapetsiya bir juft parallel tomonlarga ega."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "752040c62e0dfc69d86a37350cf1225038d9954aeb0354f8add7a5202478d1b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qarama-qarshi tomonlar",
+          "problem": "$WXYZ$ parallelogrammda $WX$ ga teng tomon qaysi?",
+          "steps": [
+            "$WX = YZ$."
+          ],
+          "answer": "$YZ$",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "WXYZ – parallelogramm. XW YZ a) WX = va WZ ="
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "df478f169f6530a62fc6e8050528832a58ba8628a9a2c661cf5fe054299dc2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Trapetsiyaning bir yoni",
+          "problem": "$AB$ va $DC$ parallel bo‘lgan trapetsiyada $AD$ yon tomon. $AD$ ga tutash ichki burchaklar yig‘indisi necha daraja?",
+          "steps": [
+            "$\\angle BAD + \\angle ADC = 180\\circ$."
+          ],
+          "answer": "$180\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ABCD – ikkita to‘g‘ri burchagi bor trapetsiya."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "752040c62e0dfc69d86a37350cf1225038d9954aeb0354f8add7a5202478d1b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-32-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$WXYZ$ parallelogrammda $WZ$ ga teng qarama-qarshi tomonni tanlang.",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$XY$"
+            },
+            {
+              "id": "o2",
+              "label": "$WX$"
+            },
+            {
+              "id": "o3",
+              "label": "$YZ$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $WZ = XY$.",
+            "incorrect": "Uchlari $W$ va $Z$ ga tegmaydigan tomonni toping."
+          },
+          "solution": [
+            "$WZ = XY$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "WXYZ – parallelogramm. XW YZ a) WX = va WZ ="
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "df478f169f6530a62fc6e8050528832a58ba8628a9a2c661cf5fe054299dc2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-32-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$PQRS$ rombda $PQ$ ga parallel tomonni tanlang.",
+          "figure": "f2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$QR$"
+            },
+            {
+              "id": "o2",
+              "label": "$PS$"
+            },
+            {
+              "id": "o3",
+              "label": "$SR$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $PQ \\parallel SR$.",
+            "incorrect": "Rombning qarama-qarshi tomonlari parallel."
+          },
+          "solution": [
+            "$PQ \\parallel SR$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "PQRS – romb. p q s r R Q S P"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "78ac5c28e5e6b1f33a8459f2ad864cced313d37e31fa7c0292ddc78e70dcce6e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-32-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelogrammning bir tomoniga tutash burchaklari jami nechaga teng? Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x+y = 180\\circ$.",
+            "incorrect": "Bir tomonga tutash burchaklar yoyiq burchak hosil qiladi."
+          },
+          "solution": [
+            "$x+y = 180\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Har bir tomoniga yopishgan burchaklari yig‘indisi 180° ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "df478f169f6530a62fc6e8050528832a58ba8628a9a2c661cf5fe054299dc2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-32-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rombning nechta tomoni bir xil uzunlikda?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 4$.",
+            "incorrect": "Rombda hamma tomon teng."
+          },
+          "solution": [
+            "$x = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "4 ta tomoni teng. EF = FG = GH = EH"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "78ac5c28e5e6b1f33a8459f2ad864cced313d37e31fa7c0292ddc78e70dcce6e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-32-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Trapetsiyada nechta juft qarama-qarshi tomon o‘zaro parallel?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 1$.",
+            "incorrect": "Asoslar bitta juftni tashkil qiladi."
+          },
+          "solution": [
+            "$x = 1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Trapetsiya bir juft parallel tomonlarga ega."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "752040c62e0dfc69d86a37350cf1225038d9954aeb0354f8add7a5202478d1b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-32-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $DC$ parallel trapetsiyada $\\angle BAD$ va $\\angle ADC$ yig‘indisini toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle BAD + \\angle ADC = 180\\circ$.",
+            "incorrect": "Ikkala burchak $AD$ yon tomonga tutash."
+          },
+          "solution": [
+            "$\\angle BAD + \\angle ADC = 180\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ya. A D C B a) AB || b) ∠ BAD + ∠ ADC = ° c) ∠ ABC + ∠ BCD = ° 2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "752040c62e0dfc69d86a37350cf1225038d9954aeb0354f8add7a5202478d1b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-32-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$EF$ va $HG$ parallel trapetsiyada $\\angle EFG$ va $\\angle FGH$ yig‘indisini toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle EFG + \\angle FGH = 180\\circ$.",
+            "incorrect": "Ikkala burchak $FG$ yon tomonga tutash."
+          },
+          "solution": [
+            "$\\angle EFG + \\angle FGH = 180\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "b) ∠ FEH + ∠ EHG = ° c) ∠ EFG + ∠ FGH = ° 51 MATEMATICS SCHOOLBOO"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "752040c62e0dfc69d86a37350cf1225038d9954aeb0354f8add7a5202478d1b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            137,
+            140,
+            143,
+            145
+          ],
+          "page_text_sha256": [
+            "fd214ded4793b99ec2cba073bfb5660b28a9f30e34f7396b0e030360f3ce7aa1",
+            "df478f169f6530a62fc6e8050528832a58ba8628a9a2c661cf5fe054299dc2c9",
+            "78ac5c28e5e6b1f33a8459f2ad864cced313d37e31fa7c0292ddc78e70dcce6e",
+            "752040c62e0dfc69d86a37350cf1225038d9954aeb0354f8add7a5202478d1b3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-33-r1",
+      "sequence": 33,
+      "title": "To‘rtburchaklarni chizish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              1.92836,
+              2.29813
+            ],
+            "B": [
+              0,
+              0
+            ],
+            "C": [
+              5,
+              0
+            ],
+            "D": [
+              6.92836,
+              2.29813
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [],
+          "lengths": [
+            {
+              "from": "A",
+              "to": "B",
+              "label": "3 cm"
+            },
+            {
+              "from": "B",
+              "to": "C",
+              "label": "5 cm"
+            }
+          ],
+          "angles": [
+            {
+              "vertex": "B",
+              "from": "A",
+              "to": "C",
+              "label": "$50\\circ$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "P": [
+              1,
+              3
+            ],
+            "Q": [
+              0,
+              0
+            ],
+            "R": [
+              8,
+              0
+            ],
+            "S": [
+              6,
+              3
+            ]
+          },
+          "polygons": [
+            [
+              "P",
+              "Q",
+              "R",
+              "S"
+            ]
+          ],
+          "segments": [],
+          "lengths": [
+            {
+              "from": "P",
+              "to": "S",
+              "label": "5 cm"
+            },
+            {
+              "from": "Q",
+              "to": "R",
+              "label": "8 cm"
+            }
+          ],
+          "angles": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kataklarda parallelogramm",
+          "body": "Avval uzunligi bir xil ikkita parallel kesma chizing. Keyin mos uchlarini tutashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "Shunday ABCD parallelogramm chizing: unda AD = 6 cm, BC = 6 cm, AD || BC va AB || DC bo‘lsin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "56cc5edcbb6aa2b4db92288631986afd5a9b6289a14e7d46c72d8201cd27a898"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kataklarda romb",
+          "body": "Bir uchdan ikkita teng tomon chizing. Qolgan tomonlarni ularga parallel va teng qilib tutashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "EF kesmaga teng va unga EF va EH kesmalarni chizing. parallel bo‘lgan HG kesmani chizing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "56cc5edcbb6aa2b4db92288631986afd5a9b6289a14e7d46c72d8201cd27a898"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Trapetsiyaning asoslari",
+          "body": "Avval ikkita parallel asosni berilgan uzunliklarda chizing. So‘ng ularning uchlarini yon tomonlar bilan tutashtiring.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "Shunday PQRS trapetsiya chizing: unda PS = 5 cm, QR = 8 cm va PS || QR bo‘lsin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "d7d63ee164dee391d0cd068d8c758da54e1f2dd084f9d02563162420ab85500b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Burchakni belgilab chizing",
+          "body": "Kesma chizilgach, transportir markazini uning tegishli uchiga qo‘ying. Berilgan burchakni belgilab, keyingi tomonni chizing.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Shunday ABCD parallelogramm chizing: unda AB = 3 cm, BC = 5 cm va ∠ ABC = 50° bo‘lsin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "40aff417ccdd845a96ea261cf274ea1750c907dc30e2c90fab6aaf4bd54ce74d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parallelogrammni tutashtiring",
+          "problem": "$AB$ 3 cm, $BC$ 5 cm va $B$ dagi burchak 50 daraja. Shaklni qanday chizasiz?",
+          "steps": [
+            "$BC = 5$.",
+            "$\\angle ABC = 50\\circ$.",
+            "$AB = 3$.",
+            "$AD = BC = 5$."
+          ],
+          "answer": "$BC$ va $AB$ ni chizing, $AD$ ni $BC$ ga parallel chizing va $CD$ ni tutashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Shunday ABCD parallelogramm chizing: unda AB = 3 cm, BC = 5 cm va ∠ ABC = 50° bo‘lsin."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "40aff417ccdd845a96ea261cf274ea1750c907dc30e2c90fab6aaf4bd54ce74d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Trapetsiyani tutashtiring",
+          "problem": "$PS$ 5 cm va $QR$ 8 cm. Shu asosli trapetsiyani qanday chizasiz?",
+          "steps": [
+            "$PS = 5$.",
+            "$QR = 8$.",
+            "$PS \\parallel QR$."
+          ],
+          "answer": "$PS$ va $QR$ ni parallel chizing. $PQ$ va $SR$ bilan tutashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "Shunday PQRS trapetsiya chizing: unda PS = 5 cm, QR = 8 cm va PS || QR bo‘lsin."
+            }
+          ],
+          "figure": "f2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "d7d63ee164dee391d0cd068d8c758da54e1f2dd084f9d02563162420ab85500b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-33-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$PS$ 5 cm, $QR$ 8 cm bo‘lgan trapetsiyada $PS$ ga parallel asosni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$PQ$"
+            },
+            {
+              "id": "o2",
+              "label": "$SR$"
+            },
+            {
+              "id": "o3",
+              "label": "$QR$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $PS \\parallel QR$.",
+            "incorrect": "Ikki asos parallel bo‘lishi kerak."
+          },
+          "solution": [
+            "$PS \\parallel QR$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "Shunday PQRS trapetsiya chizing: unda PS = 5 cm, QR = 8 cm va PS || QR bo‘lsin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "d7d63ee164dee391d0cd068d8c758da54e1f2dd084f9d02563162420ab85500b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-33-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$PS$ 5 cm, $QR$ 8 cm bo‘lgan trapetsiyada $QR$ asosni necha santimetr chizasiz?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $QR = 8$.",
+            "incorrect": "$QR$ ikkinchi asos."
+          },
+          "solution": [
+            "$QR = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "Shunday PQRS trapetsiya chizing: unda PS = 5 cm, QR = 8 cm va PS || QR bo‘lsin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "d7d63ee164dee391d0cd068d8c758da54e1f2dd084f9d02563162420ab85500b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-33-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelogrammda $AB$ 3 cm, $BC$ 5 cm. $AD$ ni $BC$ ga parallel qilib necha santimetr chizasiz?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AD = BC = 5$.",
+            "incorrect": "Qarama-qarshi tomonlar teng."
+          },
+          "solution": [
+            "$AD = BC = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Shunday ABCD parallelogramm chizing: unda AB = 3 cm, BC = 5 cm va ∠ ABC = 50° bo‘lsin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "40aff417ccdd845a96ea261cf274ea1750c907dc30e2c90fab6aaf4bd54ce74d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-33-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ 5 cm, $AD$ 4 cm va $\\angle BAD$ 45 daraja. $A$ uchida nechani o‘lchaysiz? Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle BAD = 45\\circ$.",
+            "incorrect": "$BAD$ burchagining uchi $A$."
+          },
+          "solution": [
+            "$\\angle BAD = 45\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "ABCD parallelogramm AB = 5 cm, AD = 4 cm, ∠ BAD = 45°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "a1c95bdc83b317aaa4c5398ba7b2793c4277d1223b284d284e3c491f1dbd2ba6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-33-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$EFGH$ rombda $HG$ 4 cm. $HE$ ni necha santimetr chizasiz?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $HE = HG = 4$.",
+            "incorrect": "Rombning hamma tomoni teng."
+          },
+          "solution": [
+            "$HE = HG = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "EFGH romb HG = 4 cm, ∠ GHE = 60°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "a1c95bdc83b317aaa4c5398ba7b2793c4277d1223b284d284e3c491f1dbd2ba6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-33-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Trapetsiyani chizishda $\\angle DAB$ 80 daraja, $\\angle ABC$ 110 daraja. $B$ uchida nechani o‘lchaysiz? Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "110"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle ABC = 110\\circ$.",
+            "incorrect": "$ABC$ burchagining uchi $B$."
+          },
+          "solution": [
+            "$\\angle ABC = 110\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "ABCD trapetsiya AB = 6 cm, AD = 4 cm, ∠ DAB = 80°, ∠ ABC = 110°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "a1c95bdc83b317aaa4c5398ba7b2793c4277d1223b284d284e3c491f1dbd2ba6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-33-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ 6 cm va $AD$ 4 cm bo‘lgan trapetsiyani chizasiz. $A$ dan $D$ gacha necha santimetr belgilaysiz?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AD = 4$.",
+            "incorrect": "$AD$ ning berilgan uzunligini oling."
+          },
+          "solution": [
+            "$AD = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "ABCD trapetsiya AB = 6 cm, AD = 4 cm, ∠ DAB = 80°, ∠ ABC = 110°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "a1c95bdc83b317aaa4c5398ba7b2793c4277d1223b284d284e3c491f1dbd2ba6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            148,
+            149,
+            150,
+            153
+          ],
+          "page_text_sha256": [
+            "56cc5edcbb6aa2b4db92288631986afd5a9b6289a14e7d46c72d8201cd27a898",
+            "d7d63ee164dee391d0cd068d8c758da54e1f2dd084f9d02563162420ab85500b",
+            "40aff417ccdd845a96ea261cf274ea1750c907dc30e2c90fab6aaf4bd54ce74d",
+            "a1c95bdc83b317aaa4c5398ba7b2793c4277d1223b284d284e3c491f1dbd2ba6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-34-r1",
+      "sequence": 34,
+      "title": "To‘rtburchakning noma’lum burchaklarini topish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "E": [
+              -1.5,
+              2.598076
+            ],
+            "F": [
+              0,
+              0
+            ],
+            "G": [
+              5,
+              0
+            ],
+            "H": [
+              3.5,
+              2.598076
+            ]
+          },
+          "polygons": [
+            [
+              "E",
+              "F",
+              "G",
+              "H"
+            ]
+          ],
+          "segments": [],
+          "lengths": [],
+          "angles": [
+            {
+              "vertex": "F",
+              "from": "G",
+              "to": "E",
+              "label": "$120\\circ$"
+            },
+            {
+              "vertex": "G",
+              "from": "H",
+              "to": "F",
+              "label": "$x$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Parallelogrammdagi qarama-qarshi burchaklar",
+          "body": "Bir burchak ma’lum bo‘lsa, uning qarshisidagi burchak ham shu qiymatga teng.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 154,
+              "quote": "∠∠ f va ∠∠ h – qarama-qarshi burchaklar."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                154
+              ],
+              "page_text_sha256": [
+                "08b1b5776790a33cda9779a1db739f1a3b00321a8a7f17d31c20c4744deda9fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rombdagi yonma-yon burchaklar",
+          "body": "Rombning yonma-yon ichki burchaklari yig‘indisi 180 daraja. Ma’lum burchakni 180 dan ayirib qo‘shnisini toping.",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "PQRS – romb va ∠ QRS = 135°. ∠ p, ∠ q va ∠ s ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "c2ae7c2b776cadcc902d3f89ab27578b0f6cfa7cff05c36ae71e886fe1d7a208"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Trapetsiyaning yon tomonidagi burchaklar",
+          "body": "Bir yon tomonga tutash ichki burchaklar birga 180 daraja. Birining qiymati ma’lum bo‘lsa, ikkinchisini shu yig‘indidan toping.",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "Yon tomoniga yopishgan burchaklar yig‘indisi 180° ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "c2ae7c2b776cadcc902d3f89ab27578b0f6cfa7cff05c36ae71e886fe1d7a208"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Romb ichida uchburchak",
+          "body": "Rombning ikki teng tomoni uchburchakning yonlari bo‘lishi mumkin. Uning noma’lum burchagini topishda teng yonli uchburchak xossasidan foydalaning.",
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "GH = GF bo‘lgani uchun HFG teng yonli uchburchakdir."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "8e90dc0ada4783129abb0f24f461930fe25ef07216302c82540d01e4db96abc3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parallelogrammning qo‘shni burchagi",
+          "problem": "Parallelogrammning bir ichki burchagi 120 daraja. Unga qo‘shnisi necha daraja?",
+          "steps": [
+            "$180 - 120 = 60$."
+          ],
+          "answer": "$60\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 154,
+              "quote": "∠ g = 120° ∠ h = 180° – 120° = 60°"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                154
+              ],
+              "page_text_sha256": [
+                "08b1b5776790a33cda9779a1db739f1a3b00321a8a7f17d31c20c4744deda9fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Trapetsiyaning bir yoni",
+          "problem": "Trapetsiyaning bir yon tomonidagi ikki burchakdan biri 78 daraja. Ikkinchisi nechaga teng?",
+          "steps": [
+            "$180 - 78 = 102$."
+          ],
+          "answer": "$102\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "∠ a = 180° – 78° = 102°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "c2ae7c2b776cadcc902d3f89ab27578b0f6cfa7cff05c36ae71e886fe1d7a208"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-34-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$PQRS$ rombda $\\angle QRS$ 135 daraja. Unga qarama-qarshi ichki burchakni toping. Javobni darajalarda yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "45"
+            },
+            {
+              "id": "o2",
+              "label": "90"
+            },
+            {
+              "id": "o3",
+              "label": "135"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle SPQ = 135\\circ$.",
+            "incorrect": "Qarama-qarshi burchaklar teng."
+          },
+          "solution": [
+            "$\\angle SPQ = 135\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "PQRS – romb va ∠ QRS = 135°. ∠ p, ∠ q va ∠ s ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "c2ae7c2b776cadcc902d3f89ab27578b0f6cfa7cff05c36ae71e886fe1d7a208"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-34-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$PQRS$ rombda $\\angle QRS$ 135 daraja. $\\angle PQR$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 135 = 45$.",
+            "incorrect": "Bir yon tomonga tutash ichki burchaklar yig‘indisi 180 daraja."
+          },
+          "solution": [
+            "$180 - 135 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "PQRS – romb va ∠ QRS = 135°. ∠ p, ∠ q va ∠ s ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "c2ae7c2b776cadcc902d3f89ab27578b0f6cfa7cff05c36ae71e886fe1d7a208"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-34-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Trapetsiyaning bir yon tomonidagi ikkita burchakdan biri 125 daraja. Ikkinchisini toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 125 = 55$.",
+            "incorrect": "Bir yon tomonga tutash ichki burchaklar yig‘indisi 180 daraja."
+          },
+          "solution": [
+            "$180 - 125 = 55$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "∠ c = 180° – 125° = 55°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "c2ae7c2b776cadcc902d3f89ab27578b0f6cfa7cff05c36ae71e886fe1d7a208"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-34-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$EFGH$ rombda $\\angle FEH$ 40 daraja. Diagonal $FH$ chizilgan. $\\angle FHG$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "70"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $140 \\div 2 = 70$.",
+            "incorrect": "$G$ dagi burchak 40 daraja. $GH=GF$ bo‘lgani uchun qolgan burchaklar teng."
+          },
+          "solution": [
+            "$180 - 40 = 140$.",
+            "$140 \\div 2 = 70$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "EFGH rombda ∠ FEH = 40°. ∠ FHG ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "8e90dc0ada4783129abb0f24f461930fe25ef07216302c82540d01e4db96abc3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-34-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $\\angle ABC$ 50 daraja. $\\angle ADC$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "50"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle ADC = 50\\circ$.",
+            "incorrect": "Qarama-qarshi burchaklar teng."
+          },
+          "solution": [
+            "$\\angle ADC = 50\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "ABCD parallelogrammda ∠ ABC = 50° va ∠ ADB = 25°. ∠ ADC va ∠ BCD ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "94b42658f4d5a9db4792f081d1c00c17d6a75e80ca5ed9dea6e658cc77e0bcbb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-34-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $\\angle ABC$ 50 daraja. $\\angle BCD$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "130"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 50 = 130$.",
+            "incorrect": "Bir yon tomonga tutash ichki burchaklar yig‘indisi 180 daraja."
+          },
+          "solution": [
+            "$180 - 50 = 130$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "ABCD parallelogrammda ∠ ABC = 50° va ∠ ADB = 25°. ∠ ADC va ∠ BCD ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "94b42658f4d5a9db4792f081d1c00c17d6a75e80ca5ed9dea6e658cc77e0bcbb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-34-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$PQRS$ rombda $\\angle PQR$ 48 daraja. $\\angle QRS$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "132"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 48 = 132$.",
+            "incorrect": "Bir yon tomonga tutash ichki burchaklar yig‘indisi 180 daraja."
+          },
+          "solution": [
+            "$180 - 48 = 132$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "PQRS rombda ∠ PQR = 48° va ∠ PSQ = 24°. ∠ PSR va ∠ QRS ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "94b42658f4d5a9db4792f081d1c00c17d6a75e80ca5ed9dea6e658cc77e0bcbb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            154,
+            155,
+            156,
+            158
+          ],
+          "page_text_sha256": [
+            "08b1b5776790a33cda9779a1db739f1a3b00321a8a7f17d31c20c4744deda9fc",
+            "c2ae7c2b776cadcc902d3f89ab27578b0f6cfa7cff05c36ae71e886fe1d7a208",
+            "8e90dc0ada4783129abb0f24f461930fe25ef07216302c82540d01e4db96abc3",
+            "94b42658f4d5a9db4792f081d1c00c17d6a75e80ca5ed9dea6e658cc77e0bcbb"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p2-35-r1",
+      "sequence": 35,
+      "title": "O‘ylab ko‘ring. Muammoli topshiriq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              1.8554930794904414,
+              1
+            ],
+            "B": [
+              1.8554930794904414,
+              4.6
+            ],
+            "C": [
+              4,
+              4
+            ],
+            "D": [
+              4,
+              0
+            ],
+            "G": [
+              4,
+              2
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "G"
+            ]
+          ],
+          "lengths": [],
+          "angles": [
+            {
+              "vertex": "D",
+              "from": "A",
+              "to": "G",
+              "label": "$65\\circ$"
+            },
+            {
+              "vertex": "A",
+              "from": "G",
+              "to": "B",
+              "label": "$x$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Umumiy shaklni ajrating",
+          "body": "Trapetsiyaning ichidan $ADG$ uchburchakni ajratib ko‘ring. $AD$ va $AG$ teng bo‘lgani uchun $D$ va $G$ dagi burchaklar teng.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teng burchaklar",
+          "body": "Uchburchakning $A$ dagi burchagini topish uchun 180 darajadan ikkita teng asos burchagini ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallel tomonlar",
+          "body": "Agar $G$ nuqta $DC$ asosida bo‘lsa, $AG$ parallel asoslarni kesadi. $\\angle AGD$ va $\\angle BAG$ teng bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchburchakning uchidagi burchak",
+          "problem": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $65\\circ$. $\\angle DAG$ ni toping.",
+          "steps": [
+            "$180 - 65 - 65 = 50$."
+          ],
+          "answer": "$50\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallel asoslardagi burchak",
+          "problem": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $65\\circ$. $\\angle BAG$ ni toping.",
+          "steps": [
+            "$\\angle AGD = 65\\circ$.",
+            "$\\angle BAG = \\angle AGD = 65\\circ$."
+          ],
+          "answer": "$65\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p2-35-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $65\\circ$. $\\angle AGD$ ni toping. Javobni darajalarda yozing.",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "50"
+            },
+            {
+              "id": "o2",
+              "label": "65"
+            },
+            {
+              "id": "o3",
+              "label": "115"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle AGD = \\angle ADG = 65\\circ$.",
+            "incorrect": "$AD$ va $AG$ teng, demak asos burchaklari teng."
+          },
+          "solution": [
+            "$\\angle AGD = \\angle ADG = 65\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-35-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $65\\circ$. $\\angle DAG$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "50"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 65 - 65 = 50$.",
+            "incorrect": "Teng yonli uchburchakning asosidagi burchaklar teng."
+          },
+          "solution": [
+            "$180 - 65 - 65 = 50$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-35-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $55\\circ$. $\\angle BAG$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle BAG = \\angle AGD = 55\\circ$.",
+            "incorrect": "Avval $ADG$ uchburchakning $G$ dagi burchagini toping. Parallel tomonlar yordamida $A$ dagi mos o‘lchamni aniqlang."
+          },
+          "solution": [
+            "$\\angle AGD = 55\\circ$.",
+            "$\\angle BAG = \\angle AGD = 55\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-35-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $55\\circ$. $\\angle DAG$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "70"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 55 - 55 = 70$.",
+            "incorrect": "Teng yonli uchburchakning asosidagi burchaklar teng."
+          },
+          "solution": [
+            "$180 - 55 - 55 = 70$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-35-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $70\\circ$. $\\angle BAG$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "70"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle BAG = \\angle AGD = 70\\circ$.",
+            "incorrect": "Avval $ADG$ uchburchakning $G$ dagi burchagini toping. Parallel tomonlar yordamida $A$ dagi mos o‘lchamni aniqlang."
+          },
+          "solution": [
+            "$\\angle AGD = 70\\circ$.",
+            "$\\angle BAG = \\angle AGD = 70\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-35-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $72\\circ$. $\\angle DAG$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 72 - 72 = 36$.",
+            "incorrect": "Teng yonli uchburchakning asosidagi burchaklar teng."
+          },
+          "solution": [
+            "$180 - 72 - 72 = 36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p2-35-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $DC$ parallel bo‘lgan $ABCD$ trapetsiyada $G$ nuqta $D$ bilan $C$ orasida. $AD=AG$ va $\\angle ADG$ $78\\circ$. $\\angle BAG$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "78"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle BAG = \\angle AGD = 78\\circ$.",
+            "incorrect": "Avval $ADG$ uchburchakning $G$ dagi burchagini toping. Parallel tomonlar yordamida $A$ dagi mos o‘lchamni aniqlang."
+          },
+          "solution": [
+            "$\\angle AGD = 78\\circ$.",
+            "$\\angle BAG = \\angle AGD = 78\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Rasmda AB || DC bo‘lgan ABCD trapetsiya berilgan. ADG – teng yonli uchburchak. AD = AG va ∠ ADG = 65°. ∠ x ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p2",
+              "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+              "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p2",
+          "file_name": "matematika-5-sinf-uz-2-qism.pdf",
+          "sha256": "356fed7706156f7d0ca50454dd720c7dae1d8e1996c7b1b088e2c1ce47d39fef",
+          "pdf_pages": [
+            160
+          ],
+          "page_text_sha256": [
+            "4426e32bfca91e0abd392087745a768c3115ec62be87448f985323999dd2da39"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
