@@ -1,0 +1,2478 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 6,
+  "book_id": "math-uz-g6-p1",
+  "chapter": {
+    "id": "math-6-p1-ch01",
+    "order": 1,
+    "title": "Algebra"
+  },
+  "lessons": [
+    {
+      "key": "math-6-p1-01-r1",
+      "sequence": 1,
+      "title": "Algebraik ifodalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Boshlang‘ich son",
+            "Qo‘shilgan son",
+            "Yangi son"
+          ],
+          "rows": [
+            [
+              "4",
+              "1",
+              "5"
+            ],
+            [
+              "x",
+              "1",
+              "x + 1"
+            ],
+            [
+              "x",
+              "2",
+              "x + 2"
+            ]
+          ],
+          "caption": "Likopcha va idishdagi pechenyelar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Eslang. Noma’lum son",
+          "body": "Bo‘sh katak noma’lum sonni bildirishi mumkin. Masalan, $4+\\square=18$ bo‘lsa, noma’lumni 18 dan 4 ni ayirib topasiz.",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Tenglamada noma‘lumlarni ifodalash uchun belgilar, shakllar yoki narsalardan foydalanishimiz mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "f5d8807be8b9be85f677406a86ecc6a88d2c85eeacf20fccefe531c844916d19"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Son o‘rnida harf",
+          "body": "Idishdagi boshlang‘ich pechenyelar sonini $x$ bilan belgilang. Yana bitta qo‘shsangiz, $x+1$ hosil bo‘ladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Biz algebrada noma‘lum sonni ifodalash uchun harflardan foydalanamiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "3be8adab23eb2d975f9bd9a2d1dbfdd3a281a9aac3258ab98b0e54c951d18d59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘paytirishning qisqa yozuvi",
+          "body": "Bir xil miqdor besh marta olinsa, $5 \\times q$ deb yoziladi. Qisqa yozuvi $5q$.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Biz 5 × q ni 5q kabi yozamiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "da574e4f680299aa10032e47c5ed72603be75152c8aaabc2df63e05917b53437"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teng bo‘lish",
+          "body": "$p$ so‘m uch kishiga teng taqsimlansa, har bir ulush $\\frac{p}{3}$ so‘m bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "mdan olgan. b) ? p so‘m p ÷ 3 = p 3 Har bir bola (p 3 ) so‘"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "089f489bac6da679ab05f4cdb20707e61e9c579d89563ba569d6fef84fd05913"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qolgan olmalar",
+          "problem": "12 ta olmaning $y$ tasi berildi. Qolganini ifoda bilan yozing.",
+          "steps": [
+            "$12 - y$."
+          ],
+          "answer": "$12-y$",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Ravshanda (12 − y) ta olma qoladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "26450179b6f08278d4cdf2191f7c75fcc0fffdff7b57a7b1272ccf27f9c7416e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ichimliklar soni",
+          "problem": "Har qutida 6 shisha bor. $y$ qutida necha shisha borligini yozing.",
+          "steps": [
+            "$6 \\times y = 6y$."
+          ],
+          "answer": "$6y$",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Har bir qutida 6 shisha ichimlik bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "3e7ba56240e51d82fac2d0f1ce904f92b79f77f51043e3793719a2e9a8f08f38"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-01-r1:q1",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "$p$ dan 8 ni ayiring. Ifodani yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "p-8",
+            "variables": [
+              "p"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $p - 8$.",
+            "incorrect": "Qaysi miqdor noma’lum ekanini topib, amalni harf bilan yozing."
+          },
+          "solution": [
+            "$p - 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "c) p dan 8 ni ayiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0049ee923818ff5b7243dfe28d5ed9ae96504da7a5012f948e93856ee5eee46a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-01-r1:q2",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "$x$ ni 10 ga ko‘paytirib ifoda yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "10*x",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 \\times x = 10x$.",
+            "incorrect": "Qaysi miqdor noma’lum ekanini topib, amalni harf bilan yozing."
+          },
+          "solution": [
+            "$10 \\times x = 10x$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "a) x ni 10 ga ko‘paytiring b) q ga 6 ni qo‘shing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0049ee923818ff5b7243dfe28d5ed9ae96504da7a5012f948e93856ee5eee46a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-01-r1:q3",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$q$ ga 6 ni qo‘shib ifoda yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "q+6",
+            "variables": [
+              "q"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $q+6$.",
+            "incorrect": "Qaysi miqdor noma’lum ekanini topib, amalni harf bilan yozing."
+          },
+          "solution": [
+            "$q+6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "b) q ga 6 ni qo‘shing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0049ee923818ff5b7243dfe28d5ed9ae96504da7a5012f948e93856ee5eee46a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-01-r1:q4",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$k$ ni 7 ga bo‘lib ifoda yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "k/7",
+            "variables": [
+              "k"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $k \\div 7 = \\frac{k}{7}$.",
+            "incorrect": "Qaysi miqdor noma’lum ekanini topib, amalni harf bilan yozing."
+          },
+          "solution": [
+            "$k \\div 7 = \\frac{k}{7}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "e) k ni 7 ga bo‘ling f) 35 dan r ni ayiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0049ee923818ff5b7243dfe28d5ed9ae96504da7a5012f948e93856ee5eee46a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-01-r1:q5",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Pitsa 60 000 so‘m, tort undan $x$ so‘m qimmat. Tort narxini ifoda bilan yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "60000+x",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60000+x$.",
+            "incorrect": "Qaysi miqdor noma’lum ekanini topib, amalni harf bilan yozing."
+          },
+          "solution": [
+            "$60000+x$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Tort pitsadan x so‘m qimmat."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "3e7ba56240e51d82fac2d0f1ce904f92b79f77f51043e3793719a2e9a8f08f38"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-01-r1:q6",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$n$ ta ruchka Sitora va yana 3 qizga teng taqsimlandi. Har bir qizga tegadigan miqdor ifodasini yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "n/4",
+            "variables": [
+              "n"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n \\div 4 = \\frac{n}{4}$.",
+            "incorrect": "Qaysi miqdor noma’lum ekanini topib, amalni harf bilan yozing."
+          },
+          "solution": [
+            "$n \\div 4 = \\frac{n}{4}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Ruchkalar Sitora va yana 3 ta qizga teng taqsimlandi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "3e7ba56240e51d82fac2d0f1ce904f92b79f77f51043e3793719a2e9a8f08f38"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-01-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi ifoda $5+q$ bilan bir xil?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5q$"
+            },
+            {
+              "id": "o2",
+              "label": "$q+5$"
+            },
+            {
+              "id": "o3",
+              "label": "$5-q$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5+q=q+5$.",
+            "incorrect": "Qo‘shiluvchilar o‘rin almashsa ham yig‘indi o‘zgarmaydi."
+          },
+          "solution": [
+            "$5+q=q+5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Algebraik ifodalar juftligi bir xilmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0049ee923818ff5b7243dfe28d5ed9ae96504da7a5012f948e93856ee5eee46a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13
+          ],
+          "page_text_sha256": [
+            "f5d8807be8b9be85f677406a86ecc6a88d2c85eeacf20fccefe531c844916d19",
+            "3be8adab23eb2d975f9bd9a2d1dbfdd3a281a9aac3258ab98b0e54c951d18d59",
+            "26450179b6f08278d4cdf2191f7c75fcc0fffdff7b57a7b1272ccf27f9c7416e",
+            "da574e4f680299aa10032e47c5ed72603be75152c8aaabc2df63e05917b53437",
+            "089f489bac6da679ab05f4cdb20707e61e9c579d89563ba569d6fef84fd05913",
+            "0049ee923818ff5b7243dfe28d5ed9ae96504da7a5012f948e93856ee5eee46a",
+            "3e7ba56240e51d82fac2d0f1ce904f92b79f77f51043e3793719a2e9a8f08f38"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-02-r1",
+      "sequence": 2,
+      "title": "Algebraik ifodalarni soddalashtirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Kim",
+            "Qutilar",
+            "Har qutidagi qisqich"
+          ],
+          "rows": [
+            [
+              "Jamila",
+              "6",
+              "y"
+            ],
+            [
+              "Davron",
+              "3",
+              "y"
+            ]
+          ],
+          "caption": "Bir xil miqdordagi qisqichlar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir xil harfli hadlarni qo‘shing",
+          "body": "Olti guruh va uch guruhning har birida $y$ tadan buyum bo‘lsa, jami to‘qqizta shunday guruh bor.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "onda 3y ta qisqich bor. 6y + 3y = 9y Ularda jami 9y ta qisqi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "023906c832cbe3a871d526165c8f447f7b44951336dc0eb7dac2c9124369b710"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir xil harfli hadlarni ayiring",
+          "body": "To‘qqizta $y$ guruhidan to‘rttasini ayirsangiz, beshtasi qoladi.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "i 9y ta qisqich bor. b) 9y – 4y = 5y Ularda 5y ta qisqich qo"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "023906c832cbe3a871d526165c8f447f7b44951336dc0eb7dac2c9124369b710"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sonlarni alohida jamlang",
+          "body": "Bir xil harfli hadlar bilan ishlang. Harfsiz sonlarni o‘zaro qo‘shing yoki ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "5q + 3 – 2q + 2 = 5q – 2q + 3 + 2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "41fd58bb63a26d444edbe8fd65f1ef9e5b99ec942e78d1a1e1db4dacb1fac40c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ayiring, keyin qo‘shing",
+          "problem": "$5q-q+3q$ ni soddalashtiring.",
+          "steps": [
+            "$5q - q = 4q$.",
+            "$4q + 3q = 7q$."
+          ],
+          "answer": "$7q$",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "5q – q + 3q = 4q + 3q = 7q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "41fd58bb63a26d444edbe8fd65f1ef9e5b99ec942e78d1a1e1db4dacb1fac40c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Harflar va sonlarni ajrating",
+          "problem": "$8h+4-3h-1$ ni soddalashtiring.",
+          "steps": [
+            "$8h - 3h = 5h$.",
+            "$4 - 1 = 3$."
+          ],
+          "answer": "$5h+3$",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "8h + 4 − 3h – 1 = 8h – 3h + 4 – 1"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "41fd58bb63a26d444edbe8fd65f1ef9e5b99ec942e78d1a1e1db4dacb1fac40c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-02-r1:q1",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "Soddalashtiring. $f+f+f+f$",
+          "answer": {
+            "type": "expression",
+            "value": "4*f",
+            "variables": [
+              "f"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f+f+f+f = 4f$.",
+            "incorrect": "Bir xil harfli hadlarni birlashtiring. Oddiy sonlarni alohida hisoblang."
+          },
+          "solution": [
+            "$f+f+f+f = 4f$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "alarni soddalashtiring. a) f + f + f + f b) k + k + k – k c) p +"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-02-r1:q2",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "Soddalashtiring. $8m+11m$",
+          "answer": {
+            "type": "expression",
+            "value": "19*m",
+            "variables": [
+              "m"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8m+11m = 19m$.",
+            "incorrect": "Bir xil harfli hadlarni birlashtiring. Oddiy sonlarni alohida hisoblang."
+          },
+          "solution": [
+            "$8m+11m = 19m$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "d) 8m + 11m e) 16t – 7t"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-02-r1:q3",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Soddalashtiring. $16t - 7t$",
+          "answer": {
+            "type": "expression",
+            "value": "9*t",
+            "variables": [
+              "t"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16t - 7t = 9t$.",
+            "incorrect": "Bir xil harfli hadlarni birlashtiring. Oddiy sonlarni alohida hisoblang."
+          },
+          "solution": [
+            "$16t - 7t = 9t$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "d) 8m + 11m e) 16t – 7t"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-02-r1:q4",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Soddalashtiring. $4z - z + 13z$",
+          "answer": {
+            "type": "expression",
+            "value": "16*z",
+            "variables": [
+              "z"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3z + 13z = 16z$.",
+            "incorrect": "Bir xil harfli hadlarni birlashtiring. Oddiy sonlarni alohida hisoblang."
+          },
+          "solution": [
+            "$4z - z = 3z$.",
+            "$3z + 13z = 16z$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "d) 8m + 11m e) 16t – 7t f) 4z – z + 13z g) a + 6 + 10a h) 15r –"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-02-r1:q5",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Soddalashtiring. $12b - 4 - 10b + 3b$",
+          "answer": {
+            "type": "expression",
+            "value": "5*b-4",
+            "variables": [
+              "b"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12b - 4 - 10b + 3b = 5b-4$.",
+            "incorrect": "Bir xil harfli hadlarni birlashtiring. Oddiy sonlarni alohida hisoblang."
+          },
+          "solution": [
+            "$12b - 10b + 3b = 5b$.",
+            "$12b - 4 - 10b + 3b = 5b-4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "i) 12b – 4 – 10b + 3b"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-02-r1:q6",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Soddalashtiring. $20p + 7 - 13p - 5$",
+          "answer": {
+            "type": "expression",
+            "value": "7*p+2",
+            "variables": [
+              "p"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 - 5 = 2$.",
+            "incorrect": "Bir xil harfli hadlarni birlashtiring. Oddiy sonlarni alohida hisoblang."
+          },
+          "solution": [
+            "$20p - 13p = 7p$.",
+            "$7 - 5 = 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "j) 20p + 7 – 13p – 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-02-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$a+6+10a$ ifodasida qaysi ikkita hadni birlashtirasiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$a$ va $6$"
+            },
+            {
+              "id": "o2",
+              "label": "$a$ va $10a$"
+            },
+            {
+              "id": "o3",
+              "label": "$6$ va $10a$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a+10a=11a$.",
+            "incorrect": "Bir xil harfli hadlarni birlashtiring. Oddiy sonlarni alohida hisoblang."
+          },
+          "solution": [
+            "$a+10a=11a$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "6t – 7t f) 4z – z + 13z g) a + 6 + 10a h) 15r – 9 + 5r i) 12b"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            14,
+            15,
+            16
+          ],
+          "page_text_sha256": [
+            "023906c832cbe3a871d526165c8f447f7b44951336dc0eb7dac2c9124369b710",
+            "41fd58bb63a26d444edbe8fd65f1ef9e5b99ec942e78d1a1e1db4dacb1fac40c",
+            "e4cb0a210db52475cfc2c17085afdead0be395bcb4529c16e272c9fb4d4e6bad"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-03-r1",
+      "sequence": 3,
+      "title": "Algebraik ifodalarning qiymatini topish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              5,
+              0
+            ],
+            "C": [
+              5,
+              4
+            ],
+            "D": [
+              0,
+              4
+            ],
+            "E": [
+              0,
+              2
+            ],
+            "F": [
+              5,
+              2
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "E",
+              "F"
+            ]
+          ],
+          "lengths": [
+            {
+              "from": "A",
+              "to": "B",
+              "label": "5 cm"
+            },
+            {
+              "from": "A",
+              "to": "E",
+              "label": "$w$ cm"
+            },
+            {
+              "from": "E",
+              "to": "D",
+              "label": "$w$ cm"
+            }
+          ],
+          "angles": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Harf o‘rniga son qo‘ying",
+          "body": "Harfning qiymati berilsa, harfni shu son bilan almashtiring va amallarni bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "ugma bor bo‘lsa, y = 6. y + 8 = 6 + 8 = 14 U holda 14 ta tugma bo‘"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "4a52e35a30ce68bc43f031d592ed7209d3ec3cc5ab18319d7dab3d97f3a8512d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Avval soddalashtiring",
+          "body": "Bir xil harfli hadlarni birlashtirib olsangiz, keyin qiymat qo‘yish osonroq bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "5z + 2 – 3z = 5z – 3z + 2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "1c8e69d18dca0e5d4a92a7cd98c7f29d6c58b8df42d8c361ece473a2a0404d3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzni harf bilan yozing",
+          "body": "Eni $w$ va bo‘yi 5 bo‘lgan ikkita teng to‘g‘ri to‘rtburchakning yuzlarini qo‘shing.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Bitta to‘g‘ri to‘rtburchak yuzi = 5 × w = 5w"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "9f81f8c94059d1fcb8b375f4ae5f50464ab20eb018f35b6649392003e563947b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "O‘rniga son qo‘yish",
+          "problem": "$n=15$ bo‘lsa, $n-4$ nechaga teng?",
+          "steps": [
+            "$n - 4 = 15 - 4 = 11$."
+          ],
+          "answer": "11",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "dona olmali pirog bor. n – 4 = 15 – 4 = 11 11 dona olmali pirog bo"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "4a52e35a30ce68bc43f031d592ed7209d3ec3cc5ab18319d7dab3d97f3a8512d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Soddalashtiring va hisoblang",
+          "problem": "$z=8$ bo‘lsa, $z+2z$ nechaga teng?",
+          "steps": [
+            "$z+2z=3z$.",
+            "$3 \\times 8 = 24$."
+          ],
+          "answer": "24",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "aning qiymatini toping. a) z + 2z = 3z b) 5z + 2 – 3z = 5z – 3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "1c8e69d18dca0e5d4a92a7cd98c7f29d6c58b8df42d8c361ece473a2a0404d3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-03-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$m=3$ bo‘lsa, $8m+5$ ning qiymati nechaga teng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "24"
+            },
+            {
+              "id": "o2",
+              "label": "29"
+            },
+            {
+              "id": "o3",
+              "label": "32"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\times 3 + 5 = 29$.",
+            "incorrect": "Harf o‘rniga berilgan sonni qo‘yib hisoblang."
+          },
+          "solution": [
+            "$8 \\times 3 + 5 = 29$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Agar m = 3 bo‘lsa, har bir ifodaning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "9f81f8c94059d1fcb8b375f4ae5f50464ab20eb018f35b6649392003e563947b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-03-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$m=3$ bo‘lsa, $40-3m$ ning qiymati nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "31"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40 - 3 \\times 3 = 31$.",
+            "incorrect": "Harf o‘rniga berilgan sonni qo‘yib hisoblang."
+          },
+          "solution": [
+            "$40 - 3 \\times 3 = 31$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Agar m = 3 bo‘lsa, har bir ifodaning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "9f81f8c94059d1fcb8b375f4ae5f50464ab20eb018f35b6649392003e563947b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-03-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$m=3$ bo‘lsa, $\\frac{4m}{3}$ ning qiymati nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 3 \\div 3 = 4$.",
+            "incorrect": "Harf o‘rniga berilgan sonni qo‘yib hisoblang."
+          },
+          "solution": [
+            "$4 \\times 3 \\div 3 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Agar m = 3 bo‘lsa, har bir ifodaning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "9f81f8c94059d1fcb8b375f4ae5f50464ab20eb018f35b6649392003e563947b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-03-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=5$ bo‘lsa, $4y+6-y$ ning qiymati nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 \\times 5 + 6 = 21$.",
+            "incorrect": "Harf o‘rniga berilgan sonni qo‘yib hisoblang."
+          },
+          "solution": [
+            "$4y+6-y=3y+6$.",
+            "$3 \\times 5 + 6 = 21$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Agar y = 5 bo‘lsa, har bir ifodaning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "8eeb7564426426d5b979b771cdb46c51a04c7ab8de4f6eff663aff313680ee03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-03-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=5$ bo‘lsa, $(15+y) \\div 5 - 2$ ning qiymati nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(15+5) \\div 5 - 2 = 2$.",
+            "incorrect": "Avval qavs ichidagi yig‘indini toping."
+          },
+          "solution": [
+            "$(15+5) \\div 5 - 2 = 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Agar y = 5 bo‘lsa, har bir ifodaning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "8eeb7564426426d5b979b771cdb46c51a04c7ab8de4f6eff663aff313680ee03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-03-r1:q6",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Albom $x$ sahifa. Har sahifaga 5 tadan stiker yopishtirildi va 3 ta ortdi. Dastlabki stikerlar sonini ifoda bilan yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "5*x+3",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5x+3$.",
+            "incorrect": "Yopishtirilgan va qolgan stikerlarni qo‘shing."
+          },
+          "solution": [
+            "$5x+3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "U har bir sahifaga 5 tadan stiker yopishtirganidan so‘ng unda 3 ta stikeri qoldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "8eeb7564426426d5b979b771cdb46c51a04c7ab8de4f6eff663aff313680ee03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-03-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Albomning 7 sahifasiga 5 tadan stiker yopishtirildi va 3 ta ortdi. Dastlab nechta stiker bor edi?",
+          "answer": {
+            "type": "number",
+            "value": "38"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\times 7 + 3 = 38$.",
+            "incorrect": "Harf o‘rniga berilgan sonni qo‘yib hisoblang."
+          },
+          "solution": [
+            "$5 \\times 7 + 3 = 38$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Agar x = 7 bo‘lsa, Anorada nechta stiker bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "8eeb7564426426d5b979b771cdb46c51a04c7ab8de4f6eff663aff313680ee03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            17,
+            18,
+            21,
+            22
+          ],
+          "page_text_sha256": [
+            "4a52e35a30ce68bc43f031d592ed7209d3ec3cc5ab18319d7dab3d97f3a8512d",
+            "1c8e69d18dca0e5d4a92a7cd98c7f29d6c58b8df42d8c361ece473a2a0404d3e",
+            "9f81f8c94059d1fcb8b375f4ae5f50464ab20eb018f35b6649392003e563947b",
+            "8eeb7564426426d5b979b771cdb46c51a04c7ab8de4f6eff663aff313680ee03"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-04-r1",
+      "sequence": 4,
+      "title": "Tenglamalarni yechish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Guruh",
+            "O‘quvchilar"
+          ],
+          "rows": [
+            [
+              "O‘g‘il bolalar",
+              "$x$"
+            ],
+            [
+              "Qizlar",
+              "$x+14$"
+            ],
+            [
+              "Jami",
+              "70"
+            ]
+          ],
+          "caption": "To‘garakdagi o‘quvchilar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Noma’lumni belgilang",
+          "body": "Qo‘shilgan tangalar sonini $j$ deb belgilang. Jami tanga soni ma’lum bo‘lsa, tenglama tuzing.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "7 + j = 18 j = 18 − 7 = 11"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "230eca0ffc70de1c5161e46c1f801b467bde2ffd9aae143db3487c0f1d597e18"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskari amallar",
+          "body": "Noma’lum hadga qo‘shilgan sonni ajrating. So‘ng noma’lumning oldidagi ko‘paytuvchiga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "4 + 2k = 20 2k = 20 − 4 = 16"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "230eca0ffc70de1c5161e46c1f801b467bde2ffd9aae143db3487c0f1d597e18"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yechimni tekshiring",
+          "body": "Topgan soningizni noma’lum o‘rniga qo‘ying. Tenglikning ikki tomonida bir xil qiymat hosil bo‘lishini tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "x ning qiymatini topish tenglamani x ga nisbatan yechishni anglatadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "5f8cacc379a973618f4043a02599d422ad3057f0315842c91211071dcd1669cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qo‘shilgan tangalar",
+          "problem": "7 tangaga $j$ ta qo‘shilganda jami 18 ta bo‘ldi. $j$ ni toping.",
+          "steps": [
+            "$j = 18 - 7 = 11$.",
+            "$7 + 11 = 18$."
+          ],
+          "answer": "11 ta",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "7 + j = 18 j = 18 − 7 = 11"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "230eca0ffc70de1c5161e46c1f801b467bde2ffd9aae143db3487c0f1d597e18"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘garakdagi o‘g‘il bolalar",
+          "problem": "70 o‘quvchidan qizlar o‘g‘il bolalardan 14 nafar ko‘p. Nechta o‘g‘il bola bor?",
+          "steps": [
+            "$x + (x+14) = 70$.",
+            "$2x = 70 - 14 = 56$.",
+            "$x = 56 \\div 2 = 28$."
+          ],
+          "answer": "28 nafar",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "2x + 14 = 70 2x = 70 – 14 = 56 x = 56 ÷ 2 = 28"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "5f8cacc379a973618f4043a02599d422ad3057f0315842c91211071dcd1669cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-04-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$4+2k=20$ tenglamani yechishda qaysi qadam avval keladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "20 ni 2 ga bo‘lish"
+            },
+            {
+              "id": "o2",
+              "label": "20 dan 4 ni ayirish"
+            },
+            {
+              "id": "o3",
+              "label": "20 ga 4 ni qo‘shish"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2k = 20 - 4 = 16$.",
+            "incorrect": "Avval $2k$ hadini yolg‘iz qoldiring."
+          },
+          "solution": [
+            "$2k = 20 - 4 = 16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "4 + 2k = 20 2k = 20 − 4 = 16"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "230eca0ffc70de1c5161e46c1f801b467bde2ffd9aae143db3487c0f1d597e18"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-04-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$4+2k=20$ bo‘lsa, $k$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $k = 16 \\div 2 = 8$.",
+            "incorrect": "Berilgan miqdorlar orqali tenglama tuzing, so‘ng noma’lumni ajrating."
+          },
+          "solution": [
+            "$2k = 20 - 4 = 16$.",
+            "$k = 16 \\div 2 = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "4 + 2k = 20 2k = 20 − 4 = 16"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "230eca0ffc70de1c5161e46c1f801b467bde2ffd9aae143db3487c0f1d597e18"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-04-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jahongirda Rashidnikidan ikki baravar ko‘p pul bor. Ikkalasida 30 000 so‘m. Rashidda necha so‘m bor?",
+          "answer": {
+            "type": "number",
+            "value": "10000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 30\\,000 \\div 3 = 10\\,000$.",
+            "incorrect": "Berilgan miqdorlar orqali tenglama tuzing, so‘ng noma’lumni ajrating."
+          },
+          "solution": [
+            "$x+2x=30000$.",
+            "$x = 30\\,000 \\div 3 = 10\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Jahongirning puli Rashidnikidan ikki barobar ko‘p. Ikkalasining jami puli 30 000 so‘m."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "4be1c80e7cc9962441fbda991f816efab9e09f09315da7c047293d90c455cc67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-04-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jamila seshanba kuni dushanbadan 5 ta ko‘p tort pishirdi. Ikki kunda jami 25 ta. Dushanba kuni nechta tort pishirgan?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = (25 - 5) \\div 2 = 10$.",
+            "incorrect": "Berilgan miqdorlar orqali tenglama tuzing, so‘ng noma’lumni ajrating."
+          },
+          "solution": [
+            "$y+y+5=25$.",
+            "$y = (25 - 5) \\div 2 = 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Agar ikki kunda u 25 ta tort pishirgan bo‘lsa, dushanba kuni nechta tort pishirgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "927e6cbe16e44d8a6b62aad50c7c7581986e90eb1c50b378723a673d48629c2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-04-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rustamda Robiyadan ikki baravar, Madinada Rustamdan ikki baravar ko‘p marka bor. Uchalasida jami 210 ta. Madinada nechta?",
+          "answer": {
+            "type": "number",
+            "value": "120"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 30 = 120$.",
+            "incorrect": "Robiyadagi markalarni $x$ deb oling."
+          },
+          "solution": [
+            "$x+2x+4x=210$.",
+            "$x = 210 \\div 7 = 30$.",
+            "$4 \\times 30 = 120$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Uchala bolada jami 210 ta marka bo‘lsa, Madinada nechta marka bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "927e6cbe16e44d8a6b62aad50c7c7581986e90eb1c50b378723a673d48629c2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-04-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkinchi son birinchidan 2 taga, uchinchi ikkinchidan 2 taga katta. Ularning yig‘indisi 54. Eng katta son nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16+4=20$.",
+            "incorrect": "Birinchi sonni $x$ deb belgilang."
+          },
+          "solution": [
+            "$x+(x+2)+(x+4)=54$.",
+            "$x = (54 - 6) \\div 3 = 16$.",
+            "$16+4=20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Uchta sonning yig‘indisi 54 ga teng. Bu sonlar ichida eng kattasi nechaga teng?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "927e6cbe16e44d8a6b62aad50c7c7581986e90eb1c50b378723a673d48629c2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-04-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "45 yoshli Maryam xolaning yoshi Saida opanikidan uch baravar katta. Saida opa 6 yildan keyin necha yoshda bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15+6=21$.",
+            "incorrect": "Saida opaning hozirgi yoshini tenglama orqali toping."
+          },
+          "solution": [
+            "$3p=45$.",
+            "$p = 45 \\div 3 = 15$.",
+            "$15+6=21$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "6 yildan so‘ng Saida opa necha yoshda bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "927e6cbe16e44d8a6b62aad50c7c7581986e90eb1c50b378723a673d48629c2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            23,
+            24,
+            26,
+            27
+          ],
+          "page_text_sha256": [
+            "230eca0ffc70de1c5161e46c1f801b467bde2ffd9aae143db3487c0f1d597e18",
+            "5f8cacc379a973618f4043a02599d422ad3057f0315842c91211071dcd1669cc",
+            "4be1c80e7cc9962441fbda991f816efab9e09f09315da7c047293d90c455cc67",
+            "927e6cbe16e44d8a6b62aad50c7c7581986e90eb1c50b378723a673d48629c2b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-05-r1",
+      "sequence": 5,
+      "title": "O‘ylab ko‘ring. Muammoli topshiriq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Chap",
+            "O‘rta",
+            "O‘ng"
+          ],
+          "rows": [
+            [
+              "2",
+              "?",
+              "6"
+            ],
+            [
+              "?",
+              "5",
+              "1"
+            ],
+            [
+              "4",
+              "3",
+              "?"
+            ]
+          ],
+          "caption": "Har bir qator, ustun va diagonal yig‘indisi 15"
+        },
+        {
+          "id": "f2",
+          "kind": "table",
+          "header": [
+            "Chap",
+            "O‘rta",
+            "O‘ng"
+          ],
+          "rows": [
+            [
+              "$x-3$",
+              "$x+2$",
+              "?"
+            ],
+            [
+              "$x+4$",
+              "$x$",
+              "?"
+            ],
+            [
+              "$x-1$",
+              "$x-2$",
+              "$x+3$"
+            ]
+          ],
+          "caption": "Har bir qator yig‘indisi $3x$"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sehrli kvadrat",
+          "body": "Har bir qator, ustun va diagonal yig‘indisi bir xil. Har bir son bir marta ishlatiladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Sehrli kvadratda har bir qator, ustun yoki diagonaldagi sonlar yig‘indisi teng va har bir son faqat bir marta ishlatilgan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘sh katakni to‘ldiring",
+          "body": "Qator yoki ustundagi ma’lum sonlarni qo‘shing. Yig‘indini umumiy qiymatdan ayirsangiz, noma’lum katak topiladi.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Quyidagi sehrli kvadratda har bir qator, ustun va diagonaldagi sonlar yig‘indisi 15 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Harfli kataklar",
+          "body": "Markazdagi son $x$ bo‘lsa, har bir qatordagi uchta ifodani qo‘shib ko‘ring. Masalan, pastki qatorda qo‘shimcha sonlar yig‘indisi nol.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Sehrli kvadratning markazidagi sonni x bilan belgilaylik. Kataklardagi tushirib qoldirilgan harfli ifodalarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sonli kvadrat",
+          "problem": "Birinchi qatorda 2, bo‘sh joy va 6 bor. Qator yig‘indisi 15. Bo‘sh katakda nima bo‘ladi?",
+          "steps": [
+            "$15 - 2 - 6 = 7$."
+          ],
+          "answer": "7",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Quyidagi sehrli kvadratda har bir qator, ustun va diagonaldagi sonlar yig‘indisi 15 ga teng."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Harfli kvadrat",
+          "problem": "O‘rta qatorda $x+4$, $x$ va bitta bo‘sh katak bor. Qator yig‘indisi $3x$. Bo‘sh katakni to‘ldiring.",
+          "steps": [
+            "$(x+4)+x=2x+4$.",
+            "$3x - (2x+4)=x-4$."
+          ],
+          "answer": "$x-4$",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Sehrli kvadratning markazidagi sonni x bilan belgilaylik. Kataklardagi tushirib qoldirilgan harfli ifodalarni toping."
+            }
+          ],
+          "figure": "f2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-05-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yig‘indisi 15 bo‘lgan qatorda 9 va 5 bor. Qolgan katakda qaysi son bo‘lishi kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1"
+            },
+            {
+              "id": "o2",
+              "label": "5"
+            },
+            {
+              "id": "o3",
+              "label": "14"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 - 9 - 5 = 1$.",
+            "incorrect": "9 va 5 ning yig‘indisini 15 dan ayiring."
+          },
+          "solution": [
+            "$15 - 9 - 5 = 1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Quyidagi sehrli kvadratda har bir qator, ustun va diagonaldagi sonlar yig‘indisi 15 ga teng."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-05-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalning pastki qatoridagi bo‘sh katakni to‘ldiring.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 - 4 - 3 = 8$.",
+            "incorrect": "Pastki qatordagi ma’lum sonlarni 15 dan ayiring."
+          },
+          "solution": [
+            "$15 - 4 - 3 = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Quyidagi sehrli kvadratda har bir qator, ustun va diagonaldagi sonlar yig‘indisi 15 ga teng."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-05-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalning chap ustunidagi bo‘sh katakni to‘ldiring.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 - 2 - 4 = 9$.",
+            "incorrect": "Chap ustundagi 2 bilan 4 ni qo‘shing."
+          },
+          "solution": [
+            "$15 - 2 - 4 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Quyidagi sehrli kvadratda har bir qator, ustun va diagonaldagi sonlar yig‘indisi 15 ga teng."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-05-r1:q4",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Harfli jadvalning yuqori qatoridagi bo‘sh katakni ifoda bilan to‘ldiring.",
+          "figure": "f2",
+          "answer": {
+            "type": "expression",
+            "value": "x+1",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3x - (2x-1)=x+1$.",
+            "incorrect": "Yuqoridagi ma’lum hadlarni qo‘shing, keyin yig‘indini $3x$ dan ayiring."
+          },
+          "solution": [
+            "$(x-3)+(x+2)=2x-1$.",
+            "$3x - (2x-1)=x+1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Sehrli kvadratning markazidagi sonni x bilan belgilaylik. Kataklardagi tushirib qoldirilgan harfli ifodalarni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-05-r1:q5",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Qator yig‘indisi $3x$. Ikki katakda $x+1$ va $x-3$ yozilgan. Uchinchi ifodani toping.",
+          "answer": {
+            "type": "expression",
+            "value": "x+2",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3x - (2x-2)=x+2$.",
+            "incorrect": "Ikki ma’lum ifodaning yig‘indisini $3x$ dan ayiring."
+          },
+          "solution": [
+            "$(x+1)+(x-3)=2x-2$.",
+            "$3x - (2x-2)=x+2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Sehrli kvadratning markazidagi sonni x bilan belgilaylik. Kataklardagi tushirib qoldirilgan harfli ifodalarni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-05-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x=8$ bo‘lsa, katakdagi $x-3$ nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 - 3 = 5$.",
+            "incorrect": "$x$ o‘rniga 8 ni qo‘ying."
+          },
+          "solution": [
+            "$8 - 3 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Har bir ifodaning qiymatini x = 8 uchun hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-05-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qator kataklarida $x-3$, $x+2$ va $x+1$ bor. $x=8$ bo‘lsa, qator yig‘indisi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(8-3)+(8+2)+(8+1)=5+10+9=24$.",
+            "incorrect": "Uchta qiymatni hisoblab qo‘shing."
+          },
+          "solution": [
+            "$(8-3)+(8+2)+(8+1)=5+10+9=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Har bir ifodaning qiymatini x = 8 uchun hisoblang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            28
+          ],
+          "page_text_sha256": [
+            "1b18971ea17f20ae20aec74138726d59d066439060561c6dd6bf60fa6ed4246e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
