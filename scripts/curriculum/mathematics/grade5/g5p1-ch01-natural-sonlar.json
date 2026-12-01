@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 5,
+  "book_id": "math-uz-g5-p1",
+  "chapter": {
+    "id": "math-5-p1-ch01",
+    "order": 1,
+    "title": "Natural sonlar"
+  },
+  "lessons": [
+    {
+      "key": "math-5-p1-01-r1",
+      "sequence": 1,
+      "title": "1 milliongacha bo‘lgan sonlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "place_value",
+          "columns": [
+            "O‘n minglar",
+            "Minglar",
+            "Yuzlar",
+            "O‘nlar",
+            "Birlar"
+          ],
+          "digits": [
+            5,
+            3,
+            4,
+            6,
+            2
+          ],
+          "caption": "53 462 sonining xonalari"
+        },
+        {
+          "id": "f2",
+          "kind": "number_line",
+          "min": 0,
+          "max": 1000000,
+          "step": 100000,
+          "marks": [
+            {
+              "value": 100000,
+              "label": "100 000"
+            },
+            {
+              "value": 500000,
+              "label": "500 000"
+            },
+            {
+              "value": 1000000,
+              "label": "1 000 000"
+            }
+          ],
+          "caption": "Yuz minglab sanaymiz: 10 ta yuz ming — 1 million"
+        },
+        {
+          "id": "f3",
+          "kind": "place_value",
+          "columns": [
+            "Yuz minglar",
+            "O‘n minglar",
+            "Minglar",
+            "Yuzlar",
+            "O‘nlar",
+            "Birlar"
+          ],
+          "digits": [
+            3,
+            2,
+            5,
+            1,
+            4,
+            6
+          ],
+          "caption": "325 146 sonining xonalari"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Eslang: raqam va uning xonasi",
+          "body": "Sondagi har bir raqam o‘z xonasida turadi va xonasiga qarab qiymatga ega bo‘ladi. Masalan, 53 462 sonida 5 raqami o‘n minglar xonasida, uning qiymati 50 000 ga teng.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "5 – o‘n minglar xonasida va uning qiymati 50 000 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "1be6e9f951975424453a610c5745a1eb5b4c55a7fb9cfd6fac016f3062dbaa11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir million",
+          "body": "Yuz minglab sanaymiz: bitta yuz ming, ikkita yuz ming, …, o‘nta yuz ming. O‘nta yuz ming — bu bir million: 10 ta yuz ming = 1000 ta ming = 1 million = 1 000 000.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "10 ta yuz ming = 1000 ta ming = 1 million"
+            },
+            {
+              "pdf_page": 8,
+              "quote": "Bitta yuz ming, ikkita yuz ming, uchta yuz ming"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "0994118d76e78e897b4ca782e4427913c06820274ba4339124435aef3456a32d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuz minglar xonasi",
+          "body": "Olti xonali sonda eng chapdagi raqam yuz minglar xonasida turadi. 325 146 sonida 3 raqami 3 ta yuz mingni, ya’ni 300 000 ni ifodalaydi.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "3 ta yuz ming yoki 300 000 ni ifodalaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "fd4465838773bfeb61ad12e7278ad7b9d9ef522ebeabe44d5f12ab1d7089741c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sonni xonalarga yoyish",
+          "body": "Sonni xona qo‘shiluvchilari yig‘indisi ko‘rinishida yozish mumkin: $325\\,146 = 300\\,000 + 20\\,000 + 5000 + 100 + 40 + 6$. Sonni taqriban ham aytish mumkin: 325 146 taqriban 325 000 ga teng.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "325 146 = 300 000 + 20 000 + 5000 + 100 + 40 + 6"
+            },
+            {
+              "pdf_page": 9,
+              "quote": "325 146 taqriban 325 000 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "fd4465838773bfeb61ad12e7278ad7b9d9ef522ebeabe44d5f12ab1d7089741c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "704 835 ni yoyamiz va o‘qiymiz",
+          "problem": "704 835 sonini xona qo‘shiluvchilariga yoying va so‘zlar bilan yozing.",
+          "steps": [
+            "Har bir raqamning qiymatini yozamiz: $700\\,000 + 4000 + 800 + 30 + 5 = 704\\,835$.",
+            "Buni ko‘paytmalar bilan ham yozish mumkin: $(7 \\times 100\\,000) + (4 \\times 1000) + (8 \\times 100) + (3 \\times 10) + (5 \\times 1)$.",
+            "Sonni ikki qismga bo‘lib o‘qiymiz: 704 ming va 835."
+          ],
+          "answer": "yetti yuz to‘rt ming sakkiz yuz o‘ttiz besh",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "700 000 + 4000 + 800 + 30 + 5 = 704 835"
+            },
+            {
+              "pdf_page": 10,
+              "quote": "(7 × 100 000) + (4 × 1000) + (8 × 100) + (3 × 10) + (5 × 1) = 704 835"
+            },
+            {
+              "pdf_page": 10,
+              "quote": "So‘zlar bilan: yetti yuz to‘rt ming sakkiz yuz o‘ttiz besh"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "c01a32ab845289dae743879046c624b9eb258b9a03271522a13644b143a844c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "So‘zdan raqamga",
+          "problem": "«Ikki yuz olti ming» sonini raqamlar bilan yozing.",
+          "steps": [
+            "Ikki yuz olti ming — bu 206 ta ming.",
+            "Minglardan keyingi yuzlar, o‘nlar va birlar xonalarida hech narsa yo‘q, ularga 0 yozamiz."
+          ],
+          "answer": "206 000",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "1 Raqamlar bilan yozing. a) Ikki yuz olti ming"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "beb804f32709cf98f3def152e84877469558d9d1a5807a1a24e4e0637904b849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bir millionda nechta yuz ming bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10 ta"
+            },
+            {
+              "id": "o2",
+              "label": "100 ta"
+            },
+            {
+              "id": "o3",
+              "label": "1000 ta"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘nta yuz ming bir millionni tashkil qiladi.",
+            "incorrect": "Yuz minglab sanab ko‘ring: bitta, ikkita, … o‘nta yuz ming — bir million."
+          },
+          "solution": [
+            "10 ta yuz ming = 1 million = 1 000 000."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "10 ta yuz ming = 1000 ta ming = 1 million"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "0994118d76e78e897b4ca782e4427913c06820274ba4339124435aef3456a32d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir millionda nechta ming bor?",
+          "answer": {
+            "type": "number",
+            "value": "1000"
+          },
+          "feedback": {
+            "correct": "Ajoyib! Bir millionda 1000 ta ming bor.",
+            "incorrect": "Darsdagi tenglikni eslang: 10 ta yuz ming = … ta ming = 1 million."
+          },
+          "solution": [
+            "10 ta yuz ming = 1000 ta ming = 1 million."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Bir millionda nechta ming bor?"
+            },
+            {
+              "pdf_page": 8,
+              "quote": "10 ta yuz ming = 1000 ta ming = 1 million"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "0994118d76e78e897b4ca782e4427913c06820274ba4339124435aef3456a32d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "325 146 sonida 3 raqami qanday qiymatni ifodalaydi?",
+          "figure": "f3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "3000"
+            },
+            {
+              "id": "o2",
+              "label": "30 000"
+            },
+            {
+              "id": "o3",
+              "label": "300 000"
+            },
+            {
+              "id": "o4",
+              "label": "300"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 3 raqami yuz minglar xonasida turibdi.",
+            "incorrect": "3 raqami qaysi xonada turganini jadvaldan qarang: eng chapdagi xona — yuz minglar."
+          },
+          "solution": [
+            "3 raqami yuz minglar xonasida.",
+            "3 ta yuz ming = 300 000."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "3 – yuz minglar xonasida."
+            },
+            {
+              "pdf_page": 9,
+              "quote": "3 ta yuz ming yoki 300 000 ni ifodalaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "fd4465838773bfeb61ad12e7278ad7b9d9ef522ebeabe44d5f12ab1d7089741c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Raqamlar bilan yozing: yetti yuz ming to‘qson to‘qqiz.",
+          "answer": {
+            "type": "number",
+            "value": "700099"
+          },
+          "feedback": {
+            "correct": "Barakalla! 700 099.",
+            "incorrect": "Avval «yetti yuz ming»ni yozing, keyin qolgan 99 ni birlar va o‘nlar xonasiga qo‘ying. Bo‘sh xonalarga 0 yoziladi."
+          },
+          "solution": [
+            "Yetti yuz ming = 700 000.",
+            "To‘qson to‘qqiz = 99.",
+            "700 000 + 99 = 700 099."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "b) Yetti yuz ming to‘qson to‘qqiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "beb804f32709cf98f3def152e84877469558d9d1a5807a1a24e4e0637904b849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Raqamlar bilan yozing: to‘rt yuz uch ming o‘n.",
+          "answer": {
+            "type": "number",
+            "value": "403010"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 403 010.",
+            "incorrect": "To‘rt yuz uch ming = 403 000. Unga o‘n qo‘shing."
+          },
+          "solution": [
+            "To‘rt yuz uch ming = 403 000.",
+            "403 000 + 10 = 403 010."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "c) To‘rt yuz uch ming o‘n"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "beb804f32709cf98f3def152e84877469558d9d1a5807a1a24e4e0637904b849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tushirib qoldirilgan sonni toping: $549\\,607 = 549\\,000 + \\square$",
+          "answer": {
+            "type": "number",
+            "value": "607"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 549 000 + 607 = 549 607.",
+            "incorrect": "549 607 ni ikki qismga bo‘ling: minglar qismi 549 000, qolgan qismi esa …"
+          },
+          "solution": [
+            "549 607 = 549 000 + 607."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "b) 549 607 = 549 000 +"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "beb804f32709cf98f3def152e84877469558d9d1a5807a1a24e4e0637904b849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $823\\,000 + 943$",
+          "answer": {
+            "type": "number",
+            "value": "823943"
+          },
+          "feedback": {
+            "correct": "Ajoyib! 823 943.",
+            "incorrect": "823 000 ning oxirgi uchta xonasi nol. Ularning o‘rniga 943 ni yozing."
+          },
+          "solution": [
+            "823 000 + 943 = 823 943."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "d) 823 000 + 943 ="
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "beb804f32709cf98f3def152e84877469558d9d1a5807a1a24e4e0637904b849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "800 040 soni so‘zlar bilan qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sakkiz yuz ming qirq"
+            },
+            {
+              "id": "o2",
+              "label": "sakkiz yuz qirq ming"
+            },
+            {
+              "id": "o3",
+              "label": "sakkiz ming qirq"
+            },
+            {
+              "id": "o4",
+              "label": "sakkiz yuz ming to‘rt yuz"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 800 ming va 40.",
+            "incorrect": "Sonni ikki qismga bo‘lib o‘qing: 800 040 = 800 000 + 40."
+          },
+          "solution": [
+            "800 040 = 800 000 + 40.",
+            "So‘zlar bilan: sakkiz yuz ming qirq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "a) 720 265 b) 800 040"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "c01a32ab845289dae743879046c624b9eb258b9a03271522a13644b143a844c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-01-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi son eng kichik: 43 029, 43 209 yoki 43 092?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "43 029"
+            },
+            {
+              "id": "o2",
+              "label": "43 092"
+            },
+            {
+              "id": "o3",
+              "label": "43 209"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchala sonda 43 ta minglik bor. 43 029 va 43 092 da yuzlik yo‘q, 2 ta o‘nlik esa 9 ta o‘nlikdan kichikroq.",
+            "incorrect": "Sonlarni xonama-xona solishtiring: minglar teng bo‘lsa, yuzliklarni, keyin o‘nliklarni solishtiramiz."
+          },
+          "solution": [
+            "Uchala sonda ham 43 ta minglik bor.",
+            "43 209 da 2 ta yuzlik bor, qolgan ikkitasida yuzlik yo‘q.",
+            "43 029 da 2 ta o‘nlik, 43 092 da 9 ta o‘nlik bor. Demak, 43 029 — eng kichik son."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "43 029, 43 209 va 43 092 sonlarini o‘sish tartibida joylashtiring"
+            },
+            {
+              "pdf_page": 7,
+              "quote": "Demak, bu o‘rinda 43029 – eng kichik son."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "58c6ff057458e6c0a4da70ae0e9dcd66f8263c5a8542beef9fe6dfaca2442c3f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "page_text_sha256": [
+            "1be6e9f951975424453a610c5745a1eb5b4c55a7fb9cfd6fac016f3062dbaa11",
+            "58c6ff057458e6c0a4da70ae0e9dcd66f8263c5a8542beef9fe6dfaca2442c3f",
+            "0994118d76e78e897b4ca782e4427913c06820274ba4339124435aef3456a32d",
+            "fd4465838773bfeb61ad12e7278ad7b9d9ef522ebeabe44d5f12ab1d7089741c",
+            "c01a32ab845289dae743879046c624b9eb258b9a03271522a13644b143a844c7",
+            "beb804f32709cf98f3def152e84877469558d9d1a5807a1a24e4e0637904b849"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

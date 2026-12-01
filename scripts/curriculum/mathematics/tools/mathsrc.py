@@ -1,0 +1,153 @@
+"""Read the Matematika textbooks: page text, quote search, page hashes.
+
+Every lesson fact must be traceable to a page of a registered textbook.
+This tool is the only way lesson authors (people or agents) read the books,
+so the text they quote is exactly the text the validator checks.
+
+usage (run from the repo root):
+  python scripts/curriculum/mathematics/tools/mathsrc.py books
+  python scripts/curriculum/mathematics/tools/mathsrc.py pages math-uz-g5-p1 8 12
+  python scripts/curriculum/mathematics/tools/mathsrc.py find math-uz-g5-p1 "1 million = 1 000 000"
+  python scripts/curriculum/mathematics/tools/mathsrc.py toc math-uz-g5-p1
+
+The PDFs live outside Git. Set MATH_SOURCES_DIR, or keep them in
+../ilm-ai-math-sources/oliygoh next to the repository.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+MATH_DIR = HERE.parent
+REPO = MATH_DIR.parents[2]
+BOOKS_FILE = MATH_DIR / "books.json"
+
+# Every apostrophe-like mark the books use for o‘/g‘/tutuq belgisi.
+APOSTROPHES = "‘’ʻʼ`´'"
+
+
+def registry() -> dict:
+    return json.loads(BOOKS_FILE.read_text(encoding="utf-8"))
+
+
+def book(book_id: str) -> dict:
+    for item in registry()["books"]:
+        if item["book_id"] == book_id:
+            return item
+    raise SystemExit(f"unknown book_id {book_id!r}; run `mathsrc.py books`")
+
+
+def sources_dir() -> Path:
+    env = os.environ.get("MATH_SOURCES_DIR")
+    return Path(env) if env else (REPO / registry()["sources_dir_default"]).resolve()
+
+
+def display_text(raw: str) -> str:
+    """The page text as stored and hashed: NFC, single spaces, one apostrophe."""
+    text = unicodedata.normalize("NFC", raw or "")
+    text = re.sub(f"[{APOSTROPHES}]", "‘", text)
+    text = text.replace(" ", " ").replace(" ", " ").replace(" ", " ")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def match_key(text: str) -> str:
+    """Comparison form for quotes: no spaces, lower case, one apostrophe."""
+    return re.sub(r"\s+", "", display_text(text)).casefold()
+
+
+def sha256_text(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def pages(book_id: str) -> list[str]:
+    """All page texts of a book (index 0 = PDF page 1), cached next to the PDFs."""
+    item = book(book_id)
+    pdf = sources_dir() / item["file_name"]
+    if not pdf.exists():
+        raise SystemExit(f"missing {pdf}; set MATH_SOURCES_DIR")
+    cache = sources_dir() / ".cache" / f"{item['sha256']}.json"
+    if cache.exists():
+        return json.loads(cache.read_text(encoding="utf-8"))
+    if sha256_file(pdf) != item["sha256"]:
+        raise SystemExit(f"{pdf.name} does not match the registered sha256")
+    import pypdf  # imported lazily so `books` works without it
+
+    expected = registry()["extractor_version"]
+    if pypdf.__version__ != expected:
+        raise SystemExit(f"pypdf {pypdf.__version__} != registered {expected}; page hashes would differ")
+    reader = pypdf.PdfReader(str(pdf))
+    texts = [display_text(page.extract_text()) for page in reader.pages]
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    cache.write_text(json.dumps(texts, ensure_ascii=False), encoding="utf-8")
+    return texts
+
+
+def page_text(book_id: str, pdf_page: int) -> str:
+    texts = pages(book_id)
+    if not 1 <= pdf_page <= len(texts):
+        raise SystemExit(f"{book_id} has PDF pages 1..{len(texts)}, not {pdf_page}")
+    return texts[pdf_page - 1]
+
+
+def quote_on_page(book_id: str, pdf_page: int, quote: str) -> bool:
+    return match_key(quote) in match_key(page_text(book_id, pdf_page))
+
+
+def source_ref(book_id: str, pdf_pages: list[int]) -> dict:
+    item = book(book_id)
+    ordered = sorted(set(pdf_pages))
+    return {
+        "book_id": book_id,
+        "file_name": item["file_name"],
+        "sha256": item["sha256"],
+        "pdf_pages": ordered,
+        "page_text_sha256": [sha256_text(page_text(book_id, p)) for p in ordered],
+        "verification": "pdf_text_quote_checked",
+    }
+
+
+def main(argv: list[str]) -> None:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    if not argv or argv[0] in {"-h", "--help"}:
+        print(__doc__)
+        return
+    command, args = argv[0], argv[1:]
+    if command == "books":
+        for item in registry()["books"]:
+            print(f"{item['book_id']}: {item['title']} — {item['pdf_pages']} PDF pages ({item['file_name']})")
+    elif command == "pages":
+        book_id, first = args[0], int(args[1])
+        last = int(args[2]) if len(args) > 2 else first
+        for number in range(first, last + 1):
+            print(f"===== {book_id} PDF page {number} =====")
+            print(page_text(book_id, number))
+    elif command == "find":
+        book_id, needle = args[0], " ".join(args[1:])
+        hits = [i + 1 for i, text in enumerate(pages(book_id)) if match_key(needle) in match_key(text)]
+        print(f"found on PDF pages: {hits}" if hits else "not found")
+    elif command == "toc":
+        texts = pages(args[0])
+        for number, text in enumerate(texts[:10], start=1):
+            if "MUNDARIJA" in text.upper():
+                print(f"===== PDF page {number} =====\n{text}")
+    else:
+        raise SystemExit(f"unknown command {command!r}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

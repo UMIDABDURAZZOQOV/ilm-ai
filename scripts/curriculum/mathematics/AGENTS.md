@@ -1,0 +1,203 @@
+# Matematika lessons — instructions for the authoring agent
+
+You write ILM AI's **Matematika** lessons for Uzbek school students, grades 5–6 first.
+ILM AI is a Duolingo-style learning app. Every lesson must be built **only from the
+official school textbook**. The app shows "Maktab darsliklari asosida tuzilgan" on every
+lesson, and that promise must be literally true.
+
+## Scope: what you may touch
+
+- Write only inside `scripts/curriculum/mathematics/grade5/`, `grade6/` and
+  `scripts/curriculum/mathematics/PROGRESS.md`.
+- Never edit `tools/`, `books.json`, `AGENTS.md`, `services/`, the app, or any other
+  subject. If a tool seems wrong, write the problem in `PROGRESS.md` and stop.
+- Commit your work on the current branch (`content/mathematics`) with a clear message,
+  one commit per chapter. Never push, merge, rebase or switch branches.
+
+## Sources
+
+The books are registered in `books.json`. Read them **only** through the tool, so the text
+you quote is exactly the text the validator checks:
+
+```
+python scripts/curriculum/mathematics/tools/mathsrc.py books
+python scripts/curriculum/mathematics/tools/mathsrc.py toc math-uz-g5-p1
+python scripts/curriculum/mathematics/tools/mathsrc.py pages math-uz-g5-p1 8 12
+python scripts/curriculum/mathematics/tools/mathsrc.py find math-uz-g5-p1 "1 million = 1 000 000"
+```
+
+Page numbers are **PDF page numbers**: the first page of the file is 1. They are not the
+numbers printed on the pages.
+
+## The textbook-only rule (most important)
+
+1. Every definition, rule, method, example and task comes from the book's pages for that
+   topic. Do not add methods, facts, formulas, history or real-world data that the book
+   does not have, even if they are correct.
+2. You may rephrase in simpler, friendly Uzbek for a 10–12-year-old, and split long text
+   into short cards. Meaning, numbers and method must stay the book's.
+3. Every card, worked example and question has `evidence`: one or more
+   `{"pdf_page": N, "quote": "..."}` objects. Each quote is copied **character for character**
+   from `mathsrc.py pages` output: at least 12 non-space characters, from a page that
+   really supports that item. The validator rejects any quote that is not on that page.
+4. Questions come from the book's exercises and tasks for the topic: "Mashq qiling",
+   "Amaliy topshiriq", numbered tasks and "Qarang va o‘rganing" examples.
+   - You may change the numbers of a book task to make a fresh variant. The method must
+     stay the same. Mark the question `"variant_of_book_task": true`, and quote the
+     original book task as its evidence.
+   - Never invent a new task type the book does not practise.
+5. If the PDF text of a page is unreadable, for example a picture-only table, skip that
+   material rather than guess. Note it in `PROGRESS.md`.
+
+## Lesson plan
+
+- **One file per chapter (bob) of a book part:**
+  `grade5/g5p1-ch01-natural-sonlar.json`, `grade5/g5p1-ch02-...json`, and so on.
+- **One lesson per topic in the book's MUNDARIJA, in book order.**
+  - Fold an "Eslang" review section into the first lesson of its chapter.
+  - "O‘ylab ko‘ring. Muammoli topshiriq" becomes the chapter's last lesson.
+  - "TAKRORLASH" becomes a review lesson that only reuses tasks from those review pages.
+- **Lesson keys:** `math-<grade>-p<part>-<nn>-r1`, for example `math-5-p1-01-r1`. Number the
+  lessons `nn` = 01, 02, … continuously across the whole book part, not per chapter.
+- **Size of each lesson:**
+  - 2–6 `cards`: short theory, one idea per card, 1–3 sentences each.
+  - 1–4 worked `examples`, with `steps`.
+  - 5–10 `assessments`.
+    - Use a mix of `"phase": "guided"` (first) and `"independent"`.
+    - At least 2 must be typed answers (`number` or `expression`).
+    - At most half may be `choice`.
+- **xp_reward:** always 20.
+
+## File format
+
+```json
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 5,
+  "book_id": "math-uz-g5-p1",
+  "chapter": {"id": "math-5-p1-ch01", "order": 1, "title": "Natural sonlar"},
+  "lessons": [
+    {
+      "key": "math-5-p1-01-r1",
+      "sequence": 1,
+      "title": "1 milliongacha bo‘lgan sonlar",
+      "xp_reward": 20,
+      "figures": [ ... ],
+      "cards": [
+        {"title": "...", "body": "...", "figure": "f1",
+         "evidence": [{"pdf_page": 8, "quote": "..."}]}
+      ],
+      "examples": [
+        {"title": "...", "problem": "...", "steps": ["...", "..."], "answer": "...",
+         "evidence": [{"pdf_page": 9, "quote": "..."}]}
+      ],
+      "assessments": [ ... see below ... ]
+    }
+  ]
+}
+```
+
+Do not write `source_refs` by hand. After writing, run:
+
+```
+python scripts/curriculum/mathematics/tools/validate.py --fill-refs scripts/curriculum/mathematics/grade5/g5p1-ch01-natural-sonlar.json
+```
+
+It fills `source_refs`, the file hash and page-text hashes, but only once every check
+passes. Fix every reported problem and run it again until it prints `OK`. A chapter is
+done only when the validator prints `OK`.
+
+### Questions (`assessments`)
+
+The `key` is `<lesson key>:q<n>`. Each question has `phase`, `kind`, `prompt`, an optional
+`figure`, `answer`, `feedback {correct, incorrect}`, `solution` (a list of step strings)
+and `evidence`.
+
+```json
+{"key": "math-5-p1-01-r1:q1", "phase": "guided", "kind": "choice",
+ "prompt": "Bir millionda nechta yuz ming bor?",
+ "options": [{"id": "o1", "label": "10 ta"}, {"id": "o2", "label": "100 ta"}, {"id": "o3", "label": "1000 ta"}],
+ "answer": {"choice": "o1"},
+ "feedback": {"correct": "To‘g‘ri! ...", "incorrect": "Yana bir bor qarang: ..."},
+ "solution": ["10 ta yuz ming = 1 000 000."],
+ "evidence": [{"pdf_page": 8, "quote": "10 ta yuz ming = 1000 ta ming = 1 million"}]}
+
+{"kind": "number", "answer": {"type": "number", "value": "3/4", "accept": ["0,75"]}}
+{"kind": "number", "answer": {"type": "number", "value": "25", "unit": "%"}}
+{"kind": "expression", "answer": {"type": "expression", "value": "3*a + 2", "variables": ["a"]}}
+```
+
+- **`number`** answers are checked exactly. The app already accepts `1/2`, `0,5`, `0.5`, `2/4`,
+  mixed numbers like `2 1/3`, and `1 000 000`. Give one canonical `value`.
+  - Use `unit` only when the learner should type it, such as `%`, `cm` or `kg`.
+  - If the answer is a whole number of things, ask for the number only.
+- **`expression`** answers are checked symbolically, so `2a+6` equals `2(a+3)`.
+  - List every letter the learner may use in `variables`.
+  - Variables are single letters only.
+- **`choice`**: 3–4 options. Wrong options must be plausible mistakes a student makes,
+  such as a misplaced digit, the wrong operation, or a numerator and denominator swapped.
+  They must never be silly.
+- **Feedback and solutions** explain the book's method step by step. Use a warm tone. No
+  sarcasm, no "Noto‘g‘ri!!!".
+
+## Formulas: LaTeX inside `$…$`
+
+All maths in any text field is written as LaTeX between `$…$`, or `$$…$$` for a centred
+line. The app renders it.
+
+- Fractions: `$\frac{3}{4}$`. Mixed numbers: `$2\frac{1}{3}$`.
+- Operations: `$\times$`, `$\div$`, `$\cdot$`.
+- Powers and roots: `$a^2$`, `$\sqrt{16}$`.
+- Relations: `$\le$`, `$\ge$`, `$\ne$`, `$\approx$`.
+- Degrees: `$60^\circ$`. Angles: `$\angle ABC$`. Triangles: `$\triangle ABC$`.
+- Big numbers: keep the book's spaced form in text, for example "1 000 000".
+
+Only the commands listed in `tools/validate.py` (`LATEX_COMMANDS`) are supported. Plain
+numbers inside sentences do not need `$`.
+
+## Uzbek text
+
+- Use the Latin alphabet with **‘ (U+2018)** in o‘ and g‘ (`o‘rganing`, `g‘isht`) and
+  **’ (U+2019)** for the tutuq belgisi (`ma’lumot`, `e’tibor`). Never use ASCII `'`, `ʻ` or `ʼ`.
+- Short sentences. Talk to the student as "siz".
+
+## Figures (drawn by the app, never images)
+
+Use a figure whenever the book uses a picture to teach, such as a number line, a fraction
+bar, a place-value table or a shape. Put it in the lesson's `figures` list and reference
+it by `id` from a card, example or question.
+
+```json
+{"id": "f1", "kind": "number_line", "min": 0, "max": 1000000, "step": 100000,
+ "marks": [{"value": 300000, "label": "300 000"}], "caption": "..."}
+{"id": "f2", "kind": "fraction_model", "shape": "bar", "parts": 4, "shaded": 3}
+{"id": "f3", "kind": "place_value", "columns": ["Yuz minglar", "O‘n minglar", "Minglar", "Yuzlar", "O‘nlar", "Birlar"], "digits": [3, 2, 5, 1, 4, 6]}
+{"id": "f4", "kind": "table", "header": ["Son", "Yuzliklargacha"], "rows": [["43 029", "43 000"]]}
+{"id": "f5", "kind": "bar_chart", "bars": [{"label": "Dushanba", "value": 12}], "y_label": "..."}
+{"id": "f6", "kind": "graph", "x_range": [-5, 5], "y_range": [-5, 5],
+ "functions": [{"expr": "2*x + 1", "label": "$y = 2x + 1$"}], "points": [{"x": 0, "y": 1, "label": "A"}]}
+{"id": "f7", "kind": "geometry", "points": {"A": [0, 0], "B": [4, 0], "C": [1, 3], "O": [2, 1]},
+ "segments": [["A", "B"]], "polygons": [["A", "B", "C"]], "circles": [{"center": "O", "radius": 1}],
+ "angles": [{"vertex": "A", "from": "B", "to": "C", "label": "$60^\\circ$"}],
+ "lengths": [{"from": "A", "to": "B", "label": "4 cm"}]}
+```
+
+The fraction model `shape` is `bar` or `circle`. Geometry coordinates are free units,
+and the app scales them to fit.
+
+## Workflow for each chapter
+
+1. Run `mathsrc.py toc <book>` and `pages` for the chapter's page range. Read every page.
+2. Write the chapter file following the plan above.
+3. Run `validate.py --fill-refs <file>` until it prints `OK`.
+4. Re-read your lessons against the pages once more and check:
+   - every number in an example or answer is right;
+   - every answer is mathematically correct (work it out yourself);
+   - nothing in the lesson is missing from the book.
+5. Commit the chapter. Add one line to `PROGRESS.md`: the chapter, the lesson count, the
+   PDF pages covered, and anything skipped and why.
+
+Start with `math-uz-g5-p1`, chapter 1, and continue in book order. `grade5/` already holds a
+reviewed sample lesson: match its style and level of detail.
