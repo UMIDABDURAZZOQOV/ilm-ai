@@ -1,0 +1,2684 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 5,
+  "book_id": "math-uz-g5-p1",
+  "chapter": {
+    "id": "math-5-p1-ch02",
+    "order": 2,
+    "title": "Sonlar ustida to‘rt amal"
+  },
+  "lessons": [
+    {
+      "key": "math-5-p1-04-r1",
+      "sequence": 4,
+      "title": "Sonni 10, 100 va 1000 ga ko‘paytirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Son",
+            "O‘n minglar",
+            "Minglar",
+            "Yuzlar",
+            "O‘nlar",
+            "Birlar"
+          ],
+          "rows": [
+            [
+              "32",
+              "",
+              "",
+              "",
+              "3",
+              "2"
+            ],
+            [
+              "320",
+              "",
+              "",
+              "3",
+              "2",
+              "0"
+            ]
+          ],
+          "caption": "32 ni 10 ga ko‘paytirish"
+        }
+      ],
+      "cards": [
+        {
+          "title": "10 ga ko‘paytirish",
+          "body": "Natural sonni 10 ga ko‘paytirganda, sonning o‘ng tomoniga bitta nol yozing.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "2 × 10 = 20 10 × 10 = 100 32 × 10 = 320"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "003034de8b35a80a45047b8606f1e18eb89cb42e408c5a31eb36d55bcd6927cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "100 ga ko‘paytirish",
+          "body": "100 ga ko‘paytirish uchun sonning o‘ng tomoniga ikkita nol yozing.",
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "c) 24 ni 100 ga ko‘paytiring. × 100 24 × 100 = 2400"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "003034de8b35a80a45047b8606f1e18eb89cb42e408c5a31eb36d55bcd6927cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "1000 ga ko‘paytirish",
+          "body": "1000 ga ko‘paytirish uchun sonning o‘ng tomoniga uchta nol yozing.",
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "32 × 1000 = 32 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "efa1a7c266ab911180aa71e4347e5bbf4ab3bed8415dd50ffb38d081541b4557"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikkita nol yozamiz",
+          "problem": "$413 \\times 100$ ifodasining qiymatini toping.",
+          "steps": [
+            "$413 \\times 100 = 413 \\times 10 \\times 10$.",
+            "$4130 \\times 10 = 41\\,300$."
+          ],
+          "answer": "$41300$",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "413 × 100 = 41 300"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "1859bc74323e57b71fc24d6b0b272e8a398bc2df8cf163142cbeca8b2ea2879e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-04-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $53 \\times 10$",
+          "answer": {
+            "type": "number",
+            "value": "530"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $53 \\times 10 = 530$.",
+            "incorrect": "O‘ng tomonga bitta nol yozing."
+          },
+          "solution": [
+            "$53 \\times 10 = 530$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "a) 53 × 10 b) 296 × 10"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "85a7a98f6cb6ea0c64f8720abeed6c4424e3645245d153a5c1373d7401c7eb42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-04-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $17 \\times 100$",
+          "answer": {
+            "type": "number",
+            "value": "1700"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17 \\times 100 = 1700$.",
+            "incorrect": "100 da nechta nol borligini sanang."
+          },
+          "solution": [
+            "$17 \\times 100 = 1700$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "d) 17 × 100 e) 100 × 805"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "85a7a98f6cb6ea0c64f8720abeed6c4424e3645245d153a5c1373d7401c7eb42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-04-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $100 \\times 805$",
+          "answer": {
+            "type": "number",
+            "value": "80500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100 \\times 805 = 80\\,500$.",
+            "incorrect": "805 ning ichidagi nol ham saqlanadi."
+          },
+          "solution": [
+            "$100 \\times 805 = 80\\,500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "e) 100 × 805 f) 1932 × 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "85a7a98f6cb6ea0c64f8720abeed6c4424e3645245d153a5c1373d7401c7eb42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-04-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $1000 \\times 463$",
+          "answer": {
+            "type": "number",
+            "value": "463000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1000 \\times 463 = 463\\,000$.",
+            "incorrect": "463 ning o‘ng tomoniga uchta nol yozing."
+          },
+          "solution": [
+            "$1000 \\times 463 = 463\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "g) 12 × 1000 h) 1000 × 463"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "85a7a98f6cb6ea0c64f8720abeed6c4424e3645245d153a5c1373d7401c7eb42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-04-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘sh joyni to‘ldiring. $59 \\times \\square = 59\\,000$",
+          "answer": {
+            "type": "number",
+            "value": "1000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $59 \\times 1000 = 59\\,000$.",
+            "incorrect": "59 dan keyin nechta nol turganini sanang."
+          },
+          "solution": [
+            "$59 \\times 1000 = 59\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "c) 59 × = 59 000 d) × 100 = 45 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "85a7a98f6cb6ea0c64f8720abeed6c4424e3645245d153a5c1373d7401c7eb42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            19,
+            20,
+            21,
+            22
+          ],
+          "page_text_sha256": [
+            "003034de8b35a80a45047b8606f1e18eb89cb42e408c5a31eb36d55bcd6927cd",
+            "1859bc74323e57b71fc24d6b0b272e8a398bc2df8cf163142cbeca8b2ea2879e",
+            "efa1a7c266ab911180aa71e4347e5bbf4ab3bed8415dd50ffb38d081541b4557",
+            "85a7a98f6cb6ea0c64f8720abeed6c4424e3645245d153a5c1373d7401c7eb42"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-05-r1",
+      "sequence": 5,
+      "title": "Sonni o‘nlik, yuzlik va mingliklarga ko‘paytirish",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "O‘nlikka ko‘paytirish",
+          "body": "20 ni $2 \\times 10$ deb yozing. Avval 2 ga, keyin 10 ga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "43 × 20 = 43 × 2 × 10 = 86 × 10 = 860"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "cfd374115e6adab059ee1a7e23029cca2427e87e81359ed651f511399cf1c1db"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzlikka ko‘paytirish",
+          "body": "400 ga ko‘paytirishda avval 4 ga, keyin 100 ga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "68 × 400 = 68 × 4 × 100 = 272 × 100 = 27 200"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "cfd374115e6adab059ee1a7e23029cca2427e87e81359ed651f511399cf1c1db"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Minglikka ko‘paytirish",
+          "body": "7000 ga ko‘paytirishda avval 7 ga, keyin 1000 ga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "326 × 7000 = 326 × 7 × 1000 = 2282 × 1000 = 2 282 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Natijani chamalang",
+          "body": "$68 \\times 400$ ni tekshirish uchun 68 ni 70 gacha yaxlitlang. $70 \\times 400 = 28\\,000$ va aniq javob 27 200 ga yaqin.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "27 200 soni 28 000 ga yaqin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "cfd374115e6adab059ee1a7e23029cca2427e87e81359ed651f511399cf1c1db"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "3000 ni ajrating",
+          "problem": "$3000 \\times 53$ ifodasining qiymatini toping.",
+          "steps": [
+            "$3 \\times 53 = 159$.",
+            "$1000 \\times 159 = 159\\,000$."
+          ],
+          "answer": "$159000$",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "3000 × 53 = 1000 × 3 × 53 = 1000 × 159 = 159 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-05-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $13 \\times 30$",
+          "answer": {
+            "type": "number",
+            "value": "390"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $39 \\times 10 = 390$.",
+            "incorrect": "30 ni 3 va 10 ning ko‘paytmasi deb oling."
+          },
+          "solution": [
+            "$13 \\times 3 = 39$.",
+            "$39 \\times 10 = 390$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "a) 13 × 30 b) 72 × 40"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-05-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $23 \\times 200$",
+          "answer": {
+            "type": "number",
+            "value": "4600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $46 \\times 100 = 4600$.",
+            "incorrect": "Avval 23 ni 2 ga ko‘paytiring."
+          },
+          "solution": [
+            "$23 \\times 2 = 46$.",
+            "$46 \\times 100 = 4600$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "d) 23 × 200 e) 300 × 64"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-05-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $300 \\times 64$",
+          "answer": {
+            "type": "number",
+            "value": "19200"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $192 \\times 100 = 19\\,200$.",
+            "incorrect": "300 ni 3 va 100 ning ko‘paytmasi deb oling."
+          },
+          "solution": [
+            "$3 \\times 64 = 192$.",
+            "$192 \\times 100 = 19\\,200$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "e) 300 × 64 f) 227 × 600"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-05-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $308 \\times 800$",
+          "answer": {
+            "type": "number",
+            "value": "246400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2464 \\times 100 = 246\\,400$.",
+            "incorrect": "Avval 308 ni 8 ga ko‘paytiring."
+          },
+          "solution": [
+            "$308 \\times 8 = 2464$.",
+            "$2464 \\times 100 = 246\\,400$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "g) 155 × 900 h) 308 × 800"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-05-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $6000 \\times 14$",
+          "answer": {
+            "type": "number",
+            "value": "84000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $84 \\times 1000 = 84\\,000$.",
+            "incorrect": "6000 ni 6 va 1000 ning ko‘paytmasi deb oling."
+          },
+          "solution": [
+            "$6 \\times 14 = 84$.",
+            "$84 \\times 1000 = 84\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "i) 8 × 7000 j) 6000 × 14"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            23,
+            24
+          ],
+          "page_text_sha256": [
+            "cfd374115e6adab059ee1a7e23029cca2427e87e81359ed651f511399cf1c1db",
+            "be0a41422551cc174df68fd1d27d529101888e557c04b493bec4170a0898259c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-06-r1",
+      "sequence": 6,
+      "title": "Sonni 10, 100 va 1000 ga bo‘lish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Son",
+            "O‘n minglar",
+            "Minglar",
+            "Yuzlar",
+            "O‘nlar",
+            "Birlar"
+          ],
+          "rows": [
+            [
+              "320",
+              "",
+              "",
+              "3",
+              "2",
+              "0"
+            ],
+            [
+              "32",
+              "",
+              "",
+              "",
+              "3",
+              "2"
+            ]
+          ],
+          "caption": "320 ni 10 ga bo‘lish"
+        }
+      ],
+      "cards": [
+        {
+          "title": "10 ga bo‘lish",
+          "body": "Son nol bilan tugasa, uni 10 ga bo‘lish uchun oxirgi bitta nolni olib tashlang.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "30 ÷ 10 = 3 100 ÷ 10 = 10 320 ÷ 10 = 32"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "c59300348592d394d5b4863cce0f4ea859496e11ed341447020f6347f5bdfe56"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "100 ga bo‘lish",
+          "body": "Sonning oxirida kamida ikkita nol bo‘lsa, 100 ga bo‘lishda oxirgi ikkita nolni olib tashlang.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "15 000 ÷ 100 = 150"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "4ef31616191188fdcce3f46f2127873c8e6cb7807d385e661165cd6839569f95"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "1000 ga bo‘lish",
+          "body": "Sonning oxirida kamida uchta nol bo‘lsa, 1000 ga bo‘lishda oxirgi uchta nolni olib tashlang.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "26 000 ÷ 1000 = 26"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "3edaf5d51af09bdc91eff0dea627df05c8159426f6ea7841bc77db0bd4c20dad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bo‘linmani tekshiramiz",
+          "problem": "$245\\,300 \\div 100$ ifodasining qiymatini toping.",
+          "steps": [
+            "$245\\,300 \\div 100 = 2453$.",
+            "$2453 \\times 100 = 245\\,300$."
+          ],
+          "answer": "$2453$",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "2453 × 100 = 245 300"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "4ef31616191188fdcce3f46f2127873c8e6cb7807d385e661165cd6839569f95"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-06-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $1930 \\div 10$",
+          "answer": {
+            "type": "number",
+            "value": "193"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1930 \\div 10 = 193$.",
+            "incorrect": "Oxirgi bitta nolni olib tashlang."
+          },
+          "solution": [
+            "$1930 \\div 10 = 193$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "a) 150 ÷ 10 b) 1930 ÷ 10"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "96f318f598723c368a1e1d4560208d55efb903ad487872e818f5a5b0ed08a118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-06-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $5600 \\div 100$",
+          "answer": {
+            "type": "number",
+            "value": "56"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5600 \\div 100 = 56$.",
+            "incorrect": "Oxirgi ikkita nolni olib tashlang."
+          },
+          "solution": [
+            "$5600 \\div 100 = 56$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "d) 700 ÷ 100 e) 5600 ÷ 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "96f318f598723c368a1e1d4560208d55efb903ad487872e818f5a5b0ed08a118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-06-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $70\\,000 \\div 1000$",
+          "answer": {
+            "type": "number",
+            "value": "70"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $70\\,000 \\div 1000 = 70$.",
+            "incorrect": "Oxirgi uchta nolni olib tashlang."
+          },
+          "solution": [
+            "$70\\,000 \\div 1000 = 70$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "g) 5000 ÷ 1000 h) 70 000 ÷ 1000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "96f318f598723c368a1e1d4560208d55efb903ad487872e818f5a5b0ed08a118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-06-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘sh joyni to‘ldiring. $\\square \\div 10 = 50$",
+          "answer": {
+            "type": "number",
+            "value": "500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50 \\times 10 = 500$.",
+            "incorrect": "50 ni 10 ga ko‘paytiring."
+          },
+          "solution": [
+            "$50 \\times 10 = 500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "a) 170 ÷ = 17 b) ÷ 10 = 50"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "96f318f598723c368a1e1d4560208d55efb903ad487872e818f5a5b0ed08a118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-06-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘sh joyni to‘ldiring. $8000 \\div \\square = 8$",
+          "answer": {
+            "type": "number",
+            "value": "1000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\times 1000 = 8000$. Demak, bo‘luvchi 1000.",
+            "incorrect": "8 ni 8000 ga aylantirish uchun nechta nol yoziladi?"
+          },
+          "solution": [
+            "$8 \\times 1000 = 8000$. Demak, bo‘luvchi 1000."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "g) 8000 ÷ = 8 h) ÷ 1000 = 12"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "96f318f598723c368a1e1d4560208d55efb903ad487872e818f5a5b0ed08a118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            26,
+            27,
+            28,
+            29
+          ],
+          "page_text_sha256": [
+            "c59300348592d394d5b4863cce0f4ea859496e11ed341447020f6347f5bdfe56",
+            "4ef31616191188fdcce3f46f2127873c8e6cb7807d385e661165cd6839569f95",
+            "3edaf5d51af09bdc91eff0dea627df05c8159426f6ea7841bc77db0bd4c20dad",
+            "96f318f598723c368a1e1d4560208d55efb903ad487872e818f5a5b0ed08a118"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-07-r1",
+      "sequence": 7,
+      "title": "Sonni o‘nlik, yuzlik va mingliklarga bo‘lish",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "O‘nlikka bo‘lish",
+          "body": "60 ni $10 \\times 6$ deb ajrating. Avval 10 ga, keyin 6 ga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "540 ÷ 60 = 540 ÷ 10 ÷ 6 = 54 ÷ 6 = 9"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "fced50f7b84ec61b2c2debc20d39c2cd9c3e9f3020d881256f9a6dbebf03fcd4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzlikka bo‘lish",
+          "body": "600 ga bo‘lishda avval 100 ga, keyin 6 ga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "4800 ÷ 600 = 4800 ÷ 100 ÷ 6 = 48 ÷ 6 = 8"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "7acab3d8731b2b5bc36d7919c39707bea1e92b920e333abb7ae62e57382bd879"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Minglikka bo‘lish",
+          "body": "3000 ga bo‘lishda avval 1000 ga, keyin 3 ga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "39 000 ÷ 3000 = 39 000 ÷ 1000 ÷ 3 = 39 ÷ 3 = 13"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "7acab3d8731b2b5bc36d7919c39707bea1e92b920e333abb7ae62e57382bd879"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Avval chamalab ko‘ring",
+          "problem": "$2080 \\div 80$ ifodasining qiymatini toping.",
+          "steps": [
+            "$2000 \\div 100 = 20$.",
+            "$2080 \\div 10 = 208$.",
+            "$208 \\div 8 = 26$."
+          ],
+          "answer": "$26$",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "2080 ÷ 80 = 2080 ÷ 10 ÷ 8 = 208 ÷ 8 = 26"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "fced50f7b84ec61b2c2debc20d39c2cd9c3e9f3020d881256f9a6dbebf03fcd4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-07-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $280 \\div 40$",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28 \\div 4 = 7$.",
+            "incorrect": "40 ni 10 va 4 ning ko‘paytmasi deb oling."
+          },
+          "solution": [
+            "$280 \\div 10 = 28$.",
+            "$28 \\div 4 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "a) 90 ÷ 30 b) 280 ÷ 40"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "76b2f85ea0235fd2ef32781e83a924fc786d084a28f2c701b46d8121bb931d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-07-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $4200 \\div 700$",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $42 \\div 7 = 6$.",
+            "incorrect": "Avval 100 ga bo‘ling."
+          },
+          "solution": [
+            "$4200 \\div 100 = 42$.",
+            "$42 \\div 7 = 6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "d) 900 ÷ 300 e) 4200 ÷ 700"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "76b2f85ea0235fd2ef32781e83a924fc786d084a28f2c701b46d8121bb931d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-07-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $56\\,000 \\div 800$",
+          "answer": {
+            "type": "number",
+            "value": "70"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $560 \\div 8 = 70$.",
+            "incorrect": "Avval 100 ga, keyin 8 ga bo‘ling."
+          },
+          "solution": [
+            "$56\\,000 \\div 100 = 560$.",
+            "$560 \\div 8 = 70$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "f) 56 000 ÷ 800 g) 44 000 ÷ 2000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "76b2f85ea0235fd2ef32781e83a924fc786d084a28f2c701b46d8121bb931d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-07-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $44\\,000 \\div 2000$",
+          "answer": {
+            "type": "number",
+            "value": "22"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $44 \\div 2 = 22$.",
+            "incorrect": "Avval 1000 ga, keyin 2 ga bo‘ling."
+          },
+          "solution": [
+            "$44\\,000 \\div 1000 = 44$.",
+            "$44 \\div 2 = 22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "g) 44 000 ÷ 2000 h) 690 000 ÷ 6000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "76b2f85ea0235fd2ef32781e83a924fc786d084a28f2c701b46d8121bb931d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-07-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $4\\,080\\,000 \\div 8000$",
+          "answer": {
+            "type": "number",
+            "value": "510"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4080 \\div 8 = 510$.",
+            "incorrect": "8000 ni 1000 va 8 ning ko‘paytmasi deb oling."
+          },
+          "solution": [
+            "$4\\,080\\,000 \\div 1000 = 4080$.",
+            "$4080 \\div 8 = 510$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "i) 495 000 ÷ 9000 j) 4 080 000 ÷ 8000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "76b2f85ea0235fd2ef32781e83a924fc786d084a28f2c701b46d8121bb931d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            30,
+            31,
+            32
+          ],
+          "page_text_sha256": [
+            "fced50f7b84ec61b2c2debc20d39c2cd9c3e9f3020d881256f9a6dbebf03fcd4",
+            "7acab3d8731b2b5bc36d7919c39707bea1e92b920e333abb7ae62e57382bd879",
+            "76b2f85ea0235fd2ef32781e83a924fc786d084a28f2c701b46d8121bb931d67"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-08-r1",
+      "sequence": 8,
+      "title": "Qavssiz ifodalarda amallarni bajarish tartibi",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Qo‘shish va ayirish",
+          "body": "Faqat qo‘shish va ayirish bo‘lsa, amallarni chapdan o‘ngga bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Faqat qo‘shish va ayirishni o‘z ichiga olgan ifodalarda amallar chapdan o‘ngga qarab ketma-ket bajariladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3d6464d7efc4037fcbdc383f28955170739b038d52ce55d079e1749f76047b5b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘paytirish va bo‘lish",
+          "body": "Faqat ko‘paytirish va bo‘lish bo‘lsa, ularni ham chapdan o‘ngga bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Faqat ko‘paytirish va bo‘lish qatnashgan ifodalarda amallar chapdan o‘ngga qarab ketma-ket bajariladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "af885b3aaeffce6d73737894c8c9482c2fc8836f9fe72144090e83b83f6c7551"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘rt amal aralashsa",
+          "body": "Avval chapdan o‘ngga ko‘paytirish va bo‘lishni bajaring. Keyin chapdan o‘ngga qo‘shish va ayirishni bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Dastlab chapdan o‘ngga ko‘paytirish yoki bo‘lish amallari bajariladi. So‘ng chapdan o‘ngga qo‘shish yoki ayirish amallari bajariladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "1a3e1cc3c42b685b3cff7665d98def7b47319546bf1260b59b7655c6379a0231"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qaysi amal birinchi?",
+          "problem": "$24 - 6 \\times 2$ ifodasining qiymatini toping.",
+          "steps": [
+            "$6 \\times 2 = 12$.",
+            "$24 - 12 = 12$."
+          ],
+          "answer": "$12$",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "6 × 2 = 12 24 – 12 = 12"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "2a23eaba20db192d5ebb407b3bfafa90fdf956565e1ef6e8f3696f8976b46097"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-08-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $30 - 14 + 4$",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16 + 4 = 20$.",
+            "incorrect": "Chapdan boshlang. Avval ayiring."
+          },
+          "solution": [
+            "$30 - 14 = 16$.",
+            "$16 + 4 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "a) 30 – 14 + 4 b) 60 + 30 – 18"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3d6464d7efc4037fcbdc383f28955170739b038d52ce55d079e1749f76047b5b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-08-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $60 \\div 3 \\div 4$",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 \\div 4 = 5$.",
+            "incorrect": "Avval 60 ni 3 ga bo‘ling."
+          },
+          "solution": [
+            "$60 \\div 3 = 20$.",
+            "$20 \\div 4 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "b) 60 ÷ 3 ÷ 4 c) 7 × 4 ÷ 7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "af885b3aaeffce6d73737894c8c9482c2fc8836f9fe72144090e83b83f6c7551"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-08-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $8 + 4 \\times 3 \\div 2$",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 + 6 = 14$.",
+            "incorrect": "Ko‘paytirish va bo‘lishni chapdan o‘ngga bajaring."
+          },
+          "solution": [
+            "$4 \\times 3 = 12$.",
+            "$12 \\div 2 = 6$.",
+            "$8 + 6 = 14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "a) 7 × 9 – 3 × 3 b) 8 + 4 × 3 ÷ 2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "e624f60590b85f89374b9d4d851c1e3feb7fc5f4030e5490f326e5dc68d0f82c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-08-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $28 - 6 \\times 2 + 14$",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16 + 14 = 30$.",
+            "incorrect": "Avval 6 ni 2 ga ko‘paytiring."
+          },
+          "solution": [
+            "$6 \\times 2 = 12$.",
+            "$28 - 12 = 16$.",
+            "$16 + 14 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "c) 28 – 6 × 2 + 14 d) 16 + 36 ÷ 9 × 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "e624f60590b85f89374b9d4d851c1e3feb7fc5f4030e5490f326e5dc68d0f82c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-08-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $39 \\div 3 - 2 \\times 5 + 1$",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13 - 10 + 1 = 4$.",
+            "incorrect": "Ayirishdan avval bo‘lish va ko‘paytirishni bajaring."
+          },
+          "solution": [
+            "$39 \\div 3 = 13$.",
+            "$2 \\times 5 = 10$.",
+            "$13 - 10 + 1 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "i) 48 – 40 ÷ 4 × 3 j) 39 ÷ 3 – 2 × 5 + 1"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "e624f60590b85f89374b9d4d851c1e3feb7fc5f4030e5490f326e5dc68d0f82c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            17,
+            34,
+            36,
+            38,
+            40
+          ],
+          "page_text_sha256": [
+            "2a23eaba20db192d5ebb407b3bfafa90fdf956565e1ef6e8f3696f8976b46097",
+            "3d6464d7efc4037fcbdc383f28955170739b038d52ce55d079e1749f76047b5b",
+            "af885b3aaeffce6d73737894c8c9482c2fc8836f9fe72144090e83b83f6c7551",
+            "1a3e1cc3c42b685b3cff7665d98def7b47319546bf1260b59b7655c6379a0231",
+            "e624f60590b85f89374b9d4d851c1e3feb7fc5f4030e5490f326e5dc68d0f82c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-09-r1",
+      "sequence": 9,
+      "title": "Qavsli ifodalarda amallarni bajarish tartibi",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Qavs ichidan boshlang",
+          "body": "Avval qavs ichidagi amalni bajaring. Keyin qavs o‘rniga topilgan qiymatni yozing.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Dastlab qavs ichidagi amallarni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "3197121e930274ae0cb8dda07b6d73cdd714232aa7f4530ee5eadd89fcdc5eac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qavsdan keyingi amallar",
+          "body": "Qavs ichini hisoblagach, chapdan o‘ngga ko‘paytiring yoki bo‘ling. So‘ng chapdan o‘ngga qo‘shing yoki ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Keyin chapdan o‘ngga ko‘paytiring yoki bo‘ling. So‘ng chapdan o‘ngga qo‘shing yoki ayiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "b0e84cf942660c032aace3762dc1595f2eb90eab84e5e85e6a7f82bfa0feaa0b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qutilardagi tuxumlar",
+          "problem": "8 ta qutining har birida 6 tadan tuxum bor. Har bir qutidan 2 tadan tuxum olinsa, jami nechta tuxum qoladi?",
+          "steps": [
+            "Bir qutida $6 - 2 = 4$ ta tuxum qoladi.",
+            "8 ta qutida $8 \\times 4 = 32$ ta tuxum qoladi."
+          ],
+          "answer": "32 ta",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "8 × (6 – 2) = 8 × 4 = 32"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "3197121e930274ae0cb8dda07b6d73cdd714232aa7f4530ee5eadd89fcdc5eac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-09-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $(38 - 6) \\times 2$",
+          "answer": {
+            "type": "number",
+            "value": "64"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $32 \\times 2 = 64$.",
+            "incorrect": "Avval qavs ichida ayiring."
+          },
+          "solution": [
+            "$38 - 6 = 32$.",
+            "$32 \\times 2 = 64$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "a) (38 – 6) × 2 b) 56 ÷ (4 × 2)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "b0e84cf942660c032aace3762dc1595f2eb90eab84e5e85e6a7f82bfa0feaa0b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-09-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $56 \\div (4 \\times 2)$",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $56 \\div 8 = 7$.",
+            "incorrect": "Bo‘luvchini topish uchun qavs ichida ko‘paytiring."
+          },
+          "solution": [
+            "$4 \\times 2 = 8$.",
+            "$56 \\div 8 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "b) 56 ÷ (4 × 2) c) 70 – (12 + 43)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "b0e84cf942660c032aace3762dc1595f2eb90eab84e5e85e6a7f82bfa0feaa0b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-09-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $(8 \\times 8) - (20 \\times 3)$",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $64 - 60 = 4$.",
+            "incorrect": "Ikki qavs ichidagi ko‘paytmalarni toping."
+          },
+          "solution": [
+            "$8 \\times 8 = 64$.",
+            "$20 \\times 3 = 60$.",
+            "$64 - 60 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "d) (8 × 8) – (20 × 3)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "b0e84cf942660c032aace3762dc1595f2eb90eab84e5e85e6a7f82bfa0feaa0b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $(9970 + 830) \\div 30$",
+          "answer": {
+            "type": "number",
+            "value": "360"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10\\,800 \\div 30 = 360$.",
+            "incorrect": "Avval 9970 bilan 830 ni qo‘shing."
+          },
+          "solution": [
+            "$9970 + 830 = 10\\,800$.",
+            "$10\\,800 \\div 30 = 360$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "b) (9970 + 830) ÷ 30"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "b0e84cf942660c032aace3762dc1595f2eb90eab84e5e85e6a7f82bfa0feaa0b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-09-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $108 + (93 - 57) \\times 8$",
+          "answer": {
+            "type": "number",
+            "value": "396"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $108 + 288 = 396$.",
+            "incorrect": "Qavs ichini hisoblang, keyin 8 ga ko‘paytiring."
+          },
+          "solution": [
+            "$93 - 57 = 36$.",
+            "$36 \\times 8 = 288$.",
+            "$108 + 288 = 396$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "d) 108 + (93 – 57) × 8"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "b0e84cf942660c032aace3762dc1595f2eb90eab84e5e85e6a7f82bfa0feaa0b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            41,
+            42
+          ],
+          "page_text_sha256": [
+            "3197121e930274ae0cb8dda07b6d73cdd714232aa7f4530ee5eadd89fcdc5eac",
+            "b0e84cf942660c032aace3762dc1595f2eb90eab84e5e85e6a7f82bfa0feaa0b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-10-r1",
+      "sequence": 10,
+      "title": "Matnli masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Chipta",
+            "Narxi"
+          ],
+          "rows": [
+            [
+              "Kattalar",
+              "25 000 so‘m"
+            ],
+            [
+              "Bolalar",
+              "13 000 so‘m"
+            ]
+          ],
+          "caption": "Ko‘ngilochar bog‘ chiptalari"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir qutidan jami narxga",
+          "body": "Bir qutidagi daftarlar sonini bitta daftarning narxiga ko‘paytiring. Keyin bir qutining narxini qutilar soniga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "40 × 3300 = 132 000 18 × 132 000 = 2 376 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "10ae9c63e5f90346c33e61eb7ce9170682f67225ee3b90c3336a314d114c2c95"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qolganini teng taqsimlang",
+          "body": "Avval jami tugmalarni hisoblang va sotilganlarini ayiring. Qolganini bitta qopchaga sig‘adigan songa bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "200 × 28 = 5600 5600 – 600 = 5000 5000 ÷ 40 = 125"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "59646155a47ee3e2a47d102101e50492eeeb460f672e0ffb2425ce8102f40b37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yoshlar orasidagi farq",
+          "body": "Ikkala insonning yoshi bir xil miqdorda ortadi. Masaladagi 36 yillik farq o‘zgarmaydi.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Yoshdagi farq 36 yil. Bu yosh farqi hech qachon o‘zgarmaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "59646155a47ee3e2a47d102101e50492eeeb460f672e0ffb2425ce8102f40b37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Televizorning narxi",
+          "problem": "Dastlab 480 000 so‘m, keyin 12 oy har oy 73 000 so‘m to‘lanadi. Televizor qancha turadi?",
+          "steps": [
+            "$73\\,000 \\times 12 = 876\\,000$ so‘m oylik to‘lovlar uchun ketadi.",
+            "$876\\,000 + 480\\,000 = 1\\,356\\,000$ so‘m jami to‘lanadi."
+          ],
+          "answer": "1 356 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "73 000 × 12 = 876 000 876 000 + 480 000 = 1 356 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "10ae9c63e5f90346c33e61eb7ce9170682f67225ee3b90c3336a314d114c2c95"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-10-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "28 o‘quvchi 4 oy davomida har oy 50 000 so‘mdan to‘ladi. Kurs uchun jami necha so‘m yig‘ildi?",
+          "answer": {
+            "type": "number",
+            "value": "5600000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $200\\,000 \\times 28 = 5\\,600\\,000$ so‘m jami yig‘ildi.",
+            "incorrect": "Bitta o‘quvchining to‘rt oylik to‘lovini toping."
+          },
+          "solution": [
+            "$50\\,000 \\times 4 = 200\\,000$ so‘m bir o‘quvchi uchun.",
+            "$200\\,000 \\times 28 = 5\\,600\\,000$ so‘m jami yig‘ildi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Har bir o‘quvchi oyiga 50 000 so‘m to‘ladi va kurs 4 oy davom etdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2553443b06cc7e7dcfac4c7279e5f2f0359184a19c938d3997282aed6556f44d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-10-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ishchi dushanbadan jumagacha kuniga 72 000 so‘m va shanba kuni 85 000 so‘m oldi. Jami necha so‘m oldi?",
+          "answer": {
+            "type": "number",
+            "value": "445000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $360\\,000 + 85\\,000 = 445\\,000$ so‘m.",
+            "incorrect": "Birinchi besh kunning haqiga shanba kungi haqni qo‘shing."
+          },
+          "solution": [
+            "$5 \\times 72\\,000 = 360\\,000$ so‘m.",
+            "$360\\,000 + 85\\,000 = 445\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Ishchiga haftaning birinchi 5 kuniga 72 000 so‘mdan va shanba kuni uchun 85 000 so‘m ish haqi to‘lanadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2553443b06cc7e7dcfac4c7279e5f2f0359184a19c938d3997282aed6556f44d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-10-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "87 nafar katta yoshli va 96 nafar bola jadvaldagi chiptalardan oldi. Jami necha so‘m to‘lashdi?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "3423000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2\\,175\\,000 + 1\\,248\\,000 = 3\\,423\\,000$ so‘m.",
+            "incorrect": "Kattalar va bolalar uchun narxni alohida hisoblang."
+          },
+          "solution": [
+            "$87 \\times 25\\,000 = 2\\,175\\,000$ so‘m.",
+            "$96 \\times 13\\,000 = 1\\,248\\,000$ so‘m.",
+            "$2\\,175\\,000 + 1\\,248\\,000 = 3\\,423\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "87 nafar katta yoshli va 96 nafar bola chipta uchun jami qancha pul to‘lashi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2553443b06cc7e7dcfac4c7279e5f2f0359184a19c938d3997282aed6556f44d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-10-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Konditsionerlar 6 948 000 so‘m turadi. Jamshid amaki 2 508 000 so‘mni oldindan to‘ladi. Qolganini 24 oy davomida teng to‘lasa, oyiga necha so‘m to‘laydi?",
+          "answer": {
+            "type": "number",
+            "value": "185000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4\\,440\\,000 \\div 24 = 185\\,000$ so‘m oyiga to‘lanadi.",
+            "incorrect": "Avval oldindan to‘langan pulni jami narxdan ayiring."
+          },
+          "solution": [
+            "$6\\,948\\,000 - 2\\,508\\,000 = 4\\,440\\,000$ so‘m qoldi.",
+            "$4\\,440\\,000 \\div 24 = 185\\,000$ so‘m oyiga to‘lanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "U dastlab 2 508 000 so‘m to‘ladi va qolgan pulni 24 oy davomida teng miqdorda to‘lab bordi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2553443b06cc7e7dcfac4c7279e5f2f0359184a19c938d3997282aed6556f44d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-10-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "9 ta daftar va 17 ta qalam uchun 205 400 so‘m to‘landi. Bitta qalam 6550 so‘m tursa, bitta daftar necha so‘m turadi?",
+          "answer": {
+            "type": "number",
+            "value": "10450"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $94\\,050 \\div 9 = 10\\,450$ so‘m bitta daftar uchun.",
+            "incorrect": "Jami puldan qalamlar narxini ayirib, qoldiqni 9 ga bo‘ling."
+          },
+          "solution": [
+            "$17 \\times 6550 = 111\\,350$ so‘m qalamlar uchun.",
+            "$205\\,400 - 111\\,350 = 94\\,050$ so‘m daftarlar uchun.",
+            "$94\\,050 \\div 9 = 10\\,450$ so‘m bitta daftar uchun."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Bitta qalam 6550 so‘m tursa, bitta daftarning narxini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "69933a9ee750e3c44ad8c5d5e2abacf2bfd9e45c1e3f9d1b4cf5ed770e3964e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            43,
+            44,
+            45,
+            46
+          ],
+          "page_text_sha256": [
+            "10ae9c63e5f90346c33e61eb7ce9170682f67225ee3b90c3336a314d114c2c95",
+            "59646155a47ee3e2a47d102101e50492eeeb460f672e0ffb2425ce8102f40b37",
+            "69933a9ee750e3c44ad8c5d5e2abacf2bfd9e45c1e3f9d1b4cf5ed770e3964e9",
+            "2553443b06cc7e7dcfac4c7279e5f2f0359184a19c938d3997282aed6556f44d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-5-p1-11-r1",
+      "sequence": 11,
+      "title": "O‘ylab ko‘ring. Muammoli topshiriq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Birinchi",
+            "Ikkinchi",
+            "Uchinchi",
+            "To‘rtinchi"
+          ],
+          "rows": [
+            [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          ],
+          "caption": "Har qadamda 1 qo‘shiladi"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ketma-ket to‘rtta son",
+          "body": "Har bir keyingi sonni topish uchun oldingisiga 1 ni qo‘shing.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "1 2 3 4 + 1 + 1 + 1 1 + 2 + 3 + 4 = 10"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Birinchi sonni toping",
+          "body": "To‘rtta ketma-ket sonni birinchi son, unga 1, 2 va 3 qo‘shilgan sonlar deb qarang. Yig‘indidan $1+2+3$ ni ayiring va qolganini 4 ga bo‘ling.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "1 + 2 + 3 + 4 = 10 4 ta raqamning yig‘indisi 10 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yig‘indisi 250 bo‘lgan sonlar",
+          "problem": "Yig‘indisi 250 bo‘lgan ketma-ket to‘rtta sonni toping.",
+          "steps": [
+            "Birinchi songa nisbatan qo‘shimchalar yig‘indisi $1+2+3=6$.",
+            "$(250 - 6) \\div 4 = 61$ — birinchi son.",
+            "$61 + 62 + 63 + 64 = 250$."
+          ],
+          "answer": "61, 62, 63 va 64",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan 4 ta sonning yig‘indisi 250 bo‘lsa, ushbu sonlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-5-p1-11-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 250. Birinchi sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "61"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ketma-ketlik 61, 62, 63, 64. So‘ralgan son 61.",
+            "incorrect": "Ikkinchi, uchinchi va to‘rtinchi sonlar birinchi sondan mos ravishda 1, 2 va 3 taga katta."
+          },
+          "solution": [
+            "$1 + 2 + 3 = 6$.",
+            "Birinchi son $(250 - 6) \\div 4 = 61$.",
+            "Ketma-ketlik 61, 62, 63, 64. So‘ralgan son 61."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan 4 ta sonning yig‘indisi 250 bo‘lsa, ushbu sonlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-11-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 250. Uchinchi sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "63"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ketma-ketlik 61, 62, 63, 64. So‘ralgan son 63.",
+            "incorrect": "Ikkinchi, uchinchi va to‘rtinchi sonlar birinchi sondan mos ravishda 1, 2 va 3 taga katta."
+          },
+          "solution": [
+            "$1 + 2 + 3 = 6$.",
+            "Birinchi son $(250 - 6) \\div 4 = 61$.",
+            "Ketma-ketlik 61, 62, 63, 64. So‘ralgan son 63."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan 4 ta sonning yig‘indisi 250 bo‘lsa, ushbu sonlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-11-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 46. Ikkinchi sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ketma-ketlik 10, 11, 12, 13. So‘ralgan son 11.",
+            "incorrect": "Ikkinchi, uchinchi va to‘rtinchi sonlar birinchi sondan mos ravishda 1, 2 va 3 taga katta."
+          },
+          "solution": [
+            "$1 + 2 + 3 = 6$.",
+            "Birinchi son $(46 - 6) \\div 4 = 10$.",
+            "Ketma-ketlik 10, 11, 12, 13. So‘ralgan son 11."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan 4 ta sonning yig‘indisi 250 bo‘lsa, ushbu sonlarni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-11-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 102. To‘rtinchi sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ketma-ketlik 24, 25, 26, 27. So‘ralgan son 27.",
+            "incorrect": "Ikkinchi, uchinchi va to‘rtinchi sonlar birinchi sondan mos ravishda 1, 2 va 3 taga katta."
+          },
+          "solution": [
+            "$1 + 2 + 3 = 6$.",
+            "Birinchi son $(102 - 6) \\div 4 = 24$.",
+            "Ketma-ketlik 24, 25, 26, 27. So‘ralgan son 27."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan 4 ta sonning yig‘indisi 250 bo‘lsa, ushbu sonlarni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-11-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 166. Birinchi sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ketma-ketlik 40, 41, 42, 43. So‘ralgan son 40.",
+            "incorrect": "Ikkinchi, uchinchi va to‘rtinchi sonlar birinchi sondan mos ravishda 1, 2 va 3 taga katta."
+          },
+          "solution": [
+            "$1 + 2 + 3 = 6$.",
+            "Birinchi son $(166 - 6) \\div 4 = 40$.",
+            "Ketma-ketlik 40, 41, 42, 43. So‘ralgan son 40."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan 4 ta sonning yig‘indisi 250 bo‘lsa, ushbu sonlarni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g5-p1",
+          "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+          "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+          "pdf_pages": [
+            48
+          ],
+          "page_text_sha256": [
+            "fc1c5d720031c3a8c55be54f73682901d73dbf8eb08e8756ddee9f113e901f51"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
