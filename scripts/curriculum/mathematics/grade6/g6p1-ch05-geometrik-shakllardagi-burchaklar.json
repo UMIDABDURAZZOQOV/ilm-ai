@@ -1,0 +1,1027 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 6,
+  "book_id": "math-uz-g6-p1",
+  "chapter": {
+    "id": "math-6-p1-ch05",
+    "order": 5,
+    "title": "Geometrik shakllardagi burchaklar"
+  },
+  "lessons": [
+    {
+      "key": "math-6-p1-22-r1",
+      "sequence": 22,
+      "title": "Geometrik shakllardagi noma’lum burchaklarni topish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              1,
+              3
+            ],
+            "B": [
+              0,
+              0
+            ],
+            "C": [
+              5,
+              0
+            ],
+            "D": [
+              6,
+              3
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "D",
+              "B"
+            ]
+          ],
+          "lengths": [],
+          "angles": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Eslang. To‘g‘ri chiziq",
+          "body": "To‘g‘ri chiziqning bir tomonidagi qo‘shni burchaklar yig‘indisi $180^\\circ$. Vertikal burchaklar teng.",
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "To‘g‘ri chiziqdagi burchaklar yig‘indisi 180° ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "27fa7ad7660c7459eda1714bdee9e2bbf17ff4bde15f66a3f6466b424e4b1baa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Eslang. Ichki burchaklar",
+          "body": "Uchburchakning ichki burchaklari yig‘indisi $180^\\circ$. Teng yonli uchburchakda teng tomonlar qarshisidagi burchaklar teng.",
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Uchburchakning ichki burchaklari yig‘indisi 180° ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "27fa7ad7660c7459eda1714bdee9e2bbf17ff4bde15f66a3f6466b424e4b1baa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallelogramm burchaklari",
+          "body": "Parallelogramm va rombning qarama-qarshi burchaklari teng. Yonma-yon burchaklar yig‘indisi $180^\\circ$.",
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "b) qarama-qarshi burchaklari teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "e7c6d04673fcbf21500cd2a867786a658e470f0f6547df252919bc434f08422f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Murakkab shaklni qismlarga ajrating",
+          "body": "Avval ma’lum uchburchak ichidagi burchaklarni toping. Keyin ularni butun to‘rtburchak burchaklari bilan bog‘lang.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "ABCD parallelogrammda DBC = 53° va BCD = 108° bo‘lsa, ABD va CDA larni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "955d85830ed076a6e1da5e6d67723c9f2a3911717d9769a2c05d214a6a72e9b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Romb ichidagi uchburchak",
+          "problem": "$WXYZ$ rombda $WY$ diagonal chizilgan. $\\angle YWX$ 58 daraja. $\\angle WXY$ nechaga teng?",
+          "steps": [
+            "$\\angle WYX = 58^\\circ$.",
+            "$180 - 58 - 58 = 64$."
+          ],
+          "answer": "$64^\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "y = 58° z = WXY z = 180° – 58° – 58° = 64°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "4b7c7dc2b25a4c551ec5b07aaae95a529bf802ec2257b6478de21f56915f9a2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vertikal burchakdan foydalaning",
+          "problem": "$D$, $B$, $H$ bir chiziqda, $C$, $B$, $G$ boshqa chiziqda. $\\angle BCD$ 130 daraja, $\\angle CDB$ 20 daraja. $\\angle HBG$ nechaga teng?",
+          "steps": [
+            "$180 - 130 - 20 = 30$.",
+            "$\\angle HBG = \\angle DBC$."
+          ],
+          "answer": "$30^\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "DBC = 180° − 130° − 20° = 30° HBG = 30°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "fea9358d7baa4170a7e1f5f39e260090b50f3a443c1cb2f89fbf0bd89c896f6e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-22-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "To‘g‘ri chiziqning bir tomonidagi uch burchakdan ikkitasi $25^\\circ$ va $90^\\circ$. Uchinchisini toping. Javobni darajalarda yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "25"
+            },
+            {
+              "id": "o2",
+              "label": "65"
+            },
+            {
+              "id": "o3",
+              "label": "115"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 25 - 90 = 65$.",
+            "incorrect": "Ma’lum burchaklarni qo‘shing va ularni 180 darajadan ayiring."
+          },
+          "solution": [
+            "$180 - 25 - 90 = 65$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "180° – 25° – 90° = 65°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "27fa7ad7660c7459eda1714bdee9e2bbf17ff4bde15f66a3f6466b424e4b1baa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-22-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Teng yonli uchburchakning teng yonlari orasidagi burchak $48^\\circ$. Asos burchaklaridan birini toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "66"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(180 - 48) \\div 2 = 66$.",
+            "incorrect": "Teng tomonlar qarshisidagi burchaklar teng."
+          },
+          "solution": [
+            "$(180 - 48) \\div 2 = 66$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "180° − 48° = 132°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "3509035a2df004416f8b65333c71af7b946497ac0f0ff416d6490389230b48dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-22-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelogrammning bir ichki burchagi $140^\\circ$. Unga qo‘shni ichki burchakni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 140 = 40$.",
+            "incorrect": "Ma’lum burchaklarni qo‘shing va ularni 180 darajadan ayiring."
+          },
+          "solution": [
+            "$180 - 140 = 40$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "b = 180° − 140° = 40°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "e7c6d04673fcbf21500cd2a867786a658e470f0f6547df252919bc434f08422f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-22-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$R$, $S$, $T$ shu tartibda bir chiziqda. $QR=QS$ va $\\angle QST$ $135^\\circ$. $\\angle RQS$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 45 - 45 = 90$.",
+            "incorrect": "Avval $S$ dagi ichki burchakni, keyin $Q$ dagi burchakni toping."
+          },
+          "solution": [
+            "$180 - 135 = 45$.",
+            "$180 - 45 - 45 = 90$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "b = 180° – 45° – 45° = 90°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "4b7c7dc2b25a4c551ec5b07aaae95a529bf802ec2257b6478de21f56915f9a2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-22-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$PQRS$ parallelogramm. Diagonallar $O$ da kesishadi. $\\angle SPQ$ $55^\\circ$, $\\angle QRO$ $35^\\circ$. $\\angle ORS$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $55 - 35 = 20$.",
+            "incorrect": "$R$ dagi butun ichki burchak $P$ dagisiga teng."
+          },
+          "solution": [
+            "$55 - 35 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "x = 55° − 35° = 20°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "a5f1b07d6c4557de17912fa7de41f85b7618a057ea0faf7d52f651808dd158cf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-22-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$D$, $B$, $H$ bir chiziqda. $C$, $B$, $G$ boshqa chiziqda. $GB=GH$, $\\angle BCD$ $130^\\circ$, $\\angle CDB$ $20^\\circ$. $\\angle BGH$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "120"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 30 - 30 = 120$.",
+            "incorrect": "$B$ dagi vertikal burchakni toping. $BGH$ uchburchakda $B$ va $H$ burchaklari teng."
+          },
+          "solution": [
+            "$180 - 130 - 20 = 30$.",
+            "$180 - 30 - 30 = 120$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "BGH = 180° − 30° − 30° = 120°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "fea9358d7baa4170a7e1f5f39e260090b50f3a443c1cb2f89fbf0bd89c896f6e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-22-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $\\angle DBC$ $53^\\circ$ va $\\angle BCD$ $108^\\circ$. $\\angle ABD$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "19"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72 - 53 = 19$.",
+            "incorrect": "Avval $B$ dagi butun ichki burchakni toping."
+          },
+          "solution": [
+            "$180 - 108 = 72$.",
+            "$72 - 53 = 19$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "DBC = 53° va BCD = 108° bo‘lsa, ABD va CDA larni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "955d85830ed076a6e1da5e6d67723c9f2a3911717d9769a2c05d214a6a72e9b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            126,
+            127
+          ],
+          "page_text_sha256": [
+            "27fa7ad7660c7459eda1714bdee9e2bbf17ff4bde15f66a3f6466b424e4b1baa",
+            "3509035a2df004416f8b65333c71af7b946497ac0f0ff416d6490389230b48dd",
+            "e7c6d04673fcbf21500cd2a867786a658e470f0f6547df252919bc434f08422f",
+            "4b7c7dc2b25a4c551ec5b07aaae95a529bf802ec2257b6478de21f56915f9a2d",
+            "a5f1b07d6c4557de17912fa7de41f85b7618a057ea0faf7d52f651808dd158cf",
+            "fea9358d7baa4170a7e1f5f39e260090b50f3a443c1cb2f89fbf0bd89c896f6e",
+            "955d85830ed076a6e1da5e6d67723c9f2a3911717d9769a2c05d214a6a72e9b2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-23-r1",
+      "sequence": 23,
+      "title": "O‘ylab ko‘ring. Muammoli topshiriq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              4.69459,
+              3.93923
+            ],
+            "E": [
+              0.69459,
+              3.93923
+            ],
+            "D": [
+              2.69459,
+              7.403331615137754
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "E"
+            ],
+            [
+              "C",
+              "D",
+              "E"
+            ]
+          ],
+          "segments": [
+            [
+              "B",
+              "E"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ],
+          "lengths": [],
+          "angles": [
+            {
+              "vertex": "A",
+              "from": "B",
+              "to": "E",
+              "label": "$80^\\circ$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Birinchi uchburchakni ajrating",
+          "body": "Rombda $BC=CE$, shuning uchun $BCE$ uchburchakning $B$ va $E$ dagi burchaklari teng.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikkinchi uchburchakni ajrating",
+          "body": "$CDE$ teng tomonli bo‘lgani uchun $CD=CE$ va $\\angle ECD$ $60^\\circ$. Demak, $BCD$ ham teng yonli.",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Burchaklar ayirmasi",
+          "body": "$BD$ nuri $\\angle EBC$ ichida bo‘lsa, $\\angle EBD$ ni topish uchun $\\angle EBC$ dan $\\angle DBC$ ni ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Romb ichidagi asos burchagi",
+          "problem": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $80^\\circ$. $\\angle EBC$ nechaga teng?",
+          "steps": [
+            "$(180 - 80) \\div 2 = 50$."
+          ],
+          "answer": "$50^\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Burchaklar orasidagi farq",
+          "problem": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $80^\\circ$. $\\angle EBD$ nechaga teng?",
+          "steps": [
+            "$\\angle BCD = 140^\\circ$.",
+            "$180 - (80 + 60) = 40$.",
+            "$40 \\div 2 = 20$.",
+            "$50 - 20 = 30$."
+          ],
+          "answer": "$30^\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-23-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $80^\\circ$. $\\angle BCD$ ni toping. Javobni darajalarda yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "80"
+            },
+            {
+              "id": "o2",
+              "label": "100"
+            },
+            {
+              "id": "o3",
+              "label": "140"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80+60=140$.",
+            "incorrect": "$C$ dagi romb burchagiga teng tomonli uchburchakning 60 darajali burchagini qo‘shing."
+          },
+          "solution": [
+            "$80+60=140$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-23-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $80^\\circ$. $\\angle DBC$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40 \\div 2 = 20$.",
+            "incorrect": "$BCD$ teng yonli uchburchak. $C$ dagi burchakni 180 dan ayirib, 2 ga bo‘ling."
+          },
+          "solution": [
+            "$180 - (80 + 60) = 40$.",
+            "$40 \\div 2 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-23-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $70^\\circ$. $\\angle EBC$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(180 - 70) \\div 2 = 55$.",
+            "incorrect": "Teng tomonlar qarshisidagi burchaklar teng."
+          },
+          "solution": [
+            "$(180 - 70) \\div 2 = 55$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-23-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $70^\\circ$. $\\angle DBC$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50 \\div 2 = 25$.",
+            "incorrect": "$C$ dagi ikki qo‘shni burchakni qo‘shing."
+          },
+          "solution": [
+            "$180 - (70 + 60) = 50$.",
+            "$50 \\div 2 = 25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-23-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $90^\\circ$. $\\angle EBC$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(180 - 90) \\div 2 = 45$.",
+            "incorrect": "Teng tomonlar qarshisidagi burchaklar teng."
+          },
+          "solution": [
+            "$(180 - 90) \\div 2 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-23-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $90^\\circ$. $\\angle DBC$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30 \\div 2 = 15$.",
+            "incorrect": "$C$ dagi burchakni topib, teng asos burchaklarini hisoblang."
+          },
+          "solution": [
+            "$180 - (90 + 60) = 30$.",
+            "$30 \\div 2 = 15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-23-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCE$ romb va $CDE$ teng tomonli uchburchak $CE$ tomonini ulashadi. Ular $CE$ ning qarama-qarshi tomonlarida. $\\angle EAB$ $100^\\circ$. $\\angle EBD$ ni toping. Javobni darajalarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40 - 10 = 30$.",
+            "incorrect": "$B$ dagi ikkita asos burchagini toping va ayiring."
+          },
+          "solution": [
+            "$(180 - 100) \\div 2 = 40$.",
+            "$180 - (100 + 60) = 20$.",
+            "$20 \\div 2 = 10$.",
+            "$40 - 10 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Quyidagi rasmda ABCE romb va CDE teng tomonli uchburchak tasvirlangan. Agar EAB = 80° bo‘lsa, EBD ni toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            130
+          ],
+          "page_text_sha256": [
+            "69fecc481948e73b4172063842c938b0f288ff382bdae8e2965780d88a8824e6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

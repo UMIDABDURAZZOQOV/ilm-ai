@@ -1,0 +1,2372 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 6,
+  "book_id": "math-uz-g6-p1",
+  "chapter": {
+    "id": "math-6-p1-ch03",
+    "order": 3,
+    "title": "Nisbatlar"
+  },
+  "lessons": [
+    {
+      "key": "math-6-p1-12-r1",
+      "sequence": 12,
+      "title": "Nisbat va kasr",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Tasma",
+            "Uzunligi"
+          ],
+          "rows": [
+            [
+              "A",
+              "3 m"
+            ],
+            [
+              "B",
+              "8 m"
+            ]
+          ],
+          "caption": "Ikki tasma"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Eslang. Nisbat tartibi",
+          "body": "3 ta olma va 7 ta apelsin bo‘lsa, olmadan apelsinga nisbat $3:7$. Tartibni almashtirsangiz, $7:3$ chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Nisbat miqdorlarni taqqoslaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "eea0ba308cec28ea04f69beb89942fad3de772e053809c686cce2379d7f12a55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nisbatni kasr bilan yozing",
+          "body": "$A:B=3:8$ bo‘lsa, $A$ miqdori $B$ ning $\\frac{3}{8}$ qismiga teng.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "A tasma uzunligi B tasma uzunligining 3 8 qismiga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "0dbd70e76bb13c003f1958a6a096aa09b7aaae125d794e34012010f63549be11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qism va jami",
+          "body": "Qismni jami bilan taqqoslasangiz, ikkala bo‘lak sonini qo‘shib, kasrning maxrajiga yozing.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Jami pul = 3 + 5 = 8 bo‘lak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "0e22a4735115bcc33adee64e2c4a921fa812a54c987b1ac7b1cda989b2b19945"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Nisbatning tartibini almashtiring",
+          "problem": "$A$ tasma 3 m, $B$ tasma 8 m. $B$ tasma $A$ tasmaning qanday qismiga teng?",
+          "steps": [
+            "$8 \\div 3 = \\frac{8}{3}$."
+          ],
+          "answer": "$\\frac{8}{3}$",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "B tasma uzunligi A tasma uzunligining 8 3 qismiga teng."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "0dbd70e76bb13c003f1958a6a096aa09b7aaae125d794e34012010f63549be11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mevalar nisbatini qisqartiring",
+          "problem": "4 paket olma va 6 paket nok bor. Har paketda 2 tadan meva. Olmalar noklarning qancha qismini tashkil qiladi?",
+          "steps": [
+            "$4 \\times 2 = 8$.",
+            "$6 \\times 2 = 12$.",
+            "$\\frac{8}{12} = \\frac{2}{3}$."
+          ],
+          "answer": "$\\frac{2}{3}$",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "8 12 = 2 3 Saida opa sotib olgan olmalar soni noklar sonining 2 3 qismini tashkil qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "0e22a4735115bcc33adee64e2c4a921fa812a54c987b1ac7b1cda989b2b19945"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-12-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$A$ va $B$ uzunliklari $4:5$ nisbatda. $A$ uzunligi $B$ ning qanday qismi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4/5"
+            },
+            {
+              "id": "o2",
+              "label": "5/4"
+            },
+            {
+              "id": "o3",
+              "label": "4/9"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{4}{5}$.",
+            "incorrect": "Avval qaysi miqdor taqqoslanayotganini aniqlang. Uni suratga yozing."
+          },
+          "solution": [
+            "$\\frac{4}{5}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "A tasma uzunligining B tasma uzunligiga nisbati 4 : 5 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "2108ece67895441134cc7cb3dfbb87ce1908a35e4fc16672cb963df5d1de3b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-12-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A$ va $B$ uzunliklari $4:5$ nisbatda. $B$ uzunligi $A$ ning qanday qismi?",
+          "answer": {
+            "type": "number",
+            "value": "5/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{5}{4}$.",
+            "incorrect": "Avval qaysi miqdor taqqoslanayotganini aniqlang. Uni suratga yozing."
+          },
+          "solution": [
+            "$\\frac{5}{4}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "A tasma uzunligining B tasma uzunligiga nisbati 4 : 5 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "2108ece67895441134cc7cb3dfbb87ce1908a35e4fc16672cb963df5d1de3b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-12-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jahongir va Alisherning jamg‘armalari $8:9$ nisbatda. Alisherning jamg‘armasi Jahongirnikining qancha qismi?",
+          "answer": {
+            "type": "number",
+            "value": "9/8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{9}{8}$.",
+            "incorrect": "Avval qaysi miqdor taqqoslanayotganini aniqlang. Uni suratga yozing."
+          },
+          "solution": [
+            "$\\frac{9}{8}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Jahongir va Alisherning jamg‘armalari miqdori nisbati 8 : 9 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "2108ece67895441134cc7cb3dfbb87ce1908a35e4fc16672cb963df5d1de3b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-12-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jahongir va Alisherning jamg‘armalari $8:9$ nisbatda. Alisherdagi jamg‘arma umumiy pulning qancha qismi?",
+          "answer": {
+            "type": "number",
+            "value": "9/17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{9}{17}$.",
+            "incorrect": "Maxrajga 8 va 9 yig‘indisini yozing."
+          },
+          "solution": [
+            "$8+9=17$.",
+            "$\\frac{9}{17}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Jahongir va Alisherning jamg‘armalari miqdori nisbati 8 : 9 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "2108ece67895441134cc7cb3dfbb87ce1908a35e4fc16672cb963df5d1de3b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-12-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$X$ ko‘zada $Y$ dagi suvning $\\frac{11}{12}$ qismicha suv bor. $X$ dagi suv ikkalasidagi suvning qancha qismi?",
+          "answer": {
+            "type": "number",
+            "value": "11/23"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{11}{23}$.",
+            "incorrect": "Ikki ko‘za uchun jami bo‘laklar sonini toping."
+          },
+          "solution": [
+            "$11+12=23$.",
+            "$\\frac{11}{23}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "X ko‘zadagi suvning hajmi Y ko‘zadagi suv hajmining 11 12 qismini tashkil qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "2108ece67895441134cc7cb3dfbb87ce1908a35e4fc16672cb963df5d1de3b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-12-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$X$ ko‘zada $Y$ dagi suvning $\\frac{11}{12}$ qismicha suv bor. $Y$ dagi suv ikkalasidagi suvning qancha qismi?",
+          "answer": {
+            "type": "number",
+            "value": "12/23"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{12}{23}$.",
+            "incorrect": "Maxraj ikkala ko‘zadagi jami bo‘laklar soni."
+          },
+          "solution": [
+            "$11+12=23$.",
+            "$\\frac{12}{23}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "X ko‘zadagi suvning hajmi Y ko‘zadagi suv hajmining 11 12 qismini tashkil qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "2108ece67895441134cc7cb3dfbb87ce1908a35e4fc16672cb963df5d1de3b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-12-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Har 2 o‘g‘il bolaga 3 qiz to‘g‘ri keladi. Qizlar barcha bolalarning qancha qismi?",
+          "answer": {
+            "type": "number",
+            "value": "3/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{3}{5}$.",
+            "incorrect": "3 ni jami 5 bo‘lak bilan taqqoslang."
+          },
+          "solution": [
+            "$2+3=5$.",
+            "$\\frac{3}{5}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Konsert zalidagi har 2 nafar o‘g‘il bolaga 3 nafar qiz bola to‘g‘ri keldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "64145f43c1adabd85d56bb816fa1cfaaca1cbb1c688340cbc988bee1ec7e03d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            56,
+            59,
+            62,
+            65,
+            66
+          ],
+          "page_text_sha256": [
+            "eea0ba308cec28ea04f69beb89942fad3de772e053809c686cce2379d7f12a55",
+            "0dbd70e76bb13c003f1958a6a096aa09b7aaae125d794e34012010f63549be11",
+            "0e22a4735115bcc33adee64e2c4a921fa812a54c987b1ac7b1cda989b2b19945",
+            "2108ece67895441134cc7cb3dfbb87ce1908a35e4fc16672cb963df5d1de3b1a",
+            "64145f43c1adabd85d56bb816fa1cfaaca1cbb1c688340cbc988bee1ec7e03d2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-13-r1",
+      "sequence": 13,
+      "title": "Matnli masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Kim",
+            "Nisbatdagi ulushlar",
+            "Sharlar"
+          ],
+          "rows": [
+            [
+              "Farrux",
+              "3",
+              "21"
+            ],
+            [
+              "Ravshan",
+              "7",
+              "?"
+            ]
+          ],
+          "caption": "Farrux va Ravshandagi sharlar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ma’lum miqdordan boshlang",
+          "body": "21 ta shar uch bo‘lakka to‘g‘ri kelsa, bitta bo‘lakdagi shar sonini 21 ni 3 ga bo‘lib toping.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "3 bo‘lak = 21 1 bo‘lak = 21 ÷ 3 = 7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "7da0118126e96a96c2b80cd97fcb0400a41fae1f806e59c157241efb5dd749ff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Farqdan bir bo‘lakni toping",
+          "body": "Nisbat $5:4$ bo‘lsa, haqiqiy farq bitta bo‘lakka teng.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "1 bo‘lak = 5,5 kg 4 bo‘lak = 4 × 5,5 = 22 kg"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "7da0118126e96a96c2b80cd97fcb0400a41fae1f806e59c157241efb5dd749ff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Farq bir nechta bo‘lak bo‘lsa",
+          "body": "Nisbat hadlarini ayirib, farq nechta bo‘lak ekanini aniqlang. Berilgan farqni shu songa bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "7 bo‘lak = 28 1 bo‘lak = 28 ÷ 7 = 4"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "84de95c754b99b5f402f705ebae28db774ec0bd4300c1863a1e1582d84b38c79"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sharlarning jami",
+          "problem": "Farruxdagi 21 ta shar Ravshannikining $\\frac{3}{7}$ qismi. Ikkalasida jami nechta shar?",
+          "steps": [
+            "$21 \\div 3 = 7$.",
+            "$7 \\times 7 = 49$.",
+            "$21+49=70$."
+          ],
+          "answer": "70 ta",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Farruxda 21 dona shar bor. Uning sharlari soni Ravshandagi sharlar sonining 3 7 qismini tashkil qiladi."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "7da0118126e96a96c2b80cd97fcb0400a41fae1f806e59c157241efb5dd749ff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzlar farqi",
+          "problem": "$A$ soha yuzi 36 kvadrat santimetr. Bu $B$ yuzining $\\frac{2}{9}$ qismi. Yuzlar farqi qancha?",
+          "steps": [
+            "$36 \\div 2 = 18$.",
+            "$9 - 2 = 7$.",
+            "$7 \\times 18 = 126$."
+          ],
+          "answer": "126 kvadrat santimetr",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "A va B shakllar yuzi orasidagi farq 126 cm2."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "84de95c754b99b5f402f705ebae28db774ec0bd4300c1863a1e1582d84b38c79"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-13-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qizlar soni o‘g‘il bolalar sonining $\\frac{7}{9}$ qismi. Qizlar va o‘g‘il bolalar soni nisbatini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$9:7$"
+            },
+            {
+              "id": "o2",
+              "label": "$7:9$"
+            },
+            {
+              "id": "o3",
+              "label": "$7:16$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7:9$.",
+            "incorrect": "Qizlar birinchi, o‘g‘il bolalar ikkinchi yoziladi."
+          },
+          "solution": [
+            "$7:9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Kompyuter to‘garagidagi qizlar soni o‘g‘il bolalar sonining 7 9 qismini tashkil qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "73a0801d5d0ed607ac8c0c473be636bdcef4713e88bfb846cd7c0d08aa978834"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-13-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qizlar soni o‘g‘il bolalar sonining $\\frac{7}{9}$ qismi. Qizlar 42 ta. O‘g‘il bolalar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "54"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 \\times 9 = 54$.",
+            "incorrect": "Bir bo‘lak qiymatini toping va so‘ralgan bo‘laklar soniga ko‘paytiring."
+          },
+          "solution": [
+            "$42 \\div 7 = 6$.",
+            "$6 \\times 9 = 54$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Kompyuter to‘garagidagi qizlar soni o‘g‘il bolalar sonining 7 9 qismini tashkil qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "73a0801d5d0ed607ac8c0c473be636bdcef4713e88bfb846cd7c0d08aa978834"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-13-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Alisher 140 cm. Bu Samandar bo‘yining $\\frac{7}{6}$ qismi. Samandar necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "120"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 \\times 6 = 120$.",
+            "incorrect": "Bir bo‘lak qiymatini toping va so‘ralgan bo‘laklar soniga ko‘paytiring."
+          },
+          "solution": [
+            "$140 \\div 7 = 20$.",
+            "$20 \\times 6 = 120$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Alisherning bo‘yi Samandar bo‘yining 7 6 qismini tashkil qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "73a0801d5d0ed607ac8c0c473be636bdcef4713e88bfb846cd7c0d08aa978834"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-13-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yashil pufaklar qizillarning $\\frac{4}{9}$ qismi. Qizillar 35 taga ko‘p. Jami nechta pufak bor?",
+          "answer": {
+            "type": "number",
+            "value": "91"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(4+9) \\times 7 = 91$.",
+            "incorrect": "35 ta farq 5 ta bo‘lakka teng."
+          },
+          "solution": [
+            "$9 - 4 = 5$.",
+            "$35 \\div 5 = 7$.",
+            "$(4+9) \\times 7 = 91$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Undagi qizil pufaklar soni yashillaridan 35 taga ortiq."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "73a0801d5d0ed607ac8c0c473be636bdcef4713e88bfb846cd7c0d08aa978834"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$X$ yuzi $Y$ yuzining $\\frac{7}{4}$ qismi. $X$ yuzi 56 kvadrat santimetr. Farq necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(7 - 4) \\times 8 = 24$.",
+            "incorrect": "Farq 7 va 4 bo‘lak orasidagi ayirmaga mos."
+          },
+          "solution": [
+            "$56 \\div 7 = 8$.",
+            "$(7 - 4) \\times 8 = 24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Agar X soha yuzi 56 cm2 bo‘lsa, X va Y soha yuzi orasidagi farqni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "73a0801d5d0ed607ac8c0c473be636bdcef4713e88bfb846cd7c0d08aa978834"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ma’rifat pulining yarmi Jamila pulining $\\frac{3}{4}$ qismiga teng. Jamilada 64 000 so‘m bor. Ma’rifatda qancha so‘m bor?",
+          "answer": {
+            "type": "number",
+            "value": "96000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $48\\,000 \\times 2 = 96\\,000$.",
+            "incorrect": "Avval Jamila pulining to‘rtdan uch qismini toping."
+          },
+          "solution": [
+            "$64000 \\times \\frac{3}{4} = 48\\,000$.",
+            "$48\\,000 \\times 2 = 96\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Ma‘rifatdagi pulning 1 2 qismi Jamiladagi pulning 3 4 qismiga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "73a0801d5d0ed607ac8c0c473be636bdcef4713e88bfb846cd7c0d08aa978834"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ravshan markalarining $\\frac{2}{3}$ qismi Farrux markalarining choragiga teng. Ravshanda 27 marka. Farruxda nechta?",
+          "answer": {
+            "type": "number",
+            "value": "72"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18 \\times 4 = 72$.",
+            "incorrect": "Avval Farruxning chorak ulushiga mos sonni toping."
+          },
+          "solution": [
+            "$27 \\times \\frac{2}{3} = 18$.",
+            "$18 \\times 4 = 72$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Ravshanda 27 ta marka bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "58888a1389227e15f5eb6258988c8a3bc9b14095e40cbdce02941796edaff701"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            67,
+            68,
+            69,
+            70
+          ],
+          "page_text_sha256": [
+            "7da0118126e96a96c2b80cd97fcb0400a41fae1f806e59c157241efb5dd749ff",
+            "84de95c754b99b5f402f705ebae28db774ec0bd4300c1863a1e1582d84b38c79",
+            "58888a1389227e15f5eb6258988c8a3bc9b14095e40cbdce02941796edaff701",
+            "73a0801d5d0ed607ac8c0c473be636bdcef4713e88bfb846cd7c0d08aa978834"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-14-r1",
+      "sequence": 14,
+      "title": "Uch miqdor nisbati",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Rang",
+            "Birinchi nisbat",
+            "Ikkinchi nisbat"
+          ],
+          "rows": [
+            [
+              "Sariq",
+              "3",
+              ""
+            ],
+            [
+              "Yashil",
+              "4",
+              "5"
+            ],
+            [
+              "Qizil",
+              "",
+              "2"
+            ]
+          ],
+          "caption": "Yashil rang ikkala nisbatda ham bor"
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘rtadagi miqdorni tenglang",
+          "body": "Ikki nisbatda ham uchraydigan miqdorni toping. Uni bir xil bo‘laklar soni bilan ifodalang.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Taqqoslash uchun yashil bezak toshlari sonini har ikkala nisbatda ham bir xil bo‘lakchalar orqali tasvirlaymiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "1822818c010f1c7b372b8ca3a5fe4792fa55b0aea5243d0a2c02440d8cdbcdd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Umumiy karralini toping",
+          "body": "Umumiy miqdor bir nisbatda 4 bo‘lak, ikkinchisida 5 bo‘lak bo‘lsa, ikkalasini 20 bo‘lakka keltiring.",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "4 va 5 ning dastlabki umumiy karralisi = 20."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "1822818c010f1c7b372b8ca3a5fe4792fa55b0aea5243d0a2c02440d8cdbcdd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Jami miqdorni hisoblang",
+          "body": "Uch miqdorning nisbati topilgach, bitta bo‘lak qiymatini hisoblang. Uni barcha bo‘laklar yig‘indisiga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "2 bo‘lak = 30 1 bo‘lak = 30 : 2 = 15 13 bo‘lak = 13 × 15 = 195"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "542dab26d9bf3805daf8c77c18fcb89f365e598f9cc6a092da6f847f042110f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bezak toshlarining nisbati",
+          "problem": "Sariq va yashil toshlar $3:4$, yashil va qizil toshlar $5:2$ nisbatda. Uch rang nisbati qanday?",
+          "steps": [
+            "$3:4=15:20$.",
+            "$5:2=20:8$."
+          ],
+          "answer": "$15:20:8$",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Sariq, yashil va qizil bezak toshlari sonining nisbati 15 : 20 : 8 ga teng."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "1822818c010f1c7b372b8ca3a5fe4792fa55b0aea5243d0a2c02440d8cdbcdd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘rgazmadagi jami odamlar",
+          "problem": "Kattalar va o‘g‘il bolalar $3:2$ nisbatda. O‘g‘il bolalar 30 nafar, bu qizlarning choragi. Jami necha nafar?",
+          "steps": [
+            "$30 \\div 2 = 15$.",
+            "$3 \\times 15 = 45$.",
+            "$30 \\times 4 = 120$.",
+            "$45+30+120=195$."
+          ],
+          "answer": "195 nafar",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Tasviriy san‘at ko‘rgazmasi qatnashchilarining jami soni 195 nafar."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "542dab26d9bf3805daf8c77c18fcb89f365e598f9cc6a092da6f847f042110f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$A:B=3:1$ va $B:C=2:5$. $A:B:C$ ni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$3:2:5$"
+            },
+            {
+              "id": "o2",
+              "label": "$6:2:5$"
+            },
+            {
+              "id": "o3",
+              "label": "$6:1:5$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3:1=6:2$.",
+            "incorrect": "Ikkala nisbatdagi umumiy miqdorni bir xil bo‘laklar soni bilan yozing."
+          },
+          "solution": [
+            "$3:1=6:2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "A : B = 3 : 1 b) A : B = 5 : 7 B : C = 2 : 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "ec78442e5be4d48405304af7fa8d1aaa5a289c840528810bab1762a007031af1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sariq va yashil toshlar $3:4$, yashil va qizil $5:2$ nisbatda. Ikki nisbatda yashil toshlarga bir xil eng kam nechta bo‘lak ajratiladi?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 5 = 20$.",
+            "incorrect": "Ikkala nisbatdagi umumiy miqdorni bir xil bo‘laklar soni bilan yozing."
+          },
+          "solution": [
+            "$4 \\times 5 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "4 va 5 ning dastlabki umumiy karralisi = 20."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "1822818c010f1c7b372b8ca3a5fe4792fa55b0aea5243d0a2c02440d8cdbcdd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-14-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$X:Y=1:2$ va $Y:Z=4:3$. Eng kichik butun hadlar bilan yozilgan $X:Y:Z$ da $X$ ning hadi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2:4:3$.",
+            "incorrect": "Ikkala nisbatdagi umumiy miqdorni bir xil bo‘laklar soni bilan yozing."
+          },
+          "solution": [
+            "$1:2=2:4$.",
+            "$2:4:3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "X : Y = 1 : 2 va Y : Z = 4 : 3."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "ec78442e5be4d48405304af7fa8d1aaa5a289c840528810bab1762a007031af1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchak tomonlari $3:5:7$ nisbatda. Eng uzun va eng qisqa tomonlar farqi 24 cm. Perimetr necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(3+5+7) \\times 6 = 90$.",
+            "incorrect": "24 cm eng uzun va eng qisqa tomonlarning to‘rt bo‘lak farqiga teng."
+          },
+          "solution": [
+            "$7 - 3 = 4$.",
+            "$24 \\div 4 = 6$.",
+            "$(3+5+7) \\times 6 = 90$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Uchburchakning eng uzun va eng qisqa tomonlari ayirmasi 24 cm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "ec78442e5be4d48405304af7fa8d1aaa5a289c840528810bab1762a007031af1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Erkaklar va ayollar $3:4$ nisbatda. Ayollar bolalarning $\\frac{3}{5}$ qismi. Kattalar 126 nafar. Bolalar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "120"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 \\times 6 = 120$.",
+            "incorrect": "Ikkala nisbatdagi umumiy miqdorni bir xil bo‘laklar soni bilan yozing."
+          },
+          "solution": [
+            "$3:4=9:12$.",
+            "$3:5=12:20$.",
+            "$126 \\div (9+12) = 6$.",
+            "$20 \\times 6 = 120$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Ayollar soni bolalar sonining 3 5 qismini tashkil qiladi. Kattalar soni 126 nafar."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "ec78442e5be4d48405304af7fa8d1aaa5a289c840528810bab1762a007031af1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-14-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A$ yuzi $B$ yuzining beshdan biri. $B:C=7:4$. Eng kichik butun hadli $A:B:C$ nisbatda $C$ ning hadi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7:35:20$.",
+            "incorrect": "Ikkala nisbatdagi umumiy miqdorni bir xil bo‘laklar soni bilan yozing."
+          },
+          "solution": [
+            "$1:5=7:35$.",
+            "$7:4=35:20$.",
+            "$7:35:20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "B soha yuzining C soha yuziga nisbati 7 : 4."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "78a36055a3b44d3c06430bf41cf25ec95ff0923a8cd7de4d405f0a06725fcb51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-14-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Anora va Barno stikerlarni $3:1$ nisbatda bo‘lishdi. Anoradagi stikerlar Charosnikining uchdan ikki qismiga teng. Charosda Barnodan 21 ta ko‘p. Uchalasida jami nechta?",
+          "answer": {
+            "type": "number",
+            "value": "51"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(6+2+9) \\times 3 = 51$.",
+            "incorrect": "Ikkala nisbatdagi umumiy miqdorni bir xil bo‘laklar soni bilan yozing."
+          },
+          "solution": [
+            "$3:1=6:2$.",
+            "$2:3=6:9$.",
+            "$21 \\div (9 - 2) = 3$.",
+            "$(6+2+9) \\times 3 = 51$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "Anora va Barno bir nechta stikerlarni 3 : 1 nisbatda bo‘lishishdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "78a36055a3b44d3c06430bf41cf25ec95ff0923a8cd7de4d405f0a06725fcb51"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            71,
+            72,
+            74,
+            75
+          ],
+          "page_text_sha256": [
+            "1822818c010f1c7b372b8ca3a5fe4792fa55b0aea5243d0a2c02440d8cdbcdd6",
+            "542dab26d9bf3805daf8c77c18fcb89f365e598f9cc6a092da6f847f042110f2",
+            "ec78442e5be4d48405304af7fa8d1aaa5a289c840528810bab1762a007031af1",
+            "78a36055a3b44d3c06430bf41cf25ec95ff0923a8cd7de4d405f0a06725fcb51"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-15-r1",
+      "sequence": 15,
+      "title": "O‘zgaruvchan nisbatlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Holat",
+            "Sariq",
+            "Yashil"
+          ],
+          "rows": [
+            [
+              "Oldin",
+              "4 bo‘lak",
+              "6 bo‘lak"
+            ],
+            [
+              "Keyin",
+              "4 bo‘lak",
+              "9 bo‘lak"
+            ]
+          ],
+          "caption": "Sariq tugmalar soni o‘zgarmaydi"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bitta miqdor o‘zgarmasa",
+          "body": "Oldingi va keyingi nisbatda o‘zgarmagan miqdorga bir xil bo‘laklar sonini bering. O‘zgargan miqdordagi farqni aniqlang.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Sariq tugmalar soni o‘zgarmas bo‘lib qoladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "17746070cd13a98b327f6914da318c82222bf50da52674400504a64613d445bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yig‘indi o‘zgarmasa",
+          "body": "Ikki guruh o‘rtasida o‘tish bo‘lsa, jami o‘zgarmaydi. Ikki nisbatning hadlari yig‘indisini tenglashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "O‘quvchilarning umumiy soni o‘zgarishsiz qolgani sababli umumiy birliklar sonini bir xil qilib qo‘ying."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "af1dd06eacf298fd77eae66cb487400322e2f26c136c617b8406482643495ebd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Farq o‘zgarmasa",
+          "body": "Har ikkala miqdor bir xil songa o‘zgarsa, ularning ayirmasi saqlanadi. Nisbatlarni ayirmalari teng bo‘ladigan shaklga keltiring.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Kulchaning har bir turi teng miqdorda sotilgani sababli farq o‘zgarishsiz qoldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "45c591486107cf19384847a52d7b79e5f98c9d64833511ac9645716e7f493dad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sariq tugmalar o‘zgarmaydi",
+          "problem": "Sariq va yashil tugmalar $2:3$ nisbatda. 27 ta yashil qo‘shilgach nisbat $4:9$. Dastlab jami nechta tugma bor edi?",
+          "steps": [
+            "$2:3=4:6$.",
+            "$9 - 6 = 3$.",
+            "$27 \\div 3 = 9$.",
+            "$(4+6) \\times 9 = 90$."
+          ],
+          "answer": "90 ta",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Dastlab unda nechta tugma bo‘lgan?"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "17746070cd13a98b327f6914da318c82222bf50da52674400504a64613d445bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Jami sharlar o‘zgarmaydi",
+          "problem": "Ma’ruf va Nodirdagi sharlar $2:1$ nisbatda. Ma’rufda 48 shar bor. Nisbat $1:5$ bo‘lishi uchun u Nodirga nechta shar beradi?",
+          "steps": [
+            "$48 \\div 2 = 24$.",
+            "$48+24=72$.",
+            "$72 \\div (1+5) = 12$.",
+            "$48 - 12 = 36$."
+          ],
+          "answer": "36 ta",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Ma‘ruf Nodirga 36 ta shar berishi kerak."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "b6319ba769f588428cdf57670137c69d621820276dcf2cb4b111c2eb572a2f28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-15-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jamila markalarining bir qismini Sitoraga berdi. Qaysi miqdor o‘zgarmadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Jamilaning markalari"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkalasidagi jami markalar"
+            },
+            {
+              "id": "o3",
+              "label": "Qizlardagi markalar farqi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $160 = 160$.",
+            "incorrect": "Markalar faqat bir qizdan ikkinchisiga o‘tdi."
+          },
+          "solution": [
+            "$160 = 160$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Jamila o‘zining bir nechta markasini Sitoraga berganidan so‘ng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qora va oq tugmalar nisbati $7:5$. 39 ta qora yo‘qolgach, nisbat $3:4$. Dastlab jami nechta tugma bor edi?",
+          "answer": {
+            "type": "number",
+            "value": "144"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(28+20) \\times 3 = 144$.",
+            "incorrect": "Oq tugmalar sonini 20 bo‘lak bilan ifodalang."
+          },
+          "solution": [
+            "$7:5=28:20$.",
+            "$3:4=15:20$.",
+            "$39 \\div (28 - 15) = 3$.",
+            "$(28+20) \\times 3 = 144$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Sanobar opa 39 ta qora tugmani yo‘qotib qo‘ydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-15-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sitora va Jamilada jami 160 ta marka bor. Avval nisbat $3:5$, Jamila Sitoraga bergach $3:2$. Jamila nechta marka bergan?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $96 - 60 = 36$.",
+            "incorrect": "Sitoraning oldingi va keyingi miqdorini toping."
+          },
+          "solution": [
+            "$160 \\div 8 \\times 3 = 60$.",
+            "$160 \\div 5 \\times 3 = 96$.",
+            "$96 - 60 = 36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Sitora va Jamilaning jami 160 ta markasi bor edi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yashil va qizil olma nisbati $2:3$. 48 ta qizil qo‘shilgach, nisbat $4:9$. Avval nechta olma bor edi?",
+          "answer": {
+            "type": "number",
+            "value": "160"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(4+6) \\times 16 = 160$.",
+            "incorrect": "Yashil olmalarni ikkala nisbatda ham 4 bo‘lak qilib oling."
+          },
+          "solution": [
+            "$2:3=4:6$.",
+            "$48 \\div (9 - 6) = 16$.",
+            "$(4+6) \\times 16 = 160$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Savatga 48 ta yangi qizil olma solindi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Boburda 16 000 so‘m, Javlonda 24 000 so‘m bor edi. Ikkalasi bir xil summa sarfladi, qolgan pullar nisbati $3:5$. Har biri necha so‘m sarfladi?",
+          "answer": {
+            "type": "number",
+            "value": "4000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16\\,000 - 3 \\times 4000 = 4000$.",
+            "incorrect": "8000 so‘mlik farq saqlanadi."
+          },
+          "solution": [
+            "$24\\,000 - 16\\,000 = 8000$.",
+            "$8000 \\div (5 - 3) = 4000$.",
+            "$16\\,000 - 3 \\times 4000 = 4000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Dastlab Boburda 16 000 so‘m, Javlonda esa 24 000 so‘m bor edi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A$ va $B$ zallardagi o‘quvchilar nisbati $5:8$. Har biridan 18 nafardan chiqib ketgach, nisbat $3:5$. $B$ zalda nechta o‘quvchi qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "270"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 \\times 18 = 270$.",
+            "incorrect": "Farqni ikkala nisbatda ham 6 bo‘lak qiling."
+          },
+          "solution": [
+            "$5:8=10:16$.",
+            "$3:5=9:15$.",
+            "$16 - 15 = 1$.",
+            "$15 \\times 18 = 270$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Har bir zaldan 18 nafardan o‘quvchi chiqib ketgach"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Lobar va Usmonning pechenyelari nisbati $1:2$. Usmon Lobarga 8 ta bergach, nisbat $3:2$. Dastlab Lobarda nechta bor edi?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\times 2 = 10$.",
+            "incorrect": "Jami miqdorni har ikki nisbatda 15 bo‘lakka keltiring."
+          },
+          "solution": [
+            "$1:2=5:10$.",
+            "$3:2=9:6$.",
+            "$8 \\div (9 - 5) = 2$.",
+            "$5 \\times 2 = 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Usmon Lobarga 8 ta pechenye berganidan so‘ng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            76,
+            78,
+            80,
+            83,
+            85
+          ],
+          "page_text_sha256": [
+            "17746070cd13a98b327f6914da318c82222bf50da52674400504a64613d445bd",
+            "b6319ba769f588428cdf57670137c69d621820276dcf2cb4b111c2eb572a2f28",
+            "af1dd06eacf298fd77eae66cb487400322e2f26c136c617b8406482643495ebd",
+            "45c591486107cf19384847a52d7b79e5f98c9d64833511ac9645716e7f493dad",
+            "183f08211752ad3fd09c897970703a919cad6e733fa7f14bcdb31a7f99131a46"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-6-p1-16-r1",
+      "sequence": 16,
+      "title": "O‘ylab ko‘ring. Muammoli topshiriq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Tur",
+            "Berilgan tortlar",
+            "Qolgan ulush"
+          ],
+          "rows": [
+            [
+              "Shokoladli",
+              "10",
+              "3 bo‘lak"
+            ],
+            [
+              "Qaymoqli",
+              "28",
+              "1 bo‘lak"
+            ]
+          ],
+          "caption": "Dastlab ikki turdagi tort soni teng"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Dastlab teng miqdor",
+          "body": "Shokoladli va qaymoqli tortlar soni bir xil. Berilgan tortlar soni har xil bo‘lsa, qolgan miqdorlar farq qiladi.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Mehri bir xil miqdordagi shokoladli va qaymoqli tortlarni pishirdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qolgan miqdorlarning farqi",
+          "body": "Qaymoqli tortlardan 28 ta, shokoladlidan 10 ta berildi. Demak, shokoladli tortlardan 18 ta ko‘proq qolgan.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bitta bo‘lak qiymati",
+          "body": "Qolgan tortlar nisbati $3:1$. Farq ikki bo‘lakka teng. Farqni 2 ga bo‘lsangiz, qolgan qaymoqli tortlar soni chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qolgan qaymoqli tortlar",
+          "problem": "Tortlardan avval teng miqdorda bor edi. Shokoladlidan 10 ta, qaymoqlidan 28 ta berilgach, qolganlar $3:1$ nisbatda. Nechta qaymoqli tort qoldi?",
+          "steps": [
+            "$28 - 10 = 18$.",
+            "$18 \\div (3 - 1) = 9$."
+          ],
+          "answer": "9 ta",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Dastlabki miqdor",
+          "problem": "Qaymoqli tortdan 9 ta qoldi va 28 ta berildi. Dastlab ikki tur teng edi. Nechta shokoladli tort pishirilgan?",
+          "steps": [
+            "$9+28=37$."
+          ],
+          "answer": "37 ta",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U jami nechta shokoladli tort pishirgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-6-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ikki turdagi tortlar soni dastlab teng. Shokoladlidan 10 ta, qaymoqlidan 28 ta berildi. Qolgan miqdorlarning farqi qancha?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10"
+            },
+            {
+              "id": "o2",
+              "label": "18"
+            },
+            {
+              "id": "o3",
+              "label": "38"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28 - 10 = 18$.",
+            "incorrect": "Ko‘proq berilgan turdagi tortlar kamroq qoladi."
+          },
+          "solution": [
+            "$28 - 10 = 18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tortlar dastlab teng edi. Shokoladlidan 10 ta, qaymoqlidan 28 ta berilgach, qolganlar $3:1$ nisbatda. Hozir nechta shokoladli tort bor?",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 \\times 9 = 27$.",
+            "incorrect": "Qolgan qaymoqli tortlardan uch baravar ko‘p."
+          },
+          "solution": [
+            "$(28 - 10) \\div (3 - 1) = 9$.",
+            "$3 \\times 9 = 27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-16-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Avval ikki tur teng edi. 10 ta shokoladli va 28 ta qaymoqli tort berilgach, qolganlar $3:1$ nisbatda. Dastlab nechta shokoladli tort bor edi?",
+          "answer": {
+            "type": "number",
+            "value": "37"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9+28=37$.",
+            "incorrect": "Qolgan qaymoqli tortlarga berilgan 28 tani qo‘shing."
+          },
+          "solution": [
+            "$(28 - 10) \\div (3 - 1) = 9$.",
+            "$9+28=37$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mehri ikki turdagi tortdan teng sonda pishirdi. 8 ta shokoladli va 26 ta qaymoqli tort bergach, qolganlar nisbati $3:1$. Dastlab nechta shokoladli tort pishirgan?",
+          "answer": {
+            "type": "number",
+            "value": "35"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9 + 26 = 35$.",
+            "incorrect": "Farqdan qolgan qaymoqli tortlar sonini toping, so‘ng berilgan qaymoqli tortlarni qo‘shing."
+          },
+          "solution": [
+            "$26 - 8 = 18$.",
+            "$18 \\div (3 - 1) = 9$.",
+            "$9 + 26 = 35$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mehri ikki turdagi tortdan teng sonda pishirdi. 12 ta shokoladli va 30 ta qaymoqli tort bergach, qolganlar nisbati $4:1$. Dastlab nechta shokoladli tort pishirgan?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + 30 = 36$.",
+            "incorrect": "Farqdan qolgan qaymoqli tortlar sonini toping, so‘ng berilgan qaymoqli tortlarni qo‘shing."
+          },
+          "solution": [
+            "$30 - 12 = 18$.",
+            "$18 \\div (4 - 1) = 6$.",
+            "$6 + 30 = 36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-16-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mehri ikki turdagi tortdan teng sonda pishirdi. 9 ta shokoladli va 29 ta qaymoqli tort bergach, qolganlar nisbati $5:1$. Dastlab nechta shokoladli tort pishirgan?",
+          "answer": {
+            "type": "number",
+            "value": "34"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 + 29 = 34$.",
+            "incorrect": "Farqdan qolgan qaymoqli tortlar sonini toping, so‘ng berilgan qaymoqli tortlarni qo‘shing."
+          },
+          "solution": [
+            "$29 - 9 = 20$.",
+            "$20 \\div (5 - 1) = 5$.",
+            "$5 + 29 = 34$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-6-p1-16-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mehri ikki turdagi tortdan teng sonda pishirdi. 16 ta shokoladli va 42 ta qaymoqli tort bergach, qolganlar nisbati $3:1$. Dastlab nechta shokoladli tort pishirgan?",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13 + 42 = 55$.",
+            "incorrect": "Farqdan qolgan qaymoqli tortlar sonini toping, so‘ng berilgan qaymoqli tortlarni qo‘shing."
+          },
+          "solution": [
+            "$42 - 16 = 26$.",
+            "$26 \\div (3 - 1) = 13$.",
+            "$13 + 42 = 55$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "U qo‘shnisiga 10 dona shokoladli va 28 dona qaymoqli tort bergandan so‘ng shokoladli tortlar sonining qaymoqli tortlar soniga nisbati 3 : 1 bo‘ldi."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g6-p1",
+              "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+              "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g6-p1",
+          "file_name": "matematika-6-sinf-uz-1-qism.pdf",
+          "sha256": "2d6dcbe799eb5ca0e2409b049a4f373aed9555023d5c5b4f9576d69e019bde7d",
+          "pdf_pages": [
+            86
+          ],
+          "page_text_sha256": [
+            "893ee148211115de49bea473eacbc4b4b86b849505ebb288c3da587196539e53"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
