@@ -22,3 +22,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g6-p1 ch06 Doira va aylana — 7 chapter lessons and III takrorlash (24–31), PDF 131–172 read. Skipped diagram-only dimensions or shaded boundaries when their roles were unclear. The PDF 166 challenge uses explicit inner and outer arc variants.
 - math-uz-g6-p2 ch07 Tezlik — 6 lessons (01–06), PDF 5–30 read. Used the textbook’s stated distances and times and reconstructed its route models as tables.
 - math-uz-g6-p2 ch08 Hajm — 5 chapter lessons and I takrorlash (07–12), PDF 31–54 read. Used explicit dimensions and skipped diagram-only face assignments where the extracted text did not identify the relevant face.
+- math-uz-g6-p2 ch09 Doiraviy diagrammalar — 3 lessons (13–15), PDF 55–76 read. Validated with source refs and checked the answers.
