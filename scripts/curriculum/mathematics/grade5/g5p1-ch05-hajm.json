@@ -119,6 +119,38 @@
             ]
           ],
           "caption": "Darslikdagi jismlar"
+        },
+        {
+          "id": "f3",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "caption": "Birlik kublardan yasalgan jism"
         }
       ],
       "cards": [
@@ -234,6 +266,35 @@
             {
               "pdf_page": 115,
               "quote": "Bu kub 8 ta birlik kubdan tashkil topgan. qirrasi Kubning hajmi = 8 kub birlik."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "c977c238b26439009a0f1da955014905f1ca4e3839de849db1b1bebd819f4d61"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kuboid hajmini sanash",
+          "problem": "Kuboid 10 ta birlik kubdan tuzilgan. Uning hajmi qancha?",
+          "answer": "10 kub birlik",
+          "steps": [
+            "Bitta kub hajmi 1 kub birlik.",
+            "$10 \\times 1 = 10$ kub birlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Bu kuboid 10 ta birlik kubdan tashkil topgan."
             }
           ],
           "source_refs": [
@@ -438,6 +499,84 @@
               "quote": "4 ta birlik kubdan foydalanib 4 xil jism yasang. Har bir jismning hajmini aniqlang."
             }
           ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "d7419ebed80cd9e80bff2b081391e31551c12a8816df1a67927fbd04ac9f38e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-28-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi jism 4 ta, ikkinchi jism 6 ta birlik kubdan yasalgan. Ikkinchi jismning hajmi necha kub birlik katta?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 - 4 = 2$ kub birlik.",
+            "incorrect": "Har bir birlik kub hajmi 1 kub birlik."
+          },
+          "solution": [
+            "$6 - 4 = 2$ kub birlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "ularning hajmini taqqoslang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "d7419ebed80cd9e80bff2b081391e31551c12a8816df1a67927fbd04ac9f38e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-28-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jism har birining hajmi 1 kub birlik bo‘lgan kublardan tuzilgan. Jismning hajmi necha kub birlik?",
+          "figure": "f3",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 + 1 = 5$ kub birlik.",
+            "incorrect": "Pastki va ustki qatlamlardagi kublarni sanab qo‘shing."
+          },
+          "solution": [
+            "Pastki qatlamda 4 ta va ustki qatlamda 1 ta kub bor.",
+            "$4 + 1 = 5$ kub birlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Quyidagi jismlarni yasash uchun birlik kublardan foydalaning va ularning hajmini taqqoslang."
+            }
+          ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
@@ -711,6 +850,53 @@
             }
           ],
           "angles": []
+        },
+        {
+          "id": "f4",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              0,
+              1
+            ]
+          ],
+          "caption": "Uch o‘lchamli panjaradagi kuboid"
         }
       ],
       "cards": [
@@ -763,6 +949,31 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Kuboidni boshqa holatda chizish",
+          "body": "Kuboidni boshqa holatga aylantirsangiz, uch o‘lchamning yo‘nalishi almashishi mumkin. Qirralar uzunligi saqlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "Quyidagi kub va kuboidlarni uch o‘lchamli panjarada ikki xil ko‘rinishda"
+            }
+          ],
+          "figure": "f2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "1e0d359d18508cff23f00d30f1cc38580ffd74e689ca79413ff4759048ba0520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -781,6 +992,36 @@
               "quote": "d) o‘lchamlari 4 birlik (eni), 1 birlik (bo‘yi), 2 birlik (balandligi) bo‘lgan kuboid"
             }
           ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "1e0d359d18508cff23f00d30f1cc38580ffd74e689ca79413ff4759048ba0520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki xil joylashuv",
+          "problem": "Kuboid eni 3, bo‘yi 3 va balandligi 2 birlik. Uni aylantirib, 2 birlikli qirrani eni qilib joylashtirdik. Yangi balandligi necha birlik?",
+          "answer": "3 birlik",
+          "steps": [
+            "Uch o‘lcham 3, 3 va 2 birlik.",
+            "Eniga 2 birlik ketadi. Bo‘yi va balandligi uchun 3 va 3 birlik qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "O‘lchamlari 3 birlik (eni), 3 birlik (bo‘yi), 2 birlik (balandligi) bo‘lgan kuboidni ikki xil ko‘rinishda"
+            }
+          ],
+          "figure": "f2",
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
@@ -983,6 +1224,98 @@
               "quote": "a) 2 birlik 3 birlik 1 birlik b) 3 birlik 3 birlik 3 birlik c) 3 birlik 2 birlik 2 birlik"
             }
           ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "1e0d359d18508cff23f00d30f1cc38580ffd74e689ca79413ff4759048ba0520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-29-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kuboidni bir qatlami 4 birlik keng va 1 birlik chuqur bo‘ladigan qilib chizish uchun pastki qatlamga nechta birlik katak ajratasiz?",
+          "figure": "f4",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 1 = 4$.",
+            "incorrect": "Pastki qatlamda eni bo‘yicha nechta katak borligini ko‘ring."
+          },
+          "solution": [
+            "Asosda bitta qator bor. Qatorda 4 ta katak.",
+            "$4 \\times 1 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "Quyidagi kub va kuboidlarni uch o‘lchamli panjarada ikki xil ko‘rinishda"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "1e0d359d18508cff23f00d30f1cc38580ffd74e689ca79413ff4759048ba0520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-29-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Eni 4, bo‘yi 1 va balandligi 2 birlik bo‘lgan kuboidni aylantirdik. Qaysi o‘lchamlar shu kuboidning boshqa ko‘rinishiga mos?",
+          "figure": "f4",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2, 1 va 4 birlik"
+            },
+            {
+              "id": "o2",
+              "label": "2, 2 va 4 birlik"
+            },
+            {
+              "id": "o3",
+              "label": "4, 1 va 3 birlik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kuboidning uch qirra uzunligi 4, 1 va 2 birlikligicha qoladi.",
+            "incorrect": "O‘lchamlarning qiymati saqlanadi, tartibi o‘zgarishi mumkin."
+          },
+          "solution": [
+            "Kuboidning uch qirra uzunligi 4, 1 va 2 birlikligicha qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "Quyidagi kub va kuboidlarni uch o‘lchamli panjarada ikki xil ko‘rinishda"
+            }
+          ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
@@ -1989,6 +2322,48 @@
             }
           ],
           "angles": []
+        },
+        {
+          "id": "f3",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "caption": "Har bir kubchaning qirrasi 1 cm"
         }
       ],
       "cards": [
@@ -2041,6 +2416,31 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Birlikni qirradan biling",
+          "body": "Birlik kubning qirrasi metrda berilsa, hajm metr kubda ifodalanadi. Qirrasi santimetrda berilsa, hajm santimetr kubda ifodalanadi.",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "1 m = 100 cm Qirrasi 1 m bo‘lgan kubning hajmi qirrasi 1 cm bo‘lgan kubdan kattaroqmi?"
+            }
+          ],
+          "figure": "f2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "1a72e917b92d986e2a82d1907faa13211a61c908f26d2e7e4fe74329392bb70d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2056,6 +2456,35 @@
             {
               "pdf_page": 125,
               "quote": "X kuboid Birlik kublar soni 18 ta X jismning hajmi = 18 m3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "1a72e917b92d986e2a82d1907faa13211a61c908f26d2e7e4fe74329392bb70d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sakkizta metr kub",
+          "problem": "Qirrasi 1 m bo‘lgan 8 ta kubdan tuzilgan W kubning hajmi qancha?",
+          "answer": "8 metr kub",
+          "steps": [
+            "Har bir birlik kubning hajmi 1 metr kub.",
+            "$8 \\times 1 = 8$ metr kub."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "W kub Birlik kublar soni 8 ta"
             }
           ],
           "source_refs": [
@@ -2255,6 +2684,97 @@
               ],
               "page_text_sha256": [
                 "1a72e917b92d986e2a82d1907faa13211a61c908f26d2e7e4fe74329392bb70d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-31-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qirrasi 1 cm bo‘lgan kub uchun qaysi hajm birligi ishlatiladi?",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Santimetr kvadrat"
+            },
+            {
+              "id": "o2",
+              "label": "Santimetr kub"
+            },
+            {
+              "id": "o3",
+              "label": "Metr kub"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kubning o‘lchamlari santimetrda berilgan. Hajmi 1 santimetr kub.",
+            "incorrect": "Qirra qaysi birlikda berilganiga e’tibor bering."
+          },
+          "solution": [
+            "Kubning o‘lchamlari santimetrda berilgan. Hajmi 1 santimetr kub."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "Qirrasi 1 cm bo‘lgan birlik kubning hajmi 1 santimetr kub yoki 1 cm3 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "e9415b7e17023a7452c27035c9a8c65350dfdca85dacbe92a6af45c7ccceeaa6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-31-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jism qirrasi 1 cm bo‘lgan kubchalardan yasalgan. Jismning hajmi necha santimetr kub?",
+          "figure": "f3",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 + 1 + 1 = 7$ santimetr kub.",
+            "incorrect": "Har bir qatlamdagi kubchalarni alohida sanang."
+          },
+          "solution": [
+            "Pastki qatlamda 5 ta, undan yuqoridagi har bir qatlamda bittadan kubcha bor.",
+            "$5 + 1 + 1 = 7$ santimetr kub."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "Quyidagi jismlar qirrasi 1 cm bo‘lgan kublardan yasalgan."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "e9415b7e17023a7452c27035c9a8c65350dfdca85dacbe92a6af45c7ccceeaa6"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -2488,6 +3008,31 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Avval asosni hisoblang",
+          "body": "Bo‘yni eniga ko‘paytirsangiz, asos yuzi chiqadi. Hajm uchun asos yuzini balandlikka ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "Kuboid hajmi = bo‘yi × eni × balandligi"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "4b0786e6ced1d7c1e3d5aa3d4819b4fa6dcdd9764ecd39006e83278516db5121"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2504,6 +3049,35 @@
             {
               "pdf_page": 129,
               "quote": "Kuboid hajmi = bo‘yi × eni × balandligi = 3 × 2 × 3 = 18 (cm3)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "4b0786e6ced1d7c1e3d5aa3d4819b4fa6dcdd9764ecd39006e83278516db5121"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Metr kubda hisoblash",
+          "problem": "Kuboidning bo‘yi 12 m, eni 8 m, balandligi 4 m. Hajmi qancha?",
+          "answer": "384 metr kub",
+          "steps": [
+            "$12 \\times 8 = 96$ kvadrat metr.",
+            "$96 \\times 4 = 384$ metr kub."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "O‘lchamlari 12 m, 8 m, 4 m bo‘lgan kuboidning hajmini toping."
             }
           ],
           "source_refs": [
@@ -2687,6 +3261,93 @@
           },
           "solution": [
             "$7 \\times 12 \\times 4 = 336$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "a) 5 m 1 m 7 m b) 7 m 12 m 4 m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "d520e0bf969d241b46481e9e1ca10ccf2f833ccb24cb5c1e11b42b4b560f78c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-32-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "6 cm qirrali kubning hajmini qaysi ifoda beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$6 \\times 6$"
+            },
+            {
+              "id": "o2",
+              "label": "$6 \\times 6 \\times 6$"
+            },
+            {
+              "id": "o3",
+              "label": "$6 + 6 + 6$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kubning uchta o‘lchami ham 6 cm. Hajm uchun uchalasini ko‘paytiring.",
+            "incorrect": "Hajmda bo‘y, en va balandlik hisobga olinadi."
+          },
+          "solution": [
+            "Kubning uchta o‘lchami ham 6 cm. Hajm uchun uchalasini ko‘paytiring."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "2 Kubning hajmini toping. 6 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "d520e0bf969d241b46481e9e1ca10ccf2f833ccb24cb5c1e11b42b4b560f78c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-32-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘lchamlari 5 m, 1 m va 7 m bo‘lgan kuboidning hajmi necha metr kub?",
+          "answer": {
+            "type": "number",
+            "value": "35"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\times 1 \\times 7 = 35$ metr kub.",
+            "incorrect": "Uch o‘lchamni ko‘paytiring."
+          },
+          "solution": [
+            "$5 \\times 1 \\times 7 = 35$ metr kub."
           ],
           "evidence": [
             {
@@ -2937,6 +3598,31 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Litr va santimetr kub",
+          "body": "Bir litr suv 1000 millilitrga teng. Har millilitr bir santimetr kub bo‘lgani uchun bir litr 1000 santimetr kubga teng.",
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "1 ℓ = 1000 ml 1000 ml = cm3"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "0cbb9e1aa5ebaa55f24619b1fa08fec35d4d719843cf38ab4c91b31ebe9693e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2953,6 +3639,35 @@
             {
               "pdf_page": 134,
               "quote": "Idishdagi suv hajmi = 22 × 15 × 7 = 2310 cm3 2310 cm3 = 2310 ml"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "0dd64cfbf1995479e2565bef8c895e6982cbb074e2ac15c1f078a0cc16776672"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskari o‘tkazish",
+          "problem": "308 santimetr kub suyuqlik necha millilitr?",
+          "answer": "308 millilitr",
+          "steps": [
+            "1 santimetr kub 1 millilitrga teng.",
+            "$308 \\times 1 = 308$ millilitr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "c) 27 cm3 = 27 ml d) 308 cm3 = 308 ml"
             }
           ],
           "source_refs": [
@@ -3141,6 +3856,94 @@
             {
               "pdf_page": 134,
               "quote": "a) 69 cm3 = b) 5004 cm3 = c) 7080 cm3 = d) 3105 cm3 ="
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "0dd64cfbf1995479e2565bef8c895e6982cbb074e2ac15c1f078a0cc16776672"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-33-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "69 santimetr kub suv necha millilitr?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "0,69"
+            },
+            {
+              "id": "o2",
+              "label": "69"
+            },
+            {
+              "id": "o3",
+              "label": "69 000"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $69 \\times 1 = 69$ millilitr.",
+            "incorrect": "Santimetr kubni millilitrga o‘tkazish qoidasini eslang."
+          },
+          "solution": [
+            "Har bir santimetr kubga bitta millilitr to‘g‘ri keladi.",
+            "$69 \\times 1 = 69$ millilitr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "Litr va millilitrlarda ifodalang. a) 69 cm3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "0dd64cfbf1995479e2565bef8c895e6982cbb074e2ac15c1f078a0cc16776672"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-33-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7080 santimetr kub suvni litr va millilitrga ajrating. To‘liq litrlardan tashqari necha millilitr qoladi?",
+          "answer": {
+            "type": "number",
+            "value": "80"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7080 = 7 \\times 1000 + 80$. Demak, 7 litr va 80 millilitr bor.",
+            "incorrect": "Har to‘liq litr 1000 millilitr."
+          },
+          "solution": [
+            "$7080 = 7 \\times 1000 + 80$. Demak, 7 litr va 80 millilitr bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "c) 7080 cm3 = d) 3105 cm3 ="
             }
           ],
           "source_refs": [
@@ -3365,6 +4168,35 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Hovuzning sig‘imi",
+          "problem": "Kuboid shaklidagi hovuzning o‘lchamlari 8,5 m, 6 m va 2,5 m. Sig‘imi qancha?",
+          "answer": "$127{,}5$ metr kub",
+          "steps": [
+            "$8{,}5 \\times 6 = 51$ kvadrat metr.",
+            "$51 \\times 2{,}5 = 127{,}5$ metr kub."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "Hovuzning sig‘imi = 8,5 × 6 × 2,5 = 127,5 m3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "235230d03c0552677d773e2919dde7848cdefaf7ffd450b128233b1cb9ab01cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "assessments": [
@@ -3560,6 +4392,96 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-34-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Asosi 36 cm ga 20 cm va balandligi 24 cm bo‘lgan idishda suv sathi 13 cm. To‘ldirish uchun yana necha millilitr suv kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "720"
+            },
+            {
+              "id": "o2",
+              "label": "7920"
+            },
+            {
+              "id": "o3",
+              "label": "9360"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36 \\times 20 \\times 11 = 7920$ millilitr.",
+            "incorrect": "Avval idishning bo‘sh qismi balandligini toping."
+          },
+          "solution": [
+            "Suv yetishmagan balandlik $24 - 13 = 11$ cm.",
+            "$36 \\times 20 \\times 11 = 7920$ millilitr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "(b) Idishni to‘ldirish uchun kerak bo‘ladigan suv hajmini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "55093d733e0ef58e9b282de1bf6c4d1314b6326d04d1f37c79c81ea44be58980"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-34-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kuboid idish o‘lchamlari 18 cm, 10 cm va 9 cm. Idishning $\\frac{4}{5}$ qismi suv bilan to‘la. 432 ml suv to‘kildi. Qancha litr suv qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "0.864"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $864 \\div 1000 = 0{,}864$ litr.",
+            "incorrect": "Avval to‘kishdan oldingi suv hajmini toping."
+          },
+          "solution": [
+            "$18 \\times 10 \\times 9 = 1620$ santimetr kub.",
+            "$1620 \\times \\frac{4}{5} - 432 = 864$ millilitr.",
+            "$864 \\div 1000 = 0{,}864$ litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "So‘ng idishdan 432 ml suv to‘kib tashlandi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "325e1d50eecea90680eff8f64a289677667572eebf6fc647ecb21528c02bfbf8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -3617,6 +4539,163 @@
             ]
           ],
           "caption": "Dastlabki uchta qatlam"
+        },
+        {
+          "id": "f2",
+          "kind": "cubes",
+          "cubes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              3,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0
+            ],
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              3,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "caption": "Qirrasi 1 cm bo‘lgan kubchalardan tuzilgan to‘rt qatlam"
         }
       ],
       "cards": [
@@ -3668,6 +4747,31 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Bitta qatlamni sanash",
+          "body": "Kvadrat qatlamda qatorlar soni har bir qatordagi kubchalar soniga teng. Bitta qatlam hajmini topish uchun shu ikki sonni ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Qirrasi 1 cm bo‘lgan kublardan iborat har bir qatlam hajmini toping."
+            }
+          ],
+          "figure": "f2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "4a11548c7f1eccb532cd11ce59406dd7654893960f758ca4bc5c10c759d58086"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -3685,6 +4789,36 @@
               "quote": "3-jismda yanada kattaroq kvadrat asos hosil qilish uchun yana bitta qatlam qo‘shilgan."
             }
           ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "4a11548c7f1eccb532cd11ce59406dd7654893960f758ca4bc5c10c759d58086"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘rt qatlamning hajmi",
+          "problem": "Pastdan yuqoriga qarab eni 4, 3, 2 va 1 kubcha bo‘lgan to‘rtta kvadrat qatlam bor. Har kubchaning qirrasi 1 cm. Jism hajmi qancha?",
+          "answer": "30 santimetr kub",
+          "steps": [
+            "Qatlamlar hajmi $4 \\times 4 = 16$, $3 \\times 3 = 9$, $2 \\times 2 = 4$ va $1 \\times 1 = 1$ santimetr kub.",
+            "$16 + 9 + 4 + 1 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Qirrasi 1 cm bo‘lgan kublardan iborat har bir qatlam hajmini toping."
+            }
+          ],
+          "figure": "f2",
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
@@ -3873,6 +5007,97 @@
               "quote": "Agar Jasurbek shu usulda qatlamlarni qo‘shishda davom etsa, 6-jismning hajmi qancha bo‘ladi?"
             }
           ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "4a11548c7f1eccb532cd11ce59406dd7654893960f758ca4bc5c10c759d58086"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-35-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qirrasi 1 cm bo‘lgan kubchalardan kvadrat qatlam tuzildi. Qatlam 5 kubcha kenglikda. Qatlam hajmi necha santimetr kub?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10"
+            },
+            {
+              "id": "o2",
+              "label": "20"
+            },
+            {
+              "id": "o3",
+              "label": "25"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\times 5 = 25$ santimetr kub.",
+            "incorrect": "Kvadrat qatlamda qatorlar soni qator uzunligiga teng."
+          },
+          "solution": [
+            "Qatlamda 5 qator va har qatorda 5 ta kubcha bor.",
+            "$5 \\times 5 = 25$ santimetr kub."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Qirrasi 1 cm bo‘lgan kublardan iborat har bir qatlam hajmini toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "4a11548c7f1eccb532cd11ce59406dd7654893960f758ca4bc5c10c759d58086"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-35-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat qatlamlar 1, 2, 3, 4 va 5 kubcha kenglikda. Kubchalarning qirrasi 1 cm. Barcha besh qatlamning hajmi necha santimetr kub?",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1 + 4 + 9 + 16 + 25 = 55$ santimetr kub.",
+            "incorrect": "Besh qatlamning hajmini alohida toping va qo‘shing."
+          },
+          "solution": [
+            "Har qavatdagi kubchalar soni 1, 4, 9, 16 va 25.",
+            "$1 + 4 + 9 + 16 + 25 = 55$ santimetr kub."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Agar Jasurbek shu usulda qatlamlarni qo‘shishda davom etsa, 6-jismning hajmi qancha bo‘ladi?"
+            }
+          ],
+          "variant_of_book_task": true,
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
