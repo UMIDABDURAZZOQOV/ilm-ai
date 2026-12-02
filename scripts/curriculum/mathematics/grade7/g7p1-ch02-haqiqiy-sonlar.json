@@ -1,0 +1,2839 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 7,
+  "book_id": "math-uz-g7-p1",
+  "chapter": {
+    "id": "math-7-p1-ch02",
+    "order": 2,
+    "title": "Haqiqiy sonlar"
+  },
+  "lessons": [
+    {
+      "key": "math-7-p1-07-r1",
+      "sequence": 7,
+      "title": "Manfiy son tushunchasi va sonlar o‘qi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "number_line",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "marks": [
+            {
+              "value": -2,
+              "label": "−2"
+            },
+            {
+              "value": 3,
+              "label": "3"
+            }
+          ],
+          "caption": "Sonlar o‘qi"
+        },
+        {
+          "id": "f2",
+          "kind": "number_line",
+          "min": -5,
+          "max": 4,
+          "step": 1,
+          "marks": [
+            {
+              "value": -4,
+              "label": "A"
+            },
+            {
+              "value": -1,
+              "label": "B"
+            },
+            {
+              "value": 2,
+              "label": "C"
+            }
+          ],
+          "caption": "A, B va C nuqtalar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Musbat va manfiy",
+          "body": "Noldan yuqori haroratni musbat, noldan past haroratni manfiy son bilan ifodalash mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "qarama-qarshi yo‘nalish yoki qiymatga ega bo‘lgan miqdorlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "e4fbaabedf4a7e3b9806791779a8c4820c9c4a67bad39694b02237e0c51d6a01"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Butun sonlar",
+          "body": "Musbat butun sonlar, 0 va manfiy butun sonlar birgalikda butun sonlar to‘plamini tashkil etadi.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Barcha musbat butun sonlar, 0 va manfiy butun sonlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "e4fbaabedf4a7e3b9806791779a8c4820c9c4a67bad39694b02237e0c51d6a01"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chapdan o‘ngga",
+          "body": "Sonlar o‘qida o‘ngdagi son chapdagi sondan katta. Sonlarni o‘sish tartibida yozish uchun chapdan o‘ngga yuring.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Sonlarni o‘sib borish tartibida yozish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "f88854a2d1de8ecf67aaf5da20099e55b4506319e45f5916eeb8a728b2567c94"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Dengiz sathidan pastda",
+          "problem": "Dengiz sathi 0 bo‘lsa, undan 56 m pastdagi kema o‘rnini ishorali son bilan yozing.",
+          "steps": [
+            "$0 - 56 = -56$."
+          ],
+          "answer": "$-56$ m",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "suvosti kemasi esa 56 m pastda suzmoqda."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "bcc4a62db784f86a5b4f2bb41edce7c207377de9d8e045cd3de4ef6f4f0b95a2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki sonni taqqoslash",
+          "problem": "Sonlar o‘qidan foydalanib, $-2$ va $3$ sonlarini taqqoslang.",
+          "steps": [
+            "$-2 < 0 < 3$."
+          ],
+          "answer": "$-2 < 3$",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "3 soni −2 ning o‘ng tomonida joylashganini ko‘ramiz."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "f88854a2d1de8ecf67aaf5da20099e55b4506319e45f5916eeb8a728b2567c94"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kirim musbat bo‘lsa, 280 000 so‘mlik chiqimni qaysi son ifodalaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "280000"
+            },
+            {
+              "id": "o2",
+              "label": "-280000"
+            },
+            {
+              "id": "o3",
+              "label": "0"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0 - 280\\,000 = -280\\,000$.",
+            "incorrect": "Chiqim va kirim qarama-qarshi ishora bilan yoziladi."
+          },
+          "solution": [
+            "$0 - 280\\,000 = -280\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Chiqim: 280 000 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-07-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kirim musbat bo‘lsa, 165 000 so‘mlik kirimni ishorali son bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "165000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0 + 165\\,000 = 165\\,000$.",
+            "incorrect": "Kirimning ishorasi musbat."
+          },
+          "solution": [
+            "$0 + 165\\,000 = 165\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Kirim: 165 000 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-07-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonlar o‘qida A nuqta qaysi sonni bildiradi?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "-4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0 - 4 = -4$.",
+            "incorrect": "0 dan A nuqtagacha chapga nechta birlik borligini sanang."
+          },
+          "solution": [
+            "$0 - 4 = -4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Sonlar o‘qidagi A, B va C nuqta bilan belgilangan sonlarni aniqlang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-07-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonlar o‘qida B nuqta qaysi sonni bildiradi?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "-1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0 - 1 = -1$.",
+            "incorrect": "0 dan chapdagi birinchi bo‘linmaga qarang."
+          },
+          "solution": [
+            "$0 - 1 = -1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Sonlar o‘qidagi A, B va C nuqta bilan belgilangan sonlarni aniqlang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-07-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonlar o‘qida C nuqta qaysi sonni bildiradi?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0 + 2 = 2$.",
+            "incorrect": "0 dan o‘ngga birliklarni sanang."
+          },
+          "solution": [
+            "$0 + 2 = 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Sonlar o‘qidagi A, B va C nuqta bilan belgilangan sonlarni aniqlang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-07-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkala sondan kichigini kiriting. $-17$ va $-8$",
+          "answer": {
+            "type": "number",
+            "value": "-17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-17 < -8$.",
+            "incorrect": "Sonlar o‘qida chaproqda turgan son kichikroq."
+          },
+          "solution": [
+            "$-17 < -8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "5 va −8 2) −17 va 5 3) −17 va −8 d) −8 dan katta, −17 da"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-07-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi tengsizlik to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$-11 < -33$"
+            },
+            {
+              "id": "o2",
+              "label": "$-11 > -33$"
+            },
+            {
+              "id": "o3",
+              "label": "$-11 = -33$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-11 > -33$.",
+            "incorrect": "Nolga yaqinroq manfiy son kattaroq."
+          },
+          "solution": [
+            "$-11 > -33$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bo‘sh katakchalarga “<” yoki “>” belgilaridan birini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            38,
+            39,
+            40,
+            41
+          ],
+          "page_text_sha256": [
+            "e4fbaabedf4a7e3b9806791779a8c4820c9c4a67bad39694b02237e0c51d6a01",
+            "bcc4a62db784f86a5b4f2bb41edce7c207377de9d8e045cd3de4ef6f4f0b95a2",
+            "f88854a2d1de8ecf67aaf5da20099e55b4506319e45f5916eeb8a728b2567c94",
+            "bd501dd98822263bb87ba90fcf761a706721fbfd375bcb7b1bcb65df0dd678f8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-08-r1",
+      "sequence": 8,
+      "title": "Butun sonlarni qo‘shish va ayirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Musbat birlik",
+            "Manfiy birlik"
+          ],
+          "rows": [
+            [
+              "1",
+              "−1"
+            ]
+          ],
+          "caption": "Nol juftligi"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Nol juftligi",
+          "body": "Bitta musbat bir va bitta manfiy bir birga nol bo‘ladi. Bunday juftliklar yig‘indini o‘zgartirmaydi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "nol juftligi tushunchasidan foydalanamiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "c1121c04a9787d6b648697238c665e8b61631080ba1bce9d417631d891381770"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Turli ishorali sonlar",
+          "body": "Musbat va manfiy birliklarni juftlang. Juftlanmay qolgan birliklar javobning ishorasi va qiymatini beradi.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "musbat 1 lar soni manfiy 1 lar sonidan ko‘p"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "a51dbbab580a5b2a7736b4ca5d603bc5a1d00dc9672cb3aa286d8184e24a9acf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ayirishni qo‘shishga aylantirish",
+          "body": "Sonni ayirish uchun uning qarama-qarshi sonini qo‘shing. Masalan, $4-(-3)=4+3$.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Biror sonni ayirishni sonning qarama-qarshisini qo‘shish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "5310f1d0095750de420a29a2c72686d81f464af98d3a48555dac55eed454f4e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki manfiy son",
+          "problem": "Hisoblang. $(-8) + (-7)$",
+          "steps": [
+            "$-8 - 7 = -15$."
+          ],
+          "answer": "$-15$",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "(−8) + (−7) = −8 − 7 = −15"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "a51dbbab580a5b2a7736b4ca5d603bc5a1d00dc9672cb3aa286d8184e24a9acf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Manfiy sonni ayirish",
+          "problem": "Hisoblang. $4 - (-3)$",
+          "steps": [
+            "$4 - (-3) = 4 + 3 = 7$."
+          ],
+          "answer": "$7$",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "4 − (−3) = 4 + 3 = 7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "5310f1d0095750de420a29a2c72686d81f464af98d3a48555dac55eed454f4e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hisoblang. $-13 + 5$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-18"
+            },
+            {
+              "id": "o2",
+              "label": "-8"
+            },
+            {
+              "id": "o3",
+              "label": "8"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-13 + 5 = -8$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-13 + 5 = -8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "isoblang. a) −13 + 5 b) (−27) + (−3) d) (−4) + 18 e) 18 + (−"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-08-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $(-27) + (-3)$",
+          "answer": {
+            "type": "number",
+            "value": "-30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-27 - 3 = -30$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-27 - 3 = -30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "isoblang. a) −13 + 5 b) (−27) + (−3) d) (−4) + 18 e) 18 + (−"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-08-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $-37 + 37$",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-37 + 37 = 0$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-37 + 37 = 0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "isoblang. a) −13 + 5 b) (−27) + (−3) d) (−4) + 18 e) 18 + (−"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-08-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $6 - 13$",
+          "answer": {
+            "type": "number",
+            "value": "-7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + (-13) = -7$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$6 + (-13) = -7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "hisoblang. a) 6 − 13 b) (−17) − 8 d) 29 − (−7) e) −12 − ("
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-08-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $29 - (-7)$",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $29 + 7 = 36$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$29 + 7 = 36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "hisoblang. a) 6 − 13 b) (−17) − 8 d) 29 − (−7) e) −12 − ("
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-08-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $(-19) - (-8)$",
+          "answer": {
+            "type": "number",
+            "value": "-11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-19 + 8 = -11$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-19 + 8 = -11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "hisoblang. a) 6 − 13 b) (−17) − 8 d) 29 − (−7) e) −12 − ("
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-08-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mashina avval janubga 16 km, so‘ng shimolga 33 km, keyin yana janubga 12 km yurdi. U boshlang‘ich nuqtasidan necha kilometr uzoqda?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-16 + 33 - 12 = 5$.",
+            "incorrect": "Shimolga yurishni musbat, janubga yurishni manfiy son bilan ifodalang."
+          },
+          "solution": [
+            "$-16 + 33 - 12 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Avtomobil janubga qarab 16 km, shimolga qarab 33 km"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            43,
+            45,
+            47,
+            49
+          ],
+          "page_text_sha256": [
+            "c1121c04a9787d6b648697238c665e8b61631080ba1bce9d417631d891381770",
+            "a51dbbab580a5b2a7736b4ca5d603bc5a1d00dc9672cb3aa286d8184e24a9acf",
+            "5310f1d0095750de420a29a2c72686d81f464af98d3a48555dac55eed454f4e0",
+            "a02dad96b3e44c8b2d199f95f2807758d1a001015441c041272510f676841f74"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-09-r1",
+      "sequence": 9,
+      "title": "Butun sonlarni ko‘paytirish, bo‘lish va ular ustida amallar",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Ko‘paytma ishorasi",
+          "body": "Ishoralar bir xil bo‘lsa, ko‘paytma musbat. Ishoralar turlicha bo‘lsa, ko‘paytma manfiy. Nolga ko‘paytirilgan son nolga teng.",
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "Manfiy butun son × manfiy butun son = musbat butun son"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "dc087e333ea93850df6e6519e3d6ba51f91aa58d7884e2710c5c439e25e728d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘linma ishorasi",
+          "body": "Noldan farqli sonlar bo‘linmasida bir xil ishoralar musbat, turli ishoralar manfiy natija beradi. Nolni noldan farqli songa bo‘lsangiz, nol chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "butun sonlarni bo‘lish qoidalarini butun sonlarni ko‘paytirish qoidalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "3533cb81d17d6f1e70b281cff58a28ca3932f4645d476d6bd6d396e2538100e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Amallar tartibi",
+          "body": "Avval qavslarni, keyin daraja va ildizlarni hisoblang. Keyin chapdan o‘ngga ko‘paytiring va bo‘ling, so‘ng chapdan o‘ngga qo‘shing va ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "So‘ng daraja va ildizlarni hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "6b78e62650e115c6833aa03b7d8df2e9f808ba0caca4dc96f1756e95e5924f24"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Manfiy sonning kub ildizi",
+          "body": "Manfiy sonni kubga oshirsangiz, manfiy natija chiqadi. Shuning uchun manfiy sonning kub ildizi ham manfiy.",
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "manfiy sonning kub ildizi manfiy son bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "dc087e333ea93850df6e6519e3d6ba51f91aa58d7884e2710c5c439e25e728d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Manfiy sonning kub ildizi",
+          "problem": "Hisoblang. $\\sqrt[3]{-1000}$",
+          "steps": [
+            "$(-10)^3 = -1000$.",
+            "$\\sqrt[3]{-1000} = -10$."
+          ],
+          "answer": "$-10$",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "−1000 ning kub ildizi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "3533cb81d17d6f1e70b281cff58a28ca3932f4645d476d6bd6d396e2538100e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Avval bo‘lish",
+          "problem": "Hisoblang. $23 - 56 \\div (-8) + (-5)$",
+          "steps": [
+            "$56 \\div (-8) = -7$.",
+            "$23 - (-7) - 5 = 25$."
+          ],
+          "answer": "$25$",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Dastlab bo‘lishni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "6b78e62650e115c6833aa03b7d8df2e9f808ba0caca4dc96f1756e95e5924f24"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hisoblang. $8 \\times (-9)$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-72"
+            },
+            {
+              "id": "o2",
+              "label": "72"
+            },
+            {
+              "id": "o3",
+              "label": "-17"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\times (-9) = -(8 \\times 9) = -72$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$8 \\times (-9) = -(8 \\times 9) = -72$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-09-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $(-5) \\times (-4)$",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-5) \\times (-4) = 5 \\times 4 = 20$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-5) \\times (-4) = 5 \\times 4 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-09-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $132 \\div (-11)$",
+          "answer": {
+            "type": "number",
+            "value": "-12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $132 \\div (-11) = -(132 \\div 11) = -12$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$132 \\div (-11) = -(132 \\div 11) = -12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $(-12)^2$",
+          "answer": {
+            "type": "number",
+            "value": "144"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-12) \\times (-12) = 144$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-12) \\times (-12) = 144$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-09-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\sqrt{169}$",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt{169} = 13$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$13^2 = 169$.",
+            "$\\sqrt{169} = 13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-09-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\sqrt[3]{-343}$",
+          "answer": {
+            "type": "number",
+            "value": "-7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt[3]{-343} = -7$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-7)^3 = -343$.",
+            "$\\sqrt[3]{-343} = -7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-09-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $63 \\div (-9) + (-2) \\times (-10)$",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-7 + 20 = 13$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-7 + 20 = 13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            52,
+            53,
+            54,
+            55
+          ],
+          "page_text_sha256": [
+            "dc087e333ea93850df6e6519e3d6ba51f91aa58d7884e2710c5c439e25e728d0",
+            "3533cb81d17d6f1e70b281cff58a28ca3932f4645d476d6bd6d396e2538100e0",
+            "6b78e62650e115c6833aa03b7d8df2e9f808ba0caca4dc96f1756e95e5924f24",
+            "99ef9e2ab3c04705e26fe36a5e3ab34a7b8d2130c262b575f410d231c2f90e8e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-10-r1",
+      "sequence": 10,
+      "title": "Ratsional, irratsional va haqiqiy sonlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "number_line",
+          "min": -2,
+          "max": 4,
+          "step": 1,
+          "marks": [
+            {
+              "value": -1,
+              "label": "−1"
+            },
+            {
+              "value": 1.4142135623730951,
+              "label": "$\\sqrt{2}$"
+            },
+            {
+              "value": 3.141592653589793,
+              "label": "$\\pi$"
+            }
+          ],
+          "caption": "Haqiqiy sonlar"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ratsional son",
+          "body": "Ratsional sonni $\\frac{a}{b}$ ko‘rinishida yozish mumkin. $a$ va $b$ butun sonlar, $b\\ne0$.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Bu sonlar ratsional sonlar deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "fbc403b7ee8d938cac7044c363a6867b1282c039ce384fa5d669a545a9deffa3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chekli va davriy kasrlar",
+          "body": "Ratsional sonning o‘nli yozuvi chekli yoki davriy bo‘ladi. Davrni qavs ichida yozing.",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Bunday o‘nli kasrlarni davriy o‘nli kasrlar deb ataymiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "c738ebdb52a6649c496a3acc04e0c1d022c1b035973603a4252d438ef20a9dfe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Irratsional son",
+          "body": "Irratsional son chekli yoki davriy o‘nli kasr ko‘rinishiga ega bo‘lmaydi. Misollar: $\\pi$ va $\\sqrt{2}$.",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Bunday sonlar irratsional sonlar deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "c738ebdb52a6649c496a3acc04e0c1d022c1b035973603a4252d438ef20a9dfe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Haqiqiy son",
+          "body": "Ratsional va irratsional sonlar haqiqiy sonlarni tashkil etadi. Har bir haqiqiy songa sonlar o‘qida bitta nuqta mos keladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Har qanday haqiqiy son sonlar o‘qida nuqta bilan belgilanadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "c738ebdb52a6649c496a3acc04e0c1d022c1b035973603a4252d438ef20a9dfe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Davrni topish",
+          "problem": "Birni to‘qqizga bo‘lganda hosil bo‘ladigan davriy kasrni yozing.",
+          "steps": [
+            "$1 \\div 9 = 0{,}1111\\ldots$.",
+            "$\\frac{1}{9} = 0,(1)$."
+          ],
+          "answer": "$0,(1)$",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Bu yerda faqat 1 raqami takrorlanmoqda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "c738ebdb52a6649c496a3acc04e0c1d022c1b035973603a4252d438ef20a9dfe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kub ildizi orqali aniqlash",
+          "problem": "Hisoblang. $-\\sqrt[3]{1331}$",
+          "steps": [
+            "$11^3 = 1331$.",
+            "$-\\sqrt[3]{1331} = -11$."
+          ],
+          "answer": "$-11$",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "− �13313 = − �1133 = −11"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi son irratsional?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\sqrt[3]{-3375}$"
+            },
+            {
+              "id": "o2",
+              "label": "$0,(034)$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\pi+1$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\pi+1$ irratsional.",
+            "incorrect": "Butun son qo‘shilganda irratsional sonning kasr qismi o‘zgarmaydi."
+          },
+          "solution": [
+            "$\\sqrt[3]{-3375} = -15$.",
+            "$0,(034) = \\frac{34}{999}$.",
+            "Kasr qismi davriy bo‘lmaganligi uchun $\\pi+1$ irratsional."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Quyidagi sonlarni ratsional yoki irratsional ekanini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-10-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\frac{3}{4}$",
+          "answer": {
+            "type": "number",
+            "value": "0.75"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{3}{4} = \\frac{75}{100} = 0{,}75$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\frac{3}{4} = \\frac{75}{100} = 0{,}75$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Oddiy kasrlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-10-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $-1\\frac{2}{5}$",
+          "answer": {
+            "type": "number",
+            "value": "-1.4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-1\\frac{2}{5} = -1 - \\frac{4}{10} = -1{,}4$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-1\\frac{2}{5} = -1 - \\frac{4}{10} = -1{,}4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Oddiy kasrlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-10-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $-\\frac{17}{20}$",
+          "answer": {
+            "type": "number",
+            "value": "-0.85"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-\\frac{17}{20} = -\\frac{85}{100} = -0{,}85$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-\\frac{17}{20} = -\\frac{85}{100} = -0{,}85$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Oddiy kasrlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-10-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "0,32 ni qisqarmas oddiy kasr ko‘rinishida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "8/25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}32 = \\frac{32}{100} = \\frac{8}{25}$.",
+            "incorrect": "32 ni 100 ning ulushi sifatida yozing va qisqartiring."
+          },
+          "solution": [
+            "$0{,}32 = \\frac{32}{100} = \\frac{8}{25}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "O‘nli kasrlarni qisqarmas oddiy kasr yoki aralash son ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-10-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "3,45 ni qisqarmas oddiy kasr yoki aralash son ko‘rinishida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "69/20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3{,}45 = \\frac{345}{100} = \\frac{69}{20}$.",
+            "incorrect": "Sonni maxraji 100 bo‘lgan kasrga aylantiring, keyin qisqartiring."
+          },
+          "solution": [
+            "$3{,}45 = \\frac{345}{100} = \\frac{69}{20}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "O‘nli kasrlarni qisqarmas oddiy kasr yoki aralash son ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-10-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\sqrt[3]{-3375}$",
+          "answer": {
+            "type": "number",
+            "value": "-15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt[3]{-3375} = -15$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-15)^3 = -3375$.",
+            "$\\sqrt[3]{-3375} = -15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Quyidagi sonlarni ratsional yoki irratsional ekanini aniqlang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            57,
+            58,
+            59
+          ],
+          "page_text_sha256": [
+            "fbc403b7ee8d938cac7044c363a6867b1282c039ce384fa5d669a545a9deffa3",
+            "c738ebdb52a6649c496a3acc04e0c1d022c1b035973603a4252d438ef20a9dfe",
+            "ab256bec46a7130384583ebff3202f90c001b7733d6a896648d613c1452c48ed"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-11-r1",
+      "sequence": 11,
+      "title": "Haqiqiy sonlar ustida amallar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "fraction_model",
+          "shape": "bar",
+          "parts": 8,
+          "shaded": 6,
+          "caption": "Sakkizdan olti"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kasrni qisqartirish",
+          "body": "Surat va maxrajni ularning EKUBiga bo‘ling. Chizmadagi sakkizdan olti ulushni qisqartirsak, $\\frac{3}{4}$ hosil bo‘ladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Agar oddiy kasrning surati va maxrajining EKUBi 1 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "c8a6f765ba6f47a6c269dca2e474fe5288f3bacf543cc1adc76e48e588a513c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shish va ayirish",
+          "body": "Har xil maxrajli kasrlarni qo‘shish yoki ayirishdan oldin umumiy maxrajga keltiring. Eng kichik umumiy maxraj uchun EKUKni oling.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "EKUK(3; 4; 8) = 24."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "21afcfc2e52b9e99f7e52d024f2e3ced9b4e1fb658454c64f2259ac886d19453"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasrlarni bo‘lish",
+          "body": "Birinchi kasrni saqlang. Ikkinchi kasrning surat va maxrajini almashtirib, hosil bo‘lgan kasrga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "ikkinchi kasrning teskarisiga ko‘paytirishga teng kuchli."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "21afcfc2e52b9e99f7e52d024f2e3ced9b4e1fb658454c64f2259ac886d19453"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘nli kasrlarni bo‘lish",
+          "body": "Bo‘luvchini butun songa aylantirish uchun vergulni o‘ngga suring. Bo‘linuvchidagi vergulni ham shuncha xona suring.",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "0,004 ni butun son qilish uchun vergulni 3 xona o‘ngga suring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "12d40a2f69b248f913a0df9b96334d5b7c94ad9d260d2513c4eeb69e17509f55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Umumiy maxraj",
+          "problem": "Hisoblang. $\\frac{7}{8} - (-2\\frac{3}{4}) + (-\\frac{1}{3})$",
+          "steps": [
+            "$\\frac{7}{8} + \\frac{11}{4} - \\frac{1}{3} = \\frac{21}{24} + \\frac{66}{24} - \\frac{8}{24}$.",
+            "$\\frac{79}{24} = 3\\frac{7}{24}$."
+          ],
+          "answer": "$\\frac{79}{24}$",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "21afcfc2e52b9e99f7e52d024f2e3ced9b4e1fb658454c64f2259ac886d19453"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘nli kasrli bo‘luvchi",
+          "problem": "Hisoblang. $(-0{,}9628) \\div (-0{,}004)$",
+          "steps": [
+            "$0{,}9628 \\div 0{,}004 = 962{,}8 \\div 4$.",
+            "$962{,}8 \\div 4 = 240{,}7$."
+          ],
+          "answer": "$240{,}7$",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "(−0,9628) ÷ (−0,004) = 240,7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "12d40a2f69b248f913a0df9b96334d5b7c94ad9d260d2513c4eeb69e17509f55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-11-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\frac{1}{5} + \\frac{2}{7}$",
+          "answer": {
+            "type": "number",
+            "value": "17/35"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{7}{35} + \\frac{10}{35} = \\frac{17}{35}$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\frac{7}{35} + \\frac{10}{35} = \\frac{17}{35}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Javobni qisqarmas kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-11-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $(-\\frac{3}{4}) + (-\\frac{1}{2})$",
+          "answer": {
+            "type": "number",
+            "value": "-5/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-\\frac{3}{4} - \\frac{2}{4} = -\\frac{5}{4}$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-\\frac{3}{4} - \\frac{2}{4} = -\\frac{5}{4}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Javobni qisqarmas kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-11-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $(-\\frac{24}{25}) \\times \\frac{45}{16}$",
+          "answer": {
+            "type": "number",
+            "value": "-27/10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-\\frac{27}{10}$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-\\frac{24}{25})\\times\\frac{45}{16}=-\\frac{1080}{400}$.",
+            "$-\\frac{1080}{400}=-\\frac{27}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Javobni qisqarmas kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-11-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $11{,}47 \\times 2{,}8$",
+          "answer": {
+            "type": "number",
+            "value": "32.116"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $32116 \\div 1000 = 32{,}116$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1147 \\times 28 = 32116$.",
+            "$32116 \\div 1000 = 32{,}116$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": ",84 b) 25,02 − 9,765 d) 11,47 × 2,8 e) (−3,45) × 1,06 f) 10"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-11-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. $10{,}68 \\div 0{,}6$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1,78"
+            },
+            {
+              "id": "o2",
+              "label": "17,8"
+            },
+            {
+              "id": "o3",
+              "label": "178"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $106{,}8 \\div 6 = 17{,}8$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$106{,}8 \\div 6 = 17{,}8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": ",8 e) (−3,45) × 1,06 f) 10,68 ÷ 0,6 g) (−0,1935) ÷ 0,009 Ja"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-11-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $(-0{,}1935) \\div 0{,}009$",
+          "answer": {
+            "type": "number",
+            "value": "-21.5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-193{,}5) \\div 9 = -21{,}5$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-193{,}5) \\div 9 = -21{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": ",8 e) (−3,45) × 1,06 f) 10,68 ÷ 0,6 g) (−0,1935) ÷ 0,009 Ja"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-11-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jamol akaning puli bor edi. U pulining $\\frac{5}{8}$ qismini oyoq kiyimiga sarfladi, qolganining $\\frac{1}{3}$ qismini xayriya qildi. Dastlabki pulning qancha qismi xayriya qilindi?",
+          "answer": {
+            "type": "number",
+            "value": "1/8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{3}{8} \\times \\frac{1}{3} = \\frac{1}{8}$.",
+            "incorrect": "Avval oyoq kiyimidan keyin qolgan ulushni toping."
+          },
+          "solution": [
+            "$1 - \\frac{5}{8} = \\frac{3}{8}$.",
+            "$\\frac{3}{8} \\times \\frac{1}{3} = \\frac{1}{8}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "U qolgan pullarining 1 3 qismini xayriya qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            60,
+            61,
+            65,
+            66
+          ],
+          "page_text_sha256": [
+            "c8a6f765ba6f47a6c269dca2e474fe5288f3bacf543cc1adc76e48e588a513c2",
+            "21afcfc2e52b9e99f7e52d024f2e3ced9b4e1fb658454c64f2259ac886d19453",
+            "12d40a2f69b248f913a0df9b96334d5b7c94ad9d260d2513c4eeb69e17509f55",
+            "dd28b6414ab23e1ded0b9858e4adb09f4c24948660321330143ec361a72bf224"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-12-r1",
+      "sequence": 12,
+      "title": "2-bob bo‘yicha takrorlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "number_line",
+          "min": -100,
+          "max": 350,
+          "step": 50,
+          "marks": [
+            {
+              "value": -58,
+              "label": "Kema"
+            },
+            {
+              "value": 0,
+              "label": "Dengiz sathi"
+            },
+            {
+              "value": 324,
+              "label": "Samolyot"
+            }
+          ],
+          "caption": "Balandliklar, metr"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sonlar o‘qida tartib",
+          "body": "Chapdagi son kichikroq. Musbat va manfiy qiymatlar orasidagi masofani topishda ularni sonlar o‘qida ko‘z oldingizga keltiring.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "har bir son o‘zining o‘ng tomonida joylashgan barcha sonlardan kichik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0ddb52fc8b4fec0f8a878c66f3e8df91e3addf40d15a52bc24807166dc701807"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Amallarda ishora",
+          "body": "Ayirishda qarama-qarshi sonni qo‘shing. Ko‘paytirish va bo‘lishda turli ishoralar manfiy natija beradi.",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Bu to‘rtta amalni barcha haqiqiy sonlar uchun ham qo‘llash mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "d3736700a47318ab3a8cd8641987656ad93229cbe1a8a5b435caa84883e3ff39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ifoda qiymati",
+          "body": "Qavslardan keyin daraja va ildizlarni hisoblang. Ko‘paytirish va bo‘lishdan so‘ng qo‘shish va ayirishni bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "So‘ng daraja va ildizlarni hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "d3736700a47318ab3a8cd8641987656ad93229cbe1a8a5b435caa84883e3ff39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘paytmalarning ayirmasi",
+          "problem": "Hisoblang. $(-16) \\times (-3) - (-8) \\times 5$",
+          "steps": [
+            "$48 - (-40) = 48 + 40 = 88$."
+          ],
+          "answer": "$88$",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "(−16) × (−3) − (−8) × 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "e58b18d81a7f7c55d2f839e36d975bb4584b83fa34471bed548f8702253fea1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vertikal masofa",
+          "problem": "Samolyot dengiz sathidan 324 m balandda, kema esa 58 m pastda. Ular orasida necha metr bor?",
+          "steps": [
+            "$324 - (-58) = 382$."
+          ],
+          "answer": "$382$ m",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "324 m balandlikda uchayotgan samolyot"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "9938272be5e3ff0186542869f86db058da069cb4a7aa0c56679298caaea7ddaa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-12-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hisoblang. $(-2)^2$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-4"
+            },
+            {
+              "id": "o2",
+              "label": "2"
+            },
+            {
+              "id": "o3",
+              "label": "4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-2) \\times (-2) = 4$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-2) \\times (-2) = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "kalkulyatordan foydalanmasdan toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "e58b18d81a7f7c55d2f839e36d975bb4584b83fa34471bed548f8702253fea1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-12-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang. $(\\frac{7}{6})^2$",
+          "answer": {
+            "type": "number",
+            "value": "49/36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{7}{6} \\times \\frac{7}{6} = \\frac{49}{36}$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\frac{7}{6} \\times \\frac{7}{6} = \\frac{49}{36}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "kalkulyatordan foydalanmasdan toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "e58b18d81a7f7c55d2f839e36d975bb4584b83fa34471bed548f8702253fea1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-12-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $[-2 + (-7)]^3$",
+          "answer": {
+            "type": "number",
+            "value": "-729"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-9)^3 = -729$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-2 - 7 = -9$.",
+            "$(-9)^3 = -729$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "e58b18d81a7f7c55d2f839e36d975bb4584b83fa34471bed548f8702253fea1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-12-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $3{,}2 \\div (-1{,}6) + (-0{,}8) \\times (-5)$",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-2 + 4 = 2$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-2 + 4 = 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "e58b18d81a7f7c55d2f839e36d975bb4584b83fa34471bed548f8702253fea1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-12-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\frac{2}{3} \\times (\\frac{1}{4} - \\frac{1}{8})^2$",
+          "answer": {
+            "type": "number",
+            "value": "1/96"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{2}{3} \\times \\frac{1}{64} = \\frac{1}{96}$.",
+            "incorrect": "Amallarni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\frac{1}{4} - \\frac{1}{8} = \\frac{1}{8}$.",
+            "$\\frac{2}{3} \\times \\frac{1}{64} = \\frac{1}{96}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Kalkulyatordan foydalanmasdan hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "e58b18d81a7f7c55d2f839e36d975bb4584b83fa34471bed548f8702253fea1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-12-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Samolyot dengiz sathidan 324 m balandda, suvosti kemasi esa 58 m pastda. Qush ularning sathlari orasidagi o‘rta balandlikda uchmoqda. U dengiz sathidan necha metr baland?",
+          "answer": {
+            "type": "number",
+            "value": "133"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(324 + (-58)) \\div 2 = 133$.",
+            "incorrect": "Ikki ishorali balandlikning yig‘indisini ikkiga bo‘ling."
+          },
+          "solution": [
+            "$(324 + (-58)) \\div 2 = 133$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "qush samolyot va suvosti kemasining o‘rtasida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "9938272be5e3ff0186542869f86db058da069cb4a7aa0c56679298caaea7ddaa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-12-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kitoblarning $\\frac{3}{8}$ qismi biologiyaga oid. Qolganlarning $\\frac{1}{3}$ qismi kimyoga, boshqa barchasi fizikaga oid. Fizikaga oid 10 ta kitob bo‘lsa, jami nechta kitob bor?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 \\div \\frac{5}{12} = 24$.",
+            "incorrect": "Fizika kitoblari dastlabki miqdorning qanday ulushi ekanini toping."
+          },
+          "solution": [
+            "$1 - \\frac{3}{8} = \\frac{5}{8}$.",
+            "$\\frac{5}{8} \\times \\frac{2}{3} = \\frac{5}{12}$.",
+            "$10 \\div \\frac{5}{12} = 24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "qolgan kitoblarning 1 3 qismi kimyoga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "9938272be5e3ff0186542869f86db058da069cb4a7aa0c56679298caaea7ddaa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            67,
+            68,
+            69,
+            70
+          ],
+          "page_text_sha256": [
+            "0ddb52fc8b4fec0f8a878c66f3e8df91e3addf40d15a52bc24807166dc701807",
+            "d3736700a47318ab3a8cd8641987656ad93229cbe1a8a5b435caa84883e3ff39",
+            "e58b18d81a7f7c55d2f839e36d975bb4584b83fa34471bed548f8702253fea1d",
+            "9938272be5e3ff0186542869f86db058da069cb4a7aa0c56679298caaea7ddaa"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
