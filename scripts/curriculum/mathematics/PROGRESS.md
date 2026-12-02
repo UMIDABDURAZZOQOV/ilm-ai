@@ -27,3 +27,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g7-p1 ch01 Sonning ko‘paytuvchilari va karralilari — 6 lessons (01–06), PDF 7–36 read. Included the chapter review and locker challenge. Skipped exercises with unclear factor-tree layouts.
 - math-uz-g7-p1 ch02 Haqiqiy sonlar — 6 lessons (07–12), PDF 37–70 read. Used labeled number-line variants where extracted positions were unclear. The published chapter ends with its review and journal prompts.
 - math-uz-g7-p1 ch03 Sonlarni yaxlitlash va chamalash — 4 lessons (13–16), PDF 71–94 read. Skipped picture-only scale comparisons without recoverable dimensions. The published PDF ends with this chapter’s review and journal prompts.
+- math-uz-g5-p1 ch02 Sonlar ustida to‘rt amal — Enrichment verified for 8 lessons, PDF 17–48 read. Added worked examples and exercises from the existing lesson pages.
