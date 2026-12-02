@@ -10,7 +10,7 @@ from tests.test_reviewed_mobile_release import released  # noqa: F401
 from tests.test_integrated_beta import beta_api  # noqa: F401
 
 from services import beta_curriculum, math_runtime
-from services.math_curriculum import load_course
+from services.math_curriculum import load_course, repair_tex
 from services.math_models import MathAnswer, MathBase, MathLesson, MathProgress
 from services.models import StudySession, User
 
@@ -246,3 +246,39 @@ def test_rows_imported_ahead_of_their_code_stay_unpublished(math_db, monkeypatch
             math_runtime.start(db, 1, first, str(uuid4()))
         assert hidden.value.status_code == 404
     assert math_curriculum  # the loader itself is unchanged
+
+
+def test_tex_commands_eaten_by_json_escapes_are_restored_when_served():
+    # A TeX command written with one backslash in JSON loses it to an escape.
+    tab, form_feed, vertical_tab, backslash = "\t", "\f", "\x0b", "\\"
+    assert repair_tex({"b": ["$12=3" + tab + "imes4$ va 5" + tab + "soni"]}) == {
+        "b": ["$12=3" + backslash + "times4$ va 5" + tab + "soni"]
+    }
+    assert repair_tex("$$" + form_feed + "rac{1}{2}$$ va $" + vertical_tab + "ec a$") == (
+        "$$" + backslash + "frac{1}{2}$$ va $" + backslash + "vec a$"
+    )
+    assert repair_tex("$$a=1\nb=2$$") == "$$a=1\nb=2$$"
+
+
+def test_served_lessons_carry_no_control_characters_in_formulas():
+    import re
+
+    lost = re.compile("[\t\f\b\r\x0b]")
+
+    def strings(value):
+        if isinstance(value, dict):
+            value = list(value.values())
+        if isinstance(value, list):
+            return [s for item in value for s in strings(item)]
+        return [value] if isinstance(value, str) else []
+
+    corrupted = []
+    for document in load_course():
+        parts = [document["content"], document["assessments"]]
+        corrupted += [s for s in strings(parts) if lost.search(s)]
+        for text in strings(repair_tex(parts)):
+            for span in re.findall(r"\$\$.+?\$\$|\$.+?\$", text, re.S):
+                assert not lost.search(span), (document["key"], span)
+    # Frozen in the released rows: g7 ch1 lesson 1, card 1 ("$12=3" TAB "imes4$").
+    # New lesson files are stopped by tools/validate.py instead.
+    assert len(corrupted) <= 1, corrupted

@@ -42,6 +42,28 @@ def ai_style(context) -> str:
     return AI_STYLE if isinstance(context, dict) and context.get("subject") == SUBJECT else ""
 
 
+# A TeX command written with one backslash in JSON loses it to a JSON escape:
+# "\times" arrives as TAB + "imes", "\frac" as form feed + "rac". Lesson rows
+# are frozen byte for byte (fingerprint, import check), so the stored text
+# stays and the served copy gets its backslash back.
+# "\n" is left alone: a real line break inside $$...$$ is legitimate.
+_ESCAPED = {"\t": "t", "\f": "f", "\b": "b", "\r": "r", "\x0b": "v"}
+_MATH_SPAN = re.compile(r"\$\$.+?\$\$|\$.+?\$", re.S)
+_LOST_COMMAND = re.compile("([\t\f\b\r\x0b])(?=[A-Za-z])")
+
+
+def repair_tex(value):
+    """A copy of `value` with JSON-eaten backslashes restored inside $...$."""
+    if isinstance(value, dict):
+        return {k: repair_tex(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [repair_tex(v) for v in value]
+    if not isinstance(value, str) or "$" not in value:
+        return value
+    fix = lambda span: _LOST_COMMAND.sub(lambda m: "\\" + _ESCAPED[m[1]], span[0])
+    return _MATH_SPAN.sub(fix, value)
+
+
 def fingerprint(document) -> str:
     return hashlib.sha256(
         json.dumps(document, sort_keys=True, ensure_ascii=False).encode()

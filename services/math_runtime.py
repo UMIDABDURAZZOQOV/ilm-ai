@@ -16,7 +16,7 @@ from sqlalchemy import inspect, update
 from sqlalchemy.exc import IntegrityError
 
 from services import math_answers
-from services.math_curriculum import SUBJECT, fingerprint, load_course, public_book
+from services.math_curriculum import SUBJECT, fingerprint, load_course, public_book, repair_tex
 from services.math_models import MathAnswer, MathAssessment, MathBase, MathLesson, MathProgress
 from services.models import StudyEvent, StudySession, User
 from services.study import aware, iso_utc, record_activity, utcnow
@@ -131,13 +131,13 @@ def public_attempt(db, row):
         "lesson_key": row.scope,
         "expires_at": iso_utc(aware(row.started_at) + timedelta(hours=24)),
         "title": snap["title"],
-        "content": deepcopy(snap["content"]),
+        "content": repair_tex(snap["content"]),
         # Explicit allowlist: never the grading spec, expected answer or solution.
         "questions": [
-            dict(key=q["key"], response_kind=q["kind"], **deepcopy(q["public"]), source_refs=q["source_refs"])
+            dict(key=q["key"], response_kind=q["kind"], **repair_tex(q["public"]), source_refs=q["source_refs"])
             for q in snap["assessments"]
         ],
-        "answers": answers,
+        "answers": repair_tex(answers),
         "result": row.response,
     }
 
@@ -232,7 +232,7 @@ def submit(db, uid, sid, key, answer):
         if old.fingerprint != digest:
             raise HTTPException(409, "answer_already_submitted")
         db.commit()
-        return old.response
+        return repair_tex(old.response)
     if row.completed_at:
         raise HTTPException(409, "attempt_already_completed")
     done = {a.assessment_key for a in db.query(MathAnswer).filter_by(session_id=sid)}
@@ -261,6 +261,7 @@ def submit(db, uid, sid, key, answer):
         result["correct_answer"] = options[spec["expected_choice"]]
     else:
         result["correct_answer"] = display_answer(spec["answer"])
+    result = repair_tex(result)
     db.add(MathAnswer(session_id=sid, assessment_key=key, fingerprint=digest, response=result))
     db.commit()
     return result
