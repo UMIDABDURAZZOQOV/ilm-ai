@@ -39,6 +39,7 @@ LATEX_ENVIRONMENTS = {"array", "cases", "aligned", "matrix", "pmatrix"}
 FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value", "cubes"}
 # Mentioning the textbook is fine (the owner wants lessons to follow it openly), but the
 # learner cannot see its pictures: a question that points at a picture needs a figure.
+RELEASED_WITH_LOST_BACKSLASH = ("math-7-p1-01-r1.cards[0].body",)
 PICTURE_REFERENCE = re.compile(r"\b(rasm\w*|chizmadagi|chizmada\b)", re.I)
 PHASES = {"guided", "independent"}
 KINDS = {"choice", "number", "expression"}
@@ -73,6 +74,15 @@ def text_fields(where: str, value: str, problems: Problems) -> None:
         for command in re.findall(r"\\([A-Za-z]+|.)", latex):
             if command not in LATEX_COMMANDS:
                 problems.add(where, f"LaTeX \\{command} is not supported by the app renderer")
+        lost = re.search("[\t\f\b\r\x0b]([A-Za-z]*)", latex)
+        if lost and where.endswith(RELEASED_WITH_LOST_BACKSLASH):
+            # Released row; the server restores the backslash when serving it.
+            # Editing this text would break the frozen release, so leave it.
+            lost = None
+        if lost:
+            # JSON read "\times" as TAB + "imes": the backslash must be doubled in the file.
+            name = {"\t": "t", "\f": "f", "\b": "b", "\r": "r", "\x0b": "v"}[lost[0][0]] + lost[1]
+            problems.add(where, f"write \\\\{name} with two backslashes in JSON; \\{name[0]} became a control character")
         if re.search(r"(?<!\^)(?<!\^\{)\\circ", latex):
             problems.add(where, f"write degrees as 60^\\circ (with ^), not 60\\circ: ${latex}$")
         for env in re.findall(r"\\begin\{(\w+)\}", latex):
