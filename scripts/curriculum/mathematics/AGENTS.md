@@ -7,7 +7,7 @@ lesson, and that promise must be literally true.
 
 ## Scope: what you may touch
 
-- Write only inside `scripts/curriculum/mathematics/grade5/`, `grade6/` and
+- Write only inside `scripts/curriculum/mathematics/grade*/` (grade5, grade6, grade7, ...) and
   `scripts/curriculum/mathematics/PROGRESS.md`.
 - Never edit `tools/`, `books.json`, `AGENTS.md`, `services/`, the app, or any other
   subject. If a tool seems wrong, write the problem in `PROGRESS.md` and stop.
