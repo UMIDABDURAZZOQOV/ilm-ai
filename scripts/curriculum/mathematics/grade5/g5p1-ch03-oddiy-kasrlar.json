@@ -83,6 +83,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Natijani qisqartiring",
+          "body": "Bo‘linuvchini suratga, bo‘luvchini maxrajga yozing. Surat va maxrajning umumiy bo‘luvchisi bo‘lsa, kasrni qisqartiring.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Javobni oddiy kasr ko‘rinishida ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "649dbf733ad1248213a182590cab0a74b157a7c703f851fe2d48e048b3924569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -110,6 +134,35 @@
               ],
               "page_text_sha256": [
                 "745788b78ee6cac2cb2cee4a8ba96e4bad3585eb2a81d1b2bde2b6f6b0b2fcc5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Butunlarni ajratish",
+          "problem": "Hisoblang. $5 \\div 2$",
+          "answer": "$2\\frac{1}{2}$",
+          "steps": [
+            "$5 \\div 2 = \\frac{5}{2}$.",
+            "$\\frac{5}{2} = \\frac{4}{2} + \\frac{1}{2} = 2\\frac{1}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "ini ko‘rsating. a) 7 ÷ 4 b) 5 ÷ 2 c) 20 ÷ 9 d) 23 ÷ 6 Javobingizni s"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "649dbf733ad1248213a182590cab0a74b157a7c703f851fe2d48e048b3924569"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -301,6 +354,93 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-12-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. $6 \\div 8$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{4}{3}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{3}{4}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{2}{3}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 \\div 8 = \\frac{6}{8} = \\frac{3}{4}$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$6 \\div 8 = \\frac{6}{8} = \\frac{3}{4}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "lang. a) 4 ÷ 6 b) 3 ÷ 12 c) 6 ÷ 8 d) 2 ÷ 10 3 Javobni aralash son ko"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "649dbf733ad1248213a182590cab0a74b157a7c703f851fe2d48e048b3924569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-12-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "3 metrlik arqon 12 ta teng bo‘lakka bo‘lindi. Bir bo‘lakning uzunligi necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "1/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 \\div 12 = \\frac{3}{12} = \\frac{1}{4}$.",
+            "incorrect": "Uzunlikni bo‘laklar soniga bo‘ling."
+          },
+          "solution": [
+            "$3 \\div 12 = \\frac{3}{12} = \\frac{1}{4}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "3 metrli arqon 12 ta teng bo‘lakka bo‘lingan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "649dbf733ad1248213a182590cab0a74b157a7c703f851fe2d48e048b3924569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -429,6 +569,34 @@
               ],
               "page_text_sha256": [
                 "f908df154b5683361e7958635dd67e28c810681be4b9b1c60717af4ae8895818"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sharbatni taqsimlash",
+          "problem": "3 litr sharbat 4 ta stakanga teng quyildi. Bir stakanda necha litr bor?",
+          "answer": "$0{,}75$ litr",
+          "steps": [
+            "$3 \\div 4 = \\frac{3}{4} = \\frac{75}{100} = 0{,}75$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "3 ℓ apelsin sharbati 4 ta stakanga teng miqdorda quyildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "59e4823459e3c190009267823e0b8a663125156391c3ed06c04a0ff98dcfb3c0"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -621,6 +789,93 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-13-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\frac{11}{20}$ ning o‘nli yozuvini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$0{,}11$"
+            },
+            {
+              "id": "o2",
+              "label": "$0{,}55$"
+            },
+            {
+              "id": "o3",
+              "label": "$0{,}22$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{11}{20} = \\frac{55}{100} = 0{,}55$.",
+            "incorrect": "Maxrajni 100 ga keltiring."
+          },
+          "solution": [
+            "$\\frac{11}{20} = \\frac{55}{100} = 0{,}55$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "d) 11 20 e) 21 50"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "59e4823459e3c190009267823e0b8a663125156391c3ed06c04a0ff98dcfb3c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{21}{50}$ ni o‘nli kasr bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "0.42"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{21}{50} = \\frac{42}{100} = 0{,}42$.",
+            "incorrect": "Surat va maxrajni ikkiga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{21}{50} = \\frac{42}{100} = 0{,}42$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "e) 21 50 f) 6 125"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "59e4823459e3c190009267823e0b8a663125156391c3ed06c04a0ff98dcfb3c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -772,6 +1027,35 @@
               ],
               "page_text_sha256": [
                 "5fb908fb957a4a59e4df5534819500cf49df66b0dec6f3ec5633d6bf99c46c48"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Butunga o‘tadigan yig‘indi",
+          "problem": "Hisoblang. $1\\frac{3}{4} + 1\\frac{2}{3}$",
+          "answer": "$3\\frac{5}{12}$",
+          "steps": [
+            "$\\frac{3}{4} + \\frac{2}{3} = \\frac{9}{12} + \\frac{8}{12} = \\frac{17}{12} = 1\\frac{5}{12}$.",
+            "$1 + 1 + 1\\frac{5}{12} = 3\\frac{5}{12}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Kamolada 1 3 4 ta, Donoda 1 2 3 ta tort bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "e93f7dfbc00ef7bfcfcc73d2cf732ffbd4f62e29bb89367dfaad8bce6944c7e3"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -967,6 +1251,95 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-14-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. $6\\frac{5}{12} - 2\\frac{8}{9}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$4\\frac{19}{36}$"
+            },
+            {
+              "id": "o2",
+              "label": "$3\\frac{19}{36}$"
+            },
+            {
+              "id": "o3",
+              "label": "$3\\frac{17}{36}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\frac{51}{36} - 2\\frac{32}{36} = 3\\frac{19}{36}$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$\\frac{5}{12} = \\frac{15}{36}$ va $\\frac{8}{9} = \\frac{32}{36}$.",
+            "$5\\frac{51}{36} - 2\\frac{32}{36} = 3\\frac{19}{36}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "1 1 3 b) 7 4 12 – 3 1 3 c) 6 5 12 – 2 8 9 3 5 12 ga 2 5 6 va 1 1 4"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "4d2eca50f72839c4a03d89059551512945477c275cd10cb515253f790a23c106"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-14-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\frac{5}{12} + (2\\frac{5}{6} - 1\\frac{1}{4})$",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{5}{12} + 1\\frac{7}{12} = 2$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$2\\frac{5}{6} - 1\\frac{1}{4} = 1\\frac{7}{12}$.",
+            "$\\frac{5}{12} + 1\\frac{7}{12} = 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "3 5 12 ga 2 5 6 va 1 1 4 ning ayirmasini qo‘shing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "4d2eca50f72839c4a03d89059551512945477c275cd10cb515253f790a23c106"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1116,6 +1489,35 @@
               ],
               "page_text_sha256": [
                 "534da3fae54cce6985cbe479a6701e91ed2597c137efb865b6d2290b31457e96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘plamning uch choragi",
+          "problem": "Hisoblang. $\\frac{3}{4} \\times 20$",
+          "answer": "$15$",
+          "steps": [
+            "$20 \\div 4 = 5$.",
+            "$3 \\times 5 = 15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "20 ning 3 4 qismi = ?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "e2a8694258bb6c11219defe1be4871e510da28f167711ccb65bd1e3c6d63854c"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1312,6 +1714,93 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-15-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. $9 \\times \\frac{3}{5}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5\\frac{2}{5}$"
+            },
+            {
+              "id": "o2",
+              "label": "$3\\frac{2}{5}$"
+            },
+            {
+              "id": "o3",
+              "label": "$5\\frac{1}{5}$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9 \\times \\frac{3}{5} = \\frac{27}{5} = 5\\frac{2}{5}$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$9 \\times \\frac{3}{5} = \\frac{27}{5} = 5\\frac{2}{5}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "da ifodalang. a) 3 4 × 7 b) 9 × 3 5 3 Kvadratning tomoni 5 8"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "e2a8694258bb6c11219defe1be4871e510da28f167711ccb65bd1e3c6d63854c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadratning tomoni $\\frac{5}{8}$ m. Perimetri necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "5/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times \\frac{5}{8} = \\frac{20}{8} = \\frac{5}{2}$.",
+            "incorrect": "Bitta tomon uzunligini 4 ga ko‘paytiring."
+          },
+          "solution": [
+            "$4 \\times \\frac{5}{8} = \\frac{20}{8} = \\frac{5}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Kvadratning tomoni 5 8 m ga teng bo‘lsa, uning perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "e2a8694258bb6c11219defe1be4871e510da28f167711ccb65bd1e3c6d63854c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1428,6 +1917,35 @@
             {
               "pdf_page": 73,
               "quote": "4 va 7 3 ning ko‘paytmasini toping. 4 × 7 3 = 28 3 = 9 1 3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "31d8fd85719c3fb46944389d75f998de35a39f89b919d4c54964e87bf937093d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘paytmani aralash son bilan yozish",
+          "problem": "To‘rt guruhning har birida $\\frac{7}{3}$ birlik bor. Natijani aralash son shaklida yozing.",
+          "answer": "$9\\frac{1}{3}$",
+          "steps": [
+            "$4 \\times \\frac{7}{3} = \\frac{28}{3}$.",
+            "$\\frac{28}{3} = \\frac{27}{3} + \\frac{1}{3} = 9\\frac{1}{3}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "4 × 7 3 = 28 3 = 9 1 3"
             }
           ],
           "source_refs": [
@@ -1634,6 +2152,96 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-16-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. $\\frac{7}{3} \\times 6$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$14$"
+            },
+            {
+              "id": "o2",
+              "label": "$42$"
+            },
+            {
+              "id": "o3",
+              "label": "$7$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{42}{3} = 14$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$\\frac{7}{3} \\times 6 = \\frac{42}{3}$.",
+            "$\\frac{42}{3} = 14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Bajaring va o‘rganing Ko‘paytmani toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "31d8fd85719c3fb46944389d75f998de35a39f89b919d4c54964e87bf937093d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-16-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\frac{6}{5} \\times 7$",
+          "answer": {
+            "type": "number",
+            "value": "42/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{6}{5} \\times 7 = \\frac{42}{5}$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$\\frac{6}{5} \\times 7 = \\frac{42}{5}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Bajaring va o‘rganing Ko‘paytmani toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "31d8fd85719c3fb46944389d75f998de35a39f89b919d4c54964e87bf937093d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1715,6 +2323,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Oldindan qisqartirish",
+          "body": "Bitta kasrning surati va ikkinchi kasrning maxrajida umumiy bo‘luvchi bo‘lsa, ikkalasini shu songa bo‘ling. Keyin qolgan sonlarni ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Kasrni qisqarmas ko‘rinishga keltiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "57cd318d54dd4ecfc02f0fef2abdb5b04345c798b886c26c580dd7e80829b4e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -1742,6 +2374,34 @@
               ],
               "page_text_sha256": [
                 "57cd318d54dd4ecfc02f0fef2abdb5b04345c798b886c26c580dd7e80829b4e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘yalgan qismning ulushi",
+          "problem": "Qog‘ozning $\\frac{1}{3}$ qismi bo‘yalgan. Akmal bo‘yalgan joyning $\\frac{2}{3}$ qismini shtrixladi. Butun qog‘ozning qaysi qismi shtrixlangan?",
+          "answer": "$\\frac{2}{9}$",
+          "steps": [
+            "$\\frac{1}{3} \\times \\frac{2}{3} = \\frac{2}{9}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "bo‘yalgan qog‘ozning 2 3 qismini qizil rang bilan shtrixladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "3d7ea240a894ecc4bd1ff25475d1ed4e308a045dd3c4e6b51f51b19153145f3c"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1933,6 +2593,93 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-17-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kvadratning tomoni $\\frac{4}{5}$ m. Yuzi necha kvadrat metr?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{8}{10}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{16}{25}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{16}{5}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{4}{5} \\times \\frac{4}{5} = \\frac{16}{25}$.",
+            "incorrect": "Ikki teng tomonni ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{4}{5} \\times \\frac{4}{5} = \\frac{16}{25}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Tomoni 4 5 m bo‘lgan kvadratning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "faa1e2d9d0d3c9f32e2925012d122a6a14e5762e598ad8dcce8c8061016de772"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-17-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{4}{5}$ kg uzumning $\\frac{3}{8}$ qismi yeyildi. Necha kilogramm uzum yeyilgan?",
+          "answer": {
+            "type": "number",
+            "value": "3/10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{4}{5} \\times \\frac{3}{8} = \\frac{12}{40} = \\frac{3}{10}$.",
+            "incorrect": "Berilgan massani yeyilgan ulushga ko‘paytiring."
+          },
+          "solution": [
+            "$\\frac{4}{5} \\times \\frac{3}{8} = \\frac{12}{40} = \\frac{3}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Zafar uzumning 3 8 qismini yedi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "57cd318d54dd4ecfc02f0fef2abdb5b04345c798b886c26c580dd7e80829b4e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -2018,6 +2765,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Ko‘paytirishdan oldin qisqartiring",
+          "body": "Surat va maxrajda umumiy bo‘luvchi borligini tekshiring. Masalan, 8 bilan 4 ni 4 ga qisqartirgach, 8 o‘rnida 2 qoladi.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "2-usul 3 4 × 8 7 = 3 × 2 7 = 6 7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "ecd5905512d9e227cb7a1608fb47046b7e9e7bb3c953024ce64ed38843805749"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2033,6 +2804,35 @@
             {
               "pdf_page": 79,
               "quote": "3 4 × 8 7 = 3 × 8 4 × 7 = 24 28 = 6 7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "ecd5905512d9e227cb7a1608fb47046b7e9e7bb3c953024ce64ed38843805749"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Besh chorakning uchdan biri",
+          "problem": "Hisoblang. $\\frac{5}{4} \\times \\frac{1}{3}$",
+          "answer": "$\\frac{5}{12}$",
+          "steps": [
+            "$5 \\times 1 = 5$ va $4 \\times 3 = 12$.",
+            "$\\frac{5}{4} \\times \\frac{1}{3} = \\frac{5}{12}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "1 5 4 × 1 3 ning qiymatini toping."
             }
           ],
           "source_refs": [
@@ -2236,6 +3036,96 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-18-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. $\\frac{3}{5} \\times \\frac{8}{5}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{24}{25}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{11}{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{24}{10}$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{3}{5} \\times \\frac{8}{5} = \\frac{24}{25}$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$\\frac{3}{5} \\times \\frac{8}{5} = \\frac{24}{25}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Ko‘paytmani toping. Javoblarni oddiy kasr ko‘rinishida yozing."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "ecd5905512d9e227cb7a1608fb47046b7e9e7bb3c953024ce64ed38843805749"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\frac{14}{9} \\times \\frac{3}{7}$",
+          "answer": {
+            "type": "number",
+            "value": "2/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{42}{63} = \\frac{2}{3}$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$\\frac{14}{9} \\times \\frac{3}{7} = \\frac{42}{63}$.",
+            "$\\frac{42}{63} = \\frac{2}{3}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Ko‘paytmani toping. Javoblarni oddiy kasr ko‘rinishida yozing."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "ecd5905512d9e227cb7a1608fb47046b7e9e7bb3c953024ce64ed38843805749"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -2307,6 +3197,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Umumiy bo‘luvchilar",
+          "body": "Ko‘paytirishdan oldin suratdagi sonni maxrajdagi umumiy bo‘luvchiga ega son bilan qisqartiring. Bu hisobdagi sonlarni kichraytiradi.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "6 × 8 4 × 3 = 48 12 = 4 1-usul 6 4 × 8 3 = 6 4 × 8 3 = 4 2 1 2 1"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "329d1ba42ecba4a77fdfd0ea8facf1bd4d13931a89e4475424b3dbba9d7b1d1e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2322,6 +3236,35 @@
             {
               "pdf_page": 80,
               "quote": "6 4 × 8 3 = 6 × 8 4 × 3 = 48 12 = 4"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "329d1ba42ecba4a77fdfd0ea8facf1bd4d13931a89e4475424b3dbba9d7b1d1e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘paytmani aralash son bilan yozish",
+          "problem": "Hisoblang. $\\frac{5}{4} \\times \\frac{3}{2}$",
+          "answer": "$1\\frac{7}{8}$",
+          "steps": [
+            "$\\frac{5}{4} \\times \\frac{3}{2} = \\frac{15}{8}$.",
+            "$\\frac{15}{8} = \\frac{8}{8} + \\frac{7}{8} = 1\\frac{7}{8}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "2 5 4 × 3 2 ko‘paytmani toping."
             }
           ],
           "source_refs": [
@@ -2525,6 +3468,95 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-19-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. $\\frac{6}{5} \\times \\frac{10}{3}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$4$"
+            },
+            {
+              "id": "o2",
+              "label": "$2$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{5}{3}$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{60}{15} = 4$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$\\frac{6}{5} \\times \\frac{10}{3} = \\frac{60}{15}$.",
+            "$\\frac{60}{15} = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "a) 9 8 va 4 3 b) 6 5 va 10 3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "329d1ba42ecba4a77fdfd0ea8facf1bd4d13931a89e4475424b3dbba9d7b1d1e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang. $\\frac{18}{7} \\times \\frac{21}{4}$",
+          "answer": {
+            "type": "number",
+            "value": "27/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{378}{28} = \\frac{27}{2}$.",
+            "incorrect": "Amalni bajaring va natijani soddalashtiring."
+          },
+          "solution": [
+            "$\\frac{18}{7} \\times \\frac{21}{4} = \\frac{378}{28}$.",
+            "$\\frac{378}{28} = \\frac{27}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "5 × 10 3 = 12 5 × 3 4 = 18 7 × 21 4 = 2-to‘plam 9 8 × 2 3 ="
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "83801c2dbd1c2a6be0986177b528a442918c066ce268fcdb99961ffa9375179f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -2598,6 +3630,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Ikki natijani qo‘shish",
+          "body": "Butun va kasr qismlarini alohida ko‘paytirgach, ikkala natijani qo‘shing. Kasr qismidan yana butun chiqsa, uni ham qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "3-qadam Topilgan ko‘paytmalarni qo‘shing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "47175a0a1bd5f94984004176f937cff59a32c76e24dd09fdc75f4cded8096b84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2626,6 +3682,35 @@
               ],
               "page_text_sha256": [
                 "47175a0a1bd5f94984004176f937cff59a32c76e24dd09fdc75f4cded8096b84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadratning to‘rt tomoni",
+          "problem": "Kvadrat tomoni $3\\frac{3}{4}$ m. Perimetri qancha?",
+          "answer": "15 m",
+          "steps": [
+            "$3\\frac{3}{4} = \\frac{15}{4}$.",
+            "$\\frac{15}{4} \\times 4 = 15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Tomoni 3 3 4 m bo‘lgan kvadratning perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3a438c2dc213e61b2dbdfe9dd00988da3bdc067eee4039be68254273de557eb"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -2825,6 +3910,95 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-20-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Har biri $1\\frac{1}{2}$ litr sig‘adigan 15 ta idishga jami qancha suv sig‘adi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$15\\frac{1}{2}$ litr"
+            },
+            {
+              "id": "o2",
+              "label": "$22\\frac{1}{2}$ litr"
+            },
+            {
+              "id": "o3",
+              "label": "$30$ litr"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 \\times \\frac{3}{2} = \\frac{45}{2} = 22\\frac{1}{2}$.",
+            "incorrect": "Aralash sonni noto‘g‘ri kasrga aylantiring."
+          },
+          "solution": [
+            "$15 \\times \\frac{3}{2} = \\frac{45}{2} = 22\\frac{1}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Idishning sig‘imi 1 1 2 ℓ."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "bdca21caa071b243dec97560afb042842ff30326136547b4ac81bc3c705b5287"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-20-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir kilogramm shirinlik 60 000 so‘m. $3\\frac{1}{2}$ kilogramm necha so‘m turadi?",
+          "answer": {
+            "type": "number",
+            "value": "210000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180\\,000 + 30\\,000 = 210\\,000$.",
+            "incorrect": "Uch kilogramm va yarim kilogramm narxlarini qo‘shing."
+          },
+          "solution": [
+            "$3 \\times 60\\,000 = 180\\,000$.",
+            "$\\frac{1}{2} \\times 60\\,000 = 30\\,000$.",
+            "$180\\,000 + 30\\,000 = 210\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "3 1 2 kg shirinlikning narxi qancha?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "bdca21caa071b243dec97560afb042842ff30326136547b4ac81bc3c705b5287"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -2919,6 +4093,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Ulush qaysi butunga tegishli?",
+          "body": "Avval bo‘yalmagan qismni butun tasmaga nisbatan yozing. Keyingi ko‘paytma ham butun tasmaga nisbatan ulushni beradi.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Tasmaning bo‘yalmagan qismining 1 2 qismi = 3 4 × 1 2 = 3 8"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "311271300cf81c56d413dc17b7aef88ac90cc2960ce5f309eb49375cdb298dee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2935,6 +4133,35 @@
             {
               "pdf_page": 86,
               "quote": "Tasmaning 1 6 qismi sariq rangga bo‘yalgan. Tasmaning bo‘yalmagan qismining 2 5 qismini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "311271300cf81c56d413dc17b7aef88ac90cc2960ce5f309eb49375cdb298dee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘yalmagan qismning yarmi",
+          "problem": "Tasmaning choragi bo‘yaldi. Bo‘yalmagan qismining yarmi butun tasmaning qancha qismi?",
+          "answer": "$\\frac{3}{8}$",
+          "steps": [
+            "$1 - \\frac{1}{4} = \\frac{3}{4}$.",
+            "$\\frac{3}{4} \\times \\frac{1}{2} = \\frac{3}{8}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Tasmaning 1 4 qismi bo‘yalgan bo‘lsa, bo‘yalmagan qismining 1 2 qismini toping."
             }
           ],
           "source_refs": [
@@ -3145,6 +4372,97 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-21-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tasmaning $\\frac{1}{3}$ qismi bo‘yaldi. Bo‘yalmagan qismining yarmi butun tasmaning qancha qismi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{1}{6}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{1}{3}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{2}{3}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$.",
+            "incorrect": "Avval bo‘yalmagan qismini toping."
+          },
+          "solution": [
+            "$1 - \\frac{1}{3} = \\frac{2}{3}$.",
+            "$\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Tasmaning 1 4 qismi bo‘yalgan bo‘lsa, bo‘yalmagan qismining 1 2 qismini toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "311271300cf81c56d413dc17b7aef88ac90cc2960ce5f309eb49375cdb298dee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-21-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tasmaning $\\frac{1}{6}$ qismi bo‘yaldi. Bo‘yalmagan qismining yarmi butun tasmaning qancha qismi?",
+          "answer": {
+            "type": "number",
+            "value": "5/12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{5}{6} \\times \\frac{1}{2} = \\frac{5}{12}$.",
+            "incorrect": "Bir butundan bo‘yalgan ulushni ayiring, keyin yarmisini toping."
+          },
+          "solution": [
+            "$1 - \\frac{1}{6} = \\frac{5}{6}$.",
+            "$\\frac{5}{6} \\times \\frac{1}{2} = \\frac{5}{12}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Tasmaning 1 4 qismi bo‘yalgan bo‘lsa, bo‘yalmagan qismining 1 2 qismini toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "311271300cf81c56d413dc17b7aef88ac90cc2960ce5f309eb49375cdb298dee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -3266,6 +4584,36 @@
             {
               "pdf_page": 87,
               "quote": "U ovqatlanishga jami pulining qancha qismini sarflagan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "2421822fec2cf014edb23206fb1a539fdef938ad0360e58ea85f51e2ceebf7ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki xarajatdan keyin",
+          "problem": "Sardorda 60 000 so‘m bor. U pulining $\\frac{1}{5}$ qismini simkartaga, undan qolgan pulning yarmini batareykaga sarfladi. Qancha puli qoldi?",
+          "answer": "24 000 so‘m",
+          "steps": [
+            "$1 - \\frac{1}{5} = \\frac{4}{5}$.",
+            "Qolgan pulning yarmi $\\frac{4}{5} \\times \\frac{1}{2} = \\frac{2}{5}$.",
+            "$60\\,000 \\times \\frac{2}{5} = 24\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Sardorning jami 60 000 so‘m puli bor edi."
             }
           ],
           "source_refs": [
@@ -3477,6 +4825,95 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-22-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "480 nafar o‘quvchining $\\frac{3}{5}$ qismi qiz. O‘g‘il bolalarning $\\frac{1}{4}$ qismi ko‘zoynak taqadi. Nechta o‘g‘il bola ko‘zoynak taqmaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "48"
+            },
+            {
+              "id": "o2",
+              "label": "144"
+            },
+            {
+              "id": "o3",
+              "label": "192"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $192 \\times \\frac{3}{4} = 144$.",
+            "incorrect": "Avval o‘g‘il bolalar sonini toping."
+          },
+          "solution": [
+            "$480 \\times \\frac{2}{5} = 192$.",
+            "$192 \\times \\frac{3}{4} = 144$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Nechta o‘g‘il bola ko‘zoynak taqmaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "1330dc35ac97b704c161681fbd32bbcf559e9172bd5c564b3669050bbc73b380"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-22-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘rtta bankaning har birida $1\\frac{1}{2}$ litr sharbat bor. Hammasi bir litrlik idishlarga to‘ldirilib, idishlar 9000 so‘mdan sotildi. Jami necha so‘m tushdi?",
+          "answer": {
+            "type": "number",
+            "value": "54000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 \\times 9000 = 54\\,000$ so‘m.",
+            "incorrect": "Avval necha litr sharbat borligini toping."
+          },
+          "solution": [
+            "$4 \\times 1\\frac{1}{2} = 6$ litr.",
+            "$6 \\times 9000 = 54\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Jasur aka sharbatni jami qancha pulga sotgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "42d67b3c5206a9cbd973f7f17a92690b131a1804318d52306b4ec23fe4f04b4f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -3564,6 +5001,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Natijani butun sinf bilan solishtiring",
+          "body": "Suzishni biladigan qizlar va o‘g‘il bolalar sonini qo‘shing. Ulushni topish uchun yig‘indini sinfdagi jami o‘quvchilar soniga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Agar o‘g‘il bolalarning 1 2 qismi va qizlarning 3 8 qismi suzishni bilsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "bc80ba29a2d2095570a51bd27c2b444d1d06f8f8b6c7e057d8c0479ce574fd2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -3580,6 +5041,36 @@
             {
               "pdf_page": 92,
               "quote": "a) O‘quvchilarning qancha qismi suzishni biladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "bc80ba29a2d2095570a51bd27c2b444d1d06f8f8b6c7e057d8c0479ce574fd2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Suzishni biladiganlar ulushi",
+          "problem": "Sinfda 40 nafar o‘quvchi bor. Ularning $\\frac{2}{5}$ qismi qizlar. O‘g‘il bolalarning yarmi va qizlarning $\\frac{3}{8}$ qismi suzishni biladi. Sinfning qancha qismi suzishni biladi?",
+          "answer": "$\\frac{9}{20}$",
+          "steps": [
+            "$40 \\times \\frac{2}{5} = 16$ qiz, $40 - 16 = 24$ o‘g‘il bola.",
+            "$16 \\times \\frac{3}{8} = 6$ va $24 \\times \\frac{1}{2} = 12$.",
+            "$\\frac{18}{40} = \\frac{9}{20}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Agar o‘g‘il bolalarning 1 2 qismi va qizlarning 3 8 qismi suzishni bilsa"
             }
           ],
           "source_refs": [
@@ -3779,6 +5270,98 @@
             {
               "pdf_page": 92,
               "quote": "Sinfda 40 nafar o‘quvchi bo‘lib, ularning 2 5 qismini qizlar tashkil etadi. Agar o‘g‘il bolalarning 1 2 qismi va qizlarning 3 8 qismi suzishni bilsa"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "bc80ba29a2d2095570a51bd27c2b444d1d06f8f8b6c7e057d8c0479ce574fd2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-23-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sinfda 80 nafar o‘quvchi bor. Ularning $\\frac{2}{5}$ qismi qizlar. O‘g‘il bolalarning yarmi va qizlarning $\\frac{3}{8}$ qismi suzishni biladi. Nechta o‘quvchi suzishni biladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "24"
+            },
+            {
+              "id": "o2",
+              "label": "36"
+            },
+            {
+              "id": "o3",
+              "label": "44"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $32 \\times \\frac{3}{8} + 48 \\times \\frac{1}{2} = 12 + 24 = 36$.",
+            "incorrect": "Ikki guruh uchun ulushlarni alohida hisoblang."
+          },
+          "solution": [
+            "Qizlar soni 32, o‘g‘il bolalar soni 48.",
+            "$32 \\times \\frac{3}{8} + 48 \\times \\frac{1}{2} = 12 + 24 = 36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Agar o‘g‘il bolalarning 1 2 qismi va qizlarning 3 8 qismi suzishni bilsa"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "bc80ba29a2d2095570a51bd27c2b444d1d06f8f8b6c7e057d8c0479ce574fd2b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-23-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sinfda 120 nafar o‘quvchi bor. Ularning $\\frac{2}{5}$ qismi qizlar. O‘g‘il bolalarning yarmi va qizlarning $\\frac{3}{8}$ qismi suzishni biladi. Nechta o‘quvchi suzishni bilmaydi?",
+          "answer": {
+            "type": "number",
+            "value": "66"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $120 - 54 = 66$.",
+            "incorrect": "Suzishni biladiganlar sonini jamidan ayiring."
+          },
+          "solution": [
+            "Qizlar soni 48, o‘g‘il bolalar soni 72.",
+            "$48 \\times \\frac{3}{8} + 72 \\times \\frac{1}{2} = 18 + 36 = 54$.",
+            "$120 - 54 = 66$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Agar o‘g‘il bolalarning 1 2 qismi va qizlarning 3 8 qismi suzishni bilsa"
             }
           ],
           "variant_of_book_task": true,
