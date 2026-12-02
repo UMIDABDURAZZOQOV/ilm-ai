@@ -222,14 +222,14 @@ def test_released_api_lists_and_runs_math_and_fails_closed_without_rows(released
     assert math_row["completed"] == 1
     # Next grade imported ahead of its code: the app keeps working and hides it.
     with factory() as db:
-        db.add(MathLesson(key="math-7-p1-01-r1", subject="matematika", grade=7, sequence=1,
-                          revision=1, topic_id="math-7-p1-01-r1", content_sha256="0" * 64,
+        db.add(MathLesson(key="math-8-p1-01-r1", subject="matematika", grade=8, sequence=1,
+                          revision=1, topic_id="math-8-p1-01-r1", content_sha256="0" * 64,
                           title="Kelajak darsi", content={"source_refs": []}))
         db.commit()
     later = client.get("/mobile/skills/subjects")
     assert later.status_code == 200, later.text
     math_now = next(s for s in later.json() if s["slug"] == "matematika")
-    assert 7 not in math_now["grades"]
+    assert 8 not in math_now["grades"] and 7 in math_now["grades"]
 
 
 def test_rows_imported_ahead_of_their_code_stay_unpublished(math_db, monkeypatch):
