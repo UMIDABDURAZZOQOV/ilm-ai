@@ -220,6 +220,13 @@ def test_released_api_lists_and_runs_math_and_fails_closed_without_rows(released
     profile = client.get(f"/mobile/skills/{account['user_id']}/profile").json()
     math_row = next(s for s in profile["subjects"] if s["slug"] == "matematika")
     assert math_row["completed"] == 1
+    # The released grade 7 card whose "\times" lost its backslash to JSON is
+    # served repaired through the real route (which re-reads the snapshot).
+    seventh = client.post("/mobile/v2/matematika/lessons/math-7-p1-01-r1/start",
+                          json={"assessment_version": 2, "request_id": str(uuid4())})
+    assert seventh.status_code == 200, seventh.text
+    card = seventh.json()["content"]["cards"][0]["body"]
+    assert card.startswith("$12=3" + "\\" + "times4$") and "\t" not in card, card
     # Next grade imported ahead of its code: the app keeps working and hides it.
     with factory() as db:
         db.add(MathLesson(key="math-8-p1-01-r1", subject="matematika", grade=8, sequence=1,

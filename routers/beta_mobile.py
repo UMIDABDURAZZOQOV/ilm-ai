@@ -322,8 +322,10 @@ def create_router(prefix, db_dependency):
         from copy import deepcopy
         from services.models import StudySession
         snapshot = db.get(StudySession,result['attempt_id']).questions['content']
+        # repair_tex: a TeX backslash that a JSON escape ate is served back.
+        from services.math_curriculum import repair_tex
         result = dict(result, content=dict(result['content'], **{
-            field:deepcopy(snapshot.get(field,[])) for field in ('cards','formulas','examples','reflections')}))
+            field:repair_tex(deepcopy(snapshot.get(field,[]))) for field in ('cards','formulas','examples','reflections')}))
         if result.get('result') is not None:
             result = dict(result, result=completion_presentation(db, result['result']))
         return result
