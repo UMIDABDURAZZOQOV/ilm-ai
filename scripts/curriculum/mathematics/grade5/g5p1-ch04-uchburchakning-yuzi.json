@@ -287,6 +287,35 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Asosga mos balandlik",
+          "problem": "$WXY$ uchburchakda $XY$ asos. $W$ dan tushirilgan perpendikulyar $XY$ ni $Z$ da kesadi. Balandlik qaysi kesma?",
+          "answer": "$WZ$",
+          "steps": [
+            "Asos qarshisidagi uch $W$.",
+            "$WZ$ asosga tik, demak u balandlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "WZ uning balandligi hisoblanadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "377ee622a08e4173312c2a778488b816c72b9baa5b3fa4f756cf997b70013002"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "assessments": [
@@ -504,6 +533,80 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-24-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakda $AB$ va $BC$ o‘zaro perpendikulyar. Ular orasidagi burchak necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perpendikulyar tomonlar orasida to‘g‘ri burchak hosil bo‘ladi. U $90^\\circ$ ga teng.",
+            "incorrect": "Perpendikulyar chiziqlar qanday burchak hosil qilishini eslang."
+          },
+          "solution": [
+            "Perpendikulyar tomonlar orasida to‘g‘ri burchak hosil bo‘ladi. U $90^\\circ$ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "AB va BC tomonlar o‘zaro perpendikulyar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "5373aa16552cea7e44a7a6ee77adda41774da103ad5d87786978e0131234a147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-24-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadratning bitta diagonali kvadratni nechta uchburchakka ajratadi?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Diagonal qarama-qarshi uchlarni tutashtiradi. Uning ikki tomonida bittadan uchburchak bor.",
+            "incorrect": "Diagonalning ikki tomoniga qarang."
+          },
+          "solution": [
+            "Diagonal qarama-qarshi uchlarni tutashtiradi. Uning ikki tomonida bittadan uchburchak bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Shu sahifadagi to‘g‘ri to‘rtburchak yoki kvadratda AC kesma o‘tkazsangiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "5373aa16552cea7e44a7a6ee77adda41774da103ad5d87786978e0131234a147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -676,6 +779,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Bir xil asos va balandlik",
+          "body": "Mos to‘g‘ri to‘rtburchakning tomonlari uchburchakning asosi va shu asosga mos balandligiga teng. Uchburchak yuzini topish uchun shu to‘rtburchak yuzini ikkiga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Uchburchakning yuzi unga mos to‘g‘ri to‘rtburchak yuzining yarmiga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "414851ce3479349c9a115e84618e87483bd27f9bbed8ffe70f2510b7976e2dfe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -704,6 +831,35 @@
               ],
               "page_text_sha256": [
                 "53bad0a4484b1432f48f7f7c7ef9b7ee0cde465c77d6219c40f538985a94f654"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mos to‘g‘ri to‘rtburchak",
+          "problem": "Uchburchakka mos to‘g‘ri to‘rtburchakning o‘lchamlari 2 cm va 4 cm. Uchburchakning yuzi qancha?",
+          "answer": "4 kvadrat santimetr",
+          "steps": [
+            "$2 \\times 4 = 8$. Bu to‘g‘ri to‘rtburchakning yuzi.",
+            "$8 \\div 2 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "EGK uchburchak yuzi = 1 2 × JFGK to‘g‘ri to‘rtburchak yuzi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "414851ce3479349c9a115e84618e87483bd27f9bbed8ffe70f2510b7976e2dfe"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -901,6 +1057,95 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-25-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Asosi 24 cm va balandligi 10 cm bo‘lgan uchburchak yuzini qaysi ifoda beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$24 \\times 10$"
+            },
+            {
+              "id": "o2",
+              "label": "$24 \\times 10 \\div 2$"
+            },
+            {
+              "id": "o3",
+              "label": "$(24 + 10) \\div 2$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval $24 \\times 10$ ni, keyin natijaning yarmini hisoblang.",
+            "incorrect": "Uchburchak yuzi mos to‘g‘ri to‘rtburchak yuzining yarmidir."
+          },
+          "solution": [
+            "Avval $24 \\times 10$ ni, keyin natijaning yarmini hisoblang."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "Uchburchakning yuzi = 1 2 × asosi × balandligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "398703e1975fa686453311152d5ae433b4d6a84d51457678c103f652e4912406"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-25-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchakning asosi 12 cm, mos balandligi 5 cm. Yuzi necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 \\div 2 = 30$.",
+            "incorrect": "Asosni balandlikka ko‘paytirib, ikkiga bo‘ling."
+          },
+          "solution": [
+            "$12 \\times 5 = 60$.",
+            "$60 \\div 2 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "Uchburchakning yuzini toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "398703e1975fa686453311152d5ae433b4d6a84d51457678c103f652e4912406"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1046,6 +1291,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Kesmaning yetishmagan uzunligi",
+          "body": "Asos uzunligi berilmagan bo‘lsa, butun kesmadan ma’lum bo‘lakni ayiring. Shundan keyin uchburchak yuzini toping.",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "MN kesma KMN uchburchakning asosidir. MN = 16 – 7 = 9 (cm)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "bee60077db15a444352731485273dcb6a402d70ea3073702cba26c397f7e140f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -1076,6 +1345,36 @@
               ],
               "page_text_sha256": [
                 "36a0045a2d75cfb84de68cce98b2e3771d95ef17e9293abf151fe73a123490b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uchta qismning yuzi",
+          "problem": "Shakl asosi 5 cm, balandligi 3 cm bo‘lgan uchburchak va tomonlari 15 cm ga 5 cm hamda 5 cm ga 3 cm bo‘lgan ikkita to‘g‘ri to‘rtburchakdan iborat. Qismlar ustma-ust tushmaydi. Jami yuzi qancha?",
+          "answer": "$97{,}5$ kvadrat santimetr",
+          "steps": [
+            "$5 \\times 3 \\div 2 = 7{,}5$.",
+            "$15 \\times 5 = 75$ va $5 \\times 3 = 15$.",
+            "$7{,}5 + 75 + 15 = 97{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Shaklning yuzi = 7,5 + 75 + 15 = 97,5 (cm2)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "bee60077db15a444352731485273dcb6a402d70ea3073702cba26c397f7e140f"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1275,6 +1574,97 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-26-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Butun to‘g‘ri to‘rtburchak yuzi 60 kvadrat santimetr. 12 kvadrat santimetrli uchburchak kesib olindi. Qolgan shakl yuzi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "48"
+            },
+            {
+              "id": "o2",
+              "label": "54"
+            },
+            {
+              "id": "o3",
+              "label": "72"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 - 12 = 48$.",
+            "incorrect": "Butun shakl yuzidan kesib olingan qism yuzini ayiring."
+          },
+          "solution": [
+            "$60 - 12 = 48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "PQRS to‘g‘ri to‘rtburchakning yuzi = 10 × 6 = 60 (cm2)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "36a0045a2d75cfb84de68cce98b2e3771d95ef17e9293abf151fe73a123490b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-26-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Shakl tomoni 6 m bo‘lgan kvadrat, o‘lchamlari 6 m va 4 m bo‘lgan to‘g‘ri to‘rtburchak hamda asosi 4 m, balandligi 3 m bo‘lgan uchburchakdan iborat. Qismlar ustma-ust tushmaydi. Jami yuzi necha kvadrat metr?",
+          "answer": {
+            "type": "number",
+            "value": "66"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36 + 24 + 6 = 66$.",
+            "incorrect": "Uchala qism yuzini alohida hisoblang va qo‘shing."
+          },
+          "solution": [
+            "$6 \\times 6 = 36$.",
+            "$6 \\times 4 = 24$.",
+            "$4 \\times 3 \\div 2 = 6$.",
+            "$36 + 24 + 6 = 66$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Uchburchak, to‘g‘ri to‘rtburchak va kvadratdan tashkil topgan shaklning yuzini toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "7857a348f18f8928fe5befac748ddf0e655806b8c0a62ed1627a06c4db7e78de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1394,6 +1784,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Yarim kvadrat",
+          "body": "Kichik kvadratning ochiq qismi uning yuzining yarmiga teng. Ochiq qism yuzini katta kvadrat yuziga qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "kichkina kvadratning yarmi katta kvadrat bilan yopildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6ec1f3fce1179b7c9a9d79078d1c88940ef9ef29859c36cd07a6b35e3da8a92c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -1412,6 +1826,36 @@
               "quote": "C shaklda ko‘rsatilgan kvadratni 4 ta teng uchburchakka bo‘la olasizmi? Har bir uchburchakning yuzi nechaga teng?"
             }
           ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6ec1f3fce1179b7c9a9d79078d1c88940ef9ef29859c36cd07a6b35e3da8a92c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘rtta teng qism",
+          "problem": "Tomoni 8 cm bo‘lgan kvadrat to‘rtta teng uchburchakka ajratildi. Bitta uchburchakning yuzi qancha?",
+          "answer": "16 kvadrat santimetr",
+          "steps": [
+            "$8 \\times 8 = 64$.",
+            "$64 \\div 4 = 16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Har bir uchburchakning yuzi nechaga teng?"
+            }
+          ],
+          "figure": "f1",
           "source_refs": [
             {
               "book_id": "math-uz-g5-p1",
@@ -1609,6 +2053,99 @@
             {
               "pdf_page": 112,
               "quote": "C shaklni hosil qilish uchun rasmda ko‘rsatilganidek kichkina kvadratning yarmi katta kvadrat bilan yopildi."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6ec1f3fce1179b7c9a9d79078d1c88940ef9ef29859c36cd07a6b35e3da8a92c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-27-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Katta kvadratning tomoni 9 cm, kichik kvadratniki 4 cm. Kichik kvadratning yarmi katta kvadrat bilan yopildi. Hosil bo‘lgan shaklning yuzi necha kvadrat santimetr?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "81"
+            },
+            {
+              "id": "o2",
+              "label": "89"
+            },
+            {
+              "id": "o3",
+              "label": "97"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $81 + 8 = 89$.",
+            "incorrect": "Katta kvadrat yuziga kichik kvadratning ochiq yarmi yuzini qo‘shing."
+          },
+          "solution": [
+            "$9 \\times 9 = 81$.",
+            "$4 \\times 4 \\div 2 = 8$.",
+            "$81 + 8 = 89$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Hosil bo‘lgan C shaklning yuzini toping."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6ec1f3fce1179b7c9a9d79078d1c88940ef9ef29859c36cd07a6b35e3da8a92c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-27-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomoni 12 cm bo‘lgan kvadrat ikkala diagonali bo‘ylab teng uchburchaklarga ajratildi. Har birining yuzi necha kvadrat santimetr?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $144 \\div 4 = 36$.",
+            "incorrect": "Kvadrat yuzini teng uchburchaklar soniga bo‘ling."
+          },
+          "solution": [
+            "$12 \\times 12 = 144$.",
+            "$144 \\div 4 = 36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Har bir uchburchakning yuzi nechaga teng?"
             }
           ],
           "variant_of_book_task": true,

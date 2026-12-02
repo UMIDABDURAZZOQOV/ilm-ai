@@ -29,3 +29,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g7-p1 ch03 Sonlarni yaxlitlash va chamalash — 4 lessons (13–16), PDF 71–94 read. Skipped picture-only scale comparisons without recoverable dimensions. The published PDF ends with this chapter’s review and journal prompts.
 - math-uz-g5-p1 ch02 Sonlar ustida to‘rt amal — Enrichment verified for 8 lessons, PDF 17–48 read. Added worked examples and exercises from the existing lesson pages.
 - math-uz-g5-p1 ch03 Oddiy kasrlar — Enrichment verified for 12 lessons, PDF 49–92 read. Added worked examples and fraction practice, with numerical variants for short source sections.
+- math-uz-g5-p1 ch04 Uchburchakning yuzi — Enrichment verified for 4 lessons, PDF 93–112 read. Added area and perpendicularity practice. Used given dimensions or explicit variants where diagram details were unclear.
