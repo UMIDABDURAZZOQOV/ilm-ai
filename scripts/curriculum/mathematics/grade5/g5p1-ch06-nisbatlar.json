@@ -136,6 +136,34 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Hajmlarni solishtirish",
+          "problem": "Olma sharbati 5 litr, apelsin sharbati 2 litr. Olma sharbatining apelsin sharbatiga nisbati qanday?",
+          "answer": "$5:2$",
+          "steps": [
+            "Birinchi had olma sharbatining 5 litriga, ikkinchi had apelsin sharbatining 2 litriga mos keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Olma sharbati hajmining apelsin sharbati hajmiga nisbati 5 : 2."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "1e10a70bfa9d3f7a717fc60066deff8a1365675bde3e885d4e40e53c41ea9e6f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "assessments": [
@@ -350,6 +378,81 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-36-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "3 paket olma va 4 paket apelsin bor. Apelsin paketlarining jami paketlarga nisbati $4:\\square$ bo‘lsa, bo‘sh joyga qaysi son yoziladi?",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 + 4 = 7$ paket. Nisbat $4:7$.",
+            "incorrect": "Jami paketlar uchun olma va apelsin paketlarini qo‘shing."
+          },
+          "solution": [
+            "$3 + 4 = 7$ paket. Nisbat $4:7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Apelsin paketi sonining jami mevalar paketi soniga nisbati qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "f04d9ace6f2d2e149c2f339029879475a9b47713def7978b4a771b34c57a1145"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-36-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning bo‘yi 13 cm, eni 8 cm. Bo‘yining perimetriga nisbati $13:\\square$. Bo‘sh joyga qaysi son yoziladi?",
+          "answer": {
+            "type": "number",
+            "value": "42"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nisbat $13:42$.",
+            "incorrect": "To‘rtala tomon uzunligini qo‘shib, perimetrni toping."
+          },
+          "solution": [
+            "$2 \\times (13 + 8) = 42$ cm.",
+            "Nisbat $13:42$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "To‘g‘ri to‘rtburchak bo‘yining perimetriga nisbati"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "02d3c7eecf80896eac2c5aac17037b9f135241e2389cb1c015c91bbbb4e44ba0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -509,6 +612,35 @@
               ],
               "page_text_sha256": [
                 "33684f71c00cd698319aa2f6f0ff73cea8c284cadcfa0db89933fa6fcce3b320"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bosqichma-bosqich qisqartirish",
+          "problem": "$4:8$ nisbatini qisqarmas shaklda yozing.",
+          "answer": "$1:2$",
+          "steps": [
+            "Ikkala hadni 2 ga bo‘ling: $2:4$.",
+            "Yana 2 ga bo‘ling: $1:2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "4 4 : 8 = 1 : 2 ÷ 2 ÷ 2 4 : 8 = 2 : 4 = 1 : 2 1 bo‘lak 1 bo‘lak Demak,"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "54ba873ec0a252266d5d11dcac7ce6b3834a39d7cdbfea4dd094fd875d7d2ba4"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -717,6 +849,95 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-37-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$15:18$ ning qisqarmas shaklini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$3:6$"
+            },
+            {
+              "id": "o2",
+              "label": "$5:6$"
+            },
+            {
+              "id": "o3",
+              "label": "$6:5$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qisqarmas nisbat $5:6$.",
+            "incorrect": "Ikkala hadni 3 ga bo‘ling."
+          },
+          "solution": [
+            "$15 \\div 3 = 5$ va $18 \\div 3 = 6$.",
+            "Qisqarmas nisbat $5:6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "b) 15 : 18 c) 24 : 36"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "fe6d5749bc6878032343dea452cfdbac571b4cc036bf4242fa47c2ab531a6af8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-37-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘sh joyni to‘ldiring. $5:4=35:\\square$",
+          "answer": {
+            "type": "number",
+            "value": "28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 7 = 28$.",
+            "incorrect": "5 dan 35 ga o‘tilganda har ikkala had necha marta ortishini toping."
+          },
+          "solution": [
+            "$35 \\div 5 = 7$.",
+            "$4 \\times 7 = 28$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "18 : 48 e) 6 : = 24 : 40 f) 5 : 4 = 35 : O‘zingizni tekshiring Me"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "3087945719c701c8c0b4fbc3e8889ba4992080aef8daec8743da9ff08a073f4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -822,6 +1043,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Ikkala hadni bir xil ko‘paytiring",
+          "body": "Ma’lum miqdorni unga mos nisbat hadiga bo‘lsangiz, ko‘paytiruvchi chiqadi. Noma’lum miqdor uchun ikkinchi hadni shu ko‘paytiruvchiga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "1-usul × 200 1-idish : 2-idish 4 : 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "1eb6689b4a7e769a634bb93ac8f5e5edf1fa902619f5d006104839fc6f5f7687"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -850,6 +1095,36 @@
               ],
               "page_text_sha256": [
                 "1eb6689b4a7e769a634bb93ac8f5e5edf1fa902619f5d006104839fc6f5f7687"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikkinchi miqdor ma’lum",
+          "problem": "Adham va Bahromning pullari nisbati $4:5$. Bahromda 4000 so‘m bor. Adhamda qancha pul bor?",
+          "answer": "3200 so‘m",
+          "steps": [
+            "Bahromning 5 bo‘lagi 4000 so‘m.",
+            "$4000 \\div 5 = 800$ so‘m.",
+            "$4 \\times 800 = 3200$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Agar Bahrom 4000 so‘m olgan bo‘lsa, Adham qancha pul olgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "d5df68ec51116862f44c1395b5d22efffa4fe7d14551ced6485b0b5131ea2bd5"
               ],
               "verification": "pdf_text_quote_checked"
             }
@@ -1049,6 +1324,98 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-38-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sitora va Jamiladagi markalar soni nisbati $3:4$. Sitorada 21 ta marka bor. Jamilada nechta marka bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "7"
+            },
+            {
+              "id": "o2",
+              "label": "24"
+            },
+            {
+              "id": "o3",
+              "label": "28"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 7 = 28$ marka.",
+            "incorrect": "Sitoraning 3 bo‘lagidan bir bo‘lak qiymatini toping."
+          },
+          "solution": [
+            "$21 \\div 3 = 7$ marka.",
+            "$4 \\times 7 = 28$ marka."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Sitorada 18 ta marka bo‘lsa, ikkala qizda jami nechta marka bor?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "1eb6689b4a7e769a634bb93ac8f5e5edf1fa902619f5d006104839fc6f5f7687"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-38-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Adham va Bahrom olgan pullar nisbati $4:5$. Bahrom 7500 so‘m oldi. Ikkalasi jami necha so‘m oldi?",
+          "answer": {
+            "type": "number",
+            "value": "13500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9 \\times 1500 = 13\\,500$ so‘m.",
+            "incorrect": "Bitta bo‘lak qiymatini to‘qqizga ko‘paytiring."
+          },
+          "solution": [
+            "$7500 \\div 5 = 1500$ so‘m.",
+            "$4 + 5 = 9$ bo‘lak.",
+            "$9 \\times 1500 = 13\\,500$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Agar Bahrom 4000 so‘m olgan bo‘lsa, Adham qancha pul olgan?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "d5df68ec51116862f44c1395b5d22efffa4fe7d14551ced6485b0b5131ea2bd5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1147,6 +1514,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Javobni yig‘indi bilan tekshiring",
+          "body": "Topilgan ikki miqdorni qo‘shing. Natija masaladagi jami miqdorga teng bo‘lishi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 161,
+              "quote": "ta olma bor. 2 : 1 8 : 4 8 + 4 = 12 × 4× 4 Tekshirish: 24 Ja"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                161
+              ],
+              "page_text_sha256": [
+                "9b0d31494bd96f681545d52900bfaef67700e2101304a158ceff3cb8a637b16b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -1163,6 +1554,36 @@
             {
               "pdf_page": 161,
               "quote": "Birinchi xaltada 8 ta, ikkinchi xaltada 4 ta olma bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                161
+              ],
+              "page_text_sha256": [
+                "9b0d31494bd96f681545d52900bfaef67700e2101304a158ceff3cb8a637b16b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Pishiriqlarni bo‘lish",
+          "problem": "Jamila va Sitora 24 ta pishiriqni $3:5$ nisbatda bo‘lishdi. Har biri nechtadan oldi?",
+          "answer": "Jamila 9 ta, Sitora 15 ta",
+          "steps": [
+            "$3 + 5 = 8$ bo‘lak.",
+            "$24 \\div 8 = 3$ ta bir bo‘lakda.",
+            "$3 \\times 3 = 9$ va $5 \\times 3 = 15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 161,
+              "quote": "Jamila va Sitora 24 ta pishiriqni 3 : 5 nisbatda bo‘lishib oldi."
             }
           ],
           "source_refs": [
@@ -1374,6 +1795,96 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-39-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "600 ml sharbat $8:4$ nisbatda bo‘lindi. Kichik ulush necha millilitr?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "50"
+            },
+            {
+              "id": "o2",
+              "label": "200"
+            },
+            {
+              "id": "o3",
+              "label": "400"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 50 = 200$ ml.",
+            "incorrect": "600 ml ni ikki hadning yig‘indisiga bo‘ling."
+          },
+          "solution": [
+            "$8 + 4 = 12$ bo‘lak.",
+            "$600 \\div 12 = 50$ ml.",
+            "$4 \\times 50 = 200$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 163,
+              "quote": "600 ml apelsin sharbatini 8 : 4 nisbatda bo‘ling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                163
+              ],
+              "page_text_sha256": [
+                "e82fa202883559ed858ed3300adffa2b7fdfef6e08011dd4db4e5f8c774e88a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-39-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "156 ta pechenyening sutli va shokoladli turlari $8:5$ nisbatda. Shokoladli pechenye nechta?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\times 12 = 60$ ta.",
+            "incorrect": "Shokoladli pechenye 5 bo‘lakka to‘g‘ri keladi."
+          },
+          "solution": [
+            "$156 \\div (8 + 5) = 12$ ta bir bo‘lakda.",
+            "$5 \\times 12 = 60$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 163,
+              "quote": "Sutli pechenyelar sonining shokoladli pechenyelar soniga nisbati 8 : 5."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                163
+              ],
+              "page_text_sha256": [
+                "e82fa202883559ed858ed3300adffa2b7fdfef6e08011dd4db4e5f8c774e88a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1472,6 +1983,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Qismni jami bilan solishtirish",
+          "body": "Qismning jamiga nisbatida ikkinchi had ikkala qismning yig‘indisiga mos keladi. Zarur bo‘lsa, nisbatning ikkala hadini bir xil songa bo‘lib qisqartiring.",
+          "evidence": [
+            {
+              "pdf_page": 164,
+              "quote": "Qizil qalamlar sonining jami qalamlar soniga nisbati 3 : 5."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                164
+              ],
+              "page_text_sha256": [
+                "85396284b571e81f750039403b013627ecac0d35f531c998d70506ab152c9172"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -1489,6 +2024,36 @@
             {
               "pdf_page": 165,
               "quote": "Sarvar va Farhod 21 000 so‘mni 2 : 5 nisbatda bo‘lib oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "61e71888c8985d37643bd8b20b69cd58f65c920aedd683b0d3d8133769e1c07d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Farqdan miqdorni topish",
+          "problem": "O‘g‘il bolalar va qizlar sonining nisbati $5:3$. O‘g‘il bolalar 16 nafar ko‘p. Qizlar nechta?",
+          "answer": "24 nafar",
+          "steps": [
+            "$5 - 3 = 2$ bo‘lak.",
+            "$16 \\div 2 = 8$ nafar bir bo‘lakda.",
+            "$3 \\times 8 = 24$ nafar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Zaldagi o‘g‘il bolalar soni qiz bolalar sonidan 16 nafarga ko‘p"
             }
           ],
           "source_refs": [
@@ -1698,6 +2263,96 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-40-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Guldastada 15 ta atirgul va 12 ta lola bor. Atirgullar sonining lolalar soniga qisqarmas nisbati qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$4:5$"
+            },
+            {
+              "id": "o2",
+              "label": "$5:4$"
+            },
+            {
+              "id": "o3",
+              "label": "$5:9$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qisqarmas nisbat $5:4$.",
+            "incorrect": "Avval atirgullar sonini yozing, keyin ikkala hadni qisqartiring."
+          },
+          "solution": [
+            "$15 \\div 3 = 5$ va $12 \\div 3 = 4$.",
+            "Qisqarmas nisbat $5:4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 167,
+              "quote": "Guldastada 15 ta atirgul va 12 ta lola bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                167
+              ],
+              "page_text_sha256": [
+                "26caa70a0f5627262fe98c38110378c581f2427dd2abd80cc034ee22070c2bba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-40-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aziz va Rahim pulni $4:7$ nisbatda bo‘lishdi. Rahim 6000 so‘m ko‘proq oldi. Rahim necha so‘m oldi?",
+          "answer": {
+            "type": "number",
+            "value": "14000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\times 2000 = 14\\,000$ so‘m.",
+            "incorrect": "Avval 6000 so‘m nechta bo‘lakka tengligini toping."
+          },
+          "solution": [
+            "$7 - 4 = 3$ bo‘lak.",
+            "$6000 \\div 3 = 2000$ so‘m.",
+            "$7 \\times 2000 = 14\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 167,
+              "quote": "Rahim Azizdan 6000 so‘m ko‘proq pul oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                167
+              ],
+              "page_text_sha256": [
+                "26caa70a0f5627262fe98c38110378c581f2427dd2abd80cc034ee22070c2bba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -1833,6 +2488,36 @@
             {
               "pdf_page": 170,
               "quote": "15 : 24 : 18 nisbatni qisqarmas shaklda ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                170
+              ],
+              "page_text_sha256": [
+                "54b99ceb57acdd207f78617f2ccb49de90aafe3575856a12001bbca638216f8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nisbatni kattalashtirish",
+          "problem": "$7:3:4$ ga teng kuchli nisbatning oxirgi hadi 28. Yangi nisbatni toping.",
+          "answer": "$49:21:28$",
+          "steps": [
+            "$28 \\div 4 = 7$.",
+            "$7 \\times 7 = 49$ va $3 \\times 7 = 21$.",
+            "Yangi nisbat $49:21:28$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 170,
+              "quote": "7 : 3 : 4 = 49 : 21 : 28"
             }
           ],
           "source_refs": [
@@ -2044,6 +2729,95 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-41-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$12:36:18$ nisbatining qisqarmas shaklini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$2:3:6$"
+            },
+            {
+              "id": "o2",
+              "label": "$4:12:6$"
+            },
+            {
+              "id": "o3",
+              "label": "$2:6:3$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qisqarmas nisbat $2:6:3$.",
+            "incorrect": "Uchala hadni ham ularning eng katta umumiy bo‘luvchisiga bo‘ling."
+          },
+          "solution": [
+            "$12 \\div 6 = 2$, $36 \\div 6 = 6$, $18 \\div 6 = 3$.",
+            "Qisqarmas nisbat $2:6:3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 171,
+              "quote": "Nisbatlarni qisqarmas shaklda ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                171
+              ],
+              "page_text_sha256": [
+                "8236685dc5b487fa976bc63936c7c1580b8e717e6a1ff0bb3bdf9f8fe89f20a9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-41-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘sh joyni to‘ldiring. $8:9:\\square=24:27:33$",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $33 \\div 3 = 11$.",
+            "incorrect": "Ikki nisbatning birinchi hadlarini solishtiring."
+          },
+          "solution": [
+            "$24 \\div 8 = 3$.",
+            "$33 \\div 3 = 11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 171,
+              "quote": "h) 8 : : = 24 : 27 : 33"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                171
+              ],
+              "page_text_sha256": [
+                "8236685dc5b487fa976bc63936c7c1580b8e717e6a1ff0bb3bdf9f8fe89f20a9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -2144,6 +2918,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Katta va kichik ulushlar farqi",
+          "body": "Ikki ulush orasidagi farqni topish uchun ularga mos hadlarni ayiring. Natijani bitta bo‘lakning qiymatiga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 172,
+              "quote": "5 – 2 = 3 3 bo‘lak = 3 × 7 = 21 m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                172
+              ],
+              "page_text_sha256": [
+                "95c8d5be28682b6f467383042304024b491141a455e0dcf370046e1b241cad22"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2161,6 +2959,35 @@
             {
               "pdf_page": 172,
               "quote": "Eng uzun va eng qisqa bo‘laklar bir-biridan 21 m ga farq qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                172
+              ],
+              "page_text_sha256": [
+                "95c8d5be28682b6f467383042304024b491141a455e0dcf370046e1b241cad22"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uch miqdorni qisqartirish",
+          "problem": "Sayyora xola 48 ta xonim, 16 ta somsa va 36 ta manti tayyorladi. Shu tartibda qisqarmas nisbatni yozing.",
+          "answer": "$12:4:9$",
+          "steps": [
+            "Uchala sonni ham 4 ga bo‘ling.",
+            "$48 \\div 4 = 12$, $16 \\div 4 = 4$ va $36 \\div 4 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 172,
+              "quote": "48 ta xonim, 16 ta somsa va 36 ta manti tayyorladi."
             }
           ],
           "source_refs": [
@@ -2373,6 +3200,98 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "key": "math-5-p1-42-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Azizda 80 so‘m bor. Rahimda Azizdan 50 so‘m ko‘p, Jasurda Rahimdan 100 so‘m ko‘p. Aziz, Rahim va Jasur pullarining qisqarmas nisbati qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$8:5:10$"
+            },
+            {
+              "id": "o2",
+              "label": "$8:13:23$"
+            },
+            {
+              "id": "o3",
+              "label": "$8:13:18$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80:130:230=8:13:23$.",
+            "incorrect": "Avval har birining pulini toping, keyin uchalasini bir xil songa bo‘ling."
+          },
+          "solution": [
+            "$80 + 50 = 130$ so‘m.",
+            "$130 + 100 = 230$ so‘m.",
+            "$80:130:230=8:13:23$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 175,
+              "quote": "Azizda 80 so‘m, Rahimda undan 50 so‘m ko‘p pul bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                175
+              ],
+              "page_text_sha256": [
+                "c27b34ec434605143fbaed2748fad2ed0e8941f2399336b1649a9ab6d7b02e1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-42-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uch savatdagi mevalar massasi $6:5:4$ nisbatda. Jami massa 75 kg. Eng yengil savatda necha kilogramm meva bor?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 5 = 20$ kg.",
+            "incorrect": "Bitta bo‘lak massasini toping va eng kichik hadga ko‘paytiring."
+          },
+          "solution": [
+            "$6 + 5 + 4 = 15$ bo‘lak.",
+            "$75 \\div 15 = 5$ kg.",
+            "$4 \\times 5 = 20$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 175,
+              "quote": "Uchta savatdagi mevalar massasining nisbati 6 : 5 : 4 ga teng."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                175
+              ],
+              "page_text_sha256": [
+                "c27b34ec434605143fbaed2748fad2ed0e8941f2399336b1649a9ab6d7b02e1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "source_refs": [
@@ -2471,6 +3390,30 @@
               "verification": "pdf_text_quote_checked"
             }
           ]
+        },
+        {
+          "title": "Farqni tekshirish",
+          "body": "Har bir til uchun kitoblar sonini topgach, kattasidan kichigini ayiring. Natijani masaladagi berilgan farq bilan solishtiring.",
+          "evidence": [
+            {
+              "pdf_page": 176,
+              "quote": "O‘zbek tilidagi kitoblar ingliz tilidagi kitoblardan 15 ta ko‘p bo‘lsa, Sohibda jami nechta kitob bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                176
+              ],
+              "page_text_sha256": [
+                "dfe44a1554a6a146cdc77f790caccb01ed876f1f88739af12e9485b9e1463849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
         }
       ],
       "examples": [
@@ -2484,6 +3427,36 @@
           ],
           "answer": "35 ta",
           "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 176,
+              "quote": "O‘zbek tilidagi kitoblar ingliz tilidagi kitoblardan 15 ta ko‘p bo‘lsa, Sohibda jami nechta kitob bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                176
+              ],
+              "page_text_sha256": [
+                "dfe44a1554a6a146cdc77f790caccb01ed876f1f88739af12e9485b9e1463849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Har bir tildagi kitoblar",
+          "problem": "Inglizcha va o‘zbekcha kitoblar nisbati $2:5$. O‘zbekcha kitoblar 15 ta ko‘p. Har bir tilda nechta kitob bor?",
+          "answer": "10 ta inglizcha, 25 ta o‘zbekcha",
+          "steps": [
+            "$5 - 2 = 3$ bo‘lak.",
+            "$15 \\div 3 = 5$ ta kitob bir bo‘lakda.",
+            "$2 \\times 5 = 10$ va $5 \\times 5 = 25$."
+          ],
           "evidence": [
             {
               "pdf_page": 176,
@@ -2680,6 +3653,98 @@
             "$7 - 2 = 5$.",
             "$30 \\div 5 = 6$.",
             "$(2 + 7) \\times 6 = 54$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 176,
+              "quote": "O‘zbek tilidagi kitoblar ingliz tilidagi kitoblardan 15 ta ko‘p bo‘lsa, Sohibda jami nechta kitob bor?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                176
+              ],
+              "page_text_sha256": [
+                "dfe44a1554a6a146cdc77f790caccb01ed876f1f88739af12e9485b9e1463849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-43-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Inglizcha va o‘zbekcha kitoblar nisbati $3:5$. O‘zbekcha kitoblar 12 ta ko‘p. Bitta bo‘lakka nechta kitob to‘g‘ri keladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2"
+            },
+            {
+              "id": "o2",
+              "label": "6"
+            },
+            {
+              "id": "o3",
+              "label": "12"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 \\div 2 = 6$ ta kitob.",
+            "incorrect": "Berilgan farqni nisbat hadlari farqiga bo‘ling."
+          },
+          "solution": [
+            "$5 - 3 = 2$ bo‘lak.",
+            "$12 \\div 2 = 6$ ta kitob."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 176,
+              "quote": "O‘zbek tilidagi kitoblar ingliz tilidagi kitoblardan 15 ta ko‘p bo‘lsa, Sohibda jami nechta kitob bor?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g5-p1",
+              "file_name": "matematika-5-sinf-uz-1-qism.pdf",
+              "sha256": "4df6918725f31e471db57037ea2c9cf134aa275d673c5f5240acd9c1d6b8a24d",
+              "pdf_pages": [
+                176
+              ],
+              "page_text_sha256": [
+                "dfe44a1554a6a146cdc77f790caccb01ed876f1f88739af12e9485b9e1463849"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-5-p1-43-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Inglizcha va o‘zbekcha kitoblar nisbati $4:7$. O‘zbekcha kitoblar 18 ta ko‘p. Ikkala tilda jami nechta kitob bor?",
+          "answer": {
+            "type": "number",
+            "value": "66"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $11 \\times 6 = 66$ ta kitob.",
+            "incorrect": "Farq orqali bir bo‘lak qiymatini toping. So‘ng jami bo‘laklarni hisoblang."
+          },
+          "solution": [
+            "$18 \\div (7 - 4) = 6$ ta bir bo‘lakda.",
+            "$4 + 7 = 11$ bo‘lak.",
+            "$11 \\times 6 = 66$ ta kitob."
           ],
           "evidence": [
             {

@@ -1,0 +1,1894 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 7,
+  "book_id": "math-uz-g7-p1",
+  "chapter": {
+    "id": "math-7-p1-ch03",
+    "order": 3,
+    "title": "Sonlarni yaxlitlash va chamalash"
+  },
+  "lessons": [
+    {
+      "key": "math-7-p1-13-r1",
+      "sequence": 13,
+      "title": "Sonlarni belgilangan xonasigacha yaxlitlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "number_line",
+          "min": 23600,
+          "max": 23700,
+          "step": 25,
+          "marks": [
+            {
+              "value": 23645,
+              "label": "23 645"
+            },
+            {
+              "value": 23650,
+              "label": "O‘rta nuqta"
+            }
+          ],
+          "caption": "Eng yaqin yuzlikni topish"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Eng yaqin qiymat",
+          "body": "Sonlar o‘qida berilgan sonning qaysi belgilangan qiymatga yaqinligini ko‘ring. Son ikki qiymatning o‘rtasida bo‘lsa, yuqoridagi qiymat olinadi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sonlarni yaxlitlash uchun sonlar o‘qidan foydalanishimiz mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "8226d0445893f664ebe2743b0cd3e7ce3671f07907f59f3058074eaf834b9b05"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Keyingi raqam",
+          "body": "Kerakli xonadan keyingi raqam 5 yoki undan katta bo‘lsa, kerakli xonadagi raqamni birga oshiring. U 5 dan kichik bo‘lsa, kerakli xonadagi raqam saqlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "agar bu raqam 5 dan kichik bo‘lsa, sonni kami bilan yaxlitlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "8226d0445893f664ebe2743b0cd3e7ce3671f07907f59f3058074eaf834b9b05"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Verguldan keyingi xonalar",
+          "body": "Birinchi xona o‘ndan birlar, ikkinchisi yuzdan birlar, uchinchisi mingdan birlar. Masalan, yuzdan birlargacha yaxlitlashda uchinchi xonadagi raqamga qarang.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "verguldan keyingi 2 ta xonagacha — yuzdan birlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "0870a236093010f6a6b93ecafe34bac5324fca1036690becd2cac36f8b365be0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniqlikni ko‘rsatish",
+          "body": "Oxirgi nol ham aniqlik darajasini ko‘rsatishi mumkin. $8{,}470$ yozuvi qiymat mingdan birlargacha yaxlitlanganini ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "mingdan birlar xonasiga 0 raqami yoziladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "97a38d40c96f5db57e19464835e814a90523e4efcec98f7af9c43d9df589dc7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Eng yaqin yuzlik",
+          "problem": "23 645 ni yuzlar xonasigacha yaxlitlang.",
+          "steps": [
+            "$23\\,645 - 23\\,600 = 45$.",
+            "$23\\,700 - 23\\,645 = 55$.",
+            "$23\\,645 \\approx 23\\,600$."
+          ],
+          "answer": "$23\\,600$",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "23 645 soni 23 700 ga qaraganda 23 600 ga yaqinroq."
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "8226d0445893f664ebe2743b0cd3e7ce3671f07907f59f3058074eaf834b9b05"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mingdan birlar",
+          "problem": "8,4695 ni verguldan keyingi uchta xonagacha yaxlitlang.",
+          "steps": [
+            "$8{,}4695 \\approx 8{,}470$."
+          ],
+          "answer": "$8{,}470$",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "8,4695 ≈ 8,470"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "97a38d40c96f5db57e19464835e814a90523e4efcec98f7af9c43d9df589dc7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-13-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sonni eng yaqin butun songacha yaxlitlang. $321{,}8$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$321$"
+            },
+            {
+              "id": "o2",
+              "label": "$322$"
+            },
+            {
+              "id": "o3",
+              "label": "$320$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $321{,}8 \\approx 322$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$321{,}8 \\approx 322$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Quyidagi sonlarni eng yaqin butun songacha yaxlitlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-13-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sonni eng yaqin yuzlikkacha yaxlitlang. $7289$",
+          "answer": {
+            "type": "number",
+            "value": "7300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7289 \\approx 7300$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$7289 \\approx 7300$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Quyidagi sonlarni eng yaqin yuzlikkacha yaxlitlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-13-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonni verguldan keyingi bitta xonagacha yaxlitlang. $23{,}69$",
+          "answer": {
+            "type": "number",
+            "value": "23.7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $23{,}69 \\approx 23{,}7$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$23{,}69 \\approx 23{,}7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Quyidagi sonlarni verguldan keyingi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-13-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonni verguldan keyingi ikkita xonagacha yaxlitlang. $10{,}7543$",
+          "answer": {
+            "type": "number",
+            "value": "10.75"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10{,}7543 \\approx 10{,}75$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$10{,}7543 \\approx 10{,}75$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Quyidagi sonlarni verguldan keyingi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonni verguldan keyingi ikkita xonagacha yaxlitlang. $2{,}9968$",
+          "answer": {
+            "type": "number",
+            "value": "3.00"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2{,}9968 \\approx 3{,}00$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$2{,}9968 \\approx 3{,}00$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Quyidagi sonlarni verguldan keyingi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonni verguldan keyingi uchta xonagacha yaxlitlang. $17{,}92653$",
+          "answer": {
+            "type": "number",
+            "value": "17.927"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17{,}92653 \\approx 17{,}927$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$17{,}92653 \\approx 17{,}927$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Quyidagi sonlarni verguldan keyingi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Natural son o‘nlar xonasigacha yaxlitlanganda 920 chiqdi. Dastlabki son ko‘pi bilan nechaga teng bo‘lishi mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "924"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $925 \\approx 930$.",
+            "incorrect": "925 soni qaysi o‘nlikka yaxlitlanishini tekshiring."
+          },
+          "solution": [
+            "$924 \\approx 920$.",
+            "$925 \\approx 930$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "n natural soni o‘nlar xonasigacha yaxlitlaganda 920 ga teng bo‘ldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            72,
+            74,
+            75,
+            77
+          ],
+          "page_text_sha256": [
+            "8226d0445893f664ebe2743b0cd3e7ce3671f07907f59f3058074eaf834b9b05",
+            "0870a236093010f6a6b93ecafe34bac5324fca1036690becd2cac36f8b365be0",
+            "97a38d40c96f5db57e19464835e814a90523e4efcec98f7af9c43d9df589dc7f",
+            "de4d67833d0c5d8857de8775b411848a9faf98f51d1341a7f2dc38c0753f3c49"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-14-r1",
+      "sequence": 14,
+      "title": "Sonlarni belgilangan ahamiyatli raqamgacha yaxlitlash",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Qayerdan sanash kerak",
+          "body": "Chapdan boshlab noldan farqli birinchi raqamni toping. Ahamiyatli raqamlarni o‘sha yerdan sanang.",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Bu raqam birinchi ahamiyatli raqam deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "38fdd7b991e2b1cf668987f44f3db904700114802ae2ef1fbe2d1ee146311ddd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘nli kasrdagi nollar",
+          "body": "Birinchi noldan farqli raqamdan oldingi nollar faqat o‘rinni ko‘rsatadi. O‘nli kasrda undan keyingi nollar ham ahamiyatli.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "0,07000 da 4 ta ahamiyatli raqam bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "a89379ece3db0d54f0e24df328e22140de53bfeb0e52afa33c7c26f7b308c1f8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Keyingi raqamga qarang",
+          "body": "Kerakli ahamiyatli raqamni toping va undan keyingisiga qarang. Keyingi raqam 5 yoki undan katta bo‘lsa, yuqoriga yaxlitlang.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "agar bu raqam 5 yoki undan katta bo‘lsa, ko‘pi bilan yaxlitlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "c3b17e2ccc1e082986ad9cae6086d1354252fae7320de5495e87a6284adbb89a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Butun son oxiridagi nollar",
+          "body": "Butun son oxiridagi nollar qanday aniqlik ko‘rsatilganiga bog‘liq. Masalan, yuzlargacha yaxlitlangan sonda yuzlar xonasidagi raqamgacha sanang.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "49 000 da nollar ahamiyatli raqamlar yoki o‘rin to‘ldiruvchilar bo‘lishi mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "c3b17e2ccc1e082986ad9cae6086d1354252fae7320de5495e87a6284adbb89a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kichik o‘nli kasr",
+          "problem": "0,008101 ni uchta ahamiyatli raqamgacha yaxlitlang.",
+          "steps": [
+            "$0{,}008101 \\approx 0{,}00810$."
+          ],
+          "answer": "$0{,}00810$",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "0,008101 = 0,00810"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "24bcc991900178962c28b4841d2f2c9bf510d921b56608e1fc05f757b5f75689"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Avtomobil narxi",
+          "problem": "128 175 200 so‘mni to‘rtta ahamiyatli raqamgacha yaxlitlang.",
+          "steps": [
+            "$128\\,175\\,200 \\approx 128\\,200\\,000$."
+          ],
+          "answer": "$128\\,200\\,000$ so‘m",
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "128 175 200 so‘m = 128 200 000"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "b74eed95174891d37d0151d2bbc55981738d2cf7e0da5f90d0f12b3163d8ed69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "0,0249080 sonida nechta ahamiyatli raqam bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "5"
+            },
+            {
+              "id": "o2",
+              "label": "6"
+            },
+            {
+              "id": "o3",
+              "label": "8"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirgi nolni qo‘shib sanaganda 6 ta.",
+            "incorrect": "Birinchi 2 raqamidan boshlab oxirgi nolni ham sanang."
+          },
+          "solution": [
+            "Birinchi ahamiyatli raqam 2. Undan boshlab $2,4,9,0,8,0$ raqamlarini sanasak, 6 ta chiqadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Ahamiyatli raqamlar sonini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "30 001 sonida nechta ahamiyatli raqam bor?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2 + 3 = 5$.",
+            "incorrect": "Ikki noldan farqli raqam orasidagi nollarni ham sanang."
+          },
+          "solution": [
+            "$2 + 3 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Ahamiyatli raqamlar sonini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-14-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonni 1 ta ahamiyatli raqamgacha yaxlitlang. $13{,}67$",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13{,}67 \\approx 10$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$13{,}67 \\approx 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Sonlarni qavslarda berilgan ahamiyatli raqamlargacha yaxlitlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonni 1 ta ahamiyatli raqamgacha yaxlitlang. $0{,}0392$",
+          "answer": {
+            "type": "number",
+            "value": "0.04"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}0392 \\approx 0{,}04$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$0{,}0392 \\approx 0{,}04$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Sonlarni qavslarda berilgan ahamiyatli raqamlargacha yaxlitlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonni 3 ta ahamiyatli raqamgacha yaxlitlang. $69\\,352$",
+          "answer": {
+            "type": "number",
+            "value": "69400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $69\\,352 \\approx 69\\,400$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$69\\,352 \\approx 69\\,400$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Sonlarni qavslarda berilgan ahamiyatli raqamlargacha yaxlitlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-14-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sonni 4 ta ahamiyatli raqamgacha yaxlitlang. $89{,}9999$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$90{,}00$"
+            },
+            {
+              "id": "o2",
+              "label": "$90{,}0$"
+            },
+            {
+              "id": "o3",
+              "label": "$89{,}99$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $89{,}9999 \\approx 90{,}00$.",
+            "incorrect": "Belgilangan xonadan keyingi raqamni tekshiring."
+          },
+          "solution": [
+            "$89{,}9999 \\approx 90{,}00$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Sonlarni qavslarda berilgan ahamiyatli raqamlargacha yaxlitlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-14-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yig‘indini hisoblang va uchta ahamiyatli raqamgacha yaxlitlang. $-4{,}937 + (-23{,}025)$",
+          "answer": {
+            "type": "number",
+            "value": "-28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-27{,}962 \\approx -28{,}0$.",
+            "incorrect": "Avval aniq yig‘indini toping, keyin yaxlitlang."
+          },
+          "solution": [
+            "$-4{,}937 + (-23{,}025) = -27{,}962$.",
+            "$-27{,}962 \\approx -28{,}0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "−4,937 + (−23,025) ni hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ],
+          "page_text_sha256": [
+            "38fdd7b991e2b1cf668987f44f3db904700114802ae2ef1fbe2d1ee146311ddd",
+            "a89379ece3db0d54f0e24df328e22140de53bfeb0e52afa33c7c26f7b308c1f8",
+            "c3b17e2ccc1e082986ad9cae6086d1354252fae7320de5495e87a6284adbb89a",
+            "24bcc991900178962c28b4841d2f2c9bf510d921b56608e1fc05f757b5f75689",
+            "b74eed95174891d37d0151d2bbc55981738d2cf7e0da5f90d0f12b3163d8ed69",
+            "0af7d63819601c632b09bb4351cdc59951e171d0b24f44f56564438d43561e84"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-15-r1",
+      "sequence": 15,
+      "title": "Chamalash",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Taqribiy natija",
+          "body": "Hisobni osonlashtirish uchun sonlarni yaqin va hisoblash qulay bo‘lgan qiymatlarga almashtiring. Javobni taqribiy qiymat sifatida yozing.",
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "Chamalash — bu son yoki o‘lchovning taqribiy qiymatini topish jarayonidir."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4aea456d61a1b50c2fcd0cb0664d73613ac2a483e021cef660443240541adc4b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Guruhiy qiymat",
+          "body": "Sonlar bir-biriga yaqin bo‘lsa, ularning barchasi uchun bitta chamalangan qiymat oling. Jami miqdorni topish uchun uni sonlar soniga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Guruhiy qiymat berilgan sonlar o‘rtachasining chamalangan qiymati bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "1a68a4b869a9fff48d8cb9647f6a7f06ab8f82e5ab1657444de8f3b10459e697"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Andoza o‘lchov",
+          "body": "Uzunlikni chamalash uchun uzunligi ma’lum bir bo‘lakni andoza qilib oling. Shu andoza necha marta joylashishini chamalang.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "andoza (etalon) o‘lchovlardan foydalanamiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "a9b34e159b8535786ec9a48196525467b31ead40a9a31f6f74167634fdf8da78"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Oraliq hisobning aniqligi",
+          "body": "Oraliq natijani shoshilib yaxlitlash yakuniy javobni o‘zgartirishi mumkin. Yakuniy javob uchta ahamiyatli raqamgacha so‘ralsa, oraliq qiymatlarda kamida to‘rtta ahamiyatli raqam saqlang.",
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Yakuniy javob 3 ta a.r. gacha yaxlitlanishi kerak bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "9afb27e5fe05fe26abebb18172b82014c1b83796f0a5d340d7991a0fb091b085"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yuqoriga chamalash",
+          "problem": "194 kishiga 9800 so‘mdan chipta kerak. Kishilar sonini 200, narxni 10 000 so‘m deb chamalasak, chiptalarga taxminan qancha ketadi?",
+          "steps": [
+            "$200 \\times 10\\,000 = 2\\,000\\,000$."
+          ],
+          "answer": "$2\\,000\\,000$ so‘m",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "194 nafar ishchini ish beruvchi kinoga taklif qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "27a82c6ec8923d5e1fab30f0c2f711f31aeb6977667c9166ae881406b144f7c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Natijaviy aniqlik",
+          "problem": "Yuzi 2 kvadrat metr bo‘lgan kvadratning perimetrini uchta ahamiyatli raqamgacha yaxlitlang.",
+          "steps": [
+            "$\\sqrt{2} \\approx 1{,}414$.",
+            "$4 \\times 1{,}414 = 5{,}656$.",
+            "$5{,}656 \\approx 5{,}66$."
+          ],
+          "answer": "$5{,}66$ m",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Kvadrat plitkaning yuzi 2 m2."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-15-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Har bir sonni bitta ahamiyatli raqamgacha yaxlitlab, qiymatni chamalang. $125 + 3{,}91 \\times 27{,}48$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "180"
+            },
+            {
+              "id": "o2",
+              "label": "220"
+            },
+            {
+              "id": "o3",
+              "label": "240"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100 + 120 = 220$.",
+            "incorrect": "125 ni 100 ga yaxlitlang. Ko‘paytirishni qo‘shishdan oldin bajaring."
+          },
+          "solution": [
+            "$125 + 3{,}91 \\times 27{,}48 \\approx 100 + 4 \\times 30$.",
+            "$100 + 120 = 220$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "har bir sonni 1 ta a.r. gacha yaxlitlab hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Har bir sonni bitta ahamiyatli raqamgacha yaxlitlab, qiymatni chamalang. $13{,}24 \\times 4{,}83 \\times 6{,}09$",
+          "answer": {
+            "type": "number",
+            "value": "300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 \\times 5 \\times 6 = 300$.",
+            "incorrect": "Har bir sonning birinchi noldan farqli raqamini toping."
+          },
+          "solution": [
+            "$13{,}24 \\times 4{,}83 \\times 6{,}09 \\approx 10 \\times 5 \\times 6$.",
+            "$10 \\times 5 \\times 6 = 300$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "har bir sonni 1 ta a.r. gacha yaxlitlab hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-15-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Har bir sonni bitta ahamiyatli raqamgacha yaxlitlab, qiymatni chamalang. $38\\,467 \\times 0{,}00296$",
+          "answer": {
+            "type": "number",
+            "value": "120"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40\\,000 \\times 0{,}003 = 120$.",
+            "incorrect": "Birinchi ahamiyatli raqamni aniqlang va uning keyingi raqamiga qarang."
+          },
+          "solution": [
+            "$38\\,467 \\times 0{,}00296 \\approx 40\\,000 \\times 0{,}003$.",
+            "$40\\,000 \\times 0{,}003 = 120$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "har bir sonni 1 ta a.r. gacha yaxlitlab hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Har bir sonni bitta ahamiyatli raqamgacha yaxlitlab, qiymatni chamalang. $1878 \\div 19{,}2 \\div 4{,}14$",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100 \\div 4 = 25$.",
+            "incorrect": "Yaxlitlagach, ikki bo‘lish amalini chapdan o‘ngga bajaring."
+          },
+          "solution": [
+            "$1878 \\div 19{,}2 \\div 4{,}14 \\approx 2000 \\div 20 \\div 4$.",
+            "$100 \\div 4 = 25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "har bir sonni 1 ta a.r. gacha yaxlitlab hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Taxlamda 10 ta kitob bor. Har birining qalinligi taxminan 2 cm. Taxlam balandligi taxminan necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 \\times 2 = 20$.",
+            "incorrect": "Bitta kitob qalinligini kitoblar soniga ko‘paytiring."
+          },
+          "solution": [
+            "$10 \\times 2 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Stolda 10 ta kitobdan iborat taxlam bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "3d6209fea937aefd4ed196845f5567922d6b3403456f92f9d07f521968bde68a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sportchi 7,58 m, 7,62 m, 7,54 m va 7,63 m masofalarga sakradi. Guruhiy qiymat 7,6 m bo‘lsa, jami masofa taxminan necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "30.4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\times 7{,}6 = 30{,}4$.",
+            "incorrect": "Guruhiy qiymatni to‘rtga ko‘paytiring."
+          },
+          "solution": [
+            "$4 \\times 7{,}6 = 30{,}4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "7,58 m, 7,62 m, 7,54 m va 7,63 m"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub hajmi 10 kub santimetr. Bitta yog‘ining perimetri necha santimetr? Javobni yuzdan birlargacha yaxlitlang.",
+          "answer": {
+            "type": "number",
+            "value": "8.62"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8{,}616 \\approx 8{,}62$.",
+            "incorrect": "Hajmdan kub ildiz oling, so‘ng qirrani to‘rtga ko‘paytiring."
+          },
+          "solution": [
+            "$\\sqrt[3]{10} \\approx 2{,}154$.",
+            "$4 \\times 2{,}154 = 8{,}616$.",
+            "$8{,}616 \\approx 8{,}62$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Kubning hajmi 10 cm3."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            90,
+            91
+          ],
+          "page_text_sha256": [
+            "4aea456d61a1b50c2fcd0cb0664d73613ac2a483e021cef660443240541adc4b",
+            "27a82c6ec8923d5e1fab30f0c2f711f31aeb6977667c9166ae881406b144f7c2",
+            "1a68a4b869a9fff48d8cb9647f6a7f06ab8f82e5ab1657444de8f3b10459e697",
+            "a9b34e159b8535786ec9a48196525467b31ead40a9a31f6f74167634fdf8da78",
+            "3d6209fea937aefd4ed196845f5567922d6b3403456f92f9d07f521968bde68a",
+            "9afb27e5fe05fe26abebb18172b82014c1b83796f0a5d340d7991a0fb091b085",
+            "25a74d6098fd6eab95eca84f8093ee11839d0ec784d6c4a56a454ae185f99be6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-7-p1-16-r1",
+      "sequence": 16,
+      "title": "3-bob bo‘yicha takrorlash",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Xonagacha yaxlitlash",
+          "body": "Kerakli xonani toping. Undan keyingi raqam 5 yoki undan katta bo‘lsa, sonni yuqoriga yaxlitlang.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "So‘ng bu raqamning o‘ng tomonidagi raqamga qarang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "b8eecd9d11cfbc9f6ea3743120434dbc7c02e4ce8e4e4d66aee00e02509bb4bb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ahamiyatli raqamgacha yaxlitlash",
+          "body": "Birinchi noldan farqli raqamdan boshlab sanang. Kerakli raqamdan keyingi raqam yaxlitlash yo‘nalishini ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Chapdan o‘ngga tomon belgilangan ahamiyatli raqamni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "b8eecd9d11cfbc9f6ea3743120434dbc7c02e4ce8e4e4d66aee00e02509bb4bb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yakuniy javob",
+          "body": "Hisoblashda oraliq qiymatlarni ko‘proq raqam bilan saqlang. So‘ralgan aniqlikkacha yaxlitlashni oxirgi qadamda bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "oraliq qiymatlarni kamida 4 ta a.r. gacha yaxlitlash zarur."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "b8eecd9d11cfbc9f6ea3743120434dbc7c02e4ce8e4e4d66aee00e02509bb4bb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mahsulotlar narxini chamalash",
+          "problem": "16 950 so‘m, 23 400 so‘m va 5150 so‘m narxlarini bittadan ahamiyatli raqamgacha yaxlitlang. Jami narx taxminan qancha?",
+          "steps": [
+            "$16\\,950 \\approx 20\\,000$.",
+            "$23\\,400 \\approx 20\\,000$.",
+            "$5150 \\approx 5000$.",
+            "$20\\,000 + 20\\,000 + 5000 = 45\\,000$."
+          ],
+          "answer": "$45\\,000$ so‘m",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Uchta mahsulotning narxlari 16 950 so‘m, 23 400 so‘m va 5150 so‘m."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Avval aniq qiymat",
+          "problem": "Ifodaning aniq qiymatini toping. $3\\frac{1}{2} \\times 7\\frac{1}{3} + (-1\\frac{1}{8}) \\div 2\\frac{1}{4}$",
+          "steps": [
+            "$\\frac{7}{2} \\times \\frac{22}{3} = \\frac{77}{3}$.",
+            "$(-\\frac{9}{8}) \\div \\frac{9}{4} = -\\frac{1}{2}$.",
+            "$\\frac{77}{3} - \\frac{1}{2} = \\frac{151}{6}$."
+          ],
+          "answer": "$\\frac{151}{6}$",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Natijaning a) aniq, b) verguldan keyingi 2 ta xonagacha yaxlitlangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-7-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ifodani hisoblang. Natijani verguldan keyingi ikkita xonagacha yaxlitlang. $3\\frac{1}{2} \\times 7\\frac{1}{3} + (-1\\frac{1}{8}) \\div 2\\frac{1}{4}$",
+          "answer": {
+            "type": "number",
+            "value": "25.17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{151}{6} \\approx 25{,}17$.",
+            "incorrect": "Ko‘paytma va bo‘linmani hisoblang. Yig‘indini eng oxirida yaxlitlang."
+          },
+          "solution": [
+            "$\\frac{77}{3} - \\frac{1}{2} = \\frac{151}{6}$.",
+            "$\\frac{151}{6} \\approx 25{,}17$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Natijaning a) aniq, b) verguldan keyingi 2 ta xonagacha yaxlitlangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ifodani hisoblang. Natijani uchta ahamiyatli raqamgacha yaxlitlang. $3\\frac{1}{2} \\times 7\\frac{1}{3} + (-1\\frac{1}{8}) \\div 2\\frac{1}{4}$",
+          "answer": {
+            "type": "number",
+            "value": "25.2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{151}{6} \\approx 25{,}2$.",
+            "incorrect": "Kasrning o‘nli yozuvidagi dastlabki uchta ahamiyatli raqamni ajrating."
+          },
+          "solution": [
+            "$\\frac{77}{3} - \\frac{1}{2} = \\frac{151}{6}$.",
+            "$\\frac{151}{6} \\approx 25{,}2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "3 ta a.r. gacha yaxlitlangan qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-16-r1:q3",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A tarozi 53,0 kg, B tarozi 53,00 kg ko‘rsatdi. Qaysi tarozi kichikroq o‘lchov qadamiga ega?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "A tarozi"
+            },
+            {
+              "id": "o2",
+              "label": "B tarozi"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasi bir xil"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}01 < 0{,}1$.",
+            "incorrect": "Verguldan keyingi xonalar sonini solishtiring."
+          },
+          "solution": [
+            "$0{,}01 < 0{,}1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "A tarozida uning vazni 53,0 kg ni, B tarozida esa 53,00 kg ni ko‘rsatdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "40,0005 g massaning uchta ahamiyatli raqamgacha yaxlitlangan yozuvini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$40$"
+            },
+            {
+              "id": "o2",
+              "label": "$40{,}0$"
+            },
+            {
+              "id": "o3",
+              "label": "$40{,}00$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40{,}0005 \\approx 40{,}0$.",
+            "incorrect": "Noldan farqli birinchi raqamdan boshlab uchta raqamni saqlang."
+          },
+          "solution": [
+            "$40{,}0005 \\approx 40{,}0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "A buyumning massasi 40,0005 g."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tarozi massani 0,0001 g qadam bilan o‘lchaydi. Massa uchta ahamiyatli raqamgacha yaxlitlanganda 2,01 g chiqdi. Tarozi ko‘rsatishi mumkin bo‘lgan eng kichik massa necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "2.005"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(2{,}00 + 2{,}01) \\div 2 = 2{,}005$.",
+            "incorrect": "2,00 va 2,01 orasidagi o‘rta nuqtani toping."
+          },
+          "solution": [
+            "$(2{,}00 + 2{,}01) \\div 2 = 2{,}005$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "A va B buyumning massasini o‘lchash uchun 0,0001 g aniqlik darajasida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-16-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tarozi massani 0,0001 g qadam bilan o‘lchaydi. Massa uchta ahamiyatli raqamgacha yaxlitlanganda 2,01 g chiqdi. Tarozi ko‘rsatishi mumkin bo‘lgan eng katta massa necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "2.0149"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2{,}0150 - 0{,}0001 = 2{,}0149$.",
+            "incorrect": "2,015 g yuqoriga yaxlitlanadi. Undan bir o‘lchov qadamini ayiring."
+          },
+          "solution": [
+            "$2{,}0150 - 0{,}0001 = 2{,}0149$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "A va B buyumning massasini o‘lchash uchun 0,0001 g aniqlik darajasida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-7-p1-16-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchta samolyot chiptasining har biri 562 dollar. Mehmonxonaning uch kechasi 198, 189 va 209 dollar turadi. Jami to‘lovni 100 dollargacha yaxlitlang. Javobni dollarda kiriting.",
+          "answer": {
+            "type": "number",
+            "value": "2300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2282 \\approx 2300$.",
+            "incorrect": "Avval uchta chipta va uch kechaning aniq narxlarini qo‘shing."
+          },
+          "solution": [
+            "$3 \\times 562 = 1686$.",
+            "$198 + 189 + 209 = 596$.",
+            "$1686 + 596 = 2282$.",
+            "$2282 \\approx 2300$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Jami to‘lovni 100 AQSH dollarigacha yaxlitlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g7-p1",
+              "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+              "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g7-p1",
+          "file_name": "matematika-7-sinf-uz-1-qism.pdf",
+          "sha256": "cb9f89326164114246dc24a34c03e9d764ec554d5a067d805cbca02aab1e3dff",
+          "pdf_pages": [
+            93,
+            94
+          ],
+          "page_text_sha256": [
+            "b8eecd9d11cfbc9f6ea3743120434dbc7c02e4ce8e4e4d66aee00e02509bb4bb",
+            "466e9dc2f1e14dc7d535023cc058eea5dcc55fb75643ab655e626326b53f5b1a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
