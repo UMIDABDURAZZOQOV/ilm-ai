@@ -55,10 +55,16 @@ def preview_gate(db):
         raise HTTPException(503, "math_schema_not_installed")
 
 
+def published_keys():
+    """Lesson keys this code publishes; newer imported rows stay unseen."""
+    return {d["key"] for d in load_course()}
+
+
 def lessons(db, grade):
     return (
         db.query(MathLesson)
-        .filter_by(subject=SUBJECT, grade=grade)
+        .filter(MathLesson.subject == SUBJECT, MathLesson.grade == grade,
+                MathLesson.key.in_(published_keys()))
         .order_by(MathLesson.sequence)
         .all()
     )
@@ -143,7 +149,7 @@ def start(db, uid, key, request_id):
         if row.scope != key:
             raise HTTPException(409, "request_id_reused_for_different_lesson")
         return public_attempt(db, row)
-    lesson = db.get(MathLesson, key)
+    lesson = db.get(MathLesson, key) if key in published_keys() else None
     if not lesson or lesson.subject != SUBJECT:
         raise HTTPException(404, "lesson_not_found")
     state = next((l["state"] for l in catalog(db, uid, lesson.grade)["lessons"] if l["key"] == key), "locked")

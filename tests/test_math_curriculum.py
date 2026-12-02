@@ -220,3 +220,29 @@ def test_released_api_lists_and_runs_math_and_fails_closed_without_rows(released
     profile = client.get(f"/mobile/skills/{account['user_id']}/profile").json()
     math_row = next(s for s in profile["subjects"] if s["slug"] == "matematika")
     assert math_row["completed"] == 1
+    # Next grade imported ahead of its code: the app keeps working and hides it.
+    with factory() as db:
+        db.add(MathLesson(key="math-7-p1-01-r1", subject="matematika", grade=7, sequence=1,
+                          revision=1, topic_id="math-7-p1-01-r1", content_sha256="0" * 64,
+                          title="Kelajak darsi", content={"source_refs": []}))
+        db.commit()
+    later = client.get("/mobile/skills/subjects")
+    assert later.status_code == 200, later.text
+    math_now = next(s for s in later.json() if s["slug"] == "matematika")
+    assert 7 not in math_now["grades"]
+
+
+def test_rows_imported_ahead_of_their_code_stay_unpublished(math_db, monkeypatch):
+    """Next grade's rows can be imported before the code that publishes them."""
+    from services import math_curriculum
+
+    first = first_keys(count=1)[0]
+    published = math_runtime.published_keys() - {first}
+    monkeypatch.setattr(math_runtime, "published_keys", lambda: published)
+    with math_db() as db:
+        keys = [l["key"] for l in math_runtime.catalog(db, 1, 5)["lessons"]]
+        assert first not in keys and keys
+        with pytest.raises(HTTPException) as hidden:
+            math_runtime.start(db, 1, first, str(uuid4()))
+        assert hidden.value.status_code == 404
+    assert math_curriculum  # the loader itself is unchanged

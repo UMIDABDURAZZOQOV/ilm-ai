@@ -94,7 +94,12 @@ def grades(db, slug):
     runtime, model, _, _ = adapter(db, slug)
     # Withheld laboratory work is not a ready lesson (services/lab_policy.py).
     counts = {}
+    # A runtime may hold reviewed rows imported ahead of the code that
+    # publishes them (Matematika); only its published lessons count.
+    published = runtime.published_keys() if hasattr(runtime, 'published_keys') else None
     for grade, topic in db.query(model.grade, model.topic_id).filter_by(subject=slug):
+        if published is not None and topic not in published:
+            continue
         counts.setdefault(grade, 0)
         if not is_withheld(topic, db):
             counts[grade] += 1
@@ -176,6 +181,11 @@ def outline(db, uid, slug, grade):
     return dict(chapters=chapters, completed=done, next_grade=next_grade if done else None)
 
 
+def runtime_published(slug):
+    runtime = ADAPTERS[slug][0]
+    return runtime.published_keys() if hasattr(runtime, 'published_keys') else None
+
+
 def append_progress(db, uid, profile):
     subjects = profile['subjects']
     for slug in ADAPTERS:
@@ -184,8 +194,9 @@ def append_progress(db, uid, profile):
         # have to pass their original runtime gate.
         _, model, progress, _ = adapter(db, slug)
         # Withheld laboratory work neither adds to the total nor to completions.
+        published = runtime_published(slug)
         visible = [key for key, topic in db.query(model.key, model.topic_id).filter_by(subject=slug)
-                   if not is_withheld(topic, db)]
+                   if not is_withheld(topic, db) and (published is None or key in published)]
         total = len(visible)
         visible = set(visible)
         completed, stars = 0, 0

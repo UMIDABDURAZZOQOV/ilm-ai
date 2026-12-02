@@ -147,6 +147,17 @@ def expected_rows():
     return specs, lessons, questions
 
 
+def additive_models():
+    """Tables whose newer reviewed rows may be imported ahead of their code."""
+    from services import math_runtime
+
+    if not math_runtime.release_enabled():
+        return frozenset()
+    from services.math_models import MathAssessment, MathLesson
+
+    return frozenset({MathLesson, MathAssessment})
+
+
 def authorized(db, slug):
     return db.info.get(_SCOPE) is _AUTHORIZATION and slug in expected_rows()[0]
 
@@ -202,12 +213,19 @@ def publication_db(db=Depends(get_db)):
             raise HTTPException(503, "mobile_release_schema_not_installed")
         # Exact coverage and pinned identities; no missing or extra lesson is
         # silently promoted. Full objects are checked again when used below.
+        additive = additive_models()
         for model, rows in lessons.items():
             actual = dict(db.query(model.key, model.content_sha256).all())
-            if actual != {key: row["content_sha256"] for key, row in rows.items()}:
+            wanted = {key: row["content_sha256"] for key, row in rows.items()}
+            # Matematika grows grade by grade: new reviewed rows are imported
+            # before the code that publishes them, so it may hold extra rows,
+            # which its runtime never loads. Every published row must match.
+            if (model in additive and any(actual.get(k) != v for k, v in wanted.items())) or (
+                    model not in additive and actual != wanted):
                 raise HTTPException(503, "mobile_release_curriculum_not_imported")
         for model, rows in questions.items():
-            if {key for (key,) in db.query(model.key).all()} != set(rows):
+            keys = {key for (key,) in db.query(model.key).all()}
+            if (model in additive and not set(rows) <= keys) or (model not in additive and keys != set(rows)):
                 raise HTTPException(503, "mobile_release_assessments_not_imported")
         if _coverage_ttl():
             with _coverage_lock:
