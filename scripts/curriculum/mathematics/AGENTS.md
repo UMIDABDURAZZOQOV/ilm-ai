@@ -271,7 +271,8 @@ side by side at school:
   which `validate.py` checks exactly as the app reads it:
   - `x`, numbers, `pi`, `e`, `+ - * / ^ ( )`;
   - implicit multiplication (`2x`, `3sin(x)`);
-  - functions `sqrt abs sin cos tan ln lg exp`, with brackets: `sin(x)`, `lg(x)`, `2^x`.
+  - functions `sqrt abs sin cos tan ln lg exp arcsin arccos arctan`, with brackets: `sin(x)`,
+    `lg(x)`, `2^x`, `arcsin(x)`. There is no arcctg: write `pi/2 - arctan(x)`.
   - Write `tan(x)`, never `tg(x)`, inside `expr`; the `label` shows the book's notation:
     `"label": "$y = \\operatorname{tg} x$"`.
   - Draw every function graph the book draws, with the book's ranges and marked points.
