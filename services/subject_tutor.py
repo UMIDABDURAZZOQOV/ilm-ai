@@ -509,7 +509,16 @@ def grounding_reason(raw, context):
                 facts.append(source)
             numbers = lambda text: set(re.findall(r'[+-]?\d+(?:[.,]\d+)?', unicodedata.normalize('NFKC',text)))
             from services.nvidia_explanations import supported_numbers
-            if not numbers(text) <= supported_numbers(numbers, text, facts, context):
+            missing = numbers(text) - supported_numbers(numbers, text, facts, context)
+            if missing:
+                if context.get('subject') == 'matematika':
+                    # Counts only (no prose): did the model write equalities,
+                    # and were they true?
+                    from services.math_answers import checked_equality_spans, equality_candidates
+                    logging.getLogger(__name__).warning(
+                        'math_numbers dollar_spans=%d candidates=%d verified=%d unsupported=%d',
+                        text.count('$') // 2, len(equality_candidates(text)),
+                        len(checked_equality_spans(text)), len(missing))
                 return 'unsupported_numbers'
         return 'other_validation'
     except Exception:

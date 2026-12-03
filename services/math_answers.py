@@ -233,14 +233,33 @@ def _evaluate(text: str) -> Fraction:
     return result
 
 
+_SUPERSCRIPT = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
+# An equality chain written as plain prose: digits, operators, brackets and
+# "=", for example "720 = 2 · 360" or "2⁴ · 3² · 5 = 720".
+_PLAIN_CHAIN = re.compile(
+    r"[0-9(⁰-⁹¹²³][0-9 .,+\-−–*/:×·÷^()⁰-⁹¹²³°]*=[0-9 .,+\-−–*/:×·÷^()=⁰-⁹¹²³°]*[0-9)⁰-⁹¹²³°]")
+
+
+def equality_candidates(text: str) -> list[str]:
+    """Every $...$ span, and every plain equality chain outside them."""
+    text = text or ""
+    found = [m[1] or m[2] for m in re.finditer(r"\$\$(.+?)\$\$|\$(.+?)\$", text, flags=re.S)]
+    prose = re.sub(r"\$\$.+?\$\$|\$.+?\$", "\n", text, flags=re.S)
+    # A comma or full stop followed by a space ends a clause, not a number.
+    for clause in re.split(r"[,.;]\s|\n", prose):
+        found += [m[0] for m in _PLAIN_CHAIN.finditer(clause)]
+    return found
+
+
 def checked_equality_spans(text: str) -> list[str]:
-    """The $...$ spans of `text` that are numeric equalities and true."""
+    """The equalities of `text` ($...$ or plain) that are numeric and true."""
     spans = []
-    for match in re.finditer(r"\$\$(.+?)\$\$|\$(.+?)\$", text or "", flags=re.S):
-        span = match[1] or match[2]
+    for span in equality_candidates(text):
         if len(span) > 300 or span.count("=") < 1:
             continue
-        plain = _tex_to_plain(span)
+        # 2⁴ is 2^4; a run of superscript digits is one exponent.
+        written = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹]+", lambda m: "^" + m[0].translate(_SUPERSCRIPT), span)
+        plain = _tex_to_plain(written)
         if plain is None:
             continue
         sides = plain.split("=")

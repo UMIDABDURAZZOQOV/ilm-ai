@@ -305,6 +305,12 @@ def test_served_lessons_carry_no_control_characters_in_formulas():
     ("$9^9^9 = 1$", False),           # huge powers are refused, not computed
     ("$1/0 = 1$", False),
     ("$5 > 3$", False),
+    # Written as prose, without $...$:
+    ("Demak 720 = 2 · 360 bo‘ladi.", True),
+    ("2⁴ · 3² · 5 = 720", True),
+    ("2⁴ · 3² · 5 = 721", False),
+    ("Avval 720 : 2 = 360, keyin 360 : 2 = 181.", True),  # the first is true
+    ("Javob 16 ta.", False),
 ])
 def test_tutor_equalities_are_checked_exactly(text, true):
     from services.math_answers import checked_equality_spans
