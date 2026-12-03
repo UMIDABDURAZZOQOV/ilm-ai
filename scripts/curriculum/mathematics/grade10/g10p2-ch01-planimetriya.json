@@ -1,0 +1,1723 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p2",
+  "chapter": {
+    "id": "math-10-p2-ch01",
+    "order": 1,
+    "title": "Planimetriyani tizimli takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p2-01-r1",
+      "sequence": 1,
+      "title": "Geometriyaning mantiqiy tuzilishi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              5,
+              0
+            ],
+            "C": [
+              12,
+              0
+            ]
+          },
+          "polygons": [],
+          "segments": [
+            [
+              "A",
+              "C"
+            ]
+          ],
+          "lengths": [
+            {
+              "from": "A",
+              "to": "B",
+              "label": "5"
+            },
+            {
+              "from": "B",
+              "to": "C",
+              "label": "7"
+            }
+          ],
+          "angles": [],
+          "circles": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Boshlang‘ich shakllar",
+          "body": "Planimetriyada nuqta, to‘g‘ri chiziq va tekislik boshlang‘ich shakllar sifatida qabul qilinadi. Kesma va nurga shu tushunchalardan foydalanib ta’rif beriladi.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Shu chog‘gacha biz o‘rgangan planimetriyaning asosiy shakllari nuqta, to‘g‘ri chiziq va tekislik edi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "eefe7a97bbb1b83199cd36231e45c7167c2dbbe896c38708a87637d7b02f661a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aksioma va teorema",
+          "body": "Aksioma isbotsiz qabul qilinadi. Masalan, ikki turli nuqtadan yagona to‘g‘ri chiziq o‘tadi. Teoremaning xulosasi uning sharti va oldindan ma’lum xossalarga tayanib isbotlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Aksioma deb to‘g‘riligi isbotsiz qabul qilinadigan xossaga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "eefe7a97bbb1b83199cd36231e45c7167c2dbbe896c38708a87637d7b02f661a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesma va burchakni o‘lchash",
+          "body": "Agar $B$ nuqta $A$ bilan $C$ orasida bo‘lsa, $AC=AB+BC$. Burchak ichidan o‘tgan nur ajratgan ikki burchakning o‘lchovlari yig‘indisi butun burchakning o‘lchoviga teng. Yoyiq burchak $180^\\circ$ ga teng.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Kesma uzunligi uning ixtiyoriy nuqtasi ajratgan bo‘laklari uzunliklarining yig‘indisiga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallellik aksiomasi",
+          "body": "Tekislikda berilgan chiziqdan tashqaridagi nuqta orqali shu chiziqqa yagona parallel o‘tkaziladi. Yevklidning beshinchi postulatida kesuvchi hosil qilgan bir tomonli ichki burchaklar yig‘indisi $180^\\circ$ dan kichik bo‘lsa, chiziqlar shu tomonda kesishadi.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "tekislikda to‘g‘ri chiziqdan tashqarida olingan nuqtadan bu to‘g‘ri chiziqqa faqat bitta parallel to‘g‘ri chiziq o‘tkazish mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "20a39213267e0f2f5be1cfbd815af52396f856574b993a327d0e5fa3eb89d4e5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kesmaning bo‘laklari",
+          "problem": "$B$ nuqta $A$ bilan $C$ orasida. $AB=5$ va $BC=7$ bo‘lsa, $AC$ ni toping.",
+          "answer": "$AC=12$.",
+          "steps": [
+            "$AC=AB+BC$.",
+            "$AC=5+7=12$."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Kesma uzunligi uning ixtiyoriy nuqtasi ajratgan bo‘laklari uzunliklarining yig‘indisiga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teoremaning sharti va xulosasi",
+          "problem": "Agar ikki burchak qo‘shni bo‘lsa, ularning yig‘indisi $180^\\circ$ ga teng. Shart va xulosani ajrating.",
+          "answer": "Shart — burchaklar qo‘shni. Xulosa — yig‘indi $180^\\circ$.",
+          "steps": [
+            "Qo‘shni burchaklarning umumiy tomoni bor, qolgan tomonlari qarama-qarshi nurlar.",
+            "Shu sabab ikki burchak birgalikda yoyiq burchakni hosil qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "To‘g‘riligi isbotlash yo‘li bilan asoslanadigan tasdiq esa teorema deb ataladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-01-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikki turli nuqta orqali nechta to‘g‘ri chiziq o‘tkazish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tegishlilik aksiomasiga ko‘ra, aynan bitta chiziq o‘tadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tegishlilik aksiomasiga ko‘ra, aynan bitta chiziq o‘tadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Har qanday ikki nuqtadan faqat bitta to‘g‘ri chiziq o‘tadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "eefe7a97bbb1b83199cd36231e45c7167c2dbbe896c38708a87637d7b02f661a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-01-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir to‘g‘ri chiziqda uchta turli nuqta olindi. Ulardan nechtasi qolgan ikkitasining orasida yotadi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiziqdagi uch nuqtadan aynan o‘rtadagisi qolgan ikkitasining orasida yotadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chiziqdagi uch nuqtadan aynan o‘rtadagisi qolgan ikkitasining orasida yotadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Bir to‘g‘ri chiziqda olingan istalgan uchta nuqtaning faqat bittasi qolgan ikkitasining orasida yotadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-01-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bitta to‘g‘ri chiziq tekislikni nechta yarimtekislikka ajratadi?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiziqning ikki tomonida bittadan yarimtekislik hosil bo‘ladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chiziqning ikki tomonida bittadan yarimtekislik hosil bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Har bir to‘g‘ri chiziq tekislikni ikki bo‘lakka – ikkita yarimtekislikka ajratadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-01-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$B$ nuqta $A$ bilan $C$ orasida. $AC=19$, $AB=8$ bo‘lsa, $BC$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BC=19-8=11$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AC=AB+BC$.",
+            "$BC=19-8=11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Kesma uzunligi uning ixtiyoriy nuqtasi ajratgan bo‘laklari uzunliklarining yig‘indisiga teng."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-01-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qo‘shni burchaklardan biri $74^\\circ$. Ikkinchisi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "106"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180-74=106$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Qo‘shni burchaklar birgalikda yoyiq burchak hosil qiladi.",
+            "$180-74=106$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Yoyiq burchakning gradus o‘lchovi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-01-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tekislikda chiziqdan tashqaridagi nuqta orqali berilgan chiziqqa nechta parallel to‘g‘ri chiziq o‘tkaziladi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Parallellik aksiomasiga ko‘ra, bunday chiziq yagona.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Parallellik aksiomasiga ko‘ra, bunday chiziq yagona."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "tekislikda to‘g‘ri chiziqdan tashqarida olingan nuqtadan bu to‘g‘ri chiziqqa faqat bitta parallel to‘g‘ri chiziq o‘tkazish mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "20a39213267e0f2f5be1cfbd815af52396f856574b993a327d0e5fa3eb89d4e5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-01-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi qatorda planimetriyaning faqat boshlang‘ich shakllari sanalgan?",
+          "options": [
+            {
+              "label": "Kesma, nur, tekislik",
+              "id": "o1"
+            },
+            {
+              "label": "Nuqta, to‘g‘ri chiziq, tekislik",
+              "id": "o2"
+            },
+            {
+              "label": "Nuqta, burchak, uchburchak",
+              "id": "o3"
+            },
+            {
+              "label": "Nur, to‘g‘ri chiziq, uchburchak",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nuqta, to‘g‘ri chiziq va tekislik ta’rifsiz qabul qilinadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Nuqta, to‘g‘ri chiziq va tekislik ta’rifsiz qabul qilinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Shu chog‘gacha biz o‘rgangan planimetriyaning asosiy shakllari nuqta, to‘g‘ri chiziq va tekislik edi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "eefe7a97bbb1b83199cd36231e45c7167c2dbbe896c38708a87637d7b02f661a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-01-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi tasdiq planimetriyaning aksiomasi?",
+          "options": [
+            {
+              "label": "Uchburchak ichki burchaklari yig‘indisi $180^\\circ$.",
+              "id": "o1"
+            },
+            {
+              "label": "Parallelogramm diagonallari kesishish nuqtasida teng ikkiga bo‘linadi.",
+              "id": "o2"
+            },
+            {
+              "label": "Ikki turli nuqtadan yagona to‘g‘ri chiziq o‘tadi.",
+              "id": "o3"
+            },
+            {
+              "label": "Teng yonli uchburchakning asosidagi burchaklar teng.",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu tegishlilik xossasi isbotsiz qabul qilinadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bu tegishlilik xossasi isbotsiz qabul qilinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Aksioma deb to‘g‘riligi isbotsiz qabul qilinadigan xossaga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "eefe7a97bbb1b83199cd36231e45c7167c2dbbe896c38708a87637d7b02f661a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            8,
+            9,
+            11
+          ],
+          "page_text_sha256": [
+            "eefe7a97bbb1b83199cd36231e45c7167c2dbbe896c38708a87637d7b02f661a",
+            "70b8001c8dfbf3d3193d02212a6402f351e5f121220e1d582bf219870cf16705",
+            "20a39213267e0f2f5be1cfbd815af52396f856574b993a327d0e5fa3eb89d4e5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-02-r1",
+      "sequence": 2,
+      "title": "Geometrik masalalar va ularni yechish usullari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              0,
+              7
+            ],
+            "C": [
+              16,
+              7
+            ],
+            "D": [
+              16,
+              0
+            ],
+            "K": [
+              7,
+              7
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "K"
+            ]
+          ],
+          "lengths": [
+            {
+              "from": "B",
+              "to": "K",
+              "label": "7 cm"
+            },
+            {
+              "from": "K",
+              "to": "C",
+              "label": "9 cm"
+            }
+          ],
+          "angles": [],
+          "circles": []
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "Z": [
+              0,
+              0
+            ],
+            "M": [
+              6.038101797977715,
+              0
+            ],
+            "K": [
+              2.0381017979777156,
+              4
+            ],
+            "N": [
+              8.038101797977715,
+              0
+            ]
+          },
+          "polygons": [
+            [
+              "K",
+              "M",
+              "Z"
+            ]
+          ],
+          "segments": [
+            [
+              "M",
+              "N"
+            ]
+          ],
+          "lengths": [],
+          "angles": [
+            {
+              "vertex": "K",
+              "from": "M",
+              "to": "Z",
+              "label": "$72^\\circ$"
+            },
+            {
+              "vertex": "Z",
+              "from": "K",
+              "to": "M",
+              "label": "$63^\\circ$"
+            }
+          ],
+          "circles": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sintetik va analitik usullar",
+          "body": "Sintetik usulda berilganlardan izlanayotgan natijaga qarab boriladi. Analitik usulda esa xulosadan boshlab unga yetish uchun nima yetarli bo‘lishi aniqlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Mulohazalar zanjirining eng oxirgi bo‘lagi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "b6105b91b564b8ec532d62b74c87f29bec9b26dba3844f15166143d1c77a599e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskarisini faraz qilish",
+          "body": "Shart bajarilib, xulosa bajarilmaydi deb faraz qilinadi. Masalan, $c$ ga parallel $a$ va $b$ chiziqlar kesishganida, kesishish nuqtasidan $c$ ga ikkita parallel o‘tgan bo‘lardi. Bu parallellik aksiomasiga zid.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Bu parallellik aksiomasiga zid."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "4621741e00d04b3055adfe4d2166a9c8c8f8c66fd2ae527c859a29859d5eb3bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Algebraik usul",
+          "body": "Noma’lum kattalikni harf bilan belgilang va shartni tenglama bilan yozing. Masalan, perimetri $P$ bo‘lgan to‘g‘ri to‘rtburchakning bo‘yi enidan $d$ ga uzun bo‘lsa, eni $x$ uchun $2(x+x+d)=P$.",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "tuzilgan tenglama yoki tenglamalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "511878981b2498c844de05e5778b89ac52b01c988d36dccc9d9f4804e25fc008"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzlar usuli",
+          "body": "Bir uchburchak yuzini turli usullarda hisoblab, natijalarni tenglashtiramiz. Uch tomon ma’lum bo‘lsa, Geron formulasi yuza beradi. Shu yuzani $S=\\frac{bh}{2}$ ga qo‘yib, $b$ asosga tushgan $h$ balandlikni topamiz.",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "yordamchi shakllarning yuzlarini tenglashtirish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "511878981b2498c844de05e5778b89ac52b01c988d36dccc9d9f4804e25fc008"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bissektrisa va perimetr",
+          "problem": "$ABCD$ to‘g‘ri to‘rtburchakda $AK$ bissektrisa $BC$ ni $K$ da kesadi. $BK=7$ cm, $KC=9$ cm. Perimetrni toping.",
+          "answer": "$46$ cm.",
+          "steps": [
+            "$BC\\parallel AD$ bo‘lgani uchun $\\angle BKA=\\angle KAD$.",
+            "$AK$ bissektrisa bo‘lgani uchun $\\angle KAD=\\angle BAK$. Demak, $AB=BK=7$ cm.",
+            "$BC=7+9=16$ cm va $P=2(7+16)=46$ cm."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "To‘g‘ri to‘rtburchak perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "b6105b91b564b8ec532d62b74c87f29bec9b26dba3844f15166143d1c77a599e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Berilgan tomonga tushgan balandlik",
+          "problem": "Uchburchak tomonlari $13$ cm, $14$ cm va $15$ cm. $14$ cm li tomonga tushirilgan balandlikni toping.",
+          "answer": "$12$ cm.",
+          "steps": [
+            "Yarim perimetr $p=(13+14+15)/2=21$ cm.",
+            "Geron formulasidan $S=\\sqrt{21\\cdot8\\cdot7\\cdot6}=84$ cm².",
+            "$84=\\frac{14h}{2}$, shuning uchun $h=12$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Uzunligi 14 ga teng tomonga tushirilgan balandlikni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "511878981b2498c844de05e5778b89ac52b01c988d36dccc9d9f4804e25fc008"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-02-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$O$ nuqta $AB$ kesmani $18$ cm va $14$ cm li bo‘laklarga ajratadi. $K$ va $M$ bu bo‘laklarning o‘rtalari. $KM$ uzunligi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $KM=9+7=16$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$KO=18/2=9$ cm va $OM=14/2=7$ cm.",
+            "$KM=9+7=16$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "kesmalarning o‘rtasi bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "395baad788bc1b8f55a4075659c7b58045fac6808ee2658668f1d8ac0cdd826a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-02-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$O$ nuqta $48$ dm li $AB$ kesmada yotadi. $AO:BO=3:5$. $AO$ uzunligi necha detsimetr?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AO=3\\cdot(48/8)=18$ dm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Nisbatda jami $3+5=8$ ulush bor.",
+            "$AO=3\\cdot(48/8)=18$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Uzunligi 48 dm bo‘lgan kesmada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "395baad788bc1b8f55a4075659c7b58045fac6808ee2658668f1d8ac0cdd826a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-02-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli uchburchakning perimetri $36$ cm. Gipotenuzaning bir katetga nisbati $5:3$. Gipotenuza necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12k=36$ dan $k=3$. Gipotenuza $5\\cdot3=15$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Gipotenuza $5k$, berilgan katet $3k$. Pifagor teoremasidan ikkinchi katet $4k$.",
+            "$12k=36$ dan $k=3$. Gipotenuza $5\\cdot3=15$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Gipotenuzaning katetga nisbati"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "511878981b2498c844de05e5778b89ac52b01c988d36dccc9d9f4804e25fc008"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-02-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmada $N$ nuqta $ZM$ nurning davomida, $M$ dan keyin joylashgan. $\\angle MKZ=72^\\circ$ va $\\angle KZM=63^\\circ$ bo‘lsa, $\\angle KMN$ necha gradus?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "135"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72+63=135$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Uchburchak tashqi burchagi unga qo‘shni bo‘lmagan ikkita ichki burchak yig‘indisiga teng.",
+            "$72+63=135$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "gradus o‘lchovini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "b39a2e9e49348299c29fd39c92532a8e4314ae56e21749845a6d7822bccddd11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-02-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki kvadrat romga jami $10$ m reyka ishlatildi. Kichik rom tomoni $a$ m, katta rom tomoni $1{,}5a$ m. Kichik romning tomoni necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10a=10$ dan $a=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Perimetrlar yig‘indisi $4a+4\\cdot1{,}5a=10$.",
+            "$10a=10$ dan $a=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "har bir rom o‘lchamlarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "1cf344261d610bbde21accbfbfe5280b7e7a06ae80e38489d181d83420474aee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-02-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchak shaklidagi futbol maydonining perimetri $340$ m. Bo‘yi enidan $50$ m uzun. Eni necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2(x+x+50)=340$ dan $4x=240$ va $x=60$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x$ eni bo‘lsa, bo‘yi $x+50$.",
+            "$2(x+x+50)=340$ dan $4x=240$ va $x=60$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "maydon o‘lchamlarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "c2866f3b53e9b76798339d2ea0e20cec7cb74979e00dfd0b9f2b09e87032f844"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-02-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikki turli chiziq $c$ ga parallel. Ular $A$ nuqtada kesishadi deb faraz qilindi. Qaysi xossa bilan ziddiyat hosil bo‘ladi?",
+          "options": [
+            {
+              "label": "Kesma uzunligi musbat.",
+              "id": "o1"
+            },
+            {
+              "label": "Har bir to‘g‘ri chiziq tekislikni ikki yarimtekislikka ajratadi.",
+              "id": "o2"
+            },
+            {
+              "label": "Tashqi nuqtadan berilgan chiziqqa yagona parallel o‘tadi.",
+              "id": "o3"
+            },
+            {
+              "label": "Ikki turli nuqtadan yagona chiziq o‘tadi.",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $A$ nuqtadan $c$ ga ikkita parallel o‘tgan bo‘lardi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$A$ nuqtadan $c$ ga ikkita parallel o‘tgan bo‘lardi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Bu parallellik aksiomasiga zid."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "4621741e00d04b3055adfe4d2166a9c8c8f8c66fd2ae527c859a29859d5eb3bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            15,
+            17,
+            18,
+            22,
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "b6105b91b564b8ec532d62b74c87f29bec9b26dba3844f15166143d1c77a599e",
+            "4621741e00d04b3055adfe4d2166a9c8c8f8c66fd2ae527c859a29859d5eb3bd",
+            "511878981b2498c844de05e5778b89ac52b01c988d36dccc9d9f4804e25fc008",
+            "395baad788bc1b8f55a4075659c7b58045fac6808ee2658668f1d8ac0cdd826a",
+            "b39a2e9e49348299c29fd39c92532a8e4314ae56e21749845a6d7822bccddd11",
+            "1cf344261d610bbde21accbfbfe5280b7e7a06ae80e38489d181d83420474aee",
+            "c2866f3b53e9b76798339d2ea0e20cec7cb74979e00dfd0b9f2b09e87032f844"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-03-r1",
+      "sequence": 3,
+      "title": "Bobni takrorlashga doir amaliy mashqlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              13,
+              0
+            ],
+            "C": [
+              5.384615384615385,
+              -12.923076923076923
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C"
+            ]
+          ],
+          "segments": [],
+          "lengths": [],
+          "circles": [
+            {
+              "center": "A",
+              "radius": 6
+            },
+            {
+              "center": "B",
+              "radius": 7
+            },
+            {
+              "center": "C",
+              "radius": 8
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "D": [
+              2,
+              0
+            ],
+            "C": [
+              6,
+              0
+            ],
+            "B": [
+              2,
+              3
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C"
+            ]
+          ],
+          "segments": [
+            [
+              "B",
+              "D"
+            ]
+          ],
+          "lengths": [
+            {
+              "from": "A",
+              "to": "D",
+              "label": "2"
+            },
+            {
+              "from": "D",
+              "to": "C",
+              "label": "4"
+            },
+            {
+              "from": "B",
+              "to": "C",
+              "label": "5"
+            }
+          ],
+          "circles": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Urinuvchi aylanalar",
+          "body": "Tashqi urinuvchi ikki aylananing markazlari orasidagi masofa radiuslar yig‘indisiga teng. Jufti-jufti bilan tashqi urinadigan uchta aylananing markazlarini tutashtirsak, har bir tomon tegishli ikki aylana radiuslari yig‘indisiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "uchta aylana markazlarida yotibdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Trapetsiyaning o‘rta chizig‘i",
+          "body": "Trapetsiyaning o‘rta chizig‘i asoslar yig‘indisining yarmiga teng. Ikki asosning farqi ham berilgan bo‘lsa, yig‘indi va ayirma orqali asoslar topiladi.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Trapetsiyaning kichik asosini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rombning diagonallari",
+          "body": "Rombning diagonallari o‘zaro perpendikulyar va kesishish nuqtasida teng ikkiga bo‘linadi. Romb yuzi diagonallari ko‘paytmasining yarmiga teng. Romb tomoni yarim diagonallardan tuzilgan to‘g‘ri burchakli uchburchakning gipotenuzasidir.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "bo‘lgan rombning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vatar va markaz orasidagi masofa",
+          "body": "Markazdan vatarga tushirilgan perpendikulyar vatarni teng ikkiga bo‘ladi. Radius, shu perpendikulyar va yarim vatar to‘g‘ri burchakli uchburchak hosil qiladi.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Bu vatar uzunligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "e9d65a149786330e3553e891c87f8209a8a669994d055329d68a203e88815615"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchta urinuvchi aylana",
+          "problem": "Aylanalar jufti-jufti bilan tashqi urinadi. $A$, $B$ va $C$ markazlaridagi aylanalarning radiuslari mos ravishda $6$, $7$ va $8$ cm. $ABC$ perimetrini toping.",
+          "answer": "$42$ cm.",
+          "steps": [
+            "$AB=6+7=13$ cm, $BC=7+8=15$ cm, $CA=8+6=14$ cm.",
+            "$P=13+15+14=42$ cm."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "uchta aylana markazlarida yotibdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Balandlik orqali yuza",
+          "problem": "$BD$ kesma $ABC$ uchburchakning $AC$ tomoniga tushirilgan balandlik. $AD=2$, $DC=4$ va $BC=5$. Uchburchak yuzini toping.",
+          "answer": "$9$ kvadrat birlik.",
+          "steps": [
+            "$BDC$ to‘g‘ri burchakli uchburchakdan $BD=\\sqrt{5^2-4^2}=3$.",
+            "$AC=2+4=6$ va $S=\\frac{6\\cdot3}{2}=9$."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "uchburchak yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-03-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tomoni $20$ bo‘lgan kvadratga ichki chizilgan aylananing radiusini toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Radius $20/2=10$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Aylana diametri kvadrat tomoniga teng.",
+            "Radius $20/2=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Bu kvadratga ichki chizilgan aylana radiusini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-03-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Trapetsiyaning o‘rta chizig‘i $10$ cm, asoslaridan biri ikkinchisidan $8$ cm uzun. Kichik asos necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik asos $(20-8)/2=6$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Asoslar yig‘indisi $2\\cdot10=20$ cm.",
+            "Kichik asos $(20-8)/2=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Trapetsiyaning kichik asosini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-03-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rombning diagonallari $10$ m va $36$ m. Yuzi necha kvadrat metr?",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=(10\\cdot36)/2=180$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Diagonallar ko‘paytmasining yarmi olinadi.",
+            "$S=(10\\cdot36)/2=180$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "bo‘lgan rombning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-03-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rombning diagonallari $24$ cm va $18$ cm. Perimetri necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P=4\\cdot15=60$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yarim diagonallar $12$ cm va $9$ cm. Tomon $\\sqrt{12^2+9^2}=15$ cm.",
+            "$P=4\\cdot15=60$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "bo‘lgan rombning perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-03-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aylana radiusi $15$ cm, markazidan vatargacha masofa $12$ cm. Vatar necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘liq vatar $2\\cdot9=18$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yarim vatar $\\sqrt{15^2-12^2}=9$ cm.",
+            "To‘liq vatar $2\\cdot9=18$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Bu vatar uzunligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "e9d65a149786330e3553e891c87f8209a8a669994d055329d68a203e88815615"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-03-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki vatar aylanada kesishadi. Birinchisi teng ikkiga, ikkinchisi $5$ cm va $20$ cm li qismlarga bo‘lingan. Birinchi vatar necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=10$ cm, shuning uchun butun vatar $20$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har bir yarim vatarni $x$ deb belgilaymiz. Kesishuvchi vatarlar teoremasidan $x^2=5\\cdot20=100$.",
+            "$x=10$ cm, shuning uchun butun vatar $20$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Har bir vatar uzunligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "e9d65a149786330e3553e891c87f8209a8a669994d055329d68a203e88815615"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-03-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Doira yuzi $9\\pi$ cm². Aylana uzunligini toping.",
+          "options": [
+            {
+              "label": "$3\\pi$ cm",
+              "id": "o1"
+            },
+            {
+              "label": "$9\\pi$ cm",
+              "id": "o2"
+            },
+            {
+              "label": "$6\\pi$ cm",
+              "id": "o3"
+            },
+            {
+              "label": "$18\\pi$ cm",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2\\pi r=6\\pi$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\pi r^2=9\\pi$ dan $r=3$ cm.",
+            "$2\\pi r=6\\pi$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "aylana uzunligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            26,
+            27
+          ],
+          "page_text_sha256": [
+            "56f77b65048fa2365e00ef8f93996822d8492ad34e0799656e931e5cf59a5c9e",
+            "e9d65a149786330e3553e891c87f8209a8a669994d055329d68a203e88815615"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
