@@ -359,8 +359,8 @@ the book's own chapter (bob) number.
   - If a sentence is too garbled to quote, quote a nearby clean sentence of the same item.
 - **Geometriya 8** uses an old font that `mathsrc.py` already decodes ("to‘rtburchak",
   "∠C=90°", "12 cm").
-  - The triangle sign is printed as the letter `r`: "rABC" means $	riangle ABC$.
-  - Copy quotes exactly as `pages` prints them, and write $	riangle ABC$ in your own text.
+  - The triangle sign is printed as the letter `r`: "rABC" means $\triangle ABC$.
+  - Copy quotes exactly as `pages` prints them, and write $\triangle ABC$ in your own text.
 - **Same rules as grade 10:**
   - formulas from `render`;
   - every textbook picture through `tools/pictures.py`;
