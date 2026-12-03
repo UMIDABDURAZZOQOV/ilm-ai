@@ -1,0 +1,2030 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p1",
+  "chapter": {
+    "id": "math-10-p1-ch04",
+    "order": 4,
+    "title": "Trigonometrik funksiyalar"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p1-28-r1",
+      "sequence": 28,
+      "title": "Trigonometrik funksiyalar va ularning xossalari, grafigi. Davriy jarayonlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -6.283185307179586,
+            6.283185307179586
+          ],
+          "y_range": [
+            -1.25,
+            1.25
+          ],
+          "functions": [
+            {
+              "expr": "sin(x)",
+              "label": "$y=\\sin x$"
+            }
+          ],
+          "points": [
+            {
+              "x": -6.283185307179586,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": -4.71238898038469,
+              "y": 1,
+              "label": ""
+            },
+            {
+              "x": -3.141592653589793,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": -1.5707963267948966,
+              "y": -1,
+              "label": ""
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 1.5707963267948966,
+              "y": 1,
+              "label": ""
+            },
+            {
+              "x": 3.141592653589793,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 4.71238898038469,
+              "y": -1,
+              "label": ""
+            },
+            {
+              "x": 6.283185307179586,
+              "y": 0,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -4.71238898038469,
+            7.853981633974483
+          ],
+          "y_range": [
+            -1.25,
+            1.25
+          ],
+          "functions": [
+            {
+              "expr": "cos(x)",
+              "label": "$y=\\cos x$"
+            }
+          ],
+          "points": [
+            {
+              "x": -4.71238898038469,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": -3.141592653589793,
+              "y": -1,
+              "label": ""
+            },
+            {
+              "x": -1.5707963267948966,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "label": ""
+            },
+            {
+              "x": 1.5707963267948966,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 3.141592653589793,
+              "y": -1,
+              "label": ""
+            },
+            {
+              "x": 4.71238898038469,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 6.283185307179586,
+              "y": 1,
+              "label": ""
+            },
+            {
+              "x": 7.853981633974483,
+              "y": 0,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -4.71238898038469,
+            4.71238898038469
+          ],
+          "y_range": [
+            -6,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "tan(x)",
+              "label": "$y=\\operatorname{tg}x$"
+            }
+          ],
+          "points": [
+            {
+              "x": -3.141592653589793,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 3.141592653589793,
+              "y": 0,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -3.141592653589793,
+            6.283185307179586
+          ],
+          "y_range": [
+            -6,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "cos(x)/sin(x)",
+              "label": "$y=\\operatorname{ctg}x$"
+            }
+          ],
+          "points": [
+            {
+              "x": -1.5707963267948966,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 1.5707963267948966,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 4.71238898038469,
+              "y": 0,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "geometry",
+          "points": {
+            "O": [
+              0,
+              0
+            ],
+            "A0": [
+              1,
+              0
+            ],
+            "A": [
+              0.8,
+              0.6
+            ],
+            "X": [
+              0.8,
+              0
+            ],
+            "Y": [
+              0,
+              0.6
+            ]
+          },
+          "segments": [
+            [
+              "O",
+              "A0"
+            ],
+            [
+              "O",
+              "A"
+            ],
+            [
+              "A",
+              "X"
+            ],
+            [
+              "A",
+              "Y"
+            ]
+          ],
+          "circles": [
+            {
+              "center": "O",
+              "radius": 1
+            }
+          ],
+          "angles": [
+            {
+              "vertex": "O",
+              "from": "A0",
+              "to": "A",
+              "label": "$\\alpha$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Birlik aylana",
+          "body": "Birlik aylanada $\\alpha$ burchakka mos nuqtaning koordinatalari $(\\cos\\alpha;\\sin\\alpha)$. Musbat burilish soat strelkasiga teskari yo‘nalishda bajariladi.",
+          "figure": "f5",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "burchakning kosinusi deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "9e8847488e1053c0ec27ca1b7174c2be5e47adf8de3dbda627c0cb62948bc171"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sinus",
+          "body": "Sinusning qiymatlari $[-1;1]$ kesmada. $\\sin x$ toq va uning eng kichik musbat davri $2\\pi$.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "trigonometrik funksiyalar grafiklari keltirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "3be45df46231e666d8f9c935b28cf15eae392ed6ca172071bb606f9652284024"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kosinus",
+          "body": "Kosinusning qiymatlari ham $[-1;1]$ kesmada. $\\cos x$ juft va eng kichik musbat davri $2\\pi$.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "funksiyalarning asosiy davri"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "3be45df46231e666d8f9c935b28cf15eae392ed6ca172071bb606f9652284024"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tangens va kotangens",
+          "body": "Tangens $\\cos x=0$ bo‘lgan nuqtalarda, kotangens $\\sin x=0$ bo‘lgan nuqtalarda aniqlanmagan. Ikkalasi ham toq va eng kichik musbat davri $\\pi$.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "oraliqdagi yagona qiymati mos keladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kasrli argument",
+          "problem": "$y=\\sin\\frac{1}{x+2}$ ning aniqlanish sohasini toping.",
+          "answer": "$(-\\infty;-2)\\cup(-2;+\\infty)$",
+          "steps": [
+            "Sinus har qanday haqiqiy argumentda aniqlangan.",
+            "Kasrning maxraji uchun $x+2\\ne0$, demak $x\\ne-2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sinus qiymatlarini almashtirish",
+          "problem": "$y=-3\\sin 2x+2$ ning qiymatlar to‘plamini toping.",
+          "answer": "$[-1;5]$",
+          "steps": [
+            "$\\sin 2x$ kesmadagi barcha $[-1;1]$ qiymatlarni oladi.",
+            "$-3\\sin 2x$ qiymatlari $[-3;3]$ da.",
+            "$2$ qo‘shilsa, $[-1;5]$ hosil bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Funksiyaning qiymatlar to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-28-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$y=-1+\\cos x$ ning eng katta qiymati qancha?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-1+1=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\cos x$ ning eng katta qiymati $1$.",
+            "$-1+1=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Funksiyaning qiymatlar to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-28-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y=2x\\operatorname{tg}x$ qanday funksiya?",
+          "options": [
+            {
+              "label": "Toq",
+              "id": "o1"
+            },
+            {
+              "label": "Juft",
+              "id": "o2"
+            },
+            {
+              "label": "Juft ham, toq ham emas",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(-x)=2(-x)(-\\operatorname{tg}x)=f(x)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x$ va $\\operatorname{tg}x$ toq.",
+            "$f(-x)=2(-x)(-\\operatorname{tg}x)=f(x)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Funksiyaning juft yoki toqligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-28-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=2+\\cos x$ ning eng kichik qiymati qancha?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2-1=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\cos x$ ning eng kichik qiymati $-1$.",
+            "$2-1=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Funksiyaning qiymatlar to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-28-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=3-4\\cos 5x$ ning eng katta qiymati qancha?",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3-4(-1)=7$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-4\\cos 5x$ eng katta qiymatiga $\\cos 5x=-1$ da erishadi.",
+            "$3-4(-1)=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Funksiyaning qiymatlar to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-28-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=\\sin 2\\pi x$ ning eng kichik musbat davrini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $T=2\\pi/(2\\pi)=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Sinus argumentining bitta to‘liq davri $2\\pi$.",
+            "$T=2\\pi/(2\\pi)=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Funksiyaning eng kichik musbat davrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d082e7002bb19129e7df943ad96da1033a14a5ba6076bb9be38354beb9ffe8e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-28-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=\\operatorname{tg}(4\\pi x-3)$ ning eng kichik musbat davrini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $T=\\pi/(4\\pi)=1/4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tangens argumentining eng kichik musbat davri $\\pi$.",
+            "$T=\\pi/(4\\pi)=1/4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Funksiyaning eng kichik musbat davrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d082e7002bb19129e7df943ad96da1033a14a5ba6076bb9be38354beb9ffe8e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-28-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=\\frac13\\operatorname{ctg}x$ grafigi $0<x<\\pi$ da $Ox$ o‘qini necha marta kesadi?",
+          "figure": "f4",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0<x<\\pi$ da kotangens faqat $x=\\pi/2$ da nolga teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Vertikal masshtab nollarni saqlaydi.",
+            "$0<x<\\pi$ da kotangens faqat $x=\\pi/2$ da nolga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Funksiya grafigini yasang"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d082e7002bb19129e7df943ad96da1033a14a5ba6076bb9be38354beb9ffe8e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            140,
+            141,
+            142,
+            143
+          ],
+          "page_text_sha256": [
+            "9e8847488e1053c0ec27ca1b7174c2be5e47adf8de3dbda627c0cb62948bc171",
+            "3be45df46231e666d8f9c935b28cf15eae392ed6ca172071bb606f9652284024",
+            "0525cafa0fa8faa7360940cd87046320573b1ec6291e84f8666209b4ce1f371e",
+            "d082e7002bb19129e7df943ad96da1033a14a5ba6076bb9be38354beb9ffe8e8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-29-r1",
+      "sequence": 29,
+      "title": "Teskari trigonometrik funksiyalar va ularning xossalari, grafigi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -1.25,
+            1.25
+          ],
+          "y_range": [
+            -1.8,
+            1.8
+          ],
+          "functions": [
+            {
+              "expr": "arcsin(x)",
+              "label": "$y=\\arcsin x$"
+            }
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": -1.5707963267948966,
+              "label": "$(-1;-\\pi/2)$"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "label": ""
+            },
+            {
+              "x": 1,
+              "y": 1.5707963267948966,
+              "label": "$(1;\\pi/2)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -1.25,
+            1.25
+          ],
+          "y_range": [
+            -0.3,
+            3.4
+          ],
+          "functions": [
+            {
+              "expr": "arccos(x)",
+              "label": "$y=\\arccos x$"
+            }
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": 3.141592653589793,
+              "label": "$(-1;\\pi)$"
+            },
+            {
+              "x": 0,
+              "y": 1.5707963267948966,
+              "label": "$(0;\\pi/2)$"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$(1;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -8,
+            8
+          ],
+          "y_range": [
+            -1.8,
+            1.8
+          ],
+          "functions": [
+            {
+              "expr": "arctan(x)",
+              "label": "$y=\\operatorname{arctg}x$"
+            },
+            {
+              "expr": "pi/2",
+              "label": "$y=\\pi/2$"
+            },
+            {
+              "expr": "-pi/2",
+              "label": "$y=-\\pi/2$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -8,
+            8
+          ],
+          "y_range": [
+            -0.25,
+            3.4
+          ],
+          "functions": [
+            {
+              "expr": "pi/2 - arctan(x)",
+              "label": "$y=\\operatorname{arcctg}x$"
+            },
+            {
+              "expr": "pi",
+              "label": "$y=\\pi$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 1.5707963267948966,
+              "label": "$(0;\\pi/2)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Arksinus",
+          "body": "$\\arcsin x$ — sinusi $x$ bo‘lgan $[-\\pi/2;\\pi/2]$ dagi yagona burchak. Argumenti $[-1;1]$ da bo‘lishi kerak.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "arksinus funksiyasi aniqlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "fa519db6abd80322aadb36be4281d3e9e525a2859a9fb7e0b481324a4365d2c1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Arkkosinus",
+          "body": "$\\arccos x$ — kosinusi $x$ bo‘lgan $[0;\\pi]$ dagi yagona burchak. U $[-1;1]$ da kamayadi.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "funksiyaga teskari funksiya bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "2d24e55a07f266f2f0a005a70bb7ea11db0f7431e8a1731ff55a3ddbadfd90af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Arktangens",
+          "body": "$\\operatorname{arctg}x$ — tangensi $x$ bo‘lgan $(-\\pi/2;\\pi/2)$ dagi yagona burchak. U barcha haqiqiy sonlarda aniqlangan va o‘suvchi.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "arktangens funksiyasi aniqlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "2d2103c4fbfc87d76e84ffd72d9f1f71e444548de9b93ab49385403a842cecb2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Arkkotangens",
+          "body": "$\\operatorname{arcctg}x$ — kotangensi $x$ bo‘lgan $(0;\\pi)$ dagi yagona burchak. U barcha haqiqiy sonlarda aniqlangan va kamayuvchi.",
+          "figure": "f4",
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "arkkotangens funksiyasi aniqlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "660fad8b40adb0a2e4c7ff140edaef4c96a6c758f439e0fed619309f818ecc28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Arksinus qiymati",
+          "problem": "$\\arcsin\\frac{\\sqrt3}{2}$ ni hisoblang.",
+          "answer": "$\\frac{\\pi}{3}$",
+          "steps": [
+            "$\\sin(\\pi/3)=\\sqrt3/2$.",
+            "$\\pi/3$ arksinusning qiymatlar kesmasiga tegishli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ifodaning qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "9f57752e90a0b039acafff70c27ad85cc6e5cc8c69b46d1bf7a670d29cfaa1de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Arkkosinus qiymati",
+          "problem": "$\\arccos\\frac{\\sqrt2}{2}$ ni hisoblang.",
+          "answer": "$\\frac{\\pi}{4}$",
+          "steps": [
+            "$\\cos(\\pi/4)=\\sqrt2/2$.",
+            "$\\pi/4\\in[0;\\pi]$, shuning uchun izlangan qiymat $\\pi/4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "ifodaning qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "2d24e55a07f266f2f0a005a70bb7ea11db0f7431e8a1731ff55a3ddbadfd90af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-29-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\arcsin 0$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0\\in[-\\pi/2;\\pi/2]$, demak $\\arcsin0=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sin 0=0$.",
+            "$0\\in[-\\pi/2;\\pi/2]$, demak $\\arcsin0=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ifodaning ayrim qiymatilari keltirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "9f57752e90a0b039acafff70c27ad85cc6e5cc8c69b46d1bf7a670d29cfaa1de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-29-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$\\arcsin\\frac12$ ni hisoblang.",
+          "options": [
+            {
+              "label": "$\\frac{\\pi}{3}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\frac{5\\pi}{6}$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\frac{\\pi}{6}$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sin(\\pi/6)=1/2$ va $\\pi/6$ arksinusning qiymatlar kesmasida.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sin(\\pi/6)=1/2$ va $\\pi/6$ arksinusning qiymatlar kesmasida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ifodaning ayrim qiymatilari keltirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "9f57752e90a0b039acafff70c27ad85cc6e5cc8c69b46d1bf7a670d29cfaa1de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-29-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\operatorname{arctg}0$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0$ arktangensning qiymatlar oralig‘ida.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\operatorname{tg}0=0$.",
+            "$0$ arktangensning qiymatlar oralig‘ida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "ifodaning ayrim qiymatilari keltirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "2d2103c4fbfc87d76e84ffd72d9f1f71e444548de9b93ab49385403a842cecb2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-29-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\arccos\\left(-\\frac{\\sqrt2}{2}\\right)$ ni hisoblang.",
+          "options": [
+            {
+              "label": "$\\frac{\\pi}{4}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\frac{3\\pi}{4}$",
+              "id": "o2"
+            },
+            {
+              "label": "$-\\frac{3\\pi}{4}$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\cos(3\\pi/4)=-\\sqrt2/2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kosinus $[0;\\pi]$ ning ikkinchi yarmida manfiy.",
+            "$\\cos(3\\pi/4)=-\\sqrt2/2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "ifodaning ayrim qiymatilari keltirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "2d24e55a07f266f2f0a005a70bb7ea11db0f7431e8a1731ff55a3ddbadfd90af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-29-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\operatorname{ctg}(\\operatorname{arctg}5)$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "1/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kotangens tangensning teskarisi, natija $1/5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\operatorname{tg}(\\operatorname{arctg}5)=5$.",
+            "Kotangens tangensning teskarisi, natija $1/5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "4. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "3cf643a1d6d13faf25bf2ac115fbb0ab2cd18ce6f0912c44fb48a7859f383e7c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-29-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\operatorname{ctg}(\\operatorname{arctg}(-15))$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "-1/15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kotangens $-1/15$ ga teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\operatorname{tg}(\\operatorname{arctg}(-15))=-15$.",
+            "Kotangens $-1/15$ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "4. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "3cf643a1d6d13faf25bf2ac115fbb0ab2cd18ce6f0912c44fb48a7859f383e7c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-29-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\cos(2\\arcsin 0{,}2)$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "23/25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\cos 2t=1-2\\sin^2t=1-2/25=23/25$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$t=\\arcsin 0{,}2$ bo‘lsa, $\\sin t=1/5$.",
+            "$\\cos 2t=1-2\\sin^2t=1-2/25=23/25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "5. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "3cf643a1d6d13faf25bf2ac115fbb0ab2cd18ce6f0912c44fb48a7859f383e7c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-29-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\cos(2\\arccos(-0{,}8))$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "7/25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\cos 2t=2\\cos^2t-1=32/25-1=7/25$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$t=\\arccos(-0{,}8)$ bo‘lsa, $\\cos t=-4/5$.",
+            "$\\cos 2t=2\\cos^2t-1=32/25-1=7/25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "5. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "3cf643a1d6d13faf25bf2ac115fbb0ab2cd18ce6f0912c44fb48a7859f383e7c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            144,
+            145,
+            146,
+            147,
+            148,
+            149
+          ],
+          "page_text_sha256": [
+            "fa519db6abd80322aadb36be4281d3e9e525a2859a9fb7e0b481324a4365d2c1",
+            "9f57752e90a0b039acafff70c27ad85cc6e5cc8c69b46d1bf7a670d29cfaa1de",
+            "2d24e55a07f266f2f0a005a70bb7ea11db0f7431e8a1731ff55a3ddbadfd90af",
+            "2d2103c4fbfc87d76e84ffd72d9f1f71e444548de9b93ab49385403a842cecb2",
+            "660fad8b40adb0a2e4c7ff140edaef4c96a6c758f439e0fed619309f818ecc28",
+            "3cf643a1d6d13faf25bf2ac115fbb0ab2cd18ce6f0912c44fb48a7859f383e7c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-30-r1",
+      "sequence": 30,
+      "title": "Loyiha ishi. Kinoteatrda qayerda o‘tirish kerak?",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "O": [
+              0,
+              4
+            ],
+            "P": [
+              13,
+              0
+            ],
+            "Q": [
+              0,
+              0
+            ],
+            "H": [
+              13,
+              4
+            ],
+            "A": [
+              13,
+              10
+            ],
+            "B": [
+              13,
+              32
+            ]
+          },
+          "segments": [
+            [
+              "O",
+              "Q"
+            ],
+            [
+              "Q",
+              "P"
+            ],
+            [
+              "P",
+              "H"
+            ],
+            [
+              "H",
+              "A"
+            ],
+            [
+              "A",
+              "B"
+            ],
+            [
+              "O",
+              "H"
+            ],
+            [
+              "O",
+              "A"
+            ],
+            [
+              "O",
+              "B"
+            ]
+          ],
+          "lengths": [
+            {
+              "from": "A",
+              "to": "B",
+              "label": "22 fut"
+            },
+            {
+              "from": "O",
+              "to": "Q",
+              "label": "4 fut"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "O": [
+              0,
+              9.5
+            ],
+            "A": [
+              15,
+              10
+            ],
+            "B": [
+              15,
+              32
+            ],
+            "H": [
+              15,
+              9.5
+            ],
+            "P": [
+              15,
+              0
+            ],
+            "Q": [
+              8,
+              0
+            ],
+            "R": [
+              0,
+              5.5
+            ]
+          },
+          "segments": [
+            [
+              "O",
+              "R"
+            ],
+            [
+              "R",
+              "Q"
+            ],
+            [
+              "Q",
+              "P"
+            ],
+            [
+              "P",
+              "H"
+            ],
+            [
+              "H",
+              "A"
+            ],
+            [
+              "A",
+              "B"
+            ],
+            [
+              "O",
+              "A"
+            ],
+            [
+              "O",
+              "B"
+            ]
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            0,
+            37
+          ],
+          "y_range": [
+            0,
+            0.9
+          ],
+          "functions": [
+            {
+              "expr": "arctan(22*x/(x^2+168))",
+              "label": "$\\theta(x)$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            0,
+            35
+          ],
+          "y_range": [
+            0,
+            1.1
+          ],
+          "functions": [
+            {
+              "expr": "arccos(((7+x*cos(25*pi/180))^2+(28-x*sin(25*pi/180))^2+(7+x*cos(25*pi/180))^2+(x*sin(25*pi/180)-6)^2-484)/(2*sqrt((7+x*cos(25*pi/180))^2+(28-x*sin(25*pi/180))^2)*sqrt((7+x*cos(25*pi/180))^2+(x*sin(25*pi/180)-6)^2)))",
+              "label": "$\\theta(x)$"
+            }
+          ],
+          "points": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ko‘rish burchagi",
+          "body": "Ko‘rish burchagi — ko‘zdan ekranning yuqori va pastki chetlariga yo‘nalgan nurlar orasidagi burchak.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "burchagi bilan belgilanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tekis poldagi model",
+          "body": "Tekis polda ko‘zdan ekran chetlarigacha balandlik farqlari $28$ va $6$ fut. Ekrangacha gorizontal masofa $x$ fut bo‘lsa, $\\theta=\\operatorname{arctg}\\frac{22x}{x^2+168}$.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "tangensni ayirish formulasidan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiya poldagi model",
+          "body": "Ko‘zdan ekran chetlarigacha masofalarni $a$ va $b$ deb oling. Ekran balandligi $22$ fut bo‘lgani uchun $\\cos\\theta=\\frac{a^2+b^2-484}{2ab}$.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "kosinuslar formulasidan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "c8323a4b723a7c4d47683ab5b21450df5b8c7ee2dd5739ba945f9c38affe5dbb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchinchi qatorning burchagi",
+          "problem": "Tekis polda qator masofasi $13$ fut. $\\theta=\\operatorname{arctg}\\frac{22x}{x^2+168}$ formulasi bilan burchakni toping.",
+          "answer": "$\\operatorname{arctg}\\frac{286}{337}\\approx40{,}3^\\circ$",
+          "steps": [
+            "$x=13$ ni qo‘ysak, surat $286$, maxraj $169+168=337$.",
+            "Arktangens qiymatini gradusga aylantirsak, $\\theta\\approx40{,}3^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Qaysi qatorda o‘tirish kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiya polning boshlanishi",
+          "problem": "Qiya polning boshlanishida $x=0$. Ko‘zdan ekran yuqori va pastki chetlariga gorizontal masofa $7$ fut, vertikal farqlar $28$ va $6$ fut. $\\cos\\theta$ ni toping.",
+          "answer": "$\\frac{217}{\\sqrt{70805}}$",
+          "steps": [
+            "Pifagor teoremasidan $a^2=7^2+28^2=833$ va $b^2=7^2+6^2=85$.",
+            "Kosinuslar teoremasiga qo‘ysak, $\\cos\\theta=(833+85-484)/(2\\sqrt{833\\cdot85})=217/\\sqrt{70805}$."
+          ],
+          "figure": "f4",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "kosinuslar formulasidan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "c8323a4b723a7c4d47683ab5b21450df5b8c7ee2dd5739ba945f9c38affe5dbb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-30-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ekranning pastki cheti poldan $10$ fut, ekran balandligi $22$ fut. Yuqori chet poldan necha fut baland?",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10+22=32$ fut.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yuqori chet balandligi pastki chet balandligi va ekran balandligi yig‘indisi.",
+            "$10+22=32$ fut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Kinoteatrdagi ekran 22 fut balandlikda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-30-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tekis polda ko‘z $4$ fut, ekranning pastki cheti $10$ fut balandlikda. Pastki chet ko‘zdan necha fut yuqorida?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10-4=6$ fut.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Balandliklar farqini toping.",
+            "$10-4=6$ fut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Kinoteatrdagi ekran 22 fut balandlikda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-30-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tekis polda ko‘z $4$ fut, ekranning pastki cheti $10$ fut balandlikda. Ekran balandligi $22$ fut. Yuqori chet ko‘zdan necha fut yuqorida?",
+          "answer": {
+            "type": "number",
+            "value": "28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘zdan farqi $32-4=28$ fut.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yuqori chet poldan $10+22=32$ fut baland.",
+            "Ko‘zdan farqi $32-4=28$ fut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Kinoteatrdagi ekran 22 fut balandlikda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-30-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tekis polda birinchi qator ekrandan $7$ fut narida. Ketma-ket qatorlar orasi $3$ fut. Uchinchi qator ekrandan necha fut narida?",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7+2\\cdot3=13$ fut.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Uchinchi qatorgacha yana ikkita oraliq bor.",
+            "$7+2\\cdot3=13$ fut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Qaysi qatorda o‘tirish kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-30-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tekis polda $\\theta=\\operatorname{arctg}\\frac{22x}{x^2+168}$. $x=10$ fut bo‘lganda $\\operatorname{tg}\\theta$ ni aniq kasrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "55/67"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $220/268=55/67$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\operatorname{tg}\\theta=22\\cdot10/(10^2+168)$.",
+            "$220/268=55/67$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "tangensni ayirish formulasidan foydalaning"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-30-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tekis polda ekrangacha qator masofalari $7,10,13,16,\\ldots$ fut. $\\theta=\\operatorname{arctg}\\frac{22x}{x^2+168}$ bo‘lsa, eng katta ko‘rish burchagi qaysi qatorda?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $286/337>220/268$, shuning uchun eng yaxshi joy 3-qator.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\operatorname{arctg}$ o‘sadi. Kasrning maxraji va suratini $x$ ga bo‘lsak, $22/(x+168/x)$ hosil bo‘ladi.",
+            "Bu ifoda $x=\\sqrt{168}$ gacha o‘sib, undan keyin kamayadi. $10<\\sqrt{168}<13$.",
+            "$286/337>220/268$, shuning uchun eng yaxshi joy 3-qator."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Qaysi qatorda o‘tirish kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-30-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ekran balandligi $22$ fut. Ko‘zdan ekran chetlarigacha masofalar $a$ va $b$ fut. Ko‘rish burchagi kosinusi uchun qaysi ifoda to‘g‘ri?",
+          "options": [
+            {
+              "label": "$\\frac{a^2+b^2+484}{2ab}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\frac{a^2+b^2-484}{2ab}$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\frac{484-a^2-b^2}{2ab}$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kosinuslar teoremasidagi $22^2=484$ ni tenglamadan ajrating.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ko‘rish burchagi qarshisida $22$ futli ekran yotadi.",
+            "Kosinuslar teoremasidagi $22^2=484$ ni tenglamadan ajrating."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "kosinuslar formulasidan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "c8323a4b723a7c4d47683ab5b21450df5b8c7ee2dd5739ba945f9c38affe5dbb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            150,
+            151
+          ],
+          "page_text_sha256": [
+            "bb50a8734ff60438cac9f645d305ad641100d85f5b0b4750165542580418c270",
+            "c8323a4b723a7c4d47683ab5b21450df5b8c7ee2dd5739ba945f9c38affe5dbb"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
