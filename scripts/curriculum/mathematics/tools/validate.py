@@ -22,6 +22,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[3]))
 
+import graph_expr  # noqa: E402
 import mathsrc  # noqa: E402
 from services.math_answers import AnswerError, parse_expression, parse_number  # noqa: E402
 
@@ -34,6 +35,10 @@ LATEX_COMMANDS = {
     "lt", "gt", "overrightarrow", "vec", "widehat", "hat", "bar", "square", "boxed", "colon",
     "begin", "end", "hline", "\\", "Rightarrow", "Leftrightarrow", "to", "mid", "nmid", "lvert",
     "rvert", "vert", "lfloor", "rfloor", "sin", "cos", "tan", "cot", "log", "ln", "lg", "max", "min",
+    # Grade 10: tg/ctg as \operatorname{tg}, inverse trigonometry, angle letters.
+    # All checked to parse in the released app's renderer (flutter_math_fork).
+    "operatorname", "arcsin", "arccos", "arctan", "exp", "theta", "phi", "varphi", "omega",
+    "sigma", "lambda", "mu", "rho", "epsilon", "varepsilon", "tau", "psi",
 }
 LATEX_ENVIRONMENTS = {"array", "cases", "aligned", "matrix", "pmatrix"}
 FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value", "cubes"}
@@ -153,10 +158,9 @@ def figure(where: str, fig: dict, problems: Problems) -> None:
         problems.add(where, "fraction_model needs 0 <= shaded <= parts <= 24")
     if kind == "graph":
         for function in fig.get("functions", []):
-            try:
-                parse_expression(function.get("expr", ""), ["x"])
-            except AnswerError as error:
-                problems.add(where, f"graph function {function.get('expr')!r}: {error}")
+            # The app's own reading of the formula, not SymPy's (graph_expr.py).
+            for problem in graph_expr.check(function.get("expr", "")):
+                problems.add(where, f"graph function: {problem}")
     if kind == "cubes":
         cubes = fig.get("cubes", [])
         if not cubes or not all(isinstance(c, list) and len(c) == 3 and all(isinstance(v, int) and 0 <= v < 8 for v in c) for c in cubes):

@@ -1,6 +1,6 @@
 # Matematika lessons — instructions for the authoring agent
 
-You write ILM AI's **Matematika** lessons for Uzbek school students, grades 5–6 first.
+You write ILM AI’s **Matematika** lessons for Uzbek school students (grades 5–11).
 ILM AI is a Duolingo-style learning app. Every lesson must be built **only from the
 official school textbook**. The app shows "Maktab darsliklari asosida tuzilgan" on every
 lesson, and that promise must be literally true.
@@ -34,7 +34,7 @@ numbers printed on the pages.
 1. Every definition, rule, method, example and task comes from the book's pages for that
    topic. Do not add methods, facts, formulas, history or real-world data that the book
    does not have, even if they are correct.
-2. You may rephrase in simpler, friendly Uzbek for a 10–12-year-old, and split long text
+2. You may rephrase in simpler, friendly Uzbek for a student of that grade, and split long text
    into short cards. Meaning, numbers and method must stay the book's.
 3. Every card, worked example and question has `evidence`: one or more
    `{"pdf_page": N, "quote": "..."}` objects. Each quote is copied **character for character**
@@ -227,3 +227,61 @@ and the app scales them to fit.
 
 Start with `math-uz-g5-p1`, chapter 1, and continue in book order. `grade5/` already holds a
 reviewed sample lesson: match its style and level of detail.
+
+## Grade 10 (current work)
+
+Grades 5, 6 and 7 (chapters 1–3) are done and published. Grade 10 has **two books**, taught
+side by side at school:
+
+| book_id | Book | Files | Lesson keys |
+|---|---|---|---|
+| `math-uz-g10-p1` | Algebra va analiz asoslari 10 (2022) | `grade10/g10p1-chNN-....json` | `math-10-p1-NN-r1` |
+| `math-uz-g10-p2` | Geometriya 10 (2022, stereometriya) | `grade10/g10p2-chNN-....json` | `math-10-p2-NN-r1` |
+
+- **Chapter numbers (`chNN`) are the book's own bob numbers.** Algebra starts with
+  "0-BOB. TAKRORLASH" as `ch00`. The app interleaves the two books by chapter number
+  (algebra ch01, geometry ch01, algebra ch02, …), so keep each book's own numbering.
+  Lesson numbers `NN` run on continuously within one book.
+- **Read formulas from the page picture.** The algebra book sets formulas as objects whose
+  PDF text is scrambled (`2 5 6x x− +` instead of $x^2 - 5x + 6$). For every page with
+  formulas or drawings, run:
+  ```
+  python scripts/curriculum/mathematics/tools/mathsrc.py render math-uz-g10-p1 12
+  ```
+  It prints the path of a PNG of that page; open the image and read the formulas,
+  graphs and drawings from it.
+  - **Quotes (`evidence`) must still be prose from the `pages` text**, character for
+    character, never a scrambled formula. Pick a sentence near the formula, such as the
+    task wording ("Tengsizliklarni yeching.") or a definition sentence.
+  - Every formula you copy from a picture must be exactly what the picture shows. Check
+    signs, powers and brackets twice. If a formula is unreadable, skip that item.
+- **Answers the app can check.** Typed answers are an exact number (`3`, `-1/2`, `0,25`) or
+  a polynomial `expression` in single-letter variables.
+  - The app cannot check intervals, sets of several roots, $\sqrt{2}$, $\pi$, logarithms or
+    angles in radians as typed answers. Ask for them as `choice` questions, with the
+    options written in LaTeX, for example `$(-\infty; -3) \cup (6; +\infty)$` or
+    `$\frac{\pi}{6}$`.
+  - Or ask for one number the book itself asks for: the sum of the roots, the number of
+    integer solutions, the length of the solution interval, the value at a point.
+  - Every typed answer must be a single exact rational number or a polynomial.
+- **Notation as in the book:** `$\operatorname{tg} x$`, `$\operatorname{ctg} x$`, `$\arcsin x$`,
+  `$\log_2 8$`, `$\lg x$`, `$\ln x$`, `$\sqrt[3]{27}$`, systems with `\begin{cases} … \end{cases}`,
+  intervals with `;` as the book writes them: `$(-\infty; 2]$`.
+- **Graphs of functions** use the `graph` figure. `expr` is written in the app's syntax,
+  which `validate.py` checks exactly as the app reads it:
+  - `x`, numbers, `pi`, `e`, `+ - * / ^ ( )`;
+  - implicit multiplication (`2x`, `3sin(x)`);
+  - functions `sqrt abs sin cos tan ln lg exp`, with brackets: `sin(x)`, `lg(x)`, `2^x`.
+  - Write `tan(x)`, never `tg(x)`, inside `expr`; the `label` shows the book's notation:
+    `"label": "$y = \\operatorname{tg} x$"`.
+  - Draw every function graph the book draws, with the book's ranges and marked points.
+- **Stereometry (geometry book)** uses the `geometry` figure with 3D solids drawn as in the
+  book's pictures: visible faces as `polygons`, edges as `segments`. A box drawn as three
+  visible faces gets its hidden back edges dashed by the app automatically when the back
+  corner is a point not used by anything else.
+- Proof tasks ("isbotlang") have no single checkable answer. Turn the proof into cards and
+  worked examples, and ask questions about its steps, such as which axiom or theorem is
+  used, as `choice`.
+
+Work order for grade 10: `math-uz-g10-p1` ch00, ch01, then `math-uz-g10-p2` ch01, then
+algebra ch02, geometry ch02, and so on, one chapter per commit, each validated `OK`.
