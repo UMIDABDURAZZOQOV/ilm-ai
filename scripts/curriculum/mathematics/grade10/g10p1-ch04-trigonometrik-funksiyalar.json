@@ -273,13 +273,40 @@
               "label": "$\\alpha$"
             }
           ]
+        },
+        {
+          "id": "p138-qala",
+          "kind": "image",
+          "src": "algebra-10/p138-qala.webp",
+          "width": 1400,
+          "height": 853
+        },
+        {
+          "id": "p139-birlik-aylana",
+          "kind": "image",
+          "src": "algebra-10/p139-birlik-aylana.webp",
+          "width": 592,
+          "height": 447
+        },
+        {
+          "id": "p141-sinus-va-kosinus",
+          "kind": "image",
+          "src": "algebra-10/p141-sinus-va-kosinus.webp",
+          "width": 1400,
+          "height": 871
+        },
+        {
+          "id": "p142-tangens-va-kotangens",
+          "kind": "image",
+          "src": "algebra-10/p142-tangens-va-kotangens.webp",
+          "width": 1326,
+          "height": 798
         }
       ],
       "cards": [
         {
           "title": "Birlik aylana",
           "body": "Birlik aylanada $\\alpha$ burchakka mos nuqtaning koordinatalari $(\\cos\\alpha;\\sin\\alpha)$. Musbat burilish soat strelkasiga teskari yo‘nalishda bajariladi.",
-          "figure": "f5",
           "evidence": [
             {
               "pdf_page": 140,
@@ -299,12 +326,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f5",
+            "p138-qala",
+            "p139-birlik-aylana"
           ]
         },
         {
           "title": "Sinus",
           "body": "Sinusning qiymatlari $[-1;1]$ kesmada. $\\sin x$ toq va uning eng kichik musbat davri $2\\pi$.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 141,
@@ -324,6 +355,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p141-sinus-va-kosinus"
           ]
         },
         {
@@ -354,7 +389,6 @@
         {
           "title": "Tangens va kotangens",
           "body": "Tangens $\\cos x=0$ bo‘lgan nuqtalarda, kotangens $\\sin x=0$ bo‘lgan nuqtalarda aniqlanmagan. Ikkalasi ham toq va eng kichik musbat davri $\\pi$.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 142,
@@ -374,6 +408,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p142-tangens-va-kotangens"
           ]
         }
       ],
@@ -879,13 +917,40 @@
               "label": "$(0;\\pi/2)$"
             }
           ]
+        },
+        {
+          "id": "p144-arksinus",
+          "kind": "image",
+          "src": "algebra-10/p144-arksinus.webp",
+          "width": 512,
+          "height": 547
+        },
+        {
+          "id": "p146-arkkosinus",
+          "kind": "image",
+          "src": "algebra-10/p146-arkkosinus.webp",
+          "width": 462,
+          "height": 541
+        },
+        {
+          "id": "p147-arktangens",
+          "kind": "image",
+          "src": "algebra-10/p147-arktangens.webp",
+          "width": 667,
+          "height": 491
+        },
+        {
+          "id": "p148-arkkotangens",
+          "kind": "image",
+          "src": "algebra-10/p148-arkkotangens.webp",
+          "width": 667,
+          "height": 495
         }
       ],
       "cards": [
         {
           "title": "Arksinus",
           "body": "$\\arcsin x$ — sinusi $x$ bo‘lgan $[-\\pi/2;\\pi/2]$ dagi yagona burchak. Argumenti $[-1;1]$ da bo‘lishi kerak.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 144,
@@ -905,12 +970,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p144-arksinus"
           ]
         },
         {
           "title": "Arkkosinus",
           "body": "$\\arccos x$ — kosinusi $x$ bo‘lgan $[0;\\pi]$ dagi yagona burchak. U $[-1;1]$ da kamayadi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 146,
@@ -930,12 +998,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p146-arkkosinus"
           ]
         },
         {
           "title": "Arktangens",
           "body": "$\\operatorname{arctg}x$ — tangensi $x$ bo‘lgan $(-\\pi/2;\\pi/2)$ dagi yagona burchak. U barcha haqiqiy sonlarda aniqlangan va o‘suvchi.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 147,
@@ -955,12 +1026,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p147-arktangens"
           ]
         },
         {
           "title": "Arkkotangens",
           "body": "$\\operatorname{arcctg}x$ — kotangensi $x$ bo‘lgan $(0;\\pi)$ dagi yagona burchak. U barcha haqiqiy sonlarda aniqlangan va kamayuvchi.",
-          "figure": "f4",
           "evidence": [
             {
               "pdf_page": 148,
@@ -980,6 +1054,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f4",
+            "p148-arkkotangens"
           ]
         }
       ],
@@ -1586,13 +1664,26 @@
             }
           ],
           "points": []
+        },
+        {
+          "id": "p150-tekis-pol-modeli",
+          "kind": "image",
+          "src": "algebra-10/p150-tekis-pol-modeli.webp",
+          "width": 801,
+          "height": 795
+        },
+        {
+          "id": "p151-qiya-pol-modeli",
+          "kind": "image",
+          "src": "algebra-10/p151-qiya-pol-modeli.webp",
+          "width": 787,
+          "height": 698
         }
       ],
       "cards": [
         {
           "title": "Ko‘rish burchagi",
           "body": "Ko‘rish burchagi — ko‘zdan ekranning yuqori va pastki chetlariga yo‘nalgan nurlar orasidagi burchak.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 150,
@@ -1612,6 +1703,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p150-tekis-pol-modeli"
           ]
         },
         {
@@ -1642,7 +1737,6 @@
         {
           "title": "Qiya poldagi model",
           "body": "Ko‘zdan ekran chetlarigacha masofalarni $a$ va $b$ deb oling. Ekran balandligi $22$ fut bo‘lgani uchun $\\cos\\theta=\\frac{a^2+b^2-484}{2ab}$.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 151,
@@ -1662,6 +1756,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p151-qiya-pol-modeli"
           ]
         }
       ],
