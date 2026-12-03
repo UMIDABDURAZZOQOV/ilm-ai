@@ -32,3 +32,4 @@ One line per finished chapter: book, chapter, lessons, PDF pages, anything skipp
 - math-uz-g5-p1 ch04 Uchburchakning yuzi — Enrichment verified for 4 lessons, PDF 93–112 read. Added area and perpendicularity practice. Used given dimensions or explicit variants where diagram details were unclear.
 - math-uz-g5-p1 ch05 Hajm — Enrichment verified for 8 lessons, PDF 113–142 read. Added cube-count models and volume practice. Lesson 30 already met the size targets and its content was preserved.
 - math-uz-g5-p1 ch06 Nisbatlar — Enrichment verified for 8 lessons, PDF 143–176 read. Added ratio practice and worked examples. Used text-based problems where pictured quantities were unclear.
+- math-uz-g10-p1 ch00 Takrorlash — 4 lessons (01–04), PDF 5–22 read and formula pages 6–22 rendered. Reconstructed schematic parabolas from their drawings. Skipped incomplete statements on PDF 13 and 19.

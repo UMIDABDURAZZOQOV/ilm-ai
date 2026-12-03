@@ -1,0 +1,2360 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p1",
+  "chapter": {
+    "id": "math-10-p1-ch00",
+    "order": 0,
+    "title": "Takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p1-01-r1",
+      "sequence": 1,
+      "title": "Kvadrat funksiya va uning grafigi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -2,
+            5
+          ],
+          "y_range": [
+            -3,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "4x^2-4x+1",
+              "label": "$y=4x^2-4x+1$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0,
+              "label": "$(0{,}5;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            7
+          ],
+          "y_range": [
+            -8,
+            3
+          ],
+          "functions": [
+            {
+              "expr": "-x^2+4x-3",
+              "label": "$y=-x^2+4x-3$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$1$"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "label": "$3$"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "label": "$(2;1)$"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            7
+          ],
+          "y_range": [
+            -4,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "(x-2)^2/2-2"
+            }
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": -2,
+              "label": "$(x_0;y_0)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            6
+          ],
+          "y_range": [
+            -4,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "-(x-1)^2/2+2.5"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 2.5,
+              "label": "$(x_0;y_0)$"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            6
+          ],
+          "y_range": [
+            -8,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "3x^2+3x-6",
+              "label": "$y=3x^2+3x-6$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 0,
+              "label": "$-2$"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$1$"
+            },
+            {
+              "x": -0.5,
+              "y": -6.75,
+              "label": "$(-\\frac12;-\\frac{27}{4})$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kvadrat had",
+          "body": "Kvadrat funksiya $y=ax^2+bx+c$ shaklida yoziladi, bunda $a\\ne0$. $a>0$ bo‘lsa parabola yuqoriga, $a<0$ bo‘lsa pastga ochiladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Kvadrat funksiya ta‘rifi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "e2be68526667517623e9de38891530bb90f8f61c84aa73df1ff5f1b186261e62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parabola uchi",
+          "body": "Avval $x_0=-\\frac{b}{2a}$ ni, keyin $y_0=f(x_0)$ ni toping. Simmetriya o‘qi $x=x_0$ dan o‘tadi.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Parabola tarmoqlari yo‘nalishini aniqlash."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "e2be68526667517623e9de38891530bb90f8f61c84aa73df1ff5f1b186261e62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Eng katta yoki eng kichik qiymat",
+          "body": "Yuqoriga ochilgan parabola uchida eng kichik qiymatiga, pastga ochilgani esa eng katta qiymatiga erishadi. Kvadrat funksiya barcha haqiqiy $x$ larda aniqlangan.",
+          "figure": "f4",
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Eng katta va eng kichik qiymatlari."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "abf2d28ce1dc6b74321b80f634905db952d7acfe7130b27e0ebb3d7139069174"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘sish va kamayish",
+          "body": "Yuqoriga ochilgan parabola uchigacha kamayadi, undan keyin o‘sadi. Pastga ochilgan parabola uchigacha o‘sadi, undan keyin kamayadi.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Monotonlik oraliqlari."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "abf2d28ce1dc6b74321b80f634905db952d7acfe7130b27e0ebb3d7139069174"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parabola uchi va nollari",
+          "problem": "$y=3x^2+3x-6$ ning uchi va nollarini toping.",
+          "answer": "Uchi $(-\\frac12;-\\frac{27}{4})$, nollari $-2$ va $1$.",
+          "steps": [
+            "$x_0=-\\frac{3}{2\\cdot3}=-\\frac12$.",
+            "$f(-\\frac12)=-\\frac{27}{4}$.",
+            "$3x^2+3x-6=3(x+2)(x-1)$."
+          ],
+          "figure": "f5",
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Uning xossalarini yozing va grafigini chizib ko‘rsating."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "abf2d28ce1dc6b74321b80f634905db952d7acfe7130b27e0ebb3d7139069174"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nuqtadagi qiymat",
+          "problem": "$x=-3$ da $y=4x^2+7x-5$ qiymatini toping.",
+          "answer": "$10$",
+          "steps": [
+            "$4(-3)^2=36$ va $7(-3)=-21$.",
+            "$36-21-5=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "funksiyaning qiymati nechaga teng bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi funksiya kvadrat funksiya?",
+          "options": [
+            {
+              "label": "$y=\\frac13x+2$",
+              "id": "o1"
+            },
+            {
+              "label": "$y=-x^2+5x+1$",
+              "id": "o2"
+            },
+            {
+              "label": "$y=x^2-x^3$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu ifodada eng yuqori daraja 2 va $x^2$ ning koeffitsiyenti $-1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bu ifodada eng yuqori daraja 2 va $x^2$ ning koeffitsiyenti $-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Qaysi funksiyalar kvadrat funksiya bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-01-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$x=2$ da $4x^2+7x-5$ qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4\\cdot2^2+7\\cdot2-5=16+14-5=25$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$4\\cdot2^2+7\\cdot2-5=16+14-5=25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "funksiyaning qiymati nechaga teng bo‘ladi?"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-01-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=x^2+px+q$ parabolaning uchi $(1;-2)$. $p$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $p=-2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x_0=-p/2=1$.",
+            "$p=-2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "ni toping. 19. Agar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=x^2+2$ ning qiymatlar to‘plami qaysi?",
+          "options": [
+            {
+              "label": "$(-\\infty;2]$",
+              "id": "o1"
+            },
+            {
+              "label": "$[2;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(2;+\\infty)$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x^2\\ge0$ va $f(0)=2$. Minimumdan katta barcha qiymatlar ham olinadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x^2\\ge0$ va $f(0)=2$. Minimumdan katta barcha qiymatlar ham olinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Funksiyaning qiymatlar to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-01-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=x^2+9x+34$ ning eng kichik qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "55/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(x_0)=34-\\frac{81}{4}=\\frac{55}{4}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x_0=-\\frac92$.",
+            "$f(x_0)=34-\\frac{81}{4}=\\frac{55}{4}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "qiymat qabul qilishini aniqlang va uni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-01-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=-9x^2-3x+7$ ning eng katta qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "29/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(x_0)=-\\frac14+\\frac12+7=\\frac{29}{4}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x_0=-\\frac16$.",
+            "$f(x_0)=-\\frac14+\\frac12+7=\\frac{29}{4}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "qiymat qabul qilishini aniqlang va uni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-01-r1:q7",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Uchi $(1;2)$ bo‘lgan parabola $(-1;6)$ dan o‘tadi. $y$ ni $x$ ning ko‘phadi sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "x^2-2*x+3",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=x^2-2x+3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=a(x-1)^2+2$.",
+            "$6=4a+2$, demak $a=1$.",
+            "$y=x^2-2x+3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "parabolaning tenglamasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ],
+          "page_text_sha256": [
+            "e2be68526667517623e9de38891530bb90f8f61c84aa73df1ff5f1b186261e62",
+            "abf2d28ce1dc6b74321b80f634905db952d7acfe7130b27e0ebb3d7139069174",
+            "fcbc62f8accf6c0c1386d856276d44e17596985c227eb7b1a98a63471e5b0b5a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-02-r1",
+      "sequence": 2,
+      "title": "Kvadrat tengsizlik va uning yechimi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -2.5,
+            6
+          ],
+          "y_range": [
+            -6,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "2x^2-2x-4",
+              "label": "$y=2x^2-2x-4$"
+            }
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": 0,
+              "label": "$-1$"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$2$"
+            },
+            {
+              "x": 0.5,
+              "y": -4.5,
+              "label": "$(\\frac12;-4{,}5)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "number_line",
+          "min": -6,
+          "max": 4,
+          "step": 1,
+          "marks": [
+            {
+              "value": -4,
+              "label": "−4"
+            },
+            {
+              "value": 1,
+              "label": "1"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            3
+          ],
+          "y_range": [
+            -2,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "2(x+1)^2"
+            }
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": 0,
+              "label": "$(x_0;y_0)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -2,
+            5
+          ],
+          "y_range": [
+            -6,
+            3
+          ],
+          "functions": [
+            {
+              "expr": "-(x-1.5)^2"
+            }
+          ],
+          "points": [
+            {
+              "x": 1.5,
+              "y": 0,
+              "label": "$(x_0;y_0)$"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            6
+          ],
+          "y_range": [
+            -2,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "0.5(x-2)^2+1"
+            }
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": 1,
+              "label": "$(x_0;y_0)$"
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "kind": "graph",
+          "x_range": [
+            -6,
+            3
+          ],
+          "y_range": [
+            -5,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "-0.5(x+2)^2-0.5"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": -0.5,
+              "label": "$(x_0;y_0)$"
+            }
+          ]
+        },
+        {
+          "id": "f7",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            4
+          ],
+          "y_range": [
+            -2,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "(x-1)^2"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$(1;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f8",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            7
+          ],
+          "y_range": [
+            -8,
+            3
+          ],
+          "functions": [
+            {
+              "expr": "-x^2+4x-3",
+              "label": "$y=-x^2+4x-3$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$1$"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "label": "$3$"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "label": "$(2;1)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ko‘paytma ishorasi",
+          "body": "Kvadrat uchhadni ko‘paytuvchilarga ajrating. Ko‘paytma manfiy bo‘lishi uchun ikki ko‘paytuvchi qarama-qarshi ishorali bo‘lishi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Chiziqli tengsizliklar sistemasiga keltirib yechish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "362323a6ddf0eb1d719e794ca627efb948704ed7a7c2f97c682356a1010455dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafikdan foydalanish",
+          "body": "Grafik abssissa o‘qidan yuqorida bo‘lsa funksiya musbat, pastda bo‘lsa manfiy. $\\le$ yoki $\\ge$ bo‘lganda nol nuqtalarini ham kiriting.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Eng muhimi, parabola yo‘nalishini va funksiya nollari bor yoki yo‘qligini bilishdir."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4302386959739f020cb3b23bc29ced2a9f502f376b33efdd5120bbcdcc9825cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Oraliqlar usuli",
+          "body": "Funksiya nollari sonlar o‘qini oraliqlarga ajratadi. Har oraliqda bitta qulay nuqtani tekshirib, ishorani aniqlang.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "funksiya qiymatlarining ishorasini har bir oraliqdagi “qulay” nuqtada aniqlash mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "3d4fc465a5a05eac546150283d81e0a95d5797d85f9c99a04ec155766369ab5c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir ildiz yoki ildiz yo‘q",
+          "body": "$D=0$ da parabola o‘qqa faqat uchida tegadi. $D<0$ da kvadrat uchhad barcha haqiqiy $x$ lar uchun $a$ ning ishorasini saqlaydi.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Ushbu faktlarni bilish va qo‘llay olish muhim"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "3d4fc465a5a05eac546150283d81e0a95d5797d85f9c99a04ec155766369ab5c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Grafik va qat’iy bo‘lmagan tengsizlik",
+          "problem": "$2x^2-2x-4\\ge0$ ni yeching.",
+          "answer": "$(-\\infty;-1]\\cup[2;+\\infty)$",
+          "steps": [
+            "$2x^2-2x-4=2(x+1)(x-2)$.",
+            "Parabola $-1$ dan chapda va $2$ dan o‘ngda o‘qning ustida.",
+            "Ikkala chegara ham kiradi."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Avval parabola uchini topamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4302386959739f020cb3b23bc29ced2a9f502f376b33efdd5120bbcdcc9825cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nollar bilan oraliqlarga ajratish",
+          "problem": "$x^2+3x-4\\le0$ ni yeching.",
+          "answer": "$[-4;1]$",
+          "steps": [
+            "$x^2+3x-4=(x+4)(x-1)$.",
+            "$-4$ va $1$ orasida ko‘paytma manfiy. Chegaralarda u nol."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "tengsizlikni oraliqlar usuli bilan yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "3d4fc465a5a05eac546150283d81e0a95d5797d85f9c99a04ec155766369ab5c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$x^2-9x+20<0$ ni yeching.",
+          "options": [
+            {
+              "label": "$(4;5)$",
+              "id": "o1"
+            },
+            {
+              "label": "$[4;5]$",
+              "id": "o2"
+            },
+            {
+              "label": "$(-\\infty;4)\\cup(5;+\\infty)$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘paytuvchilar faqat $4<x<5$ da turli ishorali.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x^2-9x+20=(x-4)(x-5)$.",
+            "Ko‘paytuvchilar faqat $4<x<5$ da turli ishorali."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Tengsizliklarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "a604cb8443f437473b6605872915d71f3b5bc94528625a3ba66bc65170461685"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-02-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$x^2+9x\\le-14$ ning yechimlari kesmasi uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yechim $[-7;-2]$, uzunligi $-2-(-7)=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x^2+9x+14=(x+7)(x+2)$.",
+            "Yechim $[-7;-2]$, uzunligi $-2-(-7)=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "tengsizlikning yechimi bo‘lgan kesma uzunligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "a604cb8443f437473b6605872915d71f3b5bc94528625a3ba66bc65170461685"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-02-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2x^2+7x-15<0$ ning nechta butun yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-5<x<\\frac32$ da $-4,-3,-2,-1,0,1$ butun yechimlar bor.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2x^2+7x-15=(2x-3)(x+5)$.",
+            "$-5<x<\\frac32$ da $-4,-3,-2,-1,0,1$ butun yechimlar bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "tengsizlikning yechimi bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "a604cb8443f437473b6605872915d71f3b5bc94528625a3ba66bc65170461685"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-02-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2x^2-9x+4<0$ ning butun yechimlari yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1,2,3$ butun yechimlar. Ularning yig‘indisi $1+2+3=6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2x^2-9x+4=(2x-1)(x-4)$.",
+            "$1,2,3$ butun yechimlar. Ularning yig‘indisi $1+2+3=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Tengsizlikning barcha butun yechimlari yig‘indisini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "a604cb8443f437473b6605872915d71f3b5bc94528625a3ba66bc65170461685"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-02-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{x-1}{4}+\\frac{3-2x}{2}>\\frac{3x+x^2}{8}$ ning butun yechimlari yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-10<x<1$. Butun yechimlar $-9$ dan $0$ gacha, yig‘indi $-45$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikki tomonni 8 ga ko‘paytirib, $x^2+9x-10<0$ ni oling.",
+            "$-10<x<1$. Butun yechimlar $-9$ dan $0$ gacha, yig‘indi $-45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Tengsizlikning barcha butun yechimlari yig‘indisini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "a604cb8443f437473b6605872915d71f3b5bc94528625a3ba66bc65170461685"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-02-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Grafikda tasvirlangan funksiya $f(x)$. $f(x)\\le0$ bo‘ladigan yagona $x$ ni kiriting.",
+          "figure": "f7",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Parabola yuqoriga ochilgan va o‘qqa faqat $x=1$ da tegadi. Shuning uchun shu nuqtada $f(x)=0$. ",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Parabola yuqoriga ochilgan va o‘qqa faqat $x=1$ da tegadi. Shuning uchun shu nuqtada $f(x)=0$. "
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Quyidagi tengsizliklarning yechimini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "43b57cf4d231da2eeba7af8a70f78b874ebd17eda849ef8292a9829bf829ebe4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-02-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$-x^2+4x-3\\ge0$ ni yeching.",
+          "figure": "f8",
+          "options": [
+            {
+              "label": "$(1;3)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(-\\infty;1]\\cup[3;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$[1;3]$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Grafik $1$ dan $3$ gacha o‘qning ustida, chegaralarda esa o‘q ustiga tushadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-x^2+4x-3=-(x-1)(x-3)$.",
+            "Grafik $1$ dan $3$ gacha o‘qning ustida, chegaralarda esa o‘q ustiga tushadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "quyidagi tengsizliklarning yechimini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "43b57cf4d231da2eeba7af8a70f78b874ebd17eda849ef8292a9829bf829ebe4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "page_text_sha256": [
+            "362323a6ddf0eb1d719e794ca627efb948704ed7a7c2f97c682356a1010455dd",
+            "4302386959739f020cb3b23bc29ced2a9f502f376b33efdd5120bbcdcc9825cd",
+            "3d4fc465a5a05eac546150283d81e0a95d5797d85f9c99a04ec155766369ab5c",
+            "a604cb8443f437473b6605872915d71f3b5bc94528625a3ba66bc65170461685",
+            "43b57cf4d231da2eeba7af8a70f78b874ebd17eda849ef8292a9829bf829ebe4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-03-r1",
+      "sequence": 3,
+      "title": "Trigonometrik ayniyatlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Burchak",
+            "Sinus",
+            "Kosinus"
+          ],
+          "rows": [
+            [
+              "$0^\\circ$",
+              "$0$",
+              "$1$"
+            ],
+            [
+              "$30^\\circ$",
+              "$\\frac12$",
+              "$\\frac{\\sqrt3}2$"
+            ],
+            [
+              "$45^\\circ$",
+              "$\\frac{\\sqrt2}2$",
+              "$\\frac{\\sqrt2}2$"
+            ],
+            [
+              "$60^\\circ$",
+              "$\\frac{\\sqrt3}2$",
+              "$\\frac12$"
+            ],
+            [
+              "$90^\\circ$",
+              "$1$",
+              "$0$"
+            ],
+            [
+              "$180^\\circ$",
+              "$0$",
+              "$-1$"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "table",
+          "header": [
+            "Chorak",
+            "Sinus",
+            "Kosinus",
+            "Tangens va kotangens"
+          ],
+          "rows": [
+            [
+              "I",
+              "$+$",
+              "$+$",
+              "$+$"
+            ],
+            [
+              "II",
+              "$+$",
+              "$-$",
+              "$-$"
+            ],
+            [
+              "III",
+              "$-$",
+              "$-$",
+              "$+$"
+            ],
+            [
+              "IV",
+              "$-$",
+              "$+$",
+              "$-$"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Asosiy ayniyat",
+          "body": "$\\sin^2\\alpha+\\cos^2\\alpha=1$. $\\cos\\alpha\\ne0$ bo‘lsa $\\operatorname{tg}\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Asosiy trigonometrik ayniyatlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "44c332cebfc777ea4f6d282100d7f58a146108a91e74e67d08cd33e8e6b8a373"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Burchakni keltirish",
+          "body": "$\\pi\\pm\\alpha$ uchun funksiya nomi saqlanadi. $\\frac{\\pi}{2}\\pm\\alpha$ uchun sinus kosinusga, tangens kotangensga almashadi. Ishora burchakning choragiga bog‘liq.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Keltirish formulalaridagi ushbu (mnemonik) qonuniyatga e‘tibor qarating"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "3b430d92c7695d9c325000c412c7708859ed5d1b2e491d79117302f86271ae36"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yig‘indining sinusi",
+          "body": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$. Kosinus yig‘indisi uchun $\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Qo‘shish formulalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "c0fffc37de188ffec8191f8a9ef90884af2f1aab6679369a4f36923cc48de797"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikkilangan burchak",
+          "body": "$\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$. Kosinus uchun $\\cos2\\alpha=2\\cos^2\\alpha-1$ yoki $\\cos2\\alpha=1-2\\sin^2\\alpha$.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Ikkilangan burchak formulalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "c0fffc37de188ffec8191f8a9ef90884af2f1aab6679369a4f36923cc48de797"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ishora va davr",
+          "problem": "$\\cos2025^\\circ$ ni hisoblang.",
+          "answer": "$-\\frac{\\sqrt{2}}2$",
+          "steps": [
+            "$2025^\\circ=5\\cdot360^\\circ+225^\\circ$.",
+            "$\\cos225^\\circ=-\\cos45^\\circ=-\\frac{\\sqrt2}2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Keltirish formulalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "3b430d92c7695d9c325000c412c7708859ed5d1b2e491d79117302f86271ae36"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Eng katta qiymat",
+          "problem": "$3\\sin x+4\\cos x$ ning eng katta qiymatini toping.",
+          "answer": "$5$",
+          "steps": [
+            "$\\sqrt{3^2+4^2}=5$.",
+            "$\\cos\\varphi=\\frac35$ va $\\sin\\varphi=\\frac45$ deb olsak, ifoda $5\\sin(x+\\varphi)$ bo‘ladi.",
+            "Sinusning eng katta qiymati 1."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Yordamchi burchak kiritish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "d9344770f4d2386d24a4cd5ee6b7f88c48ea7eec591ab7074d106575ba450103"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-03-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ifodani soddalashtiring. $\\frac{2\\sin^2\\alpha-1}{2\\cos^2\\alpha-1}$",
+          "answer": {
+            "type": "number",
+            "value": "-1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Surat $1-2\\cos^2\\alpha$, ya’ni maxrajning qarama-qarshisi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sin^2\\alpha=1-\\cos^2\\alpha$.",
+            "Surat $1-2\\cos^2\\alpha$, ya’ni maxrajning qarama-qarshisi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "4. Soddalashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "b1c0d3b3f806a43f5e0eb52e9a981fa71f70382f0b1c2d4ecda38a438a368878"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-03-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ifodani soddalashtiring. $\\frac{1-\\cos^2\\alpha}{\\sin^4\\alpha}-\\operatorname{ctg}^2\\alpha$",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{1}{\\sin^2\\alpha}-\\frac{\\cos^2\\alpha}{\\sin^2\\alpha}=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1-\\cos^2\\alpha=\\sin^2\\alpha$.",
+            "$\\frac{1}{\\sin^2\\alpha}-\\frac{\\cos^2\\alpha}{\\sin^2\\alpha}=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "4. Soddalashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "b1c0d3b3f806a43f5e0eb52e9a981fa71f70382f0b1c2d4ecda38a438a368878"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-03-r1:q3",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\cos11^\\circ\\cos19^\\circ-\\sin19^\\circ\\sin11^\\circ$ ni hisoblang.",
+          "options": [
+            {
+              "label": "$\\frac12$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\frac{\\sqrt3}2$",
+              "id": "o2"
+            },
+            {
+              "label": "$-\\frac{\\sqrt3}2$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi kosinusi formulasiga ko‘ra ifoda $\\cos(11^\\circ+19^\\circ)=\\cos30^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yig‘indi kosinusi formulasiga ko‘ra ifoda $\\cos(11^\\circ+19^\\circ)=\\cos30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "10. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "b1c0d3b3f806a43f5e0eb52e9a981fa71f70382f0b1c2d4ecda38a438a368878"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-03-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sin\\frac{2\\pi}7\\cos\\frac{3\\pi}{14}+\\cos\\frac{2\\pi}7\\sin\\frac{3\\pi}{14}$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indining sinusi $\\sin(\\frac{4\\pi}{14}+\\frac{3\\pi}{14})=\\sin\\frac{\\pi}{2}=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yig‘indining sinusi $\\sin(\\frac{4\\pi}{14}+\\frac{3\\pi}{14})=\\sin\\frac{\\pi}{2}=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "11. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "07606a46873d89da0acaacccf28d9a84beb040589ee12c34d8858fce9c63839d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-03-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{6\\sin10^\\circ\\cos10^\\circ}{\\sin20^\\circ}$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shu umumiy ko‘paytuvchini qisqartirganda $\\frac62=3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sin20^\\circ=2\\sin10^\\circ\\cos10^\\circ$.",
+            "Shu umumiy ko‘paytuvchini qisqartirganda $\\frac62=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "15. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "07606a46873d89da0acaacccf28d9a84beb040589ee12c34d8858fce9c63839d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-03-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{\\sin88^\\circ}{\\sin22^\\circ\\cos22^\\circ\\cos44^\\circ}$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sin44^\\circ=2\\sin22^\\circ\\cos22^\\circ$. Demak, nisbat $4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sin88^\\circ=2\\sin44^\\circ\\cos44^\\circ$.",
+            "$\\sin44^\\circ=2\\sin22^\\circ\\cos22^\\circ$. Demak, nisbat $4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "15. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "07606a46873d89da0acaacccf28d9a84beb040589ee12c34d8858fce9c63839d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-03-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\cos\\alpha=0{,}4$ bo‘lsa, $\\cos2\\alpha$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-17/25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\cos2\\alpha=2(0{,}4)^2-1=0{,}32-1=-0{,}68$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\cos2\\alpha=2(0{,}4)^2-1=0{,}32-1=-0{,}68$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Ikkilangan burchak formulalari"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "c0fffc37de188ffec8191f8a9ef90884af2f1aab6679369a4f36923cc48de797"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "page_text_sha256": [
+            "44c332cebfc777ea4f6d282100d7f58a146108a91e74e67d08cd33e8e6b8a373",
+            "3b430d92c7695d9c325000c412c7708859ed5d1b2e491d79117302f86271ae36",
+            "c0fffc37de188ffec8191f8a9ef90884af2f1aab6679369a4f36923cc48de797",
+            "d9344770f4d2386d24a4cd5ee6b7f88c48ea7eec591ab7074d106575ba450103",
+            "b1c0d3b3f806a43f5e0eb52e9a981fa71f70382f0b1c2d4ecda38a438a368878",
+            "07606a46873d89da0acaacccf28d9a84beb040589ee12c34d8858fce9c63839d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-04-r1",
+      "sequence": 4,
+      "title": "Arifmetik va geometrik progressiyalar",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Arifmetik progressiya hadi",
+          "body": "Har qadamda $d$ qo‘shiladi. Istalgan had $a_n=a_1+(n-1)d$ formula bilan topiladi.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "arifmetik progressiya hadlari uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "266cc90799c437653e3a3c1369fa97b7928122bc07b603e29244d0b437c5a6af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Arifmetik progressiya yig‘indisi",
+          "body": "Birinchi va oxirgi hadni qo‘shing, ikkiga bo‘ling va hadlar soniga ko‘paytiring. $S_n=\\frac{(a_1+a_n)n}{2}$.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "arifmetik progressiya hadlari uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "266cc90799c437653e3a3c1369fa97b7928122bc07b603e29244d0b437c5a6af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Geometrik progressiya hadi",
+          "body": "Har qadamda o‘zgarmas $q$ ga ko‘paytiriladi. $b_n=b_1q^{n-1}$.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "geometrik progressiya hadlari uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "266cc90799c437653e3a3c1369fa97b7928122bc07b603e29244d0b437c5a6af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Geometrik yig‘indi",
+          "body": "$q\\ne1$ da $S_n=\\frac{b_1(1-q^n)}{1-q}$. $0<|q|<1$ da barcha hadlar yig‘indisi $S=\\frac{b_1}{1-q}$.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Cheksiz kamayuvchi geometrik progressiya (barcha hadlari) yig‘indisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "266cc90799c437653e3a3c1369fa97b7928122bc07b603e29244d0b437c5a6af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki had orqali ayirma",
+          "problem": "$a_5=2$ va $a_{40}=142$ bo‘lsa, $a_{13}$ ni toping.",
+          "answer": "$34$",
+          "steps": [
+            "$35d=142-2=140$, demak $d=4$.",
+            "$a_{13}=2+(13-5)\\cdot4=34$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Arifmetik progressiyada amallarni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "8cb68ef7ab5697fc2472b9b8f3fdb18ab48ac6ce61306b709bcb118446b84b42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maxrajni topish",
+          "problem": "Geometrik progressiyada $b_1=5$ va $b_6=1215$. $q$ ni toping.",
+          "answer": "$3$",
+          "steps": [
+            "$b_6=b_1q^5$.",
+            "$q^5=\\frac{1215}{5}=243=3^5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Geometrik progressiyaning birinchi hadi 5, oltinchi hadi 1215 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "f440af57b7e0ff3267256f71f117efd47d289965d5902bdc2969c1f9047c5798"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-04-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$a_{12}=1$ va $a_{14}=5$. $a_{13}$ ni toping.",
+          "options": [
+            {
+              "label": "2",
+              "id": "o1"
+            },
+            {
+              "label": "3",
+              "id": "o2"
+            },
+            {
+              "label": "4",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a_{13}=\\frac{a_{12}+a_{14}}2=\\frac{1+5}{2}=3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a_{13}=\\frac{a_{12}+a_{14}}2=\\frac{1+5}{2}=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Arifmetik progressiyada amallarni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "8cb68ef7ab5697fc2472b9b8f3fdb18ab48ac6ce61306b709bcb118446b84b42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-04-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a_2+a_9=20$ bo‘lsa, $S_{10}$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S_{10}=10\\cdot20/2=100$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2+9=1+10$ bo‘lgani uchun $a_1+a_{10}=20$.",
+            "$S_{10}=10\\cdot20/2=100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Arifmetik progressiyada amallarni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "8cb68ef7ab5697fc2472b9b8f3fdb18ab48ac6ce61306b709bcb118446b84b42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-04-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a_1=-3$ va $d=6$ bo‘lsa, $a_{80}$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "471"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a_{80}=-3+(80-1)\\cdot6=471$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a_{80}=-3+(80-1)\\cdot6=471$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "progressiyaning saksoninchi hadi ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "8cb68ef7ab5697fc2472b9b8f3fdb18ab48ac6ce61306b709bcb118446b84b42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-04-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$b_1=24$ va $b_2=36$ bo‘lsa, $q$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $q=\\frac{b_2}{b_1}=\\frac{36}{24}=\\frac32$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$q=\\frac{b_2}{b_1}=\\frac{36}{24}=\\frac32$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Geometrik progressiyada amallarni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "8cb68ef7ab5697fc2472b9b8f3fdb18ab48ac6ce61306b709bcb118446b84b42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-04-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Geometrik progressiyada $b_1=3$ va $q=2$. Birinchi oltita had yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "189"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S_6=\\frac{3(1-2^6)}{1-2}=3(64-1)=189$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$S_6=\\frac{3(1-2^6)}{1-2}=3(64-1)=189$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "ta hadi yig‘indisini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "f440af57b7e0ff3267256f71f117efd47d289965d5902bdc2969c1f9047c5798"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-04-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Cheksiz kamayuvchi geometrik progressiyaning yig‘indisi 150, $q=\\frac13$. $b_1$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $b_1=S(1-q)=150(1-\\frac13)=100$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$b_1=S(1-q)=150(1-\\frac13)=100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Cheksiz kamayuvchi geometrik progressiya yig‘indisi 150 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "f440af57b7e0ff3267256f71f117efd47d289965d5902bdc2969c1f9047c5798"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-04-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$2,6,10,14,18,\\dots$ ketma-ketlikning $n$-hadi formulasini tanlang.",
+          "options": [
+            {
+              "label": "$4n+2$",
+              "id": "o1"
+            },
+            {
+              "label": "$4n-2$",
+              "id": "o2"
+            },
+            {
+              "label": "$2n+4$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a_n=2+4(n-1)=4n-2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a_1=2$ va $d=4$.",
+            "$a_n=2+4(n-1)=4n-2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "ketma-ketlik arifmetik progressiya tashkil qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "8cb68ef7ab5697fc2472b9b8f3fdb18ab48ac6ce61306b709bcb118446b84b42"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            20,
+            21,
+            22
+          ],
+          "page_text_sha256": [
+            "266cc90799c437653e3a3c1369fa97b7928122bc07b603e29244d0b437c5a6af",
+            "8cb68ef7ab5697fc2472b9b8f3fdb18ab48ac6ce61306b709bcb118446b84b42",
+            "f440af57b7e0ff3267256f71f117efd47d289965d5902bdc2969c1f9047c5798"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
