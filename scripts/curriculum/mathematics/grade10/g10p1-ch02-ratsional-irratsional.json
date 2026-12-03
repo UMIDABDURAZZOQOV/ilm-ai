@@ -1,0 +1,2817 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p1",
+  "chapter": {
+    "id": "math-10-p1-ch02",
+    "order": 2,
+    "title": "Ratsional tenglamalar va tengsizliklar. Irratsional tenglamalar"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p1-13-r1",
+      "sequence": 13,
+      "title": "Ratsional tenglamalar",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Ildiz va teng kuchlilik",
+          "body": "Tenglamaga qo‘yilganda to‘g‘ri tenglik beradigan qiymat ildiz deyiladi. Yechim to‘plamlari bir xil bo‘lgan tenglamalar teng kuchli.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "uning barcha ildizlarini topish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "65f9056cb1a9968925ac4f02dafa8804eccc9d2e58d059e4af6899f59d5eaaec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Butun ildizlarni izlash",
+          "body": "Bosh koeffitsiyenti $1$ bo‘lgan butun koeffitsiyentli ko‘phadning butun ildizlari ozod hadning bo‘luvchilari orasidan qidiriladi. Topilgan $r$ ildiz ko‘phaddan $x-r$ ko‘paytuvchini ajratish imkonini beradi.",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "ozod hadining bo‘luvchilari bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "5c2e9b907876b5b8e6842e4f580b0508b751e99f2d9e7d7ae721402852569ba7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Simmetrik tenglama",
+          "body": "Koeffitsiyentlarni boshidan va oxiridan o‘qiganda bir xil ketma-ketlik chiqadi. Juft darajali simmetrik tenglama $t=x+\\frac1x$ almashtirish bilan soddalashadi. Toq darajali simmetrik tenglamada $x=-1$ ildiz bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Simmetrik tenglamalar va ularga keltiriladigan tenglamalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "633e974648060f8fffa1b6606b287015660310484a18f73099175146d10fd5ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasr-ratsional tenglama",
+          "body": "$\\frac{f(x)}{g(x)}=0$ uchun $f(x)=0$ va $g(x)\\ne0$ talab qilinadi. Umumiy maxrajga keltirishdan oldin dastlabki maxrajlarni nolga aylantiradigan qiymatlarni chiqarib tashlang.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Aniqlanish sohasini qanoatlantiruvchi suratining nollari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "980a80e2f687179df13161a8097457505091bb7fa5b47a84a4a6d25c3575d6eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Toq darajali simmetrik tenglama",
+          "problem": "$3x^3+4x^2+4x+3=0$ tenglamani yeching.",
+          "answer": "$x=-1$.",
+          "steps": [
+            "Hadlarni $3(x^3+1)+4x(x+1)$ ko‘rinishida guruhlang.",
+            "$x+1$ ni ajratsak, $(x+1)(3x^2+x+3)=0$ bo‘ladi.",
+            "Kvadrat ko‘paytuvchining diskriminanti $1-36=-35$. Yagona haqiqiy ildiz $x=-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "05c9101f05cb82f35782851b5affc47791464b3dbfa82722ad8aec572b7e6f83"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maxrajni tekshirish",
+          "problem": "$\\frac{-2x-4}{x^2-4}=\\frac{x+5}{x-2}$ tenglamani yeching.",
+          "answer": "$x=-7$.",
+          "steps": [
+            "Dastlab $x\\ne-2$ va $x\\ne2$ deb belgilang.",
+            "Umumiy maxrajdan qutulib $x^2+9x+14=(x+2)(x+7)=0$ ni hosil qilamiz.",
+            "$-2$ aniqlanish sohasiga kirmaydi. $-7$ ikkala tomonni $2/9$ ga teng qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Tenglamaning ildizini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b8ad468dd9f2b937161093b0520279ee58bc255b498a17b4c519e6b30f4e4d52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-13-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(x+3)(2x-1)(x-2)=0$ tenglamaning eng kichik ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ulardan eng kichigi $-3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ko‘paytuvchilar nollari $-3$, $1/2$ va $2$.",
+            "Ulardan eng kichigi $-3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "65f9056cb1a9968925ac4f02dafa8804eccc9d2e58d059e4af6899f59d5eaaec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-13-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$3x-6=0$ va $2x-1=3$ tenglamalarining umumiy ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har ikki tenglamada $x=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchisidan $3x=6$, ikkinchisidan $2x=4$.",
+            "Har ikki tenglamada $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "tenglamalarni teng kuchliligini tekshiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "65f9056cb1a9968925ac4f02dafa8804eccc9d2e58d059e4af6899f59d5eaaec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-13-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$6x^3-11x^2-2x+8=0$ tenglamaning ratsional ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kvadrat ko‘paytuvchining diskriminanti $17$. Ratsional ildiz $x=4/3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$6x^3-11x^2-2x+8=(3x-4)(2x^2-x-2)$.",
+            "Kvadrat ko‘paytuvchining diskriminanti $17$. Ratsional ildiz $x=4/3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "633e974648060f8fffa1b6606b287015660310484a18f73099175146d10fd5ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-13-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{2x+3}{x-1}=0$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "-3/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=-3/2$ maxrajni nolga aylantirmaydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Suratni nolga tenglashtiramiz.",
+            "$x=-3/2$ maxrajni nolga aylantirmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Tenglamaning ildizini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b8ad468dd9f2b937161093b0520279ee58bc255b498a17b4c519e6b30f4e4d52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Vertolyot shamol yo‘nalishida $120$ km uchdi va qaytdi. Jami $6$ soat ketdi. Shamolsiz tezligi $45$ km/soat. Shamol tezligi necha km/soat?",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10800=6(2025-v^2)$ dan $v^2=225$. Musbat tezlik $15$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$v$ shamol tezligi bo‘lsa, $\\frac{120}{45+v}+\\frac{120}{45-v}=6$.",
+            "$10800=6(2025-v^2)$ dan $v^2=225$. Musbat tezlik $15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "shamolning tezligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "cf8b9d78d71b4c8a228382be3906a7405b8a9f036ceaf1936d587752f4f0de14"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki traktorchi birga dalani $4$ kunda shudgor qiladi. Birinchisiga ikkinchisidan $6$ kun kam vaqt kerak. Birinchi traktorchi yolg‘iz necha kunda tugatadi?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x^2-2x-24=0$ dan $x=6$ yoki $x=-4$. Musbat javob $6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x$ birinchisining kunlari bo‘lsa, $\\frac1x+\\frac1{x+6}=\\frac14$.",
+            "$x^2-2x-24=0$ dan $x=6$ yoki $x=-4$. Musbat javob $6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Tenglamani tuzamiz va yechamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "73cb8ce028e0cb232908afc04354ec3038c30ae691769bb2dc4ecd0dfede51b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-13-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\frac{4x+4}{3(x+2)-3}=0$ ning haqiqiy yechimlar to‘plami qaysi?",
+          "options": [
+            {
+              "label": "$\\{-1\\}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\{0\\}$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\varnothing$",
+              "id": "o3"
+            },
+            {
+              "label": "$\\{1\\}$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yechim yo‘q.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Surat ham, maxraj ham $x=-1$ da nol.",
+            "Yechim yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Tenglamani yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b8ad468dd9f2b937161093b0520279ee58bc255b498a17b4c519e6b30f4e4d52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            64,
+            65,
+            66,
+            68,
+            69,
+            70,
+            72,
+            73
+          ],
+          "page_text_sha256": [
+            "65f9056cb1a9968925ac4f02dafa8804eccc9d2e58d059e4af6899f59d5eaaec",
+            "5c2e9b907876b5b8e6842e4f580b0508b751e99f2d9e7d7ae721402852569ba7",
+            "633e974648060f8fffa1b6606b287015660310484a18f73099175146d10fd5ed",
+            "05c9101f05cb82f35782851b5affc47791464b3dbfa82722ad8aec572b7e6f83",
+            "980a80e2f687179df13161a8097457505091bb7fa5b47a84a4a6d25c3575d6eb",
+            "b8ad468dd9f2b937161093b0520279ee58bc255b498a17b4c519e6b30f4e4d52",
+            "cf8b9d78d71b4c8a228382be3906a7405b8a9f036ceaf1936d587752f4f0de14",
+            "73cb8ce028e0cb232908afc04354ec3038c30ae691769bb2dc4ecd0dfede51b0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-14-r1",
+      "sequence": 14,
+      "title": "Ratsional tenglamalar sistemasi",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Sistema yechimi",
+          "body": "Yechim — sistemadagi har bir tenglamani qanoatlantiradigan tartiblangan juftlik. Topilgan juftlikni har ikki tenglamaga qo‘yib tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "ikkala tenglamani qanoatlantiruvchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "029d1caf48bb14bb20fad5ca8427a6b2eea3cf784b96952810efaff43c970f8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rniga qo‘yish",
+          "body": "Bitta tenglamadan noma’lumlardan birini ikkinchisi orqali ifodalang. Hosil bo‘lgan ifodani boshqa tenglamaga qo‘yib, bitta noma’lumli tenglama oling.",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "O‘rniga qo‘yish usuli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "029d1caf48bb14bb20fad5ca8427a6b2eea3cf784b96952810efaff43c970f8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Algebraik qo‘shish",
+          "body": "Bir noma’lum oldidagi koeffitsiyentlar qarama-qarshi bo‘lsa, tenglamalarni qo‘shish shu noma’lumni yo‘qotadi. Zarur bo‘lsa, avval tenglamalardan birini noldan farqli songa ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Algebraik qo‘shish usuli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "666eaefa08dca644f75cb2cf1a2e9ab18db6b0691798a3005e94fbd173241ea5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘zgaruvchini almashtirish",
+          "body": "Tenglamalarda $x+y$ va $xy$ bir necha marta uchrasa, $a=x+y$ va $b=xy$ deb belgilash mumkin. $a$ va $b$ ma’lum bo‘lgach, $x$ va $y$ ni $t^2-at+b=0$ ning ildizlaridan topamiz.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Yangi o‘zgaruvchilarni kiritamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "O‘rniga qo‘yib yechish",
+          "problem": "$\\begin{cases}3xy=21\\\\x-8y=-1\\end{cases}$ sistemani yeching.",
+          "answer": "$(-8;-\\frac78)$ va $(7;1)$.",
+          "steps": [
+            "Ikkinchi tenglamadan $x=8y-1$.",
+            "Birinchisidan $8y^2-y-7=(y-1)(8y+7)=0$.",
+            "$y=1$ da $x=7$. $y=-7/8$ da $x=-8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "o‘rniga qo‘yish usulidan foydalanamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "029d1caf48bb14bb20fad5ca8427a6b2eea3cf784b96952810efaff43c970f8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shib yechish",
+          "problem": "$\\begin{cases}x^2+y=27\\\\x-y=3\\end{cases}$ sistemani yeching.",
+          "answer": "$(-6;-9)$ va $(5;2)$.",
+          "steps": [
+            "Tenglamalarni qo‘shsak, $x^2+x-30=(x+6)(x-5)=0$.",
+            "$y=x-3$ dan $x=-6$ uchun $y=-9$, $x=5$ uchun $y=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Ushbu tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "666eaefa08dca644f75cb2cf1a2e9ab18db6b0691798a3005e94fbd173241ea5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-14-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x+y=8\\\\xy=15\\end{cases}$ sistemada $x>y$ bo‘lsa, $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ildizlar $3$ va $5$, kattasi $5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Sonlar $t^2-8t+15=0$ ning ildizlari.",
+            "Ildizlar $3$ va $5$, kattasi $5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}xy=300\\\\x+y=35\\end{cases}$ sistemada $x<y$ bo‘lsa, $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik son $15$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yig‘indisi $35$, ko‘paytmasi $300$ bo‘lgan sonlar $15$ va $20$.",
+            "Kichik son $15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-14-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x+y=8\\\\x^2+y^2=36\\end{cases}$ sistemaning har bir yechimida $xy$ qiymati nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $64=36+2xy$ dan $xy=14$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(x+y)^2=x^2+y^2+2xy$.",
+            "$64=36+2xy$ dan $xy=14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2+y^2-2xy=1\\\\x+y=3\\end{cases}$ sistemada nechta tartiblangan haqiqiy yechim bor?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Juftliklar $(2;1)$ va $(1;2)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi tenglama $(x-y)^2=1$, shuning uchun $x-y=1$ yoki $x-y=-1$.",
+            "Juftliklar $(2;1)$ va $(1;2)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x+xy+y=11\\\\x^2y+xy^2=30\\end{cases}$ sistemada $a=x+y$, $b=xy$. $a$ va $b$ orasidagi musbat farqni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a$ va $b$ ning qiymatlari $5$ va $6$, farqi $1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a+b=11$ va $ab=30$.",
+            "$a$ va $b$ ning qiymatlari $5$ va $6$, farqi $1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tenglamalar sistemasini yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-14-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}y-x^2+x=1\\\\x=y-4\\end{cases}$ sistemada $x$ ning katta qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x$ ning katta qiymati $3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=x+4$ ni qo‘ysak, $x^2-2x-3=(x-3)(x+1)=0$.",
+            "$x$ ning katta qiymati $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-14-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\begin{cases}x^2+y^2=74\\\\x+y=12\\end{cases}$ sistemaning yechimi qaysi?",
+          "options": [
+            {
+              "label": "$(6;6)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(5;7)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(4;8)$",
+              "id": "o3"
+            },
+            {
+              "label": "$(3;9)$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5+7=12$ va $5^2+7^2=74$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$xy=(144-74)/2=35$.",
+            "$5+7=12$ va $5^2+7^2=74$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            75,
+            76,
+            77
+          ],
+          "page_text_sha256": [
+            "029d1caf48bb14bb20fad5ca8427a6b2eea3cf784b96952810efaff43c970f8c",
+            "666eaefa08dca644f75cb2cf1a2e9ab18db6b0691798a3005e94fbd173241ea5",
+            "4ebcfec3a3c361bc4dc76e5bc204f57aa3dada68393d1ad518758399ffcfdad3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-15-r1",
+      "sequence": 15,
+      "title": "Ratsional tengsizliklar",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Tengsizlik belgisi",
+          "body": "Ikki tomonni musbat songa ko‘paytirish belgini saqlaydi. Manfiy songa ko‘paytirish belgini teskarisiga o‘zgartiradi. Masalan, $-2x<6$ dan $x>-3$ chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "tengsizlik belgisi qarama-qarshisiga o‘zgaradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "60f3fb4431d733b3e3f60eca65e815bafd990edc1d13f69a69ae302ce980149f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Intervallar usuli",
+          "body": "Ifodaning nollarini belgilang. Har bir oraliqda sinov nuqtasini tanlab, ifodaning ishorasini toping. Yechimga kerakli ishorali oraliqlarni kiriting.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "intervallar usulidan foydalaniladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "60f3fb4431d733b3e3f60eca65e815bafd990edc1d13f69a69ae302ce980149f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasrning aniqlanish sohasi",
+          "body": "Kasrda suratning nollari va maxrajning nollari oraliqlarni ajratadi. Maxraj nol bo‘ladigan nuqtalar doim chiqariladi. Surat nol bo‘ladigan nuqta faqat tenglik belgisi ham ruxsat etilganda va maxraj nolga teng bo‘lmaganda olinadi.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Aniqlanish sohasi (maxrajining nollari) topiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "5d5999cc76d2ecc766de3e1866b301b2d79a1c8e1017e50389ac96b35702b856"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘paytmaning ishorasi",
+          "problem": "$(x-1)(x+1)(x-2)>0$ ni yeching.",
+          "answer": "$(-1;1)\\cup(2;+\\infty)$.",
+          "steps": [
+            "Nollar $-1$, $1$, $2$.",
+            "$-2,0,\\frac32,3$ da ishoralar mos ravishda $-,+,-,+$.",
+            "Musbat oraliqlar $(-1;1)$ va $(2;+\\infty)$. Nollar kiritilmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Tengsizlikni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "60f3fb4431d733b3e3f60eca65e815bafd990edc1d13f69a69ae302ce980149f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasrning ishorasi",
+          "problem": "$\\frac4x-x<0$ ni yeching.",
+          "answer": "$(-2;0)\\cup(2;+\\infty)$.",
+          "steps": [
+            "Umumiy maxrajdan $\\frac{4-x^2}{x}<0$ kelib chiqadi.",
+            "$-2,0,2$ oraliqlarni ajratadi. $-3,-1,1,3$ dagi ishoralar $+,-,+,-$.",
+            "Manfiy oraliqlar $(-2;0)$ va $(2;+\\infty)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizlikni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "5d5999cc76d2ecc766de3e1866b301b2d79a1c8e1017e50389ac96b35702b856"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-15-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(x-1)(x+1)(x-2)>0$ ning $[-1;2]$ kesmadagi butun yechimlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oraliqda bitta butun son bor — $0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bu kesmada musbatlik faqat $(-1;1)$ da bajariladi.",
+            "Oraliqda bitta butun son bor — $0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Tengsizlikni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "60f3fb4431d733b3e3f60eca65e815bafd990edc1d13f69a69ae302ce980149f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\frac4x-x<0$ ning $[-2;2]$ kesmadagi butun yechimlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolgan $(-2;0)$ da bitta butun son bor — $-1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-2;0)\\cup(2;+\\infty)$ ni kesma bilan kesishamiz.",
+            "Qolgan $(-2;0)$ da bitta butun son bor — $-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizlikni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "5d5999cc76d2ecc766de3e1866b301b2d79a1c8e1017e50389ac96b35702b856"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-15-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{2x-7}{6}+\\frac{7x-2}{3}<3-\\frac{1-x}{2}$ ning eng katta butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x<2$ shartidagi eng katta butun son $1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har ikki tomonni $6$ ga ko‘paytiramiz.",
+            "$16x-11<15+3x$, demak $x<2$.",
+            "$x<2$ shartidagi eng katta butun son $1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "tengsizlikning butun sonlardan iborat yechimlaridan eng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "c07e4f545deac857d9a5e931454fe70e7de4a8e5ea8314a36001e4803087f4f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{x-4}{2x+6}\\le0$ ning barcha butun yechimlari yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-2-1+0+1+2+3+4=7$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ishoralar bo‘yicha $x\\in(-3;4]$.",
+            "$-2-1+0+1+2+3+4=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "yechimlari yig‘indisini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "c07e4f545deac857d9a5e931454fe70e7de4a8e5ea8314a36001e4803087f4f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac1x<1$ ning $(-3;3)$ dagi butun yechimlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos butun sonlar $-2,-1,2$, jami $3$ ta.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Manfiy sonlarda tengsizlik bajariladi. Musbat sonlarda $x>1$ kerak.",
+            "Mos butun sonlar $-2,-1,2$, jami $3$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "butun yechimlari sonini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "c07e4f545deac857d9a5e931454fe70e7de4a8e5ea8314a36001e4803087f4f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{(x+4)^2-8x-25}{(x-6)^2}\\ge0$ ning $[-5;6]$ kesmada nechta butun yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $6$ ta.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Surat $x^2-9$ va maxraj $x\\ne6$ da musbat.",
+            "Mos butun sonlar $-5,-4,-3,3,4,5$.",
+            "Jami $6$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "butun sonlardan iborat yechimlaridan nechtasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "c07e4f545deac857d9a5e931454fe70e7de4a8e5ea8314a36001e4803087f4f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-15-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\frac{2x-1}{3x+4}\\le5$ ning yechimlar to‘plamini tanlang.",
+          "options": [
+            {
+              "label": "$[-\\frac{21}{13};-\\frac43)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(-\\infty;-\\frac43)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(-\\infty;-\\frac{21}{13}]\\cup(-\\frac43;+\\infty)$",
+              "id": "o3"
+            },
+            {
+              "label": "$(-\\frac{21}{13};+\\infty)$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sinov nuqtalari $-2$ va $0$ mos keladi, ular orasidagi ajratilgan interval mos kelmaydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-\\frac{13x+21}{3x+4}\\le0$ ni hosil qilamiz.",
+            "Surat noli $-\\frac{21}{13}$ kiradi. Maxraj noli $-\\frac43$ chiqadi.",
+            "Sinov nuqtalari $-2$ va $0$ mos keladi, ular orasidagi ajratilgan interval mos kelmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "tengsizlikni qadamma-qadam mustaqil ravishda ishlab chiqing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "9251e036605c4ab75241f4e94d52056bf91df934ff9d6a1792cd9bb09cef34fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            79,
+            80,
+            81,
+            82
+          ],
+          "page_text_sha256": [
+            "60f3fb4431d733b3e3f60eca65e815bafd990edc1d13f69a69ae302ce980149f",
+            "5d5999cc76d2ecc766de3e1866b301b2d79a1c8e1017e50389ac96b35702b856",
+            "9251e036605c4ab75241f4e94d52056bf91df934ff9d6a1792cd9bb09cef34fc",
+            "c07e4f545deac857d9a5e931454fe70e7de4a8e5ea8314a36001e4803087f4f9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-16-r1",
+      "sequence": 16,
+      "title": "Ratsional tengsizliklar sistemasi",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Alohida yechish",
+          "body": "Sistemadagi har bir tengsizlikni alohida yeching. Kasr qatnashganda dastlab maxrajning nollarini istisno qiling.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Har bir tengsizlikning yechimi alohida topiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "5e15087ce4b8a56ce986e4c42262975b723e73d1c17b8d8ca4a7cd0be85673f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Umumiy qism",
+          "body": "Ikki yechim to‘plamining kesishmasi sistemaning yechimidir. Son o‘qida ikkalasiga ham tegishli qismlarni oling.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Ikkala tengsizlikni ham qanoatlantiruvchi intervallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "5e15087ce4b8a56ce986e4c42262975b723e73d1c17b8d8ca4a7cd0be85673f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chegaralarni tekshirish",
+          "body": "Chegara nuqtasi sistemaga kirishi uchun u har ikkala tengsizlikni qanoatlantirishi kerak. Masalan, $[0;7]\\cap(1;5)=(1;5)$.",
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "Ikkala tengsizlikning yechimini bitta son o‘qida belgilaymiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "a2fca86d4eb795772c75abcca43ba232a8012f5fdb0e001ccd1f177ed5bf698c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yarim to‘g‘ri chiziq bilan kesishma",
+          "problem": "$\\begin{cases}x^2-9\\ge0\\\\2x-8<0\\end{cases}$ sistemani yeching.",
+          "answer": "$(-\\infty;-3]\\cup[3;4)$.",
+          "steps": [
+            "Birinchi tengsizlik $(-\\infty;-3]\\cup[3;+\\infty)$ ni beradi.",
+            "Ikkinchi tengsizlik $x<4$. Kesishma $(-\\infty;-3]\\cup[3;4)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "5e15087ce4b8a56ce986e4c42262975b723e73d1c17b8d8ca4a7cd0be85673f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Oraliqlar kesishmasi",
+          "problem": "$\\begin{cases}7x-x^2\\ge0\\\\x^2-6x+5<0\\end{cases}$ sistemani yeching.",
+          "answer": "$(1;5)$.",
+          "steps": [
+            "$x(7-x)\\ge0$ dan $[0;7]$.",
+            "$(x-1)(x-5)<0$ dan $(1;5)$.",
+            "Kesishma $(1;5)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "a2fca86d4eb795772c75abcca43ba232a8012f5fdb0e001ccd1f177ed5bf698c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2-9\\ge0\\\\2x-8<0\\end{cases}$ ning eng katta butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4$ kirmaydi, shuning uchun eng katta butun yechim $3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yechim $(-\\infty;-3]\\cup[3;4)$.",
+            "$4$ kirmaydi, shuning uchun eng katta butun yechim $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "5e15087ce4b8a56ce986e4c42262975b723e73d1c17b8d8ca4a7cd0be85673f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}7x-x^2\\ge0\\\\x^2-6x+5<0\\end{cases}$ ning butun yechimlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun sonlar $2,3,4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yechim $(1;5)$.",
+            "Butun sonlar $2,3,4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "a2fca86d4eb795772c75abcca43ba232a8012f5fdb0e001ccd1f177ed5bf698c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-16-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}7x-x^2\\ge0\\\\x^2-6x+5<0\\end{cases}$ ning butun yechimlari yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2+3+4=9$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(1;5)$ dagi butun sonlar $2,3,4$.",
+            "$2+3+4=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "a2fca86d4eb795772c75abcca43ba232a8012f5fdb0e001ccd1f177ed5bf698c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2-9\\ge0\\\\2x-8<0\\end{cases}$ ning $[-5;5]$ kesmada nechta butun yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos sonlar $-5,-4,-3,3$, jami $4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kesishma $[-5;-3]\\cup[3;4)$.",
+            "Mos sonlar $-5,-4,-3,3$, jami $4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "5e15087ce4b8a56ce986e4c42262975b723e73d1c17b8d8ca4a7cd0be85673f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\frac{x+4}{2}-\\frac{4-3x}{4}<\\frac16\\\\3x^2+7x-6\\le0\\end{cases}$ ning eng katta butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng katta butun yechim $-1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi shartdan $15x+12<2$, ya’ni $x<-2/3$.",
+            "Ikkinchi shartdan $-3\\le x\\le2/3$.",
+            "Eng katta butun yechim $-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "fe8d007689b0e6bbb7dafda80033467295ca39e0440de1b3291fc4c0adf77019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-16-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\frac{x+2}{5}-\\frac{5-4x}{12}<\\frac1{30}\\\\9x^2-6x-8\\le0\\end{cases}$ ning eng kichik butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kesishmadagi yagona butun son $0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi shart $32x<3$ ni beradi.",
+            "Ikkinchi shart $-2/3\\le x\\le4/3$ ni beradi.",
+            "Kesishmadagi yagona butun son $0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "fe8d007689b0e6bbb7dafda80033467295ca39e0440de1b3291fc4c0adf77019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-16-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\begin{cases}\\frac{(3-2x)(x+2)}{x^2-1}>0\\\\1+2x\\le\\frac3x\\end{cases}$ ning yechimini tanlang.",
+          "options": [
+            {
+              "label": "$(-2;-1)$",
+              "id": "o1"
+            },
+            {
+              "label": "$[-2;-\\frac32)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(1;\\frac32)$",
+              "id": "o3"
+            },
+            {
+              "label": "$(-2;-\\frac32]$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy qism $(-2;-\\frac32]$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi yechim $(-2;-1)\\cup(1;\\frac32)$.",
+            "Ikkinchi yechim $(-\\infty;-\\frac32]\\cup(0;1]$.",
+            "Umumiy qism $(-2;-\\frac32]$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "Barcha ifodalarni tengsizlikning chap tarafiga o‘tkazib olamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "a2fca86d4eb795772c75abcca43ba232a8012f5fdb0e001ccd1f177ed5bf698c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            83,
+            84,
+            85
+          ],
+          "page_text_sha256": [
+            "5e15087ce4b8a56ce986e4c42262975b723e73d1c17b8d8ca4a7cd0be85673f2",
+            "a2fca86d4eb795772c75abcca43ba232a8012f5fdb0e001ccd1f177ed5bf698c",
+            "fe8d007689b0e6bbb7dafda80033467295ca39e0440de1b3291fc4c0adf77019"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-17-r1",
+      "sequence": 17,
+      "title": "Irratsional tenglamalar",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Irratsional tenglama",
+          "body": "Noma’lum ildiz belgisi ostida qatnashsa, tenglama irratsional deyiladi. Kvadrat ildiz ostidagi ifoda manfiy bo‘lmasligi kerak. Kub ildiz ostida istalgan haqiqiy son bo‘lishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "ifodalari ildiz belgisi ostida bo‘lgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "babb6b307f97e3b9d30ff4a4b0dce3a65952a8cd23bd8c3ade04a21f128897ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadratga ko‘tarish",
+          "body": "$\\sqrt{f(x)}=g(x)$ ni yechishda $f(x)=g(x)^2$ va $g(x)\\ge0$ shartlarini birga qo‘llang. Har bir topilgan qiymatni dastlabki tenglamaga qo‘yib tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "chet ildizlar hosil bo‘lishi mumkinligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "babb6b307f97e3b9d30ff4a4b0dce3a65952a8cd23bd8c3ade04a21f128897ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kubga ko‘tarish",
+          "body": "Kub funksiyasi qat’iy o‘sadi. Shuning uchun $\\sqrt[3]{f(x)}=g(x)$ dan teng kuchli $f(x)=g(x)^3$ tenglamaga o‘tiladi.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Ikkala tarafini kub darajaga ko‘taramiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "4e6efe70f38ea53ec06ac9a86f5f3adbebdf96ad6e305f7c49078ab184765352"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ildizni yangi o‘zgaruvchi bilan belgilash",
+          "body": "Masalan, $x-5\\sqrt{x}+4=0$ da $a=\\sqrt{x}$ desak, $x=a^2$ va $a\\ge0$. Avval $a$ ni topamiz, so‘ng $x$ ga qaytamiz.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "belgilash kiritsak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "94cb743cd6b2197cca4a948bec37e3b7a76fbaf86e04ad50dcbd8fd9953c6edc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Chet ildizni ajratish",
+          "problem": "$\\sqrt{3x^2-6x+16}=2x-1$ ni yeching.",
+          "answer": "$x=3$.",
+          "steps": [
+            "O‘ng tomon $2x-1\\ge0$ bo‘lishi kerak.",
+            "Kvadratga ko‘tarib $x^2+2x-15=(x+5)(x-3)=0$ ni olamiz.",
+            "$-5$ shartga mos kelmaydi. $x=3$ da har ikki tomon $5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "ac56ef6f38149bdd82ae8dd06a3fba93879fc96e28de1ede43ab363eb5bcf2b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kub ildizli tenglama",
+          "problem": "$\\sqrt[3]{x^3+4x^2+3x-3}=x+1$ ni yeching.",
+          "answer": "$x=-2$ yoki $x=2$.",
+          "steps": [
+            "Ikki tomonni kubga ko‘taramiz.",
+            "$(x+1)^3=x^3+3x^2+3x+1$ bo‘lgani uchun $x^2-4=0$ qoladi.",
+            "$x=-2$ da ikki tomon $-1$, $x=2$ da ikki tomon $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "94cb743cd6b2197cca4a948bec37e3b7a76fbaf86e04ad50dcbd8fd9953c6edc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-17-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\sqrt{7x+1}=6$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=5$ da ildiz osti $36$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$7x+1=36$.",
+            "$x=5$ da ildiz osti $36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "afa9d2b82ef2cbd9badae9d4dcc5f2e8d0f2d03641132860ed37f2213451a45e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-17-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\sqrt{10-2x}=4$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "-3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt{10-2(-3)}=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10-2x=16$ dan $x=-3$.",
+            "$\\sqrt{10-2(-3)}=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "afa9d2b82ef2cbd9badae9d4dcc5f2e8d0f2d03641132860ed37f2213451a45e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-17-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sqrt{x+12}+x=0$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "-3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x^2-x-12=(x-4)(x+3)=0$. Faqat $-3$ mos.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sqrt{x+12}=-x$, shuning uchun $x\\le0$.",
+            "$x^2-x-12=(x-4)(x+3)=0$. Faqat $-3$ mos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "afa9d2b82ef2cbd9badae9d4dcc5f2e8d0f2d03641132860ed37f2213451a45e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-17-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sqrt{4-2x}=2\\sqrt{x-1}$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "4/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4-2x=4(x-1)$ dan $x=4/3$. Bu qiymat sohaga kiradi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Aniqlanish sohasi $[1;2]$.",
+            "$4-2x=4(x-1)$ dan $x=4/3$. Bu qiymat sohaga kiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "afa9d2b82ef2cbd9badae9d4dcc5f2e8d0f2d03641132860ed37f2213451a45e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-17-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sqrt[5]{25+\\sqrt{x+13}}-2=0$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x+13=49$ dan $x=36$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Beshinchi darajaga ko‘tarib $25+\\sqrt{x+13}=32$ ni olamiz.",
+            "$x+13=49$ dan $x=36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "1dfcce5f59f600c4cd13ee880e28a9885cf4e3f420bc7dc103984a38e2e9106d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-17-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sqrt{3x+7}-\\sqrt{x+1}=2$ tenglamaning eng katta ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Katta ildiz $3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x\\ge-1$. Birinchi ildizni ajratsak, $3x+7=x+1+4\\sqrt{x+1}+4$.",
+            "$x+1=2\\sqrt{x+1}$ dan $\\sqrt{x+1}=0$ yoki $2$, demak $x=-1$ yoki $3$.",
+            "Katta ildiz $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "051bfb7f38824a255ea7259acf453606be0598975c3d9da1e653babc2a1cc746"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-17-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(4-x^2)\\sqrt{-1-3x}=0$ ning yechimlarini tanlang.",
+          "options": [
+            {
+              "label": "$\\{-2;2\\}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\{-2;-\\frac13\\}$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\{-\\frac13;2\\}$",
+              "id": "o3"
+            },
+            {
+              "label": "$\\{-2\\}$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ildiz osti $x=-1/3$ da nolga teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x\\le-1/3$ kerak. $4-x^2=0$ dan faqat $-2$ qoladi.",
+            "Ildiz osti $x=-1/3$ da nolga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "afa9d2b82ef2cbd9badae9d4dcc5f2e8d0f2d03641132860ed37f2213451a45e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            95
+          ],
+          "page_text_sha256": [
+            "babb6b307f97e3b9d30ff4a4b0dce3a65952a8cd23bd8c3ade04a21f128897ac",
+            "ac56ef6f38149bdd82ae8dd06a3fba93879fc96e28de1ede43ab363eb5bcf2b7",
+            "4e6efe70f38ea53ec06ac9a86f5f3adbebdf96ad6e305f7c49078ab184765352",
+            "051bfb7f38824a255ea7259acf453606be0598975c3d9da1e653babc2a1cc746",
+            "1dfcce5f59f600c4cd13ee880e28a9885cf4e3f420bc7dc103984a38e2e9106d",
+            "94cb743cd6b2197cca4a948bec37e3b7a76fbaf86e04ad50dcbd8fd9953c6edc",
+            "afa9d2b82ef2cbd9badae9d4dcc5f2e8d0f2d03641132860ed37f2213451a45e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-18-r1",
+      "sequence": 18,
+      "title": "Irratsional tenglamalar sistemasi",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Umumiy aniqlanish sohasi",
+          "body": "Sistemadagi barcha juft darajali ildiz ostidagi ifodalar manfiy bo‘lmasligi kerak. Har bir tenglamaning shartlarini birgalikda tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Tenglamalar sistemasining aniqlanish sohasini topamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "a7d02b9a147327a1d637f717d5a047b79156fd770bc1f963e0c90734183c6341"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ildizlarni almashtirish",
+          "body": "$a=\\sqrt{x}$ va $b=\\sqrt{y}$ bo‘lsa, $a,b\\ge0$ hamda $x=a^2$, $y=b^2$. Kub ildizli almashtirishda $x=a^3$ va $y=b^3$ bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "o‘zgaruvchilarni almashtirish va shu kabilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "a7d02b9a147327a1d637f717d5a047b79156fd770bc1f963e0c90734183c6341"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadratlar ayirmasi",
+          "body": "$x,y\\ge0$ da $x-y=(\\sqrt{x}-\\sqrt{y})(\\sqrt{x}+\\sqrt{y})$. Ayirma noldan farqli va ma’lum bo‘lsa, shu tenglikdan ildizlar yig‘indisini topish mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "qisqa ko‘paytirish formuladan foydalanib yechamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "a7d02b9a147327a1d637f717d5a047b79156fd770bc1f963e0c90734183c6341"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadratning ildizi",
+          "body": "$\\sqrt{x^2}=\\lvert x\\rvert$. Sistemaning $x\\ge0$ va $x<0$ hollarini alohida yeching. Har bir natija o‘z holatidagi ishora shartiga mos bo‘lishi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Modul ta‘rifidan foydalanib yechamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "f650ce99641d95a606c1340777dd42ce5c15bcb015595d3548c57c6e3f50e7d9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ildizlar yig‘indisi va ko‘paytmasi",
+          "problem": "$\\begin{cases}\\sqrt{x}+\\sqrt{y}=8\\\\\\sqrt{xy}=7\\end{cases}$ sistemani yeching.",
+          "answer": "$(1;49)$ va $(49;1)$.",
+          "steps": [
+            "$a=\\sqrt{x}$ va $b=\\sqrt{y}$ desak, $a+b=8$ va $ab=7$.",
+            "$a,b$ qiymatlari $t^2-8t+7=0$ dan $1$ va $7$.",
+            "Kvadratga ko‘tarsak, ikki tartiblangan juftlik chiqadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "a7d02b9a147327a1d637f717d5a047b79156fd770bc1f963e0c90734183c6341"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ayirma yordamida yechish",
+          "problem": "$\\begin{cases}x-y=21\\\\\\sqrt{x}-\\sqrt{y}=3\\end{cases}$ sistemani yeching.",
+          "answer": "$(25;4)$.",
+          "steps": [
+            "$21=3(\\sqrt{x}+\\sqrt{y})$, demak ildizlar yig‘indisi $7$.",
+            "Yig‘indi $7$, ayirma $3$. Ildizlar mos ravishda $5$ va $2$.",
+            "$x=25$, $y=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "a7d02b9a147327a1d637f717d5a047b79156fd770bc1f963e0c90734183c6341"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-18-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\sqrt{x}-\\sqrt{y}=4\\\\2\\sqrt{x}+3\\sqrt{y}=18\\end{cases}$ sistemada $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $b=2$, $a=6$, $x=36$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a=\\sqrt{x}$ va $b=\\sqrt{y}$. $a=b+4$ dan $5b=10$.",
+            "$b=2$, $a=6$, $x=36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "15934e0c228a98499c29192c4082a6755b0ecc864ac6df3606bb795919857fdb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\sqrt[3]{x}-\\sqrt[3]{y}=3\\\\\\sqrt[3]{x}+\\sqrt[3]{y}=5\\end{cases}$ sistemada $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "64"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=4^3=64$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikki tenglamani qo‘shsak, $2\\sqrt[3]{x}=8$.",
+            "$x=4^3=64$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "15934e0c228a98499c29192c4082a6755b0ecc864ac6df3606bb795919857fdb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-18-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x+y+\\sqrt{x+y}=20\\\\x^2+y^2=136\\end{cases}$ ning har bir yechimida $xy$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $xy=(16^2-136)/2=60$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a=\\sqrt{x+y}\\ge0$ uchun $a^2+a=20$, shundan $a=4$ va $x+y=16$.",
+            "$xy=(16^2-136)/2=60$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "060e0f8cc6a3741195ecbd302054d9bc29f5dee96dd94ad004b53549741b6f82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\sqrt{x}+\\sqrt{y}=10\\\\\\sqrt[4]{x}+\\sqrt[4]{y}=4\\end{cases}$ sistemada $x$ ning katta qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "81"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $ab=3$, shuning uchun $a,b$ qiymatlari $1$ va $3$. Katta $x=3^4=81$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a=\\sqrt[4]{x}$, $b=\\sqrt[4]{y}$ desak, $a+b=4$ va $a^2+b^2=10$.",
+            "$ab=3$, shuning uchun $a,b$ qiymatlari $1$ va $3$. Katta $x=3^4=81$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "060e0f8cc6a3741195ecbd302054d9bc29f5dee96dd94ad004b53549741b6f82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}3x-\\sqrt{y+2x}=1\\\\y+3x=5\\end{cases}$ ning yechimida $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=5-3=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=5-3x$ dan $\\sqrt{5-x}=3x-1$.",
+            "Kvadratga ko‘tarib $(x-1)(9x+4)=0$ ni olamiz. $x\\ge1/3$ sabab $x=1$.",
+            "$y=5-3=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "ab45c5e1f8eb7f5d626737b68e298c0dbc5cdd815199b704336b7a44b2609db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\sqrt{2x+3y}+\\sqrt{2x-3y}=10\\\\\\sqrt{4x^2-9y^2}=16\\end{cases}$ ning har bir yechimida $x$ nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shuningdek, $a^2+b^2=4x$. Demak, $x=17$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikki ildizni $a,b$ desak, $a+b=10$ va $ab=16$, shuning uchun $a^2+b^2=68$.",
+            "Shuningdek, $a^2+b^2=4x$. Demak, $x=17$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "a9093d6f7fab07ea33aa428b5947842528c5e68126dff29333c15358c5507494"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-18-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\begin{cases}x+y=28\\\\\\sqrt[3]{x}+\\sqrt[3]{y}=4\\end{cases}$ sistemasining yechimini tanlang.",
+          "options": [
+            {
+              "label": "$(4;24)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(1;27)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(8;20)$",
+              "id": "o3"
+            },
+            {
+              "label": "$(14;14)$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1+27=28$ va $\\sqrt[3]{1}+\\sqrt[3]{27}=1+3=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1+27=28$ va $\\sqrt[3]{1}+\\sqrt[3]{27}=1+3=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "tenglamalar sistemasini yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "ab45c5e1f8eb7f5d626737b68e298c0dbc5cdd815199b704336b7a44b2609db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            105
+          ],
+          "page_text_sha256": [
+            "a7d02b9a147327a1d637f717d5a047b79156fd770bc1f963e0c90734183c6341",
+            "060e0f8cc6a3741195ecbd302054d9bc29f5dee96dd94ad004b53549741b6f82",
+            "ab45c5e1f8eb7f5d626737b68e298c0dbc5cdd815199b704336b7a44b2609db1",
+            "f650ce99641d95a606c1340777dd42ce5c15bcb015595d3548c57c6e3f50e7d9",
+            "a9093d6f7fab07ea33aa428b5947842528c5e68126dff29333c15358c5507494",
+            "15934e0c228a98499c29192c4082a6755b0ecc864ac6df3606bb795919857fdb"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
