@@ -237,11 +237,16 @@ def public_book(grade: int) -> dict:
             seen.add(data["chapter"]["id"])
             chapters.append({"id": data["chapter"]["id"], "title": data["chapter"]["title"]})
     first = books[0]
+    # Grades 5-7: one textbook in parts. Grade 10: two textbooks (Algebra and
+    # Geometriya) by different authors, so both are named.
+    authors = list(dict.fromkeys(b["authors"] for b in books))
+    title = (f"Matematika {grade}-sinf" if len(authors) == 1
+             else ", ".join(re.sub(rf"\s*{grade}-sinf.*$", "", b["title"]) for b in books) + f" {grade}-sinf")
     return {
         "id": f"math-uz-g{grade}",
         "grade": grade,
-        "title": f"Matematika {grade}-sinf",
-        "authors": first["authors"],
+        "title": title,
+        "authors": "; ".join(authors),
         "publisher": first["publisher"],
         "year": first["edition_year"],
         "file_name": ", ".join(b["file_name"] for b in books),
