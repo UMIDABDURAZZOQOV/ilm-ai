@@ -1,0 +1,3464 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p2",
+  "chapter": {
+    "id": "math-10-p2-ch03",
+    "order": 3,
+    "title": "Fazoda to‘g‘ri chiziqlar va tekisliklarning parallelligi"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p2-11-r1",
+      "sequence": 11,
+      "title": "Fazoda to‘g‘ri chiziqlarning o‘zaro joylashuvi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              2,
+              0
+            ],
+            "C": [
+              5,
+              1.6
+            ],
+            "D": [
+              2.2,
+              4.6
+            ],
+            "M": [
+              2.5,
+              1.3
+            ],
+            "N": [
+              1.1,
+              2.8
+            ],
+            "U": [
+              2.1,
+              2.3
+            ],
+            "V": [
+              3.5,
+              0.8
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "D"
+            ],
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "M",
+              "N"
+            ],
+            [
+              "N",
+              "U"
+            ],
+            [
+              "U",
+              "V"
+            ],
+            [
+              "V",
+              "M"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Parallel chiziqlar",
+          "body": "Bitta tekislikda yotib, kesishmaydigan ikki to‘g‘ri chiziq parallel. Chiziqdan tashqaridagi nuqtadan unga bitta parallel chiziq o‘tadi.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "o‘zaro kesishmaydigan to‘g‘ri chiziqlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "32d16763bf08164b23f3d26d3a7306b162ae626b98c8b2d5bea589277bfad649"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallellik alomati",
+          "body": "Ikki turli chiziqning har biri uchinchi chiziqqa parallel bo‘lsa, ular o‘zaro parallel.",
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Uchinchi to‘g‘ri chiziqqa parallel ikki to‘g‘ri chiziq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "e9bb08908e34d6d961268c0abb552ec4f5275cf12006bdab420410b21a75ee03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallelepiped diagonallari",
+          "body": "Parallelepipedning to‘rtta fazoviy diagonali bitta nuqtada kesishadi va teng ikkiga bo‘linadi. $ACC_1A_1$ kesim parallelogramm, chunki $AA_1$ va $CC_1$ teng hamda parallel.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Parallelepipedning barcha diagonallari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "3e17e2e6e625d1925933e403c0f990bc8bcd9f10a19b9513ec4b672739eb2254"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rta chiziqlar",
+          "body": "Fazoviy to‘rtburchak tomonlarining o‘rtalari parallelogramm hosil qiladi. Uning qarama-qarshi tomonlari tegishli diagonalga parallel va uning yarmiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "fazoviy to‘rtburchak tomonlarining o‘rtalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "fbb2b3fd7e8af5c9a37765d7b9631d60bb9cf1b35bb20479e62c5149408de1d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ichki aylana chizilgan trapetsiya",
+          "problem": "Asoslari $45$ va $55$ cm bo‘lgan trapetsiyaga ichki aylana chizilgan. Perimetrini toping.",
+          "answer": "$200$ cm",
+          "steps": [
+            "Ichki aylana chizilgan to‘rtburchakda qarama-qarshi tomonlar yig‘indilari teng.",
+            "Yon tomonlar yig‘indisi $45+55=100$ cm.",
+            "Perimetr $2\\cdot100=200$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Trapetsiyaning perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "03d4e14e00500361ce5cdc0beefb1bfe561ca7347d388f60463e53ea5b5eedf9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tetraedrdagi o‘rta chiziqlar",
+          "problem": "$M,N,U,V$ nuqtalar $ABCD$ tetraedrning $AC,AD,BD,BC$ qirralari o‘rtalari. $AB=20$ cm, $CD=30$ cm. $MNUV$ perimetrini toping.",
+          "answer": "$50$ cm",
+          "steps": [
+            "$MN=UV=CD/2=15$ cm.",
+            "$NU=VM=AB/2=10$ cm.",
+            "$P=2(15+10)=50$ cm."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "to‘rtburchakning perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "68a2b516725206eca33e42e6115e30efe59dc86ad0dae5f1f1b0a346885ab646"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-11-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Berilgan chiziqda yotmagan nuqtadan unga nechta parallel to‘g‘ri chiziq o‘tadi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shu tekislikda bitta parallel chiziq mavjud.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chiziq va tashqi nuqta orqali bitta tekislik o‘tadi.",
+            "Shu tekislikda bitta parallel chiziq mavjud."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "yagona parallel to‘g‘ri chiziq o‘tkazish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "32d16763bf08164b23f3d26d3a7306b162ae626b98c8b2d5bea589277bfad649"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-11-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$a$ va $b$ turli chiziqlarning har biri $c$ ga parallel. $a$ va $b$ qanday joylashgan?",
+          "options": [
+            {
+              "label": "Ayqash",
+              "id": "o1"
+            },
+            {
+              "label": "Parallel",
+              "id": "o2"
+            },
+            {
+              "label": "Kesishadi",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, $a\\parallel b$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikkala chiziq uchinchi chiziqqa parallel.",
+            "Demak, $a\\parallel b$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Uchinchi to‘g‘ri chiziqqa parallel ikki to‘g‘ri chiziq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "e9bb08908e34d6d961268c0abb552ec4f5275cf12006bdab420410b21a75ee03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-11-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelepipedning fazoviy diagonallari nechta umumiy nuqtada kesishadi?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy nuqta bitta.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Hamma fazoviy diagonallar parallelepiped markazidan o‘tadi.",
+            "Umumiy nuqta bitta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Parallelepipedning barcha diagonallari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "3e17e2e6e625d1925933e403c0f990bc8bcd9f10a19b9513ec4b672739eb2254"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-11-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelepipedning $AC_1$ diagonali $18$ cm. Uning markazidan $A$ gacha masofa necha santimetr?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18/2=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Markaz diagonalning o‘rtasi.",
+            "$18/2=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Parallelepipedning barcha diagonallari"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "3e17e2e6e625d1925933e403c0f990bc8bcd9f10a19b9513ec4b672739eb2254"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-11-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelepipedning $AB$ va $D_1C_1$ qirralari orasidagi burchak necha daraja?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Parallel chiziqlar orasidagi burchak $0^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikkala qirra bir xil yo‘nalishda.",
+            "Parallel chiziqlar orasidagi burchak $0^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Parallel to‘g‘ri chiziqlar orasidagi burchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "3e17e2e6e625d1925933e403c0f990bc8bcd9f10a19b9513ec4b672739eb2254"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-11-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A$ nuqta $\\alpha$ tekislikda, $C$ nuqta $AB$ kesmada. $BB_1\\parallel CC_1$ va $B_1,C_1$ tekislikda. $AC:CB=3:2$, $BB_1=50$ cm. $CC_1$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $CC_1=50\\cdot3/5=30$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AC/AB=3/5$.",
+            "$ACC_1$ va $ABB_1$ uchburchaklar o‘xshash.",
+            "$CC_1=50\\cdot3/5=30$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "parallel to‘g‘ri chiziqlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "03d4e14e00500361ce5cdc0beefb1bfe561ca7347d388f60463e53ea5b5eedf9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-11-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$H,G,F,S$ nuqtalar $KLMN$ tetraedrning $MN,ML,LK,KN$ qirralari o‘rtalari. $LK=18$ mm, $MN=22$ mm. $HGFS$ perimetri necha millimetr?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P=2(9+11)=40$ mm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "O‘rta chiziqlar uzunliklari $9$ va $11$ mm.",
+            "$P=2(9+11)=40$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "to‘rtburchakning perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "68a2b516725206eca33e42e6115e30efe59dc86ad0dae5f1f1b0a346885ab646"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            88,
+            89,
+            90,
+            91,
+            92,
+            93
+          ],
+          "page_text_sha256": [
+            "32d16763bf08164b23f3d26d3a7306b162ae626b98c8b2d5bea589277bfad649",
+            "e9bb08908e34d6d961268c0abb552ec4f5275cf12006bdab420410b21a75ee03",
+            "3e17e2e6e625d1925933e403c0f990bc8bcd9f10a19b9513ec4b672739eb2254",
+            "fbb2b3fd7e8af5c9a37765d7b9631d60bb9cf1b35bb20479e62c5149408de1d4",
+            "03d4e14e00500361ce5cdc0beefb1bfe561ca7347d388f60463e53ea5b5eedf9",
+            "68a2b516725206eca33e42e6115e30efe59dc86ad0dae5f1f1b0a346885ab646"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-12-r1",
+      "sequence": 12,
+      "title": "Ayqash to‘g‘ri chiziqlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ayqash chiziqlar",
+          "body": "Ayqash chiziqlar bitta tekislikda yotmaydi. Ularning umumiy nuqtasi yo‘q.",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "ayqash to‘g‘ri chiziqlar deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "f24799911aacc17f1a236413497cb6640bf51781b0b57f508a5a2c41991a033d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ayqashlik alomati",
+          "body": "Bir chiziq tekislikda yotsa, ikkinchisi tekislikni birinchi chiziqdan tashqaridagi nuqtada kessa, chiziqlar ayqash.",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "bu to‘g‘ri chiziqlar ayqash bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "f24799911aacc17f1a236413497cb6640bf51781b0b57f508a5a2c41991a033d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ayqash chiziqlar orasidagi burchak",
+          "body": "Bitta nuqtadan ikkala ayqash chiziqqa parallel chiziqlar o‘tkazib, kesishishda hosil bo‘lgan burchaklarning kichigini oling.",
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "to‘g‘ri chiziqlar orasidagi burchak o‘lchanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "be0da23a8e851e6c3c86c505f3e6fe8f505b8e0a9fc167e9856dc71105bd2972"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kub yoqlarining diagonallari",
+          "problem": "Kubda $AB_1$ va $BC_1$ orasidagi burchakni toping.",
+          "answer": "$60^\\circ$",
+          "steps": [
+            "$AB_1\\parallel DC_1$.",
+            "$D,C_1,B$ uchburchak tomonlari kub yoqlarining diagonallari bo‘lib, teng.",
+            "$DC_1$ va $BC_1$ orasidagi burchak $60^\\circ$."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "diagonallari orasidagi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "be0da23a8e851e6c3c86c505f3e6fe8f505b8e0a9fc167e9856dc71105bd2972"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qirralarning o‘rtalari",
+          "problem": "Muntazam $SABC$ piramidaning $SA,AC,BC,SB$ qirralari o‘rtalari $K,Z,M,N$. Yon qirra $b$, asos tomoni $a$. $KZMN$ perimetrini toping.",
+          "answer": "$a+b$",
+          "steps": [
+            "$KZ=MN=b/2$, chunki ular yon yoqlarning o‘rta chiziqlari.",
+            "$ZM=NK=a/2$, chunki ular $AB$ ga parallel o‘rta chiziqlar.",
+            "$P=2(b/2+a/2)=a+b$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "piramidaning yon qirralari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "17ea036bb7099aabd29b828b6e8932427c3b972fa671c2ce87c020606bd6dde3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-12-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ikki chiziq hech bir umumiy tekislikda yotmaydi. Ular qanday nomlanadi?",
+          "options": [
+            {
+              "label": "Parallel",
+              "id": "o1"
+            },
+            {
+              "label": "Kesishuvchi",
+              "id": "o2"
+            },
+            {
+              "label": "Ayqash",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayqashlik chiziqlar bir tekislikda yotmasligini bildiradi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayqashlik chiziqlar bir tekislikda yotmasligini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "ayqash to‘g‘ri chiziqlar deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "f24799911aacc17f1a236413497cb6640bf51781b0b57f508a5a2c41991a033d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-12-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ayqash chiziqlarga parallel, bir nuqtada kesishuvchi chiziqlar $135^\\circ$ li burchak hosil qiladi. Ayqash chiziqlar orasidagi burchak necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik burchak $180^\\circ-135^\\circ=45^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Qo‘shni burchaklar yig‘indisi $180^\\circ$.",
+            "Kichik burchak $180^\\circ-135^\\circ=45^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "to‘g‘ri chiziqlar orasidagi burchak o‘lchanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "be0da23a8e851e6c3c86c505f3e6fe8f505b8e0a9fc167e9856dc71105bd2972"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-12-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi kubda $DC$ va $BC$ to‘g‘ri chiziqlar orasidagi burchak necha daraja?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ular $90^\\circ$ li burchak hosil qiladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$DC$ va $BC$ kvadrat asosning qo‘shni tomonlari.",
+            "Ular $90^\\circ$ li burchak hosil qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "to‘g‘ri chiziqlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "17ea036bb7099aabd29b828b6e8932427c3b972fa671c2ce87c020606bd6dde3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-12-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi kubda $AB$ va $BB_1$ to‘g‘ri chiziqlar orasidagi burchak necha daraja?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ular orasidagi burchak $90^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB$ va $BB_1$ kub yon yog‘ining qo‘shni qirralari.",
+            "Ular orasidagi burchak $90^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "to‘g‘ri chiziqlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "17ea036bb7099aabd29b828b6e8932427c3b972fa671c2ce87c020606bd6dde3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-12-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi kubda $AA_1$ va $D_1C$ to‘g‘ri chiziqlar orasidagi burchak necha daraja?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $D_1C$ kvadrat yoqning diagonali, u $CC_1$ bilan $45^\\circ$ li burchak hosil qiladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AA_1\\parallel CC_1$.",
+            "$D_1C$ kvadrat yoqning diagonali, u $CC_1$ bilan $45^\\circ$ li burchak hosil qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "to‘g‘ri chiziqlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "17ea036bb7099aabd29b828b6e8932427c3b972fa671c2ce87c020606bd6dde3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-12-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi kubda $A_1C_1$ va $AC$ to‘g‘ri chiziqlar orasidagi burchak necha daraja?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ular orasidagi burchak $0^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yuqori va quyi asoslarning mos diagonallari parallel.",
+            "Ular orasidagi burchak $0^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "to‘g‘ri chiziqlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "17ea036bb7099aabd29b828b6e8932427c3b972fa671c2ce87c020606bd6dde3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-12-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi kubda $AB$ va $B_1D_1$ to‘g‘ri chiziqlar orasidagi burchak necha daraja?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $B_1D_1$ kvadrat diagonali bo‘lib, uning $A_1B_1$ bilan burchagi $45^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB\\parallel A_1B_1$.",
+            "$B_1D_1$ kvadrat diagonali bo‘lib, uning $A_1B_1$ bilan burchagi $45^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "to‘g‘ri chiziqlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "17ea036bb7099aabd29b828b6e8932427c3b972fa671c2ce87c020606bd6dde3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            95,
+            96,
+            97
+          ],
+          "page_text_sha256": [
+            "f24799911aacc17f1a236413497cb6640bf51781b0b57f508a5a2c41991a033d",
+            "be0da23a8e851e6c3c86c505f3e6fe8f505b8e0a9fc167e9856dc71105bd2972",
+            "17ea036bb7099aabd29b828b6e8932427c3b972fa671c2ce87c020606bd6dde3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-13-r1",
+      "sequence": 13,
+      "title": "Fazoda to‘g‘ri chiziq va tekisliklarning o‘zaro joylashuvi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              1,
+              4
+            ],
+            "B": [
+              0,
+              0
+            ],
+            "C": [
+              5,
+              0
+            ],
+            "B1": [
+              0.25,
+              1
+            ],
+            "C1": [
+              4,
+              1
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C"
+            ]
+          ],
+          "segments": [
+            [
+              "B1",
+              "C1"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Uch holat",
+          "body": "Chiziqning tekislik bilan umumiy nuqtasi bo‘lmasa, ular parallel. Umumiy nuqta bitta bo‘lsa, chiziq tekislikni kesadi. Ikkita umumiy nuqta bo‘lsa, butun chiziq tekislikda yotadi.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "to‘g‘ri chiziq va tekislik parallel deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "dd4be19a1ad932eea6675ac59d1c9cbb614d8d26e47bcc0807f220b2aacc26ce"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallellik alomati",
+          "body": "Tekislikda yotmagan chiziq shu tekislikdagi biror chiziqqa parallel bo‘lsa, tekislikning o‘ziga ham parallel.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "to‘g‘ri chiziq tekislikning o‘ziga ham parallel"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "dd4be19a1ad932eea6675ac59d1c9cbb614d8d26e47bcc0807f220b2aacc26ce"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesishish chizig‘i",
+          "body": "$a\\parallel\\alpha$ bo‘lsin. Agar $a$ ni o‘z ichiga olgan $\\beta$ tekislik $\\alpha$ ni $b$ bo‘ylab kessa, $a\\parallel b$ bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "tekisliklarning kesishish to‘g‘ri chizig‘i"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "dd4be19a1ad932eea6675ac59d1c9cbb614d8d26e47bcc0807f220b2aacc26ce"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchburchakning parallel kesimi",
+          "problem": "$B_1$ va $C_1$ nuqtalar $AB$ va $AC$ tomonlarda. $B_1C_1\\parallel BC$, $AB_1:B_1B=2:3$, $BC=15$ cm. $B_1C_1$ ni toping.",
+          "answer": "$6$ cm",
+          "steps": [
+            "$AB_1/AB=2/5$.",
+            "$AB_1C_1$ va $ABC$ uchburchaklar o‘xshash.",
+            "$B_1C_1=15\\cdot2/5=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "kesmaning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "249052abe1ec28a4273282680a18a41e1eb6fa24d5a771fe385b8f74d685bf2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tekislik bilan kesilgan uchburchak",
+          "problem": "$\\alpha$ tekislik $ABC$ uchburchakning $AB$ va $AC$ tomonlarini mos ravishda $B_1$ va $C_1$ nuqtalarda kesadi. $BC\\parallel\\alpha$, $AB_1:B_1B=3:1$, $B_1C_1=12$ cm. $BC$ ni toping.",
+          "answer": "$16$ cm",
+          "steps": [
+            "Kesishish chizig‘i $B_1C_1$ tekislikka parallel $BC$ ga parallel.",
+            "$B_1C_1/BC=AB_1/AB=3/4$.",
+            "$BC=12\\cdot4/3=16$ cm."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "nuqtalarda kesib o‘tadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "249052abe1ec28a4273282680a18a41e1eb6fa24d5a771fe385b8f74d685bf2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-13-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri chiziq tekislikka parallel. Ularning nechta umumiy nuqtasi bor?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy nuqtalar soni $0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Parallel chiziq tekislikni kesmaydi.",
+            "Umumiy nuqtalar soni $0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "to‘g‘ri chiziq va tekislik parallel deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "dd4be19a1ad932eea6675ac59d1c9cbb614d8d26e47bcc0807f220b2aacc26ce"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-13-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Chiziq bilan tekislikning faqat bitta umumiy nuqtasi bor. Ular qanday joylashgan?",
+          "options": [
+            {
+              "label": "Parallel",
+              "id": "o1"
+            },
+            {
+              "label": "Kesishadi",
+              "id": "o2"
+            },
+            {
+              "label": "Chiziq tekislikda yotadi",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta umumiy nuqta kesishish nuqtasidir.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bitta umumiy nuqta kesishish nuqtasidir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "bitta umumiy nuqtaga ega"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "9701b899de6b80451bc3839aebc2295ea523effd4889be1576f597e6fbd13d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-13-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kubning $AB$ qirrasidan o‘tuvchi to‘g‘ri chiziq bilan yuqori asosning nechta umumiy nuqtasi bor?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB$ yuqori asos tekisligiga parallel.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB\\parallel A_1B_1$, $A_1B_1$ yuqori asosda, $AB$ undan tashqarida.",
+            "$AB$ yuqori asos tekisligiga parallel."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "bir-biriga parallel bo‘lgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "9701b899de6b80451bc3839aebc2295ea523effd4889be1576f597e6fbd13d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-13-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kubning $AA_1$ chizig‘i quyi asos tekisligi bilan nechta umumiy nuqtaga ega?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yagona umumiy nuqta $A$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$A$ nuqta quyi asosda, $A_1$ undan tashqarida.",
+            "Yagona umumiy nuqta $A$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "bir-biriga parallel bo‘lgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "9701b899de6b80451bc3839aebc2295ea523effd4889be1576f597e6fbd13d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Trapetsiya asoslari $17$ va $9$ cm. Yon tomonlar o‘rtalarini tutashtirgan kesma necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $MN=(17+9)/2=13$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bu kesma trapetsiyaning o‘rta chizig‘i.",
+            "$MN=(17+9)/2=13$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "yon tomonlarining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "55cc6e820f8a5c4b7602644b0332ac7390109bed01101c82ad2e74944878f911"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ kvadrat va $BEFC$ trapetsiyaning umumiy tomoni $BC$. Trapetsiyaning asoslari $BC$ va $EF$. $AD=10$ cm, $EF=6$ cm. Trapetsiya o‘rta chizig‘i necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘rta chiziq $(10+6)/2=8$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kvadratda $BC=AD=10$ cm.",
+            "O‘rta chiziq $(10+6)/2=8$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "bir tekislikda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "b24e777576ad92a77ab4767d90db143b6f580191b908ca625721478570fe28b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$FA$ chiziq $ABCD$ parallelogramm tekisligini $A$ nuqtada kesadi. $\\angle FAB=30^\\circ$. $FA$ va $CD$ chiziqlar orasidagi burchak necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $FA$ va $AB$ orasidagi kichik burchak $30^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$CD\\parallel AB$.",
+            "$FA$ va $AB$ orasidagi kichik burchak $30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "b24e777576ad92a77ab4767d90db143b6f580191b908ca625721478570fe28b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            98,
+            99,
+            100,
+            101,
+            102
+          ],
+          "page_text_sha256": [
+            "dd4be19a1ad932eea6675ac59d1c9cbb614d8d26e47bcc0807f220b2aacc26ce",
+            "9701b899de6b80451bc3839aebc2295ea523effd4889be1576f597e6fbd13d21",
+            "249052abe1ec28a4273282680a18a41e1eb6fa24d5a771fe385b8f74d685bf2f",
+            "55cc6e820f8a5c4b7602644b0332ac7390109bed01101c82ad2e74944878f911",
+            "b24e777576ad92a77ab4767d90db143b6f580191b908ca625721478570fe28b9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-14-r1",
+      "sequence": 14,
+      "title": "Fazoda tekisliklarning o‘zaro joylashuvi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              3,
+              0
+            ],
+            "C": [
+              1,
+              1
+            ],
+            "D": [
+              4,
+              1
+            ],
+            "E": [
+              0,
+              2
+            ],
+            "F": [
+              3,
+              2
+            ],
+            "G": [
+              1,
+              3
+            ],
+            "H": [
+              4,
+              3
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "D",
+              "C"
+            ],
+            [
+              "E",
+              "F",
+              "H",
+              "G"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "E"
+            ],
+            [
+              "B",
+              "F"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Parallel tekisliklar",
+          "body": "Ikki turli tekislikning umumiy nuqtalari bo‘lmasa, ular parallel. Umumiy nuqtasi bo‘lsa, ular bir to‘g‘ri chiziq bo‘ylab kesishadi.",
+          "evidence": [
+            {
+              "pdf_page": 103,
+              "quote": "parallel tekisliklar deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                103
+              ],
+              "page_text_sha256": [
+                "62de437f2ac36fcf96d3c5ebcff3670e2e89220bb8b526d71f86f2d9b162b395"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallellik alomati",
+          "body": "Bir tekislikdagi kesishuvchi ikki chiziq ikkinchi tekislikdagi ikki chiziqqa mos ravishda parallel bo‘lsa, turli tekisliklar parallel.",
+          "evidence": [
+            {
+              "pdf_page": 103,
+              "quote": "kesishuvchi ikki to‘g‘ri chiziq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                103
+              ],
+              "page_text_sha256": [
+                "62de437f2ac36fcf96d3c5ebcff3670e2e89220bb8b526d71f86f2d9b162b395"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallel tekisliklarni kesish",
+          "body": "Uchinchi tekislik parallel tekisliklarni parallel chiziqlar bo‘ylab kesadi. Ikki parallel chiziqning shu tekisliklar orasidagi kesmalari teng.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "uchinchi tekislik bilan kesishish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "2117b8f7ba359df110a8f4119d56cd98246628aaca349686269d6eae2ff49cb8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallel tekislik o‘tkazish",
+          "body": "Tekislikdan tashqaridagi nuqtadan unga yagona parallel tekislik o‘tadi.",
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "undan tashqaridagi nuqtadan yagona parallel"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "2117b8f7ba359df110a8f4119d56cd98246628aaca349686269d6eae2ff49cb8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parallel kesimdagi parallelogramm",
+          "problem": "Parallel tekisliklarning birida $A,C$, ikkinchisida $B,D$ yotadi. $AB\\parallel CD$, $BD=15$ cm. $AC$ ni toping.",
+          "answer": "$15$ cm",
+          "steps": [
+            "$AB$ va $CD$ bitta tekislikda, shu tekislikning kesishish chiziqlari $AC\\parallel BD$.",
+            "$ACDB$ parallelogramm, demak $AC=BD=15$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "6536518e9c9503ba51975a40b151e369c1569bc7f559cc9d9ff76febb44a95ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki parallel kesim",
+          "problem": "$OA$ va $OB$ nurlar parallel tekisliklarni mos ravishda $A_1,B_1$ va $A_2,B_2$ da kesadi. $OA_1=16$ cm, $A_1A_2=24$ cm va $A_2B_2=50$ cm. $A_1B_1$ ni toping.",
+          "answer": "$20$ cm",
+          "steps": [
+            "$A_1B_1\\parallel A_2B_2$ va $OA_2=16+24=40$ cm.",
+            "O‘xshash uchburchaklardan $A_1B_1=50\\cdot16/40=20$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "7b261d0f6be629600a4d2cd301a5228299f15be338a5d30deca126ff2ccee391"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-14-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Berilgan tekislikdan tashqaridagi nuqtadan unga nechta parallel tekislik o‘tadi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ular bitta parallel tekislikni aniqlaydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Nuqtadan berilgan tekislikdagi ikkita kesishuvchi yo‘nalishga parallel chiziqlar o‘tkazing.",
+            "Ular bitta parallel tekislikni aniqlaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "undan tashqaridagi nuqtadan yagona parallel"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "2117b8f7ba359df110a8f4119d56cd98246628aaca349686269d6eae2ff49cb8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-14-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ikki turli tekislikning birorta ham umumiy nuqtasi yo‘q. Ular qanday joylashgan?",
+          "options": [
+            {
+              "label": "Kesishadi",
+              "id": "o1"
+            },
+            {
+              "label": "Parallel",
+              "id": "o2"
+            },
+            {
+              "label": "Ustma-ust tushadi",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy nuqtasi yo‘q tekisliklar parallel.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Umumiy nuqtasi yo‘q tekisliklar parallel."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Birorta ham umumiy nuqtasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "a5ef88f39756d267893936bbc8bfd5214a05c495f64ed91d14dea376a45ef466"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-14-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kubning berilgan yog‘iga nechta boshqa yoq parallel?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolgan to‘rtta yoq berilgan yoq bilan qirra bo‘ylab kesishadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Faqat qarama-qarshi yoq parallel.",
+            "Qolgan to‘rtta yoq berilgan yoq bilan qirra bo‘ylab kesishadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "parallelepipedning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "a5ef88f39756d267893936bbc8bfd5214a05c495f64ed91d14dea376a45ef466"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelepipedda o‘zaro parallel yoqlar nechta juft hosil qiladi?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir yoq faqat qarama-qarshi yoqqa parallel, demak $6/2=3$ juft.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Oltita yoq bor.",
+            "Har bir yoq faqat qarama-qarshi yoqqa parallel, demak $6/2=3$ juft."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "parallel yoqlarini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "a5ef88f39756d267893936bbc8bfd5214a05c495f64ed91d14dea376a45ef466"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$OF$ va $OP$ nurlar ikki parallel tekislikni mos ravishda $F_1,P_1$ va $F_2,P_2$ nuqtalarda kesadi. $F_1P_1=3$ cm, $F_2P_2=5$ cm, $P_1P_2=4$ cm. $OP_1$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5x=3x+12$, bundan $x=6$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$O F_1P_1$ va $O F_2P_2$ uchburchaklar o‘xshash.",
+            "$x=OP_1$ desak, $x/(x+4)=3/5$.",
+            "$5x=3x+12$, bundan $x=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "OP1 kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "7b261d0f6be629600a4d2cd301a5228299f15be338a5d30deca126ff2ccee391"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-14-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmda $ABDC$ va $EFHG$ tekisliklar parallel, $AE\\parallel BF$. $AE=7$ cm bo‘lsa, $BF$ necha santimetr?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BF=AE=7$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Parallel chiziqlar parallel tekisliklar orasida teng kesmalar ajratadi.",
+            "$BF=AE=7$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "to‘g‘ri chiziqlar kesmalari tengdir"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "2117b8f7ba359df110a8f4119d56cd98246628aaca349686269d6eae2ff49cb8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-14-r1:q7",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Ikki parallel tekislikning biridagi $A,B$ nuqtalardan o‘tuvchi parallel chiziqlar ikkinchisini $A_1,B_1$ da kesadi. $AB=a$. $A_1B_1$ uzunligini ifoda bilan yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "a",
+            "variables": [
+              "a"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $ABB_1A_1$ parallelogramm, shu sababli $A_1B_1=a$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AA_1\\parallel BB_1$ va $AB\\parallel A_1B_1$.",
+            "$ABB_1A_1$ parallelogramm, shu sababli $A_1B_1=a$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Ikkita parallel tekislik berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "7b261d0f6be629600a4d2cd301a5228299f15be338a5d30deca126ff2ccee391"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            103,
+            104,
+            105,
+            107,
+            108
+          ],
+          "page_text_sha256": [
+            "62de437f2ac36fcf96d3c5ebcff3670e2e89220bb8b526d71f86f2d9b162b395",
+            "2117b8f7ba359df110a8f4119d56cd98246628aaca349686269d6eae2ff49cb8",
+            "a5ef88f39756d267893936bbc8bfd5214a05c495f64ed91d14dea376a45ef466",
+            "6536518e9c9503ba51975a40b151e369c1569bc7f559cc9d9ff76febb44a95ec",
+            "7b261d0f6be629600a4d2cd301a5228299f15be338a5d30deca126ff2ccee391"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-15-r1",
+      "sequence": 15,
+      "title": "Fazoda parallel proyeksiyalash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              4
+            ],
+            "B": [
+              2.4,
+              4.6
+            ],
+            "C": [
+              4,
+              5
+            ],
+            "A1": [
+              0,
+              1
+            ],
+            "B1": [
+              2.4,
+              1
+            ],
+            "C1": [
+              4,
+              1
+            ]
+          },
+          "segments": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "A1",
+              "B1"
+            ],
+            [
+              "B1",
+              "C1"
+            ],
+            [
+              "A",
+              "A1"
+            ],
+            [
+              "B",
+              "B1"
+            ],
+            [
+              "C",
+              "C1"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              4
+            ],
+            "C": [
+              2,
+              4.5
+            ],
+            "B": [
+              4,
+              5
+            ],
+            "A1": [
+              0,
+              1
+            ],
+            "C1": [
+              2,
+              1
+            ],
+            "B1": [
+              4,
+              1
+            ]
+          },
+          "segments": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "C",
+              "B"
+            ],
+            [
+              "A1",
+              "C1"
+            ],
+            [
+              "C1",
+              "B1"
+            ],
+            [
+              "A",
+              "A1"
+            ],
+            [
+              "C",
+              "C1"
+            ],
+            [
+              "B",
+              "B1"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Nuqtaning proyeksiyasi",
+          "body": "$A$ dan tanlangan yo‘nalishga parallel chiziq o‘tkazing. Uning tekislik bilan kesishgan nuqtasi $A_1$ — $A$ ning parallel proyeksiyasi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "parallel proyeksiyasi deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "30f1c47bb76250b3e6ef3b9809e0afbcc0b9fa0b815fca7689ef8a66487603f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chiziqlar va kesmalar",
+          "body": "Proyeksiyalash yo‘nalishiga parallel bo‘lmagan kesma kesmaga o‘tadi. Shu yo‘nalishga parallel kesma bitta nuqtaga o‘tadi. Parallel chiziqlarning chiziq bo‘lib qolgan proyeksiyalari parallel yoki ustma-ust bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Parallel to‘g‘ri chiziqlar proyeksiyalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "5c44eeed7c7d55a3168beb1775b1a6982e620be52ea6bd8f8061d5951961b780"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nisbat va o‘rta nuqta",
+          "body": "Bir chiziqda yoki parallel chiziqlarda yotgan kesmalar uchun nolga aylanmaydigan proyeksiyalarda uzunliklar nisbati saqlanadi. Shuning uchun kesmaning o‘rtasi proyeksiyasining o‘rtasiga o‘tadi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "uzunliklaring nisbati saqlanar ekan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "5c44eeed7c7d55a3168beb1775b1a6982e620be52ea6bd8f8061d5951961b780"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Burchak va uzunlik",
+          "body": "Umumiy holda proyeksiyada burchak kattaligi ham, kesma uzunligi ham o‘zgarishi mumkin. Masalan, uchburchak medianasi medianaga o‘tadi, lekin balandlik balandlikka o‘tishi shart emas.",
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "burchak kattaligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "2514a37c2365f19a186ddfea436ca2ae1bb0512fdd34e6a53200e6e8d5e373cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Proyeksiya uzunligi",
+          "problem": "$AB=48$ cm kesmaning proyeksiyasi $A_1B_1=36$ cm. $C$ shu kesmada va $AC=24$ cm. $A_1C_1$ ni toping.",
+          "answer": "$18$ cm",
+          "steps": [
+            "$AC/AB=24/48=1/2$.",
+            "Nisbat saqlanadi, shuning uchun $A_1C_1=36/2=18$ cm."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "A1C1 kesmaning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "61eabcdd96b54875167c759bcc8e96b35ca522820ec33bb2f18e0fbb6e596d62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mediananing proyeksiyasi",
+          "problem": "$AM$ — $ABC$ uchburchakning medianasi. Proyeksiyada $A_1B_1C_1$ uchburchak hosil bo‘ladi. $A_1M_1$ qanday kesma?",
+          "answer": "Mediana",
+          "steps": [
+            "$M$ — $BC$ ning o‘rtasi.",
+            "O‘rta nuqta saqlanadi va $M_1$ — $B_1C_1$ ning o‘rtasi.",
+            "Demak, $A_1M_1$ mediana."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "bissektrisasiga o‘tadimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "61eabcdd96b54875167c759bcc8e96b35ca522820ec33bb2f18e0fbb6e596d62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-15-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Berilgan nuqtaning tekislikka bir yo‘nalish bo‘yicha parallel proyeksiyasi nechta nuqtadan iborat?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U tekislikni bitta nuqtada kesadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Nuqtadan shu yo‘nalishda bitta chiziq o‘tadi.",
+            "U tekislikni bitta nuqtada kesadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "nuqta nuqtaga o‘tar ekan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "30f1c47bb76250b3e6ef3b9809e0afbcc0b9fa0b815fca7689ef8a66487603f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-15-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kesma proyeksiyalash yo‘nalishiga parallel. Uning proyeksiyasi nima?",
+          "options": [
+            {
+              "label": "Kesma",
+              "id": "o1"
+            },
+            {
+              "label": "Nuqta",
+              "id": "o2"
+            },
+            {
+              "label": "Nur",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shu sababli ularning tekislikdagi tasviri bitta nuqta.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kesmaning barcha nuqtalari bir proyeksiyalovchi chiziqda.",
+            "Shu sababli ularning tekislikdagi tasviri bitta nuqta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "kesmaning proyeksiyasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "2514a37c2365f19a186ddfea436ca2ae1bb0512fdd34e6a53200e6e8d5e373cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-15-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB=48$ cm, $A_1B_1=36$ cm. $C$ nuqta $AB$ kesmada va $AC=12$ cm. $A_1C_1$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $A_1C_1=12\\cdot3/4=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Proyeksiya koeffitsiyenti $36/48=3/4$.",
+            "$A_1C_1=12\\cdot3/4=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "A1C1 kesmaning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "61eabcdd96b54875167c759bcc8e96b35ca522820ec33bb2f18e0fbb6e596d62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB=48$ cm, $A_1B_1=36$ cm. $C$ nuqta $AB$ kesmada va $AC=8$ cm. $A_1C_1$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $A_1C_1=8\\cdot3/4=6$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Proyeksiya koeffitsiyenti $3/4$.",
+            "$A_1C_1=8\\cdot3/4=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "A1C1 kesmaning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "61eabcdd96b54875167c759bcc8e96b35ca522820ec33bb2f18e0fbb6e596d62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB=48$ cm, $A_1B_1=36$ cm. $C$ nuqta $AB$ kesmada va $AC=32$ cm. $A_1C_1$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $A_1C_1=32\\cdot3/4=24$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Proyeksiya koeffitsiyenti $3/4$.",
+            "$A_1C_1=32\\cdot3/4=24$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "A1C1 kesmaning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "61eabcdd96b54875167c759bcc8e96b35ca522820ec33bb2f18e0fbb6e596d62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB=48$ cm kesmaning proyeksiyasi $A_1B_1=36$ cm. $C$ nuqta $AB$ kesmada va $AC=36$ cm. $C_1B_1$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $C_1B_1=12\\cdot36/48=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$CB=48-36=12$ cm.",
+            "$C_1B_1=12\\cdot36/48=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "A1C1 kesmaning uzunligini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "61eabcdd96b54875167c759bcc8e96b35ca522820ec33bb2f18e0fbb6e596d62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir to‘g‘ri chiziqda ketma-ket $A,B,C$ nuqtalar yotadi. $AB:BC=3:2$. $A_1C_1=20$ cm bo‘lsa, $A_1B_1$ necha santimetr?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $A_1B_1=20\\cdot3/(3+2)=12$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Proyeksiyada bo‘linish nisbati saqlanadi.",
+            "$A_1B_1=20\\cdot3/(3+2)=12$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "uzunliklaring nisbati saqlanar ekan"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "5c44eeed7c7d55a3168beb1775b1a6982e620be52ea6bd8f8061d5951961b780"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            109,
+            110,
+            111,
+            112
+          ],
+          "page_text_sha256": [
+            "30f1c47bb76250b3e6ef3b9809e0afbcc0b9fa0b815fca7689ef8a66487603f3",
+            "5c44eeed7c7d55a3168beb1775b1a6982e620be52ea6bd8f8061d5951961b780",
+            "2514a37c2365f19a186ddfea436ca2ae1bb0512fdd34e6a53200e6e8d5e373cd",
+            "61eabcdd96b54875167c759bcc8e96b35ca522820ec33bb2f18e0fbb6e596d62"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-16-r1",
+      "sequence": 16,
+      "title": "Bobni takrorlashga doir amaliy mashqlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "R": [
+              1,
+              6
+            ],
+            "P": [
+              0,
+              0
+            ],
+            "T": [
+              6,
+              0
+            ],
+            "S": [
+              0.83,
+              5
+            ],
+            "Q": [
+              1.83,
+              5
+            ]
+          },
+          "polygons": [
+            [
+              "R",
+              "P",
+              "T"
+            ]
+          ],
+          "segments": [
+            [
+              "S",
+              "Q"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              1,
+              4
+            ],
+            "C": [
+              4,
+              4
+            ],
+            "D": [
+              5,
+              0
+            ],
+            "M": [
+              0.5,
+              2
+            ],
+            "N": [
+              4.5,
+              2
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "M",
+              "N"
+            ]
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Chiziqlar joylashuvi",
+          "body": "Ikki turli chiziqning umumiy nuqtasi bo‘lsa, ular kesishadi. Kesishmaydigan turli chiziqlar bitta tekislikda yotsa parallel, aks holda ayqash.",
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Bitta tekislikda yotib, bitta umumiy nuqtaga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "d21ca5683d3f8cb9d35c38a8ccde6d3c7d306b349ce3b3910550f2cd57914b8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tekisliklarning kesishishi",
+          "body": "Ikki turli tekislik kesishsa, ularning barcha umumiy nuqtalari bitta to‘g‘ri chiziqda yotadi. Parallel tekisliklarning umumiy nuqtasi yo‘q.",
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "Agar tekisliklar umumiy to‘g‘ri chiziqqa ega"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "3e0a50d528ebece2c023be8643fb54809a0d5d5f887675b285773cea7eda94e5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Proyeksiyada o‘rta nuqta",
+          "body": "Uchburchak proyeksiyasi uchburchak bo‘lsa, uning medianasini yasash uchun uchni qarshi tomonning o‘rtasi bilan tutashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "medianalarining proyeksiyalari qanday yasaladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "cdee9ebd7360c35de93e34576899a25f4023630e59e67e05f67e0b6c61f20e7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parallel kesmalarning o‘rtasi",
+          "problem": "$MN$ kesma $\\alpha$ tekislikni kesmaydi. $K$ uning o‘rtasi. $M,N,K$ dan o‘tgan parallel chiziqlar tekislikni $M_1,N_1,K_1$ da kesadi. $KK_1=9$ cm, $NN_1=15$ cm. $MM_1$ ni toping.",
+          "answer": "$3$ cm",
+          "steps": [
+            "$K_1$ — $M_1N_1$ ning o‘rtasi.",
+            "$M,N$ tekislikning bir tomonida, shuning uchun $KK_1=(MM_1+NN_1)/2$.",
+            "$MM_1=2\\cdot9-15=3$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "cdee9ebd7360c35de93e34576899a25f4023630e59e67e05f67e0b6c61f20e7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘xshash uchburchaklar",
+          "problem": "$S$ nuqta $PR$ tomonida, $Q$ nuqta $RT$ tomonida. $PT$ ga parallel tekislik $PRT$ uchburchakni $SQ$ bo‘ylab kesadi. $RS=7$ cm, $SP=35$ cm, $SQ=3$ cm. $PT$ ni toping.",
+          "answer": "$18$ cm",
+          "steps": [
+            "$SQ\\parallel PT$, shuning uchun $RSQ$ va $RPT$ o‘xshash.",
+            "$RP=7+35=42$ cm.",
+            "$PT=3\\cdot42/7=18$ cm."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "tomonni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "3e0a50d528ebece2c023be8643fb54809a0d5d5f887675b285773cea7eda94e5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-16-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ayqash to‘g‘ri chiziqlarning nechta umumiy nuqtasi bor?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayqash chiziqlar kesishmaydi, demak $0$ ta.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kesishuvchi chiziqlar bitta tekislikda yotadi.",
+            "Ayqash chiziqlar kesishmaydi, demak $0$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Ayqash to‘g‘ri chiziqlar nechta umumiy nuqtaga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "d21ca5683d3f8cb9d35c38a8ccde6d3c7d306b349ce3b3910550f2cd57914b8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-16-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi kubning qaysi yog‘i $ABCD$ yog‘iga parallel?",
+          "figure": "f3",
+          "options": [
+            {
+              "label": "$A_1B_1C_1D_1$",
+              "id": "o1"
+            },
+            {
+              "label": "$ABB_1A_1$",
+              "id": "o2"
+            },
+            {
+              "label": "$BCC_1B_1$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Unga qarama-qarshi yuqori asos parallel.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$ABCD$ pastki asos.",
+            "Unga qarama-qarshi yuqori asos parallel."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "yoqlaridan qaysilari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "3e0a50d528ebece2c023be8643fb54809a0d5d5f887675b285773cea7eda94e5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-16-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bitta tekislikda yotmaydigan to‘rtta nuqta berilgan. Ularning istalgan uchtasidan o‘tadigan nechta turli tekislik bor?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, har bir uchlik alohida tekislik beradi. Uchliklar soni $4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir chiziqda uchta nuqta yotsa, bu chiziq va to‘rtinchi nuqta barcha nuqtalarni bir tekislikka keltiradi.",
+            "Demak, har bir uchlik alohida tekislik beradi. Uchliklar soni $4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Bitta tekislikda yotmagan to‘rtta nuqta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "d21ca5683d3f8cb9d35c38a8ccde6d3c7d306b349ce3b3910550f2cd57914b8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ teng yonli trapetsiyaning asoslari $AD$ va $BC$. $MN$ uning o‘rta chizig‘i. $AD=20$ cm, $MN=16$ cm, $AB=8$ cm. Perimetr necha santimetr?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yon tomonlar teng, demak $P=20+12+2\\cdot8=48$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$BC=2MN-AD=32-20=12$ cm.",
+            "Yon tomonlar teng, demak $P=20+12+2\\cdot8=48$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "trapetsiya perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "3e0a50d528ebece2c023be8643fb54809a0d5d5f887675b285773cea7eda94e5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-16-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$D$ va $E$ nuqtalar $ABC$ uchburchakning $AB$ va $AC$ tomonlarida. $DE\\parallel BC$, $DE=5$ cm, $AD:DB=3:4$. $BC$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "35/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $ADE$ va $ABC$ o‘xshash, demak $BC=5\\cdot7/3=35/3$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AD/AB=3/7$.",
+            "$ADE$ va $ABC$ o‘xshash, demak $BC=5\\cdot7/3=35/3$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "tomon uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "b1e4761fc334219fbf0b6673673e60286e60aa568d0a40f5a32de488d38c2548"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-16-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$C$ nuqta $AB$ kesmada, $A$ nuqta $\\alpha$ tekislikda. $BB_1\\parallel CC_1$ va $B_1,C_1$ shu tekislikda. $AC:CB=3:2$, $BB_1=9$. $CC_1$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "27/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘xshash uchburchaklar uchun $CC_1=9\\cdot3/5=27/5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB=AC+CB$, demak $AC/AB=3/5$.",
+            "O‘xshash uchburchaklar uchun $CC_1=9\\cdot3/5=27/5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "e6a5e6606df79377d3d3fd08f9e0b7fe399aa019162364dd8bd5562a4868e610"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-16-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$D,E,F$ nuqtalar $OA,OB,OC$ kesmalarning o‘rtalari. $ABC$ uchburchak yuzi $380$ cm². $DEF$ uchburchak yuzi necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "95"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $380/4=95$ cm².",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$DEF$ ning tomonlari $ABC$ ning mos tomonlarining yarmiga teng.",
+            "Yuzlar nisbati $(1/2)^2=1/4$.",
+            "$380/4=95$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "uchburchak yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "e6a5e6606df79377d3d3fd08f9e0b7fe399aa019162364dd8bd5562a4868e610"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            113,
+            114,
+            116,
+            117,
+            118
+          ],
+          "page_text_sha256": [
+            "cdee9ebd7360c35de93e34576899a25f4023630e59e67e05f67e0b6c61f20e7e",
+            "3e0a50d528ebece2c023be8643fb54809a0d5d5f887675b285773cea7eda94e5",
+            "d21ca5683d3f8cb9d35c38a8ccde6d3c7d306b349ce3b3910550f2cd57914b8b",
+            "b1e4761fc334219fbf0b6673673e60286e60aa568d0a40f5a32de488d38c2548",
+            "e6a5e6606df79377d3d3fd08f9e0b7fe399aa019162364dd8bd5562a4868e610"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
