@@ -332,29 +332,43 @@ side by side at school:
 Work order for grade 10: `math-uz-g10-p1` ch00, ch01, then `math-uz-g10-p2` ch01, then
 algebra ch02, geometry ch02, and so on, one chapter per commit, each validated `OK`.
 
-## Grades 8 and 9: Geometriya (current work)
+## Grades 8, 9 and 11 (current work)
 
-The algebra books for grades 8 and 9 are scans and are not ready yet. Write the geometry
-books now. Grades 8 and 9 are published only when both their books are done.
+Each of these grades has two books. Write them interleaved by chapter, as in grade 10:
+part 1 ch01, part 2 ch01, part 1 ch02, and so on. A grade is published only when both of
+its books are done.
 
-| book_id | Book | PDF (`../ilm-ai-math-sources/oliygoh/`) | Files | Lesson keys |
-|---|---|---|---|---|
-| `math-uz-g8-p2` | Geometriya 8 (4-nashr, 2019) | `geometriya-8-sinf-infoedu.pdf` | `grade8/g8p2-chNN-....json` | `math-8-p2-NN-r1` |
-| `math-uz-g9-p2` | Geometriya 9 (4-nashr) | `geometriya-9-sinf-infoedu.pdf` | `grade9/g9p2-chNN-....json` | `math-9-p2-NN-r1` |
+| book_id | Book | PDF (`../ilm-ai-math-sources/oliygoh/`) | Lesson keys |
+|---|---|---|---|
+| `math-uz-g8-p1` | Algebra 8 (Alimov va boshq., 2019) — **scan, OCR** | `algebra-8-sinf-infoedu.pdf` | `math-8-p1-NN-r1` |
+| `math-uz-g8-p2` | Geometriya 8 (4-nashr, 2019) | `geometriya-8-sinf-infoedu.pdf` | `math-8-p2-NN-r1` |
+| `math-uz-g9-p1` | Algebra 9 (Alimov va boshq., 2019) — **scan, OCR** | `algebra-9-sinf-infoedu.pdf` | `math-9-p1-NN-r1` |
+| `math-uz-g9-p2` | Geometriya 9 (4-nashr) | `geometriya-9-sinf-infoedu.pdf` | `math-9-p2-NN-r1` |
+| `math-uz-g11-p1` | Matematika 11, 1-qism (2018) — **scan, OCR** | `matematika-11-sinf-1-qism-infoedu.pdf` | `math-11-p1-NN-r1` |
+| `math-uz-g11-p2` | Matematika 11, 2-qism (2018) | `matematika-11-sinf-2-qism-infoedu.pdf` | `math-11-p2-NN-r1` |
 
-- Part 2 is geometry. Part 1 is kept for the algebra book of the same grade.
-- `chNN` is the book's own chapter (bob) number.
-- The same rules as grade 10 apply:
-  - read formulas and drawings from `mathsrc.py render`;
-  - show every textbook picture with `tools/pictures.py`;
-  - typed answers must be checkable; everything else is `choice`.
-- Geometriya 8's PDF uses an old font. `mathsrc.py` already decodes it, so its `pages` text
-  reads normally ("to‘rtburchak", "∠C=90°", "12 cm"). The triangle sign is printed as the
-  letter `r` ("rABC" means $\triangle ABC$). Copy quotes exactly as `pages` prints them,
-  and write $\triangle ABC$ in your own lesson text.
-- Work order: Geometriya 8 chapter by chapter, then Geometriya 9.
+Files go in `grade8/`, `grade9/` and `grade11/` as `g<grade>p<part>-chNN-....json`. `chNN` is
+the book's own chapter (bob) number.
 
-## Grades 1-4 (next, after grades 8 and 9)
+- **Scanned books (OCR).**
+  - `mathsrc.py pages`, `find` and `toc` give their text, read once by Tesseract and cached.
+  - Prose reads well; formulas do not. Always read formulas, tables and drawings from
+    `mathsrc.py render`.
+  - Quote only prose, exactly as `pages` prints it, OCR slips included. The validator
+    compares against that same text.
+  - If a sentence is too garbled to quote, quote a nearby clean sentence of the same item.
+- **Geometriya 8** uses an old font that `mathsrc.py` already decodes ("to‘rtburchak",
+  "∠C=90°", "12 cm").
+  - The triangle sign is printed as the letter `r`: "rABC" means $	riangle ABC$.
+  - Copy quotes exactly as `pages` prints them, and write $	riangle ABC$ in your own text.
+- **Same rules as grade 10:**
+  - formulas from `render`;
+  - every textbook picture through `tools/pictures.py`;
+  - checkable typed answers, `choice` for the rest;
+  - one commit per chapter, validated `OK`.
+- **Work order:** grade 8 (both books, interleaved), then grade 9, then grade 11.
+
+## Grades 1-4 (after grades 8, 9 and 11)
 
 The books are by I.V. Repyova (Novda Edutainment, 2023). Each grade has four parts:
 `math-uz-g1-p1` … `math-uz-g4-p4`.

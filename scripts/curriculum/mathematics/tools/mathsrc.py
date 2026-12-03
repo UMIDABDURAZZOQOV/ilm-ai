@@ -74,6 +74,31 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
+TESSERACT = os.environ.get("TESSERACT_EXE", r"C:\Program Files\Tesseract-OCR\tesseract.exe")
+TESSDATA = os.environ.get("TESSDATA_DIR", str(Path.home() / "tessdata"))
+
+
+def ocr_page(pdf: Path, number: int) -> str:
+    """Text of a scanned page: Tesseract 5 (uzb+eng) on a 300 dpi render.
+
+    Prose comes out well; formulas do not, so read formulas from `render` and
+    quote only prose. The output is cached once, so quotes always match it."""
+    import subprocess
+    import tempfile
+
+    import pymupdf
+
+    with tempfile.TemporaryDirectory() as folder:
+        image = Path(folder) / "page.png"
+        pymupdf.open(str(pdf))[number - 1].get_pixmap(dpi=300, colorspace=pymupdf.csGRAY).save(str(image))
+        out = subprocess.run([TESSERACT, str(image), "stdout", "--tessdata-dir", TESSDATA,
+                              "-l", "uzb+eng", "--psm", "3"],
+                             capture_output=True, text=True, encoding="utf-8")
+    if out.returncode != 0:
+        raise SystemExit(f"tesseract failed on page {number}: {out.stderr[-200:]}")
+    return out.stdout
+
+
 def pages(book_id: str) -> list[str]:
     """All page texts of a book (index 0 = PDF page 1), cached next to the PDFs."""
     item = book(book_id)
@@ -85,7 +110,18 @@ def pages(book_id: str) -> list[str]:
     # fixes; they change the cache name so fixed and raw text never mix.
     fixes = item.get("text_fixes") or {}
     suffix = "-" + hashlib.sha256(json.dumps(fixes, sort_keys=True).encode()).hexdigest()[:8] if fixes else ""
+    if item.get("ocr"):
+        suffix += "-ocr"
     cache = sources_dir() / ".cache" / f"{item['sha256']}{suffix}.json"
+    if item.get("ocr"):
+        if cache.exists():
+            return json.loads(cache.read_text(encoding="utf-8"))
+        if sha256_file(pdf) != item["sha256"]:
+            raise SystemExit(f"{pdf.name} does not match the registered sha256")
+        texts = [display_text(ocr_page(pdf, number)) for number in range(1, item["pdf_pages"] + 1)]
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps(texts, ensure_ascii=False), encoding="utf-8")
+        return texts
     if cache.exists():
         return json.loads(cache.read_text(encoding="utf-8"))
     if sha256_file(pdf) != item["sha256"]:

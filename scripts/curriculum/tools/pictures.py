@@ -73,13 +73,30 @@ def render_clean(pdf, number, box, dpi=DPI):
         pix = page.get_pixmap(dpi=dpi, clip=box)
         return np.asarray(Image.open(io.BytesIO(pix.tobytes("png"))).convert("RGB")).astype(np.int16)
 
-    original = shot(pymupdf.open(pdf)[number - 1])
+    source = pymupdf.open(pdf)[number - 1]
+    original = shot(source)
     cleaned = shot(clean_page(pymupdf.open(pdf), number))
     lum_o = original.mean(axis=2)
     lum_c = cleaned.mean(axis=2)
     # Removing a watermark only ever lightens a pixel. Where the redacted copy
     # is darker, it is redaction reflow ("ghost" letters): keep the original.
     keep_original = ((lum_o < lum_c - 80) & (lum_o < 140)) | (lum_c < lum_o - 10)
+    # Running heads printed sideways in the margin ("G E O M E T R I Y A 10")
+    # are dark like real text but belong to the page, not the picture: inside
+    # their letters always take the cleaned copy.
+    scale = dpi / 72
+    for block in source.get_text("rawdict")["blocks"]:
+        for line in block.get("lines", []):
+            text = "".join(c["c"] for s in line["spans"] for c in s["chars"])
+            if abs(line["dir"][1]) > 0.2 and not WATERMARKS.search(text):
+                for span in line["spans"]:
+                    for char in span["chars"]:
+                        r = pymupdf.Rect(char["bbox"]) & box
+                        if r.is_empty:
+                            continue
+                        x0, y0 = int((r.x0 - box.x0) * scale), int((r.y0 - box.y0) * scale)
+                        x1, y1 = int((r.x1 - box.x0) * scale) + 1, int((r.y1 - box.y0) * scale) + 1
+                        keep_original[y0:y1, x0:x1] = False
     merged = np.where(keep_original[..., None], original, cleaned).astype(np.uint8)
     return Image.fromarray(merged)
 
