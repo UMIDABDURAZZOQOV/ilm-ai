@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -41,7 +42,8 @@ LATEX_COMMANDS = {
     "sigma", "lambda", "mu", "rho", "epsilon", "varepsilon", "tau", "psi",
 }
 LATEX_ENVIRONMENTS = {"array", "cases", "aligned", "matrix", "pmatrix"}
-FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value", "cubes"}
+FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value", "cubes", "image"}
+MEDIA_DIR = Path(os.environ.get("ILM_MEDIA_DIR") or (HERE.parents[4] / "ilm-ai-media")).resolve()
 # Mentioning the textbook is fine (the owner wants lessons to follow it openly), but the
 # learner cannot see its pictures: a question that points at a picture needs a figure.
 RELEASED_WITH_LOST_BACKSLASH = ("math-7-p1-01-r1.cards[0].body",)
@@ -150,10 +152,25 @@ def figure(where: str, fig: dict, problems: Problems) -> None:
         "geometry": ["points"],
         "place_value": ["columns", "digits"],
         "cubes": ["cubes"],
+        "image": ["src", "width", "height"],
     }[kind]
     for key in need:
         if key not in fig:
             problems.add(where, f"{kind} figure needs {key!r}")
+    if kind == "image":
+        # A textbook picture cut by tools/pictures.py: the file must exist in
+        # the media folder with the size the lesson states.
+        src = str(fig.get("src", ""))
+        path = MEDIA_DIR / src
+        if not re.fullmatch(r"[a-z0-9\-]+(/[a-z0-9\-]+)*\.webp", src) or not path.is_file():
+            problems.add(where, f"image {src!r} not found in {MEDIA_DIR}; cut it with tools/pictures.py")
+        else:
+            from PIL import Image
+
+            with Image.open(path) as picture:
+                if (picture.width, picture.height) != (fig.get("width"), fig.get("height")):
+                    problems.add(where, f"image {src!r} is {picture.width}x{picture.height}, not "
+                                        f"{fig.get('width')}x{fig.get('height')}")
     if kind == "fraction_model" and not (0 <= fig.get("shaded", -1) <= fig.get("parts", 0) <= 24):
         problems.add(where, "fraction_model needs 0 <= shaded <= parts <= 24")
     if kind == "graph":

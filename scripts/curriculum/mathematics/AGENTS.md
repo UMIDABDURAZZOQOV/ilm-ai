@@ -7,8 +7,11 @@ lesson, and that promise must be literally true.
 
 ## Scope: what you may touch
 
-- Write only inside `scripts/curriculum/mathematics/grade*/` (grade5, grade6, grade7, ...) and
-  `scripts/curriculum/mathematics/PROGRESS.md`.
+- Write only inside `scripts/curriculum/mathematics/grade*/` (grade5, grade6, grade7, ...),
+  `scripts/curriculum/mathematics/PROGRESS.md`, and the picture folder `../ilm-ai-media/`
+  (files written by `tools/pictures.py`).
+- The book PDFs are in `../ilm-ai-math-sources/oliygoh/`, under the `file_name` that
+  `books.json` gives. Pass that path to `pictures.py`.
 - Never edit `tools/`, `books.json`, `AGENTS.md`, `services/`, the app, or any other
   subject. If a tool seems wrong, write the problem in `PROGRESS.md` and stop.
 - Commit your work on the current branch (`content/mathematics`) with a clear message,
@@ -212,6 +215,48 @@ and the app scales them to fit.
   evidence.
 - Work the answer out from your cells: count the cubes, or count the squares seen from
   the top, front or side.
+
+## The textbook's own pictures (every topic)
+
+The owner wants every topic to show **all** of the pictures its textbook pages have, as
+in the book: photos, drawings, diagrams, maps. These are pictures the app cannot draw.
+Draw formulas, graphs, number lines, tables and geometry with the figure kinds above.
+
+1. For each page of the topic, list the picture regions:
+   ```
+   python scripts/curriculum/tools/pictures.py scan <book pdf> <pdf page>
+   ```
+   It prints numbered regions and the path of a preview PNG. Open the preview to see which
+   number is which picture.
+2. Cut each picture the topic uses:
+   ```
+   python scripts/curriculum/tools/pictures.py cut <book pdf> <pdf page> <number> <folder>/p<page>-<short-name>.webp
+   ```
+   - The folder is the book in lower case, for example `matematika-10` or `geometriya-10`.
+   - The name uses `a-z`, `0-9` and `-` only.
+   - If the region misses a label, give the box yourself as `x0,y0,x1,y1` in PDF points
+     instead of the number.
+   - The tool removes the "eduportal.uz" watermark.
+3. Put the printed JSON in the lesson's `figures` list, and reference its `id` from the card
+   or question that teaches with it: `"figure": "p034-hujayra-shakllari"`. A card may also
+   list several pictures as `"figures": ["id1", "id2"]`.
+   ```json
+   {"id": "p034-hujayra-shakllari", "kind": "image", "src": "biologiya-9/p034-hujayra-shakllari.webp", "width": 1085, "height": 821}
+   ```
+4. Do not write any source or page caption ("Darslik, 23-bet"). The lesson already says
+   "Maktab darsliklari asosida tuzilgan". A short `alt` text describing the picture for
+   screen readers is welcome.
+5. Up to 4 extra pictures per topic are allowed, for example a closer crop of a book picture.
+   Every picture still comes from the book.
+6. Never use a picture to give away the answer to the question it sits next to.
+
+`validate.py` checks that each picture file exists in the media folder
+(`../ilm-ai-media`) with the stated size. Commit the new picture files in that folder too:
+```
+git -C ../ilm-ai-media add -A
+git -C ../ilm-ai-media commit -m "Add <book> pictures"
+```
+Never push either repository.
 
 ## Workflow for each chapter
 
