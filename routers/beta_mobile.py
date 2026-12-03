@@ -328,6 +328,11 @@ def create_router(prefix, db_dependency):
             field:repair_tex(deepcopy(snapshot.get(field,[]))) for field in ('cards','formulas','examples','reflections')}))
         if result.get('result') is not None:
             result = dict(result, result=completion_presentation(db, result['result']))
+        # Textbook pictures name a path in the media repository; serve full URLs.
+        from services.lesson_media import with_media_urls
+        result = dict(result, content=with_media_urls(result['content']))
+        if 'questions' in result:
+            result['questions'] = with_media_urls(result['questions'])
         return result
 
 

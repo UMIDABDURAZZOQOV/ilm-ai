@@ -291,6 +291,26 @@ def test_served_lessons_carry_no_control_characters_in_formulas():
     assert len(corrupted) <= 1, corrupted
 
 
+def test_textbook_pictures_are_served_with_the_media_host(monkeypatch):
+    from services.lesson_media import DEFAULT_MEDIA_BASE_URL, with_media_urls
+    content = {"cards": [{"title": "t", "body": "b",
+                          "figure": {"kind": "image", "src": "biologiya-9/p034-hujayra-shakllari.webp",
+                                     "width": 1085, "height": 821},
+                          "figures": [{"kind": "image", "src": "biologiya-9/p023-lishaynik.webp"},
+                                      {"kind": "graph", "src": "not-an-image.webp"}]}]}
+    served = with_media_urls(content)
+    card = served["cards"][0]
+    assert card["figure"]["src"] == DEFAULT_MEDIA_BASE_URL + "biologiya-9/p034-hujayra-shakllari.webp"
+    assert card["figures"][0]["src"].startswith(DEFAULT_MEDIA_BASE_URL)
+    assert card["figures"][1]["src"] == "not-an-image.webp"  # only image figures
+    assert content["cards"][0]["figure"]["src"].startswith("biologiya-9/")  # stored rows untouched
+    monkeypatch.setenv("MEDIA_BASE_URL", "https://cdn.example/ilm")
+    assert with_media_urls(content)["cards"][0]["figure"]["src"] == \
+        "https://cdn.example/ilm/biologiya-9/p034-hujayra-shakllari.webp"
+    already = {"kind": "image", "src": "https://elsewhere.example/x.webp"}
+    assert with_media_urls(already) == already
+
+
 def test_two_book_grades_interleave_by_chapter_and_old_grades_keep_book_order(tmp_path, monkeypatch):
     from services import math_curriculum
     names = ["grade5/g5p2-ch07-a.json", "grade5/g5p1-ch01-a.json", "grade5/g5p1-ch06-a.json",

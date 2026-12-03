@@ -119,6 +119,8 @@ def _question(q, figures, chapter_id):
     figure = _figure(figures, q.get("figure"))
     if figure:
         public["figure"] = figure
+    if q.get("figures"):
+        public["figures"] = [_figure(figures, ident) for ident in q["figures"]]
     solution = [{"body": step} for step in q["solution"]]
     feedback = {"correct": q["feedback"]["correct"], "incorrect": q["feedback"]["incorrect"]}
     if q["kind"] == "choice":
@@ -182,6 +184,8 @@ def load_course() -> tuple:
                         "source_refs": _refs(card["source_refs"], chapter["id"])}
                 if card.get("figure"):
                     item["figure"] = _figure(figures, card["figure"])
+                if card.get("figures"):  # several textbook pictures
+                    item["figures"] = [_figure(figures, ident) for ident in card["figures"]]
                 cards.append(item)
             examples = []
             for example in lesson["examples"]:
@@ -191,6 +195,8 @@ def load_course() -> tuple:
                         "source_refs": _refs(example["source_refs"], chapter["id"])}
                 if example.get("figure"):
                     item["figure"] = _figure(figures, example["figure"])
+                if example.get("figures"):
+                    item["figures"] = [_figure(figures, ident) for ident in example["figures"]]
                 examples.append(item)
             assessments = []
             for q in lesson["assessments"]:
