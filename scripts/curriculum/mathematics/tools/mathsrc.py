@@ -9,6 +9,7 @@ usage (run from the repo root):
   python scripts/curriculum/mathematics/tools/mathsrc.py pages math-uz-g5-p1 8 12
   python scripts/curriculum/mathematics/tools/mathsrc.py find math-uz-g5-p1 "1 million = 1 000 000"
   python scripts/curriculum/mathematics/tools/mathsrc.py toc math-uz-g5-p1
+  python scripts/curriculum/mathematics/tools/mathsrc.py render math-uz-g10-p1 12   # PNG path
 
 The PDFs live outside Git. Set MATH_SOURCES_DIR, or keep them in
 ../ilm-ai-math-sources/oliygoh next to the repository.
@@ -120,6 +121,26 @@ def source_ref(book_id: str, pdf_pages: list[int]) -> dict:
     }
 
 
+def render(book_id: str, pdf_page: int) -> Path:
+    """A PNG of one PDF page, to read formulas and drawings the text layer
+    scrambles (algebra books set formulas as MathType objects). The picture
+    only helps reading: quotes are still checked against the page text."""
+    item = book(book_id)
+    pdf = sources_dir() / item["file_name"]
+    if not 1 <= pdf_page <= item["pdf_pages"]:
+        raise SystemExit(f"{book_id} has PDF pages 1..{item['pdf_pages']}, not {pdf_page}")
+    out = sources_dir() / ".cache" / "render" / f"{book_id}-p{pdf_page:03d}.png"
+    if not out.exists():
+        if sha256_file(pdf) != item["sha256"]:
+            raise SystemExit(f"{pdf.name} does not match the registered sha256")
+        import pymupdf  # imported lazily: only `render` needs it
+
+        out.parent.mkdir(parents=True, exist_ok=True)
+        with pymupdf.open(str(pdf)) as document:
+            document[pdf_page - 1].get_pixmap(dpi=150).save(str(out))
+    return out
+
+
 def main(argv: list[str]) -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -145,6 +166,8 @@ def main(argv: list[str]) -> None:
         for number, text in enumerate(texts[:10], start=1):
             if "MUNDARIJA" in text.upper():
                 print(f"===== PDF page {number} =====\n{text}")
+    elif command == "render":
+        print(render(args[0], int(args[1])))
     else:
         raise SystemExit(f"unknown command {command!r}")
 
