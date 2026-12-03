@@ -273,7 +273,7 @@ Never push either repository.
 Start with `math-uz-g5-p1`, chapter 1, and continue in book order. `grade5/` already holds a
 reviewed sample lesson: match its style and level of detail.
 
-## Grade 10 (current work)
+## Grade 10 (done: 59 lessons, 12 chapters)
 
 Grades 5, 6 and 7 (chapters 1–3) are done and published. Grade 10 has **two books**, taught
 side by side at school:
@@ -331,3 +331,44 @@ side by side at school:
 
 Work order for grade 10: `math-uz-g10-p1` ch00, ch01, then `math-uz-g10-p2` ch01, then
 algebra ch02, geometry ch02, and so on, one chapter per commit, each validated `OK`.
+
+## Grades 8 and 9: Geometriya (current work)
+
+The algebra books for grades 8 and 9 are scans and are not ready yet. Write the geometry
+books now. Grades 8 and 9 are published only when both their books are done.
+
+| book_id | Book | PDF (`../ilm-ai-math-sources/oliygoh/`) | Files | Lesson keys |
+|---|---|---|---|---|
+| `math-uz-g8-p2` | Geometriya 8 (4-nashr, 2019) | `geometriya-8-sinf-infoedu.pdf` | `grade8/g8p2-chNN-....json` | `math-8-p2-NN-r1` |
+| `math-uz-g9-p2` | Geometriya 9 (4-nashr) | `geometriya-9-sinf-infoedu.pdf` | `grade9/g9p2-chNN-....json` | `math-9-p2-NN-r1` |
+
+- Part 2 is geometry. Part 1 is kept for the algebra book of the same grade.
+- `chNN` is the book's own chapter (bob) number.
+- The same rules as grade 10 apply:
+  - read formulas and drawings from `mathsrc.py render`;
+  - show every textbook picture with `tools/pictures.py`;
+  - typed answers must be checkable; everything else is `choice`.
+- Geometriya 8's PDF uses an old font. `mathsrc.py` already decodes it, so its `pages` text
+  reads normally ("to‘rtburchak", "∠C=90°", "12 cm"). The triangle sign is printed as the
+  letter `r` ("rABC" means $\triangle ABC$). Copy quotes exactly as `pages` prints them,
+  and write $\triangle ABC$ in your own lesson text.
+- Work order: Geometriya 8 chapter by chapter, then Geometriya 9.
+
+## Grades 1-4 (next, after grades 8 and 9)
+
+The books are by I.V. Repyova (Novda Edutainment, 2023). Each grade has four parts:
+`math-uz-g1-p1` … `math-uz-g4-p4`.
+- PDFs: `../ilm-ai-math-sources/oliygoh/matematika-<grade>-sinf-<part>-qism-infoedu.pdf`.
+- Files: `grade<grade>/g<grade>p<part>-chNN-....json`.
+- Keys: `math-<grade>-p<part>-NN-r1`.
+
+The learners are 6 to 10 years old:
+- **Wording.** Very short sentences and everyday words, as the book uses them. One idea per
+  card.
+- **Pictures.** The book teaches with pictures (objects to count, number lines, shapes), so
+  almost every card and many questions show a textbook picture or an app figure.
+- **Questions.** A question that counts objects must show the picture it counts, so the
+  learner never needs the book.
+- **Answers.** Typed answers are small whole numbers or simple expressions. Use `choice`
+  questions often, with pictures where the book has them.
+- **Lesson size.** Lessons may be shorter: 2–3 cards, 1–2 worked examples and 5–6 questions.
