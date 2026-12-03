@@ -508,7 +508,8 @@ def grounding_reason(raw, context):
                     return 'quote_not_in_paragraph'
                 facts.append(source)
             numbers = lambda text: set(re.findall(r'[+-]?\d+(?:[.,]\d+)?', unicodedata.normalize('NFKC',text)))
-            if not numbers(text) <= numbers(' '.join(facts)+context['question']):
+            from services.nvidia_explanations import supported_numbers
+            if not numbers(text) <= supported_numbers(numbers, text, facts, context):
                 return 'unsupported_numbers'
         return 'other_validation'
     except Exception:

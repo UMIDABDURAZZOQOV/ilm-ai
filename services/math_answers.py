@@ -134,3 +134,120 @@ def grade(answer: dict, response: str) -> tuple[bool, str]:
     except AnswerError as error:
         return False, str(error)
     return ok, "correct" if ok else "incorrect"
+
+
+# --- Arithmetic the AI tutor writes -------------------------------------
+# The tutor may not state numbers absent from its evidence. Mathematics needs
+# new numbers (720 = 2 * 360), so a number is also accepted when it sits in an
+# equality inside $...$ that is checked here, exactly, to be true. Only plain
+# numbers, + - * / : ^ and brackets are evaluated; anything else (letters,
+# %, inequalities) is simply not verified, so it gains nothing.
+
+_MAX_POWER = 64
+_MAX_DIGITS = 18
+
+
+def _tex_to_plain(span: str) -> str | None:
+    text = span
+    for mark in MINUS:
+        text = text.replace(mark, "-")
+    for command in (r"\left", r"\right", r"\,", r"\;", r"\!", r"\ "):
+        text = text.replace(command, " ")
+    text = re.sub(r"\^\{?\\circ\}?|°", "", text)  # degrees: 180° − 60° = 120°
+    frac = re.compile(r"\\d?frac\{([^{}]*)\}\{([^{}]*)\}")
+    while frac.search(text):
+        text = frac.sub(r"((\1)/(\2))", text)
+    text = re.sub(r"\\(cdot|times)(?![A-Za-z])|[×·*]", "*", text)
+    text = re.sub(r"\\div(?![A-Za-z])|[:÷]", "/", text)
+    text = text.replace("{", "(").replace("}", ")")
+    text = re.sub(r"(?<=\d) (?=\d{3}(?!\d))", "", text)  # 1 000 000
+    text = re.sub(r"(?<=\d),(?=\d)", ".", text)  # 0,5
+    if not re.fullmatch(r"[0-9.+\-*/^()= ]+", text):
+        return None
+    return text
+
+
+def _evaluate(text: str) -> Fraction:
+    tokens = re.findall(r"\d+(?:\.\d+)?|[-+*/^()]", text)
+    if "".join(tokens) != text.replace(" ", ""):
+        raise AnswerError("invalid_expression")
+    position = 0
+
+    def peek():
+        return tokens[position] if position < len(tokens) else None
+
+    def take():
+        nonlocal position
+        position += 1
+        return tokens[position - 1]
+
+    def atom() -> Fraction:
+        token = peek()
+        if token == "(":
+            take()
+            value = sum_()
+            if take() != ")":
+                raise AnswerError("invalid_expression")
+            return value
+        if token in {"-", "+"}:
+            take()
+            value = power()
+            return -value if token == "-" else value
+        if token is None or not token[0].isdigit() or len(token) > _MAX_DIGITS:
+            raise AnswerError("invalid_expression")
+        return Fraction(take())
+
+    def power() -> Fraction:
+        base = atom()
+        if peek() == "^":
+            take()
+            exponent = power()
+            if exponent.denominator != 1 or abs(exponent) > _MAX_POWER:
+                raise AnswerError("invalid_expression")
+            if base == 0 and exponent < 0:
+                raise AnswerError("division_by_zero")
+            return base ** int(exponent)
+        return base
+
+    def product() -> Fraction:
+        value = power()
+        while peek() in {"*", "/"} or peek() == "(":
+            operator = "*" if peek() == "(" else take()
+            right = power()
+            if operator == "/" and right == 0:
+                raise AnswerError("division_by_zero")
+            value = value * right if operator == "*" else value / right
+        return value
+
+    def sum_() -> Fraction:
+        value = product()
+        while peek() in {"+", "-"}:
+            operator = take()
+            right = product()
+            value = value + right if operator == "+" else value - right
+        return value
+
+    result = sum_()
+    if position != len(tokens):
+        raise AnswerError("invalid_expression")
+    return result
+
+
+def checked_equality_spans(text: str) -> list[str]:
+    """The $...$ spans of `text` that are numeric equalities and true."""
+    spans = []
+    for match in re.finditer(r"\$\$(.+?)\$\$|\$(.+?)\$", text or "", flags=re.S):
+        span = match[1] or match[2]
+        if len(span) > 300 or span.count("=") < 1:
+            continue
+        plain = _tex_to_plain(span)
+        if plain is None:
+            continue
+        sides = plain.split("=")
+        try:
+            values = [_evaluate(side) for side in sides]
+        except (AnswerError, ZeroDivisionError, OverflowError, ValueError):
+            continue
+        if len(values) >= 2 and all(value == values[0] for value in values):
+            spans.append(span)
+    return spans

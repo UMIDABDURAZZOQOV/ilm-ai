@@ -289,3 +289,43 @@ def test_served_lessons_carry_no_control_characters_in_formulas():
     # Frozen in the released rows: g7 ch1 lesson 1, card 1 ("$12=3" TAB "imes4$").
     # New lesson files are stopped by tools/validate.py instead.
     assert len(corrupted) <= 1, corrupted
+
+
+@pytest.mark.parametrize("text, true", [
+    (r"$720 = 2^4 \cdot 3^2 \cdot 5$", True),
+    ("$720 = 2 * 360 = 4 * 180$", True),
+    (r"$\frac{3}{4} + \frac{1}{4} = 1$", True),
+    ("$1 000 000 = 1000 * 1000$", True),
+    ("$0,5 = 1/2$", True),
+    (r"$180^\circ - 60^\circ = 120^\circ$", True),
+    ("$12 : 3 = 4$", True),
+    ("$720 = 2 * 361$", False),       # false arithmetic proves nothing
+    ("$720 = 2 * 360 = 4 * 181$", False),
+    ("$2x + 1 = 7$", False),          # letters are not evaluated
+    ("$9^9^9 = 1$", False),           # huge powers are refused, not computed
+    ("$1/0 = 1$", False),
+    ("$5 > 3$", False),
+])
+def test_tutor_equalities_are_checked_exactly(text, true):
+    from services.math_answers import checked_equality_spans
+    assert bool(checked_equality_spans(text)) is true
+
+
+def test_math_tutor_may_state_numbers_only_from_evidence_or_true_equalities():
+    from services.nvidia_explanations import supported_numbers
+    import re as _re
+
+    def numbers(text):
+        return set(_re.findall(r"[+-]?\d+(?:[.,]\d+)?", text))
+
+    facts = ["Murakkab sonni tub sonlar ko‘paytmasigacha ajrating."]
+    reply = "Ketma-ket bo‘lamiz: $720 = 2 * 360$, so‘ng $720 = 2^4 * 3^2 * 5$."
+    math = dict(subject="matematika", question="720 ni tub ko‘paytuvchilarga ajrating")
+    assert numbers(reply) <= supported_numbers(numbers, reply, facts, math)
+    wrong = "Ketma-ket bo‘lamiz: $720 = 2 * 361$."
+    assert not numbers(wrong) <= supported_numbers(numbers, wrong, facts, math)
+    loose = "Natija 16 ga teng."
+    assert not numbers(loose) <= supported_numbers(numbers, loose, facts, math)
+    # Other subjects keep the strict rule: a true equality adds nothing there.
+    biology = dict(math, subject="biologiya")
+    assert not numbers(reply) <= supported_numbers(numbers, reply, facts, biology)

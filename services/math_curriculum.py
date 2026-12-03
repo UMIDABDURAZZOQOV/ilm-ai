@@ -33,7 +33,10 @@ AI_STYLE = (
     "ishlatmang. Burchakni 60° ko'rinishida yozing. Ilova $...$ ni formula qilib "
     "chizadi. Iqtiboslarni (quotes) esa evidence dagi kabi aynan, o'zgartirmasdan "
     "ko'chiring. Yechimni qadamma-qadam, darslik usulida tushuntiring; yangi usul "
-    "yoki son qo'shmang."
+    "qo'shmang. Dalilda yoki savolda yo'q har bir son faqat $...$ ichidagi to'liq "
+    "va to'g'ri tenglikda bo'lsin, masalan $720 = 2 * 360$ yoki "
+    "$720 = 2^4 * 3^2 * 5$: server har bir tenglikni hisoblab tekshiradi, "
+    "tekshirilmagan son bo'lsa javob qabul qilinmaydi."
 )
 
 

@@ -103,6 +103,16 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
                     'paragraph.text and let the server insert the exact source text. '
                     'All evidence and numeric validation still applies.'
                 )
+            if reason == 'unsupported_numbers' and context.get('subject') == 'matematika':
+                return (
+                    '\nGROUNDING CORRECTION: A number in your answer is neither in its '
+                    'cited evidence nor in a checked equality. Generate a fresh answer. '
+                    'Write every calculation as one complete, true equality inside '
+                    '$...$ with plain numbers and + - * / ^ ( ), for example '
+                    '$720 = 2 * 360$. Every new number must appear in such an '
+                    'equality. Do not state a result in words only. All other '
+                    'validation still applies.'
+                )
             if reason == 'unsupported_numbers':
                 return (
                     '\nGROUNDING CORRECTION: Your answer contained a number absent '

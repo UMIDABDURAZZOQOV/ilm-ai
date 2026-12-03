@@ -93,6 +93,17 @@ def reviewed_payload(context):
     return raw
 
 
+def supported_numbers(numbers, text, facts, context):
+    """Numbers a paragraph may state: those in its cited evidence or the
+    question; in Matematika also those inside a $...$ equality of the
+    paragraph that services.math_answers checks, exactly, to be true."""
+    allowed = numbers(" ".join(facts) + context["question"])
+    if context.get("subject") == "matematika":
+        from services.math_answers import checked_equality_spans
+        allowed |= numbers(" ".join(checked_equality_spans(text)))
+    return allowed
+
+
 def validated_paragraphs(raw, context):
     plan = _json(raw)
     if (not isinstance(plan, dict) or set(plan) != {"language", "is_correct", "paragraphs"}
@@ -129,7 +140,7 @@ def validated_paragraphs(raw, context):
         # described as a semantic entailment or complete hallucination verifier.
         def numbers(text):
             return set(re.findall(r"[+-]?\d+(?:[.,]\d+)?", unicodedata.normalize("NFKC", text)))
-        if not numbers(item["text"]) <= numbers(" ".join(facts) + context["question"]):
+        if not numbers(item["text"]) <= supported_numbers(numbers, item["text"], facts, context):
             raise SelectorUnavailable
         paragraphs.append({"text": item["text"].strip(), "evidence_ids": list(dict.fromkeys(ids))})
     return paragraphs
