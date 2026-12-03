@@ -1,0 +1,4456 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p1",
+  "chapter": {
+    "id": "math-10-p1-ch03",
+    "order": 3,
+    "title": "Ko‘rsatkichli va logarifmik funksiyalar"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p1-19-r1",
+      "sequence": 19,
+      "title": "Ko‘rsatkichli funksiya va uning xossalari, grafigi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            3
+          ],
+          "y_range": [
+            -1,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "3^x",
+              "label": "$y=3^x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 1,
+              "label": "$(0;1)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            4
+          ],
+          "y_range": [
+            -1,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "(0.4)^x",
+              "label": "$y=(0{,}4)^x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 1,
+              "label": "$(0;1)$"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            2
+          ],
+          "y_range": [
+            -1,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "3^x",
+              "label": "$y=3^x$"
+            },
+            {
+              "expr": "4-x",
+              "label": "$y=4-x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 3,
+              "label": "$(1;3)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ko‘rsatkichli funksiya",
+          "body": "$y=a^x$ da $a>0$ va $a\\ne1$. $x$ istalgan haqiqiy son bo‘lishi mumkin. $a^0=1$ bo‘lgani uchun grafik $(0;1)$ dan o‘tadi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "funksiyaning aniqlanish sohasi barcha haqiqiy sonlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "21b53e6dafe11e6e9d3021c4010e19d395a242abcef2f8dfcf35ac7a6ea0fbd7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiymatlar sohasi",
+          "body": "$a^x$ har doim musbat. Qiymatlar sohasi $(0;+\\infty)$. Grafik $Ox$ o‘qiga yaqinlashishi mumkin va unga tegmaydi.",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "funksiyaning qiymatlar to‘plami barcha musbat haqiqiy sonlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "21b53e6dafe11e6e9d3021c4010e19d395a242abcef2f8dfcf35ac7a6ea0fbd7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘suvchi va kamayuvchi grafik",
+          "body": "$a>1$ bo‘lganda $a^x$ o‘sadi. $0<a<1$ bo‘lganda $a^x$ kamayadi. Masalan, $3^x$ o‘sadi, $(0{,}4)^x$ kamayadi.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Kamayish oralig‘i"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kasr asosli funksiya",
+          "problem": "$y=(0{,}4)^x$ da $x=-1,0,1$ uchun qiymatlarni toping.",
+          "answer": "$2{,}5$, $1$, $0{,}4$.",
+          "steps": [
+            "Manfiy ko‘rsatkichda $0{,}4^{-1}=1/0{,}4=2{,}5$.",
+            "Nolinchi daraja $1$, birinchi daraja $0{,}4$."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Funksiya xossalarini ayting va uning grafigini yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafiklar kesishmasi",
+          "problem": "$3^x=4-x$ ni grafik yordamida yeching.",
+          "answer": "$x=1$.",
+          "steps": [
+            "$y=3^x$ o‘sadi, $y=4-x$ kamayadi.",
+            "$x=1$ da ikkalasi $3$ ga teng. Monotonlik tufayli boshqa kesishish yo‘q."
+          ],
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Tenglamalarni grafik usulda yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "bc3c6a60c51b78d8bb58e64a642ae585d91c88f0c570113508aa6c0bc4b371ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-19-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$y=3^x$ da $x=0$ uchun $y$ ni toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har qanday musbat asosning nolinchi darajasi $1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har qanday musbat asosning nolinchi darajasi $1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Funksiya xossalarini ayting va uning grafigini yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-19-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$y=(0{,}4)^x$ da $x=2$ uchun $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "0,16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}4\\cdot0{,}4=0{,}16$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$0{,}4\\cdot0{,}4=0{,}16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Funksiya xossalarini ayting va uning grafigini yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-19-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=(0{,}8)^x$ da $x=-1$ uchun $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Teskari qiymat $5/4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$0{,}8=4/5$.",
+            "Teskari qiymat $5/4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Funksiya xossalarini ayting va uning grafigini yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=(1{,}5)^x$ da $x=2$ uchun $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "9/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kvadrat $9/4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1{,}5=3/2$.",
+            "Kvadrat $9/4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Funksiya xossalarini ayting va uning grafigini yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$4^x+1=6-x$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chap tomon o‘suvchi va o‘ng tomon kamayuvchi, shuning uchun ildiz yagona.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=1$ da $4+1=6-1$.",
+            "Chap tomon o‘suvchi va o‘ng tomon kamayuvchi, shuning uchun ildiz yagona."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "bc3c6a60c51b78d8bb58e64a642ae585d91c88f0c570113508aa6c0bc4b371ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2^x-2=1-x$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chap tomon o‘sadi va o‘ng tomon kamayadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=1$ da har ikki tomon $0$.",
+            "Chap tomon o‘sadi va o‘ng tomon kamayadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "bc3c6a60c51b78d8bb58e64a642ae585d91c88f0c570113508aa6c0bc4b371ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-19-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=4^x+2$ ning qiymatlar sohasini tanlang.",
+          "options": [
+            {
+              "label": "$[2;+\\infty)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(-\\infty;2)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(2;+\\infty)$",
+              "id": "o3"
+            },
+            {
+              "label": "$(0;+\\infty)$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ularga $2$ qo‘shsak, $(2;+\\infty)$ ni olamiz.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$4^x$ barcha musbat haqiqiy qiymatlarni oladi.",
+            "Ularga $2$ qo‘shsak, $(2;+\\infty)$ ni olamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "Funksiyaning qiymatlar sohasini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            108,
+            109,
+            110
+          ],
+          "page_text_sha256": [
+            "21b53e6dafe11e6e9d3021c4010e19d395a242abcef2f8dfcf35ac7a6ea0fbd7",
+            "32f44a94677ec3c2f71c8f5352424e8677b391672bce33fd299806276838a5e4",
+            "bc3c6a60c51b78d8bb58e64a642ae585d91c88f0c570113508aa6c0bc4b371ef"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-20-r1",
+      "sequence": 20,
+      "title": "Logarifm va logarifmik funksiya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            8
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "ln(x)/ln(2)",
+              "label": "$y=\\log_2 x$"
+            },
+            {
+              "expr": "ln(x)/ln(0.5)",
+              "label": "$y=\\log_{\\frac12}x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$(1;0)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Logarifm ta’rifi",
+          "body": "$\\log_a b=c$ aynan $a^c=b$ bo‘lganda o‘rinli. $a>0$, $a\\ne1$ va $b>0$ shartlari bajarilishi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "daraja ko‘rsatkichiga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "bc6db117ddf9294413586339a1067ef3685fd6ca31df1c97acf05c899a369ad5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniqlanish va qiymatlar sohasi",
+          "body": "$y=\\log_a x$ faqat $x>0$ da aniqlangan. Uning qiymatlar sohasi barcha haqiqiy sonlar to‘plamidir. Har bir logarifmik grafik $(1;0)$ dan o‘tadi.",
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "logarifmik funksiyaning aniqlanish sohasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "bc6db117ddf9294413586339a1067ef3685fd6ca31df1c97acf05c899a369ad5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafikning o‘zgarishi",
+          "body": "$a>1$ da grafik o‘sadi, $0<a<1$ da kamayadi. Grafiklar ikkala holda ham $x=0$ ga yaqinlashadi. Chizmada $a=2$ va $a=\\frac12$ misollari berilgan.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Logarifmik funksiya grafigi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Natural va o‘nli logarifm",
+          "body": "$e$ asosli logarifm $\\ln x$, $10$ asosli logarifm $\\lg x$ deb yoziladi. $\\ln e=1$ va $\\lg 10=1$.",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Natural va o‘nli logarifm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Darajadan logarifmga",
+          "problem": "$3^3=27$ tengligini logarifm shaklida yozing.",
+          "answer": "$\\log_3 27=3$.",
+          "steps": [
+            "Daraja asosi $3$ logarifm asosi bo‘lib qoladi.",
+            "Natija $27$ logarifmosti son, ko‘rsatkich $3$ esa logarifm qiymati."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "daraja ko‘rsatkichiga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "bc6db117ddf9294413586339a1067ef3685fd6ca31df1c97acf05c899a369ad5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Musbat argument",
+          "problem": "$y=\\log_3(x^2-2x-3)$ ning aniqlanish sohasini toping.",
+          "answer": "$(-\\infty;-1)\\cup(3;+\\infty)$.",
+          "steps": [
+            "Logarifm ostida $(x-3)(x+1)>0$ bo‘lishi kerak.",
+            "Ikki ko‘paytuvchi $x<-1$ da manfiy, $x>3$ da musbat. Chegara nuqtalarda logarifm aniqlanmagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-20-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\log_3 27$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3^3=27$, shuning uchun logarifm $3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3^3=27$, shuning uchun logarifm $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "daraja ko‘rsatkichiga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "bc6db117ddf9294413586339a1067ef3685fd6ca31df1c97acf05c899a369ad5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\lg(0{,}01)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}01=10^{-2}$, demak qiymat $-2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$0{,}01=10^{-2}$, demak qiymat $-2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "daraja ko‘rsatkichiga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "bc6db117ddf9294413586339a1067ef3685fd6ca31df1c97acf05c899a369ad5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-20-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Grafikdagi $\\log_2 x$ funksiyaning $x=1$ dagi qiymati nechaga teng?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2^0=1$, shuning uchun $\\log_2 1=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2^0=1$, shuning uchun $\\log_2 1=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Logarifmik funksiya grafigi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-20-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_{\\frac12}4$ ni hisoblang.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "-2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(\\frac12)^{-2}=2^2=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(\\frac12)^{-2}=2^2=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Logarifmik funksiya grafigi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-20-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\ln e$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $e^1=e$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$e^1=e$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Natural va o‘nli logarifm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-20-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=\\lg(3-x)$ aniqlanish sohasining eng katta butun sonini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng katta butun qiymat $2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3-x>0$ dan $x<3$.",
+            "Eng katta butun qiymat $2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-20-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=\\log_4(x^2-4)$ ning aniqlanish sohasini tanlang.",
+          "options": [
+            {
+              "label": "$(-2;2)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(-\\infty;-2]\\cup[2;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(0;+\\infty)$",
+              "id": "o3"
+            },
+            {
+              "label": "$(-\\infty;-2)\\cup(2;+\\infty)$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, $x<-2$ yoki $x>2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Logarifmosti ifoda musbat, ya’ni $x^2>4$.",
+            "Demak, $x<-2$ yoki $x>2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            111,
+            112
+          ],
+          "page_text_sha256": [
+            "bc6db117ddf9294413586339a1067ef3685fd6ca31df1c97acf05c899a369ad5",
+            "56ed3635284069caf95b3d05e9e4d16ddd13129beadce7aa15b9782f6263bc5a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-21-r1",
+      "sequence": 21,
+      "title": "Logarifmik ifodalarni ayniy almashtirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            7
+          ],
+          "y_range": [
+            -4.5,
+            4.5
+          ],
+          "functions": [
+            {
+              "expr": "lg(x)",
+              "label": "$y=\\lg x$"
+            },
+            {
+              "expr": "lg(x-1)+2",
+              "label": "$y=\\lg(x-1)+2$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$(1;0)$"
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "label": "$(2;2)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -10,
+            10
+          ],
+          "y_range": [
+            -10,
+            10
+          ],
+          "functions": [
+            {
+              "expr": "2^x",
+              "label": "$y=2^x$"
+            },
+            {
+              "expr": "ln(x)/ln(2)",
+              "label": "$y=\\log_2 x$"
+            },
+            {
+              "expr": "x",
+              "label": "$y=x$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -3.5,
+            10
+          ],
+          "y_range": [
+            -4.5,
+            4.5
+          ],
+          "functions": [
+            {
+              "expr": "ln(x)/ln(4)",
+              "label": "$y=\\log_4 x$"
+            },
+            {
+              "expr": "3*ln(x)/ln(4)",
+              "label": "$y=3\\log_4 x$"
+            },
+            {
+              "expr": "3*ln(x)/ln(4)-2",
+              "label": "$y=3\\log_4 x-2$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$(1;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            0,
+            1000
+          ],
+          "y_range": [
+            0,
+            70
+          ],
+          "functions": [
+            {
+              "expr": "-5*ln((1000-x)/(999*x))",
+              "label": "$t=-5\\ln\\frac{1000-n}{999n}$"
+            }
+          ],
+          "points": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ko‘paytma va bo‘linma",
+          "body": "Musbat $u,v$ uchun $\\log_a(uv)=\\log_a u+\\log_a v$ va $\\log_a(u/v)=\\log_a u-\\log_a v$.",
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Ko‘paytmaning logarifmi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Darajaning logarifmi",
+          "body": "$u>0$ bo‘lganda $\\log_a(u^k)=k\\log_a u$. Masalan, $\\log_2 16=\\log_2(2^4)=4$.",
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Darajaning logarifmi daraja ko‘rsatkichi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Asosni almashtirish",
+          "body": "$\\log_a b=\\frac{\\log_c b}{\\log_c a}$. Bu yerda $a,c$ musbat va $1$ ga teng bo‘lmagan asoslar, $b>0$.",
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Bir asosdan boshqa asosga o‘tish formulasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Logarifmik grafikni siljitish",
+          "body": "$y=\\lg(x-1)+2$ grafigi $y=\\lg x$ ni $1$ birlik o‘ngga, $2$ birlik yuqoriga siljitib hosil qilinadi. Tayanch nuqta $(1;0)$ dan $(2;2)$ ga ko‘chadi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Berilgan rasmdan qanday xulosa chiqarish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "e2a7b06db32f3cbf587666bb4e92d4437f6f0636cec2ee96dda99bdbb46af648"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Logarifmik model grafigi",
+          "body": "Kitobdagi grafikda gorizontal o‘qda $n$ va vertikal o‘qda $t$ ko‘rsatilgan. Formula $0<n<1000$ da aniqlangan. $n$ qiymati $1000$ ga chapdan yaqinlashganda logarifm argumenti nolga yaqinlashadi.",
+          "figure": "f4",
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Chizma asosida xulosa tayyorlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "d8968064b97c3dc4cffd1edc7b6db804b1596c39225dc1450d194bdfb4edd573"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Asosiy logarifmik ayniyat",
+          "problem": "$3^{2+\\log_3 2}$ ni hisoblang.",
+          "answer": "$18$.",
+          "steps": [
+            "$3^{2+\\log_3 2}=3^2\\cdot3^{\\log_3 2}$.",
+            "$3^{\\log_3 2}=2$ bo‘lgani uchun natija $9\\cdot2=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Ko‘rsatkichli va logarifmik ifodalarni soddalashtirish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘linma va daraja",
+          "problem": "$f(x)=\\log_4\\frac{x^2}{4}-2\\log_4(4x^4)$ ning $x=-2$ dagi qiymatini toping.",
+          "answer": "$-6$.",
+          "steps": [
+            "$x\\ne0$ da $\\log_4(x^2)=2\\log_4\\lvert x\\rvert$ va $\\log_4(x^4)=4\\log_4\\lvert x\\rvert$.",
+            "Demak, $f(x)=-6\\log_4\\lvert x\\rvert-3$.",
+            "$\\log_4 2=1/2$, shuning uchun $f(-2)=-6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "ifodani soddalashtiring va uning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "c83d89c85624478ec0c48e5159759b92c9308e3944fea56521afd061798b5062"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-21-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\log_2 16$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16=2^4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$16=2^4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Logarifmik ifodalarning qiymatini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "d8968064b97c3dc4cffd1edc7b6db804b1596c39225dc1450d194bdfb4edd573"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-21-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\log_8 64$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8^2=64$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$8^2=64$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Logarifmik ifodalarning qiymatini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "d8968064b97c3dc4cffd1edc7b6db804b1596c39225dc1450d194bdfb4edd573"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-21-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_3 6+\\log_3\\frac32$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3^2=9$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yig‘indi $\\log_3(6\\cdot3/2)=\\log_3 9$.",
+            "$3^2=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Ko‘paytmaning logarifmi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-21-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_2 15-\\log_2\\frac{15}{16}$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16=2^4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirma $\\log_2(15/(15/16))=\\log_2 16$.",
+            "$16=2^4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Bo‘linmaning logarifmi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-21-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_{0{,}2}75-\\log_{0{,}2}3$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "-2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}2=1/5$ va $(1/5)^{-2}=25$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirma $\\log_{0{,}2}25$.",
+            "$0{,}2=1/5$ va $(1/5)^{-2}=25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Bo‘linmaning logarifmi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-21-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi $y=3\\log_4 x-2$ funksiyaning $x=4$ dagi qiymatini hisoblang.",
+          "figure": "f3",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\cdot1-2=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\log_4 4=1$.",
+            "$3\\cdot1-2=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Berilgan rasmdan qanday xulosa chiqarish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "e2a7b06db32f3cbf587666bb4e92d4437f6f0636cec2ee96dda99bdbb46af648"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-21-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Chizmada $f(x)=2^x$. Qaysi funksiya unga teskari?",
+          "figure": "f2",
+          "options": [
+            {
+              "label": "$\\log_2 x$",
+              "id": "o1"
+            },
+            {
+              "label": "$2^{-x}$",
+              "id": "o2"
+            },
+            {
+              "label": "$x^2$",
+              "id": "o3"
+            },
+            {
+              "label": "$\\lg x$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Grafiklar $y=x$ ga nisbatan simmetrik.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=2^x$ tenglikni $x=\\log_2 y$ shaklida yechamiz.",
+            "Grafiklar $y=x$ ga nisbatan simmetrik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Berilgan rasmdan qanday xulosa chiqarish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "e2a7b06db32f3cbf587666bb4e92d4437f6f0636cec2ee96dda99bdbb46af648"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            113,
+            114,
+            116,
+            117
+          ],
+          "page_text_sha256": [
+            "198ed0b8479b4c0398b0e49387950db0d65adb7793c2d4a19a945bef01c84dfc",
+            "c83d89c85624478ec0c48e5159759b92c9308e3944fea56521afd061798b5062",
+            "d8968064b97c3dc4cffd1edc7b6db804b1596c39225dc1450d194bdfb4edd573",
+            "e2a7b06db32f3cbf587666bb4e92d4437f6f0636cec2ee96dda99bdbb46af648"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-22-r1",
+      "sequence": 22,
+      "title": "Ko‘rsatkichli tenglamalar",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Ko‘rsatkichli tenglama",
+          "body": "Noma’lum daraja ko‘rsatkichida qatnashsa, tenglama ko‘rsatkichli deyiladi. $a>0$ va $a\\ne1$ da $a^{f(x)}=a^{g(x)}$ dan $f(x)=g(x)$ kelib chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "Noma‘lumi daraja ko‘rsatkichida qatnashgan tenglama"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "c7c08006a016b9f8beefb64134e1da7a39ff6f1395feaf9bcba70986a294fe2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir xil asosga keltirish",
+          "body": "Darajalar bir xil asos orqali yozilganda ko‘rsatkichlarni tenglashtiring. Masalan, $4^{3x}\\cdot2^x=2^{6x+x}$.",
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "asoslari bir xil bo‘lgani uchun daraja ko‘rsatkichlarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "d77fe0f210573a90f9f675063b0a0e403fe6e79c8c56ce1f74ed06f0c1e6336c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Almashtirish",
+          "body": "$a^{2x}$ va $a^x$ qatnashgan tenglamada $u=a^x>0$ deb belgilang. $a^{2x}=u^2$ dan kvadrat tenglama hosil bo‘ladi. Faqat musbat $u$ bilan ishlang.",
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Ko‘rsatkichli tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘paytmani bitta darajaga keltirish",
+          "problem": "$3^{2x}\\cdot3^{x^2}=3^{15}$ ni yeching.",
+          "answer": "$x=-5$ yoki $x=3$.",
+          "steps": [
+            "$3^{x^2+2x}=3^{15}$ dan $x^2+2x-15=0$.",
+            "Chap tomon $(x+5)(x-3)$ bo‘lib, ildizlar $-5$ va $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "Tenglamani yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "c7c08006a016b9f8beefb64134e1da7a39ff6f1395feaf9bcba70986a294fe2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadrat tenglamaga o‘tish",
+          "problem": "$4^x-6\\cdot2^x+8=0$ ni yeching.",
+          "answer": "$x=1$ yoki $x=2$.",
+          "steps": [
+            "$u=2^x$ desak, $u^2-6u+8=(u-2)(u-4)=0$.",
+            "$u=2$ va $u=4$ ikkalasi musbat. Mos ko‘rsatkichlar $1$ va $2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Ko‘rsatkichli tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-22-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$3^x\\cdot3=81$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $81=3^4$, shuning uchun $x+1=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$81=3^4$, shuning uchun $x+1=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Ko‘rsatkichli tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-22-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$4^{3x}\\cdot2^x=128$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2^{7x}=2^7$, demak $x=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2^{7x}=2^7$, demak $x=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Ko‘rsatkichli tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-22-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$5^{x+1}-4\\cdot5^x=25$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $25=5^2$, demak $x=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chap tomon $(5-4)5^x=5^x$.",
+            "$25=5^2$, demak $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Ko‘rsatkichli tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-22-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$27^x=\\frac13$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "-1/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3x=-1$ dan $x=-1/3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$27=3^3$ va $1/3=3^{-1}$.",
+            "$3x=-1$ dan $x=-1/3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Ko‘rsatkichli tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-22-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$3^{2x-1}=7^{2x-1}$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "1/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘rsatkich $0$, shuning uchun $2x-1=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(\\frac37)^{2x-1}=1$.",
+            "Ko‘rsatkich $0$, shuning uchun $2x-1=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "d77fe0f210573a90f9f675063b0a0e403fe6e79c8c56ce1f74ed06f0c1e6336c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-22-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(5^{x+1})^x=(\\frac{5^x}{5^{24}})^{-1}$ tenglamaning eng katta ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x^2+2x-24=(x-4)(x+6)=0$. Katta ildiz $4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x(x+1)=24-x$.",
+            "$x^2+2x-24=(x-4)(x+6)=0$. Katta ildiz $4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "Tenglamani yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "c7c08006a016b9f8beefb64134e1da7a39ff6f1395feaf9bcba70986a294fe2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-22-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$7^x=-49$ ning haqiqiy yechimlari to‘plami qaysi?",
+          "options": [
+            {
+              "label": "$\\{-2\\}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\{2\\}$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\varnothing$",
+              "id": "o3"
+            },
+            {
+              "label": "$\\{0\\}$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7^x$ barcha haqiqiy $x$ lar uchun musbat, shuning uchun yechim yo‘q.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$7^x$ barcha haqiqiy $x$ lar uchun musbat, shuning uchun yechim yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Tenglamani yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            118,
+            119,
+            120
+          ],
+          "page_text_sha256": [
+            "c7c08006a016b9f8beefb64134e1da7a39ff6f1395feaf9bcba70986a294fe2f",
+            "d77fe0f210573a90f9f675063b0a0e403fe6e79c8c56ce1f74ed06f0c1e6336c",
+            "db2326e28f85639c9a31d5c68b105ff44aff3beeee6fbe70cd9a69ed19b98061"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-23-r1",
+      "sequence": 23,
+      "title": "Sodda logarifmik tenglamalar",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Logarifmik tenglama",
+          "body": "Logarifmosti ifodada noma’lum qatnashishi mumkin. Har bir logarifm osti musbat va uning asosi musbat hamda $1$ ga teng bo‘lmasligi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "Noma‘lumi logarifmosti ifodada qatnashgan tenglama"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "b0253a9febaf8062ba5265a807e8d97112c8951277c49cdc8f0a6b05c1018dff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Darajali ko‘rinishga o‘tish",
+          "body": "$\\log_a f(x)=b$ dan $f(x)=a^b$ kelib chiqadi. Masalan, $\\log_{1/2}u=2$ dan $u=1/4$.",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "tenglama eng sodda logarifmik tenglama bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "b0253a9febaf8062ba5265a807e8d97112c8951277c49cdc8f0a6b05c1018dff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teng asosli logarifmlar",
+          "body": "$\\log_a f(x)=\\log_a g(x)$ bo‘lsa, avval ikkala argument musbat bo‘ladigan sohani toping. So‘ng $f(x)=g(x)$ ni yechib, shu sohaga kiruvchi ildizlarni oling.",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "shartni qanoatlantiruvchi ildizlaridan iborat bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "b0253a9febaf8062ba5265a807e8d97112c8951277c49cdc8f0a6b05c1018dff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Aniqlanish sohasini qo‘llash",
+          "problem": "$\\log_3(x^2-4)=\\log_3(5x-8)$ ni yeching.",
+          "answer": "$x=4$.",
+          "steps": [
+            "$x^2-4>0$ va $5x-8>0$ ning umumiy qismi $x>2$.",
+            "Argumentlarni tenglashtirib $(x-1)(x-4)=0$ ni olamiz.",
+            "Faqat $x=4$ sohada. Ikkala argument $12$ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "logarifmik tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "b0253a9febaf8062ba5265a807e8d97112c8951277c49cdc8f0a6b05c1018dff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Logarifmni almashtirish",
+          "problem": "$(\\log_5 x)^2-3\\log_5 x-4=0$ ni yeching.",
+          "answer": "$x=1/5$ yoki $x=625$.",
+          "steps": [
+            "$t=\\log_5 x$ va $x>0$. Tenglama $(t+1)(t-4)=0$ bo‘ladi.",
+            "$t=-1$ dan $x=5^{-1}=1/5$, $t=4$ dan $x=5^4=625$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "logarifmik tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "b0253a9febaf8062ba5265a807e8d97112c8951277c49cdc8f0a6b05c1018dff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-23-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\log_3(3x-1)=2$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "10/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=10/3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3x-1=3^2=9$.",
+            "$x=10/3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Logarifmik tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "359555ac5960d3d5dfa531735e7734e031c28e8ea8ae27e0828e09bc7ee092af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-23-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\log_4(2x-3)=4$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "259/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=259/2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2x-3=4^4=256$.",
+            "$x=259/2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Logarifmik tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "359555ac5960d3d5dfa531735e7734e031c28e8ea8ae27e0828e09bc7ee092af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-23-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_{\\frac12}(7-8x)=2$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "27/32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=27/32$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$7-8x=1/4$ dan $8x=27/4$.",
+            "$x=27/32$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Logarifmik tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "359555ac5960d3d5dfa531735e7734e031c28e8ea8ae27e0828e09bc7ee092af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-23-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_2 x+\\log_8 x=0$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac43\\log_2 x=0$, shuning uchun $x=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\log_8 x=\\frac13\\log_2 x$.",
+            "$\\frac43\\log_2 x=0$, shuning uchun $x=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Logarifmik tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "359555ac5960d3d5dfa531735e7734e031c28e8ea8ae27e0828e09bc7ee092af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-23-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_3(2x-5)=\\log_3(20-3x)$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkala argument $5$ bo‘lib, musbat.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2x-5=20-3x$, demak $x=5$.",
+            "Ikkala argument $5$ bo‘lib, musbat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Logarifmik tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "359555ac5960d3d5dfa531735e7734e031c28e8ea8ae27e0828e09bc7ee092af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-23-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_5(\\log_2(\\log_7 x))=0$ ni yeching.",
+          "answer": {
+            "type": "number",
+            "value": "49"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shundan $\\log_7 x=2$ va $x=7^2=49$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tashqi logarifmdan $\\log_2(\\log_7 x)=1$.",
+            "Shundan $\\log_7 x=2$ va $x=7^2=49$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "tenglamani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "8c76b0863582a3fd31c026eaf233a4a58e8bf1911aa4eeadbd5ae114e6e460c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-23-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\log_2\\sqrt{x-1}=1$ uchun qaysi shart aniqlanish sohasini beradi?",
+          "options": [
+            {
+              "label": "$x\\ge1$",
+              "id": "o1"
+            },
+            {
+              "label": "$x>0$",
+              "id": "o2"
+            },
+            {
+              "label": "$x<1$",
+              "id": "o3"
+            },
+            {
+              "label": "$x>1$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu shart aynan $x>1$ da bajariladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Logarifm argumenti $\\sqrt{x-1}>0$ bo‘lishi kerak.",
+            "Bu shart aynan $x>1$ da bajariladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Logarifmik tenglamalarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "359555ac5960d3d5dfa531735e7734e031c28e8ea8ae27e0828e09bc7ee092af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            121,
+            122,
+            123
+          ],
+          "page_text_sha256": [
+            "b0253a9febaf8062ba5265a807e8d97112c8951277c49cdc8f0a6b05c1018dff",
+            "8c76b0863582a3fd31c026eaf233a4a58e8bf1911aa4eeadbd5ae114e6e460c0",
+            "359555ac5960d3d5dfa531735e7734e031c28e8ea8ae27e0828e09bc7ee092af"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-24-r1",
+      "sequence": 24,
+      "title": "Ko‘rsatkichli va logarifmik tenglamalar sistemasi",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Bir xil asos",
+          "body": "Darajalarni bir xil asosda yozib, ko‘rsatkichlarni tenglashtiring. Hosil bo‘lgan soddaroq tenglamalar sistemasini odatdagi usullarda yeching.",
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "ko‘rsatkichli va logarifmik ifodalarning xossalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "def0bad5ce3d116217142a1496280eefb736bf9dd0d82f06fd293648d9fecfc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Darajalarni almashtirish",
+          "body": "$2^{x+y}=2^x\\cdot2^y$. Agar yig‘indi ham berilgan bo‘lsa, $u=2^x$ va $v=2^y$ deb belgilash yig‘indi hamda ko‘paytmasi ma’lum ikkita musbat sonni topishga keltiradi.",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "belgilash kiritgach"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "06b86a4418f6249170d2f875deb5864458491f19a5b6929495a12cdeb3d13da4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniqlanish shartlari",
+          "body": "Har bir logarifm argumentining musbatlik shartini yozing. So‘ng logarifmlarni bir xil asosga keltirish yoki darajali shaklga o‘tish orqali sistemani soddalashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "Sistemadagi logarifmik ifodalar ma‘noga ega bo‘lishi uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "06b86a4418f6249170d2f875deb5864458491f19a5b6929495a12cdeb3d13da4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Asoslarni tenglashtirish",
+          "problem": "$\\begin{cases}3^x=9^{y+1}\\\\4y=5-x\\end{cases}$ sistemani yeching.",
+          "answer": "$(3;1/2)$.",
+          "steps": [
+            "$9=3^2$ bo‘lgani uchun $x=2y+2$.",
+            "Ikkinchi tenglamaga qo‘ysak, $4y=3-2y$ va $y=1/2$.",
+            "$x=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "sistemani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "def0bad5ce3d116217142a1496280eefb736bf9dd0d82f06fd293648d9fecfc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Logarifm va daraja bir sistemada",
+          "problem": "$\\begin{cases}\\log_2(x-y)=1\\\\2^x\\cdot3^{y+1}=72\\end{cases}$ sistemani yeching.",
+          "answer": "$(3;1)$.",
+          "steps": [
+            "Birinchi tenglamadan $x-y=2$, demak $y=x-2$.",
+            "Ikkinchi tenglamadan $2^x3^{x-1}=72$, ya’ni $6^x=216=6^3$.",
+            "$x=3$ va $y=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "sistemani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "da97675c47b3fe1fb7dee710bcd01e60a89b797082c62ed2e2a7c40bb464f5d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-24-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}9^{x+y}=729\\\\3^{x-y-1}=1\\end{cases}$ sistemaning yechimida $x^2+y^2$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=2$, $y=1$. Demak, $x^2+y^2=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi tenglamadan $x+y=3$. Ikkinchisidan $x-y=1$.",
+            "$x=2$, $y=1$. Demak, $x^2+y^2=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "tenglamalar sitemasi ildizlari bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "936b34e6927ea8d554dd342787173c51f2b1f88565625628d2280641ac32d05c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-24-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}2^x+2^y=5\\\\2^{x+y}=4\\end{cases}$ ning katta $x$ qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Katta $x$ uchun $2^x=4$, demak $x=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$u=2^x$ va $v=2^y$. $u+v=5$ va $uv=4$ dan $u,v$ sonlari $1$ va $4$.",
+            "Katta $x$ uchun $2^x=4$, demak $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "sistemani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "def0bad5ce3d116217142a1496280eefb736bf9dd0d82f06fd293648d9fecfc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-24-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\log_9\\frac{x^2}{\\sqrt y}=\\frac12\\\\\\log_3(xy)=3\\end{cases}$ ning yechimida $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirishdan $5v/4=5/2$, demak $v=2$ va $y=9$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x,y>0$. $u=\\log_3 x$ va $v=\\log_3 y$ desak, $u-v/4=1/2$ va $u+v=3$.",
+            "Ayirishdan $5v/4=5/2$, demak $v=2$ va $y=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "sistemani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "06b86a4418f6249170d2f875deb5864458491f19a5b6929495a12cdeb3d13da4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-24-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}3^x\\cdot2^y=972\\\\\\log_{\\sqrt3}(x-y)=2\\end{cases}$ ning yechimida $xy$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $xy=10$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Logarifmdan $x-y=3$, shuning uchun $x=y+3$.",
+            "$27\\cdot6^y=972$ dan $6^y=36$, ya’ni $y=2$ va $x=5$.",
+            "$xy=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "tenglamalar sitemasi ildizlari bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "936b34e6927ea8d554dd342787173c51f2b1f88565625628d2280641ac32d05c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-24-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^{y+1}=27\\\\x^{2y-5}=\\frac13\\end{cases}$ ning musbat asos $x$ li yechimida $x+y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=3$ bo‘lgani uchun $y+1=3$ va $x+y=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi tenglamani kvadratga ko‘taramiz va ikkinchisiga bo‘lamiz: $x^7=27^2\\cdot3=3^7$.",
+            "$x=3$ bo‘lgani uchun $y+1=3$ va $x+y=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "tenglamalar sitemasi ildizlari bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "936b34e6927ea8d554dd342787173c51f2b1f88565625628d2280641ac32d05c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-24-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^{\\lg y}=1000\\\\\\log_y x=3\\end{cases}$ ning katta $y$ qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3(\\lg y)^2=3$ dan $y=10$ yoki $y=1/10$. Kattasi $10$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=y^3$ va $(\\lg y)(\\lg x)=3$.",
+            "$3(\\lg y)^2=3$ dan $y=10$ yoki $y=1/10$. Kattasi $10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "sistemani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "da97675c47b3fe1fb7dee710bcd01e60a89b797082c62ed2e2a7c40bb464f5d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-24-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\begin{cases}2^x+2^y=5\\\\2^{x+y}=4\\end{cases}$ sistemaning yechimlari to‘plamini tanlang.",
+          "options": [
+            {
+              "label": "$\\{(0;2)\\}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\{(1;4),(4;1)\\}$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\{(0;2),(2;0)\\}$",
+              "id": "o3"
+            },
+            {
+              "label": "$\\{(1;1)\\}$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkala tartib ham mos keladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2^x$ va $2^y$ qiymatlari $1$ va $4$.",
+            "Ikkala tartib ham mos keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "sistemani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "def0bad5ce3d116217142a1496280eefb736bf9dd0d82f06fd293648d9fecfc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            124,
+            125,
+            126,
+            127
+          ],
+          "page_text_sha256": [
+            "def0bad5ce3d116217142a1496280eefb736bf9dd0d82f06fd293648d9fecfc8",
+            "06b86a4418f6249170d2f875deb5864458491f19a5b6929495a12cdeb3d13da4",
+            "da97675c47b3fe1fb7dee710bcd01e60a89b797082c62ed2e2a7c40bb464f5d6",
+            "936b34e6927ea8d554dd342787173c51f2b1f88565625628d2280641ac32d05c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-25-r1",
+      "sequence": 25,
+      "title": "Ko‘rsatkichli tengsizliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -1,
+            7
+          ],
+          "functions": [
+            {
+              "expr": "2^x",
+              "label": "$y=2^x$"
+            },
+            {
+              "expr": "4",
+              "label": "$y=4$"
+            }
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": 4,
+              "label": "$(2;4)$"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "label": "$(0;1)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -1,
+            7
+          ],
+          "functions": [
+            {
+              "expr": "(0.5)^x",
+              "label": "$y=(0{,}5)^x$"
+            },
+            {
+              "expr": "4",
+              "label": "$y=4$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 4,
+              "label": "$(-2;4)$"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "label": "$(0;1)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Monotonlik va ishora",
+          "body": "$a>1$ da $a^x$ o‘suvchi, shuning uchun ko‘rsatkichlarni taqqoslashda belgi saqlanadi. $0<a<1$ da $a^x$ kamayuvchi, shuning uchun belgi teskarilanadi.",
+          "evidence": [
+            {
+              "pdf_page": 128,
+              "quote": "funksiyaning monotonligidan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                128
+              ],
+              "page_text_sha256": [
+                "f63f6ccd3dff76c155df2d76df33b03b52837bf0a44542dc259f3e4004df7218"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafik bilan taqqoslash",
+          "body": "$a^x<b$ yechimlari $y=a^x$ grafigi $y=b$ dan pastda bo‘lgan $x$ lardir. Ikki grafik chegarada $x=\\log_a b$ da kesishadi, agar $b>0$ bo‘lsa.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 128,
+              "quote": "kesishish nuqtasining abssissasini bilish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                128
+              ],
+              "page_text_sha256": [
+                "f63f6ccd3dff76c155df2d76df33b03b52837bf0a44542dc259f3e4004df7218"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Har xil asoslar",
+          "body": "Har ikki tomonda bir xil $f(x)$ ko‘rsatkich bo‘lsa, $a^{f(x)}<b^{f(x)}$ ning ikki tomonini musbat $b^{f(x)}$ ga bo‘lib, $(\\frac ab)^{f(x)}<1$ ni olamiz.",
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "Har xil asosli ko‘rsatkichli sodda tengsizliklarni yechish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "3a4de923d33be9bafb75b798153b379ce2559063d86a3b8c6abf46160dec5954"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kamayuvchi funksiya",
+          "problem": "$(0{,}5)^x<4$ ni yeching.",
+          "answer": "$(-2;+\\infty)$.",
+          "steps": [
+            "$4=(0{,}5)^{-2}$.",
+            "Asos $1$ dan kichik, shuning uchun $x>-2$."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 128,
+              "quote": "asos 1 dan kichik bo‘lgani uchun uning yechimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                128
+              ],
+              "page_text_sha256": [
+                "f63f6ccd3dff76c155df2d76df33b03b52837bf0a44542dc259f3e4004df7218"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadrat ko‘rsatkich",
+          "problem": "$3^{x^2+2x}>3^3$ ni yeching.",
+          "answer": "$(-\\infty;-3)\\cup(1;+\\infty)$.",
+          "steps": [
+            "Asos $3>1$, demak $x^2+2x>3$.",
+            "$(x+3)(x-1)>0$ da ko‘paytuvchilarning ishoralari bir xil.",
+            "Mos oraliqlar $x<-3$ va $x>1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "tengsizlikning yechimini topish kifoya qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "3a4de923d33be9bafb75b798153b379ce2559063d86a3b8c6abf46160dec5954"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-25-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$4^x>256$ ning eng kichik butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichik butun yechim $5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$256=4^4$. O‘sishdan $x>4$.",
+            "Eng kichik butun yechim $5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "Tengsizliklarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "3a4de923d33be9bafb75b798153b379ce2559063d86a3b8c6abf46160dec5954"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-25-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(\\frac13)^x\\le\\frac1{729}$ ning eng kichik butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kamayishdan $x\\ge6$, demak eng kichik butun yechim $6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1/729=(1/3)^6$.",
+            "Kamayishdan $x\\ge6$, demak eng kichik butun yechim $6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "Tengsizliklarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "3a4de923d33be9bafb75b798153b379ce2559063d86a3b8c6abf46160dec5954"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-25-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$9\\le3^n\\le79$ shartni qanoatlantiruvchi natural $n$ lar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n=2$ va $n=3$ mos.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3^2=9$, $3^3=27$ va $3^4=81$.",
+            "$n=2$ va $n=3$ mos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "qo‘sh tengsizlikni qanoatlantiradi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "3146956bd3094ecde3b00249a1b1feaf3e014e7fa8d783698d9357eae7bc6d8a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-25-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x^2\\cdot3^x-3^{x+1}\\le0$ ning butun yechimlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun yechimlar $-1,0,1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Musbat $3^x$ ga bo‘lib $x^2\\le3$ ni olamiz.",
+            "Butun yechimlar $-1,0,1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "tengsizlikning butun sonlardan iborat yechimlari nechta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "3146956bd3094ecde3b00249a1b1feaf3e014e7fa8d783698d9357eae7bc6d8a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-25-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(\\frac49)^x(\\frac32)^x>(\\frac23)^6(\\frac23)^{-2x}$ ning eng katta butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kamayishdan $x<6-2x$, ya’ni $x<2$. Eng kattasi $1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chap tomon $(\\frac23)^x$, o‘ng tomon $(\\frac23)^{6-2x}$.",
+            "Kamayishdan $x<6-2x$, ya’ni $x<2$. Eng kattasi $1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "tengsizlikning eng katta butun yechimini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "3146956bd3094ecde3b00249a1b1feaf3e014e7fa8d783698d9357eae7bc6d8a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-25-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$3^{8x}-4\\cdot3^{4x}\\le-3$ ning butun yechimlari yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0\\le4x\\le1$ bo‘lib, yagona butun yechim $0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$u=3^{4x}$ bo‘lsa, $(u-1)(u-3)\\le0$, ya’ni $1\\le u\\le3$.",
+            "$0\\le4x\\le1$ bo‘lib, yagona butun yechim $0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "tengsizlikning butun yechimlari yig‘indisini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "3146956bd3094ecde3b00249a1b1feaf3e014e7fa8d783698d9357eae7bc6d8a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-25-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$7^x<-49$ ning yechimlar to‘plamini tanlang.",
+          "options": [
+            {
+              "label": "$(-\\infty;-2)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(-\\infty;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\varnothing$",
+              "id": "o3"
+            },
+            {
+              "label": "$(2;+\\infty)$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7^x$ doim musbat, shuning uchun $-49$ dan kichik bo‘la olmaydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$7^x$ doim musbat, shuning uchun $-49$ dan kichik bo‘la olmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "Tengsizliklarni yeching:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "3a4de923d33be9bafb75b798153b379ce2559063d86a3b8c6abf46160dec5954"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            128,
+            129,
+            130
+          ],
+          "page_text_sha256": [
+            "f63f6ccd3dff76c155df2d76df33b03b52837bf0a44542dc259f3e4004df7218",
+            "3a4de923d33be9bafb75b798153b379ce2559063d86a3b8c6abf46160dec5954",
+            "3146956bd3094ecde3b00249a1b1feaf3e014e7fa8d783698d9357eae7bc6d8a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-26-r1",
+      "sequence": 26,
+      "title": "Logarifmik tengsizliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            5
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "ln(x)/ln(0.5)",
+              "label": "$y=\\log_{\\frac12}x$"
+            },
+            {
+              "expr": "ln(x)/ln(2)",
+              "label": "$y=\\log_2 x$"
+            },
+            {
+              "expr": "1",
+              "label": "$y=1$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0.5,
+              "y": 1,
+              "label": "$(\\frac12;1)$"
+            },
+            {
+              "x": 2,
+              "y": 1,
+              "label": "$(2;1)$"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "label": "$(1;0)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Asos va tengsizlik ishorasi",
+          "body": "$a>1$ da $\\log_a x$ o‘sadi, $0<a<1$ da kamayadi. Bir xil asosli logarifmlarni solishtirganda o‘suvchi holda tengsizlik belgisi saqlanadi, kamayuvchi holda esa o‘zgaradi.",
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "monotonligidan foydalaniladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "eca3717e3f3835affb9242458811538779217c145c359898ea029ef2e261a1da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniqlanish sohasi",
+          "body": "Tengsizlikdagi logarifmosti ifodalarning barchasi musbat bo‘lishi kerak. Yakuniy yechimni musbatlik shartlari bilan kesishmasini toping.",
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "Logarifmik sodda tengsizliklarni yechish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "eca3717e3f3835affb9242458811538779217c145c359898ea029ef2e261a1da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafik talqini",
+          "body": "$\\log_a x<b$ da logarifm grafigining $y=b$ dan pastdagi qismini oling. Chizmada $a=1/2$ va $a=2$ uchun $b=1$ holatlari bor.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "yechimining geometrik talqini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "eca3717e3f3835affb9242458811538779217c145c359898ea029ef2e261a1da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Asos bir va noldan kichik",
+          "problem": "$\\log_{\\frac15}(x-5)>-2$ ni yeching.",
+          "answer": "$(5;30)$.",
+          "steps": [
+            "Argument uchun $x>5$ kerak.",
+            "$-2=\\log_{\\frac15}25$ va funksiya kamayadi. Shuning uchun $x-5<25$.",
+            "Kesishma $(5;30)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "sistemaning yechimidan iborat bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki logarifmni taqqoslash",
+          "problem": "$\\log_{\\frac13}(2x-4)\\ge\\log_{\\frac13}(x+1)$ ni yeching.",
+          "answer": "$(2;5]$.",
+          "steps": [
+            "Ikkala argument musbat bo‘lishi uchun $x>2$.",
+            "Kamayish tufayli $2x-4\\le x+1$, ya’ni $x\\le5$.",
+            "Umumiy qism $(2;5]$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "sistemaning yechimidan iborat bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-26-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\log_2 x>3$ ning eng kichik butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichigi $9$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3=\\log_2 8$. O‘sishdan $x>8$.",
+            "Eng kichigi $9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "sistemaning yechimidan iborat bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-26-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\log_3(x+20)<3$ ning eng katta butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kattasi $6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$0<x+20<27$, ya’ni $-20<x<7$.",
+            "Eng kattasi $6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "sistemaning yechimidan iborat bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-26-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_4(5-x^2)>1$ ning butun yechimlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yagona butun yechim $0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$5-x^2>4$ dan $x^2<1$.",
+            "Yagona butun yechim $0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "sistemaning yechimidan iborat bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-26-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_2(4-x)-\\log_2 7<0$ ning butun yechimlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun yechimlar $-2,-1,0,1,2,3$, jami $6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$0<4-x<7$, demak $-3<x<4$.",
+            "Butun yechimlar $-2,-1,0,1,2,3$, jami $6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "tengsizlikni qanoatlantiradigan butun sonlar nechta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-26-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(\\log_2 x)^2-6\\log_2 x+8\\le0$ ning eng katta butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2\\le u\\le4$ dan $4\\le x\\le16$. Eng kattasi $16$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$u=\\log_2 x$ desak, $(u-2)(u-4)\\le0$.",
+            "$2\\le u\\le4$ dan $4\\le x\\le16$. Eng kattasi $16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "sistemaning yechimidan iborat bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-26-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\log_3 x\\ge\\log_6 36$ ning eng kichik butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\log_3 x\\ge2$ dan $x\\ge9$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\log_6 36=2$.",
+            "$\\log_3 x\\ge2$ dan $x\\ge9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "sistemaning yechimidan iborat bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-26-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\log_{0{,}2}(x^4+2x^2+1)>\\log_{0{,}2}(6x^2+1)$ ning manfiy yechimlari to‘plamini tanlang.",
+          "options": [
+            {
+              "label": "$(-\\infty;-2)$",
+              "id": "o1"
+            },
+            {
+              "label": "$[-2;0)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(-2;0)$",
+              "id": "o3"
+            },
+            {
+              "label": "$(0;2)$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x^2(x^2-4)<0$ dan $0<x^2<4$. Manfiy qismi $(-2;0)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Argumentlar musbat. Kamayishdan $x^4+2x^2+1<6x^2+1$.",
+            "$x^2(x^2-4)<0$ dan $0<x^2<4$. Manfiy qismi $(-2;0)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "barcha manfiy yechimlari to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            131,
+            132
+          ],
+          "page_text_sha256": [
+            "eca3717e3f3835affb9242458811538779217c145c359898ea029ef2e261a1da",
+            "e446c426b5e650187a396f41bb0c7631e59a2c1b3bd9933ac567651607fc121f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-27-r1",
+      "sequence": 27,
+      "title": "Ko‘rsatkichli modellashtirish",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Oddiy foiz",
+          "body": "Boshlang‘ich miqdor $Q_0$ bo‘lsin. Har davrda faqat shu miqdorning $p\\%$ i qo‘shilsa, $n$ davrdan keyingi miqdor $Q_n=Q_0(1+np/100)$ bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Oddiy foiz formulasi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "f8ec6f70c94019fc01afba339a0bb406fded305f196a2da34d0a5716454ccbef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Murakkab foiz",
+          "body": "Foiz har davr yakunidagi miqdorga hisoblansa, har safar $1+p/100$ ga ko‘paytiriladi. $n$ davrdan keyin $Q_n=Q_0(1+p/100)^n$.",
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "murakkab foiz formulasi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "c460e12249dfdb4b74913584da12d9153c19038cf971d06610e655b2ea9a1ea2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yarim yemirilish modeli",
+          "body": "$T$ vaqt o‘tganda qolgan miqdor ikki marta kamayadi. Dastlab $m_0$ bo‘lsa, $t$ vaqtdan keyin $m(t)=m_0\\cdot2^{-t/T}$.",
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "elementning yarim yemirilish davri deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "ad9a99c33c9bc9520e959af8e67180235e3415660e948f30a94d679ddc9fb0de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kitobdagi QQS modeli",
+          "body": "Mashqlarda sotish vaqtida olingan soliqdan sotib olish vaqtida to‘langan soliq ayiriladi. Har ikkala foiz shartda berilgan stavka bo‘yicha hisoblanadi.",
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "Har bir bosqichda faqat tovarga qo‘shilgan qiymat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "ef58f352d600f5a96c75a9a42956c6fbadfba1ffa7cb11afd5f24d19ca117e48"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Murakkab foizni hisoblash",
+          "problem": "$5000$ dollar har yili $8\\%$ murakkab foiz bilan $3$ yilga qo‘yildi. Foiz daromadini toping.",
+          "answer": "$1298{,}56$ dollar.",
+          "steps": [
+            "Yillik ko‘paytuvchi $1{,}08$.",
+            "Yakuniy summa $5000\\cdot1{,}08^3=6298{,}56$.",
+            "Boshlang‘ich summani ayirib $1298{,}56$ dollarni olamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "murakkab foizlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "b782ea010505ccf29f8d6dd99f7e3b44e3dbac48a58d5dbfe7bdca6fb4a767ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yarim yemirilish soni",
+          "problem": "Dastlabki $8$ soatda aktivlik $4$ marta kamaydi. $24$ soatda necha marta kamayadi?",
+          "answer": "$64$ marta.",
+          "steps": [
+            "$4=2^2$, shuning uchun $8$ soat ikki yarim yemirilish davri. $T=4$ soat.",
+            "$24/4=6$ davrda aktivlik $2^6=64$ marta kamayadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "moddaning aktivligi necha marta kamayadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "b782ea010505ccf29f8d6dd99f7e3b44e3dbac48a58d5dbfe7bdca6fb4a767ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-27-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$5000$ dollarga yillik $8\\%$ murakkab foiz qo‘shilsa, birinchi yil oxiridagi summa necha dollar?",
+          "answer": {
+            "type": "number",
+            "value": "5400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $5400$ dollar.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Foiz $5000\\cdot0{,}08=400$.",
+            "Jami $5400$ dollar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "murakkab foizlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "b782ea010505ccf29f8d6dd99f7e3b44e3dbac48a58d5dbfe7bdca6fb4a767ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-27-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$5000$ dollarga har yili $8\\%$ murakkab foiz qo‘shiladi. Ikkinchi yil oxiridagi summa necha dollar?",
+          "answer": {
+            "type": "number",
+            "value": "5832"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki davr uchun $5000\\cdot1{,}08^2=5832$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikki davr uchun $5000\\cdot1{,}08^2=5832$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "murakkab foizlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "b782ea010505ccf29f8d6dd99f7e3b44e3dbac48a58d5dbfe7bdca6fb4a767ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-27-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Boshlang‘ich miqdor $50$ mln so‘m. Jami miqdor yil oxirlarida ketma-ket $10\\%$, $12\\%$ va $14\\%$ ga oshadi. Uch yildan keyin necha so‘m bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "70224000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50000000\\cdot1{,}1\\cdot1{,}12\\cdot1{,}14=70224000$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ketma-ket ko‘paytuvchilar $1{,}10$, $1{,}12$ va $1{,}14$.",
+            "$50000000\\cdot1{,}1\\cdot1{,}12\\cdot1{,}14=70224000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "3 yildan keyin to‘lashi kerak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "b782ea010505ccf29f8d6dd99f7e3b44e3dbac48a58d5dbfe7bdca6fb4a767ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-27-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aktivlik $8$ soatda $4$ marta kamaygan bo‘lsa, yarim yemirilish davri necha soat?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4=2^2$. Demak, $8$ soat ikki davr, har biri $4$ soat.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$4=2^2$. Demak, $8$ soat ikki davr, har biri $4$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "moddaning aktivligi necha marta kamayadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "b782ea010505ccf29f8d6dd99f7e3b44e3dbac48a58d5dbfe7bdca6fb4a767ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-27-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Masalada $10000000$ so‘mlik xaridga $7\\%$ soliq to‘lanadi, $13000000$ so‘mlik savdoda $9\\%$ soliq olinadi. Ikki soliq miqdorining farqi necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "470000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma $470000$ so‘m.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Xarid solig‘i $700000$ so‘m. Savdo solig‘i $1170000$ so‘m.",
+            "Ayirma $470000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "tomonidan to‘lanadigan QQSni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "ef58f352d600f5a96c75a9a42956c6fbadfba1ffa7cb11afd5f24d19ca117e48"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-27-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mashqda xarid narxi $80000$ so‘m, sotish narxi $100000$ so‘m. Ikkalasiga ham $8\\%$ stavka qo‘llansa, soliq ayirmasi necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "1600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uning $8\\%$ i $1600$ so‘m.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Narxlar ayirmasi $20000$ so‘m.",
+            "Uning $8\\%$ i $1600$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "davlatga qancha QQS to‘laydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "ef58f352d600f5a96c75a9a42956c6fbadfba1ffa7cb11afd5f24d19ca117e48"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-27-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bir xil $p\\%$ murakkab foiz $n$ davr davomida qo‘llansa, yakuniy miqdor qaysi formula bilan topiladi?",
+          "options": [
+            {
+              "label": "$Q_0(1+\\frac{np}{100})$",
+              "id": "o1"
+            },
+            {
+              "label": "$Q_0(1+\\frac p{100})^n$",
+              "id": "o2"
+            },
+            {
+              "label": "$Q_0(\\frac p{100})^n$",
+              "id": "o3"
+            },
+            {
+              "label": "$Q_0+n\\frac p{100}$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har davrda yangi miqdor $1+\\frac p{100}$ ga ko‘payadi. $n$ davr uchun shu ko‘paytuvchi $n$-darajaga ko‘tariladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har davrda yangi miqdor $1+\\frac p{100}$ ga ko‘payadi. $n$ davr uchun shu ko‘paytuvchi $n$-darajaga ko‘tariladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "murakkab foiz formulasi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "c460e12249dfdb4b74913584da12d9153c19038cf971d06610e655b2ea9a1ea2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            133,
+            134,
+            135,
+            136,
+            137
+          ],
+          "page_text_sha256": [
+            "f8ec6f70c94019fc01afba339a0bb406fded305f196a2da34d0a5716454ccbef",
+            "c460e12249dfdb4b74913584da12d9153c19038cf971d06610e655b2ea9a1ea2",
+            "ad9a99c33c9bc9520e959af8e67180235e3415660e948f30a94d679ddc9fb0de",
+            "b782ea010505ccf29f8d6dd99f7e3b44e3dbac48a58d5dbfe7bdca6fb4a767ec",
+            "ef58f352d600f5a96c75a9a42956c6fbadfba1ffa7cb11afd5f24d19ca117e48"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
