@@ -561,17 +561,19 @@
           "key": "math-10-p2-11-r1:q7",
           "phase": "independent",
           "kind": "number",
-          "prompt": "$H,G,F,S$ nuqtalar $KLMN$ tetraedrning $MN,ML,LK,KN$ qirralari o‘rtalari. $LK=18$ mm, $MN=22$ mm. $HGFS$ perimetri necha millimetr?",
+          "prompt": "$H,G,F,S$ nuqtalar $KLMN$ tetraedrning $MN,ML,LK,KN$ qirralari o‘rtalari. $NL=18$ mm, $MK=22$ mm. $HGFS$ perimetri necha millimetr?",
+          "variant_of_book_task": true,
           "answer": {
             "type": "number",
             "value": "40"
           },
           "feedback": {
             "correct": "To‘g‘ri! $P=2(9+11)=40$ mm.",
-            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+            "incorrect": "$HG$ va $FS$ kesmalar $NL$ ga, $GF$ va $SH$ kesmalar $MK$ ga parallel o‘rta chiziqlar. Har biri shu qirraning yarmiga teng."
           },
           "solution": [
-            "O‘rta chiziqlar uzunliklari $9$ va $11$ mm.",
+            "$HG$ — $MNL$ yoqning o‘rta chizig‘i: $HG=\\frac{NL}{2}=9$ mm. Xuddi shunday $FS=9$ mm.",
+            "$GF$ — $MLK$ yoqning o‘rta chizig‘i: $GF=\\frac{MK}{2}=11$ mm. Xuddi shunday $SH=11$ mm.",
             "$P=2(9+11)=40$ mm."
           ],
           "evidence": [
