@@ -94,13 +94,54 @@
               "label": "$(1;3)$"
             }
           ]
+        },
+        {
+          "id": "p107-hisoblash-muqova",
+          "kind": "image",
+          "src": "algebra-10/p107-hisoblash-muqova.webp",
+          "width": 1400,
+          "height": 841
+        },
+        {
+          "id": "p108-korsatkichli-grafiklar",
+          "kind": "image",
+          "src": "algebra-10/p108-korsatkichli-grafiklar.webp",
+          "width": 683,
+          "height": 371
+        },
+        {
+          "id": "p110-aholi",
+          "kind": "image",
+          "src": "algebra-10/p110-aholi.webp",
+          "width": 283,
+          "height": 230
+        },
+        {
+          "id": "p110-choynak",
+          "kind": "image",
+          "src": "algebra-10/p110-choynak.webp",
+          "width": 282,
+          "height": 285
+        },
+        {
+          "id": "p110-parashyut",
+          "kind": "image",
+          "src": "algebra-10/p110-parashyut.webp",
+          "width": 283,
+          "height": 286
+        },
+        {
+          "id": "p110-quyon",
+          "kind": "image",
+          "src": "algebra-10/p110-quyon.webp",
+          "width": 283,
+          "height": 241
         }
       ],
       "cards": [
         {
           "title": "Ko‘rsatkichli funksiya",
           "body": "$y=a^x$ da $a>0$ va $a\\ne1$. $x$ istalgan haqiqiy son bo‘lishi mumkin. $a^0=1$ bo‘lgani uchun grafik $(0;1)$ dan o‘tadi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 108,
@@ -120,6 +161,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p107-hisoblash-muqova"
           ]
         },
         {
@@ -144,12 +189,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p108-korsatkichli-grafiklar"
           ]
         },
         {
           "title": "O‘suvchi va kamayuvchi grafik",
           "body": "$a>1$ bo‘lganda $a^x$ o‘sadi. $0<a<1$ bo‘lganda $a^x$ kamayadi. Masalan, $3^x$ o‘sadi, $(0{,}4)^x$ kamayadi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 109,
@@ -169,6 +216,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p110-aholi",
+            "p110-choynak",
+            "p110-parashyut",
+            "p110-quyon"
           ]
         }
       ],
@@ -571,6 +625,13 @@
               "label": "$(1;0)$"
             }
           ]
+        },
+        {
+          "id": "p112-logarifmik-grafiklar",
+          "kind": "image",
+          "src": "algebra-10/p112-logarifmik-grafiklar.webp",
+          "width": 644,
+          "height": 452
         }
       ],
       "cards": [
@@ -625,7 +686,6 @@
         {
           "title": "Grafikning o‘zgarishi",
           "body": "$a>1$ da grafik o‘sadi, $0<a<1$ da kamayadi. Grafiklar ikkala holda ham $x=0$ ga yaqinlashadi. Chizmada $a=2$ va $a=\\frac12$ misollari berilgan.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 112,
@@ -645,6 +705,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p112-logarifmik-grafiklar"
           ]
         },
         {
@@ -1150,6 +1214,41 @@
             }
           ],
           "points": []
+        },
+        {
+          "id": "p116-chorva-modeli",
+          "kind": "image",
+          "src": "algebra-10/p116-chorva-modeli.webp",
+          "width": 979,
+          "height": 482
+        },
+        {
+          "id": "p117-logarifm-siljitish",
+          "kind": "image",
+          "src": "algebra-10/p117-logarifm-siljitish.webp",
+          "width": 565,
+          "height": 516
+        },
+        {
+          "id": "p117-logarifm-va-korsatkich",
+          "kind": "image",
+          "src": "algebra-10/p117-logarifm-va-korsatkich.webp",
+          "width": 486,
+          "height": 525
+        },
+        {
+          "id": "p117-quloqchin",
+          "kind": "image",
+          "src": "algebra-10/p117-quloqchin.webp",
+          "width": 529,
+          "height": 529
+        },
+        {
+          "id": "p117-turli-asosli-grafiklar",
+          "kind": "image",
+          "src": "algebra-10/p117-turli-asosli-grafiklar.webp",
+          "width": 1000,
+          "height": 476
         }
       ],
       "cards": [
@@ -1228,7 +1327,6 @@
         {
           "title": "Logarifmik grafikni siljitish",
           "body": "$y=\\lg(x-1)+2$ grafigi $y=\\lg x$ ni $1$ birlik o‘ngga, $2$ birlik yuqoriga siljitib hosil qilinadi. Tayanch nuqta $(1;0)$ dan $(2;2)$ ga ko‘chadi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 117,
@@ -1248,12 +1346,18 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p117-logarifm-siljitish",
+            "p117-logarifm-va-korsatkich",
+            "p117-quloqchin",
+            "p117-turli-asosli-grafiklar"
           ]
         },
         {
           "title": "Logarifmik model grafigi",
           "body": "Kitobdagi grafikda gorizontal o‘qda $n$ va vertikal o‘qda $t$ ko‘rsatilgan. Formula $0<n<1000$ da aniqlangan. $n$ qiymati $1000$ ga chapdan yaqinlashganda logarifm argumenti nolga yaqinlashadi.",
-          "figure": "f4",
           "evidence": [
             {
               "pdf_page": 116,
@@ -1273,6 +1377,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f4",
+            "p116-chorva-modeli"
           ]
         }
       ],
@@ -3051,6 +3159,20 @@
               "label": "$(0;1)$"
             }
           ]
+        },
+        {
+          "id": "p128-korsatkichli-tengsizlik-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p128-korsatkichli-tengsizlik-grafiklari.webp",
+          "width": 1354,
+          "height": 603
+        },
+        {
+          "id": "p129-ishoralar-oraliqlari",
+          "kind": "image",
+          "src": "algebra-10/p129-ishoralar-oraliqlari.webp",
+          "width": 574,
+          "height": 343
         }
       ],
       "cards": [
@@ -3076,6 +3198,9 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p128-korsatkichli-tengsizlik-grafiklari"
           ]
         },
         {
@@ -3125,6 +3250,9 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p129-ishoralar-oraliqlari"
           ]
         }
       ],
@@ -3541,6 +3669,13 @@
               "label": "$(1;0)$"
             }
           ]
+        },
+        {
+          "id": "p131-logarifmik-tengsizlik-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p131-logarifmik-tengsizlik-grafiklari.webp",
+          "width": 1400,
+          "height": 735
         }
       ],
       "cards": [
@@ -3566,6 +3701,9 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p131-logarifmik-tengsizlik-grafiklari"
           ]
         },
         {
