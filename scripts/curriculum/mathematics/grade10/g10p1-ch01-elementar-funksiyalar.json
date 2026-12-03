@@ -1,0 +1,5249 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p1",
+  "chapter": {
+    "id": "math-10-p1-ch01",
+    "order": 1,
+    "title": "Elementar funksiyalar"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p1-05-r1",
+      "sequence": 5,
+      "title": "Funksiya. Funksiyaning berilish usullari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Sana",
+            "Kunduzi",
+            "Kechasi"
+          ],
+          "rows": [
+            [
+              "20-yanvar",
+              "13",
+              "-2"
+            ],
+            [
+              "21-yanvar",
+              "9",
+              "-3"
+            ],
+            [
+              "22-yanvar",
+              "3",
+              "-1"
+            ],
+            [
+              "23-yanvar",
+              "4",
+              "-2"
+            ],
+            [
+              "24-yanvar",
+              "6",
+              "-3"
+            ],
+            [
+              "25-yanvar",
+              "7",
+              "-4"
+            ],
+            [
+              "26-yanvar",
+              "8",
+              "-3"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            0,
+            31
+          ],
+          "y_range": [
+            10750,
+            10900
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 10830,
+              "label": "Boshlanish"
+            },
+            {
+              "x": 1,
+              "y": 10850,
+              "label": ""
+            },
+            {
+              "x": 3,
+              "y": 10800,
+              "label": ""
+            },
+            {
+              "x": 5,
+              "y": 10800,
+              "label": ""
+            },
+            {
+              "x": 8,
+              "y": 10835,
+              "label": ""
+            },
+            {
+              "x": 9,
+              "y": 10820,
+              "label": ""
+            },
+            {
+              "x": 12,
+              "y": 10820,
+              "label": ""
+            },
+            {
+              "x": 13,
+              "y": 10835,
+              "label": ""
+            },
+            {
+              "x": 17,
+              "y": 10810,
+              "label": ""
+            },
+            {
+              "x": 18,
+              "y": 10765,
+              "label": ""
+            },
+            {
+              "x": 19,
+              "y": 10765,
+              "label": ""
+            },
+            {
+              "x": 21,
+              "y": 10860,
+              "label": ""
+            },
+            {
+              "x": 25,
+              "y": 10854,
+              "label": ""
+            },
+            {
+              "x": 28,
+              "y": 10810,
+              "label": ""
+            },
+            {
+              "x": 31,
+              "y": 10838,
+              "label": ""
+            }
+          ],
+          "caption": "Valyuta grafigining belgilangan nuqtalari, qiymatlar grafikdan chamalangan"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yagona qiymat",
+          "body": "Funksiya har bir argumentga yagona qiymat mos qo‘yadi. $y=f(x)$ yozuvida $x$ argument, $y$ esa unga mos qiymat.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "chi qonuniyat funksiya deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "818b71da67ffdf9da0062113cb6a5abf0ea838b2dd107616f1cce67a571b2270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Analitik usul",
+          "body": "Bog‘lanishni formula yoki tenglama bilan yozish analitik usul deyiladi. Masalan, $y=kx+b$ chiziqli funksiyaning formulasidir.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Funksiya berilishining analitik usuli."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "818b71da67ffdf9da0062113cb6a5abf0ea838b2dd107616f1cce67a571b2270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Jadval usuli",
+          "body": "Jadvalda argument va unga mos qiymat bir qatorda berilishi mumkin. Kunduzgi haroratni sanaga bog‘liq funksiya sifatida o‘qing.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "haftalik o‘zgarishi quyidagi jadvalda keltirilgan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "5811199800417d3935d881effdcf540f3fdea6972a38629f07d151906f9d06a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafik va matn",
+          "body": "Grafikda gorizontal o‘q argumentni, vertikal o‘q funksiya qiymatini ko‘rsatadi. Funksiyaning qoidasi so‘z bilan ham berilishi mumkin.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Ayrim amaliy ishlarda o‘zgaruvchilarning bog‘liqligi grafik usulda beriladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "5811199800417d3935d881effdcf540f3fdea6972a38629f07d151906f9d06a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Matndan formulaga",
+          "problem": "Argumentni 3 ga ko‘paytirib, 5 ni ayiring. Formulani yozing.",
+          "answer": "$f(x)=3x-5$",
+          "steps": [
+            "Argument $x$ ni 3 ga ko‘paytirsak $3x$ hosil bo‘ladi.",
+            "Undan 5 ni ayirib, $3x-5$ ni olamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Matn bilan berilgan funksiyaning analitik ko‘rinishini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "5811199800417d3935d881effdcf540f3fdea6972a38629f07d151906f9d06a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Jadvalga qiymat yozish",
+          "problem": "$g(x)=|2x+3|$ uchun $g(-3)$ ni toping.",
+          "answer": "$3$",
+          "steps": [
+            "$2(-3)+3=-3$.",
+            "$|-3|=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Berilgan funksiyalar uchun qiymatlar jadvalini to‘ldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "e21c4e8564571ffad9cd0842cbcaaf65ad493fedc08d3e4261cda5235c7a7301"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-05-r1:q1",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "Argument kvadratiga 2 ni qo‘shing. Natijani $x$ yordamida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "x^2+2",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval $x^2$ ni yozing, so‘ng 2 ni qo‘shing. $f(x)=x^2+2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Avval $x^2$ ni yozing, so‘ng 2 ni qo‘shing. $f(x)=x^2+2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Matn bilan berilgan funksiyaning analitik ko‘rinishini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "5811199800417d3935d881effdcf540f3fdea6972a38629f07d151906f9d06a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-05-r1:q2",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "Argumentdan 1 ni ayirib, keyin kvadratga ko‘taring. Natijani $x$ yordamida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "x^2-2*x+1",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(x)=(x-1)^2=x^2-2x+1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$f(x)=(x-1)^2=x^2-2x+1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Matn bilan berilgan funksiyaning analitik ko‘rinishini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "5811199800417d3935d881effdcf540f3fdea6972a38629f07d151906f9d06a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-05-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=x^2-6$ uchun $f(-3)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(-3)=(-3)^2-6=9-6=3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$f(-3)=(-3)^2-6=9-6=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Funksiyaning berilgan argumentdagi qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "e21c4e8564571ffad9cd0842cbcaaf65ad493fedc08d3e4261cda5235c7a7301"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-05-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=x^3+2x$ uchun $f(-2)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-2)^3+2(-2)=-8-4=-12$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-2)^3+2(-2)=-8-4=-12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Funksiyaning berilgan argumentdagi qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "e21c4e8564571ffad9cd0842cbcaaf65ad493fedc08d3e4261cda5235c7a7301"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-05-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=\\frac{1-2x}{3}$ uchun $f(\\frac12)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1-2\\cdot\\frac12=0$, demak $f(\\frac12)=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1-2\\cdot\\frac12=0$, demak $f(\\frac12)=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Funksiyaning berilgan argumentdagi qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "e21c4e8564571ffad9cd0842cbcaaf65ad493fedc08d3e4261cda5235c7a7301"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-05-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$h(t)=t+\\frac1t$ uchun $h(2)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $h(2)=2+\\frac12=\\frac52$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$h(2)=2+\\frac12=\\frac52$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Funksiyaning berilgan argumentdagi qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "e21c4e8564571ffad9cd0842cbcaaf65ad493fedc08d3e4261cda5235c7a7301"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-05-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi tenglama $y$ ni $x$ ning funksiyasi sifatida beradi?",
+          "options": [
+            {
+              "label": "$x=y^2$",
+              "id": "o1"
+            },
+            {
+              "label": "$3x^2-y=5$",
+              "id": "o2"
+            },
+            {
+              "label": "$2x+|y|=0$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=3x^2-5$ da har bir $x$ uchun bitta $y$ bor. Qolgan ikkitasida ayrim $x$ lar uchun ikkita $y$ chiqadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=3x^2-5$ da har bir $x$ uchun bitta $y$ bor. Qolgan ikkitasida ayrim $x$ lar uchun ikkita $y$ chiqadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Berilgan tenglamalar funksiya bo‘lishi yoki bo‘lmasligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "e21c4e8564571ffad9cd0842cbcaaf65ad493fedc08d3e4261cda5235c7a7301"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            24,
+            25,
+            26
+          ],
+          "page_text_sha256": [
+            "818b71da67ffdf9da0062113cb6a5abf0ea838b2dd107616f1cce67a571b2270",
+            "5811199800417d3935d881effdcf540f3fdea6972a38629f07d151906f9d06a1",
+            "e21c4e8564571ffad9cd0842cbcaaf65ad493fedc08d3e4261cda5235c7a7301"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-06-r1",
+      "sequence": 6,
+      "title": "Funksiyaning aniqlanish sohasi va qiymatlar to‘plami",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -4.5,
+            4.5
+          ],
+          "y_range": [
+            -2,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "x^2",
+              "label": "$y=x^2$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 4,
+              "label": "$(-2;4)$"
+            },
+            {
+              "x": -1,
+              "y": 1,
+              "label": "$(-1;1)$"
+            },
+            {
+              "x": -0.5,
+              "y": 0.25,
+              "label": "$(-\\frac12;\\frac14)$"
+            },
+            {
+              "x": 0.5,
+              "y": 0.25,
+              "label": "$(\\frac12;\\frac14)$"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "label": "$(1;1)$"
+            },
+            {
+              "x": 2,
+              "y": 4,
+              "label": "$(2;4)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            10
+          ],
+          "y_range": [
+            -5,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "3",
+              "label": "$y=3$"
+            },
+            {
+              "expr": "-4",
+              "label": "$y=-4$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 3,
+              "label": "3"
+            },
+            {
+              "x": 0,
+              "y": -4,
+              "label": "−4"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -10,
+            10
+          ],
+          "functions": [
+            {
+              "expr": "x^3",
+              "label": "$y=x^3$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": -8,
+              "label": "$(-2;-8)$"
+            },
+            {
+              "x": -1,
+              "y": -1,
+              "label": "$(-1;-1)$"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "label": "$(1;1)$"
+            },
+            {
+              "x": 2,
+              "y": 8,
+              "label": "$(2;8)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -1.5,
+            6.5
+          ],
+          "y_range": [
+            -1,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(x)",
+              "label": "$y=\\sqrt{x}$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "label": "$(1;1)$"
+            },
+            {
+              "x": 2,
+              "y": 1.4142135623730951,
+              "label": "$(2;\\sqrt2)$"
+            },
+            {
+              "x": 4,
+              "y": 2,
+              "label": "$(4;2)$"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -1,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(9-x^2)",
+              "label": "$y=\\sqrt{9-x^2}$"
+            }
+          ],
+          "points": [
+            {
+              "x": -3,
+              "y": 0,
+              "label": "$(-3;0)$"
+            },
+            {
+              "x": 0,
+              "y": 3,
+              "label": "$(0;3)$"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "label": "$(3;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -3,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "abs(x)",
+              "label": "$y=|x|$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "label": "$(1;1)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kirish va chiqish",
+          "body": "$D(f)$ argument qabul qiladigan qiymatlar to‘plami. $E(f)$ esa funksiya oladigan qiymatlar to‘plami.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Funksiyaning aniqlanish sohasi va qiymatlar to‘plami"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "f09ca8fb77ca257541706b592b7a72536881ec21341bbaeacac51ff439844044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maxrajdagi cheklov",
+          "body": "Maxrajni nolga aylantiruvchi argumentlarni aniqlanish sohasidan chiqaring.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Ratsional ifodaning maxraji nolga teng bo‘lishi mumkin emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "f09ca8fb77ca257541706b592b7a72536881ec21341bbaeacac51ff439844044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ildiz ostidagi ifoda",
+          "body": "Kvadrat ildiz osti kamida nol bo‘ladi. Ildiz maxrajda tursa, ildiz osti qat’iy musbat bo‘lishi kerak.",
+          "figure": "f4",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Kvadrat ildiz ostidagi ifoda manfiy bo‘lmaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "0a651285da75065376dccc2745ec3e6f59d2fe157980591c0b6b71a917b80fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiymatlar jadvalidan grafik",
+          "body": "Har bir tanlangan $x$ uchun $y$ ni hisoblang. Keyin $(x;y)$ nuqtalarni tekislikda belgilang.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Quyidagi funksiyalarning grafiklarini chizing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "0a651285da75065376dccc2745ec3e6f59d2fe157980591c0b6b71a917b80fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Nolga teng bo‘ladigan maxraj",
+          "problem": "$y=\\frac{1}{x^2-x}$ ning aniqlanish sohasini toping.",
+          "answer": "$(-\\infty;0)\\cup(0;1)\\cup(1;+\\infty)$",
+          "steps": [
+            "$x^2-x=x(x-1)$.",
+            "Maxraj 0 yoki 1 da nol, qolgan haqiqiy sonlar sohada qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "f09ca8fb77ca257541706b592b7a72536881ec21341bbaeacac51ff439844044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ildizli funksiyaning sohasi",
+          "problem": "$y=\\sqrt{9-x^2}$ ning aniqlanish sohasini toping.",
+          "answer": "$[-3;3]$",
+          "steps": [
+            "$9-x^2\\ge0$, ya’ni $x^2\\le9$.",
+            "Demak, $-3\\le x\\le3$."
+          ],
+          "figure": "f5",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Kvadrat ildiz ostidagi ifoda manfiy bo‘lmaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "0a651285da75065376dccc2745ec3e6f59d2fe157980591c0b6b71a917b80fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-06-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$f(x)=\\frac1{3x-6}$ uchun aniqlanish sohasiga kirmaydigan yagona sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3x-6=0$ dan $x=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3x-6=0$ dan $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "8b6fee5b7d369cc829494171dcf2a3f5e2165ebeda3c0a9c0780e896ec88b7fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-06-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$f(x)=\\frac1{x-3}$ uchun aniqlanish sohasiga kirmaydigan yagona sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x-3=0$ dan $x=3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x-3=0$ dan $x=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "8b6fee5b7d369cc829494171dcf2a3f5e2165ebeda3c0a9c0780e896ec88b7fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-06-r1:q3",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=\\sqrt{1-2x}$ ning aniqlanish sohasi qaysi?",
+          "options": [
+            {
+              "label": "$(-\\infty;\\frac12]$",
+              "id": "o1"
+            },
+            {
+              "label": "$[\\frac12;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(-\\infty;\\frac12)$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1-2x\\ge0$, demak $x\\le\\frac12$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1-2x\\ge0$, demak $x\\le\\frac12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "8b6fee5b7d369cc829494171dcf2a3f5e2165ebeda3c0a9c0780e896ec88b7fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-06-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=3x$, $2\\le x\\le6$. Qiymatlar to‘plamining eng katta sonini toping.",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘suvchi $3x$ eng katta qiymatini $x=6$ da oladi. $3\\cdot6=18$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "O‘suvchi $3x$ eng katta qiymatini $x=6$ da oladi. $3\\cdot6=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Funksiyaning aniqlanish sohasini va qiymatlar to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "8b6fee5b7d369cc829494171dcf2a3f5e2165ebeda3c0a9c0780e896ec88b7fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-06-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=5x^2+2$, $0\\le x\\le2$. Qiymatlar to‘plamining eng katta sonini toping.",
+          "answer": {
+            "type": "number",
+            "value": "22"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu oraliqda $x^2$ eng katta qiymatini 2 da oladi. $5\\cdot2^2+2=22$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bu oraliqda $x^2$ eng katta qiymatini 2 da oladi. $5\\cdot2^2+2=22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Funksiyaning aniqlanish sohasini va qiymatlar to‘plamini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "8b6fee5b7d369cc829494171dcf2a3f5e2165ebeda3c0a9c0780e896ec88b7fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-06-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=\\frac3{\\sqrt{x-4}}$ ning aniqlanish sohasi qaysi?",
+          "options": [
+            {
+              "label": "$[4;+\\infty)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(4;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(-\\infty;4)$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ildiz maxrajda turgani uchun $x-4>0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ildiz maxrajda turgani uchun $x-4>0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "8b6fee5b7d369cc829494171dcf2a3f5e2165ebeda3c0a9c0780e896ec88b7fc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-06-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$g(x)=x^3-8$ ning jadvalini tuzish uchun $g(2)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2^3-8=8-8=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2^3-8=8-8=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Berilgan funksiyalarning qiymatlar jadvalini tuzing va grafigini chizing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "52f60a9823d83d45d3c126655fd820eb4958a7df1a8e3fe389a041ea722a08aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            28,
+            29,
+            31,
+            32
+          ],
+          "page_text_sha256": [
+            "f09ca8fb77ca257541706b592b7a72536881ec21341bbaeacac51ff439844044",
+            "0a651285da75065376dccc2745ec3e6f59d2fe157980591c0b6b71a917b80fe8",
+            "8b6fee5b7d369cc829494171dcf2a3f5e2165ebeda3c0a9c0780e896ec88b7fc",
+            "52f60a9823d83d45d3c126655fd820eb4958a7df1a8e3fe389a041ea722a08aa"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-07-r1",
+      "sequence": 7,
+      "title": "Funksiyalar ustida arifmetik amallar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            0,
+            10
+          ],
+          "y_range": [
+            0,
+            12
+          ],
+          "functions": [
+            {
+              "expr": "1.4+0.55x",
+              "label": "$y=g(x)$"
+            },
+            {
+              "expr": "0.10x+0.8sin(x/1.2)+0.4sin(x/2)",
+              "label": "$y=f(x)$"
+            },
+            {
+              "expr": "1.4+0.65x+0.8sin(x/1.2)+0.4sin(x/2)",
+              "label": "$y=(f+g)(x)$"
+            }
+          ],
+          "points": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir xil argument",
+          "body": "Yig‘indi va ayirma bir xil $x$ dagi qiymatlardan tuziladi: $(f+g)(x)=f(x)+g(x)$ va $(f-g)(x)=f(x)-g(x)$.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Funksiyalar ustida arifmetik amallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "f160e46a46bd706093b03acad0affc9fec826a120f2a40d63bdde60f483f7cf2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sohalar kesishmasi",
+          "body": "Yig‘indi, ayirma va ko‘paytma ikkala funksiya ham aniqlangan joyda aniqlanadi. Sohalar kesishmasi bo‘sh bo‘lsa, umumiy argument yo‘q.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "bo‘lsa, bu amallar aniqlanmaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "f160e46a46bd706093b03acad0affc9fec826a120f2a40d63bdde60f483f7cf2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘linma",
+          "body": "$\\left(\\frac{f}{g}\\right)(x)=\\frac{f(x)}{g(x)}$. Umumiy sohadan $g(x)=0$ bo‘ladigan qiymatlarni ham chiqaring.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "funksiyalarning bo‘linmasini aniqlashda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "f160e46a46bd706093b03acad0affc9fec826a120f2a40d63bdde60f483f7cf2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafik usul",
+          "body": "Grafiklarda bitta abssissa tanlang va o‘sha joydagi ikki ordinatani qo‘shing. Shu abssissada yig‘indi grafigining ordinatasi hosil bo‘ladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Funksiyalarni grafik usulda qo‘shish."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "1eaa0bc21152adc9e88ceb9d9c25d97234e789af38d36cc0c1f193ec876f5a41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Berilgan argumentda qo‘shish",
+          "problem": "$f(x)=\\frac1{x-2}$, $g(x)=\\sqrt{x}$. $(f+g)(4)$ ni toping.",
+          "answer": "$\\frac52$",
+          "steps": [
+            "$f(4)=\\frac12$. $g(4)=2$.",
+            "$\\frac12+2=\\frac52$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "qiymatlar aniqlangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "1eaa0bc21152adc9e88ceb9d9c25d97234e789af38d36cc0c1f193ec876f5a41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yig‘indi formulasini topish",
+          "problem": "$f(x)=5x+1$ va $g(x)=-2x$. $(f+g)(x)$ ni toping.",
+          "answer": "$3x+1$",
+          "steps": [
+            "$(5x+1)+(-2x)=3x+1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Funksiyalarni qo‘shing va ayiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "1eaa0bc21152adc9e88ceb9d9c25d97234e789af38d36cc0c1f193ec876f5a41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-07-r1:q1",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "$f(x)=-3x+3$ va $g(x)=-5x+4$. $(f-g)(x)$ ni yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "2*x-1",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-3x+3-(-5x+4)=2x-1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-3x+3-(-5x+4)=2x-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Funksiyalarni qo‘shing va ayiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "1eaa0bc21152adc9e88ceb9d9c25d97234e789af38d36cc0c1f193ec876f5a41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-07-r1:q2",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "$f(x)=2x+1$ va $g(x)=-5x+3$. $(f+g)(x)$ ni yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "-3*x+4",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2x-5x=-3x$ va $1+3=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2x-5x=-3x$ va $1+3=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Funksiyalarni qo‘shing va ayiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "1eaa0bc21152adc9e88ceb9d9c25d97234e789af38d36cc0c1f193ec876f5a41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-07-r1:q3",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=-x^2$ va $g(x)=-3x+1$. $(fg)(x)$ ni yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "3*x^3-x^2",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-x^2)(-3x)+(-x^2)\\cdot1=3x^3-x^2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-x^2)(-3x)+(-x^2)\\cdot1=3x^3-x^2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Funksiyalarni ko‘paytiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "7973fdc35ae431d55a82e291b15570ed3270adedd98f82a4293e06084c2fd0e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-07-r1:q4",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=-x+3$ va $g(x)=5x+6$. $(fg)(x)$ ni yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "-5*x^2+9*x+18",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-5x^2+9x+18$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-x+3)(5x+6)=-5x^2-6x+15x+18$.",
+            "$-5x^2+9x+18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Funksiyalarni ko‘paytiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "7973fdc35ae431d55a82e291b15570ed3270adedd98f82a4293e06084c2fd0e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-07-r1:q5",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=x^2+x$ va $g(x)=x^2$. $(f-g)(x)$ ni yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "x",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x^2+x-x^2=x$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x^2+x-x^2=x$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "ularning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "7973fdc35ae431d55a82e291b15570ed3270adedd98f82a4293e06084c2fd0e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-07-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=\\sqrt{x}+\\sqrt{3-x}$ ning aniqlanish sohasini tanlang.",
+          "options": [
+            {
+              "label": "$(-\\infty;3]$",
+              "id": "o1"
+            },
+            {
+              "label": "$[0;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$[0;3]$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x\\ge0$ va $3-x\\ge0$ bir vaqtda bajarilishi kerak.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x\\ge0$ va $3-x\\ge0$ bir vaqtda bajarilishi kerak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Funksiyaning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "7973fdc35ae431d55a82e291b15570ed3270adedd98f82a4293e06084c2fd0e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-07-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=x$ va $g(x)=\\sqrt{x}$. $f/g$ ning aniqlanish sohasini tanlang.",
+          "options": [
+            {
+              "label": "$[0;+\\infty)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(0;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$(-\\infty;+\\infty)$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ildiz uchun $x\\ge0$. Maxraj nol bo‘lmasligi uchun $x=0$ chiqariladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ildiz uchun $x\\ge0$. Maxraj nol bo‘lmasligi uchun $x=0$ chiqariladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "ularning aniqlanish sohasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "7973fdc35ae431d55a82e291b15570ed3270adedd98f82a4293e06084c2fd0e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            33,
+            34,
+            35
+          ],
+          "page_text_sha256": [
+            "f160e46a46bd706093b03acad0affc9fec826a120f2a40d63bdde60f483f7cf2",
+            "1eaa0bc21152adc9e88ceb9d9c25d97234e789af38d36cc0c1f193ec876f5a41",
+            "7973fdc35ae431d55a82e291b15570ed3270adedd98f82a4293e06084c2fd0e0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-08-r1",
+      "sequence": 8,
+      "title": "Murakkab, teskari, davriy funksiyalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -1,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(x)",
+              "label": "$f(x)=\\sqrt{x}$"
+            },
+            {
+              "expr": "sqrt(2-x)",
+              "label": "$g(x)=\\sqrt{2-x}$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$(2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            6
+          ],
+          "y_range": [
+            -1,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "x",
+              "label": "$y=x$"
+            },
+            {
+              "expr": "sqrt(x-2)",
+              "label": "$y=\\sqrt{x-2}$"
+            },
+            {
+              "expr": "(x^2+2)+0*sqrt(x)",
+              "label": "$y=x^2+2,\\ x\\ge0$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 2,
+              "label": "$(0;2)$"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$(2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -1,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(sqrt(2-x))",
+              "label": "$f(g(x))$"
+            }
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$(2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            5
+          ],
+          "y_range": [
+            -1,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(2-sqrt(x))",
+              "label": "$g(f(x))$"
+            }
+          ],
+          "points": [
+            {
+              "x": 4,
+              "y": 0,
+              "label": "$(4;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            5
+          ],
+          "y_range": [
+            -1,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(sqrt(x))",
+              "label": "$f(f(x))$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            3
+          ],
+          "y_range": [
+            -1,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(2-sqrt(2-x))",
+              "label": "$g(g(x))$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 0,
+              "label": "$(-2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f7",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "x^2",
+              "label": "$y=x^2$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f8",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "x^3",
+              "label": "$y=x^3$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f9",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "1/x",
+              "label": "$y=\\frac1x$"
+            }
+          ],
+          "points": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Murakkab funksiya",
+          "body": "$f(g(x))$ ni topishda avval $g$ qoidasini, so‘ng uning qiymatiga $f$ qoidasini qo‘llang. Tartib almashsa, natija o‘zgarishi mumkin.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Funksiyalarni ketma-ket qo‘llash natijasida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "34afc8ca588932f84b8d1cf03eab62df49f62cad2f72dcec131187429b4d5ae2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskari funksiya",
+          "body": "$y=f(x)$ dan $x$ ni $y$ orqali ifodalang. Keyin $x$ va $y$ belgilarini almashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Teskari funksiya"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "2d066599d2ef2a47668cfc6441dece0774e970a7fd1403c80725743ee8715ae8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafiklarni akslantirish",
+          "body": "Funksiya va uning teskari funksiyasi grafiklari $y=x$ to‘g‘ri chizig‘iga nisbatan simmetrik. Teskari grafikdagi nuqtada koordinatalar o‘rin almashadi.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Teskari funksiyaning grafigini chizish."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "c2ea5edfee5c643bdebd78838ab3535bece5139fab7a26076fac6fdda9e82b3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Asosiy davr",
+          "body": "$f(x+T)=f(x)$ va $f(x-T)=f(x)$ bo‘ladigan eng kichik musbat $T$ son asosiy davr deyiladi. Grafik bir davrdan keyin takrorlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "asosiy davri deb yuritiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "c2ea5edfee5c643bdebd78838ab3535bece5139fab7a26076fac6fdda9e82b3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tarkibda tartib",
+          "problem": "$f(x)=x^2$, $g(x)=x-3$ bo‘lsa, $f(g(x))$ va $g(f(x))$ ni toping.",
+          "answer": "$(x-3)^2$ va $x^2-3$.",
+          "steps": [
+            "Birinchisida $x-3$ ni kvadratga oshiramiz.",
+            "Ikkinchisida $x^2$ dan 3 ni ayiramiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "murakkab funksiyalarni va ularning aniqlanish sohasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "34afc8ca588932f84b8d1cf03eab62df49f62cad2f72dcec131187429b4d5ae2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasrli funksiyaning teskarisi",
+          "problem": "$f(x)=\\frac{2x+3}{x-1}$ ga teskari funksiyani toping.",
+          "answer": "$f^{-1}(x)=\\frac{x+3}{x-2}$, $x\\ne2$.",
+          "steps": [
+            "$y(x-1)=2x+3$.",
+            "$x(y-2)=y+3$.",
+            "$x=\\frac{y+3}{y-2}$ dan belgilarni almashtiramiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Berilgan funksiyaning teskari funksiyasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "58690154c4c5d74211bfa31c7659a080f407d1adb819a7c48f8ac5fa21f9cd81"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-08-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$f(x)=2x-3$ va $g(x)=4-x^2$. $f(g(0))$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(4)=8-3=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$g(0)=4$.",
+            "$f(4)=8-3=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "ifodalarning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "d847b112ee39c7e663abd9c37dc47e8d03ecab2706a369a4f02606b78e8f4bbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-08-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$f(x)=2x-3$ va $g(x)=4-x^2$. $g(f(0))$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $g(-3)=4-9=-5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$f(0)=-3$.",
+            "$g(-3)=4-9=-5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "ifodalarning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "d847b112ee39c7e663abd9c37dc47e8d03ecab2706a369a4f02606b78e8f4bbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-08-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=2x-3$ va $g(x)=4-x^2$. $g(g(3))$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $g(-5)=4-25=-21$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$g(3)=4-9=-5$.",
+            "$g(-5)=4-25=-21$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "ifodalarning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "d847b112ee39c7e663abd9c37dc47e8d03ecab2706a369a4f02606b78e8f4bbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-08-r1:q4",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=3-x$ va $g(x)=x^2+1$. $f(g(x))$ ni ko‘phad sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "2-x^2",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(g(x))=3-(x^2+1)=2-x^2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$f(g(x))=3-(x^2+1)=2-x^2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "dan foydalanib, funksiyalarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "d847b112ee39c7e663abd9c37dc47e8d03ecab2706a369a4f02606b78e8f4bbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-08-r1:q5",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=3x+5$ funksiyaning teskarisini ko‘phad sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "x/3-5/3",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=3x+5$ dan $x=\\frac{y-5}{3}$. Demak, $f^{-1}(x)=\\frac{x-5}{3}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=3x+5$ dan $x=\\frac{y-5}{3}$. Demak, $f^{-1}(x)=\\frac{x-5}{3}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "funksiyaga teskari funksiyani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "337af6f32ae30131408610428b9935af5f82575a14f16bb43b1f885de0fd690c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-08-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=5-4x^3$ ning teskari funksiyasi qaysi?",
+          "options": [
+            {
+              "label": "$\\sqrt[3]{\\frac{x-5}{4}}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\sqrt[3]{\\frac{5-x}{4}}$",
+              "id": "o2"
+            },
+            {
+              "label": "$5-4\\sqrt[3]{x}$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kub ildiz olgach, argument bilan qiymat belgilarini almashtiramiz.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$4x^3=5-y$.",
+            "Kub ildiz olgach, argument bilan qiymat belgilarini almashtiramiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "funksiyaga teskari funksiyani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "337af6f32ae30131408610428b9935af5f82575a14f16bb43b1f885de0fd690c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-08-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=x^2$ va $g(x)=\\sqrt{x-3}$. $f(g(x))$ ning aniqlanish sohasi qaysi?",
+          "options": [
+            {
+              "label": "$(-\\infty;+\\infty)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(3;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$[3;+\\infty)$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ichki ildiz uchun $x-3\\ge0$ talab qilinadi. Kvadrat yangi cheklov qo‘ymaydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ichki ildiz uchun $x-3\\ge0$ talab qilinadi. Kvadrat yangi cheklov qo‘ymaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "funksiyalarni va ularning aniqlanish sohasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "d847b112ee39c7e663abd9c37dc47e8d03ecab2706a369a4f02606b78e8f4bbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            36,
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "page_text_sha256": [
+            "34afc8ca588932f84b8d1cf03eab62df49f62cad2f72dcec131187429b4d5ae2",
+            "2d066599d2ef2a47668cfc6441dece0774e970a7fd1403c80725743ee8715ae8",
+            "58690154c4c5d74211bfa31c7659a080f407d1adb819a7c48f8ac5fa21f9cd81",
+            "c2ea5edfee5c643bdebd78838ab3535bece5139fab7a26076fac6fdda9e82b3c",
+            "d847b112ee39c7e663abd9c37dc47e8d03ecab2706a369a4f02606b78e8f4bbe",
+            "337af6f32ae30131408610428b9935af5f82575a14f16bb43b1f885de0fd690c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-09-r1",
+      "sequence": 9,
+      "title": "Funksiya xossalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -2,
+            25
+          ],
+          "functions": [
+            {
+              "expr": "2x^2+5",
+              "label": "$f(x)=2x^2+5$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 13,
+              "label": "$(-2;13)$"
+            },
+            {
+              "x": 2,
+              "y": 13,
+              "label": "$(2;13)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            3
+          ],
+          "y_range": [
+            -15,
+            15
+          ],
+          "functions": [
+            {
+              "expr": "2x^3+5x",
+              "label": "$f(x)=2x^3+5x$"
+            }
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": -7,
+              "label": "$(-1;-7)$"
+            },
+            {
+              "x": 1,
+              "y": 7,
+              "label": "$(1;7)$"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -2.5,
+            3.5
+          ],
+          "y_range": [
+            -30,
+            45
+          ],
+          "functions": [
+            {
+              "expr": "12x^2+4x^3-3x^4",
+              "label": "$f(x)=12x^2+4x^3-3x^4$"
+            }
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": 32,
+              "label": "$(2;32)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -5,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "x^2-4",
+              "label": "$f(x)=x^2-4$"
+            },
+            {
+              "expr": "abs(x^2-4)",
+              "label": "$g(x)=|x^2-4|$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 0,
+              "label": "$(-2;0)$"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$(2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            3
+          ],
+          "y_range": [
+            -5,
+            7
+          ],
+          "functions": [
+            {
+              "expr": "x^4-4x^2",
+              "label": "$f(x)=x^4-4x^2$"
+            }
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 0,
+              "label": "$(-2;0)$"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$(2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            6
+          ],
+          "y_range": [
+            -8,
+            7
+          ],
+          "functions": [
+            {
+              "expr": "x^2-5x",
+              "label": "$f(x)=x^2-5x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 5,
+              "y": 0,
+              "label": "$(5;0)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Juft va toq funksiya",
+          "body": "Simmetrik sohada $f(-x)=f(x)$ bo‘lsa, funksiya juft. $f(-x)=-f(x)$ bo‘lsa, funksiya toq.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Juft va toq funksiyalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "06ec57cf9c51d0932dd4a7c1021a798cf9122c56190435dedcef741e756c5b86"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘suvchi va kamayuvchi",
+          "body": "$x_1<x_2$ bo‘lganda o‘suvchi funksiya uchun $f(x_1)<f(x_2)$. Kamayuvchi funksiya uchun $f(x_1)>f(x_2)$.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Funksiyalarning o‘sishi va kamayishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "06ec57cf9c51d0932dd4a7c1021a798cf9122c56190435dedcef741e756c5b86"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chegaralar",
+          "body": "Soha bo‘ylab $f(x)\\le M$ bo‘lsa, funksiya yuqoridan chegaralangan. $f(x)\\ge m$ bo‘lsa, quyidan chegaralangan.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Ham quyidan, ham yuqoridan chegaralangan funksiya"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "79d90af445793a0a36e16f355fd1b414426dd17ddaa0f8327d98c128eb333f66"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ekstremum",
+          "body": "Nuqtadagi qiymat yaqin nuqtalardagi qiymatlardan katta bo‘lsa, maksimum. Kichik bo‘lsa, minimum deyiladi.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Funksiya ekstremum nuqtalari va ekstremumlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "2405548378496e417c4ec3f95b7a90a4ee7dc40ad242fb2a2af471c3e5aa0b7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Juftlikni tekshirish",
+          "problem": "$f(x)=2x^2+5$ juftmi?",
+          "answer": "Ha, juft.",
+          "steps": [
+            "$f(-x)=2(-x)^2+5=2x^2+5$.",
+            "$f(-x)=f(x)$ bo‘lgani uchun funksiya juft."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Juft va toq funksiyalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "06ec57cf9c51d0932dd4a7c1021a798cf9122c56190435dedcef741e756c5b86"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafikning eng baland nuqtasi",
+          "problem": "$f(x)=12x^2+4x^3-3x^4$ ning eng katta qiymatini grafikdan aniqlang.",
+          "answer": "$32$",
+          "steps": [
+            "Grafikda eng baland nuqta $x=2$ da.",
+            "$f(2)=48+32-48=32$."
+          ],
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Funksiyaning eng katta qiymatini aniqlab olamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "2405548378496e417c4ec3f95b7a90a4ee7dc40ad242fb2a2af471c3e5aa0b7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$f(x)=x^4$ qanday funksiya?",
+          "options": [
+            {
+              "label": "Juft",
+              "id": "o1"
+            },
+            {
+              "label": "Toq",
+              "id": "o2"
+            },
+            {
+              "label": "Juft ham, toq ham emas",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-x)^4=x^4$, demak $f(-x)=f(x)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-x)^4=x^4$, demak $f(-x)=f(x)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Berilgan funksiyalarni juft yoki toqlikka tekshiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "2405548378496e417c4ec3f95b7a90a4ee7dc40ad242fb2a2af471c3e5aa0b7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$f(x)=x^3-x$ qanday funksiya?",
+          "options": [
+            {
+              "label": "Juft",
+              "id": "o1"
+            },
+            {
+              "label": "Toq",
+              "id": "o2"
+            },
+            {
+              "label": "Juft ham, toq ham emas",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(-x)=-x^3+x=-(x^3-x)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$f(-x)=-x^3+x=-(x^3-x)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Berilgan funksiyalarni juft yoki toqlikka tekshiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "2405548378496e417c4ec3f95b7a90a4ee7dc40ad242fb2a2af471c3e5aa0b7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-09-r1:q3",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=2x^3+5x$ uchun $f(-x)$ ni $x$ ning ko‘phadi sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "-2*x^3-5*x",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2(-x)^3+5(-x)=-2x^3-5x$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2(-x)^3+5(-x)=-2x^3-5x$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Juft va toq funksiyalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "06ec57cf9c51d0932dd4a7c1021a798cf9122c56190435dedcef741e756c5b86"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=x^2-4$ grafigining o‘qdan pastdagi qismi akslantirilsa, $g(x)=|x^2-4|$ hosil bo‘ladi. $g(0)$ ni toping.",
+          "figure": "f4",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(0)=-4$. Akslantirilgach, $g(0)=|-4|=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$f(0)=-4$. Akslantirilgach, $g(0)=|-4|=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "qanday hosil qilinganini tushuntirib bering."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "c7dbbe36ee4b3ecda9846ebbcd3a1ff52c6c65bf9c14ca82fb523f320572a3ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-09-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Grafikda $-1<x<1$ oralig‘ida joylashgan minimum nuqtaning abssissasini toping.",
+          "figure": "f3",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Funksiya chapdan $0$ gacha kamayadi, $0$ dan o‘ngda o‘sadi. Minimum $x=0$ da.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Funksiya chapdan $0$ gacha kamayadi, $0$ dan o‘ngda o‘sadi. Minimum $x=0$ da."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "funksiyaning barcha ekstremum nuqtalarini va ekstremumlarini"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "e69bd9807dc4f3a11bfda8b6813c5288ca04ba0cd11eecbd9b93ccdeeb23bfda"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-09-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Grafikda $-2<x<0$ oralig‘idagi maksimum qiymatini toping.",
+          "figure": "f3",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tepalik $x=-1$ da. $f(-1)=12-4-3=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tepalik $x=-1$ da. $f(-1)=12-4-3=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "funksiyaning barcha ekstremum nuqtalarini va ekstremumlarini"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "e69bd9807dc4f3a11bfda8b6813c5288ca04ba0cd11eecbd9b93ccdeeb23bfda"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-09-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$f(x)=x^2-5x$ ning eng kichik qiymatini toping.",
+          "figure": "f6",
+          "answer": {
+            "type": "number",
+            "value": "-25/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kvadrat $x=\\frac52$ da nol bo‘ladi. ",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x^2-5x=(x-\\frac52)^2-\\frac{25}{4}$.",
+            "Kvadrat $x=\\frac52$ da nol bo‘ladi. "
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "aniqlanish sohasini va qiymatlar to‘plamini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "e69bd9807dc4f3a11bfda8b6813c5288ca04ba0cd11eecbd9b93ccdeeb23bfda"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "page_text_sha256": [
+            "06ec57cf9c51d0932dd4a7c1021a798cf9122c56190435dedcef741e756c5b86",
+            "79d90af445793a0a36e16f355fd1b414426dd17ddaa0f8327d98c128eb333f66",
+            "2405548378496e417c4ec3f95b7a90a4ee7dc40ad242fb2a2af471c3e5aa0b7f",
+            "c7dbbe36ee4b3ecda9846ebbcd3a1ff52c6c65bf9c14ca82fb523f320572a3ef",
+            "e69bd9807dc4f3a11bfda8b6813c5288ca04ba0cd11eecbd9b93ccdeeb23bfda"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-10-r1",
+      "sequence": 10,
+      "title": "Funksiya grafiklari ustida sodda almashtirishlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -6,
+            6
+          ],
+          "y_range": [
+            -1,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "x^2",
+              "label": "$f(x)=x^2$"
+            },
+            {
+              "expr": "(x+4)^2",
+              "label": "$g(x)=(x+4)^2$"
+            },
+            {
+              "expr": "(x-2)^2",
+              "label": "$h(x)=(x-2)^2$"
+            }
+          ],
+          "points": [
+            {
+              "x": -4,
+              "y": 0,
+              "label": "$(-4;0)$"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$(2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            6
+          ],
+          "y_range": [
+            -3,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "x^2",
+              "label": "$y=x^2$"
+            },
+            {
+              "expr": "x^2+3",
+              "label": "$y=x^2+3$"
+            },
+            {
+              "expr": "x^2-2",
+              "label": "$y=x^2-2$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 3,
+              "label": "$(0;3)$"
+            },
+            {
+              "x": 0,
+              "y": -2,
+              "label": "$(0;-2)$"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            4
+          ],
+          "y_range": [
+            -2,
+            3
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(x)",
+              "label": "$y=\\sqrt{x}$"
+            },
+            {
+              "expr": "sqrt(-x)",
+              "label": "$y=\\sqrt{-x}$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "graph",
+          "x_range": [
+            -4,
+            5
+          ],
+          "y_range": [
+            -2,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "x^2",
+              "label": "$y=x^2$"
+            },
+            {
+              "expr": "3x^2",
+              "label": "$y=3x^2$"
+            },
+            {
+              "expr": "x^2/3",
+              "label": "$y=\\frac13x^2$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            7
+          ],
+          "y_range": [
+            -5,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "x^2",
+              "label": "$y=x^2$"
+            },
+            {
+              "expr": "(x-3)^2",
+              "label": "$y=(x-3)^2$"
+            },
+            {
+              "expr": "-2(x-3)^2",
+              "label": "$y=-2(x-3)^2$"
+            },
+            {
+              "expr": "1-2(x-3)^2",
+              "label": "$y=1-2(x-3)^2$"
+            }
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": 1,
+              "label": "$(3;1)$"
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "kind": "graph",
+          "x_range": [
+            -3,
+            5
+          ],
+          "y_range": [
+            -1,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "x^2",
+              "label": "$f(x)=x^2$"
+            },
+            {
+              "expr": "(x-2)^2",
+              "label": "$g(x)$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "$(2;0)$"
+            }
+          ]
+        },
+        {
+          "id": "f7",
+          "kind": "graph",
+          "x_range": [
+            -2,
+            10
+          ],
+          "y_range": [
+            -1,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(x)",
+              "label": "$y=\\sqrt{x}$"
+            },
+            {
+              "expr": "sqrt(x-3)",
+              "label": "$y=\\sqrt{x-3}$"
+            },
+            {
+              "expr": "sqrt(x-3)+4",
+              "label": "$y=\\sqrt{x-3}+4$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "$(0;0)$"
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "label": "$(3;0)$"
+            },
+            {
+              "x": 3,
+              "y": 4,
+              "label": "$(3;4)$"
+            }
+          ]
+        },
+        {
+          "id": "f8",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -4,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "abs(x)-1",
+              "label": "$y=|x|-1$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f9",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -4,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "abs(x+1)",
+              "label": "$y=|x+1|$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f10",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -5,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "-abs(x)",
+              "label": "$y=-|x|$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f11",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -4,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "abs(x-1)",
+              "label": "$y=|x-1|$"
+            }
+          ],
+          "points": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Gorizontal siljitish",
+          "body": "$y=f(x-h)$ uchun grafik $h$ birlik o‘ngga siljiydi, agar $h>0$. $h<0$ bo‘lsa, grafik $|h|$ birlik chapga siljiydi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Funksiya grafigini siljitish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "ae69ea21e7b7dfb32f5973708cdb04ee78869d6eab7ea65d4bc1db2d85ad3bb4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vertikal siljitish",
+          "body": "$f(x)+k$ har bir ordinataga $k$ ni qo‘shadi. $k>0$ da grafik yuqoriga, $k<0$ da pastga siljiydi.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Vertikal siljitish."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "eed136355db4fe0703450da44a7491c1e7bbc89e5f0020a352a0dfb0b299b930"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Siqish va cho‘zish",
+          "body": "$kf(x)$ ordinatalarni $k$ ga ko‘paytiradi. $f(mx)$ da eski abssissa yangi grafikda $m$ ga bo‘linadi, bunda $m\\ne0$.",
+          "figure": "f4",
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Funksiya grafiklarini siqish, cho‘zish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "4b0cdbaf4aeeaaa13047c7bfa1357a3bf455df59d4dda96504e9fc05a43b44df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Akslantirish",
+          "body": "$-f(x)$ grafikni $Ox$ o‘qiga nisbatan akslantiradi. $f(-x)$ grafikni $Oy$ o‘qiga nisbatan akslantiradi.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Grafiklarni akslantirish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "4b0cdbaf4aeeaaa13047c7bfa1357a3bf455df59d4dda96504e9fc05a43b44df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Chapga va o‘ngga",
+          "problem": "$f(x)=x^2$ dan $g(x)=(x+4)^2$ va $h(x)=(x-2)^2$ qanday hosil bo‘ladi?",
+          "answer": "$g$ uchun 4 birlik chapga. $h$ uchun 2 birlik o‘ngga.",
+          "steps": [
+            "$g(x)=f(x+4)$ da uchi $(-4;0)$ ga o‘tadi.",
+            "$h(x)=f(x-2)$ da uchi $(2;0)$ ga o‘tadi."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Gorizontal siljitish."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "ae69ea21e7b7dfb32f5973708cdb04ee78869d6eab7ea65d4bc1db2d85ad3bb4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uchta almashtirish",
+          "problem": "$f(x)=1-2(x-3)^2$ ni $y=x^2$ dan hosil qiling.",
+          "answer": "O‘ngga 3 birlik, vertikal $-2$ ga ko‘paytirish, yuqoriga 1 birlik.",
+          "steps": [
+            "$x^2\\to(x-3)^2$.",
+            "$(x-3)^2\\to-2(x-3)^2$.",
+            "$-2(x-3)^2\\to1-2(x-3)^2$."
+          ],
+          "figure": "f5",
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "Siljitish, vertikal cho‘zish va akslantirishning kombinatsiyasi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "540b835e9d81a1802d2697330b2de99566342e9ed30088410d07d2f8957db852"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-10-r1:q1",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "$f(x)=x^2$ grafigini 3 birlik pastga siljiting. Natijani ko‘phad sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "x^2-3",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ordinatadan 3 ni ayiramiz. $y=x^2-3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ordinatadan 3 ni ayiramiz. $y=x^2-3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Yakuniy funksiyaning formulasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-10-r1:q2",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "$f(x)=x^3$ grafigini 5 birlik yuqoriga siljiting. Natijani ko‘phad sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "x^3+5",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ordinataga 5 qo‘shamiz. $y=x^3+5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ordinataga 5 qo‘shamiz. $y=x^3+5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Yakuniy funksiyaning formulasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-10-r1:q3",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=x^2$ grafigini 2 birlik chapga siljiting va $Ox$ ga nisbatan akslantiring. Natijani ko‘phad sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "-x^2-4*x-4",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Akslantirish: $-(x+2)^2=-x^2-4x-4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chapga: $(x+2)^2$.",
+            "Akslantirish: $-(x+2)^2=-x^2-4x-4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Yakuniy funksiyaning formulasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-10-r1:q4",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$f(x)=x^2$ grafigini vertikal 2 baravar cho‘zib, 2 birlik pastga va 3 birlik o‘ngga siljiting. Natijani ko‘phad sifatida yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "2*x^2-12*x+16",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qavsni ochsak $2x^2-12x+16$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2x^2\\to2x^2-2\\to2(x-3)^2-2$.",
+            "Qavsni ochsak $2x^2-12x+16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Yakuniy funksiyaning formulasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=\\sqrt{x}$ grafigini 2 birlik chapga siljiting. Yangi funksiya qaysi?",
+          "options": [
+            {
+              "label": "$\\sqrt{x-2}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\sqrt{x}+2$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\sqrt{x+2}$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chapga siljitishda $x$ o‘rniga $x+2$ qo‘yiladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chapga siljitishda $x$ o‘rniga $x+2$ qo‘yiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Yakuniy funksiyaning formulasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-10-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$f(x)=|x|$ grafigini 2 birlik chapga va 5 birlik pastga siljiting. Yangi funksiya qaysi?",
+          "options": [
+            {
+              "label": "$|x-2|-5$",
+              "id": "o1"
+            },
+            {
+              "label": "$|x+2|-5$",
+              "id": "o2"
+            },
+            {
+              "label": "$|x+2|+5$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chapga siljitish $|x+2|$ ni, pastga siljitish $|x+2|-5$ ni beradi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chapga siljitish $|x+2|$ ni, pastga siljitish $|x+2|-5$ ni beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Yakuniy funksiyaning formulasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-10-r1:q7",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Grafikdagi $g$ egri chiziq $f(x)=x^2$ dan faqat gorizontal siljish bilan hosil qilingan. $g(x)$ ni yozing.",
+          "figure": "f6",
+          "answer": {
+            "type": "expression",
+            "value": "x^2-4*x+4",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $g(x)=(x-2)^2=x^2-4x+4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Parabola uchi $(0;0)$ dan $(2;0)$ ga siljigan.",
+            "$g(x)=(x-2)^2=x^2-4x+4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "formulasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            48,
+            49,
+            51,
+            52,
+            55
+          ],
+          "page_text_sha256": [
+            "ae69ea21e7b7dfb32f5973708cdb04ee78869d6eab7ea65d4bc1db2d85ad3bb4",
+            "eed136355db4fe0703450da44a7491c1e7bbc89e5f0020a352a0dfb0b299b930",
+            "4b0cdbaf4aeeaaa13047c7bfa1357a3bf455df59d4dda96504e9fc05a43b44df",
+            "540b835e9d81a1802d2697330b2de99566342e9ed30088410d07d2f8957db852",
+            "c32e5894e428a4a04991148de6371b6395ca8b07f26bf6726e11ae6cad612642"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-11-r1",
+      "sequence": 11,
+      "title": "Chiziqli va kvadratik modellashtirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            0,
+            13
+          ],
+          "y_range": [
+            0,
+            7
+          ],
+          "functions": [
+            {
+              "expr": "(9-1.5x)/1.8",
+              "label": "$1{,}5x_1+1{,}8x_2=9$"
+            },
+            {
+              "expr": "(21-3x)/4",
+              "label": "$3x_1+4x_2=21$"
+            },
+            {
+              "expr": "(12-x)/3",
+              "label": "$x_1+3x_2=12$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "O"
+            },
+            {
+              "x": 6,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 2,
+              "y": 3.3333333333333335,
+              "label": "B"
+            },
+            {
+              "x": 0,
+              "y": 4,
+              "label": "C"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            7
+          ],
+          "y_range": [
+            -1,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "4-2x/3",
+              "label": "$y=4-\\frac23x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 6,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": 4,
+              "label": "B"
+            },
+            {
+              "x": 4,
+              "y": 3,
+              "label": "C"
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "graph",
+          "x_range": [
+            0,
+            20
+          ],
+          "y_range": [
+            0,
+            110
+          ],
+          "functions": [
+            {
+              "expr": "-x^2+20x",
+              "label": "$P(x)=-x^2+20x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 10,
+              "y": 100,
+              "label": "$(10;100)$"
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "table",
+          "header": [
+            "$x$",
+            "$y$"
+          ],
+          "rows": [
+            [
+              "0",
+              "5"
+            ],
+            [
+              "1",
+              "10"
+            ],
+            [
+              "3",
+              "20"
+            ],
+            [
+              "4",
+              "25"
+            ],
+            [
+              "6",
+              "35"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘zgaruvchilar",
+          "body": "Avval nimani topishingizni belgilang. Masalan, $x_1$ tikiladigan shimlar soni, $x_2$ yubkalar soni bo‘lsin.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Masalaning matematik modelini quramiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "714e4b1dd93f5b2bb2b6b96a232b658d3c2ffb4b86877409f88d8d28db4cab19"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chiziqli bog‘lanish",
+          "body": "Boshlang‘ich miqdor va har birlikdagi o‘zgarmas o‘zgarish $y=kx+b$ ko‘rinishida yoziladi. $b$ boshlang‘ich miqdor, $k$ o‘zgarish tezligi.",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Qo‘yilgan masalani chiziqli model shakliga olib kelish jarayoni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "dbc6ba1a504d6126f7feac46ff6c4be6a4da8b02cf46cbbb428625d21769ec67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadratik model",
+          "body": "Masofani minimallashtirishda berilgan chiziqdagi nuqtadan belgilangan nuqtagacha masofani ifodalang. Masofa formulasida koordinatalar ayirmalarining kvadratlari qatnashadi.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "kvadratik modellar deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "d9519eed5874e4d2aa29104b81a0b76146c208e129658bb6042144ec3058dd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parabolaning maksimumi",
+          "body": "Kvadrat modelda katta daromadni topish uchun parabola uchining ordinatasini hisoblang, agar parabola pastga ochilgan bo‘lsa.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Eng katta daromad necha so‘mga teng?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yo‘lning tenglamasi",
+          "problem": "Yo‘l $(6;0)$ va $(0;4)$ nuqtalardan o‘tadi. Tenglamasini toping.",
+          "answer": "$y=-\\frac23x+4$",
+          "steps": [
+            "$(0;4)$ dan $b=4$.",
+            "$(6;0)$ dan $6k+4=0$, ya’ni $k=-\\frac23$."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "to‘g‘ri chiziq tenglamasi tuziladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "d9519eed5874e4d2aa29104b81a0b76146c208e129658bb6042144ec3058dd84"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Eng katta daromad",
+          "problem": "$P(x)=-x^2+20x$ bo‘lsa, Jasminaning eng katta daromadini toping.",
+          "answer": "100 so‘m",
+          "steps": [
+            "$P(x)=100-(x-10)^2$.",
+            "Kvadrat $x=10$ da nol. Eng katta daromad 100 so‘m."
+          ],
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Eng katta daromad"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-11-r1:q1",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "Velosiped ijarasi uchun boshlang‘ich to‘lov 10 000 so‘m va soatiga 5000 so‘m. $x$ soat uchun to‘lov formulasini yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "5000*x+10000",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Boshlang‘ich to‘lovga soatlar uchun $5000x$ qo‘shiladi. $5000x+10000$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Boshlang‘ich to‘lovga soatlar uchun $5000x$ qo‘shiladi. $5000x+10000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "chiziqli modelini burchak koeffitsiyenti bilan yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-11-r1:q2",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "Ustaxonaning bazaviy to‘lovi 50 000 so‘m, soatiga 15 000 so‘m. $x$ soat uchun to‘lov formulasini yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "15000*x+50000",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Soatlar uchun $15000x$ qo‘shiladi. Model $15000x+50000$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Soatlar uchun $15000x$ qo‘shiladi. Model $15000x+50000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "chiziqli modelini burchak koeffitsiyenti bilan yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-11-r1:q3",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "Uzunligi 30 cm bo‘lgan sham har soatda 1,4 cm qisqaradi. Sham yonib turganda $x$ soatdan keyingi uzunlik formulasini yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "30-7*x/5",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x$ soatda $1{,}4x$ cm kamayadi. Model $30-1{,}4x$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x$ soatda $1{,}4x$ cm kamayadi. Model $30-1{,}4x$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "chiziqli modelini burchak koeffitsiyenti bilan yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-11-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jadvaldagi qiymatlar orasidagi bog‘lanishni tanlang.",
+          "figure": "f4",
+          "options": [
+            {
+              "label": "$y=5x+5$",
+              "id": "o1"
+            },
+            {
+              "label": "$y=5x$",
+              "id": "o2"
+            },
+            {
+              "label": "$y=5x^2+5$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=0$ da $y=5$. $x$ har bir birlikka oshganda $y$ 5 ga ortadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=0$ da $y=5$. $x$ har bir birlikka oshganda $y$ 5 ga ortadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Berilgan jadvaldagi funksiya chiziqli yoki kvadratik ekanini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-11-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Malika Umidadan ikki baravar ko‘p, Aziza Umidadan 10 minut ko‘p vaqt sarflaydi. Uchalasi jami 90 minut sarflaydi. Malika necha minut sarflaydi?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4x=80$ va $x=20$. Malika $2x=40$ minut.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Umida $x$ minut sarflasa, $x+2x+(x+10)=90$.",
+            "$4x=80$ va $x=20$. Malika $2x=40$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Malika xonasini tozalashi uchun qancha vaqt sarflaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-11-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$P(x)=-x^2+20x$ bo‘yicha eng katta daromad uchun nechta ko‘ylak tikish kerak?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kvadrat $x=10$ da nol bo‘ladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$P(x)=100-(x-10)^2$.",
+            "Kvadrat $x=10$ da nol bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Eng katta daromad olish uchun u qancha ko‘ylak tikish kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-11-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "2005-yilda Zarafshonda taxminan 55 000 kishi yashagan, keyin yiliga taxminan 2000 kishiga ortgan. Model bo‘yicha 2010-yilda aholi qancha?",
+          "answer": {
+            "type": "number",
+            "value": "65000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $55000+5\\cdot2000=65000$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2010-2005=5$ yil.",
+            "$55000+5\\cdot2000=65000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "2010 yilda Zarafshon aholisi qancha bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            57,
+            58,
+            59,
+            60
+          ],
+          "page_text_sha256": [
+            "714e4b1dd93f5b2bb2b6b96a232b658d3c2ffb4b86877409f88d8d28db4cab19",
+            "dbc6ba1a504d6126f7feac46ff6c4be6a4da8b02cf46cbbb428625d21769ec67",
+            "d9519eed5874e4d2aa29104b81a0b76146c208e129658bb6042144ec3058dd84",
+            "dfbd1da9aacb2b42e8a75ce2529bf8d8ad91d1ee2b3514d3352e0f042b7ca285"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-12-r1",
+      "sequence": 12,
+      "title": "Loyiha ishi. Munosabatlar va funksiyalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Kirish",
+            "Chiqish"
+          ],
+          "rows": [
+            [
+              "1",
+              "10"
+            ],
+            [
+              "2",
+              "20"
+            ],
+            [
+              "3",
+              "30"
+            ],
+            [
+              "4",
+              "30"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "table",
+          "header": [
+            "Kirish",
+            "Chiqish"
+          ],
+          "rows": [
+            [
+              "7",
+              "15"
+            ],
+            [
+              "7",
+              "17"
+            ],
+            [
+              "8",
+              "18"
+            ],
+            [
+              "9",
+              "19"
+            ]
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "table",
+          "header": [
+            "Bitiruv yili",
+            "Bitiruvchilar soni"
+          ],
+          "rows": [
+            [
+              "2018",
+              "2"
+            ],
+            [
+              "2019",
+              "12"
+            ],
+            [
+              "2020",
+              "18"
+            ],
+            [
+              "2021",
+              "7"
+            ],
+            [
+              "2022",
+              "1"
+            ]
+          ]
+        },
+        {
+          "id": "f4",
+          "kind": "table",
+          "header": [
+            "Bo‘y",
+            "Vazn"
+          ],
+          "rows": [
+            [
+              "182 cm",
+              "82 kg"
+            ],
+            [
+              "152 cm",
+              "72 kg"
+            ],
+            [
+              "152 cm",
+              "54 kg"
+            ],
+            [
+              "160 cm",
+              "65 kg"
+            ],
+            [
+              "178 cm",
+              "80 kg"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tartiblangan juftliklar",
+          "body": "Munosabatni $(x;y)$ juftliklar bilan yozing. Birinchi son kirish, ikkinchi son chiqish.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "bu tartiblangan juftliklarning har qanday to‘plami."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "3548223c0f5e8e3f8370bd35e52449608d92042b59bb83ad5ee9a9086e9638cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Funksiyani tekshirish",
+          "body": "Har bir kirish uchun aynan bitta chiqish bo‘lsa, munosabat funksiya bo‘ladi. Bir nechta kirish bir xil chiqishga mos kelishi mumkin.",
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "har bir kirish uchun aynan bitta chiqish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "3548223c0f5e8e3f8370bd35e52449608d92042b59bb83ad5ee9a9086e9638cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kirishlar va chiqishlar",
+          "body": "Aniqlanish sohasi barcha kirishlardan, qiymatlar to‘plami barcha chiqishlardan tuziladi. Bir xil chiqishni to‘plamda bir marta yozing.",
+          "figure": "f3",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "qiymatlar sohasidir."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "3548223c0f5e8e3f8370bd35e52449608d92042b59bb83ad5ee9a9086e9638cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bitta kirishga ikkita chiqish",
+          "problem": "Jadvaldagi moslik funksiyami?",
+          "answer": "Yo‘q.",
+          "steps": [
+            "Kirish 7 ga 15 va 17 chiqishlar mos kelgan.",
+            "Shuning uchun bitta kirishga bitta chiqish sharti bajarilmaydi."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Quyidagi muvofiqlik funksiya ekanligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "3548223c0f5e8e3f8370bd35e52449608d92042b59bb83ad5ee9a9086e9638cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tenglamani funksiya sifatida yozish",
+          "problem": "$2x+7y=11$ tenglama $y$ ni $x$ ning funksiyasi sifatida beradimi?",
+          "answer": "Ha, $y=\\frac{11-2x}{7}$.",
+          "steps": [
+            "$7y=11-2x$.",
+            "7 ga bo‘lsak, har bir $x$ uchun yagona $y$ hosil bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "munosabat funksiya ekanligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "c39c41fa05be3d43d3a80d84037ead4e46207d8fabd2a5115bd61f7c6d73134c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-12-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi juftliklar to‘plami $A=\\{1,2,3,4\\}$ dan $B=\\{-1,0,1\\}$ ga funksiya beradi?",
+          "options": [
+            {
+              "label": "$\\{(1;0),(2;-1),(3;0),(4;1)\\}$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\{(1;0),(2;-1),(3;0),(3;-1),(4;0)\\}$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\{(1;0),(2;-1),(3;0)\\}$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtta kirishning har biri aynan bitta chiqishga ega.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "To‘rtta kirishning har biri aynan bitta chiqishga ega."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Quyida berilgan munosabat A dan B ga bo‘lgan funksiya- mi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "3548223c0f5e8e3f8370bd35e52449608d92042b59bb83ad5ee9a9086e9638cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-12-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi shart $y$ ni $x$ ning funksiyasi sifatida beradi?",
+          "options": [
+            {
+              "label": "$x=y^2$",
+              "id": "o1"
+            },
+            {
+              "label": "$x\\le y$",
+              "id": "o2"
+            },
+            {
+              "label": "$y=x^2$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir $x$ ning kvadrati yagona. $x=y^2$ da $x=1$ uchun ikkitadan, $x\\le y$ da ko‘p chiqish bor.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har bir $x$ ning kvadrati yagona. $x=y^2$ da $x=1$ uchun ikkitadan, $x\\le y$ da ko‘p chiqish bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "munosabat funksiya ekanligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "c39c41fa05be3d43d3a80d84037ead4e46207d8fabd2a5115bd61f7c6d73134c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-12-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2x+7y=11$ munosabat funksiyadir. $x=2$ uchun chiqishni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7y=11-4=7$, demak $y=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$7y=11-4=7$, demak $y=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "munosabat funksiya ekanligini aniqlang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "c39c41fa05be3d43d3a80d84037ead4e46207d8fabd2a5115bd61f7c6d73134c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-12-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=x^2$ funksiyasida $x=-3$ uchun chiqishni toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-3)^2=9$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-3)^2=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "munosabat funksiya ekanligini aniqlang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "c39c41fa05be3d43d3a80d84037ead4e46207d8fabd2a5115bd61f7c6d73134c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-12-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvaldagi moslikning qiymatlar to‘plamida nechta turli son bor?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiqishlar $10,20,30$. Takrorlangan 30 bir marta sanaladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chiqishlar $10,20,30$. Takrorlangan 30 bir marta sanaladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Quyidagi muvofiqlik funksiya ekanligini aniqlang."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "3548223c0f5e8e3f8370bd35e52449608d92042b59bb83ad5ee9a9086e9638cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-12-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvaldagi yil va bitiruvchilar soni munosabatining aniqlanish sohasida nechta yil bor?",
+          "figure": "f3",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2018-yildan 2022-yilgacha beshta turli yil berilgan.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "2018-yildan 2022-yilgacha beshta turli yil berilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Quyidagi ma‘lumotlar maktabning 10-sinf o‘quvchilaridan to‘plangan."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "c39c41fa05be3d43d3a80d84037ead4e46207d8fabd2a5115bd61f7c6d73134c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-12-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘y va vazn jadvalida 152 cm bo‘yga nechta turli vazn mos keladi?",
+          "figure": "f4",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 152 cm ga 72 kg va 54 kg mos. Demak, ikki xil chiqish bor.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "152 cm ga 72 kg va 54 kg mos. Demak, ikki xil chiqish bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Quyidagi ma‘lumotlar maktabning 10-sinf o‘quvchilaridan to‘plangan."
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "c39c41fa05be3d43d3a80d84037ead4e46207d8fabd2a5115bd61f7c6d73134c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            61,
+            62
+          ],
+          "page_text_sha256": [
+            "3548223c0f5e8e3f8370bd35e52449608d92042b59bb83ad5ee9a9086e9638cd",
+            "c39c41fa05be3d43d3a80d84037ead4e46207d8fabd2a5115bd61f7c6d73134c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
