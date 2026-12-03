@@ -73,8 +73,23 @@ def fingerprint(document) -> str:
     ).hexdigest()
 
 
+_FILE = re.compile(r"g(\d+)p(\d)-ch(\d+)-")
+
+
 def _files():
-    return sorted(DIRECTORY.glob("grade*/g*p*-ch*.json"))
+    """Lesson files in learning order: by chapter number, then book part.
+
+    Grades 5-7 number chapters on across parts (part 2 starts at chapter 7),
+    so this is their book order. Grade 10 has two books, Algebra (p1) and
+    Geometriya (p2), taught side by side: their chapters interleave instead
+    of every geometry lesson waiting behind the whole algebra book."""
+    def order(path):
+        match = _FILE.match(path.name)
+        if not match:
+            raise ValueError(f"math_bad_file_name:{path.name}")
+        grade, part, chapter = (int(group) for group in match.groups())
+        return grade, chapter, part, path.name
+    return sorted(DIRECTORY.glob("grade*/g*p*-ch*.json"), key=order)
 
 
 @lru_cache(maxsize=1)

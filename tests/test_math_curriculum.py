@@ -291,6 +291,22 @@ def test_served_lessons_carry_no_control_characters_in_formulas():
     assert len(corrupted) <= 1, corrupted
 
 
+def test_two_book_grades_interleave_by_chapter_and_old_grades_keep_book_order(tmp_path, monkeypatch):
+    from services import math_curriculum
+    names = ["grade5/g5p2-ch07-a.json", "grade5/g5p1-ch01-a.json", "grade5/g5p1-ch06-a.json",
+             "grade10/g10p2-ch01-a.json", "grade10/g10p1-ch00-a.json", "grade10/g10p1-ch02-a.json",
+             "grade10/g10p1-ch01-a.json", "grade10/g10p2-ch02-a.json"]
+    for name in names:
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_text("{}", encoding="utf-8")
+    monkeypatch.setattr(math_curriculum, "DIRECTORY", tmp_path)
+    order = [p.name for p in math_curriculum._files()]
+    assert [n for n in order if n.startswith("g5")] == ["g5p1-ch01-a.json", "g5p1-ch06-a.json", "g5p2-ch07-a.json"]
+    assert [n for n in order if n.startswith("g10")] == [
+        "g10p1-ch00-a.json", "g10p1-ch01-a.json", "g10p2-ch01-a.json",
+        "g10p1-ch02-a.json", "g10p2-ch02-a.json"]
+
+
 @pytest.mark.parametrize("text, true", [
     (r"$720 = 2^4 \cdot 3^2 \cdot 5$", True),
     ("$720 = 2 * 360 = 4 * 180$", True),
