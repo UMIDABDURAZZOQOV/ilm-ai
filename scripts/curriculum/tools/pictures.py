@@ -84,40 +84,110 @@ def render_clean(pdf, number, box, dpi=DPI):
     return Image.fromarray(merged)
 
 
+def _decoration(raw_rect, page, area):
+    """Page design rather than a picture: margin strips, headers, footers and
+    backgrounds touch or cross the page edge, or cover much of the page."""
+    w, h = page.rect.width, page.rect.height
+    r = pymupdf.Rect(raw_rect)
+    touches = r.x0 <= 3 or r.y0 <= 3 or r.x1 >= w - 3 or r.y1 >= h - 3
+    clipped = r & page.rect
+    return touches or clipped.width * clipped.height > 0.45 * area
+
+
 def regions(page):
-    """Picture regions: images and drawings grown to take in nearby short labels."""
+    """Picture regions on a page, one per picture.
+
+    Each embedded image is its own region (photos side by side stay apart).
+    Vector drawings form diagram regions; lines drawn over a photo join that
+    photo. Page decoration is ignored. Short labels next to a region join it."""
     area = page.rect.width * page.rect.height
-    rects = []
+    # Text blocks: short ones are picture labels ("1", "b", "Nerv hujayrasi");
+    # long ones are body text, titles or captions of the page.
+    labels, prose = [], []
+    for block in page.get_text("rawdict")["blocks"]:
+        lines = [line for line in block.get("lines", []) if not _is_watermark(line)]
+        text = " ".join("".join(c["c"] for s in line["spans"] for c in s["chars"]).strip() for line in lines).strip()
+        if not text:
+            continue
+        sizes = [s["size"] for line in lines for s in line["spans"]]
+        if len(text) <= 40 and max(sizes) <= 14:
+            # Each span is its own label: "13      14      15" printed as one
+            # line under three figures must not join them.
+            for line in lines:
+                for span in line["spans"]:
+                    r = pymupdf.Rect(span["bbox"])
+                    span_text = "".join(c["c"] for c in span["chars"]).strip()
+                    if span_text and r.width < 140 and r.height < 40:
+                        labels.append(r)
+        else:
+            rect = pymupdf.Rect(lines[0]["bbox"])
+            for line in lines[1:]:
+                rect |= pymupdf.Rect(line["bbox"])
+            prose.append(rect)
+    images = []
     for info in page.get_image_info():
         r = pymupdf.Rect(info["bbox"]) & page.rect
-        if r.width > 40 and r.height > 30 and r.width * r.height < 0.92 * area:
-            rects.append(r)
+        if r.width <= 40 or r.height <= 30 or _decoration(info["bbox"], page, area):
+            continue
+        # A banner or panel with body text printed on it is layout, not a picture.
+        if any((r & p).get_area() > 0.6 * p.get_area() for p in prose):
+            continue
+        images.append(r)
+    strokes = []
     for drawing in page.get_drawings():
-        r = pymupdf.Rect(drawing["rect"]) & page.rect
-        # Skip page frames and long rules; keep shapes and diagrams.
-        if r.width * r.height > 0.6 * area or (min(r.width, r.height) < 2 and max(r.width, r.height) > 0.5 * page.rect.width):
+        raw = pymupdf.Rect(drawing["rect"])
+        r = raw & page.rect
+        if _decoration(raw, page, area):
             continue
-        if r.width > 6 or r.height > 6:
-            rects.append(r)
-    merged = _merge(rects, gap=10)
-    labels = []
-    for block in page.get_text("rawdict")["blocks"]:
-        for line in block.get("lines", []):
-            text = "".join(c["c"] for s in line["spans"] for c in s["chars"]).strip()
-            if text and len(text) <= 45 and not _is_watermark(line):
-                labels.append(pymupdf.Rect(line["bbox"]))
-    grown = []
-    for r in merged:
-        if r.width < 60 or r.height < 40:
+        # A long thin rule or a big filled panel behind text is layout, not a diagram.
+        if min(r.width, r.height) < 2 and max(r.width, r.height) > 0.5 * page.rect.width:
             continue
-        box = pymupdf.Rect(r)
-        for _ in range(3):  # labels next to labels ("A", then "Nerv hujayrasi")
-            for label in labels:
-                near = pymupdf.Rect(box.x0 - 14, box.y0 - 14, box.x1 + 14, box.y1 + 14)
-                if near.intersects(label):
-                    box |= label
-        grown.append(box & page.rect)
-    return sorted(_merge(grown, gap=4), key=lambda r: (round(r.y0 / 20), r.x0))
+        if drawing.get("fill") is not None and r.width * r.height > 0.08 * area:
+            continue
+        if r.width > 3 or r.height > 3:
+            strokes.append(r)
+    # Text boxes, highlight panels and table grids are strokes that frame body
+    # text: drop them first, so a diagram inside a table cell stands alone.
+    def framing(r):
+        covered = sum((r & p).get_area() for p in prose)
+        return covered > 0.4 * max(r.get_area(), 1)
+
+    strokes = [s for s in strokes if not (framing(s) and s.get_area() > 2000)]
+    diagrams = []
+    for cluster in _merge(strokes, gap=8):
+        if framing(cluster) and cluster.get_area() > 2000:
+            continue
+        host = next((img for img in images if (cluster & img).get_area() > 0.6 * cluster.get_area()), None)
+        if host is not None:
+            host |= cluster  # lines drawn over a photo belong to it
+        elif cluster.width >= 50 and cluster.height >= 35:
+            diagrams.append(cluster)
+    found = [r for r in images + _merge(diagrams, gap=4) if r.width >= 50 and r.height >= 35]
+    def gap(label, box):
+        dx = max(box.x0 - label.x1, label.x0 - box.x1, 0)
+        dy = max(box.y0 - label.y1, label.y0 - box.y1, 0)
+        return (dx * dx + dy * dy) ** 0.5
+
+    # Each label joins only the picture nearest to it, so labels between two
+    # side-by-side figures ("13", "14", "C") never chain them into one region.
+    owned = {i: pymupdf.Rect(r) for i, r in enumerate(found)}
+    for _ in range(2):  # a label next to a label ("A", then "Nerv hujayrasi")
+        for label in labels:
+            if not owned:
+                break
+            index = min(owned, key=lambda i: gap(label, owned[i]))
+            box = owned[index]
+            if gap(label, box) <= 12 and label.get_area() < 0.5 * box.get_area():
+                owned[index] = box | label
+    grown = [box & page.rect for box in owned.values()]
+    # A part inside a bigger region (the shaded plane image of a line diagram)
+    # is that region; keep the whole picture once.
+    grown.sort(key=lambda r: -r.get_area())
+    unique = []
+    for box in grown:
+        if not any((box & u).get_area() > 0.85 * box.get_area() for u in unique):
+            unique.append(box)
+    return sorted(unique, key=lambda r: (round(r.y0 / 20), r.x0))
 
 
 def _merge(rects, gap):

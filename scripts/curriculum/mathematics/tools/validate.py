@@ -208,10 +208,13 @@ def assessment(where: str, q: dict, lesson_key: str, figures: set, problems: Pro
         return
     text_fields(f"{where}.prompt", q.get("prompt", ""), problems)
     prompt = q.get("prompt", "")
-    if PICTURE_REFERENCE.search(prompt) and not q.get("figure"):
+    if PICTURE_REFERENCE.search(prompt) and not (q.get("figure") or q.get("figures")):
         problems.add(where, "prompt refers to a picture/shape but has no figure; attach a figure or describe it fully")
     if q.get("figure") and q["figure"] not in figures:
         problems.add(where, f"unknown figure {q['figure']!r}")
+    for ident in q.get("figures") or []:
+        if ident not in figures:
+            problems.add(where, f"unknown figure {ident!r}")
     answer = q.get("answer", {})
     if kind == "choice":
         options = q.get("options", [])
@@ -283,6 +286,9 @@ def lesson(path: Path, data: dict, index: int, les: dict, fill: bool, problems: 
         text_fields(f"{spot}.body", card.get("body", ""), problems)
         if card.get("figure") and card["figure"] not in figures:
             problems.add(spot, f"unknown figure {card['figure']!r}")
+        for ident in card.get("figures") or []:
+            if ident not in figures:
+                problems.add(spot, f"unknown figure {ident!r}")
         used: dict = {}
         evidence(spot, card, book_id, problems, used)
         check_refs(spot, card, used, fill, problems)
@@ -296,7 +302,7 @@ def lesson(path: Path, data: dict, index: int, les: dict, fill: bool, problems: 
         spot = f"{where}.examples[{e_index}]"
         for field in ("title", "problem", "answer"):
             text_fields(f"{spot}.{field}", example.get(field, ""), problems)
-        if PICTURE_REFERENCE.search(example.get("problem", "")) and not example.get("figure"):
+        if PICTURE_REFERENCE.search(example.get("problem", "")) and not (example.get("figure") or example.get("figures")):
             problems.add(spot, "problem refers to a picture but has no figure")
         steps = example.get("steps", [])
         if not steps:
@@ -305,6 +311,9 @@ def lesson(path: Path, data: dict, index: int, les: dict, fill: bool, problems: 
             text_fields(f"{spot}.steps[{s_index}]", step if isinstance(step, str) else "", problems)
         if example.get("figure") and example["figure"] not in figures:
             problems.add(spot, f"unknown figure {example['figure']!r}")
+        for ident in example.get("figures") or []:
+            if ident not in figures:
+                problems.add(spot, f"unknown figure {ident!r}")
         used = {}
         evidence(spot, example, book_id, problems, used)
         check_refs(spot, example, used, fill, problems)

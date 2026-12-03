@@ -80,7 +80,12 @@ def pages(book_id: str) -> list[str]:
     pdf = sources_dir() / item["file_name"]
     if not pdf.exists():
         raise SystemExit(f"missing {pdf}; set MATH_SOURCES_DIR")
-    cache = sources_dir() / ".cache" / f"{item['sha256']}.json"
+    # Some older books use a font whose text layer maps letters to other code
+    # points (Geometriya 8: "oærta" for "o‘rta"). books.json lists the book's
+    # fixes; they change the cache name so fixed and raw text never mix.
+    fixes = item.get("text_fixes") or {}
+    suffix = "-" + hashlib.sha256(json.dumps(fixes, sort_keys=True).encode()).hexdigest()[:8] if fixes else ""
+    cache = sources_dir() / ".cache" / f"{item['sha256']}{suffix}.json"
     if cache.exists():
         return json.loads(cache.read_text(encoding="utf-8"))
     if sha256_file(pdf) != item["sha256"]:
@@ -91,7 +96,16 @@ def pages(book_id: str) -> list[str]:
     if pypdf.__version__ != expected:
         raise SystemExit(f"pypdf {pypdf.__version__} != registered {expected}; page hashes would differ")
     reader = pypdf.PdfReader(str(pdf))
-    texts = [display_text(page.extract_text()) for page in reader.pages]
+    def fixed(raw):
+        raw = raw or ""
+        if fixes:
+            # pypdf prints glyphs of this font as "/G6F" (hex of a cp1252 byte).
+            raw = re.sub(r"/G([0-9A-F]{2})", lambda m: bytes([int(m[1], 16)]).decode("cp1252", "replace"), raw)
+        for wrong, right in fixes.items():
+            raw = raw.replace(wrong, right)
+        return raw
+
+    texts = [display_text(fixed(page.extract_text())) for page in reader.pages]
     cache.parent.mkdir(parents=True, exist_ok=True)
     cache.write_text(json.dumps(texts, ensure_ascii=False), encoding="utf-8")
     return texts
