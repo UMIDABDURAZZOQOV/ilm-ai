@@ -151,6 +151,48 @@
             }
           ],
           "caption": "Valyuta grafigining belgilangan nuqtalari, qiymatlar grafikdan chamalangan"
+        },
+        {
+          "id": "p023-funksiyalar-muqova",
+          "kind": "image",
+          "src": "algebra-10/p023-funksiyalar-muqova.webp",
+          "width": 1400,
+          "height": 909
+        },
+        {
+          "id": "p024-mosliklar",
+          "kind": "image",
+          "src": "algebra-10/p024-mosliklar.webp",
+          "width": 893,
+          "height": 734
+        },
+        {
+          "id": "p025-dollar-qiymati",
+          "kind": "image",
+          "src": "algebra-10/p025-dollar-qiymati.webp",
+          "width": 859,
+          "height": 412
+        },
+        {
+          "id": "p027-grafik-a",
+          "kind": "image",
+          "src": "algebra-10/p027-grafik-a.webp",
+          "width": 371,
+          "height": 435
+        },
+        {
+          "id": "p027-grafik-b-c-d",
+          "kind": "image",
+          "src": "algebra-10/p027-grafik-b-c-d.webp",
+          "width": 1026,
+          "height": 356
+        },
+        {
+          "id": "p027-grafik-e-f-g-h",
+          "kind": "image",
+          "src": "algebra-10/p027-grafik-e-f-g-h.webp",
+          "width": 1400,
+          "height": 400
         }
       ],
       "cards": [
@@ -176,6 +218,9 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p023-funksiyalar-muqova"
           ]
         },
         {
@@ -200,12 +245,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p024-mosliklar"
           ]
         },
         {
           "title": "Jadval usuli",
           "body": "Jadvalda argument va unga mos qiymat bir qatorda berilishi mumkin. Kunduzgi haroratni sanaga bog‘liq funksiya sifatida o‘qing.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 25,
@@ -225,12 +272,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p025-dollar-qiymati",
+            "p027-grafik-b-c-d"
           ]
         },
         {
           "title": "Grafik va matn",
           "body": "Grafikda gorizontal o‘q argumentni, vertikal o‘q funksiya qiymatini ko‘rsatadi. Funksiyaning qoidasi so‘z bilan ham berilishi mumkin.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 25,
@@ -250,6 +301,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p027-grafik-a",
+            "p027-grafik-e-f-g-h"
           ]
         }
       ],
@@ -846,6 +902,55 @@
               "label": "$(1;1)$"
             }
           ]
+        },
+        {
+          "id": "p029-aniqlanish-sohasi-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p029-aniqlanish-sohasi-grafiklari.webp",
+          "width": 540,
+          "height": 1073
+        },
+        {
+          "id": "p030-kvadrat-funksiya",
+          "kind": "image",
+          "src": "algebra-10/p030-kvadrat-funksiya.webp",
+          "width": 481,
+          "height": 410
+        },
+        {
+          "id": "p030-kub-funksiya",
+          "kind": "image",
+          "src": "algebra-10/p030-kub-funksiya.webp",
+          "width": 481,
+          "height": 443
+        },
+        {
+          "id": "p030-ildiz-funksiya",
+          "kind": "image",
+          "src": "algebra-10/p030-ildiz-funksiya.webp",
+          "width": 454,
+          "height": 342
+        },
+        {
+          "id": "p031-vertikal-chiziq-sinovi",
+          "kind": "image",
+          "src": "algebra-10/p031-vertikal-chiziq-sinovi.webp",
+          "width": 1164,
+          "height": 602
+        },
+        {
+          "id": "p032-funksiya-grafigini-aniqlash",
+          "kind": "image",
+          "src": "algebra-10/p032-funksiya-grafigini-aniqlash.webp",
+          "width": 659,
+          "height": 1076
+        },
+        {
+          "id": "p032-funksiyalarga-mos-grafiklar",
+          "kind": "image",
+          "src": "algebra-10/p032-funksiyalarga-mos-grafiklar.webp",
+          "width": 1359,
+          "height": 393
         }
       ],
       "cards": [
@@ -901,7 +1006,6 @@
         {
           "title": "Ildiz ostidagi ifoda",
           "body": "Kvadrat ildiz osti kamida nol bo‘ladi. Ildiz maxrajda tursa, ildiz osti qat’iy musbat bo‘lishi kerak.",
-          "figure": "f4",
           "evidence": [
             {
               "pdf_page": 29,
@@ -921,12 +1025,18 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f4",
+            "p029-aniqlanish-sohasi-grafiklari",
+            "p030-kub-funksiya",
+            "p031-vertikal-chiziq-sinovi",
+            "p032-funksiyalarga-mos-grafiklar"
           ]
         },
         {
           "title": "Qiymatlar jadvalidan grafik",
           "body": "Har bir tanlangan $x$ uchun $y$ ni hisoblang. Keyin $(x;y)$ nuqtalarni tekislikda belgilang.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 29,
@@ -946,6 +1056,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p030-kvadrat-funksiya",
+            "p030-ildiz-funksiya",
+            "p032-funksiya-grafigini-aniqlash"
           ]
         }
       ],
@@ -1350,6 +1466,34 @@
             }
           ],
           "points": []
+        },
+        {
+          "id": "p034-funksiyalar-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p034-funksiyalar-grafiklari.webp",
+          "width": 642,
+          "height": 573
+        },
+        {
+          "id": "p034-funksiyalar-yigindisi",
+          "kind": "image",
+          "src": "algebra-10/p034-funksiyalar-yigindisi.webp",
+          "width": 640,
+          "height": 568
+        },
+        {
+          "id": "p035-grafik-usul-a",
+          "kind": "image",
+          "src": "algebra-10/p035-grafik-usul-a.webp",
+          "width": 595,
+          "height": 509
+        },
+        {
+          "id": "p035-grafik-usul-b",
+          "kind": "image",
+          "src": "algebra-10/p035-grafik-usul-b.webp",
+          "width": 628,
+          "height": 509
         }
       ],
       "cards": [
@@ -1428,7 +1572,6 @@
         {
           "title": "Grafik usul",
           "body": "Grafiklarda bitta abssissa tanlang va o‘sha joydagi ikki ordinatani qo‘shing. Shu abssissada yig‘indi grafigining ordinatasi hosil bo‘ladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 34,
@@ -1448,6 +1591,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p034-funksiyalar-grafiklari",
+            "p034-funksiyalar-yigindisi",
+            "p035-grafik-usul-a",
+            "p035-grafik-usul-b"
           ]
         }
       ],
@@ -2066,13 +2216,54 @@
             }
           ],
           "points": []
+        },
+        {
+          "id": "p036-murakkab-funksiya-grafigi",
+          "kind": "image",
+          "src": "algebra-10/p036-murakkab-funksiya-grafigi.webp",
+          "width": 490,
+          "height": 484
+        },
+        {
+          "id": "p037-murakkab-funksiyalar-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p037-murakkab-funksiyalar-grafiklari.webp",
+          "width": 438,
+          "height": 1275
+        },
+        {
+          "id": "p038-kema-va-mayoq",
+          "kind": "image",
+          "src": "algebra-10/p038-kema-va-mayoq.webp",
+          "width": 551,
+          "height": 762
+        },
+        {
+          "id": "p040-teskari-funksiya-grafigi",
+          "kind": "image",
+          "src": "algebra-10/p040-teskari-funksiya-grafigi.webp",
+          "width": 518,
+          "height": 787
+        },
+        {
+          "id": "p041-davriy-funksiya",
+          "kind": "image",
+          "src": "algebra-10/p041-davriy-funksiya.webp",
+          "width": 684,
+          "height": 479
+        },
+        {
+          "id": "p042-teskari-funksiyalar-mashqi",
+          "kind": "image",
+          "src": "algebra-10/p042-teskari-funksiyalar-mashqi.webp",
+          "width": 1323,
+          "height": 550
         }
       ],
       "cards": [
         {
           "title": "Murakkab funksiya",
           "body": "$f(g(x))$ ni topishda avval $g$ qoidasini, so‘ng uning qiymatiga $f$ qoidasini qo‘llang. Tartib almashsa, natija o‘zgarishi mumkin.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 36,
@@ -2092,6 +2283,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p036-murakkab-funksiya-grafigi"
           ]
         },
         {
@@ -2116,12 +2311,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p037-murakkab-funksiyalar-grafiklari",
+            "p038-kema-va-mayoq"
           ]
         },
         {
           "title": "Grafiklarni akslantirish",
           "body": "Funksiya va uning teskari funksiyasi grafiklari $y=x$ to‘g‘ri chizig‘iga nisbatan simmetrik. Teskari grafikdagi nuqtada koordinatalar o‘rin almashadi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 40,
@@ -2141,6 +2339,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p040-teskari-funksiya-grafigi",
+            "p042-teskari-funksiyalar-mashqi"
           ]
         },
         {
@@ -2165,6 +2368,9 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p041-davriy-funksiya"
           ]
         }
       ],
@@ -2740,13 +2946,96 @@
               "label": "$(5;0)$"
             }
           ]
+        },
+        {
+          "id": "p043-juft-va-toq-grafiklar",
+          "kind": "image",
+          "src": "algebra-10/p043-juft-va-toq-grafiklar.webp",
+          "width": 601,
+          "height": 1187
+        },
+        {
+          "id": "p044-osuvchi-funksiya",
+          "kind": "image",
+          "src": "algebra-10/p044-osuvchi-funksiya.webp",
+          "width": 424,
+          "height": 369
+        },
+        {
+          "id": "p044-kamayuvchi-funksiya",
+          "kind": "image",
+          "src": "algebra-10/p044-kamayuvchi-funksiya.webp",
+          "width": 307,
+          "height": 354
+        },
+        {
+          "id": "p044-funksiya-qiymatlari",
+          "kind": "image",
+          "src": "algebra-10/p044-funksiya-qiymatlari.webp",
+          "width": 578,
+          "height": 576
+        },
+        {
+          "id": "p045-ekstremum-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p045-ekstremum-grafiklari.webp",
+          "width": 573,
+          "height": 1240
+        },
+        {
+          "id": "p046-toq-va-juft-mashqi",
+          "kind": "image",
+          "src": "algebra-10/p046-toq-va-juft-mashqi.webp",
+          "width": 451,
+          "height": 566
+        },
+        {
+          "id": "p046-mashq-8a",
+          "kind": "image",
+          "src": "algebra-10/p046-mashq-8a.webp",
+          "width": 518,
+          "height": 449
+        },
+        {
+          "id": "p046-mashq-8b",
+          "kind": "image",
+          "src": "algebra-10/p046-mashq-8b.webp",
+          "width": 336,
+          "height": 498
+        },
+        {
+          "id": "p046-grafik-9",
+          "kind": "image",
+          "src": "algebra-10/p046-grafik-9.webp",
+          "width": 450,
+          "height": 565
+        },
+        {
+          "id": "p046-grafik-10",
+          "kind": "image",
+          "src": "algebra-10/p046-grafik-10.webp",
+          "width": 451,
+          "height": 571
+        },
+        {
+          "id": "p047-oraliqlar-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p047-oraliqlar-grafiklari.webp",
+          "width": 968,
+          "height": 689
+        },
+        {
+          "id": "p047-ekstremum-mashqlari",
+          "kind": "image",
+          "src": "algebra-10/p047-ekstremum-mashqlari.webp",
+          "width": 1142,
+          "height": 1084
         }
       ],
       "cards": [
         {
           "title": "Juft va toq funksiya",
           "body": "Simmetrik sohada $f(-x)=f(x)$ bo‘lsa, funksiya juft. $f(-x)=-f(x)$ bo‘lsa, funksiya toq.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 43,
@@ -2766,6 +3055,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p043-juft-va-toq-grafiklar"
           ]
         },
         {
@@ -2815,12 +3108,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p044-osuvchi-funksiya",
+            "p044-kamayuvchi-funksiya",
+            "p044-funksiya-qiymatlari"
           ]
         },
         {
           "title": "Ekstremum",
           "body": "Nuqtadagi qiymat yaqin nuqtalardagi qiymatlardan katta bo‘lsa, maksimum. Kichik bo‘lsa, minimum deyiladi.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 45,
@@ -2840,6 +3137,17 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p045-ekstremum-grafiklari",
+            "p046-toq-va-juft-mashqi",
+            "p046-mashq-8a",
+            "p046-mashq-8b",
+            "p046-grafik-9",
+            "p046-grafik-10",
+            "p047-oraliqlar-grafiklari",
+            "p047-ekstremum-mashqlari"
           ]
         }
       ],
@@ -3564,13 +3872,124 @@
             }
           ],
           "points": []
+        },
+        {
+          "id": "p048-gorizontal-siljitish",
+          "kind": "image",
+          "src": "algebra-10/p048-gorizontal-siljitish.webp",
+          "width": 1400,
+          "height": 678
+        },
+        {
+          "id": "p049-parabolani-siljitish",
+          "kind": "image",
+          "src": "algebra-10/p049-parabolani-siljitish.webp",
+          "width": 748,
+          "height": 418
+        },
+        {
+          "id": "p049-vertikal-siljitish",
+          "kind": "image",
+          "src": "algebra-10/p049-vertikal-siljitish.webp",
+          "width": 1276,
+          "height": 545
+        },
+        {
+          "id": "p050-vertikal-va-gorizontal-siljitish",
+          "kind": "image",
+          "src": "algebra-10/p050-vertikal-va-gorizontal-siljitish.webp",
+          "width": 612,
+          "height": 1140
+        },
+        {
+          "id": "p050-vektor-boyicha-siljitish",
+          "kind": "image",
+          "src": "algebra-10/p050-vektor-boyicha-siljitish.webp",
+          "width": 1400,
+          "height": 653
+        },
+        {
+          "id": "p051-gorizontal-siqish-va-chozish",
+          "kind": "image",
+          "src": "algebra-10/p051-gorizontal-siqish-va-chozish.webp",
+          "width": 1400,
+          "height": 495
+        },
+        {
+          "id": "p051-vertikal-siqish-va-chozish",
+          "kind": "image",
+          "src": "algebra-10/p051-vertikal-siqish-va-chozish.webp",
+          "width": 1400,
+          "height": 387
+        },
+        {
+          "id": "p052-ildiz-va-parabolalar",
+          "kind": "image",
+          "src": "algebra-10/p052-ildiz-va-parabolalar.webp",
+          "width": 737,
+          "height": 1106
+        },
+        {
+          "id": "p052-grafik-almashtirish",
+          "kind": "image",
+          "src": "algebra-10/p052-grafik-almashtirish.webp",
+          "width": 757,
+          "height": 768
+        },
+        {
+          "id": "p053-davriy-funksiya",
+          "kind": "image",
+          "src": "algebra-10/p053-davriy-funksiya.webp",
+          "width": 824,
+          "height": 401
+        },
+        {
+          "id": "p053-davriy-grafikni-almashtirish",
+          "kind": "image",
+          "src": "algebra-10/p053-davriy-grafikni-almashtirish.webp",
+          "width": 1287,
+          "height": 440
+        },
+        {
+          "id": "p054-modul-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p054-modul-grafiklari.webp",
+          "width": 704,
+          "height": 729
+        },
+        {
+          "id": "p055-funksiyalarni-siljitish",
+          "kind": "image",
+          "src": "algebra-10/p055-funksiyalarni-siljitish.webp",
+          "width": 1304,
+          "height": 557
+        },
+        {
+          "id": "p056-almashtirish-grafiklari",
+          "kind": "image",
+          "src": "algebra-10/p056-almashtirish-grafiklari.webp",
+          "width": 1245,
+          "height": 646
+        },
+        {
+          "id": "p056-davriy-grafik-1",
+          "kind": "image",
+          "src": "algebra-10/p056-davriy-grafik-1.webp",
+          "width": 782,
+          "height": 598
+        },
+        {
+          "id": "p056-davriy-grafik-2",
+          "kind": "image",
+          "src": "algebra-10/p056-davriy-grafik-2.webp",
+          "width": 729,
+          "height": 486
         }
       ],
       "cards": [
         {
           "title": "Gorizontal siljitish",
           "body": "$y=f(x-h)$ uchun grafik $h$ birlik o‘ngga siljiydi, agar $h>0$. $h<0$ bo‘lsa, grafik $|h|$ birlik chapga siljiydi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 48,
@@ -3590,12 +4009,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p048-gorizontal-siljitish"
           ]
         },
         {
           "title": "Vertikal siljitish",
           "body": "$f(x)+k$ har bir ordinataga $k$ ni qo‘shadi. $k>0$ da grafik yuqoriga, $k<0$ da pastga siljiydi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 49,
@@ -3615,12 +4037,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p049-parabolani-siljitish",
+            "p049-vertikal-siljitish"
           ]
         },
         {
           "title": "Siqish va cho‘zish",
           "body": "$kf(x)$ ordinatalarni $k$ ga ko‘paytiradi. $f(mx)$ da eski abssissa yangi grafikda $m$ ga bo‘linadi, bunda $m\\ne0$.",
-          "figure": "f4",
           "evidence": [
             {
               "pdf_page": 51,
@@ -3640,12 +4066,21 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f4",
+            "p050-vertikal-va-gorizontal-siljitish",
+            "p051-gorizontal-siqish-va-chozish",
+            "p052-ildiz-va-parabolalar",
+            "p053-davriy-funksiya",
+            "p054-modul-grafiklari",
+            "p056-almashtirish-grafiklari",
+            "p056-davriy-grafik-2"
           ]
         },
         {
           "title": "Akslantirish",
           "body": "$-f(x)$ grafikni $Ox$ o‘qiga nisbatan akslantiradi. $f(-x)$ grafikni $Oy$ o‘qiga nisbatan akslantiradi.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 51,
@@ -3665,6 +4100,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p050-vektor-boyicha-siljitish",
+            "p051-vertikal-siqish-va-chozish",
+            "p052-grafik-almashtirish",
+            "p053-davriy-grafikni-almashtirish",
+            "p055-funksiyalarni-siljitish",
+            "p056-davriy-grafik-1"
           ]
         }
       ],
@@ -4203,6 +4647,20 @@
               "35"
             ]
           ]
+        },
+        {
+          "id": "p058-chiziqli-model-grafigi",
+          "kind": "image",
+          "src": "algebra-10/p058-chiziqli-model-grafigi.webp",
+          "width": 823,
+          "height": 609
+        },
+        {
+          "id": "p059-kvadratik-model-grafigi",
+          "kind": "image",
+          "src": "algebra-10/p059-kvadratik-model-grafigi.webp",
+          "width": 700,
+          "height": 587
         }
       ],
       "cards": [
@@ -4253,12 +4711,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p058-chiziqli-model-grafigi"
           ]
         },
         {
           "title": "Kvadratik model",
           "body": "Masofani minimallashtirishda berilgan chiziqdagi nuqtadan belgilangan nuqtagacha masofani ifodalang. Masofa formulasida koordinatalar ayirmalarining kvadratlari qatnashadi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 59,
@@ -4278,6 +4738,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p059-kvadratik-model-grafigi"
           ]
         },
         {
@@ -4793,13 +5257,33 @@
               "80 kg"
             ]
           ]
+        },
+        {
+          "id": "p061-munosabatlar",
+          "kind": "image",
+          "src": "algebra-10/p061-munosabatlar.webp",
+          "width": 1324,
+          "height": 598
+        },
+        {
+          "id": "p061-funksiya-mosliklari",
+          "kind": "image",
+          "src": "algebra-10/p061-funksiya-mosliklari.webp",
+          "width": 1334,
+          "height": 604
+        },
+        {
+          "id": "p062-oquvchilar",
+          "kind": "image",
+          "src": "algebra-10/p062-oquvchilar.webp",
+          "width": 648,
+          "height": 451
         }
       ],
       "cards": [
         {
           "title": "Tartiblangan juftliklar",
           "body": "Munosabatni $(x;y)$ juftliklar bilan yozing. Birinchi son kirish, ikkinchi son chiqish.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 61,
@@ -4819,12 +5303,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p061-munosabatlar"
           ]
         },
         {
           "title": "Funksiyani tekshirish",
           "body": "Har bir kirish uchun aynan bitta chiqish bo‘lsa, munosabat funksiya bo‘ladi. Bir nechta kirish bir xil chiqishga mos kelishi mumkin.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 61,
@@ -4844,12 +5331,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p061-funksiya-mosliklari"
           ]
         },
         {
           "title": "Kirishlar va chiqishlar",
           "body": "Aniqlanish sohasi barcha kirishlardan, qiymatlar to‘plami barcha chiqishlardan tuziladi. Bir xil chiqishni to‘plamda bir marta yozing.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 61,
@@ -4869,6 +5359,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p062-oquvchilar"
           ]
         }
       ],
