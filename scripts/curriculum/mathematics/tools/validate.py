@@ -92,6 +92,10 @@ def text_fields(where: str, value: str, problems: Problems) -> None:
             problems.add(where, f"write \\\\{name} with two backslashes in JSON; \\{name[0]} became a control character")
         if re.search(r"(?<!\^)(?<!\^\{)\\circ", latex):
             problems.add(where, f"write degrees as 60^\\circ (with ^), not 60\\circ: ${latex}$")
+        if "\\begin" not in latex and re.search(r"\\\\[A-Za-z]", latex):
+            # "\\frac" outside a cases/array row break renders as a line break
+            # followed by the letters "frac": the backslash was doubled twice.
+            problems.add(where, f"doubled backslash outside an environment (write one \\ in the string): ${latex}$")
         for env in re.findall(r"\\begin\{(\w+)\}", latex):
             if env not in LATEX_ENVIRONMENTS:
                 problems.add(where, f"LaTeX environment {env} is not supported")
