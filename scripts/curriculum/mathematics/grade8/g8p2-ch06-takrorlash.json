@@ -1,0 +1,912 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 8,
+  "book_id": "math-uz-g8-p2",
+  "chapter": {
+    "id": "math-8-p2-ch06",
+    "order": 6,
+    "title": "Takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-8-p2-50-r1",
+      "sequence": 50,
+      "title": "Yil davomida o‘tilgan mavzularni takrorlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p151-uchburchakda-yuzalar",
+          "kind": "image",
+          "src": "geometriya-8/p151-uchburchakda-yuzalar.webp",
+          "width": 259,
+          "height": 209
+        },
+        {
+          "id": "p151-tortburchakda-yuzalar",
+          "kind": "image",
+          "src": "geometriya-8/p151-tortburchakda-yuzalar.webp",
+          "width": 320,
+          "height": 209
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ko‘pburchak burchaklari",
+          "body": "Qavariq ko‘pburchakda har bir uchda bittadan tashqi burchak olsak, ularning yig‘indisi $360^\\circ$. Har bir ichki burchak bilan unga qo‘shni tashqi burchak yig‘indisi $180^\\circ$.",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "To‘rtburchakning uchta tashqi burchagi mos ravishda"
+            }
+          ],
+          "figures": [
+            "p151-uchburchakda-yuzalar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuz, asos va balandlik",
+          "body": "Uchburchak yuzi $S=\\frac{ah}{2}$. Asos almashtirilsa, unga mos balandlik ham almashadi. Parallelogrammda $S=ah$.",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "Uchburchakning yuzi 24 cm"
+            }
+          ],
+          "figures": [
+            "p151-tortburchakda-yuzalar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Foiz o‘zgarishida yuz",
+          "body": "O‘lchamlarni avval ko‘paytiruvchi bilan yozing. Masalan, $30\\%$ ortish $1{,}3$ marta, $30\\%$ kamayish $0{,}7$ marta degani. Yuzning o‘zgarish ko‘paytiruvchisi bu ikki sonning ko‘paytmasidir.",
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "bo‘yi 30% ga orttirilsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "4f2a3d1041b1db3be6e04d9bcddc648e92a9ff3a986135299f304857a4361182"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Trapetsiya asosini topish",
+          "problem": "To‘g‘ri burchakli trapetsiyaning o‘tkir burchagi $45^\\circ$. Kichik yon tomon va kichik asos $24$ cm dan. Katta asosni toping.",
+          "answer": "$48$ cm",
+          "steps": [
+            "Tik yon tomon balandlikdir. Qiya yon tomon, balandlik va asoslar farqi $45^\\circ$ li to‘g‘ri burchakli uchburchak hosil qiladi.",
+            "Asoslar farqi $24$ cm, katta asos $24+24=48$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "kichik asosi 24 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzning foiz o‘zgarishi",
+          "problem": "To‘g‘ri to‘rtburchak bo‘yi $30\\%$ ortib, eni $30\\%$ kamaydi. Yuzi necha foizga o‘zgardi?",
+          "answer": "$9\\%$ kamaydi",
+          "steps": [
+            "Yangi yuz avvalgisining $1{,}3\\cdot0{,}7=0{,}91$ qismiga teng.",
+            "$100\\%-91\\%=9\\%$ kamayish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "bo‘yi 30% ga orttirilsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "4f2a3d1041b1db3be6e04d9bcddc648e92a9ff3a986135299f304857a4361182"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-50-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qavariq to‘rtburchakning tashqi burchaklaridan uchtasi $142^\\circ$, $22^\\circ$ va $136^\\circ$. To‘rtinchisi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $360^\\circ-(142^\\circ+22^\\circ+136^\\circ)=60^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$360^\\circ-(142^\\circ+22^\\circ+136^\\circ)=60^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "To‘rtburchakning uchta tashqi burchagi mos ravishda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-50-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘rtburchakning tomon uzunliklari o‘sish tartibida $7$ cm dan boshlanadi. Har keyingisi oldingisidan $4$ cm uzun. Perimetri necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "52"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi $52$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tomonlar $7$, $11$, $15$ va $19$ cm.",
+            "Yig‘indi $52$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "To‘rtburchakning eng kichik tomoni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-50-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchak yuzi $24$ kvadrat santimetr. $16$ cm asosga tushgan balandlik necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $h=2S/a=48/16=3$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$h=2S/a=48/16=3$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "Uchburchakning yuzi 24 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-50-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABC$ uchburchakda $AE$, $BC$ ga tushgan, $BD$ esa $AC$ ga tushgan balandlik. $AC=20$ cm, $BD=16$ cm va $BC=32$ cm. $AE$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AE=20\\cdot16/32=10$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AC\\cdot BD=BC\\cdot AE$, chunki ikkala ko‘paytma ikki yuzga teng.",
+            "$AE=20\\cdot16/32=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "AC= 20 cm, BD= 16 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-50-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelogramm yuzi $24$ kvadrat santimetr. Balandliklari $3$ va $4$ cm. Perimetri necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perimetr $2(8+6)=28$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Asoslar $24/3=8$ va $24/4=6$ cm.",
+            "Perimetr $2(8+6)=28$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "balandliklari 3 cm va 4cmga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "4f2a3d1041b1db3be6e04d9bcddc648e92a9ff3a986135299f304857a4361182"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-50-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uchburchakning asosi $20\\%$ uzaydi, shu asosga tushgan balandlik $20\\%$ qisqardi. Yuz qanday o‘zgardi?",
+          "options": [
+            {
+              "label": "$4\\%$ kamaydi",
+              "id": "o1"
+            },
+            {
+              "label": "$4\\%$ ortdi",
+              "id": "o2"
+            },
+            {
+              "label": "O‘zgarmadi",
+              "id": "o3"
+            },
+            {
+              "label": "$20\\%$ kamaydi",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yangi yuz eski yuzning $1{,}2\\cdot0{,}8=0{,}96$ qismi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yangi yuz eski yuzning $1{,}2\\cdot0{,}8=0{,}96$ qismi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "balandligi 20% ga qisqar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "4f2a3d1041b1db3be6e04d9bcddc648e92a9ff3a986135299f304857a4361182"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-50-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Teng tomonli uchburchakning ichidagi nuqtadan tomonlargacha masofalar $2$, $3$ va $4$ cm. Uchburchakning balandligi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ularning yuzlari yig‘indisi katta uchburchak yuziga teng, shuning uchun balandlik $2+3+4=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Nuqtani uchlar bilan tutashtiring. Uchta kichik uchburchak asoslari bir xil.",
+            "Ularning yuzlari yig‘indisi katta uchburchak yuziga teng, shuning uchun balandlik $2+3+4=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "tomonlarigacha bo‘lgan masofalar yig‘indisi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "4f2a3d1041b1db3be6e04d9bcddc648e92a9ff3a986135299f304857a4361182"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            151,
+            152
+          ],
+          "page_text_sha256": [
+            "72afd377fa9507a83f4662b9e754513cdfdc2e4b0575ab3475907c1cf293ac29",
+            "4f2a3d1041b1db3be6e04d9bcddc648e92a9ff3a986135299f304857a4361182"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-51-r1",
+      "sequence": 51,
+      "title": "Yakuniy test",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "To‘g‘ri to‘rtburchak diagonallari",
+          "body": "Diagonallar teng va bir-birini teng ikkiga bo‘ladi. Kichik tomon bilan ikki yarim diagonal hosil qilgan uchburchakda markazdagi burchak diagonallar orasidagi o‘tkir burchakka teng.",
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "diagonallari esa 60° li burchak ostida kesishadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rta chiziqlar va perimetr",
+          "body": "Uchburchakning o‘rta chizig‘i parallel tomondan ikki marta qisqa. Uchta o‘rta chiziqdan tuzilgan uchburchak perimetri asl perimetrning yarmi.",
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "o‘rta chiziqlaridan hosil bo‘lgan uchburchakning perimetrini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Pifagor teoremasining teskarisi",
+          "body": "Eng uzun tomon kvadrati boshqa ikki tomon kvadratlari yig‘indisiga teng bo‘lsa, uchburchak to‘g‘ri burchakli. Yuz katetlar ko‘paytmasining yarmi.",
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "Uchburchakning tomonlari 21 cm, 72 cm va 75 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Diagonalni topish",
+          "problem": "To‘g‘ri to‘rtburchakning kichik tomoni $10$ cm, diagonallar orasidagi o‘tkir burchak $60^\\circ$. Diagonalni toping.",
+          "answer": "$20$ cm",
+          "steps": [
+            "Diagonallar kesishish nuqtasi va kichik tomon uchlari teng yonli uchburchak hosil qiladi. Uning uchidagi $60^\\circ$ sabab qolgan ikki burchak ham $60^\\circ$.",
+            "Yarim diagonal $10$ cm, butuni $20$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "diagonallari esa 60° li burchak ostida kesishadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rta chiziqlardan tuzilgan uchburchak",
+          "problem": "Tomonlari $11$, $7$ va $10$ cm bo‘lgan uchburchakning uchta o‘rta chizig‘i yangi uchburchak tuzadi. Uning perimetri qancha?",
+          "answer": "$14$ cm",
+          "steps": [
+            "Boshlang‘ich perimetr $11+7+10=28$ cm.",
+            "Yangi perimetr $28/2=14$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "o‘rta chiziqlaridan hosil bo‘lgan uchburchakning perimetrini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-51-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qavariq to‘rtburchak burchaklari $3:5:4:6$ nisbatda. Eng kichigi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir ulush $360^\\circ/18=20^\\circ$. Kichik burchak $3\\cdot20^\\circ=60^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir ulush $360^\\circ/18=20^\\circ$. Kichik burchak $3\\cdot20^\\circ=60^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "To‘rtburchakning burchaklari o‘zaro"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-51-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning eni $5$ cm, bo‘yi undan $7$ cm uzun. Perimetri necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "34"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perimetr $2(12+5)=34$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bo‘yi $5+7=12$ cm.",
+            "Perimetr $2(12+5)=34$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "bo‘yi undan 7 cm ga ortiq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-51-r1:q3",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qavariq to‘rtburchakning ikkala diagonali uni nechta uchburchakka ajratadi?",
+          "options": [
+            {
+              "label": "$4$",
+              "id": "o1"
+            },
+            {
+              "label": "$2$",
+              "id": "o2"
+            },
+            {
+              "label": "$3$",
+              "id": "o3"
+            },
+            {
+              "label": "$8$",
+              "id": "o4"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Diagonallar ichki nuqtada kesishadi. Har bir tashqi tomon bitta uchburchakning asosi bo‘ladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Diagonallar ichki nuqtada kesishadi. Har bir tashqi tomon bitta uchburchakning asosi bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "Qavariq to‘rtburchakning diagonallari uni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-51-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qavariq ko‘pburchakning har bir ichki burchagi $162^\\circ$. Nechta tomoni bor?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $360^\\circ/18^\\circ=20$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har bir tashqi burchak $180^\\circ-162^\\circ=18^\\circ$.",
+            "$360^\\circ/18^\\circ=20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "Har bir ichki burchagi 162°"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-51-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelogramm tomonlari $3:7$ nisbatda, perimetri $18$ cm. Kichik tomoni necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "27/10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik tomon $3\\cdot9/10=2{,}7$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikki qo‘shni tomon jami $9$ cm, yoki $10$ ulush.",
+            "Kichik tomon $3\\cdot9/10=2{,}7$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "ikki tomoni nisbati 3:7 ga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-51-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchak tomonlari $21$, $72$ va $75$ cm. Yuzi necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "756"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuz $21\\cdot72/2=756$ kvadrat santimetr.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$21^2+72^2=441+5184=5625=75^2$, demak katetlar $21$ va $72$ cm.",
+            "Yuz $21\\cdot72/2=756$ kvadrat santimetr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "Uchburchakning tomonlari 21 cm, 72 cm va 75 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-51-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tashqi nuqtadan chizilgan ikki urinma orasidagi burchak $75^\\circ$. Urinish nuqtalari orasidagi kichik yoy necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "105"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik yoy $180^\\circ-75^\\circ=105^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kichik yoy $180^\\circ-75^\\circ=105^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "o‘tkazilgan ikki urinma orasidagi burchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            153
+          ],
+          "page_text_sha256": [
+            "6ae60c208b5b6922375266f18ee57fd52f9b4467252f9146679d7b491d44f7bd"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
