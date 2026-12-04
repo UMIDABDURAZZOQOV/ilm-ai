@@ -117,8 +117,11 @@ def ch(prompt, options, solution, page, quote, fig=None, variant=False, right=No
     return q
 
 
-def pic(src, page, region, book=None):
-    """A textbook picture: cut once with pictures.py, then reused."""
+def pic(src, page, region, book=None, raw=False):
+    """A textbook picture: cut once with pictures.py, then reused.
+
+    raw=True cuts exactly the box "x0,y0,x1,y1" with no growing or erasing;
+    use it where the automatic cut pulls in a neighbour or drops a stroke."""
     import pictures
     from PIL import Image
 
@@ -127,7 +130,12 @@ def pic(src, page, region, book=None):
         item = mathsrc.book(book or _state["book"])
         pdf = str(mathsrc.sources_dir() / item["file_name"])
         with contextlib.redirect_stdout(io.StringIO()):
-            pictures.cut(pdf, page, str(region), src)
+            if raw:
+                import pymupdf
+                box = pymupdf.Rect(*map(float, str(region).split(",")))
+                pictures._save(pictures.render_clean(pdf, page, box), src)
+            else:
+                pictures.cut(pdf, page, str(region), src)
     w, h = Image.open(target).size
     return {"id": Path(src).stem, "kind": "image", "src": src, "width": w, "height": h}
 
