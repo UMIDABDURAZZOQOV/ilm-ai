@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 8,
+  "book_id": "math-uz-g8-p1",
+  "chapter": {
+    "id": "math-8-p1-ch05",
+    "order": 5,
+    "title": "8-sinf algebra kursini takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-8-p1-40-r1",
+      "sequence": 40,
+      "title": "Algebra kursini takrorlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -6,
+            6
+          ],
+          "y_range": [
+            -6,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "4/x",
+              "label": "$y=\\frac4x$"
+            }
+          ],
+          "points": []
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -6,
+            6
+          ],
+          "y_range": [
+            -6,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "-6/x",
+              "label": "$y=-\\frac6x$"
+            }
+          ],
+          "points": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ifodalar",
+          "body": "Bir kilogramm $1000$ gramm, demak $a$ kilogramm va $c$ gramm jami $1000a+c$ gramm.",
+          "evidence": [
+            {
+              "pdf_page": 219,
+              "quote": "Grammlar sonini x harfi bilan belgilab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                219
+              ],
+              "page_text_sha256": [
+                "95ab32a053172b0a3fb5bb0123e8197c0e5ab9010a084daaf1db9530f0422d69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Butun yechim",
+          "body": "Chegara qat’iy bo‘lsa, chegara qiymati yechimga kirmaydi. Masalan, $n>8{,}1$ uchun eng kichik butun qiymat $9$.",
+          "evidence": [
+            {
+              "pdf_page": 221,
+              "quote": "Tengsizlikni qanoatlantiruvchi eng kichik butun sonni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                221
+              ],
+              "page_text_sha256": [
+                "758daf50dadc44a223e6b01d6f0ce176b5e5f522f4bb31abd828d69cbe0eea8f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskari proporsional funksiya",
+          "body": "$y=\\frac{k}{x}$ uchun $x\\ne0$. Qarama-qarshi $x$ lar uchun funksiya qiymatlari ham qarama-qarshi bo‘ladi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 223,
+              "quote": "funksiyaning juft yoki toqligini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                223
+              ],
+              "page_text_sha256": [
+                "2e1bf5a7b31956c9cc010251e4ed1035bb9b25d9429af1249b93d92714999e22"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chastota",
+          "body": "Natijalar necha marta uchraganini jadvalga yozing. Hamma chastotalar yig‘indisi kuzatuvlar soniga teng.",
+          "evidence": [
+            {
+              "pdf_page": 226,
+              "quote": "chastotalar jadvalini tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                226
+              ],
+              "page_text_sha256": [
+                "3984f265d007add8d76937b21d6aefae75b85ae51455249dd3cb12d458977340"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki sonning ko‘paytmasi",
+          "problem": "Ikki sonning yig‘indisi $30$, biri $2$. Ularning ko‘paytmasining ikki baravarini toping.",
+          "answer": "$112$",
+          "steps": [
+            "Ikkinchi son $30-2=28$.",
+            "$2\\cdot2\\cdot28=112$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 219,
+              "quote": "Ikki sonning yig‘indisi 30 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                219
+              ],
+              "page_text_sha256": [
+                "95ab32a053172b0a3fb5bb0123e8197c0e5ab9010a084daaf1db9530f0422d69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mehmonlarni joylashtirish",
+          "problem": "$6$ mehmonni $6$ ta turli stulga necha usulda o‘tqazish mumkin?",
+          "answer": "$720$",
+          "steps": [
+            "Birinchi stul uchun $6$, keyingilari uchun $5,4,3,2,1$ ta tanlov.",
+            "$6\\cdot5\\cdot4\\cdot3\\cdot2\\cdot1=720$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 226,
+              "quote": "6 nafar mehmonni 6 ta stulga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                226
+              ],
+              "page_text_sha256": [
+                "3984f265d007add8d76937b21d6aefae75b85ae51455249dd3cb12d458977340"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p1-40-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Birinchi son $2$, ikkinchisi undan $7$ ta ortiq. Ko‘paytmaning ikkilanganini toping.",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkinchi son $9$. $2\\cdot2\\cdot9=36$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikkinchi son $9$. $2\\cdot2\\cdot9=36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 219,
+              "quote": "Ikki sondan biri a ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                219
+              ],
+              "page_text_sha256": [
+                "95ab32a053172b0a3fb5bb0123e8197c0e5ab9010a084daaf1db9530f0422d69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-40-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$n>-8{,}1$ tengsizlikning eng kichik butun yechimi qaysi?",
+          "answer": {
+            "type": "number",
+            "value": "-8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-9<-8{,}1<-8$. Eng kichik butun yechim $-8$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-9<-8{,}1<-8$. Eng kichik butun yechim $-8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 221,
+              "quote": "Tengsizlikni qanoatlantiruvchi eng kichik butun sonni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                221
+              ],
+              "page_text_sha256": [
+                "758daf50dadc44a223e6b01d6f0ce176b5e5f522f4bb31abd828d69cbe0eea8f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-40-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$0{,}2781$ sonini $0{,}278$ bilan almashtirgandagi absolut xatolikni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/10000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $|0{,}2781-0{,}278|=0{,}0001$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$|0{,}2781-0{,}278|=0{,}0001$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 225,
+              "quote": "Yaqinlashish xatoligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                225
+              ],
+              "page_text_sha256": [
+                "fd95e8bcbd1c88b9408b17de0881f8333a4bfec1e88aa4adec32af9f3680f47b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-40-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$-2{,}154$ sonini $-2{,}15$ bilan almashtirgandagi absolut xatolikni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/250"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $|-2{,}154+2{,}15|=0{,}004$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$|-2{,}154+2{,}15|=0{,}004$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 225,
+              "quote": "Yaqinlashish xatoligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                225
+              ],
+              "page_text_sha256": [
+                "fd95e8bcbd1c88b9408b17de0881f8333a4bfec1e88aa4adec32af9f3680f47b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-40-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$0,1,2,3,5,8$ dan raqamlar takrorlanmaydigan nechta uch xonali son tuziladi?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzlarga $5$ tanlov, o‘nlarga qolgan $5$ tanlov, birlarga $4$ tanlov. $5\\cdot5\\cdot4=100$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yuzlarga $5$ tanlov, o‘nlarga qolgan $5$ tanlov, birlarga $4$ tanlov. $5\\cdot5\\cdot4=100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 226,
+              "quote": "ularni takrorlamasdan jami nechta 3 xonali son"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                226
+              ],
+              "page_text_sha256": [
+                "3984f265d007add8d76937b21d6aefae75b85ae51455249dd3cb12d458977340"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-40-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Raqamlari orasida aynan bitta $0$ bor to‘rt xonali sonlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "2187"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolgan $3$ xonaning har birida $9$ imkoniyat: $3\\cdot9^3=2187$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Nol minglar xonasidan keyingi $3$ xonadan birida turadi.",
+            "Qolgan $3$ xonaning har birida $9$ imkoniyat: $3\\cdot9^3=2187$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 226,
+              "quote": "faqat bitta 0 raqami bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                226
+              ],
+              "page_text_sha256": [
+                "3984f265d007add8d76937b21d6aefae75b85ae51455249dd3cb12d458977340"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-40-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=-\\frac6x$ funksiya juftmi yoki toqmi?",
+          "figure": "f2",
+          "options": [
+            {
+              "label": "Toq",
+              "id": "o1"
+            },
+            {
+              "label": "Juft",
+              "id": "o2"
+            },
+            {
+              "label": "Juft ham, toq ham emas",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $f(-x)=-f(x)$, aniqlanish sohasi $0$ ga nisbatan simmetrik.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$f(-x)=-f(x)$, aniqlanish sohasi $0$ ga nisbatan simmetrik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 223,
+              "quote": "funksiyaning juft yoki toqligini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                223
+              ],
+              "page_text_sha256": [
+                "2e1bf5a7b31956c9cc010251e4ed1035bb9b25d9429af1249b93d92714999e22"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p1",
+          "file_name": "algebra-8-sinf-infoedu.pdf",
+          "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+          "pdf_pages": [
+            219,
+            221,
+            223,
+            225,
+            226
+          ],
+          "page_text_sha256": [
+            "95ab32a053172b0a3fb5bb0123e8197c0e5ab9010a084daaf1db9530f0422d69",
+            "758daf50dadc44a223e6b01d6f0ce176b5e5f522f4bb31abd828d69cbe0eea8f",
+            "2e1bf5a7b31956c9cc010251e4ed1035bb9b25d9429af1249b93d92714999e22",
+            "fd95e8bcbd1c88b9408b17de0881f8333a4bfec1e88aa4adec32af9f3680f47b",
+            "3984f265d007add8d76937b21d6aefae75b85ae51455249dd3cb12d458977340"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
