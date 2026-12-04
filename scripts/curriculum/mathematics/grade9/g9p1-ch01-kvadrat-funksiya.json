@@ -4738,6 +4738,2747 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-9-p1-11-r1",
+      "sequence": 11,
+      "title": "Funksiyaning aniqlanish sohasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p038-aniqlanish-sohasi-son-oqida",
+          "kind": "image",
+          "src": "algebra-9/p038-aniqlanish-sohasi-son-oqida.webp",
+          "width": 351,
+          "height": 109
+        },
+        {
+          "id": "p038-modul-grafigi",
+          "kind": "image",
+          "src": "algebra-9/p038-modul-grafigi.webp",
+          "width": 732,
+          "height": 198
+        },
+        {
+          "id": "p039-modul-siljitish",
+          "kind": "image",
+          "src": "algebra-9/p039-modul-siljitish.webp",
+          "width": 735,
+          "height": 198
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ta’rif",
+          "body": "Funksiyaning aniqlanish sohasi — argument qabul qilishi mumkin bo‘lgan barcha qiymatlar to‘plami. Masalan, $y=\\sqrt x$ uchun $x\\ge0$, $y=\\frac1x$ uchun $x\\ne0$.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "funksiyaning aniqlanish sohasi deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "592a1fc8777c3f763fc8ce202330c0fc295476a526ed00ce12a75a08fe805711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Formula bilan berilgan funksiya",
+          "body": "Funksiya formula bilan berilsa, formula ma’noga ega bo‘ladigan barcha $x$ larda aniqlangan deb hisoblanadi: ildiz ostidagi ifoda manfiy bo‘lmasligi, maxraj nolga teng bo‘lmasligi kerak (28-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Formula bilan berilgan funksiyaning aniqlanish sohasini topish"
+            }
+          ],
+          "figure": "p038-aniqlanish-sohasi-son-oqida",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "592a1fc8777c3f763fc8ce202330c0fc295476a526ed00ce12a75a08fe805711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$y=|x|$ funksiya",
+          "body": "$|x|$ istalgan $x$ da ma’noga ega. $x\\ge0$ da grafik birinchi, $x<0$ da ikkinchi koordinata burchagining bissektrisasi (29–31-rasmlar). $|-x|=|x|$, shuning uchun grafik $Oy$ ga nisbatan simmetrik.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "funksiyaning aniqlanish sohasi barcha haqiqiy sonlar to‘plami"
+            }
+          ],
+          "figure": "p038-modul-grafigi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ea39dddf3a7455d8dbe15d283fa91439b2076c36503803c48b333cf2287389cb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafikni siljitish",
+          "body": "$y=|x-2|$ grafigi $y=|x|$ ni 2 birlik o‘ngga, $y=|x-2|-1$ esa yana 1 birlik pastga surishdan hosil bo‘ladi (32-, 33-rasmlar).",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "funksiyaning grafigini bir birlik pastga surish yetarli"
+            }
+          ],
+          "figure": "p039-modul-siljitish",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ea39dddf3a7455d8dbe15d283fa91439b2076c36503803c48b333cf2287389cb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Aniqlanish sohasini topish",
+          "problem": "$y=\\sqrt{x-1}$ va $y=\\frac{1}{x+2}$ funksiyalarning aniqlanish sohasini toping.",
+          "steps": [
+            "$\\sqrt{x-1}$ uchun $x-1\\ge0$, ya’ni $x\\ge1$.",
+            "$\\frac1{x+2}$ uchun $x+2\\ne0$, ya’ni $x\\ne-2$."
+          ],
+          "answer": "$x\\ge1$; $x\\ne-2$",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Funksiyaning aniqlanish sohasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "0f50dc50895b593c65ec9bf9eb91e57ac6a0fbf4c034f828b7e7fa503e73c500"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-11-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$y(x)=x^2-4x+5$ bo‘lsa, $y(-3)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=26$.",
+            "incorrect": "Yana bir bor qarang: $y(-3)=9+12+5$."
+          },
+          "solution": [
+            "$y(-3)=9+12+5$.",
+            "$=26$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "formula bilan berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-11-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$y(x)=x^2-4x+5$ funksiya $1$ ga teng bo‘ladigan $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(x-2)^2=0$, $x=2$.",
+            "incorrect": "Yana bir bor qarang: $x^2-4x+5=1$, ya’ni $x^2-4x+4=0$."
+          },
+          "solution": [
+            "$x^2-4x+5=1$, ya’ni $x^2-4x+4=0$.",
+            "$(x-2)^2=0$, $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "formula bilan berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-11-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y(x)=x^2-4x+5$ funksiya $17$ ga teng bo‘ladigan $x$ larni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x=-6$ yoki $x=2$"
+            },
+            {
+              "id": "o2",
+              "label": "$x=4$"
+            },
+            {
+              "id": "o3",
+              "label": "$x=6$ yoki $x=-2$"
+            },
+            {
+              "id": "o4",
+              "label": "$x=3$ yoki $x=1$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(x-6)(x+2)=0$.",
+            "incorrect": "Yana bir bor qarang: $x^2-4x-12=0$."
+          },
+          "solution": [
+            "$x^2-4x-12=0$.",
+            "$(x-6)(x+2)=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "formula bilan berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-11-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=\\sqrt{6-x}$ funksiyaning aniqlanish sohasi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x\\le6$"
+            },
+            {
+              "id": "o2",
+              "label": "$x\\ge6$"
+            },
+            {
+              "id": "o3",
+              "label": "$x<6$"
+            },
+            {
+              "id": "o4",
+              "label": "barcha sonlar"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x\\le6$.",
+            "incorrect": "Yana bir bor qarang: $6-x\\ge0$."
+          },
+          "solution": [
+            "$6-x\\ge0$.",
+            "$x\\le6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Funksiyaning aniqlanish sohasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-11-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=\\frac{1}{x^2-2x-3}$ funksiyaning aniqlanish sohasi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x\\ne-1$, $x\\ne3$"
+            },
+            {
+              "id": "o2",
+              "label": "$x\\ne1$, $x\\ne-3$"
+            },
+            {
+              "id": "o3",
+              "label": "$-1<x<3$"
+            },
+            {
+              "id": "o4",
+              "label": "barcha sonlar"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(x-3)(x+1)\\ne0$: $x\\ne3$, $x\\ne-1$.",
+            "incorrect": "Yana bir bor qarang: Maxraj nolga teng bo‘lmasligi kerak: $x^2-2x-3\\ne0$."
+          },
+          "solution": [
+            "Maxraj nolga teng bo‘lmasligi kerak: $x^2-2x-3\\ne0$.",
+            "$(x-3)(x+1)\\ne0$: $x\\ne3$, $x\\ne-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Funksiyaning aniqlanish sohasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-11-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y(x)=|2-x|-2$ bo‘lsa, $y(-3)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=3$.",
+            "incorrect": "Yana bir bor qarang: $|2-(-3)|-2=|5|-2$."
+          },
+          "solution": [
+            "$|2-(-3)|-2=|5|-2$.",
+            "$=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "formula bilan berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-11-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y(x)=|2-x|-2$ funksiya $4$ ga teng bo‘ladigan $x$ larni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x=4$ yoki $x=-8$"
+            },
+            {
+              "id": "o2",
+              "label": "$x=6$"
+            },
+            {
+              "id": "o3",
+              "label": "$x=-2$ yoki $x=6$"
+            },
+            {
+              "id": "o4",
+              "label": "$x=-4$ yoki $x=8$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2-x=6$ yoki $2-x=-6$: $x=-4$ yoki $x=8$.",
+            "incorrect": "Yana bir bor qarang: $|2-x|=6$."
+          },
+          "solution": [
+            "$|2-x|=6$.",
+            "$2-x=6$ yoki $2-x=-6$: $x=-4$ yoki $x=8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "formula bilan berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-11-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(-2;1)$ nuqta $y=|4-3x|-9$ funksiya grafigiga tegishlimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yo‘q"
+            },
+            {
+              "id": "o2",
+              "label": "Funksiya $x=-2$ da aniqlanmagan"
+            },
+            {
+              "id": "o3",
+              "label": "Ha"
+            },
+            {
+              "id": "o4",
+              "label": "Aniqlab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=10-9=1$, demak nuqta grafikda yotadi.",
+            "incorrect": "Yana bir bor qarang: $y(-2)=|4+6|-9$."
+          },
+          "solution": [
+            "$y(-2)=|4+6|-9$.",
+            "$=10-9=1$, demak nuqta grafikda yotadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "nuqta funksiya grafigiga tegishli bo‘ladimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "94ba606dc95fe64c60862b125317d073ca9511beec476d8a97b21a5999909892"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "page_text_sha256": [
+            "592a1fc8777c3f763fc8ce202330c0fc295476a526ed00ce12a75a08fe805711",
+            "0f50dc50895b593c65ec9bf9eb91e57ac6a0fbf4c034f828b7e7fa503e73c500",
+            "ea39dddf3a7455d8dbe15d283fa91439b2076c36503803c48b333cf2287389cb",
+            "d34bb09fdb2f95c43b2842a52f78dab33dafd778fe327b1c81dccf0a6cfc2064",
+            "94ba606dc95fe64c60862b125317d073ca9511beec476d8a97b21a5999909892"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-12-r1",
+      "sequence": 12,
+      "title": "Funksiyaning o‘sishi va kamayishi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p043-ildiz-va-daraja-grafiklari",
+          "kind": "image",
+          "src": "algebra-9/p043-ildiz-va-daraja-grafiklari.webp",
+          "width": 420,
+          "height": 348
+        },
+        {
+          "id": "p043-manfiy-darajali-funksiya",
+          "kind": "image",
+          "src": "algebra-9/p043-manfiy-darajali-funksiya.webp",
+          "width": 393,
+          "height": 348
+        },
+        {
+          "id": "p044-x-uch-chorak-darajasi",
+          "kind": "image",
+          "src": "algebra-9/p044-x-uch-chorak-darajasi.webp",
+          "width": 640,
+          "height": 279
+        }
+      ],
+      "cards": [
+        {
+          "title": "Darajali funksiya",
+          "body": "$y=x^r$ ($r$ — berilgan son) darajali funksiya deyiladi. $r$ natural bo‘lsa, u barcha haqiqiy sonlarda aniqlangan. Masalan, $y=x^{-1}=\\frac1x$ esa faqat $x\\ne0$ da, $y=\\sqrt x$ faqat $x\\ge0$ da aniqlangan.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "natural ko‘rsatkichli darajali funksiya"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "94ba606dc95fe64c60862b125317d073ca9511beec476d8a97b21a5999909892"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘suvchi va kamayuvchi",
+          "body": "Biror oraliqdan olingan istalgan $x_2>x_1$ uchun $y(x_2)>y(x_1)$ bo‘lsa, funksiya shu oraliqda o‘suvchi; $y(x_2)<y(x_1)$ bo‘lsa, kamayuvchi deyiladi.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "funksiya shu oraliqda o‘suvchi funksiya deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "046c50516dbe8bae95c8cb9913196ef028b1a981c972f1fc0499a2562c934dce"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$r>0$ bo‘lsa",
+          "body": "$y=x^r$ funksiya $x>0$ da o‘sadi. $y=\\sqrt x$ grafigi $0<x<1$ da $y=x$ dan yuqorida, $x>1$ da pastda; $y=x^{\\frac32}$ esa aksincha (34-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "darajali funksiya x>0 oraliqda o‘sadi"
+            }
+          ],
+          "figure": "p043-ildiz-va-daraja-grafiklari",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "fd5f997f5a81b68d61d7047b3755bcb5783a28a1697c86237d4d1523af313285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$r<0$ bo‘lsa",
+          "body": "$y=x^r$ funksiya $x>0$ da kamayadi. Masalan, $y=\\frac{1}{\\sqrt x}=x^{-\\frac12}$ (35-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "darajali funksiya x > 0 oraliqda kamayadi"
+            }
+          ],
+          "figure": "p043-manfiy-darajali-funksiya",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "fd5f997f5a81b68d61d7047b3755bcb5783a28a1697c86237d4d1523af313285"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Darajali tenglama",
+          "problem": "$x^{\\frac34}=27$ tenglamani yeching.",
+          "steps": [
+            "$y=x^{\\frac34}$ faqat $x\\ge0$ da aniqlangan va o‘sadi, shuning uchun ildiz yagona.",
+            "$x=27^{\\frac43}=\\left(\\sqrt[3]{27}\\right)^4=3^4=81$."
+          ],
+          "answer": "$x=81$",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "tenglamani yeching"
+            }
+          ],
+          "figure": "p044-x-uch-chorak-darajasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "3b85b862136bf4ad3f4f9c717614ff34220ca33ae3f7b78545dc1da55e273f5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-12-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi funksiya $x>0$ oraliqda kamayadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$y=x^{-2}$"
+            },
+            {
+              "id": "o2",
+              "label": "$y=x^{3}$"
+            },
+            {
+              "id": "o3",
+              "label": "$y=\\sqrt x$"
+            },
+            {
+              "id": "o4",
+              "label": "$y=x^{\\frac32}$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Faqat $y=x^{-2}$ da $r<0$.",
+            "incorrect": "Yana bir bor qarang: $y=x^r$ funksiya $x>0$ da $r<0$ bo‘lsa kamayadi."
+          },
+          "solution": [
+            "$y=x^r$ funksiya $x>0$ da $r<0$ bo‘lsa kamayadi.",
+            "Faqat $y=x^{-2}$ da $r<0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Funksiya x > 0 oraliqda o‘sadimi yoki kamayadimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c4e2503cd86c15497b295a17820b81287c856369e4343c291c3c1c9331a3e8be"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-12-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y=(1-x)^2$ funksiya qaysi oraliqda o‘sadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x\\le1$"
+            },
+            {
+              "id": "o2",
+              "label": "$x\\ge-1$"
+            },
+            {
+              "id": "o3",
+              "label": "barcha sonlarda"
+            },
+            {
+              "id": "o4",
+              "label": "$x\\ge1$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchdan o‘ngda, ya’ni $x\\ge1$ da o‘sadi.",
+            "incorrect": "Yana bir bor qarang: $y=(x-1)^2$ — uchi $(1;0)$ da, tarmoqlari yuqoriga."
+          },
+          "solution": [
+            "$y=(x-1)^2$ — uchi $(1;0)$ da, tarmoqlari yuqoriga.",
+            "Uchdan o‘ngda, ya’ni $x\\ge1$ da o‘sadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "hamda o‘sish va kamayish oraliq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c4e2503cd86c15497b295a17820b81287c856369e4343c291c3c1c9331a3e8be"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-12-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y=3-x^2$ funksiya qaysi oraliqda o‘sadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x\\ge0$"
+            },
+            {
+              "id": "o2",
+              "label": "$x\\ge3$"
+            },
+            {
+              "id": "o3",
+              "label": "$x\\le0$"
+            },
+            {
+              "id": "o4",
+              "label": "hech qayerda"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchdan chapda, $x\\le0$ da o‘sadi.",
+            "incorrect": "Yana bir bor qarang: Parabola uchi $(0;3)$, tarmoqlari pastga."
+          },
+          "solution": [
+            "Parabola uchi $(0;3)$, tarmoqlari pastga.",
+            "Uchdan chapda, $x\\le0$ da o‘sadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "hamda o‘sish va kamayish oraliq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c4e2503cd86c15497b295a17820b81287c856369e4343c291c3c1c9331a3e8be"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-12-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x^5=32$ tenglamaning musbat ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=x^5$ o‘suvchi, ildiz yagona: $x=2$.",
+            "incorrect": "Yana bir bor qarang: $2^5=32$."
+          },
+          "solution": [
+            "$2^5=32$.",
+            "$y=x^5$ o‘suvchi, ildiz yagona: $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Tenglamaning mushat ildizini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c4e2503cd86c15497b295a17820b81287c856369e4343c291c3c1c9331a3e8be"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-12-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x^{\\frac23}=4$ tenglamaning musbat ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=2^3=8$.",
+            "incorrect": "Yana bir bor qarang: $x=4^{\\frac32}=\\left(\\sqrt4\\right)^3$."
+          },
+          "solution": [
+            "$x=4^{\\frac32}=\\left(\\sqrt4\\right)^3$.",
+            "$=2^3=8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Tenglamaning mushat ildizini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c4e2503cd86c15497b295a17820b81287c856369e4343c291c3c1c9331a3e8be"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-12-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=x^{-\\frac12}$ funksiyaning $x=4$ dagi qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/2",
+            "accept": [
+              "0,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=\\frac12$.",
+            "incorrect": "Yana bir bor qarang: $4^{-\\frac12}=\\frac1{\\sqrt4}$."
+          },
+          "solution": [
+            "$4^{-\\frac12}=\\frac1{\\sqrt4}$.",
+            "$=\\frac12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "funksiya x» 0 oraliqda kamaya"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "3b85b862136bf4ad3f4f9c717614ff34220ca33ae3f7b78545dc1da55e273f5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-12-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=x+\\frac1x$ funksiya $x>1$ oraliqda o‘sishini isbotlashda $y(x_2)-y(x_1)$ ($x_2>x_1>1$) qanday ishorali chiqadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Musbat"
+            },
+            {
+              "id": "o2",
+              "label": "Manfiy"
+            },
+            {
+              "id": "o3",
+              "label": "Nolga teng"
+            },
+            {
+              "id": "o4",
+              "label": "Ishorasi aniqlanmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x_2-x_1>0$, $x_1x_2>1$, demak ayirma musbat.",
+            "incorrect": "Yana bir bor qarang: $y(x_2)-y(x_1)=(x_2-x_1)\\cdot\\frac{x_1x_2-1}{x_1x_2}$."
+          },
+          "solution": [
+            "$y(x_2)-y(x_1)=(x_2-x_1)\\cdot\\frac{x_1x_2-1}{x_1x_2}$.",
+            "$x_2-x_1>0$, $x_1x_2>1$, demak ayirma musbat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "oraliqda o‘sishini isbotlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c4e2503cd86c15497b295a17820b81287c856369e4343c291c3c1c9331a3e8be"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "page_text_sha256": [
+            "94ba606dc95fe64c60862b125317d073ca9511beec476d8a97b21a5999909892",
+            "046c50516dbe8bae95c8cb9913196ef028b1a981c972f1fc0499a2562c934dce",
+            "fd5f997f5a81b68d61d7047b3755bcb5783a28a1697c86237d4d1523af313285",
+            "3b85b862136bf4ad3f4f9c717614ff34220ca33ae3f7b78545dc1da55e273f5e",
+            "c4e2503cd86c15497b295a17820b81287c856369e4343c291c3c1c9331a3e8be"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-13-r1",
+      "sequence": 13,
+      "title": "Funksiyaning juftligi va toqligi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p047-y-x2-grafigi",
+          "kind": "image",
+          "src": "algebra-9/p047-y-x2-grafigi.webp",
+          "width": 300,
+          "height": 287
+        },
+        {
+          "id": "p047-y-modul-x-grafigi",
+          "kind": "image",
+          "src": "algebra-9/p047-y-modul-x-grafigi.webp",
+          "width": 309,
+          "height": 287
+        },
+        {
+          "id": "p048-y-x3-grafigi",
+          "kind": "image",
+          "src": "algebra-9/p048-y-x3-grafigi.webp",
+          "width": 232,
+          "height": 574
+        },
+        {
+          "id": "p049-kub-ildiz-grafigi",
+          "kind": "image",
+          "src": "algebra-9/p049-kub-ildiz-grafigi.webp",
+          "width": 639,
+          "height": 256
+        }
+      ],
+      "cards": [
+        {
+          "title": "Juft funksiya",
+          "body": "Aniqlanish sohasidagi istalgan $x$ uchun $y(-x)=y(x)$ bo‘lsa, funksiya juft deyiladi. Uning grafigi $Oy$ o‘qiga nisbatan simmetrik: masalan, $y=x^2$ va $y=|x|$ (37-, 38-rasmlar). $y=x^4$ va $y=\\frac1{x^2}$ ham juft.",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Bunday funksiyalar juft funksiyalar deyiladi"
+            }
+          ],
+          "figures": [
+            "p047-y-x2-grafigi",
+            "p047-y-modul-x-grafigi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "7d5f3d68b39aff04eefce2d4b4e5d8685626c759baa98c9bb7574845a1dc5b83"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Toq funksiya",
+          "body": "Istalgan $x$ uchun $y(-x)=-y(x)$ bo‘lsa, funksiya toq deyiladi. Grafigi koordinatalar boshiga nisbatan simmetrik: masalan, $y=x^3$ (39-rasm), $y=\\frac1x$.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "toq funksiyalar deyiladi"
+            }
+          ],
+          "figure": "p048-y-x3-grafigi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "95bb151b31a3d8f6e1b00df8a306df0246a5dc734f8be052551037827ea84715"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Na juft, na toq",
+          "body": "Juft va toq funksiyalarning aniqlanish sohasi koordinatalar boshiga nisbatan simmetrik. Juft ham, toq ham bo‘lmagan funksiyalar bor: $y=2x+1$ da $x=1$ uchun $y(-1)=-1$, $y(1)=3$ — teng ham emas, qarama-qarshi ham emas.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Juft va toq funksiyalarning aniqlanish sohasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "95bb151b31a3d8f6e1b00df8a306df0246a5dc734f8be052551037827ea84715"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$y=\\sqrt[3]{x}$",
+          "body": "$\\sqrt[3]{-x}=-\\sqrt[3]{x}$, demak $y=\\sqrt[3]x$ toq funksiya. $(0;0)$, $(1;1)$, $(8;2)$ nuqtalar bilan $x\\ge0$ qismini yasab, simmetriya bilan qolganini chizamiz (40-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "grafikka tegishli bir nechta"
+            }
+          ],
+          "figure": "p049-kub-ildiz-grafigi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "1d3917f3feb9a26501d18820dfdcfbc443564ddf84b21fb998914d26b22787de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Juft ham, toq ham emas",
+          "problem": "$y=2x+1$ juft ham, toq ham emasligini ko‘rsating.",
+          "steps": [
+            "Juft bo‘lsa, $x=1$ da $-1=3$ bo‘lardi — noto‘g‘ri.",
+            "Toq bo‘lsa, $x=2$ da $-3=-5$ bo‘lardi — noto‘g‘ri."
+          ],
+          "answer": "Juft ham, toq ham emas",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "funksiyaning juft ham, toq ham emasligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "95bb151b31a3d8f6e1b00df8a306df0246a5dc734f8be052551037827ea84715"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-13-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y=2x^4$ funksiya qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Juft"
+            },
+            {
+              "id": "o2",
+              "label": "Toq"
+            },
+            {
+              "id": "o3",
+              "label": "Juft ham, toq ham emas"
+            },
+            {
+              "id": "o4",
+              "label": "Ham juft, ham toq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y(-x)=y(x)$, demak juft.",
+            "incorrect": "Yana bir bor qarang: $2(-x)^4=2x^4$."
+          },
+          "solution": [
+            "$2(-x)^4=2x^4$.",
+            "$y(-x)=y(x)$, demak juft."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Funksiya toq yoki juft bo‘lishini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "1d3917f3feb9a26501d18820dfdcfbc443564ddf84b21fb998914d26b22787de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-13-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y=x^3-2$ funksiya qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Juft ham, toq ham emas"
+            },
+            {
+              "id": "o2",
+              "label": "Juft"
+            },
+            {
+              "id": "o3",
+              "label": "Toq"
+            },
+            {
+              "id": "o4",
+              "label": "Ham juft, ham toq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu na $y(x)=x^3-2$ ga, na $-y(x)=-x^3+2$ ga teng.",
+            "incorrect": "Yana bir bor qarang: $y(-x)=-x^3-2$."
+          },
+          "solution": [
+            "$y(-x)=-x^3-2$.",
+            "Bu na $y(x)=x^3-2$ ga, na $-y(x)=-x^3+2$ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Funksiya toq yoki juft bo‘lishini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "1d3917f3feb9a26501d18820dfdcfbc443564ddf84b21fb998914d26b22787de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-13-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y=x^4+x^3$ funksiya qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Juft"
+            },
+            {
+              "id": "o2",
+              "label": "Toq"
+            },
+            {
+              "id": "o3",
+              "label": "Ham juft, ham toq"
+            },
+            {
+              "id": "o4",
+              "label": "Juft ham, toq ham emas"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu $y(x)$ ga ham, $-y(x)$ ga ham teng emas.",
+            "incorrect": "Yana bir bor qarang: $y(-x)=x^4-x^3$."
+          },
+          "solution": [
+            "$y(-x)=x^4-x^3$.",
+            "Bu $y(x)$ ga ham, $-y(x)$ ga ham teng emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Funksiya toq yoki juft bo‘lishini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "1d3917f3feb9a26501d18820dfdcfbc443564ddf84b21fb998914d26b22787de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-13-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=x^{-2}$ funksiya qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Toq"
+            },
+            {
+              "id": "o2",
+              "label": "Juft ham, toq ham emas"
+            },
+            {
+              "id": "o3",
+              "label": "Juft"
+            },
+            {
+              "id": "o4",
+              "label": "Faqat $x>0$ da aniqlangan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Aniqlanish sohasi $x\\ne0$ simmetrik, $y(-x)=y(x)$ — juft.",
+            "incorrect": "Yana bir bor qarang: $(-x)^{-2}=\\frac{1}{x^2}=x^{-2}$."
+          },
+          "solution": [
+            "$(-x)^{-2}=\\frac{1}{x^2}=x^{-2}$.",
+            "Aniqlanish sohasi $x\\ne0$ simmetrik, $y(-x)=y(x)$ — juft."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Funksiya toq yoki juft bo‘lishini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "1d3917f3feb9a26501d18820dfdcfbc443564ddf84b21fb998914d26b22787de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=x^2-2|x|+1$ juft funksiya. $y(-3)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=4$ (bu $y(3)$ ga teng).",
+            "incorrect": "Yana bir bor qarang: $y(-3)=9-2\\cdot3+1$."
+          },
+          "solution": [
+            "$y(-3)=9-2\\cdot3+1$.",
+            "$=4$ (bu $y(3)$ ga teng)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Simmetriyadan foydalanib, juft funksiyaning grafigini yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "abadce3ed7a6fc1dda259532f571d560ce1515d42fe023bbc901c080296ba922"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=x|x|-2x$ toq funksiya. $y(3)=3$ ekanidan foydalanib $y(-3)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y(-3)=-3$. Tekshiruv: $-3\\cdot3+6=-3$.",
+            "incorrect": "Yana bir bor qarang: Toq funksiyada $y(-x)=-y(x)$."
+          },
+          "solution": [
+            "Toq funksiyada $y(-x)=-y(x)$.",
+            "$y(-3)=-3$. Tekshiruv: $-3\\cdot3+6=-3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Simmetriyadan foydalanib,toq funksiyaning grafigini yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "abadce3ed7a6fc1dda259532f571d560ce1515d42fe023bbc901c080296ba922"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y=(x+1)^2$ funksiya grafigining simmetriya o‘qi $x=a$ to‘g‘ri chiziq. $a$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Simmetriya o‘qi $x=-1$.",
+            "incorrect": "Yana bir bor qarang: $y=(x+1)^2$ — $y=x^2$ ni 1 birlik chapga siljitish."
+          },
+          "solution": [
+            "$y=(x+1)^2$ — $y=x^2$ ni 1 birlik chapga siljitish.",
+            "Simmetriya o‘qi $x=-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Funksiya grafigi simmetriya o‘qining tenglamasini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "abadce3ed7a6fc1dda259532f571d560ce1515d42fe023bbc901c080296ba922"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-13-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=(x+1)^3$ funksiya grafigining simmetriya markazi qaysi nuqta?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(-1;0)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(1;0)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(0;1)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(0;0)$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 birlik chapga siljitilsa, markaz $(-1;0)$ bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: $y=x^3$ grafigi $(0;0)$ ga nisbatan simmetrik."
+          },
+          "solution": [
+            "$y=x^3$ grafigi $(0;0)$ ga nisbatan simmetrik.",
+            "1 birlik chapga siljitilsa, markaz $(-1;0)$ bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Funksiya grafigi simmetriya markazining koordinatalarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "abadce3ed7a6fc1dda259532f571d560ce1515d42fe023bbc901c080296ba922"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            46,
+            48,
+            49,
+            50
+          ],
+          "page_text_sha256": [
+            "7d5f3d68b39aff04eefce2d4b4e5d8685626c759baa98c9bb7574845a1dc5b83",
+            "95bb151b31a3d8f6e1b00df8a306df0246a5dc734f8be052551037827ea84715",
+            "1d3917f3feb9a26501d18820dfdcfbc443564ddf84b21fb998914d26b22787de",
+            "abadce3ed7a6fc1dda259532f571d560ce1515d42fe023bbc901c080296ba922"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-14-r1",
+      "sequence": 14,
+      "title": "Daraja qatnashgan tengsizlik va tenglamalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p052-y-x4-va-81",
+          "kind": "image",
+          "src": "algebra-9/p052-y-x4-va-81.webp",
+          "width": 292,
+          "height": 508
+        },
+        {
+          "id": "p052-giperbola-va-parabola",
+          "kind": "image",
+          "src": "algebra-9/p052-giperbola-va-parabola.webp",
+          "width": 412,
+          "height": 502
+        }
+      ],
+      "cards": [
+        {
+          "title": "Monotonlikdan foydalanish",
+          "body": "$y=x^5$ barcha $x$ da o‘sadi va $y(2)=32$, shuning uchun $x^5>32$ ning yechimi $x>2$. $y=x^4$ esa $x<0$ da kamayadi, $x>0$ da o‘sadi: $x^4\\le81$ ning yechimi $-3\\le x\\le3$ (41-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Darajali funksiyaning xossalaridan har xil tenglama"
+            }
+          ],
+          "figure": "p052-y-x4-va-81",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "46a7730d39ca5849ccb7aadbb1f50da08fc32a90bc548cbd11b4384275efe6e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafik usul",
+          "body": "$\\frac3x=x^2+1$ ni yechish uchun $y=\\frac3x$ va $y=x^2+1$ grafiklarini chizamiz. Ular faqat bitta nuqtada kesishadi, $x\\approx1{,}2$ (42-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Funksiyalarning grafiklari yordamida"
+            }
+          ],
+          "figure": "p052-giperbola-va-parabola",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "46a7730d39ca5849ccb7aadbb1f50da08fc32a90bc548cbd11b4384275efe6e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Irratsional tenglama va chet ildiz",
+          "body": "Ikkala qismni kvadratga ko‘targanda chet ildizlar paydo bo‘lishi mumkin. Shuning uchun topilgan ildizlarni berilgan tenglamaga qo‘yib tekshirish shart.",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "chet ildizlar deb ataluvchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "8b4de07e1655fbda8d8b98f4b0fbb7d954341113c2ecb2ed5cb0daf6f90a9dc3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tekshirish bilan yechish",
+          "problem": "$\\sqrt{5-2x}=1-x$ tenglamani yeching.",
+          "steps": [
+            "Kvadratga ko‘taramiz: $5-2x=x^2-2x+1$, ya’ni $x^2=4$.",
+            "$x=2$ da chap qism $1$, o‘ng qism $-1$ — chet ildiz.",
+            "$x=-2$ da $3=3$ — to‘g‘ri."
+          ],
+          "answer": "$x=-2$",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "8b4de07e1655fbda8d8b98f4b0fbb7d954341113c2ecb2ed5cb0daf6f90a9dc3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki ildizli tenglama",
+          "problem": "$\\sqrt{x-1}+\\sqrt{11-x}=4$ tenglamani yeching.",
+          "steps": [
+            "Kvadratga ko‘tarib: $2\\sqrt{x-1}\\cdot\\sqrt{11-x}=6$, ya’ni $\\sqrt{(x-1)(11-x)}=3$.",
+            "$(x-1)(11-x)=9$, $x^2-12x+20=0$: $x_1=2$, $x_2=10$.",
+            "Tekshiruv ikkala ildizni ham tasdiqlaydi."
+          ],
+          "answer": "$x_1=2$, $x_2=10$",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Tenglamaning ikkala qismini kvadratga ko‘tarib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "1bca499c26435c59a2ac06ed0ffc220d0b8b7cad2d4951c186f5677a1635712e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$x^4<16$ tengsizlikni yeching.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$-2<x<2$"
+            },
+            {
+              "id": "o2",
+              "label": "$x<2$"
+            },
+            {
+              "id": "o3",
+              "label": "$x<-2$, $x>2$"
+            },
+            {
+              "id": "o4",
+              "label": "$0<x<2$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=x^4$ grafigidan: $-2<x<2$.",
+            "incorrect": "Yana bir bor qarang: $x^4=16$ ning haqiqiy ildizlari $\\pm2$."
+          },
+          "solution": [
+            "$x^4=16$ ning haqiqiy ildizlari $\\pm2$.",
+            "$y=x^4$ grafigidan: $-2<x<2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "1bca499c26435c59a2ac06ed0ffc220d0b8b7cad2d4951c186f5677a1635712e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kvadratning yuzi $361$ sm² dan katta. Uning tomoni (santimetrlarda, butun son) eng kamida nechaga teng bo‘lishi mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichik butun qiymat $20$.",
+            "incorrect": "Yana bir bor qarang: $a^2>361$, $a>0$ bo‘lgani uchun $a>19$."
+          },
+          "solution": [
+            "$a^2>361$, $a>0$ bo‘lgani uchun $a>19$.",
+            "Eng kichik butun qiymat $20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Agar kvadratning yuzi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "630183be4586ce7835f9fc333bf5b839a3d519377b15812de474b6710dedf422"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-14-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\sqrt{x+1}=2$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=3$; tekshiruv: $\\sqrt4=2$.",
+            "incorrect": "Yana bir bor qarang: $x+1=4$."
+          },
+          "solution": [
+            "$x+1=4$.",
+            "$x=3$; tekshiruv: $\\sqrt4=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "630183be4586ce7835f9fc333bf5b839a3d519377b15812de474b6710dedf422"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sqrt{3x+1}=10$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "33"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=33$.",
+            "incorrect": "Yana bir bor qarang: $3x+1=100$."
+          },
+          "solution": [
+            "$3x+1=100$.",
+            "$x=33$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "630183be4586ce7835f9fc333bf5b839a3d519377b15812de474b6710dedf422"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sqrt{x+2}=x$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=-1$ da o‘ng qism manfiy — chet ildiz. Javob $x=2$.",
+            "incorrect": "Yana bir bor qarang: $x+2=x^2$, $x^2-x-2=0$: $x=2$ yoki $x=-1$."
+          },
+          "solution": [
+            "$x+2=x^2$, $x^2-x-2=0$: $x=2$ yoki $x=-1$.",
+            "$x=-1$ da o‘ng qism manfiy — chet ildiz. Javob $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "630183be4586ce7835f9fc333bf5b839a3d519377b15812de474b6710dedf422"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-14-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sqrt{x^2+x-6}=x-1$ tenglamani yeching.",
+          "answer": {
+            "type": "number",
+            "value": "7/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshiruv: $x-1=\\frac43>0$, $x^2+x-6=\\frac{16}{9}$, $\\sqrt{\\frac{16}9}=\\frac43$.",
+            "incorrect": "Yana bir bor qarang: $x^2+x-6=x^2-2x+1$, ya’ni $3x=7$, $x=\\frac73$."
+          },
+          "solution": [
+            "$x^2+x-6=x^2-2x+1$, ya’ni $3x=7$, $x=\\frac73$.",
+            "Tekshiruv: $x-1=\\frac43>0$, $x^2+x-6=\\frac{16}{9}$, $\\sqrt{\\frac{16}9}=\\frac43$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "630183be4586ce7835f9fc333bf5b839a3d519377b15812de474b6710dedf422"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-14-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\sqrt x=-3$ tenglama nima uchun ildizga ega emas?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x$ manfiy bo‘lishi kerak"
+            },
+            {
+              "id": "o2",
+              "label": "Arifmetik ildiz manfiy bo‘lmaydi"
+            },
+            {
+              "id": "o3",
+              "label": "Kvadratga ko‘tarib bo‘lmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "Ildizi bor: $x=9$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Manfiy son $-3$ ga teng bo‘lolmaydi; $x=9$ da $\\sqrt9=3\\ne-3$.",
+            "incorrect": "Yana bir bor qarang: $\\sqrt x\\ge0$ barcha $x\\ge0$ da."
+          },
+          "solution": [
+            "$\\sqrt x\\ge0$ barcha $x\\ge0$ da.",
+            "Manfiy son $-3$ ga teng bo‘lolmaydi; $x=9$ da $\\sqrt9=3\\ne-3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "nima uchun ildizlarga ega emasligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "630183be4586ce7835f9fc333bf5b839a3d519377b15812de474b6710dedf422"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-14-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\sqrt{x-2}>3$ tengsizlikni yeching.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x>5$"
+            },
+            {
+              "id": "o2",
+              "label": "$x>11$"
+            },
+            {
+              "id": "o3",
+              "label": "$2\\le x<11$"
+            },
+            {
+              "id": "o4",
+              "label": "$x\\ge2$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x>11$ (bunda $x\\ge2$ sharti ham bajariladi).",
+            "incorrect": "Yana bir bor qarang: Ikkala qism nomanfiy, kvadratga ko‘taramiz: $x-2>9$."
+          },
+          "solution": [
+            "Ikkala qism nomanfiy, kvadratga ko‘taramiz: $x-2>9$.",
+            "$x>11$ (bunda $x\\ge2$ sharti ham bajariladi)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "e6b74f3998a6bc68e272b517619048a0bc31913b700c8c5073ca4e068169a900"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            51,
+            53,
+            54,
+            55,
+            56
+          ],
+          "page_text_sha256": [
+            "46a7730d39ca5849ccb7aadbb1f50da08fc32a90bc548cbd11b4384275efe6e7",
+            "8b4de07e1655fbda8d8b98f4b0fbb7d954341113c2ecb2ed5cb0daf6f90a9dc3",
+            "1bca499c26435c59a2ac06ed0ffc220d0b8b7cad2d4951c186f5677a1635712e",
+            "630183be4586ce7835f9fc333bf5b839a3d519377b15812de474b6710dedf422",
+            "e6b74f3998a6bc68e272b517619048a0bc31913b700c8c5073ca4e068169a900"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-15-r1",
+      "sequence": 15,
+      "title": "I bobni takrorlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -1,
+            5
+          ],
+          "y_range": [
+            -2,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "x^2-4x+3",
+              "label": "$y=x^2-4x+3$"
+            }
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": -1,
+              "label": "$(2;-1)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bobda nimalarni o‘rgandik",
+          "body": "Kvadrat funksiya $y=ax^2+bx+c$, uning grafigi — parabola, uchi $x_0=-\\frac b{2a}$. Kvadrat tengsizliklar grafik va intervallar usuli bilan yechiladi. Funksiyaning aniqlanish sohasi, o‘sishi va kamayishi, juft va toqligi, darajali va irratsional tenglamalar.",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "I bobga doir mashqlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "e6b74f3998a6bc68e272b517619048a0bc31913b700c8c5073ca4e068169a900"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Eng kichik qiymat",
+          "body": "$y=x^2-4x+3$ ning eng kichik qiymati uchida: $x_0=2$, $y(2)=-1$.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "funksiyaning eng kichik qiymatini toping"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "9299abf7d8602f0033aba4aad5c9b932ee114e51b73c8d126867f63482f09543"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Amaliy masala",
+          "body": "$18\\times7$ m bog‘ atrofida eni $x$ bo‘lgan yo‘lka yuzi $54$ m² dan oshmasin: $(x+18)(x+7)-126\\le54$, ya’ni $x^2+25x-54\\le0$. Bundan $0<x\\le2$ — yo‘lka eni ko‘pi bilan 2 m.",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "yo‘lkaning eni ko‘pi bilan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "a0c47e9b31db9f305a88317b38a4bbab501c0eae0e3423d6a0ac38a6ef8a16fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘g‘ri to‘rtburchakning eng katta yuzi",
+          "problem": "To‘g‘ri to‘rtburchakning perimetri $600$ m. Yuzi eng katta bo‘lishi uchun tomonlari qanday bo‘lishi kerak?",
+          "steps": [
+            "Tomonlar $x$ va $300-x$: $S=x(300-x)=-x^2+300x$.",
+            "Uch: $x_0=150$.",
+            "Tomonlar $150$ m va $150$ m — kvadrat."
+          ],
+          "answer": "$150$ m va $150$ m",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "To‘g‘ri to‘rtburchakning perimetri 600 m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "1e3c90eb83d55d300db1fab53bb1e200e824c3282f6e883b7763a3cebc21acba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-15-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$x$ ning qanday qiymatlarida $y=2x^2-5x+3$ funksiya $0$ ga teng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x=1$ va $x=\\frac32$"
+            },
+            {
+              "id": "o2",
+              "label": "$x=-1$ va $x=-\\frac32$"
+            },
+            {
+              "id": "o3",
+              "label": "$x=3$ va $x=\\frac12$"
+            },
+            {
+              "id": "o4",
+              "label": "$x=1$ va $x=3$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=\\frac{5\\pm1}{4}$: $\\frac32$ va $1$.",
+            "incorrect": "Yana bir bor qarang: $D=25-24=1$."
+          },
+          "solution": [
+            "$D=25-24=1$.",
+            "$x=\\frac{5\\pm1}{4}$: $\\frac32$ va $1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "kvadrat funksiya: 1) 0 ga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "e6b74f3998a6bc68e272b517619048a0bc31913b700c8c5073ca4e068169a900"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$y=x^2+px+q$ funksiya $x=0$ da $0$ ga, $x=2$ da $6$ ga teng. $p$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y(2)=4+2p=6$, $p=1$.",
+            "incorrect": "Yana bir bor qarang: $y(0)=q=0$."
+          },
+          "solution": [
+            "$y(0)=q=0$.",
+            "$y(2)=4+2p=6$, $p=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "koeffitsiyentlarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "1e3c90eb83d55d300db1fab53bb1e200e824c3282f6e883b7763a3cebc21acba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-15-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a$ ning qanday qiymatida $y=ax^2$ parabola bilan $y=5x+1$ to‘g‘ri chiziqning bir kesishish nuqtasining abssissasi $x=1$ bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a\\cdot1^2=6$, $a=6$.",
+            "incorrect": "Yana bir bor qarang: $x=1$ da to‘g‘ri chiziq $y=6$."
+          },
+          "solution": [
+            "$x=1$ da to‘g‘ri chiziq $y=6$.",
+            "$a\\cdot1^2=6$, $a=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "a ning shunday qiymatini topingki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "3a16cec7515196eb2ce9b9f82c08e56811ac431027e5eb2c0dd52589b876f3ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-15-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$y=x^2-4x$ parabolaning uchi qaysi nuqta?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(0;4)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(4;2)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(-4;2)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(2;-4)$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y_0=4-8=-4$.",
+            "incorrect": "Yana bir bor qarang: $x_0=2$."
+          },
+          "solution": [
+            "$x_0=2$.",
+            "$y_0=4-8=-4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Parabola uchining koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "9299abf7d8602f0033aba4aad5c9b932ee114e51b73c8d126867f63482f09543"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-15-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikki musbat sonning yig‘indisi $160$. Kublari yig‘indisi eng kichik bo‘lsa, bu sonlar qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$75$ va $85$"
+            },
+            {
+              "id": "o2",
+              "label": "$95$ va $65$"
+            },
+            {
+              "id": "o3",
+              "label": "$80$ va $80$"
+            },
+            {
+              "id": "o4",
+              "label": "$155$ va $5$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchi $x_0=80$: sonlar $80$ va $80$.",
+            "incorrect": "Yana bir bor qarang: $x^3+(160-x)^3$ ochilsa, $480x^2-76800x+160^3$ kvadrat funksiya chiqadi."
+          },
+          "solution": [
+            "$x^3+(160-x)^3$ ochilsa, $480x^2-76800x+160^3$ kvadrat funksiya chiqadi.",
+            "Uchi $x_0=80$: sonlar $80$ va $80$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Ikki musbat sonning yig‘indisi 160 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "9299abf7d8602f0033aba4aad5c9b932ee114e51b73c8d126867f63482f09543"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x^2+6x+5<0$ tengsizlikning barcha butun yechimlari yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun yechimlar $-4,-3,-2$, yig‘indisi $-9$.",
+            "incorrect": "Yana bir bor qarang: $(x+1)(x+5)<0$: $-5<x<-1$."
+          },
+          "solution": [
+            "$(x+1)(x+5)<0$: $-5<x<-1$.",
+            "Butun yechimlar $-4,-3,-2$, yig‘indisi $-9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "tengsizlikning barcha butun yechimlari yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "ec16b5d9b522f98c6b1b5e8daf62525341cee5b64a8b97cfc94756cb0d23240b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Korxonaning oylik foydasi $P=230n-n^2$ (ming so‘mda), $n$ — mahsulotlar soni. Eng katta foyda uchun nechta mahsulot ishlab chiqarish kerak?",
+          "answer": {
+            "type": "number",
+            "value": "115"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uch: $n_0=\\frac{230}{2}=115$.",
+            "incorrect": "Yana bir bor qarang: $P=-n^2+230n$ — tarmoqlari pastga qaragan parabola."
+          },
+          "solution": [
+            "$P=-n^2+230n$ — tarmoqlari pastga qaragan parabola.",
+            "Uch: $n_0=\\frac{230}{2}=115$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Eng katta foyda olish uchun kichik korxona"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "1632cd2df2cd97a68dd545f93cbc0de529131bfd5ac7296b8bd88b5daa71d410"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-15-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Reklamaga $x$ (yuz ming so‘mda) sarflanganda foyda $P(x)=20+40x-x^2$. Foyda eng ko‘p bo‘lishi uchun $x$ nechaga teng bo‘lishi kerak?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ya’ni $20$ yuz ming so‘m — 2 million so‘m.",
+            "incorrect": "Yana bir bor qarang: Uch: $x_0=\\frac{40}{2}=20$."
+          },
+          "solution": [
+            "Uch: $x_0=\\frac{40}{2}=20$.",
+            "Ya’ni $20$ yuz ming so‘m — 2 million so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Reklamaga qancha pul sarflansa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "1632cd2df2cd97a68dd545f93cbc0de529131bfd5ac7296b8bd88b5daa71d410"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            56,
+            57,
+            60,
+            61,
+            62,
+            65,
+            66
+          ],
+          "page_text_sha256": [
+            "e6b74f3998a6bc68e272b517619048a0bc31913b700c8c5073ca4e068169a900",
+            "1e3c90eb83d55d300db1fab53bb1e200e824c3282f6e883b7763a3cebc21acba",
+            "3a16cec7515196eb2ce9b9f82c08e56811ac431027e5eb2c0dd52589b876f3ec",
+            "9299abf7d8602f0033aba4aad5c9b932ee114e51b73c8d126867f63482f09543",
+            "ec16b5d9b522f98c6b1b5e8daf62525341cee5b64a8b97cfc94756cb0d23240b",
+            "a0c47e9b31db9f305a88317b38a4bbab501c0eae0e3423d6a0ac38a6ef8a16fe",
+            "1632cd2df2cd97a68dd545f93cbc0de529131bfd5ac7296b8bd88b5daa71d410"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
