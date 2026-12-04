@@ -1,0 +1,3774 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 9,
+  "book_id": "math-uz-g9-p1",
+  "chapter": {
+    "id": "math-9-p1-ch04",
+    "order": 4,
+    "title": "Sonli ketma-ketliklar. Progressiyalar"
+  },
+  "lessons": [
+    {
+      "key": "math-9-p1-34-r1",
+      "sequence": 34,
+      "title": "Sonli ketma-ketliklar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ketma-ketlik",
+          "body": "Har bir natural $n$ ga bitta $a_n$ son mos qo‘yilsa, $a_1, a_2, \\dots, a_n, \\dots$ sonli ketma-ketlik hosil bo‘ladi. $a_1$ — birinchi had, $a_n$ — $n$-had, $n$ — hadning nomeri.",
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "ketma-ketlikning birinchi hadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "f2a14a2af366ff49b1f44c8e4f552c591db6d5e2e34fc457e832637452b138c3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$n$-had formulasi",
+          "body": "Ketma-ketlik ko‘pincha $n$-hadining formulasi bilan beriladi. Masalan, $a_n=n^2$: $1, 4, 9, 16, \\dots$; $a_n=\\frac1n$: $1, \\frac12, \\frac13, \\dots$",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "Sonli ketma-ketliklar ko‘pincha umumiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "2cd1287522d7cb27e9717a8ddf320513b1454b3147c098c4a2f2219c85321bbd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rekurrent usul",
+          "body": "Ba’zan har bir had oldingi hadlar orqali beriladi. Masalan, $b_{n+2}=b_{n+1}+b_n$, $b_1=1$, $b_2=3$. Bu usul rekurrent (lotincha «qaytish») usul deyiladi.",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "rekurrent (lotincha recuro"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "2cd1287522d7cb27e9717a8ddf320513b1454b3147c098c4a2f2219c85321bbd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yuzinchi had",
+          "problem": "$a_n=n(n-2)$ ketma-ketlikning yuzinchi hadini hisoblang.",
+          "steps": [
+            "$n=100$ ni qo‘yamiz.",
+            "$a_{100}=100\\cdot98=9800$."
+          ],
+          "answer": "$9800$",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "Uning yuzinchi hadini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "2cd1287522d7cb27e9717a8ddf320513b1454b3147c098c4a2f2219c85321bbd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Had nomeri",
+          "problem": "$c_n=2n+3$. $43$ ga teng hadning nomerini toping; $50$ ketma-ketlik hadi bo‘ladimi?",
+          "steps": [
+            "$2n+3=43$, $n=20$.",
+            "$2n+3=50$ dan $n=23{,}5$ — natural son emas."
+          ],
+          "answer": "$n=20$; $50$ had emas",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "50 soni ketma-ketlikning hadi emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "2cd1287522d7cb27e9717a8ddf320513b1454b3147c098c4a2f2219c85321bbd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rekurrent formula",
+          "problem": "$b_{n+2}=b_{n+1}+b_n$, $b_1=1$, $b_2=3$. $b_5$ ni toping.",
+          "steps": [
+            "$b_3=3+1=4$, $b_4=4+3=7$.",
+            "$b_5=7+4=11$."
+          ],
+          "answer": "$11$",
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "Bu ketma-ketlikning beshinchi hadini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "2cd1287522d7cb27e9717a8ddf320513b1454b3147c098c4a2f2219c85321bbd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-34-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a_n=2n+3$ ketma-ketlikning uchinchi hadini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a_3=2\\cdot3+3=9$.",
+            "incorrect": "Yana bir bor qarang: $n=3$ ni qo‘yamiz."
+          },
+          "solution": [
+            "$n=3$ ni qo‘yamiz.",
+            "$a_3=2\\cdot3+3=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "rinchi uchta hadini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-34-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$x_n=n^2$ ketma-ketlikda $144$ qaysi nomerdagi had?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n=12$ (nomer natural son).",
+            "incorrect": "Yana bir bor qarang: $n^2=144$."
+          },
+          "solution": [
+            "$n^2=144$.",
+            "$n=12$ (nomer natural son)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "48, 49, 169 sonlari shu"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-34-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$48$ soni $x_n=n^2$ ketma-ketlikning hadi bo‘ladimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ha, $n=24$"
+            },
+            {
+              "id": "o2",
+              "label": "Ha, $n=7$"
+            },
+            {
+              "id": "o3",
+              "label": "Ha, $n=6$"
+            },
+            {
+              "id": "o4",
+              "label": "Yo‘q"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6^2=36$, $7^2=49$ — butun $n$ yo‘q.",
+            "incorrect": "Yana bir bor qarang: $n^2=48$ bo‘lishi kerak."
+          },
+          "solution": [
+            "$n^2=48$ bo‘lishi kerak.",
+            "$6^2=36$, $7^2=49$ — butun $n$ yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "48, 49, 169 sonlari shu"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-34-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a_n=n^2-2n-6$ ketma-ketlikda $-3$ qaysi nomerdagi had?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n=3$ yoki $n=-1$; nomer natural, $n=3$.",
+            "incorrect": "Yana bir bor qarang: $n^2-2n-6=-3$, ya’ni $n^2-2n-3=0$."
+          },
+          "solution": [
+            "$n^2-2n-6=-3$, ya’ni $n^2-2n-3=0$.",
+            "$n=3$ yoki $n=-1$; nomer natural, $n=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "sonlari ketma-ketlikning hadlari bo‘ladimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-34-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a_{n+1}=3a_n+1$, $a_1=2$. $a_4$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "67"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a_4=3\\cdot22+1=67$.",
+            "incorrect": "Yana bir bor qarang: $a_2=7$, $a_3=22$."
+          },
+          "solution": [
+            "$a_2=7$, $a_3=22$.",
+            "$a_4=3\\cdot22+1=67$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "dastlabki to‘rtta hadini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-34-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a_n=(n-1)(n+4)$ ketma-ketlikda $a_n=150$ bo‘lsa, $n$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n=11$ ($10\\cdot15=150$).",
+            "incorrect": "Yana bir bor qarang: $(n-1)(n+4)=150$, ya’ni $n^2+3n-154=0$."
+          },
+          "solution": [
+            "$(n-1)(n+4)=150$, ya’ni $n^2+3n-154=0$.",
+            "$n=11$ ($10\\cdot15=150$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "bo‘lsa,n ni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-34-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a_{n+1}=\\sqrt{a_n}$, $a_1=256$. $a_4$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a_4=2$.",
+            "incorrect": "Yana bir bor qarang: $a_2=16$, $a_3=4$."
+          },
+          "solution": [
+            "$a_2=16$, $a_3=4$.",
+            "$a_4=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "rekurrent formula va a, = 256 shart"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            150,
+            151,
+            152
+          ],
+          "page_text_sha256": [
+            "f2a14a2af366ff49b1f44c8e4f552c591db6d5e2e34fc457e832637452b138c3",
+            "2cd1287522d7cb27e9717a8ddf320513b1454b3147c098c4a2f2219c85321bbd",
+            "e16d0a2567f002dbe3e6d39fe473c27eb3cc3706c0eee9e9e1d9cf00b7569ed1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-35-r1",
+      "sequence": 35,
+      "title": "Arifmetik progressiya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p156-burchakdagi-parallel-kesmalar",
+          "kind": "image",
+          "src": "algebra-9/p156-burchakdagi-parallel-kesmalar.webp",
+          "width": 329,
+          "height": 242
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ta’rif",
+          "body": "Agar barcha $n$ uchun $a_{n+1}=a_n+d$ bo‘lsa, ketma-ketlik arifmetik progressiya, $d$ esa uning ayirmasi deyiladi. Masalan, $5, 10, 15, 20, \\dots$ ($d=5$).",
+          "evidence": [
+            {
+              "pdf_page": 154,
+              "quote": "progressiyaning ayirmasi deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                154
+              ],
+              "page_text_sha256": [
+                "d48eca67dd62732dd4b935e902c35e20a1a57b49603b7d0b0529f142b1ee6392"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nomi qayerdan",
+          "body": "$a_n=\\frac{a_{n-1}+a_{n+1}}2$ ($n>1$): ikkinchi haddan boshlab har bir had qo‘shni ikki hadning o‘rta arifmetigiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 154,
+              "quote": "o‘rta arifmetigiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                154
+              ],
+              "page_text_sha256": [
+                "d48eca67dd62732dd4b935e902c35e20a1a57b49603b7d0b0529f142b1ee6392"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$n$-had formulasi",
+          "body": "$a_n=a_1+(n-1)d$, chunki $a_n$ ni olish uchun $a_1$ ga $d$ ni $n-1$ marta qo‘shamiz.",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "arifmetik progressiyaning n-hadi formulasi deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "75c82ec8c3c0b8b1b7ec58e1af5c3d9a3a0b1b9d58bc589ebc2dc772e5be5128"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Geometrik misol",
+          "body": "Burchak tomonida teng kesmalar ajratib, parallel chiziqlar o‘tkazsak, ular orasidagi $a_1, a_2, a_3, \\dots$ kesmalar arifmetik progressiya tashkil qiladi: $a_n$ — trapetsiyaning o‘rta chizig‘i.",
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Burchakning bir tomonida uning uchidan"
+            }
+          ],
+          "figure": "p156-burchakdagi-parallel-kesmalar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "42389f72e147501a864b092aeb35f376016e2d13344b2b42c0ee200a6d0e8ff8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yuzinchi had",
+          "problem": "$a_1=-6$, $d=4$. $a_{100}$ ni toping.",
+          "steps": [
+            "$a_{100}=a_1+99d$.",
+            "$-6+99\\cdot4=390$."
+          ],
+          "answer": "$390$",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "yuzinchi hadini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "75c82ec8c3c0b8b1b7ec58e1af5c3d9a3a0b1b9d58bc589ebc2dc772e5be5128"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hadning nomeri",
+          "problem": "$99$ soni $3, 5, 7, 9, \\dots$ progressiyaning hadi. Nomerini toping.",
+          "steps": [
+            "$a_1=3$, $d=2$: $99=3+(n-1)\\cdot2$.",
+            "$96=2(n-1)$, $n=49$."
+          ],
+          "answer": "$n=49$",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "Shu hadning nomerini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "75c82ec8c3c0b8b1b7ec58e1af5c3d9a3a0b1b9d58bc589ebc2dc772e5be5128"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki haddan formula",
+          "problem": "$a_8=130$, $a_{12}=166$. $n$-had formulasini toping.",
+          "steps": [
+            "$a_1+7d=130$, $a_1+11d=166$.",
+            "Ayirsak $4d=36$, $d=9$; $a_1=130-63=67$.",
+            "$a_n=67+9(n-1)=9n+58$."
+          ],
+          "answer": "$a_n=9n+58$",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "Ikkinchi tenglamadan birinchi tenglamani ayirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "75c82ec8c3c0b8b1b7ec58e1af5c3d9a3a0b1b9d58bc589ebc2dc772e5be5128"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-35-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$25, 21, 17, \\dots$ arifmetik progressiyaning birinchi hadi va ayirmasi:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$a_1=25$, $d=4$"
+            },
+            {
+              "id": "o2",
+              "label": "$a_1=17$, $d=4$"
+            },
+            {
+              "id": "o3",
+              "label": "$a_1=21$, $d=-4$"
+            },
+            {
+              "id": "o4",
+              "label": "$a_1=25$, $d=-4$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $d=21-25=-4$.",
+            "incorrect": "Yana bir bor qarang: Birinchi had $25$."
+          },
+          "solution": [
+            "Birinchi had $25$.",
+            "$d=21-25=-4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Arifmetik progressiyaning birinchi hadini va ayirma"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "42389f72e147501a864b092aeb35f376016e2d13344b2b42c0ee200a6d0e8ff8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-35-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a_1=2$, $d=3$ bo‘lsa, $a_{15}$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "44"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2+42=44$.",
+            "incorrect": "Yana bir bor qarang: $a_{15}=a_1+14d$."
+          },
+          "solution": [
+            "$a_{15}=a_1+14d$.",
+            "$2+42=44$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Arifmetik progressiyada"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "42389f72e147501a864b092aeb35f376016e2d13344b2b42c0ee200a6d0e8ff8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-35-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$-22$ soni $44, 38, 32, \\dots$ progressiyaning hadi. Nomerini toping.",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6(n-1)=66$, $n=12$.",
+            "incorrect": "Yana bir bor qarang: $d=-6$: $44-6(n-1)=-22$."
+          },
+          "solution": [
+            "$d=-6$: $44-6(n-1)=-22$.",
+            "$6(n-1)=66$, $n=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "arifmetik progressiyaning hadi. Shu son"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "7aee386f5f95695ce662784d800adbc9d1120aaa6d43c2fd6da653ac07eac3a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-35-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$12$ soni $-18, -15, -12, \\dots$ progressiyaning hadi bo‘ladimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ha, $11$-hadi"
+            },
+            {
+              "id": "o2",
+              "label": "Ha, $10$-hadi"
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘q"
+            },
+            {
+              "id": "o4",
+              "label": "Ha, $12$-hadi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n-1=10$, $n=11$ — natural son, demak had.",
+            "incorrect": "Yana bir bor qarang: $d=3$: $-18+3(n-1)=12$."
+          },
+          "solution": [
+            "$d=3$: $-18+3(n-1)=12$.",
+            "$n-1=10$, $n=11$ — natural son, demak had."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "arifmetik progressiyaning hadi bo‘ladimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "7aee386f5f95695ce662784d800adbc9d1120aaa6d43c2fd6da653ac07eac3a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-35-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$-59$ soni $1, -5, \\dots$ progressiyaning hadi. Nomerini toping.",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n-1=10$, $n=11$.",
+            "incorrect": "Yana bir bor qarang: $d=-6$: $1-6(n-1)=-59$."
+          },
+          "solution": [
+            "$d=-6$: $1-6(n-1)=-59$.",
+            "$n-1=10$, $n=11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "1,-5 ... arifmetik progressiyaning hadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "7aee386f5f95695ce662784d800adbc9d1120aaa6d43c2fd6da653ac07eac3a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-35-r1:q6",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$1, 6, 11, 16, \\dots$ progressiyaning $n$-had formulasini yozing ($a_n$ ning ifodasi).",
+          "answer": {
+            "type": "expression",
+            "value": "5n-4",
+            "variables": [
+              "n"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a_n=1+5(n-1)=5n-4$.",
+            "incorrect": "Yana bir bor qarang: $a_1=1$, $d=5$."
+          },
+          "solution": [
+            "$a_1=1$, $d=5$.",
+            "$a_n=1+5(n-1)=5n-4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "Arifmetik progressiyaning n-hadi formulasini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "7aee386f5f95695ce662784d800adbc9d1120aaa6d43c2fd6da653ac07eac3a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-35-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$15, 13, 11, \\dots$ progressiyaning nechanchi hadidan boshlab hadlar manfiy bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n>8{,}5$, eng kichik nomer $9$.",
+            "incorrect": "Yana bir bor qarang: $a_n=15-2(n-1)=17-2n<0$."
+          },
+          "solution": [
+            "$a_n=15-2(n-1)=17-2n<0$.",
+            "$n>8{,}5$, eng kichik nomer $9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "ning hadlari manfiy bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "7aee386f5f95695ce662784d800adbc9d1120aaa6d43c2fd6da653ac07eac3a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-35-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a_1=-10$, $d=0{,}5$. $a_n<2$ bajariladigan eng katta $n$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}5(n-1)<12$, $n<25$; eng katta $n=24$.",
+            "incorrect": "Yana bir bor qarang: $a_n=-10+0{,}5(n-1)<2$."
+          },
+          "solution": [
+            "$a_n=-10+0{,}5(n-1)<2$.",
+            "$0{,}5(n-1)<12$, $n<25$; eng katta $n=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "tengsizlik bajariladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "7aee386f5f95695ce662784d800adbc9d1120aaa6d43c2fd6da653ac07eac3a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            154,
+            155,
+            156,
+            157
+          ],
+          "page_text_sha256": [
+            "d48eca67dd62732dd4b935e902c35e20a1a57b49603b7d0b0529f142b1ee6392",
+            "75c82ec8c3c0b8b1b7ec58e1af5c3d9a3a0b1b9d58bc589ebc2dc772e5be5128",
+            "42389f72e147501a864b092aeb35f376016e2d13344b2b42c0ee200a6d0e8ff8",
+            "7aee386f5f95695ce662784d800adbc9d1120aaa6d43c2fd6da653ac07eac3a7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-36-r1",
+      "sequence": 36,
+      "title": "Arifmetik progressiya dastlabki $n$ ta hadining yig‘indisi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p161-tosinlar-taxlami",
+          "kind": "image",
+          "src": "algebra-9/p161-tosinlar-taxlami.webp",
+          "width": 673,
+          "height": 348
+        }
+      ],
+      "cards": [
+        {
+          "title": "1 dan 100 gacha",
+          "body": "$S=1+2+\\dots+100$ ni teskari tartibda ham yozib, qo‘shamiz: $2S=101\\cdot100$, $S=5050$.",
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "1 dan 100 gacha bo‘lgan barcha natural sonlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "9bf3c274c3a3ebe44e8276c43bbccd18c7b153fd09f49c6f542db5345daaeed6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yig‘indi formulasi",
+          "body": "$S_n=\\frac{(a_1+a_n)n}2$. Bundan $a_n=a_1+(n-1)d$ ni qo‘ysak: $S_n=\\frac{2a_1+(n-1)d}2\\,n$.",
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "Bu tengliklarni hadlab go‘shamiz"
+            },
+            {
+              "pdf_page": 159,
+              "quote": "Dastlabki n ta had yig‘indisi formulasini quyidagicha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                158,
+                159
+              ],
+              "page_text_sha256": [
+                "9bf3c274c3a3ebe44e8276c43bbccd18c7b153fd09f49c6f542db5345daaeed6",
+                "e9c5bbbe91c2843b4a2551e1b39dc0c625403b573d5ef5207d513c00f7d13fb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Natural sonlar yig‘indisi",
+          "body": "$1+2+3+\\dots+n=\\frac{n(n+1)}2$.",
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "ketma-ketligi ayirmasi d = 1 bo“lgan arifmetik progressiyadir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "e9c5bbbe91c2843b4a2551e1b39dc0c625403b573d5ef5207d513c00f7d13fb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yig‘indini topish",
+          "problem": "$38+35+32+\\dots+(-7)$ yig‘indini toping (qo‘shiluvchilar arifmetik progressiya).",
+          "steps": [
+            "$a_1=38$, $d=-3$, $a_n=-7$: $-7=38-3(n-1)$, $n=16$.",
+            "$S_{16}=\\frac{(38-7)\\cdot16}2=248$."
+          ],
+          "answer": "$248$",
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "3-masala. Agar 38 + 35 + 32"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "e9c5bbbe91c2843b4a2551e1b39dc0c625403b573d5ef5207d513c00f7d13fb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nechta son qo‘shish kerak",
+          "problem": "Yig‘indi $153$ bo‘lishi uchun $1$ dan boshlab nechta ketma-ket natural son qo‘shish kerak?",
+          "steps": [
+            "$\\frac{n(n+1)}2=153$, ya’ni $n^2+n-306=0$.",
+            "$n=17$ (manfiy ildiz yaroqsiz)."
+          ],
+          "answer": "$17$ ta",
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Yig‘indi 153 ga teng bo‘lishi uchun"
+            },
+            {
+              "pdf_page": 160,
+              "quote": "Qo‘shiluvehilar soni manfiy bo‘lishi mumkin emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                159,
+                160
+              ],
+              "page_text_sha256": [
+                "e9c5bbbe91c2843b4a2551e1b39dc0c625403b573d5ef5207d513c00f7d13fb3",
+                "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-36-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a_1=1$, $a_{50}=20$ bo‘lsa, $S_{50}$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "525"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{21\\cdot50}2=525$.",
+            "incorrect": "Yana bir bor qarang: $S_{50}=\\frac{(a_1+a_{50})\\cdot50}2$."
+          },
+          "solution": [
+            "$S_{50}=\\frac{(a_1+a_{50})\\cdot50}2$.",
+            "$\\frac{21\\cdot50}2=525$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "dastlabki nn ta hadining yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-36-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$2$ dan $98$ gacha bo‘lgan barcha natural sonlar yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4850"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{(2+98)\\cdot97}2=4850$.",
+            "incorrect": "Yana bir bor qarang: $97$ ta son, $a_1=2$, $a_{97}=98$."
+          },
+          "solution": [
+            "$97$ ta son, $a_1=2$, $a_{97}=98$.",
+            "$S=\\frac{(2+98)\\cdot97}2=4850$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "2 dan 98 gacha bo‘lgan barcha natural sonlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-36-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$1$ dan $133$ gacha bo‘lgan barcha toq sonlar yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4489"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{(1+133)\\cdot67}2=4489$.",
+            "incorrect": "Yana bir bor qarang: $1, 3, \\dots, 133$: $133=1+2(n-1)$, $n=67$."
+          },
+          "solution": [
+            "$1, 3, \\dots, 133$: $133=1+2(n-1)$, $n=67$.",
+            "$S=\\frac{(1+133)\\cdot67}2=4489$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "1 dan 133 gacha bo‘lgan barcha toq sonlarning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-36-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a_1=-5$, $d=0{,}5$ bo‘lsa, dastlabki $12$ ta had yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{-10+5{,}5}2\\cdot12=-27$.",
+            "incorrect": "Yana bir bor qarang: $S_{12}=\\frac{2a_1+11d}2\\cdot12$."
+          },
+          "solution": [
+            "$S_{12}=\\frac{2a_1+11d}2\\cdot12$.",
+            "$\\frac{-10+5{,}5}2\\cdot12=-27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "dastlabki o‘n ikkita hadi yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-36-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$9; 13; 17; \\dots$ progressiyaning dastlabki $11$ ta hadi yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "319"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $29\\cdot11=319$.",
+            "incorrect": "Yana bir bor qarang: $a_1=9$, $d=4$: $S_{11}=\\frac{18+10\\cdot4}2\\cdot11$."
+          },
+          "solution": [
+            "$a_1=9$, $d=4$: $S_{11}=\\frac{18+10\\cdot4}2\\cdot11$.",
+            "$29\\cdot11=319$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "arifmetik progressiyaning dastlabki n ta hadi yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-36-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Barcha ikki xonali sonlar yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4905"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{(10+99)\\cdot90}2=4905$.",
+            "incorrect": "Yana bir bor qarang: $10, 11, \\dots, 99$ — $90$ ta son."
+          },
+          "solution": [
+            "$10, 11, \\dots, 99$ — $90$ ta son.",
+            "$S=\\frac{(10+99)\\cdot90}2=4905$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "Barcha ikki xonali, barcha uch xonali sonlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-36-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yig‘indi $75$ bo‘lishi uchun $3$ dan boshlab nechta ketma-ket natural son qo‘shish kerak?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n^2+5n-150=0$, $n=10$.",
+            "incorrect": "Yana bir bor qarang: $3+4+\\dots+(n+2)=\\frac{(n+5)n}2=75$."
+          },
+          "solution": [
+            "$3+4+\\dots+(n+2)=\\frac{(n+5)n}2=75$.",
+            "$n^2+5n-150=0$, $n=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 161,
+              "quote": "Yig‘indi 75 ga teng bo‘lishi uchun 3 dan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                161
+              ],
+              "page_text_sha256": [
+                "8ab5e5d681a0530bd40f13074e80cc979e800e6429a99112a66d2a016ee451fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            158,
+            159,
+            160,
+            161
+          ],
+          "page_text_sha256": [
+            "9bf3c274c3a3ebe44e8276c43bbccd18c7b153fd09f49c6f542db5345daaeed6",
+            "e9c5bbbe91c2843b4a2551e1b39dc0c625403b573d5ef5207d513c00f7d13fb3",
+            "a632a0a46e6f73b3ae7e9cf9d8bcd9ff11e4c26bce7d482718e318f8dee943dc",
+            "8ab5e5d681a0530bd40f13074e80cc979e800e6429a99112a66d2a016ee451fe"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-37-r1",
+      "sequence": 37,
+      "title": "Geometrik progressiya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p162-ichma-ich-uchburchaklar",
+          "kind": "image",
+          "src": "algebra-9/p162-ichma-ich-uchburchaklar.webp",
+          "width": 301,
+          "height": 301
+        },
+        {
+          "id": "p165-kvadrat-va-aylanalar",
+          "kind": "image",
+          "src": "algebra-9/p165-kvadrat-va-aylanalar.webp",
+          "width": 326,
+          "height": 387
+        }
+      ],
+      "cards": [
+        {
+          "title": "Misol",
+          "body": "Tomoni $4$ cm bo‘lgan teng tomonli uchburchak tomonlari o‘rtalarini tutashtirib, yangi uchburchaklar yasaymiz. Tomonlar: $4, 2, 1, \\frac12, \\frac14, \\dots$ — har bir had oldingisining $\\frac12$ qismi.",
+          "evidence": [
+            {
+              "pdf_page": 162,
+              "quote": "Tomoni 4 em bo‘lgan teng tomonli"
+            }
+          ],
+          "figure": "p162-ichma-ich-uchburchaklar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                162
+              ],
+              "page_text_sha256": [
+                "3cbe30a5ed8804c108115202547f17b04e97f2ec146f0a2e6c2d925b8649452d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ta’rif",
+          "body": "Agar $b_1\\ne0$, $q\\ne0$ va barcha $n$ uchun $b_{n+1}=b_nq$ bo‘lsa, ketma-ketlik geometrik progressiya, $q$ uning maxraji deyiladi.",
+          "evidence": [
+            {
+              "pdf_page": 162,
+              "quote": "progressiyaning maxraji deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                162
+              ],
+              "page_text_sha256": [
+                "3cbe30a5ed8804c108115202547f17b04e97f2ec146f0a2e6c2d925b8649452d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nomi qayerdan",
+          "body": "Hadlar musbat bo‘lsa, $b_n=\\sqrt{b_{n-1}b_{n+1}}$: har bir had qo‘shni ikki hadning o‘rta geometrigiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 163,
+              "quote": "o‘rta geometrigiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                163
+              ],
+              "page_text_sha256": [
+                "f259f3b598ce55a33574a554ea636b34020bc6f40e0c51c86c4c58a5a251166e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$n$-had formulasi",
+          "body": "$b_n=b_1q^{n-1}$.",
+          "evidence": [
+            {
+              "pdf_page": 164,
+              "quote": "geometrik progressiya n-hadi formulasi deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                164
+              ],
+              "page_text_sha256": [
+                "d5464ecd459990f7688340db29e0bf766683c9445511bd01661067e62d8ffd93"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yettinchi had",
+          "problem": "$b_1=81$, $q=\\frac13$. $b_7$ ni toping.",
+          "steps": [
+            "$b_7=b_1q^6$.",
+            "$81\\cdot\\frac1{729}=\\frac19$."
+          ],
+          "answer": "$\\frac19$",
+          "evidence": [
+            {
+              "pdf_page": 164,
+              "quote": "yettinchi hadini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                164
+              ],
+              "page_text_sha256": [
+                "d5464ecd459990f7688340db29e0bf766683c9445511bd01661067e62d8ffd93"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hadning nomeri",
+          "problem": "$486$ soni $2, 6, 18, \\dots$ progressiyaning hadi. Nomerini toping.",
+          "steps": [
+            "$b_1=2$, $q=3$: $486=2\\cdot3^{n-1}$.",
+            "$3^{n-1}=243=3^5$, $n=6$."
+          ],
+          "answer": "$n=6$",
+          "evidence": [
+            {
+              "pdf_page": 164,
+              "quote": "486 soni 2,6,18"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                164
+              ],
+              "page_text_sha256": [
+                "d5464ecd459990f7688340db29e0bf766683c9445511bd01661067e62d8ffd93"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylanalar radiuslari",
+          "problem": "Aylanaga kvadrat, kvadratga aylana, unga yana kvadrat va hokazo ichki chizilgan. Radiuslar geometrik progressiya tashkil qilishini ko‘rsating.",
+          "steps": [
+            "Kvadratning yarim diagonali $r_n$, ichki aylana radiusi $r_{n+1}$ — kvadrat tomonining yarmi.",
+            "Pifagor: $r_{n+1}^2+r_{n+1}^2=r_n^2$, ya’ni $r_{n+1}=\\frac{r_n}{\\sqrt2}$."
+          ],
+          "answer": "maxraj $q=\\frac1{\\sqrt2}$",
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Aylanaga kvadrat ichki chizilgan"
+            }
+          ],
+          "figure": "p165-kvadrat-va-aylanalar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "18fc25536222d3b3786fbc8d02cfe7081b69b967711b9bce620e945281d018fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-37-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$-10, 20, -40, \\dots$ geometrik progressiyaning birinchi hadi va maxraji:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$b_1=-10$, $q=-2$"
+            },
+            {
+              "id": "o2",
+              "label": "$b_1=-10$, $q=2$"
+            },
+            {
+              "id": "o3",
+              "label": "$b_1=20$, $q=-2$"
+            },
+            {
+              "id": "o4",
+              "label": "$b_1=-10$, $q=-\\frac12$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $q=\\frac{20}{-10}=-2$.",
+            "incorrect": "Yana bir bor qarang: Birinchi had $-10$."
+          },
+          "solution": [
+            "Birinchi had $-10$.",
+            "$q=\\frac{20}{-10}=-2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "geometrik progressiyaning birinchi hadi va maxraji"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "18fc25536222d3b3786fbc8d02cfe7081b69b967711b9bce620e945281d018fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-37-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$b_1=3$, $q=10$ bo‘lsa, $b_4$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\cdot1000=3000$.",
+            "incorrect": "Yana bir bor qarang: $b_4=b_1q^3$."
+          },
+          "solution": [
+            "$b_4=b_1q^3$.",
+            "$3\\cdot1000=3000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 166,
+              "quote": "Geometrik progressiyada"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                166
+              ],
+              "page_text_sha256": [
+                "0288febf86545c015eb51748301e713e14b8d2bd1c85e2ccdcd47e0c77ee8c7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-37-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$4, 12, 36, \\dots$ progressiyaning $n$-had formulasi:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$b_n=4\\cdot3^{n-1}$"
+            },
+            {
+              "id": "o2",
+              "label": "$b_n=4\\cdot3^n$"
+            },
+            {
+              "id": "o3",
+              "label": "$b_n=3\\cdot4^{n-1}$"
+            },
+            {
+              "id": "o4",
+              "label": "$b_n=4+8(n-1)$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $b_n=4\\cdot3^{n-1}$.",
+            "incorrect": "Yana bir bor qarang: $b_1=4$, $q=3$."
+          },
+          "solution": [
+            "$b_1=4$, $q=3$.",
+            "$b_n=4\\cdot3^{n-1}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 166,
+              "quote": "Geometrik progressiya n-hadining formulasini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                166
+              ],
+              "page_text_sha256": [
+                "0288febf86545c015eb51748301e713e14b8d2bd1c85e2ccdcd47e0c77ee8c7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-37-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$6, 12, 24, \\dots, 192, \\dots$ progressiyada $192$ nechanchi had?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n-1=5$, $n=6$.",
+            "incorrect": "Yana bir bor qarang: $6\\cdot2^{n-1}=192$, $2^{n-1}=32$."
+          },
+          "solution": [
+            "$6\\cdot2^{n-1}=192$, $2^{n-1}=32$.",
+            "$n-1=5$, $n=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 166,
+              "quote": "tagiga chizilgan hadning nomerini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                166
+              ],
+              "page_text_sha256": [
+                "0288febf86545c015eb51748301e713e14b8d2bd1c85e2ccdcd47e0c77ee8c7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-37-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2, 6, 18, \\dots$ progressiyaning sakkizinchi hadini hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "4374"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2\\cdot2187=4374$.",
+            "incorrect": "Yana bir bor qarang: $b_8=2\\cdot3^7$."
+          },
+          "solution": [
+            "$b_8=2\\cdot3^7$.",
+            "$2\\cdot2187=4374$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 166,
+              "quote": "sakkizinchi hadini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                166
+              ],
+              "page_text_sha256": [
+                "0288febf86545c015eb51748301e713e14b8d2bd1c85e2ccdcd47e0c77ee8c7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-37-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2, 6, 18, \\dots$ progressiyada $162$ nechanchi had?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n-1=4$, $n=5$.",
+            "incorrect": "Yana bir bor qarang: $2\\cdot3^{n-1}=162$, $3^{n-1}=81$."
+          },
+          "solution": [
+            "$2\\cdot3^{n-1}=162$, $3^{n-1}=81$.",
+            "$n-1=4$, $n=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 166,
+              "quote": "ga teng hadining nomerini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                166
+              ],
+              "page_text_sha256": [
+                "0288febf86545c015eb51748301e713e14b8d2bd1c85e2ccdcd47e0c77ee8c7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-37-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$b_1=2$, $b_5=162$, maxraj musbat. $q$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $q>0$ uchun $q=3$.",
+            "incorrect": "Yana bir bor qarang: $b_5=b_1q^4$: $q^4=81$."
+          },
+          "solution": [
+            "$b_5=b_1q^4$: $q^4=81$.",
+            "$q>0$ uchun $q=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 166,
+              "quote": "uning maxrajini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                166
+              ],
+              "page_text_sha256": [
+                "0288febf86545c015eb51748301e713e14b8d2bd1c85e2ccdcd47e0c77ee8c7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-37-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomoni $4$ cm bo‘lgan kvadrat tomonlari o‘rtalari ikkinchi kvadrat uchlari va hokazo. Yettinchi kvadratning yuzini toping ($\\text{cm}^2$).",
+          "answer": {
+            "type": "number",
+            "value": "1/4",
+            "accept": [
+              "0,25"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S_7=16\\cdot\\left(\\frac12\\right)^6=\\frac14$.",
+            "incorrect": "Yana bir bor qarang: Har bir kvadrat yuzi oldingisining yarmi: $16, 8, 4, \\dots$, $q=\\frac12$."
+          },
+          "solution": [
+            "Har bir kvadrat yuzi oldingisining yarmi: $16, 8, 4, \\dots$, $q=\\frac12$.",
+            "$S_7=16\\cdot\\left(\\frac12\\right)^6=\\frac14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 167,
+              "quote": "Yettinchi kvadratning yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                167
+              ],
+              "page_text_sha256": [
+                "1919b89ae1d8b15c4785bb1583b6e2631554185a5cf30c12cb6dab3157882ac0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            162,
+            163,
+            164,
+            165,
+            166,
+            167
+          ],
+          "page_text_sha256": [
+            "3cbe30a5ed8804c108115202547f17b04e97f2ec146f0a2e6c2d925b8649452d",
+            "f259f3b598ce55a33574a554ea636b34020bc6f40e0c51c86c4c58a5a251166e",
+            "d5464ecd459990f7688340db29e0bf766683c9445511bd01661067e62d8ffd93",
+            "18fc25536222d3b3786fbc8d02cfe7081b69b967711b9bce620e945281d018fe",
+            "0288febf86545c015eb51748301e713e14b8d2bd1c85e2ccdcd47e0c77ee8c7e",
+            "1919b89ae1d8b15c4785bb1583b6e2631554185a5cf30c12cb6dab3157882ac0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-38-r1",
+      "sequence": 38,
+      "title": "Geometrik progressiya dastlabki $n$ ta hadining yig‘indisi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Usul",
+          "body": "$S=1+3+3^2+\\dots+3^5$ ni $3$ ga ko‘paytirib, $3S-S=3^6-1$ ni olamiz: $S=364$.",
+          "evidence": [
+            {
+              "pdf_page": 167,
+              "quote": "Qavslarning ichida turgan ifodalar bir xil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                167
+              ],
+              "page_text_sha256": [
+                "1919b89ae1d8b15c4785bb1583b6e2631554185a5cf30c12cb6dab3157882ac0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Formula",
+          "body": "$q\\ne1$ bo‘lsa, $S_n=\\frac{b_1(1-q^n)}{1-q}$; $q=1$ bo‘lsa, $S_n=nb_1$. Oxirgi had ma’lum bo‘lsa: $S_n=\\frac{b_nq-b_1}{q-1}$.",
+          "evidence": [
+            {
+              "pdf_page": 168,
+              "quote": "Agar q = 1 bo‘lsa"
+            },
+            {
+              "pdf_page": 169,
+              "quote": "Masalaning shartidan foydalanib,topamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                168,
+                169
+              ],
+              "page_text_sha256": [
+                "c3f34f74705b19eeb0fa5c392441a29903f82832d5756b8ded6f300796f934a9",
+                "db2654ab1cc95e85167df07889d77b322d64e018efa4afa4be4b2ebe1261036a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Beshta had",
+          "problem": "$6, 2, \\frac23, \\dots$ progressiyaning dastlabki beshta hadi yig‘indisini toping.",
+          "steps": [
+            "$b_1=6$, $q=\\frac13$: $S_5=\\frac{6\\left(1-\\frac1{243}\\right)}{1-\\frac13}$.",
+            "$=9\\cdot\\frac{242}{243}=\\frac{242}{27}=8\\frac{26}{27}$."
+          ],
+          "answer": "$8\\frac{26}{27}$",
+          "evidence": [
+            {
+              "pdf_page": 168,
+              "quote": "dastlabki beshta hadining yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                168
+              ],
+              "page_text_sha256": [
+                "c3f34f74705b19eeb0fa5c392441a29903f82832d5756b8ded6f300796f934a9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Oxirgi had ma’lum",
+          "problem": "$5+15+45+\\dots+1215$ ni toping.",
+          "steps": [
+            "$b_1=5$, $q=3$, $b_n=1215$.",
+            "$S_n=\\frac{1215\\cdot3-5}{3-1}=\\frac{3640}2=1820$."
+          ],
+          "answer": "$1820$",
+          "evidence": [
+            {
+              "pdf_page": 169,
+              "quote": "Masalaning shartidan foydalanib,topamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                169
+              ],
+              "page_text_sha256": [
+                "db2654ab1cc95e85167df07889d77b322d64e018efa4afa4be4b2ebe1261036a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-38-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$5, 10, 20, \\dots$ progressiyaning dastlabki yettita hadi yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "635"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\cdot127=635$.",
+            "incorrect": "Yana bir bor qarang: $S_7=\\frac{5(2^7-1)}{2-1}$."
+          },
+          "solution": [
+            "$S_7=\\frac{5(2^7-1)}{2-1}$.",
+            "$5\\cdot127=635$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 169,
+              "quote": "Geometrik progressiya dastlabki yettita hadining yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                169
+              ],
+              "page_text_sha256": [
+                "db2654ab1cc95e85167df07889d77b322d64e018efa4afa4be4b2ebe1261036a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-38-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$2, 6, 18, \\dots$ progressiyaning dastlabki yettita hadi yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2186"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3^7-1=2186$.",
+            "incorrect": "Yana bir bor qarang: $S_7=\\frac{2(3^7-1)}{3-1}$."
+          },
+          "solution": [
+            "$S_7=\\frac{2(3^7-1)}{3-1}$.",
+            "$3^7-1=2186$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 169,
+              "quote": "Geometrik progressiya dastlabki yettita hadining yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                169
+              ],
+              "page_text_sha256": [
+                "db2654ab1cc95e85167df07889d77b322d64e018efa4afa4be4b2ebe1261036a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-38-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$q=2$, $S_7=635$ bo‘lsa, $b_1$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $b_1=5$.",
+            "incorrect": "Yana bir bor qarang: $635=\\frac{b_1(2^7-1)}{1}=127b_1$."
+          },
+          "solution": [
+            "$635=\\frac{b_1(2^7-1)}{1}=127b_1$.",
+            "$b_1=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 169,
+              "quote": "Agar geometrik progressiyada"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                169
+              ],
+              "page_text_sha256": [
+                "db2654ab1cc95e85167df07889d77b322d64e018efa4afa4be4b2ebe1261036a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-38-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$S_n=189$, $b_1=3$, $q=2$ bo‘lsa, hadlar soni $n$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2^n=64$, $n=6$.",
+            "incorrect": "Yana bir bor qarang: $3(2^n-1)=189$, $2^n-1=63$."
+          },
+          "solution": [
+            "$3(2^n-1)=189$, $2^n-1=63$.",
+            "$2^n=64$, $n=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 170,
+              "quote": "uning hadlari soni n ni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                170
+              ],
+              "page_text_sha256": [
+                "e0225ef44b57d4dfd455990b6fa9500002252b331906f9fe70da78b3824fa2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-38-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$S_n=635$, $b_1=5$, $q=2$ bo‘lsa, $n$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n=7$.",
+            "incorrect": "Yana bir bor qarang: $5(2^n-1)=635$, $2^n=128$."
+          },
+          "solution": [
+            "$5(2^n-1)=635$, $2^n=128$.",
+            "$n=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 170,
+              "quote": "uning hadlari soni n ni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                170
+              ],
+              "page_text_sha256": [
+                "e0225ef44b57d4dfd455990b6fa9500002252b331906f9fe70da78b3824fa2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-38-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$1+2+4+\\dots+128$ yig‘indini toping.",
+          "answer": {
+            "type": "number",
+            "value": "255"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{128\\cdot2-1}{1}=255$.",
+            "incorrect": "Yana bir bor qarang: $b_1=1$, $q=2$, $b_n=128$."
+          },
+          "solution": [
+            "$b_1=1$, $q=2$, $b_n=128$.",
+            "$S=\\frac{128\\cdot2-1}{1}=255$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 170,
+              "quote": "shu yig‘indini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                170
+              ],
+              "page_text_sha256": [
+                "e0225ef44b57d4dfd455990b6fa9500002252b331906f9fe70da78b3824fa2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-38-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$5-15+45-\\dots+405$ yig‘indini toping.",
+          "answer": {
+            "type": "number",
+            "value": "305"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S_5=\\frac{5(1-(-3)^5)}{1+3}=\\frac{5\\cdot244}4=305$.",
+            "incorrect": "Yana bir bor qarang: $q=-3$, $405=5\\cdot(-3)^4$, demak $n=5$."
+          },
+          "solution": [
+            "$q=-3$, $405=5\\cdot(-3)^4$, demak $n=5$.",
+            "$S_5=\\frac{5(1-(-3)^5)}{1+3}=\\frac{5\\cdot244}4=305$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 170,
+              "quote": "shu yig‘indini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                170
+              ],
+              "page_text_sha256": [
+                "e0225ef44b57d4dfd455990b6fa9500002252b331906f9fe70da78b3824fa2c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-38-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$b_1=7$, $q=1$ bo‘lsa, $S_{10}$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "70"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S_{10}=10\\cdot7=70$.",
+            "incorrect": "Yana bir bor qarang: $q=1$ da barcha hadlar $7$ ga teng."
+          },
+          "solution": [
+            "$q=1$ da barcha hadlar $7$ ga teng.",
+            "$S_{10}=10\\cdot7=70$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 168,
+              "quote": "Agar q = 1 bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                168
+              ],
+              "page_text_sha256": [
+                "c3f34f74705b19eeb0fa5c392441a29903f82832d5756b8ded6f300796f934a9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            167,
+            168,
+            169,
+            170
+          ],
+          "page_text_sha256": [
+            "1919b89ae1d8b15c4785bb1583b6e2631554185a5cf30c12cb6dab3157882ac0",
+            "c3f34f74705b19eeb0fa5c392441a29903f82832d5756b8ded6f300796f934a9",
+            "db2654ab1cc95e85167df07889d77b322d64e018efa4afa4be4b2ebe1261036a",
+            "e0225ef44b57d4dfd455990b6fa9500002252b331906f9fe70da78b3824fa2c9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-39-r1",
+      "sequence": 39,
+      "title": "Cheksiz kamayuvchi geometrik progressiya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p171-kichrayuvchi-kvadratlar",
+          "kind": "image",
+          "src": "algebra-9/p171-kichrayuvchi-kvadratlar.webp",
+          "width": 351,
+          "height": 382
+        },
+        {
+          "id": "p172-yarimlab-shtrixlash",
+          "kind": "image",
+          "src": "algebra-9/p172-yarimlab-shtrixlash.webp",
+          "width": 312,
+          "height": 364
+        },
+        {
+          "id": "p176-kublar-minorasi",
+          "kind": "image",
+          "src": "algebra-9/p176-kublar-minorasi.webp",
+          "width": 231,
+          "height": 342
+        },
+        {
+          "id": "p176-burchakdagi-aylanalar",
+          "kind": "image",
+          "src": "algebra-9/p176-burchakdagi-aylanalar.webp",
+          "width": 337,
+          "height": 323
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ta’rif",
+          "body": "Maxrajining moduli birdan kichik ($|q|<1$) geometrik progressiya cheksiz kamayuvchi deyiladi. Masalan, kvadratlar tomonlari $1, \\frac12, \\frac14, \\dots$ nolga yaqinlashadi.",
+          "evidence": [
+            {
+              "pdf_page": 171,
+              "quote": "cheksiz kamayuvchi progressiyalar deyiladi"
+            }
+          ],
+          "figure": "p171-kichrayuvchi-kvadratlar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                171
+              ],
+              "page_text_sha256": [
+                "4d9617705f3f2af28ac56b588d8f94ad25d60d7675bb106b8a27958dcb74e2ff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Cheksiz yig‘indi",
+          "body": "Kvadratning yarmini, keyin qolganining yarmini va hokazo shtrixlasak, butun kvadrat qoplanadi: $\\frac12+\\frac14+\\frac18+\\dots=1$.",
+          "evidence": [
+            {
+              "pdf_page": 172,
+              "quote": "butun kvadrat shtrix bilan qop"
+            }
+          ],
+          "figure": "p172-yarimlab-shtrixlash",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                172
+              ],
+              "page_text_sha256": [
+                "280805a2b19285718e162536218f5990ea03012c4bf6ded45578270f1e1e81ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yig‘indi formulasi",
+          "body": "$n\\to\\infty$ da $q^n\\to0$, shuning uchun $S=\\frac{b_1}{1-q}$ ($|q|<1$). Xususan, $1+q+q^2+\\dots=\\frac1{1-q}$.",
+          "evidence": [
+            {
+              "pdf_page": 173,
+              "quote": "Cheksiz kamayuvchi geometrik progressiyaning yig‘indisi deb"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                173
+              ],
+              "page_text_sha256": [
+                "b4c3431d33a048f420d6644005091816b43c0ea18e492d62d2b61e2bb4e73ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Davriy kasr",
+          "body": "$0{,}(15)=\\frac{15}{100}+\\frac{15}{100^2}+\\dots=\\frac{15/100}{1-1/100}=\\frac{15}{99}=\\frac5{33}$.",
+          "evidence": [
+            {
+              "pdf_page": 175,
+              "quote": "Taqribiy qiymatlarni bunday yozish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                175
+              ],
+              "page_text_sha256": [
+                "d34351df5d47d5a70187a31603b389b7f3ac8690922d4f229426e7d11f29f7a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yig‘indini topish",
+          "problem": "$1, -\\frac13, \\frac19, -\\frac1{27}, \\dots$ progressiya yig‘indisini toping.",
+          "steps": [
+            "$b_1=1$, $q=-\\frac13$.",
+            "$S=\\frac1{1+\\frac13}=\\frac34$."
+          ],
+          "answer": "$\\frac34$",
+          "evidence": [
+            {
+              "pdf_page": 174,
+              "quote": "cheksiz kamayuvchi geometrik progressiya yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                174
+              ],
+              "page_text_sha256": [
+                "a5b971cc93cacc828e69ddd9cd635d8c6f645a7ac8348ce0150a23b33de68677"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uchinchi haddan",
+          "problem": "$b_3=-1$, $q=\\frac17$ bo‘lsa, cheksiz kamayuvchi progressiya yig‘indisini toping.",
+          "steps": [
+            "$b_3=b_1q^2$: $-1=\\frac{b_1}{49}$, $b_1=-49$.",
+            "$S=\\frac{-49}{1-\\frac17}=-\\frac{343}6=-57\\frac16$."
+          ],
+          "answer": "$-57\\frac16$",
+          "evidence": [
+            {
+              "pdf_page": 174,
+              "quote": "formula bo‘yicha S yig‘indini topamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                174
+              ],
+              "page_text_sha256": [
+                "a5b971cc93cacc828e69ddd9cd635d8c6f645a7ac8348ce0150a23b33de68677"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-39-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$-25, -5, -1, \\dots$ cheksiz kamayuvchi progressiya yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-125/4",
+            "accept": [
+              "-31,25"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{-25}{1-\\frac15}=-\\frac{125}4$.",
+            "incorrect": "Yana bir bor qarang: $b_1=-25$, $q=\\frac15$."
+          },
+          "solution": [
+            "$b_1=-25$, $q=\\frac15$.",
+            "$S=\\frac{-25}{1-\\frac15}=-\\frac{125}4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 175,
+              "quote": "geometrik progressiya yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                175
+              ],
+              "page_text_sha256": [
+                "d34351df5d47d5a70187a31603b389b7f3ac8690922d4f229426e7d11f29f7a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$128, 64, 32, \\dots$ cheksiz kamayuvchi progressiya yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "256"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{128}{1/2}=256$.",
+            "incorrect": "Yana bir bor qarang: $q=\\frac12$."
+          },
+          "solution": [
+            "$q=\\frac12$.",
+            "$S=\\frac{128}{1/2}=256$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 175,
+              "quote": "geometrik progressiya yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                175
+              ],
+              "page_text_sha256": [
+                "d34351df5d47d5a70187a31603b389b7f3ac8690922d4f229426e7d11f29f7a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$b_1=40$, $b_2=-20$ bo‘lgan geometrik progressiya cheksiz kamayuvchi bo‘ladimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yo‘q, $q=-2$"
+            },
+            {
+              "id": "o2",
+              "label": "Yo‘q, hadlar ishorasi almashadi"
+            },
+            {
+              "id": "o3",
+              "label": "Ha, $q=\\frac12$"
+            },
+            {
+              "id": "o4",
+              "label": "Ha, $q=-\\frac12$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $|q|<1$, demak cheksiz kamayuvchi.",
+            "incorrect": "Yana bir bor qarang: $q=\\frac{-20}{40}=-\\frac12$."
+          },
+          "solution": [
+            "$q=\\frac{-20}{40}=-\\frac12$.",
+            "$|q|<1$, demak cheksiz kamayuvchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 175,
+              "quote": "u cheksiz kamayuvchi bo‘ladimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                175
+              ],
+              "page_text_sha256": [
+                "d34351df5d47d5a70187a31603b389b7f3ac8690922d4f229426e7d11f29f7a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$100, -10, 1, \\dots$ progressiya yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1000/11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{100}{1+\\frac1{10}}=\\frac{1000}{11}$.",
+            "incorrect": "Yana bir bor qarang: $q=-\\frac1{10}$."
+          },
+          "solution": [
+            "$q=-\\frac1{10}$.",
+            "$S=\\frac{100}{1+\\frac1{10}}=\\frac{1000}{11}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 176,
+              "quote": "Cheksiz kamayuvchi geometrik progressiya yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                176
+              ],
+              "page_text_sha256": [
+                "20283c865a0d334428e6e19135216048910afc10be16d83ceb917454bc417390"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Cheksiz kamayuvchi progressiya yig‘indisi $150$, $q=\\frac13$. $b_1$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $b_1=150\\cdot\\frac23=100$.",
+            "incorrect": "Yana bir bor qarang: $150=\\frac{b_1}{1-\\frac13}$."
+          },
+          "solution": [
+            "$150=\\frac{b_1}{1-\\frac13}$.",
+            "$b_1=150\\cdot\\frac23=100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 176,
+              "quote": "yig‘indisi 150 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                176
+              ],
+              "page_text_sha256": [
+                "20283c865a0d334428e6e19135216048910afc10be16d83ceb917454bc417390"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$0{,}(3)$ ni oddiy kasr shaklida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "1/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=\\frac39=\\frac13$.",
+            "incorrect": "Yana bir bor qarang: $0{,}333\\ldots=\\frac3{10}+\\frac3{100}+\\dots=\\frac{3/10}{1-1/10}$."
+          },
+          "solution": [
+            "$0{,}333\\ldots=\\frac3{10}+\\frac3{100}+\\dots=\\frac{3/10}{1-1/10}$.",
+            "$=\\frac39=\\frac13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "Cheksiz davriy o‘nli kasrni oddiy kasr shaklida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "5295258bdb29e2eb4091a51f7af5865c557ca20da4aedb3997231403bfa2f400"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$0{,}(12)$ ni oddiy kasr shaklida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "4/33"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=\\frac4{33}$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{12/100}{1-1/100}=\\frac{12}{99}$."
+          },
+          "solution": [
+            "$\\frac{12/100}{1-1/100}=\\frac{12}{99}$.",
+            "$=\\frac4{33}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "Cheksiz davriy o‘nli kasrni oddiy kasr shaklida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "5295258bdb29e2eb4091a51f7af5865c557ca20da4aedb3997231403bfa2f400"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qirrasi $a$ bo‘lgan kub ustiga qirrasi $\\frac a2$, unga $\\frac a4$ va hokazo kublar qo‘yildi. Shakl balandligi:",
+          "figure": "p176-kublar-minorasi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$2a$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac32a$"
+            },
+            {
+              "id": "o3",
+              "label": "$4a$"
+            },
+            {
+              "id": "o4",
+              "label": "cheksiz katta"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac a{1-\\frac12}=2a$.",
+            "incorrect": "Yana bir bor qarang: $a+\\frac a2+\\frac a4+\\dots$ — $q=\\frac12$."
+          },
+          "solution": [
+            "$a+\\frac a2+\\frac a4+\\dots$ — $q=\\frac12$.",
+            "$S=\\frac a{1-\\frac12}=2a$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 176,
+              "quote": "Hosil bo‘lgan shaklning balandligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                176
+              ],
+              "page_text_sha256": [
+                "20283c865a0d334428e6e19135216048910afc10be16d83ceb917454bc417390"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-39-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$60^\\circ$ li burchakka bir-biriga urinuvchi aylanalar ketma-ket ichki chizilgan. Radiuslar progressiyasining maxraji:",
+          "figure": "p176-burchakdagi-aylanalar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac12$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac14$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac13$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\frac{\\sqrt3}2$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $R_2=\\frac{R_1}3$, demak $q=\\frac13$.",
+            "incorrect": "Yana bir bor qarang: Markazdan uchgacha masofa $\\frac R{\\sin30^\\circ}=2R$. Ikki qo‘shni aylana uchun $2R_1-2R_2=R_1+R_2$."
+          },
+          "solution": [
+            "Markazdan uchgacha masofa $\\frac R{\\sin30^\\circ}=2R$. Ikki qo‘shni aylana uchun $2R_1-2R_2=R_1+R_2$.",
+            "$R_2=\\frac{R_1}3$, demak $q=\\frac13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "li burchakka bir-biriga urinuvchi aylanalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "5295258bdb29e2eb4091a51f7af5865c557ca20da4aedb3997231403bfa2f400"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177
+          ],
+          "page_text_sha256": [
+            "4d9617705f3f2af28ac56b588d8f94ad25d60d7675bb106b8a27958dcb74e2ff",
+            "280805a2b19285718e162536218f5990ea03012c4bf6ded45578270f1e1e81ef",
+            "b4c3431d33a048f420d6644005091816b43c0ea18e492d62d2b61e2bb4e73ad3",
+            "a5b971cc93cacc828e69ddd9cd635d8c6f645a7ac8348ce0150a23b33de68677",
+            "d34351df5d47d5a70187a31603b389b7f3ac8690922d4f229426e7d11f29f7a7",
+            "20283c865a0d334428e6e19135216048910afc10be16d83ceb917454bc417390",
+            "5295258bdb29e2eb4091a51f7af5865c557ca20da4aedb3997231403bfa2f400"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-40-r1",
+      "sequence": 40,
+      "title": "IV bobni takrorlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p185-sakrayotgan-koptok",
+          "kind": "image",
+          "src": "algebra-9/p185-sakrayotgan-koptok.webp",
+          "width": 590,
+          "height": 343
+        }
+      ],
+      "cards": [
+        {
+          "title": "Formulalar",
+          "body": "Arifmetik: $a_n=a_1+(n-1)d$, $S_n=\\frac{(a_1+a_n)n}2$. Geometrik: $b_n=b_1q^{n-1}$, $S_n=\\frac{b_1(1-q^n)}{1-q}$; $|q|<1$ da $S=\\frac{b_1}{1-q}$.",
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "Arifmetik progressiyaning ayirmasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "5295258bdb29e2eb4091a51f7af5865c557ca20da4aedb3997231403bfa2f400"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sodda va murakkab protsent",
+          "body": "$b$ so‘m yiliga $p\\%$ dan qo‘yilsa: sodda protsentda $n$ yildan keyin $b\\left(1+\\frac{pn}{100}\\right)$ (arifmetik progressiya), murakkab protsentda $b\\left(1+\\frac p{100}\\right)^n$ (geometrik progressiya).",
+          "evidence": [
+            {
+              "pdf_page": 183,
+              "quote": "Protsentni hisoblashning bu usuli murakkab protsent deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                183
+              ],
+              "page_text_sha256": [
+                "68fe6742409c5700f4a20cb92552dbb53a95bf89520a04cef15ce8ef5a11bd0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Erkin tushish",
+          "problem": "Jism birinchi sekundda $4{,}9$ m, keyingi har sekundda oldingisidan $9{,}8$ m ko‘p tushadi. $4410$ m balandlikdan qancha vaqtda tushadi?",
+          "steps": [
+            "$a_1=4{,}9$, $d=9{,}8$: $S_n=\\frac{2\\cdot4{,}9+9{,}8(n-1)}2n=4{,}9n^2$.",
+            "$4{,}9n^2=4410$, $n^2=900$, $n=30$."
+          ],
+          "answer": "$30$ s",
+          "evidence": [
+            {
+              "pdf_page": 182,
+              "quote": "Erkin tushayotgan jism birinchi sekundda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                182
+              ],
+              "page_text_sha256": [
+                "1c2513415ed2d2fb31a9de3d55cf73941439121098848809349c08c4a8e040e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bank omonati",
+          "problem": "$4\\,000\\,000$ so‘m yiliga $8\\%$ dan qo‘yildi. Ikki yildan keyin sodda va murakkab protsentda qancha bo‘ladi?",
+          "steps": [
+            "Sodda: $4\\,000\\,000\\cdot1{,}16=4\\,640\\,000$ so‘m.",
+            "Murakkab: $4\\,000\\,000\\cdot1{,}08^2=4\\,665\\,600$ so‘m."
+          ],
+          "answer": "$4\\,640\\,000$ va $4\\,665\\,600$ so‘m",
+          "evidence": [
+            {
+              "pdf_page": 183,
+              "quote": "Protsentni hisoblashning bu usuli murakkab protsent deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                183
+              ],
+              "page_text_sha256": [
+                "68fe6742409c5700f4a20cb92552dbb53a95bf89520a04cef15ce8ef5a11bd0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-40-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$701$ soni $1, 8, 15, 22, \\dots$ progressiyaning nechanchi hadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$100$"
+            },
+            {
+              "id": "o2",
+              "label": "$101$"
+            },
+            {
+              "id": "o3",
+              "label": "$102$"
+            },
+            {
+              "id": "o4",
+              "label": "$99$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n-1=100$, $n=101$.",
+            "incorrect": "Yana bir bor qarang: $1+7(n-1)=701$."
+          },
+          "solution": [
+            "$1+7(n-1)=701$.",
+            "$n-1=100$, $n=101$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 181,
+              "quote": "progressiyaning nechanchi nomerli hadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                181
+              ],
+              "page_text_sha256": [
+                "547073d12635d64d9cbe48c065d445017b15dc8b95f5e282183ebfe6307320d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$1002, 999, 996, \\dots$ progressiyaning nechanchi hadidan boshlab hadlar manfiy bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$336$"
+            },
+            {
+              "id": "o2",
+              "label": "$335$"
+            },
+            {
+              "id": "o3",
+              "label": "$337$"
+            },
+            {
+              "id": "o4",
+              "label": "$334$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n\\ge336$ ($a_{335}=0$, $a_{336}=-3$).",
+            "incorrect": "Yana bir bor qarang: $a_n=1002-3(n-1)<0$, $n-1>334$."
+          },
+          "solution": [
+            "$a_n=1002-3(n-1)<0$, $n-1>334$.",
+            "$n\\ge336$ ($a_{335}=0$, $a_{336}=-3$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 181,
+              "quote": "progressiyaning nechanchi nomerli hadidan boshlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                181
+              ],
+              "page_text_sha256": [
+                "547073d12635d64d9cbe48c065d445017b15dc8b95f5e282183ebfe6307320d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$7$ ga karrali dastlabki nechta natural son qo‘shilganda $385$ hosil bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$11$"
+            },
+            {
+              "id": "o2",
+              "label": "$10$"
+            },
+            {
+              "id": "o3",
+              "label": "$12$"
+            },
+            {
+              "id": "o4",
+              "label": "$55$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n(n+1)=110$, $n=10$.",
+            "incorrect": "Yana bir bor qarang: $7(1+2+\\dots+n)=\\frac{7n(n+1)}2=385$."
+          },
+          "solution": [
+            "$7(1+2+\\dots+n)=\\frac{7n(n+1)}2=385$.",
+            "$n(n+1)=110$, $n=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 181,
+              "quote": "ga karrali dastlabki nechta natural sonni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                181
+              ],
+              "page_text_sha256": [
+                "547073d12635d64d9cbe48c065d445017b15dc8b95f5e282183ebfe6307320d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Geometrik progressiyada $b_1=2$, $q=3$. $S_6$ ni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1458$"
+            },
+            {
+              "id": "o2",
+              "label": "$729$"
+            },
+            {
+              "id": "o3",
+              "label": "$364$"
+            },
+            {
+              "id": "o4",
+              "label": "$728$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3^6-1=728$.",
+            "incorrect": "Yana bir bor qarang: $S_6=\\frac{2(3^6-1)}{3-1}$."
+          },
+          "solution": [
+            "$S_6=\\frac{2(3^6-1)}{3-1}$.",
+            "$3^6-1=728$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 181,
+              "quote": "Geometrik progressiyada b, = 2,q = 3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                181
+              ],
+              "page_text_sha256": [
+                "547073d12635d64d9cbe48c065d445017b15dc8b95f5e282183ebfe6307320d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Erkin tushuvchi jism birinchi sekundda $4{,}9$ m, keyingi har sekundda oldingisidan $9{,}8$ m ko‘p yo‘l bosadi. Beshinchi sekundda necha metr bosadi?",
+          "answer": {
+            "type": "number",
+            "value": "441/10",
+            "accept": [
+              "44,1"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4{,}9+4\\cdot9{,}8=44{,}1$ m.",
+            "incorrect": "Yana bir bor qarang: $a_5=a_1+4d$."
+          },
+          "solution": [
+            "$a_5=a_1+4d$.",
+            "$4{,}9+4\\cdot9{,}8=44{,}1$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 184,
+              "quote": "Tushayotgan jism beshinchi sekundda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                184
+              ],
+              "page_text_sha256": [
+                "d38180ecacb2a269ba0e0666b1b2ca045501af9a40dd33fca009aaf03a1b21dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sirk sektorida birinchi qatorda $8$ ta o‘rindiq, har keyingi qatorda bittadan ko‘p, jami $22$ qator. Sektorda nechta joy bor?",
+          "answer": {
+            "type": "number",
+            "value": "407"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $37\\cdot11=407$.",
+            "incorrect": "Yana bir bor qarang: $S_{22}=\\frac{2\\cdot8+21\\cdot1}2\\cdot22$."
+          },
+          "solution": [
+            "$S_{22}=\\frac{2\\cdot8+21\\cdot1}2\\cdot22$.",
+            "$37\\cdot11=407$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 184,
+              "quote": "Sirkning sektorlaridan birida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                184
+              ],
+              "page_text_sha256": [
+                "d38180ecacb2a269ba0e0666b1b2ca045501af9a40dd33fca009aaf03a1b21dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sayyohlar $140$ km yurishmoqchi: birinchi kun $5$ km, har keyingi kun $2$ km ko‘p. Sayohat necha kun davom etadi?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n^2+4n-140=0$, $n=10$.",
+            "incorrect": "Yana bir bor qarang: $S_n=\\frac{10+2(n-1)}2n=n(n+4)=140$."
+          },
+          "solution": [
+            "$S_n=\\frac{10+2(n-1)}2n=n(n+4)=140$.",
+            "$n^2+4n-140=0$, $n=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 184,
+              "quote": "Sayyohlar daryo bo‘ylab 140 km"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                184
+              ],
+              "page_text_sha256": [
+                "d38180ecacb2a269ba0e0666b1b2ca045501af9a40dd33fca009aaf03a1b21dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Boshida $6$ ta xamirturush hujayrasi bor, har bo‘linishda soni ikki baravar ortadi. $10$ marta bo‘linishdan keyin nechta bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "6144"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6\\cdot1024=6144$.",
+            "incorrect": "Yana bir bor qarang: $6\\cdot2^{10}$."
+          },
+          "solution": [
+            "$6\\cdot2^{10}$.",
+            "$6\\cdot1024=6144$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 184,
+              "quote": "Xamirturush hujayralari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                184
+              ],
+              "page_text_sha256": [
+                "d38180ecacb2a269ba0e0666b1b2ca045501af9a40dd33fca009aaf03a1b21dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$3$ m dan tashlangan koptok har safar oldingi balandligining $80\\%$ iga ko‘tariladi. Pastga va tepaga bosgan umumiy vertikal yo‘lini toping (metrda).",
+          "figure": "p185-sakrayotgan-koptok",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tepaga: $2{,}4+1{,}92+\\dots=\\frac{2{,}4}{0{,}2}=12$ m. Jami $27$ m.",
+            "incorrect": "Yana bir bor qarang: Pastga: $3+2{,}4+1{,}92+\\dots=\\frac3{1-0{,}8}=15$ m."
+          },
+          "solution": [
+            "Pastga: $3+2{,}4+1{,}92+\\dots=\\frac3{1-0{,}8}=15$ m.",
+            "Tepaga: $2{,}4+1{,}92+\\dots=\\frac{2{,}4}{0{,}2}=12$ m. Jami $27$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 184,
+              "quote": "Tashlangan elastik koptok"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                184
+              ],
+              "page_text_sha256": [
+                "d38180ecacb2a269ba0e0666b1b2ca045501af9a40dd33fca009aaf03a1b21dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-40-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Dam oluvchi chorshanba kuni $5$ minut toblandi, har keyingi kuni $5$ minutdan oshirdi. Qaysi kuni $40$ minut toblanadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "seshanba"
+            },
+            {
+              "id": "o2",
+              "label": "payshanba"
+            },
+            {
+              "id": "o3",
+              "label": "chorshanba"
+            },
+            {
+              "id": "o4",
+              "label": "dushanba"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chorshanbadan $7$ kun o‘tib yana chorshanba.",
+            "incorrect": "Yana bir bor qarang: $5+5(n-1)=40$, $n=8$ — sakkizinchi kun."
+          },
+          "solution": [
+            "$5+5(n-1)=40$, $n=8$ — sakkizinchi kun.",
+            "Chorshanbadan $7$ kun o‘tib yana chorshanba."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 180,
+              "quote": "Dam oluvchi shifokor tavsiyasiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                180
+              ],
+              "page_text_sha256": [
+                "47a7809c738dd20a42891f51ed83c11e7bea724116c3b49d99a9b2c00e071400"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            177,
+            180,
+            181,
+            182,
+            183,
+            184
+          ],
+          "page_text_sha256": [
+            "5295258bdb29e2eb4091a51f7af5865c557ca20da4aedb3997231403bfa2f400",
+            "47a7809c738dd20a42891f51ed83c11e7bea724116c3b49d99a9b2c00e071400",
+            "547073d12635d64d9cbe48c065d445017b15dc8b95f5e282183ebfe6307320d8",
+            "1c2513415ed2d2fb31a9de3d55cf73941439121098848809349c08c4a8e040e0",
+            "68fe6742409c5700f4a20cb92552dbb53a95bf89520a04cef15ce8ef5a11bd0d",
+            "d38180ecacb2a269ba0e0666b1b2ca045501af9a40dd33fca009aaf03a1b21dc"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
