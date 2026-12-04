@@ -367,24 +367,24 @@
           "prompt": "Uchburchakning asosi $20\\%$ uzaydi, shu asosga tushgan balandlik $20\\%$ qisqardi. Yuz qanday o‘zgardi?",
           "options": [
             {
-              "label": "$4\\%$ kamaydi",
-              "id": "o1"
+              "id": "o1",
+              "label": "$4\\%$ ortdi"
             },
             {
-              "label": "$4\\%$ ortdi",
-              "id": "o2"
+              "id": "o2",
+              "label": "$4\\%$ kamaydi"
             },
             {
-              "label": "O‘zgarmadi",
-              "id": "o3"
+              "id": "o3",
+              "label": "O‘zgarmadi"
             },
             {
-              "label": "$20\\%$ kamaydi",
-              "id": "o4"
+              "id": "o4",
+              "label": "$20\\%$ kamaydi"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Yangi yuz eski yuzning $1{,}2\\cdot0{,}8=0{,}96$ qismi.",
@@ -694,24 +694,24 @@
           "prompt": "Qavariq to‘rtburchakning ikkala diagonali uni nechta uchburchakka ajratadi?",
           "options": [
             {
-              "label": "$4$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$2$"
             },
             {
-              "label": "$2$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$3$"
             },
             {
-              "label": "$3$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$8$"
             },
             {
-              "label": "$8$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$4$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! Diagonallar ichki nuqtada kesishadi. Har bir tashqi tomon bitta uchburchakning asosi bo‘ladi.",

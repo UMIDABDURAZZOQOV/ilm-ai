@@ -237,6 +237,15 @@ Draw formulas, graphs, number lines, tables and geometry with the figure kinds a
    - If the region misses a label, give the box yourself as `x0,y0,x1,y1` in PDF points
      instead of the number.
    - The tool removes the "eduportal.uz" watermark.
+   - The cut is made whole and clean by the tool: it grows over any part of the drawing the
+     box cuts through, pulls back from a neighbouring picture, paints out body text,
+     headings and the page footer, and trims the white margin. On books without a text
+     layer (Algebra 8 and 9, Matematika 11 part 1) it finds the text lines by OCR, so a cut
+     takes 5–20 seconds. Still open each new crop and look at it: no sliver of a paragraph,
+     no half of a neighbouring picture, nothing cut off. If one is wrong, give the box
+     yourself, or re-cut an existing file in place with
+     `pictures.py recut <book pdf> <pdf page> <folder>/<file>.webp` and copy the new
+     width and height into the lesson.
 3. Put the printed JSON in the lesson's `figures` list, and reference its `id` from the card
    or question that teaches with it: `"figure": "p034-hujayra-shakllari"`. A card may also
    list several pictures as `"figures": ["id1", "id2"]`.

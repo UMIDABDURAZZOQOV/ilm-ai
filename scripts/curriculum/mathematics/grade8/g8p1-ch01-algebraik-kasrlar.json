@@ -474,24 +474,24 @@
           "prompt": "$x$ va $y$ sonlari ayirmasining uchlangani qaysi?",
           "options": [
             {
-              "label": "$3(x-y)$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$x-3y$"
             },
             {
-              "label": "$x-3y$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$3(x-y)$"
             },
             {
-              "label": "$3(x+y)$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$3(x+y)$"
             },
             {
-              "label": "$(x-y)^3$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$(x-y)^3$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Uni 3 ga ko‘paytiring: $3(x-y)$.",
@@ -922,24 +922,24 @@
           "prompt": "$a\\ne0$ bo‘lsa, $\\frac{a^2}{2a}$ ning qisqa ko‘rinishi qaysi?",
           "options": [
             {
-              "label": "$\\frac{a}{2}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{1}{2}$"
             },
             {
-              "label": "$\\frac{1}{2}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$2a$"
             },
             {
-              "label": "$2a$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{a}{2}$"
             },
             {
-              "label": "$a^2$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$a^2$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! $\\frac{a^2}{2a}=\\frac a2$.",
@@ -977,20 +977,20 @@
           "prompt": "$x\\ne0$ va $y\\ne0$. $\\frac{5x}{x^3y}$ ning qisqa ko‘rinishi qaysi?",
           "options": [
             {
-              "label": "$\\frac{5}{x^2y}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{5}{x^2y}$"
             },
             {
-              "label": "$\\frac{5}{xy}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{5}{xy}$"
             },
             {
-              "label": "$\\frac{5x}{y}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{5x}{y}$"
             },
             {
-              "label": "$\\frac{1}{xy}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{1}{xy}$"
             }
           ],
           "answer": {
@@ -1427,24 +1427,24 @@
           "prompt": "$\\frac1a$ va $\\frac2b$ uchun qaysi maxraj ikkalasiga ham mos?",
           "options": [
             {
-              "label": "$ab$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$a+b$"
             },
             {
-              "label": "$a+b$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$a-b$"
             },
             {
-              "label": "$a-b$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$ab$"
             },
             {
-              "label": "$2a$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$2a$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! $ab$ ni $a$ ga ham, $b$ ga ham bo‘lish mumkin.",
@@ -1481,24 +1481,24 @@
           "prompt": "$\\frac{a}{b}$ va $\\frac{a}{2b}$ ni $2b$ maxrajga keltirganda birinchi kasr qanday yoziladi?",
           "options": [
             {
-              "label": "$\\frac{2a}{2b}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac a{2b}$"
             },
             {
-              "label": "$\\frac a{2b}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{2a}{b}$"
             },
             {
-              "label": "$\\frac{2a}{b}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{2a}{2b}$"
             },
             {
-              "label": "$\\frac{a+2}{2b}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{a+2}{2b}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Surat va maxrajni $2$ ga ko‘paytiring.",
@@ -1891,24 +1891,24 @@
           "prompt": "$q\\ne0$. $\\frac p{q^2}+\\frac{3p}{q^2}$ ni soddalashtiring.",
           "options": [
             {
-              "label": "$\\frac{4p}{q^2}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{4p}{2q^2}$"
             },
             {
-              "label": "$\\frac{4p}{2q^2}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{3p}{q^2}$"
             },
             {
-              "label": "$\\frac{3p}{q^2}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{4p}{q^2}$"
             },
             {
-              "label": "$\\frac{4p}{q}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{4p}{q}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Surat $p+3p=4p$. Maxraj $q^2$ qoladi.",
@@ -1945,24 +1945,24 @@
           "prompt": "$y\\ne3$. $\\frac{4y}{5(y-3)}-\\frac{5y}{2(y-3)}$ ni soddalashtiring.",
           "options": [
             {
-              "label": "$\\frac{-17y}{10(y-3)}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{-y}{10(y-3)}$"
             },
             {
-              "label": "$\\frac{-y}{10(y-3)}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{17y}{10(y-3)}$"
             },
             {
-              "label": "$\\frac{17y}{10(y-3)}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{-17y}{7(y-3)}$"
             },
             {
-              "label": "$\\frac{-17y}{7(y-3)}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{-17y}{10(y-3)}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! Umumiy maxraj $10(y-3)$. Surat $8y-25y=-17y$.",
@@ -2396,20 +2396,20 @@
           "prompt": "$b\\ne0$. $\\left(\\frac{4a^2}{b}\\right)^2$ nimaga teng?",
           "options": [
             {
-              "label": "$\\frac{16a^4}{b^2}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{16a^4}{b^2}$"
             },
             {
-              "label": "$\\frac{8a^4}{b^2}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{8a^4}{b^2}$"
             },
             {
-              "label": "$\\frac{16a^2}{b^2}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{16a^2}{b^2}$"
             },
             {
-              "label": "$\\frac{16a^4}{b}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{16a^4}{b}$"
             }
           ],
           "answer": {
@@ -2843,24 +2843,24 @@
           "prompt": "Joiz qiymatlarda $\\frac{a(a+2)}{2(a+1)(a-1)}\\cdot\\frac{2a+2}{a+2}$ qaysi ifodaga teng?",
           "options": [
             {
-              "label": "$\\frac a{a-1}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac a{a+1}$"
             },
             {
-              "label": "$\\frac a{a+1}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac a{a-1}$"
             },
             {
-              "label": "$a-1$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$a-1$"
             },
             {
-              "label": "$\\frac{a+2}{a-1}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{a+2}{a-1}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $2a+2=2(a+1)$, shuning uchun $2(a+1)$ va $a+2$ qisqaradi.",
@@ -3423,20 +3423,20 @@
           "prompt": "$y=\\frac2x$ uchun $y>4$ qaysi oraliqda?",
           "options": [
             {
-              "label": "$(0;\\frac12)$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$(0;\\frac12)$"
             },
             {
-              "label": "$(\\frac12;+\\infty)$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$(\\frac12;+\\infty)$"
             },
             {
-              "label": "$(-\\infty;0)$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$(-\\infty;0)$"
             },
             {
-              "label": "$(-\\frac12;0)$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$(-\\frac12;0)$"
             }
           ],
           "answer": {
@@ -3477,24 +3477,24 @@
           "prompt": "$y=\\frac1x$ va $y=x$ grafiklari qaysi nuqtalarda kesishadi?",
           "options": [
             {
-              "label": "$(-1;-1)$ va $(1;1)$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$(-1;1)$ va $(1;-1)$"
             },
             {
-              "label": "$(-1;1)$ va $(1;-1)$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$(-1;-1)$ va $(1;1)$"
             },
             {
-              "label": "Faqat $(1;1)$",
-              "id": "o3"
+              "id": "o3",
+              "label": "Faqat $(1;1)$"
             },
             {
-              "label": "Faqat $(0;0)$",
-              "id": "o4"
+              "id": "o4",
+              "label": "Faqat $(0;0)$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Ikkala yechimda ham $y=x$.",
@@ -3919,24 +3919,24 @@
           "prompt": "$x^4=81$ tenglamaning barcha haqiqiy ildizlari qaysi?",
           "options": [
             {
-              "label": "$-3$ va $3$",
-              "id": "o1"
+              "id": "o1",
+              "label": "Faqat $3$"
             },
             {
-              "label": "Faqat $3$",
-              "id": "o2"
+              "id": "o2",
+              "label": "Faqat $-3$"
             },
             {
-              "label": "Faqat $-3$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$-9$ va $9$"
             },
             {
-              "label": "$-9$ va $9$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$-3$ va $3$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! Har ikkala sonning to‘rtinchi darajasi $81$. Yechimlar $x^2=9$ dan keladi.",
@@ -4360,24 +4360,24 @@
           "prompt": "$x>0$. $\\sqrt{x^3}$ qaysi darajaga teng?",
           "options": [
             {
-              "label": "$x^{3/2}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$x^{2/3}$"
             },
             {
-              "label": "$x^{2/3}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$x^{5/2}$"
             },
             {
-              "label": "$x^{5/2}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$x^6$"
             },
             {
-              "label": "$x^6$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$x^{3/2}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! Kvadrat ildiz ko‘rsatkichni $2$ ga bo‘ladi.",
@@ -4816,24 +4816,24 @@
           "prompt": "$a>0$ va $b>0$. $\\frac{(a^{1/2}+b^{1/2})(a^{1/2}+5b^{1/2})-(a^{1/2}+2b^{1/2})(a^{1/2}-2b^{1/2})}{2a+3a^{1/2}b^{1/2}}$ qaysi ifodaga teng?",
           "options": [
             {
-              "label": "$\\frac{3\\sqrt b}{\\sqrt a}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{\\sqrt b}{3\\sqrt a}$"
             },
             {
-              "label": "$\\frac{\\sqrt b}{3\\sqrt a}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$3\\sqrt{ab}$"
             },
             {
-              "label": "$3\\sqrt{ab}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{3\\sqrt b}{\\sqrt a}$"
             },
             {
-              "label": "$\\frac{3\\sqrt a}{\\sqrt b}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{3\\sqrt a}{\\sqrt b}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Natija $\\frac{3B}{A}$.",
@@ -5242,24 +5242,24 @@
           "prompt": "Joiz qiymatlarda $\\frac{27a^2-36ab+12b^2}{9a^2-4b^2}$ qaysi ifodaga teng?",
           "options": [
             {
-              "label": "$\\frac{3(3a-2b)}{3a+2b}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$3$"
             },
             {
-              "label": "$3$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{3(3a-2b)}{3a+2b}$"
             },
             {
-              "label": "$\\frac{3a-2b}{3a+2b}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{3a-2b}{3a+2b}$"
             },
             {
-              "label": "$\\frac{3(3a+2b)}{3a-2b}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{3(3a+2b)}{3a-2b}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Surat $3(3a-2b)^2$, maxraj $(3a-2b)(3a+2b)$. Qisqartiring.",
@@ -5296,24 +5296,24 @@
           "prompt": "$\\frac3{c-1}$ kasr qaysi $c$ da aniqlangan?",
           "options": [
             {
-              "label": "$c\\ne1$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$c=1$"
             },
             {
-              "label": "$c=1$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$c\\ne1$"
             },
             {
-              "label": "$c\\ne0$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$c\\ne0$"
             },
             {
-              "label": "Barcha haqiqiy sonlarda.",
-              "id": "o4"
+              "id": "o4",
+              "label": "Barcha haqiqiy sonlarda."
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Maxraj $c-1$ faqat $c=1$ bo‘lganda nol.",
@@ -5774,20 +5774,20 @@
           "prompt": "$2$, $3$ va $4$ ga teskari proporsional qismlarning nisbati qaysi?",
           "options": [
             {
-              "label": "$6:4:3$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$6:4:3$"
             },
             {
-              "label": "$2:3:4$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$2:3:4$"
             },
             {
-              "label": "$3:4:6$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$3:4:6$"
             },
             {
-              "label": "$4:3:2$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$4:3:2$"
             }
           ],
           "answer": {

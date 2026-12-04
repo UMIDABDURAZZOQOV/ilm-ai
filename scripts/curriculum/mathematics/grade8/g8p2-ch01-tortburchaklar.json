@@ -284,20 +284,20 @@
           "prompt": "Qavariq ko‘pburchakning har bir uchidan bittadan tashqi burchak olindi. Ular yig‘indisi qaysi?",
           "options": [
             {
-              "label": "$180^\\circ$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$360^\\circ$"
             },
             {
-              "label": "$360^\\circ$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$180^\\circ$"
             },
             {
-              "label": "$540^\\circ$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$540^\\circ$"
             }
           ],
           "answer": {
-            "choice": "o2"
+            "choice": "o1"
           },
           "feedback": {
             "correct": "To‘g‘ri! $180n-180(n-2)=360$.",
@@ -782,20 +782,20 @@
           "figure": "f1",
           "options": [
             {
-              "label": "Har birini teng ikkiga",
-              "id": "o1"
+              "id": "o1",
+              "label": "Faqat uzunini teng ikkiga"
             },
             {
-              "label": "Faqat uzunini teng ikkiga",
-              "id": "o2"
+              "id": "o2",
+              "label": "Har birini uchga"
             },
             {
-              "label": "Har birini uchga",
-              "id": "o3"
+              "id": "o3",
+              "label": "Har birini teng ikkiga"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! $AO=OC$ va $BO=OD$.",
@@ -1325,16 +1325,16 @@
           "prompt": "To‘rtburchakda faqat bitta juft qarama-qarshi burchak tengligi ma’lum. Bu shartdan qanday xulosa chiqadi?",
           "options": [
             {
-              "label": "Albatta parallelogramm",
-              "id": "o1"
+              "id": "o1",
+              "label": "Albatta parallelogramm"
             },
             {
-              "label": "Albatta kvadrat",
-              "id": "o2"
+              "id": "o2",
+              "label": "Albatta kvadrat"
             },
             {
-              "label": "Parallelogramm bo‘lishi shart emas",
-              "id": "o3"
+              "id": "o3",
+              "label": "Parallelogramm bo‘lishi shart emas"
             }
           ],
           "answer": {
@@ -1889,16 +1889,16 @@
           "prompt": "To‘g‘ri to‘rtburchakning diagonallari uchun qaysi fikr doim to‘g‘ri?",
           "options": [
             {
-              "label": "Teng va bir-birini teng ikkiga bo‘ladi",
-              "id": "o1"
+              "id": "o1",
+              "label": "Teng va bir-birini teng ikkiga bo‘ladi"
             },
             {
-              "label": "Doim tik kesishadi",
-              "id": "o2"
+              "id": "o2",
+              "label": "Doim tik kesishadi"
             },
             {
-              "label": "Faqat bittasi teng ikkiga bo‘linadi",
-              "id": "o3"
+              "id": "o3",
+              "label": "Faqat bittasi teng ikkiga bo‘linadi"
             }
           ],
           "answer": {
@@ -2414,20 +2414,20 @@
           "prompt": "Kvadrat tomonlari o‘rtalari tartib bilan tutashtirildi. Natija qanday shakl?",
           "options": [
             {
-              "label": "Kvadrat",
-              "id": "o1"
+              "id": "o1",
+              "label": "Teng yonli uchburchak"
             },
             {
-              "label": "Teng yonli uchburchak",
-              "id": "o2"
+              "id": "o2",
+              "label": "Kvadrat"
             },
             {
-              "label": "Teng yonli trapetsiya",
-              "id": "o3"
+              "id": "o3",
+              "label": "Teng yonli trapetsiya"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Hosil bo‘lgan shakl tomonlari teng va burchaklari to‘g‘ri.",
@@ -2966,20 +2966,20 @@
           "prompt": "Trapetsiyaning uchta burchagi to‘g‘ri bo‘lishi mumkinmi?",
           "options": [
             {
-              "label": "Ha, to‘rtinchisi o‘tkir bo‘ladi",
-              "id": "o1"
+              "id": "o1",
+              "label": "Yo‘q, to‘rtinchisi ham to‘g‘ri bo‘lib qoladi"
             },
             {
-              "label": "Yo‘q, to‘rtinchisi ham to‘g‘ri bo‘lib qoladi",
-              "id": "o2"
+              "id": "o2",
+              "label": "Ha, to‘rtinchisi o‘tkir bo‘ladi"
             },
             {
-              "label": "Ha, to‘rtinchisi o‘tmas bo‘ladi",
-              "id": "o3"
+              "id": "o3",
+              "label": "Ha, to‘rtinchisi o‘tmas bo‘ladi"
             }
           ],
           "answer": {
-            "choice": "o2"
+            "choice": "o1"
           },
           "feedback": {
             "correct": "To‘g‘ri! $360^\\circ-3\\cdot90^\\circ=90^\\circ$. Shunda ikki juft parallel tomon chiqadi.",
@@ -3480,20 +3480,20 @@
           "prompt": "Kesmani teng bo‘laklarga ajratishda yordamchi nurdagi nuqtalardan qanday chiziqlar chiziladi?",
           "options": [
             {
-              "label": "Yordamchi nurga parallel",
-              "id": "o1"
+              "id": "o1",
+              "label": "Yordamchi nurga parallel"
             },
             {
-              "label": "Oxirgi nuqtani kesma uchi bilan tutashtiruvchi chiziqqa parallel",
-              "id": "o2"
+              "id": "o2",
+              "label": "Har biri kesmaga tik"
             },
             {
-              "label": "Har biri kesmaga tik",
-              "id": "o3"
+              "id": "o3",
+              "label": "Oxirgi nuqtani kesma uchi bilan tutashtiruvchi chiziqqa parallel"
             }
           ],
           "answer": {
-            "choice": "o2"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Shu parallel chiziqlar yordamchi nurdagi teng bo‘laklarni berilgan kesmaga Fales teoremasi orqali o‘tkazadi.",
@@ -4075,20 +4075,20 @@
           "figure": "f2",
           "options": [
             {
-              "label": "Uch bilan qarshi tomon o‘rtasini tutashtiradi",
-              "id": "o1"
+              "id": "o1",
+              "label": "Ikki tomon o‘rtasini tutashtiradi"
             },
             {
-              "label": "Ikki tomon o‘rtasini tutashtiradi",
-              "id": "o2"
+              "id": "o2",
+              "label": "Uch bilan qarshi tomon o‘rtasini tutashtiradi"
             },
             {
-              "label": "Uchdan qarshi tomonga tik tushadi",
-              "id": "o3"
+              "id": "o3",
+              "label": "Uchdan qarshi tomonga tik tushadi"
             }
           ],
           "answer": {
-            "choice": "o2"
+            "choice": "o1"
           },
           "feedback": {
             "correct": "To‘g‘ri! Ta’rifga ko‘ra, o‘rta chiziq ikki tomonning o‘rtalaridan o‘tadi.",
@@ -4612,20 +4612,20 @@
           "prompt": "Qavariq ko‘pburchakning rosa $25$ ta diagonali bo‘lishi mumkinmi?",
           "options": [
             {
-              "label": "Ha, $8$ tomonli shaklda",
-              "id": "o1"
+              "id": "o1",
+              "label": "Yo‘q, $8$ tomonda $20$ ta, $9$ tomonda $27$ ta diagonal bor"
             },
             {
-              "label": "Yo‘q, $8$ tomonda $20$ ta, $9$ tomonda $27$ ta diagonal bor",
-              "id": "o2"
+              "id": "o2",
+              "label": "Ha, $8$ tomonli shaklda"
             },
             {
-              "label": "Ha, $9$ tomonli shaklda",
-              "id": "o3"
+              "id": "o3",
+              "label": "Ha, $9$ tomonli shaklda"
             }
           ],
           "answer": {
-            "choice": "o2"
+            "choice": "o1"
           },
           "feedback": {
             "correct": "To‘g‘ri! $8$ tomon uchun $20$ ta, $9$ tomon uchun $27$ ta diagonal bor. Diagonal soni tomon soni bilan o‘sadi.",
@@ -5067,20 +5067,20 @@
           "prompt": "Bitta burchak $90^\\circ$. Qavariq to‘rtburchakning qolgan burchaklari nisbati $3:4:8$. Kichik burchak qaysi?",
           "options": [
             {
-              "label": "$54^\\circ$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$72^\\circ$"
             },
             {
-              "label": "$72^\\circ$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$54^\\circ$"
             },
             {
-              "label": "$90^\\circ$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$90^\\circ$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Eng kichik burchak $3\\cdot18^\\circ=54^\\circ$.",

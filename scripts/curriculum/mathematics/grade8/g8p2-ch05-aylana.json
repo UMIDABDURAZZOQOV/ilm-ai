@@ -527,24 +527,24 @@
           "prompt": "$ABCD$ tomoni $8$ cm bo‘lgan kvadrat. $A$ markazli aylananing radiusi $7$ cm. Qaysi chiziq aylanani ikki nuqtada kesadi?",
           "options": [
             {
-              "label": "$AB$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$BC$"
             },
             {
-              "label": "$BC$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$AB$"
             },
             {
-              "label": "$CD$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$CD$"
             },
             {
-              "label": "$BC$ va $CD$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$BC$ va $CD$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $AB$ markazdan o‘tadi. $BC$ va $CD$ markazdan $8$ cm uzoqda.",
@@ -921,20 +921,20 @@
           "prompt": "Radiuslar $2$ va $5$ cm, markazlar orasi $2$ cm. Aylanalar qanday joylashgan?",
           "options": [
             {
-              "label": "Biri ikkinchisining ichida, umumiy nuqta yo‘q",
-              "id": "o1"
+              "id": "o1",
+              "label": "Biri ikkinchisining ichida, umumiy nuqta yo‘q"
             },
             {
-              "label": "Ichki tomondan urinadi",
-              "id": "o2"
+              "id": "o2",
+              "label": "Ichki tomondan urinadi"
             },
             {
-              "label": "Tashqi tomondan urinadi",
-              "id": "o3"
+              "id": "o3",
+              "label": "Tashqi tomondan urinadi"
             },
             {
-              "label": "Ikki nuqtada kesishadi",
-              "id": "o4"
+              "id": "o4",
+              "label": "Ikki nuqtada kesishadi"
             }
           ],
           "answer": {
@@ -1635,24 +1635,24 @@
           "prompt": "$AB$ vatar aylana radiusiga teng. $C$ katta $AB$ yoyida yotadi. $\\angle ACB$ ni toping.",
           "options": [
             {
-              "label": "$30^\\circ$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$60^\\circ$"
             },
             {
-              "label": "$60^\\circ$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$30^\\circ$"
             },
             {
-              "label": "$120^\\circ$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$120^\\circ$"
             },
             {
-              "label": "$150^\\circ$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$150^\\circ$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $\\angle ACB=60^\\circ/2=30^\\circ$.",
@@ -2188,20 +2188,20 @@
           "prompt": "Vatar ajratgan kichik yoy $60^\\circ$. Urinma bilan vatar orasidagi o‘tmas burchakni toping.",
           "options": [
             {
-              "label": "$150^\\circ$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$150^\\circ$"
             },
             {
-              "label": "$30^\\circ$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$30^\\circ$"
             },
             {
-              "label": "$60^\\circ$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$60^\\circ$"
             },
             {
-              "label": "$120^\\circ$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$120^\\circ$"
             }
           ],
           "answer": {
@@ -2717,24 +2717,24 @@
           "prompt": "Diametr markazdan o‘tmaydigan vatarga tik. Vatarni qanday nisbatda bo‘ladi?",
           "options": [
             {
-              "label": "$1:1$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$1:2$"
             },
             {
-              "label": "$1:2$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$2:3$"
             },
             {
-              "label": "$2:3$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$1:1$"
             },
             {
-              "label": "$1:3$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$1:3$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Tik diametr vatarning o‘rtasidan o‘tadi.",
@@ -3176,24 +3176,24 @@
           "prompt": "Qaysi ifoda radiusi $R$ bo‘lgan shardan $h$ balandlikdagi kuzatuvchining gorizontgacha bo‘lgan to‘g‘ri masofasini beradi?",
           "options": [
             {
-              "label": "$\\sqrt{h(2R+h)}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\sqrt{Rh}$"
             },
             {
-              "label": "$\\sqrt{Rh}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$2R+h$"
             },
             {
-              "label": "$2R+h$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\sqrt{h(2R+h)}$"
             },
             {
-              "label": "$\\sqrt{R+h}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\sqrt{R+h}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Gipotenuza $R+h$, radius $R$. Pifagor teoremasidan $d^2=(R+h)^2-R^2=h(2R+h)$.",
@@ -3672,20 +3672,20 @@
           "prompt": "$ABC$ uchburchakda $\\angle C=90^\\circ$. Ortomarkaz qayerda?",
           "options": [
             {
-              "label": "$C$ nuqtada",
-              "id": "o1"
+              "id": "o1",
+              "label": "$C$ nuqtada"
             },
             {
-              "label": "$A$ nuqtada",
-              "id": "o2"
+              "id": "o2",
+              "label": "$A$ nuqtada"
             },
             {
-              "label": "$B$ nuqtada",
-              "id": "o3"
+              "id": "o3",
+              "label": "$B$ nuqtada"
             },
             {
-              "label": "$AB$ ning o‘rtasida",
-              "id": "o4"
+              "id": "o4",
+              "label": "$AB$ ning o‘rtasida"
             }
           ],
           "answer": {
@@ -3726,24 +3726,24 @@
           "prompt": "Uchburchakning uchta uchidan teng uzoqlikdagi nuqtani qaysi chiziqlar kesishmasidan topamiz?",
           "options": [
             {
-              "label": "Tomonlarning o‘rta perpendikularlari",
-              "id": "o1"
+              "id": "o1",
+              "label": "Medianalar"
             },
             {
-              "label": "Medianalar",
-              "id": "o2"
+              "id": "o2",
+              "label": "Balandliklar"
             },
             {
-              "label": "Balandliklar",
-              "id": "o3"
+              "id": "o3",
+              "label": "Tomonlarning o‘rta perpendikularlari"
             },
             {
-              "label": "Ichki bissektrisalar",
-              "id": "o4"
+              "id": "o4",
+              "label": "Ichki bissektrisalar"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Kesmaning o‘rta perpendikularidagi nuqta uning ikki uchidan teng uzoqlikda.",
@@ -4205,24 +4205,24 @@
           "prompt": "Aylana markazini topish uchun $AB$ vatarning o‘rta perpendikularini chizdik. U aylanani $E$ va $F$ nuqtalarda kesdi. Markaz qayerda?",
           "options": [
             {
-              "label": "$EF$ ning o‘rtasida",
-              "id": "o1"
+              "id": "o1",
+              "label": "$E$ nuqtada"
             },
             {
-              "label": "$E$ nuqtada",
-              "id": "o2"
+              "id": "o2",
+              "label": "$F$ nuqtada"
             },
             {
-              "label": "$F$ nuqtada",
-              "id": "o3"
+              "id": "o3",
+              "label": "$EF$ ning o‘rtasida"
             },
             {
-              "label": "$AB$ ning o‘rtasida",
-              "id": "o4"
+              "id": "o4",
+              "label": "$AB$ ning o‘rtasida"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! O‘rta perpendikular markazdan o‘tadi, shuning uchun $EF$ diametr.",

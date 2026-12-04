@@ -423,16 +423,16 @@
           "prompt": "$\\frac{13}{40}$ va $0{,}35$ orasidagi to‘g‘ri munosabatni tanlang.",
           "options": [
             {
-              "label": "$\\frac{13}{40}<0{,}35$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{13}{40}<0{,}35$"
             },
             {
-              "label": "$\\frac{13}{40}=0{,}35$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{13}{40}=0{,}35$"
             },
             {
-              "label": "$\\frac{13}{40}>0{,}35$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{13}{40}>0{,}35$"
             }
           ],
           "answer": {
@@ -927,24 +927,24 @@
           "prompt": "$-25>-30$ tengsizlikning ikkala tomonini $-5$ ga bo‘lsak, qaysi tengsizlik hosil bo‘ladi?",
           "options": [
             {
-              "label": "$5<6$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$5>6$"
             },
             {
-              "label": "$5>6$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$-5<-6$"
             },
             {
-              "label": "$-5<-6$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$-5>6$"
             },
             {
-              "label": "$-5>6$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$5<6$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! Manfiy songa bo‘lingani uchun belgi o‘zgaradi.",
@@ -1385,20 +1385,20 @@
           "prompt": "$x>5$ va $y>8$ bo‘lsa, qaysi xulosa to‘g‘ri?",
           "options": [
             {
-              "label": "$xy>40$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$xy<40$"
             },
             {
-              "label": "$xy<40$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$xy>40$"
             },
             {
-              "label": "$xy=40$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$xy=40$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Tengsizliklarning hadlari musbat, $xy>5\\cdot8=40$.",
@@ -1832,20 +1832,20 @@
           "prompt": "$2^{1/3}$ va $3^{1/3}$ ni taqqoslang.",
           "options": [
             {
-              "label": "$2^{1/3}<3^{1/3}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$2^{1/3}>3^{1/3}$"
             },
             {
-              "label": "$2^{1/3}>3^{1/3}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$2^{1/3}<3^{1/3}$"
             },
             {
-              "label": "$2^{1/3}=3^{1/3}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$2^{1/3}=3^{1/3}$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $0<2<3$ va $\\frac13>0$, daraja tartibni saqlaydi.",
@@ -2369,24 +2369,24 @@
           "prompt": "$x+2\\ge15$ tengsizlikning yechimini tanlang.",
           "options": [
             {
-              "label": "$[13;+\\infty)$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$(13;+\\infty)$"
             },
             {
-              "label": "$(13;+\\infty)$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$(-\\infty;13]$"
             },
             {
-              "label": "$(-\\infty;13]$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$(-\\infty;17]$"
             },
             {
-              "label": "$(-\\infty;17]$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$[13;+\\infty)$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! Har ikki tomondan 2 ni ayiring, $x\\ge13$.",
@@ -2424,24 +2424,24 @@
           "figure": "f1",
           "options": [
             {
-              "label": "$y>0$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$y\\ge0$"
             },
             {
-              "label": "$y\\ge0$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$y>0$"
             },
             {
-              "label": "$y<0$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$y<0$"
             },
             {
-              "label": "$y\\le0$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$y\\le0$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Grafik $(-5;0)$ orqali o‘tadi va o‘sadi, demak shu nuqtadan o‘ngda $y>0$.",
@@ -3125,24 +3125,24 @@
           "prompt": "$-3\\le x<1$ uchun oraliqni tanlang.",
           "options": [
             {
-              "label": "$[-3;1)$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$(-3;1]$"
             },
             {
-              "label": "$(-3;1]$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$[-3;1)$"
             },
             {
-              "label": "$[-3;1]$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$[-3;1]$"
             },
             {
-              "label": "$(-3;1)$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$(-3;1)$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $-3$ oraliqqa kiradi, $1$ esa kirmaydi.",
@@ -3179,20 +3179,20 @@
           "prompt": "$x<2$ va $x>3$ tengsizliklari birga bajarilishi mumkinmi?",
           "options": [
             {
-              "label": "Yo‘q",
-              "id": "o1"
+              "id": "o1",
+              "label": "Ha, faqat $x=2{,}5$ da"
             },
             {
-              "label": "Ha, faqat $x=2{,}5$ da",
-              "id": "o2"
+              "id": "o2",
+              "label": "Yo‘q"
             },
             {
-              "label": "Ha, $x>3$ da",
-              "id": "o3"
+              "id": "o3",
+              "label": "Ha, $x>3$ da"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Har bir $x<2$ son $3$ dan ham kichik. Umumiy nuqta mavjud emas.",
@@ -3656,24 +3656,24 @@
           "prompt": "$|x-1|=2$ tenglamaning yechimlarini tanlang.",
           "options": [
             {
-              "label": "$-1$ va $3$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$-3$ va $1$"
             },
             {
-              "label": "$-3$ va $1$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$-1$ va $3$"
             },
             {
-              "label": "Faqat $3$",
-              "id": "o3"
+              "id": "o3",
+              "label": "Faqat $3$"
             },
             {
-              "label": "Faqat $-1$",
-              "id": "o4"
+              "id": "o4",
+              "label": "Faqat $-1$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $x-1=2$ yoki $x-1=-2$. Shuning uchun $x=3$ yoki $x=-1$.",
@@ -3710,20 +3710,20 @@
           "prompt": "$|x|<3{,}5$ ni qo‘sh tengsizlikka aylantiring.",
           "options": [
             {
-              "label": "$-3{,}5<x<3{,}5$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$-3{,}5<x<3{,}5$"
             },
             {
-              "label": "$-3{,}5\\le x\\le3{,}5$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$-3{,}5\\le x\\le3{,}5$"
             },
             {
-              "label": "$0<x<3{,}5$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$0<x<3{,}5$"
             },
             {
-              "label": "$x>3{,}5$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$x>3{,}5$"
             }
           ],
           "answer": {
@@ -4148,20 +4148,20 @@
           "prompt": "$0{,}33$ soni $\\frac13$ ning absolut xatoligi $0{,}01$ dan kichik taqribiy qiymatimi?",
           "options": [
             {
-              "label": "Ha",
-              "id": "o1"
+              "id": "o1",
+              "label": "Yo‘q, xatolik $0{,}01$ ga teng"
             },
             {
-              "label": "Yo‘q, xatolik $0{,}01$ ga teng",
-              "id": "o2"
+              "id": "o2",
+              "label": "Yo‘q, xatolik $0{,}01$ dan katta"
             },
             {
-              "label": "Yo‘q, xatolik $0{,}01$ dan katta",
-              "id": "o3"
+              "id": "o3",
+              "label": "Ha"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! $|\\frac13-\\frac{33}{100}|=\\frac1{300}<\\frac1{100}$.",
@@ -4545,24 +4545,24 @@
           "prompt": "$x=11\\pm0{,}5$ yozuviga mos tengsizlikni toping.",
           "options": [
             {
-              "label": "$10{,}5\\le x\\le11{,}5$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$10{,}5<x<11{,}5$"
             },
             {
-              "label": "$10{,}5<x<11{,}5$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$10{,}5\\le x\\le11{,}5$"
             },
             {
-              "label": "$x\\le10{,}5$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$x\\le10{,}5$"
             },
             {
-              "label": "$11\\le x\\le11{,}5$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$11\\le x\\le11{,}5$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $11-0{,}5=10{,}5$ va $11+0{,}5=11{,}5$.",
@@ -4599,20 +4599,20 @@
           "prompt": "$x=5{,}8\\pm0{,}2$ bo‘lsa, aniq qiymat $6$ bo‘lishi mumkinmi?",
           "options": [
             {
-              "label": "Ha, $6$ yuqori chegaraga teng",
-              "id": "o1"
+              "id": "o1",
+              "label": "Yo‘q, $6$ yuqori chegaradan katta"
             },
             {
-              "label": "Yo‘q, $6$ yuqori chegaradan katta",
-              "id": "o2"
+              "id": "o2",
+              "label": "Ha, $6$ yuqori chegaraga teng"
             },
             {
-              "label": "Yo‘q, yuqori chegara olinmaydi",
-              "id": "o3"
+              "id": "o3",
+              "label": "Yo‘q, yuqori chegara olinmaydi"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Oraliq $[5{,}6;6]$. Yuqori chegara ham kiradi.",
@@ -5032,24 +5032,24 @@
           "prompt": "$15{,}75$ ni birliklargacha kami bilan va ortig‘i bilan yaxlitlasak, qaysi ikkita son hosil bo‘ladi?",
           "options": [
             {
-              "label": "$15$ va $16$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$14$ va $15$"
             },
             {
-              "label": "$14$ va $15$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$16$ va $17$"
             },
             {
-              "label": "$16$ va $17$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$15$ va $17$"
             },
             {
-              "label": "$15$ va $17$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$15$ va $16$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! $15\\le15{,}75\\le16$, demak kami bilan $15$ va ortig‘i bilan $16$.",
@@ -5471,20 +5471,20 @@
           "prompt": "$750\\pm1$ m va $1{,}25\\pm0{,}01$ m o‘lchashlaridan qaysi birining nisbiy xatolik chegarasi kichik?",
           "options": [
             {
-              "label": "$750\\pm1$ m",
-              "id": "o1"
+              "id": "o1",
+              "label": "$1{,}25\\pm0{,}01$ m"
             },
             {
-              "label": "$1{,}25\\pm0{,}01$ m",
-              "id": "o2"
+              "id": "o2",
+              "label": "$750\\pm1$ m"
             },
             {
-              "label": "Ikkalasining chegarasi teng.",
-              "id": "o3"
+              "id": "o3",
+              "label": "Ikkalasining chegarasi teng."
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Nisbiy chegaralar $\\frac1{750}$ va $\\frac{0{,}01}{1{,}25}=0{,}008$. Birinchisi kichik.",
@@ -5872,24 +5872,24 @@
           "prompt": "$|4x-5|\\le3$ tengsizlikning yechimini tanlang.",
           "options": [
             {
-              "label": "$[\\frac12;2]$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$[\\frac12;1]$"
             },
             {
-              "label": "$[\\frac12;1]$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$[-2;-\\frac12]$"
             },
             {
-              "label": "$[-2;-\\frac12]$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$(\\frac12;2)$"
             },
             {
-              "label": "$(\\frac12;2)$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$[\\frac12;2]$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! $4$ ga bo‘lsak, $\\frac12\\le x\\le2$.",
@@ -5927,24 +5927,24 @@
           "prompt": "$a=2{,}71\\pm0{,}01$ qaysi qo‘sh tengsizlikka mos?",
           "options": [
             {
-              "label": "$2{,}70\\le a\\le2{,}72$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$2{,}70<a<2{,}72$"
             },
             {
-              "label": "$2{,}70<a<2{,}72$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$2{,}70\\le a\\le2{,}71$"
             },
             {
-              "label": "$2{,}70\\le a\\le2{,}71$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$2{,}70\\le a\\le2{,}72$"
             },
             {
-              "label": "$2{,}71\\le a\\le2{,}72$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$2{,}71\\le a\\le2{,}72$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Pastki chegara $2{,}71-0{,}01=2{,}70$, yuqori chegara $2{,}71+0{,}01=2{,}72$.",
@@ -6559,24 +6559,24 @@
           "prompt": "4 ta qurut va 5 ta xo‘rozqand birga 225 so‘mdan arzon. 3 ta qurut va 2 ta xo‘rozqand birga 120 so‘mdan qimmat. Qaysi xarid arzonroq?",
           "options": [
             {
-              "label": "10 ta xo‘rozqand",
-              "id": "o1"
+              "id": "o1",
+              "label": "13 ta qurut"
             },
             {
-              "label": "13 ta qurut",
-              "id": "o2"
+              "id": "o2",
+              "label": "Ikkisining narxi teng"
             },
             {
-              "label": "Ikkisining narxi teng",
-              "id": "o3"
+              "id": "o3",
+              "label": "10 ta xo‘rozqand"
             },
             {
-              "label": "Berilganlar bilan aniqlab bo‘lmaydi",
-              "id": "o4"
+              "id": "o4",
+              "label": "Berilganlar bilan aniqlab bo‘lmaydi"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Shundan $10y<13x$.",

@@ -374,6 +374,19 @@ def validate(path: Path, fill: bool) -> list[str]:
         problems.add("top", "no lessons")
     if len(set(keys)) != len(keys):
         problems.add("top", "lesson keys must be unique")
+    # The right option must not sit in the same place every time, or the
+    # learner picks the position instead of the answer.
+    positions = []
+    for les in data.get("lessons", []):
+        for q in les.get("assessments", []):
+            ids = [o.get("id") for o in q.get("options", [])] if q.get("kind") == "choice" else []
+            if q.get("answer", {}).get("choice") in ids:
+                positions.append(ids.index(q["answer"]["choice"]))
+    if len(positions) >= 12:
+        common = max(positions.count(p) for p in set(positions))
+        if common > 0.7 * len(positions):
+            problems.add("top", f"the right option is in the same position in {common} of {len(positions)} "
+                                "choice questions: vary where it stands")
     if fill and not problems.items:
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return problems.items

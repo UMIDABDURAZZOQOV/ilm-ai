@@ -490,20 +490,20 @@
           "prompt": "$KMN$ uchburchakda $\\angle N=90^\\circ$. $\\frac{KN}{KM}$ $K$ burchagining qaysi funksiyasi?",
           "options": [
             {
-              "label": "Kosinus",
-              "id": "o1"
+              "id": "o1",
+              "label": "Kosinus"
             },
             {
-              "label": "Sinus",
-              "id": "o2"
+              "id": "o2",
+              "label": "Sinus"
             },
             {
-              "label": "Tangens",
-              "id": "o3"
+              "id": "o3",
+              "label": "Tangens"
             },
             {
-              "label": "Kotangens",
-              "id": "o4"
+              "id": "o4",
+              "label": "Kotangens"
             }
           ],
           "answer": {
@@ -985,24 +985,24 @@
           "prompt": "Qarshi katet $a$, yopishgan katet $b$ va gipotenuza $c$. Qaysi tenglik to‘g‘ri?",
           "options": [
             {
-              "label": "$c=\\frac a{\\sin\\alpha}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$c=a\\sin\\alpha$"
             },
             {
-              "label": "$c=a\\sin\\alpha$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$c=\\frac a{\\sin\\alpha}$"
             },
             {
-              "label": "$c=\\frac b{\\sin\\alpha}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$c=\\frac b{\\sin\\alpha}$"
             },
             {
-              "label": "$c=a\\operatorname{tg}\\alpha$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$c=a\\operatorname{tg}\\alpha$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $\\sin\\alpha=\\frac ac$ dan $c=\\frac a{\\sin\\alpha}$ keladi.",
@@ -1521,24 +1521,24 @@
           "prompt": "Katetlari $5$ cm va $6$ cm bo‘lgan uchburchakning gipotenuzasi qaysi?",
           "options": [
             {
-              "label": "$\\sqrt{61}$ cm",
-              "id": "o1"
+              "id": "o1",
+              "label": "$11$ cm"
             },
             {
-              "label": "$11$ cm",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\sqrt{61}$ cm"
             },
             {
-              "label": "$\\sqrt{11}$ cm",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\sqrt{11}$ cm"
             },
             {
-              "label": "$61$ cm",
-              "id": "o4"
+              "id": "o4",
+              "label": "$61$ cm"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $5^2+6^2=25+36=61$, musbat ildiz $\\sqrt{61}$.",
@@ -2027,24 +2027,24 @@
           "prompt": "Qaysi uchlik to‘g‘ri burchakli uchburchak tomonlari bo‘la oladi?",
           "options": [
             {
-              "label": "$18;24;30$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$11;20;25$"
             },
             {
-              "label": "$11;20;25$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$18;24;30$"
             },
             {
-              "label": "$3;4;6$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$3;4;6$"
             },
             {
-              "label": "$5;11;12$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$5;11;12$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $18^2+24^2=324+576=900=30^2$, demak teskari teorema ishlaydi.",
@@ -2507,20 +2507,20 @@
           "prompt": "Teng tomonli uchburchakning tomoni $12$ cm. Balandligi qaysi?",
           "options": [
             {
-              "label": "$6\\sqrt3$ cm",
-              "id": "o1"
+              "id": "o1",
+              "label": "$6\\sqrt3$ cm"
             },
             {
-              "label": "$12\\sqrt3$ cm",
-              "id": "o2"
+              "id": "o2",
+              "label": "$12\\sqrt3$ cm"
             },
             {
-              "label": "$6$ cm",
-              "id": "o3"
+              "id": "o3",
+              "label": "$6$ cm"
             },
             {
-              "label": "$3\\sqrt3$ cm",
-              "id": "o4"
+              "id": "o4",
+              "label": "$3\\sqrt3$ cm"
             }
           ],
           "answer": {
@@ -2991,20 +2991,20 @@
           "prompt": "Bir o‘tkir burchakda $\\sin\\alpha=\\frac13$ va $\\cos\\alpha=\\frac34$ bo‘lishi mumkinmi?",
           "options": [
             {
-              "label": "Yo‘q, kvadratlar yig‘indisi $1$ ga teng emas",
-              "id": "o1"
+              "id": "o1",
+              "label": "Ha, chunki ikkalasi ham musbat"
             },
             {
-              "label": "Ha, chunki ikkalasi ham musbat",
-              "id": "o2"
+              "id": "o2",
+              "label": "Yo‘q, kvadratlar yig‘indisi $1$ ga teng emas"
             },
             {
-              "label": "Ha, chunki ikkala son ham $1$ dan kichik",
-              "id": "o3"
+              "id": "o3",
+              "label": "Ha, chunki ikkala son ham $1$ dan kichik"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $\\frac19+\\frac9{16}=\\frac{97}{144}\\ne1$.",
@@ -3494,24 +3494,24 @@
           "prompt": "$A+B=90^\\circ$ va $\\sin B=0{,}5$. $\\operatorname{tg}A$ nimaga teng?",
           "options": [
             {
-              "label": "$\\sqrt3$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{\\sqrt3}3$"
             },
             {
-              "label": "$\\frac{\\sqrt3}3$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\sqrt3$"
             },
             {
-              "label": "$\\frac12$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac12$"
             },
             {
-              "label": "$1$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$1$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Bo‘lib, $\\operatorname{tg}A=\\sqrt3$ ni olamiz.",
@@ -4003,24 +4003,24 @@
           "prompt": "$60^\\circ$ qarshisidagi katet $2$ cm. Gipotenuza qaysi?",
           "options": [
             {
-              "label": "$\\frac{4\\sqrt3}{3}$ cm",
-              "id": "o1"
+              "id": "o1",
+              "label": "$4$ cm"
             },
             {
-              "label": "$4$ cm",
-              "id": "o2"
+              "id": "o2",
+              "label": "$2\\sqrt3$ cm"
             },
             {
-              "label": "$2\\sqrt3$ cm",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{2\\sqrt3}3$ cm"
             },
             {
-              "label": "$\\frac{2\\sqrt3}3$ cm",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{4\\sqrt3}{3}$ cm"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! $c=2:\\frac{\\sqrt3}2=\\frac4{\\sqrt3}=\\frac{4\\sqrt3}3$ cm.",
@@ -4531,24 +4531,24 @@
           "prompt": "$\\operatorname{tg}15^\\circ\\operatorname{tg}30^\\circ\\operatorname{tg}60^\\circ\\operatorname{tg}75^\\circ$ ning qiymatini tanlang.",
           "options": [
             {
-              "label": "$1$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$0$"
             },
             {
-              "label": "$0$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\sqrt3$"
             },
             {
-              "label": "$\\sqrt3$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$1$"
             },
             {
-              "label": "$2$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$2$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o3"
           },
           "feedback": {
             "correct": "To‘g‘ri! Har bir juft tangenslarining ko‘paytmasi $1$.",
@@ -5027,24 +5027,24 @@
           "prompt": "$c=8$ cm va $\\alpha=30^\\circ$. $\\alpha$ ga yopishgan katet qaysi?",
           "options": [
             {
-              "label": "$4\\sqrt3$ cm",
-              "id": "o1"
+              "id": "o1",
+              "label": "$4$ cm"
             },
             {
-              "label": "$4$ cm",
-              "id": "o2"
+              "id": "o2",
+              "label": "$8\\sqrt3$ cm"
             },
             {
-              "label": "$8\\sqrt3$ cm",
-              "id": "o3"
+              "id": "o3",
+              "label": "$2\\sqrt3$ cm"
             },
             {
-              "label": "$2\\sqrt3$ cm",
-              "id": "o4"
+              "id": "o4",
+              "label": "$4\\sqrt3$ cm"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! $b=8\\cos30^\\circ=8\\cdot\\frac{\\sqrt3}2=4\\sqrt3$ cm.",
@@ -5513,24 +5513,24 @@
           "prompt": "Gipotenuza $9\\sqrt2$ cm va bir katet $9$ cm. Uchburchakning o‘tkir burchaklari qaysi?",
           "options": [
             {
-              "label": "$45^\\circ$ va $45^\\circ$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$30^\\circ$ va $60^\\circ$"
             },
             {
-              "label": "$30^\\circ$ va $60^\\circ$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$30^\\circ$ va $30^\\circ$"
             },
             {
-              "label": "$30^\\circ$ va $30^\\circ$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$25^\\circ$ va $65^\\circ$"
             },
             {
-              "label": "$25^\\circ$ va $65^\\circ$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$45^\\circ$ va $45^\\circ$"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o4"
           },
           "feedback": {
             "correct": "To‘g‘ri! Ikkinchi katet ham $9$ cm. Teng katetlar qarshisidagi burchaklar teng va yig‘indisi $90^\\circ$.",
@@ -6039,24 +6039,24 @@
           "figure": "f1",
           "options": [
             {
-              "label": "$BC=2$ va $AC=5$ birlik",
-              "id": "o1"
+              "id": "o1",
+              "label": "$BC=5$ va $AC=2$ birlik"
             },
             {
-              "label": "$BC=5$ va $AC=2$ birlik",
-              "id": "o2"
+              "id": "o2",
+              "label": "$BC=2$ va $AC=5$ birlik"
             },
             {
-              "label": "$BC=2$ va $AC=2$ birlik",
-              "id": "o3"
+              "id": "o3",
+              "label": "$BC=2$ va $AC=2$ birlik"
             },
             {
-              "label": "$BC=5$ va $AC=5$ birlik",
-              "id": "o4"
+              "id": "o4",
+              "label": "$BC=5$ va $AC=5$ birlik"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! Qarshi katet $BC$, yopishgan katet $AC$. Ularning nisbati $\\frac25$.",
@@ -6541,20 +6541,20 @@
           "prompt": "Tekislikda samolyot uchish nuqtasidan daraxtgacha $700$ m gorizontal masofa, daraxt balandligi $24$ m. Tegib o‘tish chegarasiga mos tangens qaysi?",
           "options": [
             {
-              "label": "$\\frac{24}{700}$",
-              "id": "o1"
+              "id": "o1",
+              "label": "$\\frac{24}{700}$"
             },
             {
-              "label": "$\\frac{700}{24}$",
-              "id": "o2"
+              "id": "o2",
+              "label": "$\\frac{700}{24}$"
             },
             {
-              "label": "$\\frac{24}{724}$",
-              "id": "o3"
+              "id": "o3",
+              "label": "$\\frac{24}{724}$"
             },
             {
-              "label": "$\\frac{24}{676}$",
-              "id": "o4"
+              "id": "o4",
+              "label": "$\\frac{24}{676}$"
             }
           ],
           "answer": {
@@ -7002,24 +7002,24 @@
           "prompt": "$30^\\circ$ ga yopishgan katet $5\\sqrt3$ cm. Qarshi katet qaysi?",
           "options": [
             {
-              "label": "$5$ cm",
-              "id": "o1"
+              "id": "o1",
+              "label": "$10$ cm"
             },
             {
-              "label": "$10$ cm",
-              "id": "o2"
+              "id": "o2",
+              "label": "$5$ cm"
             },
             {
-              "label": "$5\\sqrt3$ cm",
-              "id": "o3"
+              "id": "o3",
+              "label": "$5\\sqrt3$ cm"
             },
             {
-              "label": "$2\\sqrt{15}$ cm",
-              "id": "o4"
+              "id": "o4",
+              "label": "$2\\sqrt{15}$ cm"
             }
           ],
           "answer": {
-            "choice": "o1"
+            "choice": "o2"
           },
           "feedback": {
             "correct": "To‘g‘ri! $a=5\\sqrt3\\cdot\\operatorname{tg}30^\\circ=5\\sqrt3\\cdot\\frac{\\sqrt3}3=5$ cm.",
