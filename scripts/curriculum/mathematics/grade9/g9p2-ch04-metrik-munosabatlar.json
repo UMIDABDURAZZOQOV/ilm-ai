@@ -1,0 +1,4455 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 9,
+  "book_id": "math-uz-g9-p2",
+  "chapter": {
+    "id": "math-9-p2-ch04",
+    "order": 4,
+    "title": "Uchburchak va aylanadagi metrik munosabatlar"
+  },
+  "lessons": [
+    {
+      "key": "math-9-p2-47-r1",
+      "sequence": 47,
+      "title": "Kesmalar proyeksiyasi va proporsionallik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p130-1",
+          "kind": "image",
+          "src": "geometriya-9/p130-1.webp",
+          "width": 468,
+          "height": 726
+        },
+        {
+          "id": "p130-2",
+          "kind": "image",
+          "src": "geometriya-9/p130-2.webp",
+          "width": 468,
+          "height": 768
+        },
+        {
+          "id": "p131-1",
+          "kind": "image",
+          "src": "geometriya-9/p131-1.webp",
+          "width": 526,
+          "height": 378
+        },
+        {
+          "id": "p131-2",
+          "kind": "image",
+          "src": "geometriya-9/p131-2.webp",
+          "width": 526,
+          "height": 406
+        }
+      ],
+      "cards": [
+        {
+          "title": "Proyeksiya",
+          "body": "$A$ va $B$ dan $m$ to‘g‘ri chiziqqa $AA_1$, $BB_1$ perpendikularlar tushiramiz. $A_1B_1$ — $AB$ kesmaning $m$ dagi **proyeksiyasi** (soyasi).",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "A1B1 kesma AB kesmaning m to‘g‘ri chiziqdagi proyeksiyasi (soyasi) deyiladi"
+            }
+          ],
+          "figures": [
+            "p130-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "21a8c3fa9fb48272eae4f1e67e376beeed6df92a3024dd5fbc669ebb653a02a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teorema",
+          "body": "Bir to‘g‘ri chiziqda yoki parallel to‘g‘ri chiziqlarda yotgan kesmalarning bitta to‘g‘ri chiziqqa proyeksiyalari shu kesmalarga proporsional: $\\frac{A_1B_1}{AB}=\\frac{C_1D_1}{CD}=\\frac{E_1F_1}{EF}$. Agar burchak $\\alpha$ bo‘lsa, $A_1B_1=AB\\cos\\alpha$.",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "Ularning ayni bir to‘g‘ri chiziqqa proyeksiyalari berilgan kesmalarga proporsional bo‘ladi"
+            }
+          ],
+          "figures": [
+            "p130-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "21a8c3fa9fb48272eae4f1e67e376beeed6df92a3024dd5fbc669ebb653a02a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Binolar balandligi",
+          "body": "Bir vaqtda bino va ustunlar soyalari ularning balandliklariga proporsional (3- va 4-rasmlar).",
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "3- va 4-rasmlardagi ma‘lumotlar asosida binolarning balandliklarini toping"
+            }
+          ],
+          "figures": [
+            "p131-1",
+            "p131-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Proyeksiyani topish",
+          "problem": "$AB$ va $CD$ parallel to‘g‘ri chiziqlarda, $AB=12$ cm, $CD=15$ cm, $AB$ ning $m$ dagi proyeksiyasi $8$ cm. $CD$ ning proyeksiyasini toping.",
+          "steps": [
+            "$\\frac{x}{15}=\\frac8{12}$.",
+            "$x=10$ cm."
+          ],
+          "answer": "$10$ cm",
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "AB va CD kesmalar parallel to‘g‘ri chiziqlarda yotadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-47-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB$ uchlari $l$ dan $9$ va $14$ cm uzoqlikda ($AB$ $l$ ni kesmaydi), $AB=13$ cm. Proyeksiyasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "12",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt{13^2-5^2}=12$ cm.",
+            "incorrect": "Yana bir bor qarang: Uchlar balandliklari farqi $14-9=5$."
+          },
+          "solution": [
+            "Uchlar balandliklari farqi $14-9=5$.",
+            "$\\sqrt{13^2-5^2}=12$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "AB kesmaning uchlari l to‘g‘ri chiziq- dan 9 cm va 14 cm uzoqlikda yotadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-47-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "4-rasm: $75$ m li binoning soyasi $15$ m, ikkinchi bino soyasi $12$ m. Ikkinchi bino balandligini toping.",
+          "figure": "p131-2",
+          "answer": {
+            "type": "number",
+            "value": "60",
+            "unit": "m"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=60$ m.",
+            "incorrect": "Yana bir bor qarang: $\\frac x{12}=\\frac{75}{15}=5$."
+          },
+          "solution": [
+            "$\\frac x{12}=\\frac{75}{15}=5$.",
+            "$x=60$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "3- va 4-rasmlardagi ma‘lumotlar asosida binolarning balandliklarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-47-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(2;3)$, $B(3;-4)$. $AB$ ning $Ox$ o‘qidagi proyeksiyasi uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uzunligi $|3-2|=1$.",
+            "incorrect": "Yana bir bor qarang: Proyeksiya $A_1(2;0)$, $B_1(3;0)$."
+          },
+          "solution": [
+            "Proyeksiya $A_1(2;0)$, $B_1(3;0)$.",
+            "Uzunligi $|3-2|=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "Koordinatalar tekisligida A (2;3) va B (3;-4) nuqtalar belgilangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-47-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(2;3)$, $B(3;-4)$. $AB$ ning $Oy$ o‘qidagi proyeksiyasi uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uzunligi $|3-(-4)|=7$.",
+            "incorrect": "Yana bir bor qarang: Proyeksiya $(0;3)$ va $(0;-4)$."
+          },
+          "solution": [
+            "Proyeksiya $(0;3)$ va $(0;-4)$.",
+            "Uzunligi $|3-(-4)|=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "Koordinatalar tekisligida A (2;3) va B (3;-4) nuqtalar belgilangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-47-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB=6$ va $CD=9$ parallel to‘g‘ri chiziqlarda, $AB$ proyeksiyasi $4$. $CD$ proyeksiyasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=6$.",
+            "incorrect": "Yana bir bor qarang: $\\frac x9=\\frac46$."
+          },
+          "solution": [
+            "$\\frac x9=\\frac46$.",
+            "$x=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "AB va CD kesmalar parallel to‘g‘ri chiziqlarda yotadi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-47-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$a$ va $b$ orasidagi burchak $45^\\circ$, $a$ da $AB=10$ cm. $AB$ ning $b$ dagi proyeksiyasi:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$10$ cm"
+            },
+            {
+              "id": "o2",
+              "label": "$5\\sqrt2$ cm"
+            },
+            {
+              "id": "o3",
+              "label": "$5$ cm"
+            },
+            {
+              "id": "o4",
+              "label": "$10\\sqrt2$ cm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=10\\cdot\\frac{\\sqrt2}2=5\\sqrt2$ cm.",
+            "incorrect": "Yana bir bor qarang: Proyeksiya $AB\\cos45^\\circ$."
+          },
+          "solution": [
+            "Proyeksiya $AB\\cos45^\\circ$.",
+            "$=10\\cdot\\frac{\\sqrt2}2=5\\sqrt2$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "a va b to‘g‘ri chiziqlar orasidagi burchak 45° ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-47-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$a$ va $b$ orasidagi burchak $\\alpha$. $a$ dagi $AB$ ning $b$ dagi proyeksiyasi:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$AB\\sin\\alpha$"
+            },
+            {
+              "id": "o2",
+              "label": "$AB\\operatorname{tg}\\alpha$"
+            },
+            {
+              "id": "o3",
+              "label": "$AB\\cos\\alpha$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\frac{AB}{\\cos\\alpha}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yopishgan katet $AB\\cos\\alpha$.",
+            "incorrect": "Yana bir bor qarang: Proyeksiya, kesma va perpendikular to‘g‘ri burchakli uchburchak hosil qiladi."
+          },
+          "solution": [
+            "Proyeksiya, kesma va perpendikular to‘g‘ri burchakli uchburchak hosil qiladi.",
+            "Yopishgan katet $AB\\cos\\alpha$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "a va b to‘g‘ri chiziqlar orasidagi burchak α ekanligi ma‘lum"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-47-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$AB$ va $CD$ ning $l$ dagi proyeksiyalari teng. Ularning uzunliklari haqida:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Albatta teng"
+            },
+            {
+              "id": "o2",
+              "label": "Teng bo‘lishi ham, bo‘lmasligi ham mumkin"
+            },
+            {
+              "id": "o3",
+              "label": "Albatta teng emas"
+            },
+            {
+              "id": "o4",
+              "label": "$AB=2CD$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Masalan, $l$ ga parallel $5$ va $l$ bilan $60^\\circ$ li $10$ — proyeksiyalari $5$.",
+            "incorrect": "Yana bir bor qarang: Proyeksiya kesma va $l$ orasidagi burchakka ham bog‘liq."
+          },
+          "solution": [
+            "Proyeksiya kesma va $l$ orasidagi burchakka ham bog‘liq.",
+            "Masalan, $l$ ga parallel $5$ va $l$ bilan $60^\\circ$ li $10$ — proyeksiyalari $5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "AB va CD kesmalarning l to‘g‘ri chiziqdagi proyeksiyalari o‘zaro teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            130,
+            131
+          ],
+          "page_text_sha256": [
+            "21a8c3fa9fb48272eae4f1e67e376beeed6df92a3024dd5fbc669ebb653a02a8",
+            "5456f719f5b0772a8e6681327e25b9a06a9c1e146ef3d65ed546c52b234f0eb5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p2-48-r1",
+      "sequence": 48,
+      "title": "Proporsional kesmalarning xossalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p132-1",
+          "kind": "image",
+          "src": "geometriya-9/p132-1.webp",
+          "width": 498,
+          "height": 392
+        },
+        {
+          "id": "p133-1",
+          "kind": "image",
+          "src": "geometriya-9/p133-1.webp",
+          "width": 416,
+          "height": 426
+        },
+        {
+          "id": "p133-2",
+          "kind": "image",
+          "src": "geometriya-9/p133-2.webp",
+          "width": 416,
+          "height": 416
+        },
+        {
+          "id": "p133-3",
+          "kind": "image",
+          "src": "geometriya-9/p133-3.webp",
+          "width": 888,
+          "height": 50
+        }
+      ],
+      "cards": [
+        {
+          "title": "Teorema",
+          "body": "Burchak tomonlarini kesgan parallel to‘g‘ri chiziqlar tomonlardan proporsional kesmalar ajratadi: $\\frac{AB_1}{AC_1}=\\frac{B_1B_2}{C_1C_2}=\\frac{B_2B_3}{C_2C_3}$ (Fales teoremasining umumlashmasi).",
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "Burchakning har ikkala tomonini kesib o‘tgan parallel to‘g‘ri chiziqlar uning tomonlaridan proporsional kesmalar ajratadi"
+            }
+          ],
+          "figures": [
+            "p132-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "3401f89d9223fd592e664025b9ab92ea5951cab1fc267cbe84227651c9dec552"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesmani nisbatda bo‘lish",
+          "body": "Burchakning bir tomoniga $m,n,l,k$ kesmalarni ketma-ket qo‘yamiz, ikkinchisiga $a$ ni; uchlarini tutashtirib, parallellar o‘tkazamiz — $a$ $m:n:l:k$ nisbatda bo‘linadi.",
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "Kesmani berilgan nisbatda bo‘lish"
+            }
+          ],
+          "figures": [
+            "p133-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "3401f89d9223fd592e664025b9ab92ea5951cab1fc267cbe84227651c9dec552"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘rtinchi proporsional",
+          "body": "$a:b=c:d$ bo‘ladigan $d$ ni yasash: $OA=a$, $AB=b$, $OC=c$; $B$ dan $AC$ ga parallel o‘tkazamiz, $CD=d$.",
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "To‘rtinchi proporsional kesmani yasash"
+            }
+          ],
+          "figures": [
+            "p133-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Birlik kesmalar",
+          "body": "Rasmda har bir bo‘lak birlik kesma — kesmalar nisbatini bo‘laklar sonini sanab topamiz.",
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Rasmda har bir bo‘lak birlik kesmadan iborat bo‘lsa"
+            }
+          ],
+          "figures": [
+            "p133-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kesmani bo‘lish",
+          "problem": "$42$ cm kesmani $3:4:7$ nisbatda bo‘ling.",
+          "steps": [
+            "Jami $3+4+7=14$ qism, bir qism $3$ cm.",
+            "$9$, $12$, $21$ cm."
+          ],
+          "answer": "$9$, $12$, $21$ cm",
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Uzunligi 42 cm bo‘lgan kesma berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-48-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$42$ cm kesma $5:2$ nisbatda bo‘lindi. Katta bo‘lagini toping.",
+          "answer": {
+            "type": "number",
+            "value": "30",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\cdot6=30$ cm.",
+            "incorrect": "Yana bir bor qarang: $7$ qism, bir qism $6$ cm."
+          },
+          "solution": [
+            "$7$ qism, bir qism $6$ cm.",
+            "$5\\cdot6=30$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Uzunligi 42 cm bo‘lgan kesma berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-48-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$42$ cm kesma $3:4:7$ nisbatda bo‘lindi. Eng katta bo‘lagini toping.",
+          "answer": {
+            "type": "number",
+            "value": "21",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\cdot3=21$ cm.",
+            "incorrect": "Yana bir bor qarang: $14$ qism, bir qism $3$ cm."
+          },
+          "solution": [
+            "$14$ qism, bir qism $3$ cm.",
+            "$7\\cdot3=21$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Uzunligi 42 cm bo‘lgan kesma berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-48-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$m:n=l:k$, $m=4$, $n=3$, $l=8$ cm. $k$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "6",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=\\frac{3\\cdot8}4=6$ cm.",
+            "incorrect": "Yana bir bor qarang: $k=\\frac{n\\cdot l}m$."
+          },
+          "solution": [
+            "$k=\\frac{n\\cdot l}m$.",
+            "$=\\frac{3\\cdot8}4=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "m, n kesmalar l va k kesmalarga proporsional"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-48-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$m:n=l:k$, $m=2$, $n=3$, $l=7$ cm. $k$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "10.5",
+            "unit": "cm",
+            "accept": [
+              "10,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=10{,}5$ cm.",
+            "incorrect": "Yana bir bor qarang: $k=\\frac{3\\cdot7}2$."
+          },
+          "solution": [
+            "$k=\\frac{3\\cdot7}2$.",
+            "$=10{,}5$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "m, n kesmalar l va k kesmalarga proporsional"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-48-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Perimetri $54$ cm to‘rtburchak tomonlari $3:4:5:6$ nisbatda. Eng kichik tomonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "9",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\cdot3=9$ cm (qolganlari $12$, $15$, $18$).",
+            "incorrect": "Yana bir bor qarang: $18$ qism, bir qism $3$ cm."
+          },
+          "solution": [
+            "$18$ qism, bir qism $3$ cm.",
+            "$3\\cdot3=9$ cm (qolganlari $12$, $15$, $18$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "To‘rtburchakning perimetri 54 cm va tomonlari 3:4:5:6 kabi nisbatda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-48-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘rtburchak burchaklari $3:4:5:6$ nisbatda. Eng kichik burchakni (gradusda) toping.",
+          "answer": {
+            "type": "number",
+            "value": "60",
+            "unit": "°"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\cdot20^\\circ=60^\\circ$.",
+            "incorrect": "Yana bir bor qarang: $360^\\circ:18=20^\\circ$."
+          },
+          "solution": [
+            "$360^\\circ:18=20^\\circ$.",
+            "$3\\cdot20^\\circ=60^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "To‘rtburchakning burchaklari o‘zaro 3:4:5:6 kabi nisbatda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-48-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Perimetri $60$ cm to‘rtburchakning bir tomoni $15$ cm, qolganlari $2:3:4$ nisbatda. Katta tomonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "20",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4\\cdot5=20$ cm.",
+            "incorrect": "Yana bir bor qarang: Qolgan uchta tomon yig‘indisi $45$, $9$ qism, bir qism $5$."
+          },
+          "solution": [
+            "Qolgan uchta tomon yig‘indisi $45$, $9$ qism, bir qism $5$.",
+            "$4\\cdot5=20$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Perimetri 60 cm bo‘lgan to‘rtburchakning bir tomoni 15 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-48-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uzunligi $4$, $5$, $6$ kesmalardan $4{,}8$ ni qanday yasaymiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$4+5-6+1{,}8$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\sqrt{4\\cdot6}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{4+5+6}3$"
+            },
+            {
+              "id": "o4",
+              "label": "$5:4=6:d$ — to‘rtinchi proporsional, $d=4{,}8$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtinchi proporsional kesma yasashdan foydalanamiz.",
+            "incorrect": "Yana bir bor qarang: $d=\\frac{4\\cdot6}5=4{,}8$."
+          },
+          "solution": [
+            "$d=\\frac{4\\cdot6}5=4{,}8$.",
+            "To‘rtinchi proporsional kesma yasashdan foydalanamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Uzunligi 4, 5 va 6 bo‘lgan kesmalar berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            132,
+            133
+          ],
+          "page_text_sha256": [
+            "3401f89d9223fd592e664025b9ab92ea5951cab1fc267cbe84227651c9dec552",
+            "9d36ce853c28896a1a3093a78b14081827a9488103c18ce1a509e679cfcddeaf"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p2-49-r1",
+      "sequence": 49,
+      "title": "To‘g‘ri burchakli uchburchakdagi proporsional kesmalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p134-1",
+          "kind": "image",
+          "src": "geometriya-9/p134-1.webp",
+          "width": 396,
+          "height": 302
+        },
+        {
+          "id": "p135-1",
+          "kind": "image",
+          "src": "geometriya-9/p135-1.webp",
+          "width": 366,
+          "height": 274
+        },
+        {
+          "id": "p135-2",
+          "kind": "image",
+          "src": "geometriya-9/p135-2.webp",
+          "width": 366,
+          "height": 756
+        }
+      ],
+      "cards": [
+        {
+          "title": "Xossa",
+          "body": "To‘g‘ri burchak uchidan tushirilgan $CD$ balandlik uchburchakni o‘ziga o‘xshash ikki uchburchakka ajratadi: $\\triangle ABC\\sim\\triangle ACD\\sim\\triangle CBD$. $AD$, $DB$ — katetlarning gipotenuzadagi proyeksiyalari.",
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "To‘g‘ri burchakli uchburchakning to‘g‘ri burchagi uchidan tushirilgan balandligi uni o‘ziga o‘xshash ikkita uchburchakka ajratadi"
+            }
+          ],
+          "figures": [
+            "p134-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "1baf029103beaf0230d316b762cd499788ee71c0c58e6fa6159e362c32d32a78"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rta proporsional",
+          "body": "$a:b=b:c$ bo‘lsa, $b=\\sqrt{ac}$ — $a$ va $c$ ning o‘rta proporsionali. 1-teorema: $CD^2=AD\\cdot DB$.",
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "b kesma a va c kesmalar orasidagi o‘rta proporsional kesma deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "1baf029103beaf0230d316b762cd499788ee71c0c58e6fa6159e362c32d32a78"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Katet va Pifagor",
+          "body": "2-teorema: $AC^2=AB\\cdot AD$, $BC^2=AB\\cdot BD$. Qo‘shsak: $AC^2+BC^2=AB(AD+BD)=AB^2$ — Pifagor teoremasi.",
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "To‘g‘ri burchakli uchburchakning kateti gipotenuza bilan shu katetning gipotenuzadagi proyeksiyasi orasida o‘rta proporsionaldir"
+            }
+          ],
+          "figures": [
+            "p135-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "1baf029103beaf0230d316b762cd499788ee71c0c58e6fa6159e362c32d32a78"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rasm bo‘yicha",
+          "body": "3-rasmda bir katet va uning proyeksiyasi (yoki balandlik) berilgan — qolgan tomonlarni o‘rta proporsional formulalari bilan topamiz.",
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "3-rasmdagi ma‘lumotlar asosida ABC uchbur- chakning tomonlarini toping"
+            }
+          ],
+          "figures": [
+            "p135-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Proyeksiya",
+          "problem": "Katetlari $15$ va $20$ cm. Kichik katetning gipotenuzadagi proyeksiyasini toping.",
+          "steps": [
+            "$AB=\\sqrt{225+400}=25$ cm.",
+            "$AD=\\frac{AC^2}{AB}=\\frac{225}{25}=9$ cm."
+          ],
+          "answer": "$9$ cm",
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "Katetlari 15 cm va 20 cm bo‘lgan to‘g‘ri burchakli uchburchak kichik katetining gipotenuzadagi proyeksiyasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "1baf029103beaf0230d316b762cd499788ee71c0c58e6fa6159e362c32d32a78"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-49-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Balandlik gipotenuzani $9$ va $16$ cm ga bo‘ladi. Katta katetni toping.",
+          "answer": {
+            "type": "number",
+            "value": "20",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Katta katet $\\sqrt{16\\cdot25}=20$ cm (kichigi $15$).",
+            "incorrect": "Yana bir bor qarang: Gipotenuza $25$."
+          },
+          "solution": [
+            "Gipotenuza $25$.",
+            "Katta katet $\\sqrt{16\\cdot25}=20$ cm (kichigi $15$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "gipotenuzani 9 cm va 16 cm ga teng kesmalarga bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-49-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Gipotenuza $15$ cm, bir kateti $9$ cm. Ikkinchi katetning gipotenuzadagi proyeksiyasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9.6",
+            "unit": "cm",
+            "accept": [
+              "9,6"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Proyeksiya $\\frac{144}{15}=9{,}6$ cm.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi katet $\\sqrt{225-81}=12$."
+          },
+          "solution": [
+            "Ikkinchi katet $\\sqrt{225-81}=12$.",
+            "Proyeksiya $\\frac{144}{15}=9{,}6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "To‘g‘ri burchakli uchburchakning gipotenuzasi 15 cm ga, bir kateti esa 9 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-49-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "3-a rasm: $AC=3$, $AD=1{,}8$. Gipotenuza $AB$ ni toping.",
+          "figure": "p135-2",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB=\\frac9{1{,}8}=5$ (va $BC=4$).",
+            "incorrect": "Yana bir bor qarang: $AC^2=AB\\cdot AD$."
+          },
+          "solution": [
+            "$AC^2=AB\\cdot AD$.",
+            "$AB=\\frac9{1{,}8}=5$ (va $BC=4$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "3-rasmdagi ma‘lumotlar asosida ABC uchbur- chakning tomonlarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-49-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "3-c rasm: $AC=6$, balandlik $CD=4{,}8$. Gipotenuza $AB$ ni toping.",
+          "figure": "p135-2",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB=\\frac{36}{3{,}6}=10$ (va $BC=8$).",
+            "incorrect": "Yana bir bor qarang: $AD=\\sqrt{36-23{,}04}=3{,}6$."
+          },
+          "solution": [
+            "$AD=\\sqrt{36-23{,}04}=3{,}6$.",
+            "$AB=\\frac{36}{3{,}6}=10$ (va $BC=8$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "3-rasmdagi ma‘lumotlar asosida ABC uchbur- chakning tomonlarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-49-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Katetlar $3:2$, ularning gipotenuzadagi proyeksiyalari farqi $6$ cm. Uchburchak yuzini toping.",
+          "answer": {
+            "type": "number",
+            "value": "56.16",
+            "unit": "cm²",
+            "accept": [
+              "56,16"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $h=\\sqrt{10{,}8\\cdot4{,}8}=7{,}2$, $S=\\frac12\\cdot15{,}6\\cdot7{,}2=56{,}16$ cm².",
+            "incorrect": "Yana bir bor qarang: Proyeksiyalar $9:4$, farqi $5$ qism $=6$: $10{,}8$ va $4{,}8$; gipotenuza $15{,}6$."
+          },
+          "solution": [
+            "Proyeksiyalar $9:4$, farqi $5$ qism $=6$: $10{,}8$ va $4{,}8$; gipotenuza $15{,}6$.",
+            "$h=\\sqrt{10{,}8\\cdot4{,}8}=7{,}2$, $S=\\frac12\\cdot15{,}6\\cdot7{,}2=56{,}16$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "Katetlarining nisbati 3:2 kabi bo‘lgan to‘g‘ri burchakli uchburchak berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-49-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Katetlarining gipotenuzadagi proyeksiyalari $2$ va $18$ cm. Yuzini toping.",
+          "answer": {
+            "type": "number",
+            "value": "60",
+            "unit": "cm²"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac12\\cdot20\\cdot6=60$ cm².",
+            "incorrect": "Yana bir bor qarang: $h=\\sqrt{2\\cdot18}=6$, gipotenuza $20$."
+          },
+          "solution": [
+            "$h=\\sqrt{2\\cdot18}=6$, gipotenuza $20$.",
+            "$S=\\frac12\\cdot20\\cdot6=60$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "Katetlarining gipotenuzasidagi proyeksiyalari 2 cm va 18 cm bo‘lgan to‘g‘ri burchakli uchburchak yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-49-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Katetlari $4:5$ nisbatda. Ularning gipotenuzadagi proyeksiyalari nisbati:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$4:5$"
+            },
+            {
+              "id": "o2",
+              "label": "$16:25$"
+            },
+            {
+              "id": "o3",
+              "label": "$2:\\sqrt5$"
+            },
+            {
+              "id": "o4",
+              "label": "$5:4$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4^2:5^2=16:25$.",
+            "incorrect": "Yana bir bor qarang: Proyeksiya $=\\frac{\\text{katet}^2}{c}$."
+          },
+          "solution": [
+            "Proyeksiya $=\\frac{\\text{katet}^2}{c}$.",
+            "$4^2:5^2=16:25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "Katetlarining nisbati 4:5 kabi bo‘lgan to‘g‘ri burchakli uchburchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-49-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "3-b rasm: $AC=7$, ikkinchi katetning gipotenuzadagi proyeksiyasi $23{,}04$. $BC$ va $AB$:",
+          "figure": "p135-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$24$ va $26$"
+            },
+            {
+              "id": "o2",
+              "label": "$23$ va $25$"
+            },
+            {
+              "id": "o3",
+              "label": "$20$ va $21$"
+            },
+            {
+              "id": "o4",
+              "label": "$24$ va $25$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BC=\\sqrt{625-49}=24$.",
+            "incorrect": "Yana bir bor qarang: $49=c(c-23{,}04)$: $c^2-23{,}04c-49=0$, $c=25$."
+          },
+          "solution": [
+            "$49=c(c-23{,}04)$: $c^2-23{,}04c-49=0$, $c=25$.",
+            "$BC=\\sqrt{625-49}=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "3-rasmdagi ma‘lumotlar asosida ABC uchbur- chakning tomonlarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            134,
+            135
+          ],
+          "page_text_sha256": [
+            "1baf029103beaf0230d316b762cd499788ee71c0c58e6fa6159e362c32d32a78",
+            "cffb4b2d59fd707bbe6a4cfeb3624c2b8854ba7c3f1c03dadbbaf2941d206fdf"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p2-50-r1",
+      "sequence": 50,
+      "title": "Berilgan ikkita kesmaga o‘rta proporsional kesmani yasash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p136-1",
+          "kind": "image",
+          "src": "geometriya-9/p136-1.webp",
+          "width": 374,
+          "height": 238
+        },
+        {
+          "id": "p136-2",
+          "kind": "image",
+          "src": "geometriya-9/p136-2.webp",
+          "width": 374,
+          "height": 114
+        },
+        {
+          "id": "p136-3",
+          "kind": "image",
+          "src": "geometriya-9/p136-3.webp",
+          "width": 374,
+          "height": 234
+        },
+        {
+          "id": "p136-4",
+          "kind": "image",
+          "src": "geometriya-9/p136-4.webp",
+          "width": 374,
+          "height": 258
+        },
+        {
+          "id": "p136-5",
+          "kind": "image",
+          "src": "geometriya-9/p136-5.webp",
+          "width": 374,
+          "height": 258
+        },
+        {
+          "id": "p137-1",
+          "kind": "image",
+          "src": "geometriya-9/p137-1.webp",
+          "width": 436,
+          "height": 768
+        },
+        {
+          "id": "p137-2",
+          "kind": "image",
+          "src": "geometriya-9/p137-2.webp",
+          "width": 438,
+          "height": 242
+        },
+        {
+          "id": "p137-3",
+          "kind": "image",
+          "src": "geometriya-9/p137-3.webp",
+          "width": 1114,
+          "height": 482
+        }
+      ],
+      "cards": [
+        {
+          "title": "G‘oya",
+          "body": "To‘g‘ri burchak uchidan tushirilgan balandlik gipotenuzani $a$ va $b$ ga bo‘lsa, u $\\sqrt{ab}$ ga teng. Demak, gipotenuzasi $a+b$ bo‘lgan shunday uchburchak yasash kifoya.",
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "balandlik √ ab ga teng bo‘lishini ko‘rgan edik"
+            }
+          ],
+          "figures": [
+            "p136-1",
+            "p136-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yasash",
+          "body": "$AB=a$, $BC=b$ ni bir to‘g‘ri chiziqqa qo‘yamiz; $AC$ o‘rtasi $O$ dan yarim aylana chizamiz; $B$ dan perpendikular yarim aylanani $D$ da kesadi: $BD=\\sqrt{ab}$.",
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "Markazi O nuqtada bo‘lgan AC diametrli yarim aylana yasaymiz"
+            }
+          ],
+          "figures": [
+            "p136-3",
+            "p136-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Katet orqali",
+          "body": "Kateti gipotenuza va o‘z proyeksiyasi orasida o‘rta proporsional ekanidan ham foydalanish mumkin (5-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "kateti gipotenuza bilan shu katetning gipotenuzadagi proyeksiyasi orasida o‘rta proporsional ekanligidan foydalanish ham mumkin"
+            }
+          ],
+          "figures": [
+            "p136-5"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uchburchak yuzi",
+          "body": "6-rasmda balandlik va proyeksiyalardan biri berilgan: $CD^2=AD\\cdot DB$ dan gipotenuzani topib, $S=\\frac12AB\\cdot CD$.",
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "6-rasmdagi ma‘lumotlar asosida ABC uchburchakning yuzini toping"
+            }
+          ],
+          "figures": [
+            "p137-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rta arifmetik va geometrik",
+          "body": "7-rasmda $AD=a$, $DB=b$: radius $OC=\\frac{a+b}2$, balandlik $CD=\\sqrt{ab}$, va $OC\\ge CD$. Shuning uchun $\\frac{a+b}2\\ge\\sqrt{ab}$.",
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "7-rasmda AD = a, DB = b, demak"
+            }
+          ],
+          "figures": [
+            "p137-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiziqarli masala",
+          "body": "Diametr to‘rt teng bo‘lakka bo‘linib, yarim aylanalar yasalgan (8-rasm) — bo‘yalgan shakllar yuzini toping.",
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "Aylananing AB diametri to‘rtta teng bo‘lakka bo‘lindi"
+            }
+          ],
+          "figures": [
+            "p137-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Doira yuzi",
+          "problem": "Aylanadagi $C$ dan $AB$ diametrga $CD$ perpendikular, $CD=12$ cm, $AD=24$ cm. Doira yuzini toping.",
+          "steps": [
+            "$CD^2=AD\\cdot DB$: $DB=\\frac{144}{24}=6$.",
+            "$AB=30$, $R=15$, $S=225\\pi$ cm²."
+          ],
+          "answer": "$225\\pi$ cm²",
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "Aylanadagi C nuqtadan AB diametrga CD perpendikular tushirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-50-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "6-a rasm: $AD=2$, $CD=4$. $ABC$ yuzini toping.",
+          "figure": "p137-1",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac12\\cdot10\\cdot4=20$.",
+            "incorrect": "Yana bir bor qarang: $DB=\\frac{16}2=8$, $AB=10$."
+          },
+          "solution": [
+            "$DB=\\frac{16}2=8$, $AB=10$.",
+            "$S=\\frac12\\cdot10\\cdot4=20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "6-rasmdagi ma‘lumotlar asosida ABC uchburchakning yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-50-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "6-b rasm: $CD=6$, $DB=12$. $ABC$ yuzini toping.",
+          "figure": "p137-1",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac12\\cdot15\\cdot6=45$.",
+            "incorrect": "Yana bir bor qarang: $AD=\\frac{36}{12}=3$, $AB=15$."
+          },
+          "solution": [
+            "$AD=\\frac{36}{12}=3$, $AB=15$.",
+            "$S=\\frac12\\cdot15\\cdot6=45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "6-rasmdagi ma‘lumotlar asosida ABC uchburchakning yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-50-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "6-c rasm: $AD=8$, $DB=4{,}5$. $ABC$ yuzini toping.",
+          "figure": "p137-1",
+          "answer": {
+            "type": "number",
+            "value": "37.5",
+            "accept": [
+              "37,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac12\\cdot12{,}5\\cdot6=37{,}5$.",
+            "incorrect": "Yana bir bor qarang: $CD=\\sqrt{8\\cdot4{,}5}=6$, $AB=12{,}5$."
+          },
+          "solution": [
+            "$CD=\\sqrt{8\\cdot4{,}5}=6$, $AB=12{,}5$.",
+            "$S=\\frac12\\cdot12{,}5\\cdot6=37{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "6-rasmdagi ma‘lumotlar asosida ABC uchburchakning yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-50-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$C$ dan $AB$ diametrga $CD$ perpendikular, $CD=12$, $AD=24$ cm. Doira yuzini toping. Javobni $k\\pi$ ko‘rinishida yozing va $k$ ni kiriting.",
+          "answer": {
+            "type": "number",
+            "value": "225"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=225\\pi$, $k=225$.",
+            "incorrect": "Yana bir bor qarang: $DB=6$, $AB=30$, $R=15$."
+          },
+          "solution": [
+            "$DB=6$, $AB=30$, $R=15$.",
+            "$S=225\\pi$, $k=225$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "Aylanadagi C nuqtadan AB diametrga CD perpendikular tushirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-50-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Oldingi masaladagi ($CD=12$, $AB=30$) $ABC$ uchburchak yuzini toping.",
+          "answer": {
+            "type": "number",
+            "value": "180",
+            "unit": "cm²"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=\\frac12\\cdot30\\cdot12=180$ cm².",
+            "incorrect": "Yana bir bor qarang: $S=\\frac12AB\\cdot CD$."
+          },
+          "solution": [
+            "$S=\\frac12AB\\cdot CD$.",
+            "$=\\frac12\\cdot30\\cdot12=180$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "Oldingi masaladagi ABC uchburchak yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-50-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "To‘g‘ri burchak bissektrisasi gipotenuzani $5:3$ nisbatda bo‘ladi. Balandlik ajratgan kesmalar nisbati:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5:3$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\sqrt5:\\sqrt3$"
+            },
+            {
+              "id": "o3",
+              "label": "$25:9$"
+            },
+            {
+              "id": "o4",
+              "label": "$15:9$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Proyeksiyalar katetlar kvadratlari kabi: $25:9$.",
+            "incorrect": "Yana bir bor qarang: Bissektrisa xossasi: katetlar $5:3$."
+          },
+          "solution": [
+            "Bissektrisa xossasi: katetlar $5:3$.",
+            "Proyeksiyalar katetlar kvadratlari kabi: $25:9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "To‘g‘ri burchakli uchburchak to‘g‘ri burchagining bissektrisasi gipotenuzani 5:3 kabi nisbatda bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-50-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "7-rasmdan qaysi tengsizlik kelib chiqadi?",
+          "figure": "p137-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{a+b}2\\le\\sqrt{ab}$"
+            },
+            {
+              "id": "o2",
+              "label": "$a+b\\ge ab$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{a+b}2\\ge\\sqrt{ab}$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\sqrt{a+b}\\ge\\sqrt a+\\sqrt b$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Radius yarim vatardan kichik emas.",
+            "incorrect": "Yana bir bor qarang: Radius $\\frac{a+b}2$, perpendikular yarim vatar $\\sqrt{ab}$."
+          },
+          "solution": [
+            "Radius $\\frac{a+b}2$, perpendikular yarim vatar $\\sqrt{ab}$.",
+            "Radius yarim vatardan kichik emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "7-rasmda AD = a, DB = b, demak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-50-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uzunligi $1$ kesmadan $\\sqrt5$ ni qanday yasaymiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Katetlari $1$ va $2$ bo‘lgan to‘g‘ri burchakli uchburchak gipotenuzasi"
+            },
+            {
+              "id": "o2",
+              "label": "Katetlari $1$ va $1$ uchburchak gipotenuzasi"
+            },
+            {
+              "id": "o3",
+              "label": "$1$ va $4$ ga o‘rta proporsional"
+            },
+            {
+              "id": "o4",
+              "label": "Tomoni $5$ kvadrat diagonali"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gipotenuza $\\sqrt5$.",
+            "incorrect": "Yana bir bor qarang: Pifagor: $1^2+2^2=5$."
+          },
+          "solution": [
+            "Pifagor: $1^2+2^2=5$.",
+            "Gipotenuza $\\sqrt5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "Uzunligi 1 ga teng kesma berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            136,
+            137
+          ],
+          "page_text_sha256": [
+            "e78ee2b20972c992924608bd803d211fda662e8c4716e2ddc63e289a218a9cb3",
+            "20613ab6ea7ac131085d9440d0fb6c1d1683656e85c40c3ce87d5af75b832c82"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p2-51-r1",
+      "sequence": 51,
+      "title": "Aylanadagi proporsional kesmalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p138-1",
+          "kind": "image",
+          "src": "geometriya-9/p138-1.webp",
+          "width": 434,
+          "height": 418
+        },
+        {
+          "id": "p138-2",
+          "kind": "image",
+          "src": "geometriya-9/p138-2.webp",
+          "width": 434,
+          "height": 344
+        },
+        {
+          "id": "p138-3",
+          "kind": "image",
+          "src": "geometriya-9/p138-3.webp",
+          "width": 434,
+          "height": 344
+        },
+        {
+          "id": "p139-1",
+          "kind": "image",
+          "src": "geometriya-9/p139-1.webp",
+          "width": 416,
+          "height": 954
+        },
+        {
+          "id": "p139-2",
+          "kind": "image",
+          "src": "geometriya-9/p139-2.webp",
+          "width": 418,
+          "height": 608
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kesishuvchi vatarlar",
+          "body": "$AB$ va $CD$ vatarlar $O$ da kesishsa, $AO\\cdot OB=CO\\cdot OD$. Isbot: $\\angle BAD=\\angle BCD$ (bitta yoyga tiralgan), vertikal burchaklar teng — $\\triangle AOD\\sim\\triangle COB$.",
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "Aylananing AB va CD vatarlari O nuqtada kesishsa"
+            }
+          ],
+          "figures": [
+            "p138-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "4296243cb9c7248189b718533755cf7b686df552705c675c8470ca0a748be044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Urinma va kesuvchi",
+          "body": "Tashqi $P$ nuqtadan $PA$ urinma va $B$, $C$ da kesuvchi o‘tkazilsa, $PA^2=PB\\cdot PC$ ($\\triangle ABP\\sim\\triangle CAP$).",
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "Aylana tashqi sohasidagi P nuqtadan aylanaga PA urinma"
+            }
+          ],
+          "figures": [
+            "p138-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "4296243cb9c7248189b718533755cf7b686df552705c675c8470ca0a748be044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki kesuvchi",
+          "body": "$AB$ va $DC$ nurlar $O$ da kesishsa, $OA\\cdot OB=OC\\cdot OD$ — ikkalasi ham $OE^2$ ga teng ($OE$ urinma).",
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "Agar AB va DC nurlar O nuqtada kesishsa"
+            }
+          ],
+          "figures": [
+            "p138-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "4296243cb9c7248189b718533755cf7b686df552705c675c8470ca0a748be044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rasm bo‘yicha",
+          "body": "4-rasmda noma’lum kesmani vatarlar teoremasi bilan, 5-rasmda esa ikki aylananing umumiy vatarlari bilan ishlaymiz.",
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "4-rasmda x bilan belgilangan noma‘lum kesmani toping"
+            }
+          ],
+          "figures": [
+            "p139-1",
+            "p139-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Urinma va kesuvchi",
+          "problem": "$AB=4$ cm urinma, kesuvchida $AC=2$ cm. $AD$ ni toping.",
+          "steps": [
+            "$AB^2=AC\\cdot AD$.",
+            "$AD=\\frac{16}2=8$ cm."
+          ],
+          "answer": "$8$ cm",
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "A nuqtadan aylanaga AB urinma (B — urinish nuqtasi) va aylanani C va D nuqtalarida kesadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-51-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "4-b rasm: vatarlardan biri $9$ va $16$ ga, ikkinchisi $x$ va $x$ ga bo‘lingan. $x$ ni toping.",
+          "figure": "p139-1",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=12$.",
+            "incorrect": "Yana bir bor qarang: $x\\cdot x=9\\cdot16$."
+          },
+          "solution": [
+            "$x\\cdot x=9\\cdot16$.",
+            "$x=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "4-rasmda x bilan belgilangan noma‘lum kesmani toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-51-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB=4$ cm urinma, kesuvchida $AC=2$ cm. $AD$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "8",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=8$ cm.",
+            "incorrect": "Yana bir bor qarang: $AD=\\frac{AB^2}{AC}$."
+          },
+          "solution": [
+            "$AD=\\frac{AB^2}{AC}$.",
+            "$=8$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "A nuqtadan aylanaga AB urinma (B — urinish nuqtasi) va aylanani C va D nuqtalarida kesadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-51-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB=5$ cm urinma, kesuvchida $AD=10$ cm. $AC$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2.5",
+            "unit": "cm",
+            "accept": [
+              "2,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $=\\frac{25}{10}=2{,}5$ cm.",
+            "incorrect": "Yana bir bor qarang: $AC=\\frac{AB^2}{AD}$."
+          },
+          "solution": [
+            "$AC=\\frac{AB^2}{AD}$.",
+            "$=\\frac{25}{10}=2{,}5$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "A nuqtadan aylanaga AB urinma (B — urinish nuqtasi) va aylanani C va D nuqtalarida kesadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-51-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$, $DC$ nurlar $O$ da kesishadi, $AO=10$, $BO=6$, $DO=15$ dm. $OC$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "4",
+            "unit": "dm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $OC=\\frac{60}{15}=4$ dm.",
+            "incorrect": "Yana bir bor qarang: $OA\\cdot OB=OC\\cdot OD$."
+          },
+          "solution": [
+            "$OA\\cdot OB=OC\\cdot OD$.",
+            "$OC=\\frac{60}{15}=4$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "AO =10 dm, BO =6 dm, DO =15 dm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-51-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ diametr va unga perpendikular $CD$ vatar $E$ da kesishadi, $AE=2$, $EB=8$ cm. $CD$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "8",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $CD=2CE=8$ cm.",
+            "incorrect": "Yana bir bor qarang: $CE^2=AE\\cdot EB=16$, $CE=4$."
+          },
+          "solution": [
+            "$CE^2=AE\\cdot EB=16$, $CE=4$.",
+            "$CD=2CE=8$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "Aylananing AB diametri va bu diametrga perpendikular CD vatari E nuqtada kesishadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-51-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Radiusi $13$ dm aylana markazidan $5$ dm da $P$; $P$ orqali $25$ dm vatar. Kichik bo‘lagini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9",
+            "unit": "dm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘laklar $9$ va $16$ dm.",
+            "incorrect": "Yana bir bor qarang: $AP\\cdot PB=(13-5)(13+5)=144$, $AP+PB=25$."
+          },
+          "solution": [
+            "$AP\\cdot PB=(13-5)(13+5)=144$, $AP+PB=25$.",
+            "Bo‘laklar $9$ va $16$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "Radiusi 13 dm bo‘lgan aylana markazidan 5 dm uzoqlikda P nuqta olingan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-51-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$AB$, $CD$ kesmalar $O$ da kesishadi va $AO\\cdot OB=CO\\cdot OD$. Bundan:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$AB=CD$"
+            },
+            {
+              "id": "o2",
+              "label": "$A,B,C,D$ bir aylanada yotadi"
+            },
+            {
+              "id": "o3",
+              "label": "$AB\\perp CD$"
+            },
+            {
+              "id": "o4",
+              "label": "$O$ — ikkalasining o‘rtasi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu teorema teskarisi: nuqtalar bir aylanada.",
+            "incorrect": "Yana bir bor qarang: Tenglikdan $\\triangle AOD\\sim\\triangle COB$, $\\angle BAD=\\angle BCD$."
+          },
+          "solution": [
+            "Tenglikdan $\\triangle AOD\\sim\\triangle COB$, $\\angle BAD=\\angle BCD$.",
+            "Bu teorema teskarisi: nuqtalar bir aylanada."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "nuqta larning bir aylanada yotishini isbotlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-51-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikki aylana $C$ da urinadi, $AB$ ularga $A$ va $B$ da urinadi. $\\angle ACB$:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$60^\\circ$"
+            },
+            {
+              "id": "o2",
+              "label": "$45^\\circ$"
+            },
+            {
+              "id": "o3",
+              "label": "$120^\\circ$"
+            },
+            {
+              "id": "o4",
+              "label": "$90^\\circ$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $C$ diametri $AB$ bo‘lgan aylanada — $\\angle ACB=90^\\circ$.",
+            "incorrect": "Yana bir bor qarang: $C$ dagi umumiy urinma $AB$ ni $M$ da kesadi: $MA=MC=MB$."
+          },
+          "solution": [
+            "$C$ dagi umumiy urinma $AB$ ni $M$ da kesadi: $MA=MC=MB$.",
+            "$C$ diametri $AB$ bo‘lgan aylanada — $\\angle ACB=90^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "Ikki aylana C nuqtada urinadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            138,
+            139
+          ],
+          "page_text_sha256": [
+            "4296243cb9c7248189b718533755cf7b686df552705c675c8470ca0a748be044",
+            "e15d61627a5c25697010f97802186a9760866e0a430e3b33cbaafe3d023bad17"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p2-52-r1",
+      "sequence": 52,
+      "title": "Amaliy mashq va tatbiq: vatar va kesuvchilar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p140-1",
+          "kind": "image",
+          "src": "geometriya-9/p140-1.webp",
+          "width": 348,
+          "height": 356
+        },
+        {
+          "id": "p140-2",
+          "kind": "image",
+          "src": "geometriya-9/p140-2.webp",
+          "width": 398,
+          "height": 356
+        },
+        {
+          "id": "p141-1",
+          "kind": "image",
+          "src": "geometriya-9/p141-1.webp",
+          "width": 390,
+          "height": 1020
+        },
+        {
+          "id": "p141-2",
+          "kind": "image",
+          "src": "geometriya-9/p141-2.webp",
+          "width": 392,
+          "height": 552
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ichki nuqta",
+          "body": "$P$ markazdan $p$ masofada aylana ichida bo‘lsa, $P$ dan o‘tuvchi har bir $AB$ vatar uchun $AP\\cdot PB=R^2-p^2$ ($CD$ diametr: $(R-p)(R+p)$).",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Unda P nuqtadan o‘tuvchi ixtiyoriy AB vatar uchun"
+            }
+          ],
+          "figures": [
+            "p140-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "443d57876178ac78b23524e1be0ec4d2de1927e6772064fc101a164423087d6b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tashqi nuqta",
+          "body": "$P$ aylana tashqarisida bo‘lsa, kesuvchi uchun $PA\\cdot PB=p^2-R^2$.",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "R radiusli aylananing tashqi sohasidagi P nuqta aylana markazidan p masofada joylashgan bo‘lsin"
+            }
+          ],
+          "figures": [
+            "p140-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "443d57876178ac78b23524e1be0ec4d2de1927e6772064fc101a164423087d6b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Misol",
+          "body": "$R=7$, $p=13$, $PA=10$: $PA\\cdot PB=169-49=120$, $PB=12$, $AB=2$ cm.",
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Radiusi 7 cm bo‘lgan aylananing markazidan 13 cm uzoqlikdagi P nuqtadan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rasm bo‘yicha",
+          "body": "3-rasm: $O$ markazli aylanada vatar bo‘laklari; 4-rasm: $P$ dan diametr va kesuvchi o‘tkazilgan.",
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "4-rasmdan foydalanib, masalani yeching"
+            }
+          ],
+          "figures": [
+            "p141-1",
+            "p141-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ichki nuqta",
+          "problem": "Radiusi $6$ cm, $P$ markazdan $4$ cm, $AP=2$ cm. $PB$ ni toping.",
+          "steps": [
+            "$AP\\cdot PB=6^2-4^2=20$.",
+            "$PB=10$ cm."
+          ],
+          "answer": "$10$ cm",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Radiusi 6 cm bo‘lgan aylananing O markazidan 4 cm uzoqlikda P nuqta olindi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "443d57876178ac78b23524e1be0ec4d2de1927e6772064fc101a164423087d6b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-52-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Radiusi $5$ cm, $P$ markazdan $3$ cm, $PA=2$ cm. $AB$ vatarni toping.",
+          "answer": {
+            "type": "number",
+            "value": "10",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB=2+8=10$ cm.",
+            "incorrect": "Yana bir bor qarang: $PA\\cdot PB=25-9=16$, $PB=8$."
+          },
+          "solution": [
+            "$PA\\cdot PB=25-9=16$, $PB=8$.",
+            "$AB=2+8=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Radiusi 5 cm bo‘lgan aylana markazidan 3 cm uzoqlikda P nuqta olingan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-52-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Radiusi $5$ m, $P$ markazdan $7$ m (tashqarida), $PA=4$ m. $AB$ vatarni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2",
+            "unit": "m"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB=6-4=2$ m.",
+            "incorrect": "Yana bir bor qarang: $PA\\cdot PB=49-25=24$, $PB=6$."
+          },
+          "solution": [
+            "$PA\\cdot PB=49-25=24$, $PB=6$.",
+            "$AB=6-4=2$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Radiusi 5 m bo‘lgan aylana markazidan 7 m uzoqlikda P nuqta olingan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-52-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "4-rasm: $PA=5$, $AB=4$, $PC=3$ dm. Radius $OD$ ni toping.",
+          "figure": "p141-2",
+          "answer": {
+            "type": "number",
+            "value": "6",
+            "unit": "dm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $CD=12$ — diametr, $OD=6$ dm.",
+            "incorrect": "Yana bir bor qarang: $PA\\cdot PB=5\\cdot9=45=PC\\cdot PD$, $PD=15$."
+          },
+          "solution": [
+            "$PA\\cdot PB=5\\cdot9=45=PC\\cdot PD$, $PD=15$.",
+            "$CD=12$ — diametr, $OD=6$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "4-rasmdan foydalanib, masalani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-52-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$C$ dan $AB$ diametrga $CD$ perpendikular, $AD=2$, $DB=18$ cm. $CD$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "6",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $CD=6$ cm.",
+            "incorrect": "Yana bir bor qarang: $CD^2=AD\\cdot DB=36$."
+          },
+          "solution": [
+            "$CD^2=AD\\cdot DB=36$.",
+            "$CD=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Aylananing C nuqtasidan AB diametrga CD perpendikular tushirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-52-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Radiusi $10$ cm, $P$ markazdan $6$ cm, $AP=4$ cm. $PB$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "16",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $PB=16$ cm.",
+            "incorrect": "Yana bir bor qarang: $AP\\cdot PB=100-36=64$."
+          },
+          "solution": [
+            "$AP\\cdot PB=100-36=64$.",
+            "$PB=16$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Radiusi 6 cm bo‘lgan aylananing O markazidan 4 cm uzoqlikda P nuqta olindi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "443d57876178ac78b23524e1be0ec4d2de1927e6772064fc101a164423087d6b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-52-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "4-rasm: $PC=5$, radius $OD=7$, $AB=2$ dm. $PA$:",
+          "figure": "p141-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5$ dm"
+            },
+            {
+              "id": "o2",
+              "label": "$\\sqrt{95}$ dm"
+            },
+            {
+              "id": "o3",
+              "label": "$4\\sqrt6-1$ dm"
+            },
+            {
+              "id": "o4",
+              "label": "$9$ dm"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $PA^2+2PA-95=0$, $PA=-1+\\sqrt{96}=4\\sqrt6-1$.",
+            "incorrect": "Yana bir bor qarang: $PD=5+14=19$, $PC\\cdot PD=95=PA(PA+2)$."
+          },
+          "solution": [
+            "$PD=5+14=19$, $PC\\cdot PD=95=PA(PA+2)$.",
+            "$PA^2+2PA-95=0$, $PA=-1+\\sqrt{96}=4\\sqrt6-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "4-rasmdan foydalanib, masalani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-52-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$AB=7$ va $CD=5$ vatarlar $P$ da kesishadi, $CP:PD=2:3$. $P$ $AB$ ni qanday nisbatda bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$2:3$"
+            },
+            {
+              "id": "o2",
+              "label": "$1:6$"
+            },
+            {
+              "id": "o3",
+              "label": "$3:4$"
+            },
+            {
+              "id": "o4",
+              "label": "$2:5$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AP=1$, $PB=6$.",
+            "incorrect": "Yana bir bor qarang: $CP=2$, $PD=3$, $AP\\cdot PB=6$, $AP+PB=7$."
+          },
+          "solution": [
+            "$CP=2$, $PD=3$, $AP\\cdot PB=6$, $AP+PB=7$.",
+            "$AP=1$, $PB=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Aylananing AB =7 cm v a CD = 5 cm vatarlari P nuqtada kesishadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            140,
+            141
+          ],
+          "page_text_sha256": [
+            "443d57876178ac78b23524e1be0ec4d2de1927e6772064fc101a164423087d6b",
+            "29cde00fc2852d8afe19f4c88770e9bd43969f66668ff29156ad090f39e57007"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p2-53-r1",
+      "sequence": 53,
+      "title": "Bilimingizni sinab ko‘ring: metrik munosabatlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p143-1",
+          "kind": "image",
+          "src": "geometriya-9/p143-1.webp",
+          "width": 444,
+          "height": 326
+        },
+        {
+          "id": "p144-1",
+          "kind": "image",
+          "src": "geometriya-9/p144-1.webp",
+          "width": 424,
+          "height": 406
+        },
+        {
+          "id": "p144-2",
+          "kind": "image",
+          "src": "geometriya-9/p144-2.webp",
+          "width": 424,
+          "height": 406
+        }
+      ],
+      "cards": [
+        {
+          "title": "Testlar takrori",
+          "body": "Gipotenuzaga balandlik uchburchakni o‘xshash ikki uchburchakka bo‘ladi va proyeksiyalar orasida o‘rta proporsional, lekin gipotenuzaning yarmiga teng bo‘lishi shart emas. $a$ va $b$ ning o‘rta proporsionali $\\sqrt{ab}$.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "To‘g‘ri burchakli uchburchakning gipotenuzasiga tushirilgan balandligi haqida noto‘g‘ri tasdiqni ko‘rsating"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "1bead40d5e5c8d29aeb654ff2629f05515012ba344cefd966b69448d657d150f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ichki aylana",
+          "body": "1-rasm: $AD=9$, $DC=16$ dm — gipotenuza $25$, katetlar $15$ va $20$, ichki aylana radiusi $r=\\frac{15+20-25}2=5$ dm.",
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "∆ABC to‘g‘ri burchakli, AD =9 dm, DC =16 dm bo‘lsa"
+            }
+          ],
+          "figures": [
+            "p143-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ortiqcha kvadrat",
+          "body": "2-rasmda bir xil bo‘laklardan yig‘ilgan “uchburchaklar”da bitta katak ortib qoladi. Sir: gipotenuzalar bir to‘g‘ri chiziqda yotmaydi — ular uchburchak emas.",
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "ortiqcha kvadrat qayerdan paydo bo‘lib qoldi"
+            }
+          ],
+          "figures": [
+            "p144-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "7ac165b1222b48c9c4d2c900c1d6003aac34992ecbfcc89ef86ae4e401bfd71b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yunon xochi",
+          "body": "Yunon xochini ikki kesik bo‘ylab qirqib, bo‘laklardan kvadrat yig‘ish mumkin (3-rasm).",
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "Eramizdan avvalgi 500-yillarda paydo bo‘lgan bu shaklni"
+            }
+          ],
+          "figures": [
+            "p144-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "7ac165b1222b48c9c4d2c900c1d6003aac34992ecbfcc89ef86ae4e401bfd71b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Radius",
+          "problem": "Tashqi nuqtadan aylanagacha eng qisqa masofa $2$ cm, urinma $6$ cm. Radiusni toping.",
+          "steps": [
+            "$(r+2)^2=r^2+36$.",
+            "$4r+4=36$, $r=8$ cm."
+          ],
+          "answer": "$8$ cm",
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Aylana tashqarisidagi nuqtadan aylanaga urinma o‘tkazilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-53-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Gipotenuzaga tushirilgan balandlik haqida **noto‘g‘ri** tasdiq:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Katetlaridan kichik"
+            },
+            {
+              "id": "o2",
+              "label": "Gipotenuzaning yarmiga teng"
+            },
+            {
+              "id": "o3",
+              "label": "Uchburchakni ikki o‘xshash uchburchakka ajratadi"
+            },
+            {
+              "id": "o4",
+              "label": "Proyeksiyalar orasida o‘rta proporsional"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U faqat teng yonli to‘g‘ri burchakli uchburchakda gipotenuzaning yarmiga teng.",
+            "incorrect": "Yana bir bor qarang: Balandlik mediana bo‘lishi shart emas."
+          },
+          "solution": [
+            "Balandlik mediana bo‘lishi shart emas.",
+            "U faqat teng yonli to‘g‘ri burchakli uchburchakda gipotenuzaning yarmiga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "To‘g‘ri burchakli uchburchakning gipotenuzasiga tushirilgan balandligi haqida noto‘g‘ri tasdiqni ko‘rsating"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "1bead40d5e5c8d29aeb654ff2629f05515012ba344cefd966b69448d657d150f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Katetlar $3:4$, gipotenuza $50$ cm. Balandlik ajratgan kichik kesmani toping.",
+          "answer": {
+            "type": "number",
+            "value": "18",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{30^2}{50}=18$ cm (kattasi $32$).",
+            "incorrect": "Yana bir bor qarang: Katetlar $30$ va $40$."
+          },
+          "solution": [
+            "Katetlar $30$ va $40$.",
+            "$\\frac{30^2}{50}=18$ cm (kattasi $32$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "To‘g‘ri burchakli uchburchak katetlarining nisbati 3:4 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "1bead40d5e5c8d29aeb654ff2629f05515012ba344cefd966b69448d657d150f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB$, $CD$ vatarlar $E$ da kesishadi, $AE=5$, $BE=2$, $EC=2{,}5$ cm. $ED$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "4",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $ED=\\frac{10}{2{,}5}=4$ cm.",
+            "incorrect": "Yana bir bor qarang: $AE\\cdot EB=CE\\cdot ED$."
+          },
+          "solution": [
+            "$AE\\cdot EB=CE\\cdot ED$.",
+            "$ED=\\frac{10}{2{,}5}=4$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Aylananing AB va CD vatarlari E nuqtada kesishadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "1bead40d5e5c8d29aeb654ff2629f05515012ba344cefd966b69448d657d150f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Radiusi $6$ m aylana markazidan $10$ m da $K$, $KP$ urinma. $KP$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "8",
+            "unit": "m"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $KP=8$ m.",
+            "incorrect": "Yana bir bor qarang: $KP^2=10^2-6^2=64$."
+          },
+          "solution": [
+            "$KP^2=10^2-6^2=64$.",
+            "$KP=8$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Radiusi 6 m bo‘lgan aylananing markazidan 10 m uzoqlikda K nuqta olindi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "1bead40d5e5c8d29aeb654ff2629f05515012ba344cefd966b69448d657d150f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\angle C=90^\\circ$, $CD=4{,}8$ dm, $AD=3{,}6$ dm. $AB$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "10",
+            "unit": "dm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB=3{,}6+6{,}4=10$ dm.",
+            "incorrect": "Yana bir bor qarang: $DB=\\frac{4{,}8^2}{3{,}6}=6{,}4$."
+          },
+          "solution": [
+            "$DB=\\frac{4{,}8^2}{3{,}6}=6{,}4$.",
+            "$AB=3{,}6+6{,}4=10$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "ABC uchburchakda ∠C=90° va CD balandlik 4,8 dm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "1bead40d5e5c8d29aeb654ff2629f05515012ba344cefd966b69448d657d150f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$BA$, $CD$ nurlar $O$ da kesishadi, $OA=5$, $AB=4$, $OD=6$. $DC$ vatarni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1.5",
+            "accept": [
+              "1,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $DC=7{,}5-6=1{,}5$.",
+            "incorrect": "Yana bir bor qarang: $OA\\cdot OB=5\\cdot9=45=OD\\cdot OC$, $OC=7{,}5$."
+          },
+          "solution": [
+            "$OA\\cdot OB=5\\cdot9=45=OD\\cdot OC$, $OC=7{,}5$.",
+            "$DC=7{,}5-6=1{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Agar OA =5, AB =4, OD =6 bo‘lsa, DC vatarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB=12$ urinma, $A$ dan aylanagacha eng qisqa masofa $8$. Radiusni toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16r=80$, $r=5$.",
+            "incorrect": "Yana bir bor qarang: $(r+8)^2=r^2+144$."
+          },
+          "solution": [
+            "$(r+8)^2=r^2+144$.",
+            "$16r=80$, $r=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Agar AB = 12 va A nuqtadan aylanagacha bo‘lgan eng qisqa masofa 8 bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Radiusi $5$ cm, $AB$ vatarda $D$: $AD=2$, $DB=4{,}5$ cm. $OD$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "4",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $OD=4$ cm.",
+            "incorrect": "Yana bir bor qarang: $AD\\cdot DB=R^2-OD^2$: $9=25-OD^2$."
+          },
+          "solution": [
+            "$AD\\cdot DB=R^2-OD^2$: $9=25-OD^2$.",
+            "$OD=4$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Radiusi 5 cm bo‘lgan O markazli aylananing AB vatarida D nuqta olingan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Burchakka ichki chizilgan aylana uchun burchak uchidan aylanagacha masofa radiusga teng. Burchakni (gradusda) toping.",
+          "answer": {
+            "type": "number",
+            "value": "60",
+            "unit": "°"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\varphi=60^\\circ$.",
+            "incorrect": "Yana bir bor qarang: Uchdan markazgacha $2r$, markazdan tomongacha $r$: $\\sin\\frac\\varphi2=\\frac12$."
+          },
+          "solution": [
+            "Uchdan markazgacha $2r$, markazdan tomongacha $r$: $\\sin\\frac\\varphi2=\\frac12$.",
+            "$\\varphi=60^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Agar burchak uchidan aylanagacha bo‘lgan masofa radiusga teng bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-53-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "1-rasm: $AD=9$, $DC=16$ dm. Ichki chizilgan aylana radiusini toping.",
+          "figure": "p143-1",
+          "answer": {
+            "type": "number",
+            "value": "5",
+            "unit": "dm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $r=\\frac{15+20-25}2=5$ dm.",
+            "incorrect": "Yana bir bor qarang: $AC=25$, $AB=\\sqrt{9\\cdot25}=15$, $BC=20$."
+          },
+          "solution": [
+            "$AC=25$, $AB=\\sqrt{9\\cdot25}=15$, $BC=20$.",
+            "$r=\\frac{15+20-25}2=5$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "∆ABC to‘g‘ri burchakli, AD =9 dm, DC =16 dm bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            142,
+            143,
+            144
+          ],
+          "page_text_sha256": [
+            "1bead40d5e5c8d29aeb654ff2629f05515012ba344cefd966b69448d657d150f",
+            "b11f83c16b0e2529e3c773335c19a20be892b7c2f534b8b65ab12e5ef74d2161",
+            "7ac165b1222b48c9c4d2c900c1d6003aac34992ecbfcc89ef86ae4e401bfd71b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p2-54-r1",
+      "sequence": 54,
+      "title": "Yakuniy nazorat ishi: Geometriya 9",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p145-1",
+          "kind": "image",
+          "src": "geometriya-9/p145-1.webp",
+          "width": 424,
+          "height": 452
+        }
+      ],
+      "cards": [
+        {
+          "title": "Namunaviy nazorat ishi",
+          "body": "$ABCD$ parallelogrammda $\\angle A=45^\\circ$, $AD=4$; $\\angle PDA=90^\\circ$ bo‘ladigan $BP$ qo‘yilgan. O‘xshashlik, yuz, o‘rta chiziq, vektorlar va sinus — butun yil mavzulari bitta masalada.",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ABCD parallelogrammda ∠ A =45°, AD = 4"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shimcha masala",
+          "body": "1-rasmda $BC\\perp AC$, $MH\\perp BC$, $2MC=BC$, $MH=0{,}5AC$: o‘xshash uchburchaklar orqali $AB\\parallel CH$ isbotlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "AB||CH ekanligini isbotlang"
+            }
+          ],
+          "figures": [
+            "p145-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Testlar",
+          "body": "Testlar o‘xshashlik, o‘rta proporsional, kesuvchilar, vektorlar, muntazam ko‘pburchak, sektor va kosinuslar/sinuslar teoremalarini qamraydi.",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Nazorat ishi uchun namunaviy testlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Diagonallar orasidagi burchak",
+          "problem": "$A(-5;2\\sqrt3)$, $B(-4;2)$, $C(-2;\\sqrt3)$, $D(0;2)$. $ABCD$ diagonallari orasidagi burchakni toping.",
+          "steps": [
+            "$\\vec{AC}=(3;-\\sqrt3)$, $\\vec{BD}=(4;0)$.",
+            "$\\cos\\varphi=\\frac{12}{2\\sqrt3\\cdot4}=\\frac{\\sqrt3}2$, $\\varphi=30^\\circ$."
+          ],
+          "answer": "$30^\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ABCD to‘rtburchakning diagonallari orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p2-54-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Balandlik gipotenuzani $6$ va $54$ cm ga ajratadi. Uchburchak yuzini toping.",
+          "answer": {
+            "type": "number",
+            "value": "540",
+            "unit": "cm²"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac12\\cdot60\\cdot18=540$ cm².",
+            "incorrect": "Yana bir bor qarang: $h=\\sqrt{6\\cdot54}=18$, gipotenuza $60$."
+          },
+          "solution": [
+            "$h=\\sqrt{6\\cdot54}=18$, gipotenuza $60$.",
+            "$S=\\frac12\\cdot60\\cdot18=540$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Agar to‘g‘ri burchakli uchburchakning balandligi gipotenuzasini 6 cm va 54 cm kesmalarga ajratsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$C$ dan ikki kesuvchi: $CA=18$, $CB=8$, $CD=8$ cm. $DE$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "10",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $DE=18-8=10$ cm.",
+            "incorrect": "Yana bir bor qarang: $CB\\cdot CA=CD\\cdot CE$: $144=8\\cdot CE$, $CE=18$."
+          },
+          "solution": [
+            "$CB\\cdot CA=CD\\cdot CE$: $144=8\\cdot CE$, $CE=18$.",
+            "$DE=18-8=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "CA =18 cm, CB =8 cm, CD =8 cm bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Diagonallari $10$ va $8\\sqrt2$ cm, ular orasidagi burchak $45^\\circ$ bo‘lgan parallelogramm tomonlari:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5$ va $6$ cm"
+            },
+            {
+              "id": "o2",
+              "label": "$\\sqrt{34}$ va $\\sqrt{63}$ cm"
+            },
+            {
+              "id": "o3",
+              "label": "$\\sqrt{17}$ va $\\sqrt{97}$ cm"
+            },
+            {
+              "id": "o4",
+              "label": "$\\sqrt{57}$ va $\\sqrt{40}$ cm"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $b^2=57+40=97$.",
+            "incorrect": "Yana bir bor qarang: Yarim diagonallar $5$ va $4\\sqrt2$: $a^2=25+32-2\\cdot5\\cdot4\\sqrt2\\cdot\\frac{\\sqrt2}2=17$."
+          },
+          "solution": [
+            "Yarim diagonallar $5$ va $4\\sqrt2$: $a^2=25+32-2\\cdot5\\cdot4\\sqrt2\\cdot\\frac{\\sqrt2}2=17$.",
+            "$b^2=57+40=97$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Agar parallelogrammning diagonallari 10 cm va 8√ 2 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Markaziy burchagi $140^\\circ$, yuzi $31{,}5\\pi$ cm² sektor radiusini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $R^2=81$, $R=9$ cm.",
+            "incorrect": "Yana bir bor qarang: $\\frac{\\pi R^2}{360}\\cdot140=31{,}5\\pi$."
+          },
+          "solution": [
+            "$\\frac{\\pi R^2}{360}\\cdot140=31{,}5\\pi$.",
+            "$R^2=81$, $R=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Markaziy burchagi 140°, yuzi 31,5p cm2 bo‘lgan doiraviy sektorning radiusini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Teng yonli uchburchak yon tomoni $2\\sqrt{39}$ cm, balandligining asosga nisbati $3:4$. Yuzini toping.",
+          "answer": {
+            "type": "number",
+            "value": "72",
+            "unit": "cm²"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac12\\cdot4k\\cdot3k=6k^2=72$ cm².",
+            "incorrect": "Yana bir bor qarang: $h=3k$, asos $4k$: $9k^2+4k^2=156$, $k^2=12$."
+          },
+          "solution": [
+            "$h=3k$, asos $4k$: $9k^2+4k^2=156$, $k^2=12$.",
+            "$S=\\frac12\\cdot4k\\cdot3k=6k^2=72$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Yon tomoni 2√ 39 cm bo‘lgan teng yonli uchburchak balandligining asosiga nisbati 3:4 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "074c3e689a92db6742a5d098de49b525fb26faa5acda3233c88bc44ee16dc9f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\vec a(4;4\\sqrt3)$ va $\\vec b(8\\sqrt3;8)$ orasidagi burchak:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$45^\\circ$"
+            },
+            {
+              "id": "o2",
+              "label": "$30^\\circ$"
+            },
+            {
+              "id": "o3",
+              "label": "$60^\\circ$"
+            },
+            {
+              "id": "o4",
+              "label": "$90^\\circ$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\cos\\varphi=\\frac{\\sqrt3}2$, $\\varphi=30^\\circ$.",
+            "incorrect": "Yana bir bor qarang: $\\vec a\\cdot\\vec b=64\\sqrt3$, $|\\vec a|=8$, $|\\vec b|=16$."
+          },
+          "solution": [
+            "$\\vec a\\cdot\\vec b=64\\sqrt3$, $|\\vec a|=8$, $|\\vec b|=16$.",
+            "$\\cos\\varphi=\\frac{\\sqrt3}2$, $\\varphi=30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "vektorlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "074c3e689a92db6742a5d098de49b525fb26faa5acda3233c88bc44ee16dc9f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Teng yonli trapetsiya asoslari $10$ va $16$ cm, yon tomoni $5$ cm. Yuzini toping.",
+          "answer": {
+            "type": "number",
+            "value": "52",
+            "unit": "cm²"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=\\frac{10+16}2\\cdot4=52$ cm².",
+            "incorrect": "Yana bir bor qarang: $h=\\sqrt{25-9}=4$."
+          },
+          "solution": [
+            "$h=\\sqrt{25-9}=4$.",
+            "$S=\\frac{10+16}2\\cdot4=52$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Teng yonli trapetsiyaning asoslari 10 cm va 16 cm, yon tomoni esa 5 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "074c3e689a92db6742a5d098de49b525fb26faa5acda3233c88bc44ee16dc9f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Balandliklari $4$ va $6$ cm, yuzi $36$ cm² parallelogramm perimetrini toping.",
+          "answer": {
+            "type": "number",
+            "value": "30",
+            "unit": "cm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P=2(9+6)=30$ cm.",
+            "incorrect": "Yana bir bor qarang: Tomonlar $\\frac{36}4=9$ va $\\frac{36}6=6$."
+          },
+          "solution": [
+            "Tomonlar $\\frac{36}4=9$ va $\\frac{36}6=6$.",
+            "$P=2(9+6)=30$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Balandliklari 4 cm va 6 cm bo‘lgan parallelogramm yuzi 36 cm 2 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "074c3e689a92db6742a5d098de49b525fb26faa5acda3233c88bc44ee16dc9f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Perimetri $30$ cm parallelogramm tomonlari $2:3$, o‘tkir burchagi $30^\\circ$. Yuzini toping.",
+          "answer": {
+            "type": "number",
+            "value": "27",
+            "unit": "cm²"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S=6\\cdot9\\cdot\\sin30^\\circ=27$ cm².",
+            "incorrect": "Yana bir bor qarang: Tomonlar $6$ va $9$."
+          },
+          "solution": [
+            "Tomonlar $6$ va $9$.",
+            "$S=6\\cdot9\\cdot\\sin30^\\circ=27$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Perimetri 30 cm bo‘lgan parallelogrammning tomonlari 2:3 nisbatda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "074c3e689a92db6742a5d098de49b525fb26faa5acda3233c88bc44ee16dc9f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p2-54-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB=6\\sqrt3$ cm, $BC=12$ cm, $\\angle C=60^\\circ$. $\\angle A$ ni (gradusda) toping.",
+          "answer": {
+            "type": "number",
+            "value": "90",
+            "unit": "°"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle A=90^\\circ$.",
+            "incorrect": "Yana bir bor qarang: $\\sin A=\\frac{BC\\sin C}{AB}=\\frac{12\\cdot\\frac{\\sqrt3}2}{6\\sqrt3}=1$."
+          },
+          "solution": [
+            "$\\sin A=\\frac{BC\\sin C}{AB}=\\frac{12\\cdot\\frac{\\sqrt3}2}{6\\sqrt3}=1$.",
+            "$\\angle A=90^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Agar ABC uchburchakda AB=6 √3 cm , BC =12 cm va ∠ C=60° bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "074c3e689a92db6742a5d098de49b525fb26faa5acda3233c88bc44ee16dc9f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p2",
+          "file_name": "geometriya-9-sinf-infoedu.pdf",
+          "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+          "pdf_pages": [
+            145,
+            146
+          ],
+          "page_text_sha256": [
+            "e9b141b29d622be4d4a4a28379e284deec4ad04e3f2753feaf4bbe721fb29ad3",
+            "074c3e689a92db6742a5d098de49b525fb26faa5acda3233c88bc44ee16dc9f5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
