@@ -1,0 +1,3445 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 2,
+  "book_id": "math-uz-g2-p2",
+  "chapter": {
+    "id": "math-2-p2-ch03",
+    "order": 3,
+    "title": "Uzunlik o‘lchovlari va siniq chiziq"
+  },
+  "lessons": [
+    {
+      "key": "math-2-p2-18-r1",
+      "sequence": 18,
+      "title": "Metr, detsimetr, santimetr: arxitektura",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p039-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p039-1.webp",
+          "width": 429,
+          "height": 237
+        },
+        {
+          "id": "p039-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p039-2.webp",
+          "width": 873,
+          "height": 129
+        },
+        {
+          "id": "p039-3",
+          "kind": "image",
+          "src": "matematika-2-p2/p039-3.webp",
+          "width": 100,
+          "height": 134
+        },
+        {
+          "id": "p040-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p040-1.webp",
+          "width": 890,
+          "height": 96
+        },
+        {
+          "id": "p040-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p040-2.webp",
+          "width": 162,
+          "height": 223
+        },
+        {
+          "id": "p040-3",
+          "kind": "image",
+          "src": "matematika-2-p2/p040-3.webp",
+          "width": 873,
+          "height": 101
+        }
+      ],
+      "cards": [
+        {
+          "title": "Metr",
+          "body": "Katta narsalarni o‘lchashda metrdan foydalanamiz. Belgilanishi: $1$ m.\n\n$1$ m $= 10$ dm $= 100$ cm.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "standart uzunlik birligi"
+            }
+          ],
+          "figures": [
+            "p039-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Minoralar",
+          "body": "Binolar va minoralarning balandligi metrlarda o‘lchanadi. Xivadagi Kaltaminor 29 m baland, Italiyadagi Piza minorasi esa qiyshayib turibdi.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Xivadagi Kaltaminor minorasining balandligi"
+            }
+          ],
+          "figures": [
+            "p039-3",
+            "p040-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Metrni detsimetr va santimetrga aylantiramiz",
+          "problem": "$3$ m necha detsimetr va necha santimetr?",
+          "steps": [
+            "$1$ m $= 10$ dm, demak $3$ m $= 30$ dm.",
+            "$1$ m $= 100$ cm, demak $3$ m $= 300$ cm."
+          ],
+          "answer": "30 dm = 300 cm",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Detsimetrlarda, santimetrlarda, metrlarda ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p2-18-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi uchburchaklarda o‘rtadagi son burchaklardagi uchta sonning yig‘indisiga teng. So‘roq o‘rnida qaysi son turadi?",
+          "figure": "p039-1",
+          "answer": {
+            "type": "number",
+            "value": "22"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 + 6 + 9 = 22$.",
+            "incorrect": "Yana bir bor qarang: $7 + 9 + 3 = 19$, $4 + 7 + 7 = 18$ — qoida to‘g‘ri."
+          },
+          "solution": [
+            "$7 + 9 + 3 = 19$, $4 + 7 + 7 = 18$ — qoida to‘g‘ri.",
+            "$7 + 6 + 9 = 22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "58. Metr, detsimetr, santimetr Yondosh mavzu: arxitektura"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$8$ m $= ?$ dm",
+          "answer": {
+            "type": "number",
+            "value": "80"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\cdot 10 = 80$ dm.",
+            "incorrect": "Yana bir bor qarang: $1$ m $= 10$ dm."
+          },
+          "solution": [
+            "$1$ m $= 10$ dm.",
+            "$8 \\cdot 10 = 80$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Detsimetrlarda, santimetrlarda, metrlarda ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$700$ cm $= ?$ m",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $700$ cm $= 7$ m.",
+            "incorrect": "Yana bir bor qarang: $100$ cm $= 1$ m."
+          },
+          "solution": [
+            "$100$ cm $= 1$ m.",
+            "$700$ cm $= 7$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Detsimetrlarda, santimetrlarda, metrlarda ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: $70$ cm … $70$ dm",
+          "options": [
+            {
+              "id": "o1",
+              "label": ">"
+            },
+            {
+              "id": "o2",
+              "label": "<"
+            },
+            {
+              "id": "o3",
+              "label": "="
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $70 < 700$.",
+            "incorrect": "Yana bir bor qarang: $70$ dm $= 700$ cm."
+          },
+          "solution": [
+            "$70$ dm $= 700$ cm.",
+            "$70 < 700$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Taqqoslang. 70 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kaltaminorning balandligi 29 m, rejaga ko‘ra esa 70 m bo‘lishi kerak edi. Minoraning necha metri qurilmagan?",
+          "answer": {
+            "type": "number",
+            "value": "41"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $70 - 29 = 41$ m.",
+            "incorrect": "Yana bir bor qarang: $70 - 29 = 41$ m."
+          },
+          "solution": [
+            "$70 - 29 = 41$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Xivadagi Kaltaminor minorasining balandligi 29 m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchak shaklidagi favvoraning uzunligi 88 m, kengligi undan 34 m qisqa. Atrofiga necha metr nurli tasma kerak?",
+          "answer": {
+            "type": "number",
+            "value": "284"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perimetr: $88 + 54 + 88 + 54 = 284$ m.",
+            "incorrect": "Yana bir bor qarang: Kengligi: $88 - 34 = 54$ m."
+          },
+          "solution": [
+            "Kengligi: $88 - 34 = 54$ m.",
+            "Perimetr: $88 + 54 + 88 + 54 = 284$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Ulardan birining uzunligi 88 m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "fc018f3f0f1c1f530236c30343e3a90b4a0c0e88cc3cd6ca7ae1217017f4903f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Toshkent teleminorasining balandligini toping: $900 - (x + 518) = 7$",
+          "figure": "p040-1",
+          "answer": {
+            "type": "number",
+            "value": "375"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 893 - 518 = 375$ m.",
+            "incorrect": "Yana bir bor qarang: $x + 518 = 900 - 7 = 893$."
+          },
+          "solution": [
+            "$x + 518 = 900 - 7 = 893$.",
+            "$x = 893 - 518 = 375$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Tenglamalarni yeching va ushbu minoralarning balandligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "fc018f3f0f1c1f530236c30343e3a90b4a0c0e88cc3cd6ca7ae1217017f4903f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Piza minorasining tepasi 4 m 80 cm ga og‘gan. Bu necha detsimetr?",
+          "figure": "p040-2",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40 + 8 = 48$ dm.",
+            "incorrect": "Yana bir bor qarang: $4$ m $= 40$ dm, $80$ cm $= 8$ dm."
+          },
+          "solution": [
+            "$4$ m $= 40$ dm, $80$ cm $= 8$ dm.",
+            "$40 + 8 = 48$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Piza minorasining tepasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "fc018f3f0f1c1f530236c30343e3a90b4a0c0e88cc3cd6ca7ae1217017f4903f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodalar qiymatini o‘sish tartibida qo‘ying. Arxitektorni qadimda qanday atashgan?",
+          "figure": "p040-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "MOMER"
+            },
+            {
+              "id": "o2",
+              "label": "REMOM"
+            },
+            {
+              "id": "o3",
+              "label": "ME’MOR"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $108, 196, 327, 530, 684, 770$ → ME’MOR.",
+            "incorrect": "Yana bir bor qarang: M: $975 - 867 = 108$, E: $854 - 658 = 196$, ’: $876 - 549 = 327$."
+          },
+          "solution": [
+            "M: $975 - 867 = 108$, E: $854 - 658 = 196$, ’: $876 - 549 = 327$.",
+            "M: $415 + 115 = 530$, O: $356 + 328 = 684$, R: $612 + 158 = 770$.",
+            "$108, 196, 327, 530, 684, 770$ → ME’MOR."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "arxitektorni qadimda qanday atashganini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "fc018f3f0f1c1f530236c30343e3a90b4a0c0e88cc3cd6ca7ae1217017f4903f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-18-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: $30$ dm … $300$ cm",
+          "options": [
+            {
+              "id": "o1",
+              "label": ">"
+            },
+            {
+              "id": "o2",
+              "label": "<"
+            },
+            {
+              "id": "o3",
+              "label": "="
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Teng.",
+            "incorrect": "Yana bir bor qarang: $30$ dm $= 3$ m."
+          },
+          "solution": [
+            "$30$ dm $= 3$ m.",
+            "$300$ cm $= 3$ m.",
+            "Teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Taqqoslang. 70 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p2",
+          "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+          "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "page_text_sha256": [
+            "30aba889aa06dc5dfd30abcf6d94d1a8a18c517584c800abf4494e67c78bc932",
+            "fc018f3f0f1c1f530236c30343e3a90b4a0c0e88cc3cd6ca7ae1217017f4903f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p2-19-r1",
+      "sequence": 19,
+      "title": "Metr, detsimetr, santimetr: tibbiyot",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p041-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p041-1.webp",
+          "width": 434,
+          "height": 234
+        },
+        {
+          "id": "p041-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p041-2.webp",
+          "width": 868,
+          "height": 234
+        },
+        {
+          "id": "p042-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p042-1.webp",
+          "width": 57,
+          "height": 284
+        },
+        {
+          "id": "p042-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p042-2.webp",
+          "width": 412,
+          "height": 323
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bo‘yni o‘lchaymiz",
+          "body": "Uch xonali son kabi: $178 = 1$ yuzl. $7$ o‘nl. $8$ birl., xuddi shunday $178$ cm $= 1$ m $7$ dm $8$ cm.\n\n$208$ cm $= 2$ m $8$ cm, $450$ cm $= 4$ m $5$ dm.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "178 cm = 1 m 7 dm 8 cm"
+            }
+          ],
+          "figures": [
+            "p041-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Karusel o‘lchagichi",
+          "body": "Saylgohdagi karusel yonida bo‘y o‘lchagich bor: unda 95 cm va 140 cm belgilari ko‘rsatilgan.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Saylgohdagi karuselda"
+            }
+          ],
+          "figures": [
+            "p042-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "496b119c373facf999198d15735cf980ee8de3c7cfdf961165c14dac089516b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Santimetrga aylantiramiz",
+          "problem": "Akmalning bo‘yi 1 m 25 cm. Bu necha santimetr?",
+          "steps": [
+            "$1$ m $= 100$ cm.",
+            "$100 + 25 = 125$ cm."
+          ],
+          "answer": "125 cm",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Akmalning bo‘yi 1 m 25 cm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p2-19-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi har bir qatorda uchinchi kvadrat birinchi ikki kvadratning bo‘yalgan kataklarini birlashtiradi. So‘roq o‘rniga qaysi kvadrat mos keladi?",
+          "figure": "p041-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "A"
+            },
+            {
+              "id": "o2",
+              "label": "B"
+            },
+            {
+              "id": "o3",
+              "label": "E"
+            },
+            {
+              "id": "o4",
+              "label": "G"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birlashsa: yuqori chap, yuqori o‘ng, markaz, o‘rta o‘ng, pastki o‘ng — bu B.",
+            "incorrect": "Yana bir bor qarang: Uchinchi qator: birinchi kvadratda yuqori o‘ng, markaz va o‘rta o‘ng kataklar."
+          },
+          "solution": [
+            "Uchinchi qator: birinchi kvadratda yuqori o‘ng, markaz va o‘rta o‘ng kataklar.",
+            "Ikkinchisida yuqori chap va pastki o‘ng kataklar.",
+            "Birlashsa: yuqori chap, yuqori o‘ng, markaz, o‘rta o‘ng, pastki o‘ng — bu B."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "59. Metr, detsimetr, santimetr Yondosh mavzu: tibbiyot"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Madinaning bo‘yi 123 cm. Bu qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "12 m 3 cm"
+            },
+            {
+              "id": "o2",
+              "label": "1 m 23 dm"
+            },
+            {
+              "id": "o3",
+              "label": "1 m 2 dm 3 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $123$ cm $= 1$ m $2$ dm $3$ cm.",
+            "incorrect": "Yana bir bor qarang: $123 = 1$ yuzl. $2$ o‘nl. $3$ birl."
+          },
+          "solution": [
+            "$123 = 1$ yuzl. $2$ o‘nl. $3$ birl.",
+            "$123$ cm $= 1$ m $2$ dm $3$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Madinaning bo‘yi 123 cm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 5 m 6 dm 3 cm … 5 m 4 dm 2 cm",
+          "options": [
+            {
+              "id": "o1",
+              "label": "<"
+            },
+            {
+              "id": "o2",
+              "label": "="
+            },
+            {
+              "id": "o3",
+              "label": ">"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $563 > 542$.",
+            "incorrect": "Yana bir bor qarang: $563$ cm va $542$ cm."
+          },
+          "solution": [
+            "$563$ cm va $542$ cm.",
+            "$563 > 542$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Santimetrlarda ifodalang va taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Santimetrlarda hisoblang: 4 m 5 dm 1 cm + 2 m 3 dm 8 cm",
+          "answer": {
+            "type": "number",
+            "value": "689"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $451 + 238 = 689$ cm.",
+            "incorrect": "Yana bir bor qarang: $451 + 238 = 689$ cm."
+          },
+          "solution": [
+            "$451 + 238 = 689$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Santimetrlarda ifodalang va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Santimetrlarda hisoblang: 8 m 3 dm − 3 m 5 cm",
+          "answer": {
+            "type": "number",
+            "value": "525"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $830 - 305 = 525$ cm.",
+            "incorrect": "Yana bir bor qarang: $8$ m $3$ dm $= 830$ cm, $3$ m $5$ cm $= 305$ cm."
+          },
+          "solution": [
+            "$8$ m $3$ dm $= 830$ cm, $3$ m $5$ cm $= 305$ cm.",
+            "$830 - 305 = 525$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Santimetrlarda ifodalang va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Eng baland odamning bo‘yi 2 m 7 dm 2 cm, eng past odamniki 55 cm. Birinchisi necha santimetr baland?",
+          "answer": {
+            "type": "number",
+            "value": "217"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $272 - 55 = 217$ cm.",
+            "incorrect": "Yana bir bor qarang: $2$ m $7$ dm $2$ cm $= 272$ cm."
+          },
+          "solution": [
+            "$2$ m $7$ dm $2$ cm $= 272$ cm.",
+            "$272 - 55 = 217$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Uning bo‘yi 2 m 7 dm 2 cm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Karuselga bo‘yi 95 cm dan baland, lekin 1 m 40 cm dan past bolalar chiqadi. Murod 1 m 3 dm 1 cm, Abror 94 cm, Alisher 1 m 4 dm 5 cm, Malika 1 m 8 cm, Dono 1 m 28 cm, Madina 127 cm. Nechta bolaga ruxsat beriladi?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Murod, Malika, Dono, Madina — $4$ ta.",
+            "incorrect": "Yana bir bor qarang: Santimetrda: Murod $131$, Abror $94$, Alisher $145$, Malika $108$, Dono $128$, Madina $127$."
+          },
+          "solution": [
+            "Santimetrda: Murod $131$, Abror $94$, Alisher $145$, Malika $108$, Dono $128$, Madina $127$.",
+            "Abror past, Alisher baland.",
+            "Murod, Malika, Dono, Madina — $4$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ushbu karuselga bolalardan qaysi biriga ruxsat beriladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "496b119c373facf999198d15735cf980ee8de3c7cfdf961165c14dac089516b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ona 65 kg, ota onadan 17 kg og‘ir, Akmal onadan 38 kg, Madina otadan 58 kg yengil. Lift 300 kg ko‘taradi. Ular birga kira oladimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yo‘q, ular 300 kg dan og‘ir"
+            },
+            {
+              "id": "o2",
+              "label": "Ha, ular aynan 300 kg"
+            },
+            {
+              "id": "o3",
+              "label": "Ha, ular birga 198 kg"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $198 < 300$ — kira oladi.",
+            "incorrect": "Yana bir bor qarang: Ota: $65 + 17 = 82$, Akmal: $65 - 38 = 27$, Madina: $82 - 58 = 24$."
+          },
+          "solution": [
+            "Ota: $65 + 17 = 82$, Akmal: $65 - 38 = 27$, Madina: $82 - 58 = 24$.",
+            "$65 + 82 + 27 + 24 = 198$ kg.",
+            "$198 < 300$ — kira oladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Liftning ko‘tara oladigan massasi 300 kg"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "496b119c373facf999198d15735cf980ee8de3c7cfdf961165c14dac089516b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Diagrammaga qarang: o‘g‘il otasidan necha santimetr past?",
+          "figure": "p042-2",
+          "answer": {
+            "type": "number",
+            "value": "65"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $185 - 120 = 65$ cm.",
+            "incorrect": "Yana bir bor qarang: Ota $185$ cm, o‘g‘il $120$ cm."
+          },
+          "solution": [
+            "Ota $185$ cm, o‘g‘il $120$ cm.",
+            "$185 - 120 = 65$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Jadval bo‘yicha kim eng balandligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "496b119c373facf999198d15735cf980ee8de3c7cfdf961165c14dac089516b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-19-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Diagrammaga qarang: ona qizidan necha santimetr baland?",
+          "figure": "p042-2",
+          "answer": {
+            "type": "number",
+            "value": "67"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $162 - 95 = 67$ cm.",
+            "incorrect": "Yana bir bor qarang: Ona $162$ cm, qiz $95$ cm."
+          },
+          "solution": [
+            "Ona $162$ cm, qiz $95$ cm.",
+            "$162 - 95 = 67$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Jadval bo‘yicha kim eng balandligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "496b119c373facf999198d15735cf980ee8de3c7cfdf961165c14dac089516b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p2",
+          "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+          "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+          "pdf_pages": [
+            41,
+            42
+          ],
+          "page_text_sha256": [
+            "8a8cb7e20072c44a1396b505dd9f66545cb0005f9c4e93015c1a522937fb31f9",
+            "496b119c373facf999198d15735cf980ee8de3c7cfdf961165c14dac089516b8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p2-20-r1",
+      "sequence": 20,
+      "title": "Metr, detsimetr, santimetr: paleontologiya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p043-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p043-1.webp",
+          "width": 423,
+          "height": 234
+        },
+        {
+          "id": "p043-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p043-2.webp",
+          "width": 912,
+          "height": 273
+        },
+        {
+          "id": "p043-3",
+          "kind": "image",
+          "src": "matematika-2-p2/p043-3.webp",
+          "width": 851,
+          "height": 129
+        },
+        {
+          "id": "p043-4",
+          "kind": "image",
+          "src": "matematika-2-p2/p043-4.webp",
+          "width": 940,
+          "height": 123
+        },
+        {
+          "id": "p044-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p044-1.webp",
+          "width": 851,
+          "height": 123
+        },
+        {
+          "id": "p044-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p044-2.webp",
+          "width": 240,
+          "height": 140
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bitta uzunlik — uch xil yozuv",
+          "body": "$5$ m $4$ dm $2$ cm $= 54$ dm $2$ cm $= 5$ m $42$ cm $= 542$ cm.",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "5 m 4 dm 2 cm = 54 dm 2 cm = 5 m 42 cm = 542 cm"
+            }
+          ],
+          "figures": [
+            "p043-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uzunliklarni qo‘shish va ayirish",
+          "body": "Ustun qilib yozamiz: metr ostiga metr, detsimetr ostiga detsimetr, santimetr ostiga santimetr. $10$ cm $= 1$ dm, $10$ dm $= 1$ m — ortiqchasi keyingi xonaga o‘tadi.",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Uzunlik birliklarini qo‘shishni o‘rganing."
+            }
+          ],
+          "figures": [
+            "p043-4",
+            "p044-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Dinozavrlar",
+          "body": "Velotsiraptor: balandligi 7 dm, uzunligi 1 m 8 dm. Tritseratops: 3 m va 7 m 6 dm. Tirannozavr: 4 m 3 dm va 12 m 8 dm.",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Eng mashhur dinozavrlarning o‘lchamlari haqida ayting."
+            }
+          ],
+          "figures": [
+            "p043-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Namunadagidek yozamiz",
+          "problem": "$6$ m $2$ dm $1$ cm ni boshqa ko‘rinishlarda yozing.",
+          "steps": [
+            "$6$ m $= 60$ dm, demak $62$ dm $1$ cm.",
+            "$2$ dm $1$ cm $= 21$ cm: $6$ m $21$ cm.",
+            "Hammasi santimetrda: $621$ cm."
+          ],
+          "answer": "62 dm 1 cm = 6 m 21 cm = 621 cm",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "namunadagidek yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p2-20-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tirannozavrning uzunligi 12 m 8 dm. Bu necha detsimetr?",
+          "figure": "p043-2",
+          "answer": {
+            "type": "number",
+            "value": "128"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $120 + 8 = 128$ dm.",
+            "incorrect": "Yana bir bor qarang: $12$ m $= 120$ dm."
+          },
+          "solution": [
+            "$12$ m $= 120$ dm.",
+            "$120 + 8 = 128$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Eng mashhur dinozavrlarning o‘lchamlari haqida ayting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "7 m 5 dm 3 cm necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "753"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $700 + 50 + 3 = 753$ cm.",
+            "incorrect": "Yana bir bor qarang: $7$ m $= 700$ cm, $5$ dm $= 50$ cm."
+          },
+          "solution": [
+            "$7$ m $= 700$ cm, $5$ dm $= 50$ cm.",
+            "$700 + 50 + 3 = 753$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "namunadagidek yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "8 m 0 dm 7 cm necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "807"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $800 + 0 + 7 = 807$ cm.",
+            "incorrect": "Yana bir bor qarang: $800 + 0 + 7 = 807$ cm."
+          },
+          "solution": [
+            "$800 + 0 + 7 = 807$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "namunadagidek yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: 5 m 4 dm 8 cm + 3 m 7 dm 2 cm",
+          "options": [
+            {
+              "id": "o1",
+              "label": "9 m 2 dm 0 cm"
+            },
+            {
+              "id": "o2",
+              "label": "8 m 11 dm 10 cm"
+            },
+            {
+              "id": "o3",
+              "label": "9 m 1 dm 0 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 + 3 + 1 = 9$ m.",
+            "incorrect": "Yana bir bor qarang: $8 + 2 = 10$ cm $= 1$ dm, $0$ cm qoladi."
+          },
+          "solution": [
+            "$8 + 2 = 10$ cm $= 1$ dm, $0$ cm qoladi.",
+            "$4 + 7 + 1 = 12$ dm $= 1$ m $2$ dm.",
+            "$5 + 3 + 1 = 9$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Qo‘shishni namuna bo‘yicha bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: 6 m 4 dm 8 cm − 2 m 5 dm 1 cm",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4 m 1 dm 7 cm"
+            },
+            {
+              "id": "o2",
+              "label": "3 m 9 dm 7 cm"
+            },
+            {
+              "id": "o3",
+              "label": "3 m 8 dm 7 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 - 2 = 3$ m.",
+            "incorrect": "Yana bir bor qarang: $8 - 1 = 7$ cm."
+          },
+          "solution": [
+            "$8 - 1 = 7$ cm.",
+            "$4 - 5$ bo‘lmaydi: 1 m olamiz, $14 - 5 = 9$ dm.",
+            "$5 - 2 = 3$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Ayirishni namuna bo‘yicha bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "ea3a92e68020c5ac02cec81d5b8d3b92d7a9a00d2aa7ea032a269fee46c8f728"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Allozavrning uzunligi 8 m 5 dm, braxiozavrniki 23 m. Braxiozavr necha detsimetr uzun?",
+          "figure": "p044-2",
+          "answer": {
+            "type": "number",
+            "value": "145"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $230 - 85 = 145$ dm, ya’ni $14$ m $5$ dm.",
+            "incorrect": "Yana bir bor qarang: $23$ m $= 230$ dm, $8$ m $5$ dm $= 85$ dm."
+          },
+          "solution": [
+            "$23$ m $= 230$ dm, $8$ m $5$ dm $= 85$ dm.",
+            "$230 - 85 = 145$ dm, ya’ni $14$ m $5$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Allozavr tanasining uzunligi 8 m 5 dm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "ea3a92e68020c5ac02cec81d5b8d3b92d7a9a00d2aa7ea032a269fee46c8f728"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $x + 234 = 609 + 128$",
+          "answer": {
+            "type": "number",
+            "value": "503"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 737 - 234 = 503$.",
+            "incorrect": "Yana bir bor qarang: $609 + 128 = 737$."
+          },
+          "solution": [
+            "$609 + 128 = 737$.",
+            "$x = 737 - 234 = 503$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "x + 234 = 609 +128"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "ea3a92e68020c5ac02cec81d5b8d3b92d7a9a00d2aa7ea032a269fee46c8f728"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $808 - y = 367 - 99$",
+          "answer": {
+            "type": "number",
+            "value": "540"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 808 - 268 = 540$.",
+            "incorrect": "Yana bir bor qarang: $367 - 99 = 268$."
+          },
+          "solution": [
+            "$367 - 99 = 268$.",
+            "$y = 808 - 268 = 540$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "ea3a92e68020c5ac02cec81d5b8d3b92d7a9a00d2aa7ea032a269fee46c8f728"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Amirda 135 ta o‘txo‘r, ulardan 17 ta kam yirtqich va yirtqichlardan 72 ta ko‘p uchuvchi kaltakesak figurasi bor. Jami nechta?",
+          "answer": {
+            "type": "number",
+            "value": "443"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $135 + 118 + 190 = 443$.",
+            "incorrect": "Yana bir bor qarang: Yirtqich: $135 - 17 = 118$."
+          },
+          "solution": [
+            "Yirtqich: $135 - 17 = 118$.",
+            "Uchuvchi: $118 + 72 = 190$.",
+            "$135 + 118 + 190 = 443$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Amir dinozavr figuralarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "ea3a92e68020c5ac02cec81d5b8d3b92d7a9a00d2aa7ea032a269fee46c8f728"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-20-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "8 m 9 cm necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "809"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $800 + 9 = 809$ cm.",
+            "incorrect": "Yana bir bor qarang: $8$ m $= 800$ cm."
+          },
+          "solution": [
+            "$8$ m $= 800$ cm.",
+            "$800 + 9 = 809$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "santimetrlarda: 4 m 2 dm 9 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "ea3a92e68020c5ac02cec81d5b8d3b92d7a9a00d2aa7ea032a269fee46c8f728"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p2",
+          "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+          "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+          "pdf_pages": [
+            43,
+            44
+          ],
+          "page_text_sha256": [
+            "2fca33bcb9c9a2edd5457e7bede9916097cb79a3ebf630df0a1272f824f1bba8",
+            "ea3a92e68020c5ac02cec81d5b8d3b92d7a9a00d2aa7ea032a269fee46c8f728"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p2-21-r1",
+      "sequence": 21,
+      "title": "Detsimetr, santimetr, millimetr: hasharotlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p045-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p045-1.webp",
+          "width": 429,
+          "height": 237
+        },
+        {
+          "id": "p045-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p045-2.webp",
+          "width": 512,
+          "height": 251
+        },
+        {
+          "id": "p045-3",
+          "kind": "image",
+          "src": "matematika-2-p2/p045-3.webp",
+          "width": 729,
+          "height": 201
+        },
+        {
+          "id": "p045-4",
+          "kind": "image",
+          "src": "matematika-2-p2/p045-4.webp",
+          "width": 923,
+          "height": 93
+        },
+        {
+          "id": "p046-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p046-1.webp",
+          "width": 934,
+          "height": 246
+        },
+        {
+          "id": "p046-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p046-2.webp",
+          "width": 907,
+          "height": 184
+        }
+      ],
+      "cards": [
+        {
+          "title": "Millimetr",
+          "body": "Juda kichik narsalar uchun millimetrdan foydalanamiz. Belgilanishi: $1$ mm.\n\n$1$ cm $= 10$ mm, $1$ dm $= 100$ mm.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "kichik o‘lchov birligi"
+            }
+          ],
+          "figures": [
+            "p045-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hasharotlar o‘lchami",
+          "body": "Chizg‘ich yordamida hasharotlarning uzunligini aniqlaymiz. Kitobda hasharotlar haqiqiy kattalikda chizilishi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Chizg‘ich yordamida hasharotlarning o‘lchamlari"
+            }
+          ],
+          "figures": [
+            "p045-2",
+            "p046-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesmani o‘lchash",
+          "body": "Kesmaning bir uchini chizg‘ichning $0$ belgisiga qo‘yamiz va ikkinchi uchi qaysi belgiga to‘g‘ri kelishini qaraymiz.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Kesmalar uzunligini aniqlang."
+            }
+          ],
+          "figures": [
+            "p045-4",
+            "p046-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Millimetrga aylantiramiz",
+          "problem": "$6$ dm $5$ cm $2$ mm necha millimetr?",
+          "steps": [
+            "Uch xonali son kabi: $6$ yuzl. $5$ o‘nl. $2$ birl. $= 652$.",
+            "$6$ dm $= 600$ mm, $5$ cm $= 50$ mm.",
+            "$652$ mm."
+          ],
+          "answer": "652 mm",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "6 dm 5 cm 2 mm = 652 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p2-21-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "3 dm 4 cm 1 mm = ? mm",
+          "answer": {
+            "type": "number",
+            "value": "341"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $300 + 40 + 1 = 341$ mm.",
+            "incorrect": "Yana bir bor qarang: $300 + 40 + 1 = 341$ mm."
+          },
+          "solution": [
+            "$300 + 40 + 1 = 341$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Katakchalarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "9 dm 1 mm = ? mm",
+          "answer": {
+            "type": "number",
+            "value": "901"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $900 + 1 = 901$ mm.",
+            "incorrect": "Yana bir bor qarang: $9$ dm $= 900$ mm."
+          },
+          "solution": [
+            "$9$ dm $= 900$ mm.",
+            "$900 + 1 = 901$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Katakchalarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "7 yuzl. 5 o‘nl. = ?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "75"
+            },
+            {
+              "id": "o2",
+              "label": "705"
+            },
+            {
+              "id": "o3",
+              "label": "750"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $700 + 50 = 750$.",
+            "incorrect": "Yana bir bor qarang: $700 + 50 = 750$."
+          },
+          "solution": [
+            "$700 + 50 = 750$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Katakchalarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 5 dm 7 cm 2 mm … 5 dm 8 cm 8 mm",
+          "options": [
+            {
+              "id": "o1",
+              "label": "<"
+            },
+            {
+              "id": "o2",
+              "label": ">"
+            },
+            {
+              "id": "o3",
+              "label": "="
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $572 < 588$.",
+            "incorrect": "Yana bir bor qarang: $572$ mm va $588$ mm."
+          },
+          "solution": [
+            "$572$ mm va $588$ mm.",
+            "$572 < 588$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "57 cm 3 mm 529 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "5433a350df9b3ecbcae4a91c12c56adc98c427e98294319917f4cf6c84f83055"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 42 cm 9 mm … 4 dm 27 mm",
+          "options": [
+            {
+              "id": "o1",
+              "label": "<"
+            },
+            {
+              "id": "o2",
+              "label": "="
+            },
+            {
+              "id": "o3",
+              "label": ">"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $429 > 427$.",
+            "incorrect": "Yana bir bor qarang: $42$ cm $9$ mm $= 429$ mm."
+          },
+          "solution": [
+            "$42$ cm $9$ mm $= 429$ mm.",
+            "$4$ dm $27$ mm $= 427$ mm.",
+            "$429 > 427$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "57 cm 3 mm 529 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "5433a350df9b3ecbcae4a91c12c56adc98c427e98294319917f4cf6c84f83055"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 7 dm 6 mm … 7 dm 6 cm",
+          "options": [
+            {
+              "id": "o1",
+              "label": ">"
+            },
+            {
+              "id": "o2",
+              "label": "<"
+            },
+            {
+              "id": "o3",
+              "label": "="
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $706 < 760$.",
+            "incorrect": "Yana bir bor qarang: $706$ mm va $760$ mm."
+          },
+          "solution": [
+            "$706$ mm va $760$ mm.",
+            "$706 < 760$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "57 cm 3 mm 529 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "5433a350df9b3ecbcae4a91c12c56adc98c427e98294319917f4cf6c84f83055"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 57 cm 3 mm … 529 mm",
+          "options": [
+            {
+              "id": "o1",
+              "label": ">"
+            },
+            {
+              "id": "o2",
+              "label": "<"
+            },
+            {
+              "id": "o3",
+              "label": "="
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $573 > 529$.",
+            "incorrect": "Yana bir bor qarang: $57$ cm $3$ mm $= 573$ mm."
+          },
+          "solution": [
+            "$57$ cm $3$ mm $= 573$ mm.",
+            "$573 > 529$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "57 cm 3 mm 529 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "5433a350df9b3ecbcae4a91c12c56adc98c427e98294319917f4cf6c84f83055"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qizil kitobga kapalaklarning 21 turi, pashshalarning 6 turi, ninachilarning 1 turi kiritilgan. Jami 54 tur bo‘lsa, yana nechta tur kiritilgan?",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $54 - 28 = 26$.",
+            "incorrect": "Yana bir bor qarang: $21 + 6 + 1 = 28$."
+          },
+          "solution": [
+            "$21 + 6 + 1 = 28$.",
+            "$54 - 28 = 26$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "kapalaklarning 21 turi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "5433a350df9b3ecbcae4a91c12c56adc98c427e98294319917f4cf6c84f83055"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-21-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 dm 2 cm 5 mm necha millimetr?",
+          "answer": {
+            "type": "number",
+            "value": "725"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $700 + 20 + 5 = 725$ mm.",
+            "incorrect": "Yana bir bor qarang: $700 + 20 + 5 = 725$ mm."
+          },
+          "solution": [
+            "$700 + 20 + 5 = 725$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Ifodalang: a) birliklarda:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "5433a350df9b3ecbcae4a91c12c56adc98c427e98294319917f4cf6c84f83055"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p2",
+          "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+          "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+          "pdf_pages": [
+            45,
+            46
+          ],
+          "page_text_sha256": [
+            "fc0d04e986ae803f3c06ac7652926d55fcf7ac9689535cc0fc0ad70b99aed143",
+            "5433a350df9b3ecbcae4a91c12c56adc98c427e98294319917f4cf6c84f83055"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p2-22-r1",
+      "sequence": 22,
+      "title": "Detsimetr, santimetr, millimetr: kartografiya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p047-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p047-1.webp",
+          "width": 418,
+          "height": 239
+        },
+        {
+          "id": "p047-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p047-2.webp",
+          "width": 934,
+          "height": 590
+        },
+        {
+          "id": "p048-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p048-1.webp",
+          "width": 312,
+          "height": 118
+        },
+        {
+          "id": "p048-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p048-2.webp",
+          "width": 312,
+          "height": 117
+        },
+        {
+          "id": "p048-3",
+          "kind": "image",
+          "src": "matematika-2-p2/p048-3.webp",
+          "width": 746,
+          "height": 45
+        }
+      ],
+      "cards": [
+        {
+          "title": "Xaritada masofa",
+          "body": "Xaritada shaharlar orasidagi masofani chizg‘ich bilan santimetr va millimetrlarda o‘lchash mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Savollarga xarita bo‘yicha javob bering."
+            }
+          ],
+          "figures": [
+            "p047-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8870e23c8239c447c0eaae8cc4a90f977e814f3a38b2dfd9c888b6e242b54773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Millimetrlar bilan qo‘shish va ayirish",
+          "body": "$6$ dm $7$ cm $3$ mm $+ 2$ dm $8$ cm $4$ mm $= 9$ dm $5$ cm $7$ mm.\n\n$7$ dm $5$ cm $3$ mm $- 2$ dm $6$ cm $8$ mm $= 4$ dm $8$ cm $5$ mm.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Qo‘shish amalini namuna bo‘yicha bajaring."
+            }
+          ],
+          "figures": [
+            "p048-1",
+            "p048-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Millimetrlarda hisoblaymiz",
+          "problem": "$35$ cm $6$ mm $+ 4$ dm $28$ mm ni hisoblang.",
+          "steps": [
+            "$35$ cm $6$ mm $= 356$ mm.",
+            "$4$ dm $28$ mm $= 428$ mm.",
+            "$356 + 428 = 784$ mm."
+          ],
+          "answer": "784 mm",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Komponentlarni millimetrlarda ifodalang va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8870e23c8239c447c0eaae8cc4a90f977e814f3a38b2dfd9c888b6e242b54773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p2-22-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi xaritada qaysi shaharlar bir-biridan uzoqroq?",
+          "figure": "p047-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Guliston va Navoiy"
+            },
+            {
+              "id": "o2",
+              "label": "Toshkent va Farg‘ona"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkala juftlik bir xil masofada"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Guliston bilan Navoiy orasidagi masofa kattaroq.",
+            "incorrect": "Yana bir bor qarang: Xaritada Toshkent bilan Farg‘ona yaqin turibdi."
+          },
+          "solution": [
+            "Xaritada Toshkent bilan Farg‘ona yaqin turibdi.",
+            "Guliston bilan Navoiy orasidagi masofa kattaroq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Qaysi biri bir-biridan uzoqroqda joylashgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8870e23c8239c447c0eaae8cc4a90f977e814f3a38b2dfd9c888b6e242b54773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi xaritada qaysi shahar Nukusga yaqinroq?",
+          "figure": "p047-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Mo‘ynoq"
+            },
+            {
+              "id": "o2",
+              "label": "Xiva"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasi bir xil masofada"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xiva Nukusdan uzoqroq pastda.",
+            "incorrect": "Yana bir bor qarang: Mo‘ynoq Nukusdan biroz yuqorida."
+          },
+          "solution": [
+            "Mo‘ynoq Nukusdan biroz yuqorida.",
+            "Xiva Nukusdan uzoqroq pastda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Shaharlarning qaysi biri Nukusga yaqinroq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8870e23c8239c447c0eaae8cc4a90f977e814f3a38b2dfd9c888b6e242b54773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Millimetrlarda hisoblang: 7 dm 43 mm − 21 cm 7 mm",
+          "answer": {
+            "type": "number",
+            "value": "526"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $743 - 217 = 526$ mm.",
+            "incorrect": "Yana bir bor qarang: $7$ dm $43$ mm $= 743$ mm, $21$ cm $7$ mm $= 217$ mm."
+          },
+          "solution": [
+            "$7$ dm $43$ mm $= 743$ mm, $21$ cm $7$ mm $= 217$ mm.",
+            "$743 - 217 = 526$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Komponentlarni millimetrlarda ifodalang va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8870e23c8239c447c0eaae8cc4a90f977e814f3a38b2dfd9c888b6e242b54773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Millimetrlarda hisoblang: 8 dm 3 mm − 5 cm 6 mm",
+          "answer": {
+            "type": "number",
+            "value": "747"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $803 - 56 = 747$ mm.",
+            "incorrect": "Yana bir bor qarang: $803 - 56 = 747$ mm."
+          },
+          "solution": [
+            "$803 - 56 = 747$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Komponentlarni millimetrlarda ifodalang va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8870e23c8239c447c0eaae8cc4a90f977e814f3a38b2dfd9c888b6e242b54773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 dm 6 cm 4 mm + 1 dm 7 cm 9 mm — natijani millimetrlarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "743"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $564 + 179 = 743$ mm, ya’ni $7$ dm $4$ cm $3$ mm.",
+            "incorrect": "Yana bir bor qarang: $564 + 179 = 743$ mm, ya’ni $7$ dm $4$ cm $3$ mm."
+          },
+          "solution": [
+            "$564 + 179 = 743$ mm, ya’ni $7$ dm $4$ cm $3$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Qo‘shish amalini namuna bo‘yicha bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 dm 2 cm 1 mm − 2 dm 5 cm 4 mm — natijani millimetrlarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "467"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $721 - 254 = 467$ mm, ya’ni $4$ dm $6$ cm $7$ mm.",
+            "incorrect": "Yana bir bor qarang: $721 - 254 = 467$ mm, ya’ni $4$ dm $6$ cm $7$ mm."
+          },
+          "solution": [
+            "$721 - 254 = 467$ mm, ya’ni $4$ dm $6$ cm $7$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ayirish amalini namuna"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Lola 22 ta, Malika 31 ta mamlakat poytaxtini biladi. Kim ko‘proq va nechta ko‘p biladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Lola, 9 ta ko‘p"
+            },
+            {
+              "id": "o2",
+              "label": "Malika, 53 ta ko‘p"
+            },
+            {
+              "id": "o3",
+              "label": "Malika, 9 ta ko‘p"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $31 - 22 = 9$.",
+            "incorrect": "Yana bir bor qarang: $31 > 22$."
+          },
+          "solution": [
+            "$31 > 22$.",
+            "$31 - 22 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Lola 22 mamlakatning poytaxtlarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Atlasda O‘zbekistonning 22 ta xaritasi va dunyoning 7 ta kam xaritasi bor. Jami nechta xarita?",
+          "answer": {
+            "type": "number",
+            "value": "37"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22 + 15 = 37$.",
+            "incorrect": "Yana bir bor qarang: Dunyo xaritalari: $22 - 7 = 15$."
+          },
+          "solution": [
+            "Dunyo xaritalari: $22 - 7 = 15$.",
+            "$22 + 15 = 37$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Yangi atlasda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "6 dm 5 cm 3 mm + 2 dm 9 cm 1 mm — natijani millimetrlarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "944"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $653 + 291 = 944$ mm.",
+            "incorrect": "Yana bir bor qarang: $653 + 291 = 944$ mm."
+          },
+          "solution": [
+            "$653 + 291 = 944$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Uzunliklarni millimetrlarda ifodalang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-22-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "9 dm − 23 cm 8 mm — natijani millimetrlarda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "662"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $900 - 238 = 662$ mm.",
+            "incorrect": "Yana bir bor qarang: $900 - 238 = 662$ mm."
+          },
+          "solution": [
+            "$900 - 238 = 662$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Uzunliklarni millimetrlarda ifodalang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p2",
+          "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+          "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+          "pdf_pages": [
+            47,
+            48
+          ],
+          "page_text_sha256": [
+            "8870e23c8239c447c0eaae8cc4a90f977e814f3a38b2dfd9c888b6e242b54773",
+            "0926ab8a36aabdf2d0af75c36163fb7340676d24240cff56bbecd8e0b4f1df2d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p2-23-r1",
+      "sequence": 23,
+      "title": "Siniq chiziqning uzunligi, ko‘pburchakning perimetri",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p049-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p049-1.webp",
+          "width": 429,
+          "height": 240
+        },
+        {
+          "id": "p049-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p049-2.webp",
+          "width": 256,
+          "height": 178
+        },
+        {
+          "id": "p049-3",
+          "kind": "image",
+          "src": "matematika-2-p2/p049-3.webp",
+          "width": 434,
+          "height": 139
+        },
+        {
+          "id": "p049-4",
+          "kind": "image",
+          "src": "matematika-2-p2/p049-4.webp",
+          "width": 751,
+          "height": 207
+        },
+        {
+          "id": "p050-1",
+          "kind": "image",
+          "src": "matematika-2-p2/p050-1.webp",
+          "width": 179,
+          "height": 179
+        },
+        {
+          "id": "p050-2",
+          "kind": "image",
+          "src": "matematika-2-p2/p050-2.webp",
+          "width": 406,
+          "height": 356
+        },
+        {
+          "id": "p050-3",
+          "kind": "image",
+          "src": "matematika-2-p2/p050-3.webp",
+          "width": 323,
+          "height": 167
+        },
+        {
+          "id": "p050-4",
+          "kind": "image",
+          "src": "matematika-2-p2/p050-4.webp",
+          "width": 929,
+          "height": 206
+        }
+      ],
+      "cards": [
+        {
+          "title": "Siniq chiziq",
+          "body": "Siniq chiziq lotin harflari bilan belgilanadi. ABCDE siniq chizig‘i AB, BC, CD, DE bo‘g‘inlardan iborat.\n\nSiniq chiziqning uzunligi — uning bo‘g‘inlari uzunliklari yig‘indisi.",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "uning bo‘g‘inlari uzunligi yig‘indisi"
+            }
+          ],
+          "figures": [
+            "p049-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "2990d51f6f366b222e5203d22be8e54ffb5790247836ddf41d51aa43644e428f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘pburchak va perimetr",
+          "body": "Yopiq siniq chiziq ichki sohasi bilan birga ko‘pburchak deyiladi. Ko‘pburchak barcha tomonlari uzunliklarining yig‘indisi — perimetr.",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Ko‘pburchakning barcha tomonlari uzunliklari yig‘indisi perimetr deb ataladi."
+            }
+          ],
+          "figures": [
+            "p050-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "c7a5df909e90aa873fbfd51a589e7b935ef4ecb113375ca59e467216121eb234"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘lchab ko‘ring",
+          "body": "Daftarga siniq chiziqni chizing, har bir bo‘g‘inni chizg‘ich bilan o‘lchab, uzunliklarni qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Ushbu siniq chiziqlar nimasi bilan farqlanadi?"
+            }
+          ],
+          "figures": [
+            "p049-4",
+            "p050-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "2990d51f6f366b222e5203d22be8e54ffb5790247836ddf41d51aa43644e428f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yugurish yo‘lagi",
+          "problem": "Yo‘lakning uzunligi 900 m. Ma’lum qismlari 168 m, 93 m, 84 m va 197 m. Noma’lum qism necha metr?",
+          "steps": [
+            "Ma’lum qismlar: $168 + 93 + 84 + 197 = 542$ m.",
+            "$900 - 542 = 358$ m."
+          ],
+          "answer": "358 m",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Agar butun yo‘nalishning uzunligi 900 m"
+            }
+          ],
+          "figure": "p050-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "c7a5df909e90aa873fbfd51a589e7b935ef4ecb113375ca59e467216121eb234"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p2-23-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda mixlarga ilingan ipga ikki yuk osilgan. Tortilgan ip qanday chiziqqa o‘xshaydi?",
+          "figure": "p049-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Siniq chiziqqa"
+            },
+            {
+              "id": "o2",
+              "label": "To‘g‘ri chiziqqa"
+            },
+            {
+              "id": "o3",
+              "label": "Doiraga"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir nechta kesmadan iborat — siniq chiziq.",
+            "incorrect": "Yana bir bor qarang: Ip mixlar va yuklar joyida sinadi."
+          },
+          "solution": [
+            "Ip mixlar va yuklar joyida sinadi.",
+            "Bir nechta kesmadan iborat — siniq chiziq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Tortilgan ip qanday shaklga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "2990d51f6f366b222e5203d22be8e54ffb5790247836ddf41d51aa43644e428f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-23-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi ikkinchi siniq chiziq MNP birinchisi ABCD dan nimasi bilan farq qiladi?",
+          "figure": "p049-4",
+          "options": [
+            {
+              "id": "o1",
+              "label": "U to‘g‘ri chiziq"
+            },
+            {
+              "id": "o2",
+              "label": "Uning bo‘g‘inlari yo‘q"
+            },
+            {
+              "id": "o3",
+              "label": "U yopiq: oxiri boshiga tutashgan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! MNP da P nuqtadan M ga yana bo‘g‘in bor — u yopiq.",
+            "incorrect": "Yana bir bor qarang: ABCD ning uchlari A va D tutashmagan."
+          },
+          "solution": [
+            "ABCD ning uchlari A va D tutashmagan.",
+            "MNP da P nuqtadan M ga yana bo‘g‘in bor — u yopiq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Ushbu siniq chiziqlar nimasi bilan farqlanadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "2990d51f6f366b222e5203d22be8e54ffb5790247836ddf41d51aa43644e428f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-23-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yugurishda $x$ o‘g‘il bola, $y$ qiz bola va $t$ o‘qituvchi qatnashdi. $x + y + t$ nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Barcha ishtirokchilar sonini"
+            },
+            {
+              "id": "o2",
+              "label": "Faqat bolalar sonini"
+            },
+            {
+              "id": "o3",
+              "label": "O‘g‘il bolalar qizlardan qancha ko‘pligini"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, hamma ishtirokchilar soni.",
+            "incorrect": "Yana bir bor qarang: Uchala guruh qo‘shilgan."
+          },
+          "solution": [
+            "Uchala guruh qo‘shilgan.",
+            "Demak, hamma ishtirokchilar soni."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Ushbu ifodalar nimani bildiradi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "2990d51f6f366b222e5203d22be8e54ffb5790247836ddf41d51aa43644e428f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-23-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yugurishda $x$ o‘g‘il bola, $y$ qiz bola qatnashdi. $x - y$ nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Barcha bolalar sonini"
+            },
+            {
+              "id": "o2",
+              "label": "O‘g‘il bolalar qizlardan qancha ko‘pligini"
+            },
+            {
+              "id": "o3",
+              "label": "O‘qituvchilar sonini"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma — biri ikkinchisidan qanchaga ko‘pligi.",
+            "incorrect": "Yana bir bor qarang: Ayirma — biri ikkinchisidan qanchaga ko‘pligi."
+          },
+          "solution": [
+            "Ayirma — biri ikkinchisidan qanchaga ko‘pligi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Ushbu ifodalar nimani bildiradi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "2990d51f6f366b222e5203d22be8e54ffb5790247836ddf41d51aa43644e428f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-23-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchakning bir tomoni 34 dm, ikkinchisi undan 5 dm katta, uchinchisi ikkinchisidan 7 dm kichik. Perimetrini toping (dm).",
+          "figure": "p050-3",
+          "answer": {
+            "type": "number",
+            "value": "105"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $34 + 39 + 32 = 105$ dm.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi: $34 + 5 = 39$ dm."
+          },
+          "solution": [
+            "Ikkinchi: $34 + 5 = 39$ dm.",
+            "Uchinchi: $39 - 7 = 32$ dm.",
+            "$34 + 39 + 32 = 105$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Uchburchak bir tomonining uzunligi 34 dm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "c7a5df909e90aa873fbfd51a589e7b935ef4ecb113375ca59e467216121eb234"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-23-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a + b + c$ ni hisoblang, bunda $a = 620$, $b = 117$, $c = 139$.",
+          "answer": {
+            "type": "number",
+            "value": "876"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $737 + 139 = 876$.",
+            "incorrect": "Yana bir bor qarang: $620 + 117 = 737$."
+          },
+          "solution": [
+            "$620 + 117 = 737$.",
+            "$737 + 139 = 876$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Ifodalarning qiymatlarini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "c7a5df909e90aa873fbfd51a589e7b935ef4ecb113375ca59e467216121eb234"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p2-23-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$d - k + c$ ni hisoblang, bunda $d = 783$, $k = 226$, $c = 313$.",
+          "answer": {
+            "type": "number",
+            "value": "870"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $557 + 313 = 870$.",
+            "incorrect": "Yana bir bor qarang: $783 - 226 = 557$."
+          },
+          "solution": [
+            "$783 - 226 = 557$.",
+            "$557 + 313 = 870$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Ifodalarning qiymatlarini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p2",
+              "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+              "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "c7a5df909e90aa873fbfd51a589e7b935ef4ecb113375ca59e467216121eb234"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p2",
+          "file_name": "matematika-2-sinf-2-qism-infoedu.pdf",
+          "sha256": "1acb4fd5b341567a30a91f48dd336fa224bca9717d9b2d6f667e25abef5faefa",
+          "pdf_pages": [
+            49,
+            50
+          ],
+          "page_text_sha256": [
+            "2990d51f6f366b222e5203d22be8e54ffb5790247836ddf41d51aa43644e428f",
+            "c7a5df909e90aa873fbfd51a589e7b935ef4ecb113375ca59e467216121eb234"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
