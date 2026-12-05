@@ -1,0 +1,1761 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "math-uz-g1-p3",
+  "chapter": {
+    "id": "math-1-p3-ch03",
+    "order": 3,
+    "title": "Sonni orttirish va kamaytirishga doir masalalar"
+  },
+  "lessons": [
+    {
+      "key": "math-1-p3-14-r1",
+      "sequence": 14,
+      "title": "«… ta ko‘p» va «… ta kam» masalalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p028-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p028-1.webp",
+          "width": 1062,
+          "height": 251
+        },
+        {
+          "id": "p028-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p028-2.webp",
+          "width": 892,
+          "height": 334
+        },
+        {
+          "id": "p028-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p028-3.webp",
+          "width": 1048,
+          "height": 245
+        },
+        {
+          "id": "p029-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p029-1.webp",
+          "width": 973,
+          "height": 265
+        },
+        {
+          "id": "p029-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p029-2.webp",
+          "width": 529,
+          "height": 265
+        },
+        {
+          "id": "p029-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p029-3.webp",
+          "width": 890,
+          "height": 237
+        }
+      ],
+      "cards": [
+        {
+          "title": "… ta ortiq (+)",
+          "body": "«… ta **ko‘p**» yoki «… ta **ortiq**» — sonni orttiramiz, ya’ni **qo‘shamiz**.\n\nAzizada 6 ta qalam, Umidada 4 ta ko‘p: $6 + 4 = 10$.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Azizaning qalamlaridan 4 ta ko‘p"
+            }
+          ],
+          "figures": [
+            "p028-1",
+            "p028-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "ec3a5d7abb432f5539723eb0f2c2d90d9c0f051e67e2491db4093c620fe6e30a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "… ta kam (−)",
+          "body": "«… ta **kam**» — sonni kamaytiramiz, ya’ni **ayiramiz**.\n\nAzizada 6 ta qalam, Sardorda 2 ta kam: $6 - 2 = 4$.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Azizaning qalamlaridan 2 ta kam"
+            }
+          ],
+          "figures": [
+            "p029-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "cb10a196979713401aa2c27f1b97a4563bad9cde7e98df02d4a48946bedb45a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kitob tokchalari",
+          "problem": "Yuqori tokchada 7 ta darslik bor. Pastki tokchada 4 ta ko‘p. Pastki tokchada nechta darslik bor?",
+          "steps": [
+            "«4 ta ko‘p» — qo‘shamiz.",
+            "$7 + 4 = 11$."
+          ],
+          "answer": "11 ta",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Shkafning yuqori tokchasida 7 ta darslik turibdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "ec3a5d7abb432f5539723eb0f2c2d90d9c0f051e67e2491db4093c620fe6e30a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-14-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Chap qatorda 6 ta stol. O‘ng qatorda bitta kam. O‘ng qatorda nechta stol?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 - 1 = 5$.",
+            "incorrect": "Yana bir bor qarang: «Bitta kam» — ayiramiz."
+          },
+          "solution": [
+            "«Bitta kam» — ayiramiz.",
+            "$6 - 1 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Chap qatorda 6 ta stol bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "cb10a196979713401aa2c27f1b97a4563bad9cde7e98df02d4a48946bedb45a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "38 ni 10 taga orttiring.",
+          "figure": "p029-3",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $38 + 10 = 48$.",
+            "incorrect": "Yana bir bor qarang: $38 + 10 = 48$."
+          },
+          "solution": [
+            "$38 + 10 = 48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Sonlarni 10 taga orttiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "cb10a196979713401aa2c27f1b97a4563bad9cde7e98df02d4a48946bedb45a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-14-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "63 ni 10 taga kamaytiring.",
+          "figure": "p029-3",
+          "answer": {
+            "type": "number",
+            "value": "53"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $63 - 10 = 53$.",
+            "incorrect": "Yana bir bor qarang: $63 - 10 = 53$."
+          },
+          "solution": [
+            "$63 - 10 = 53$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Sonlarni 10 taga kamaytiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "cb10a196979713401aa2c27f1b97a4563bad9cde7e98df02d4a48946bedb45a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi rasmda 6 ta kompyuter, ikkinchisida 2 ta ko‘p. Ikkinchi rasmda nechta?",
+          "figure": "p028-2",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + 2 = 8$.",
+            "incorrect": "Yana bir bor qarang: $6 + 2 = 8$."
+          },
+          "solution": [
+            "$6 + 2 = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Azizaning qalamlaridan 4 ta ko‘p"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "ec3a5d7abb432f5539723eb0f2c2d90d9c0f051e67e2491db4093c620fe6e30a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-14-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bo‘sh katakka mos rangli katakdagi sondan 1 ta katta son yoziladi. 92 ning yonidagi bo‘sh katakka qaysi son?",
+          "figure": "p029-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "93"
+            },
+            {
+              "id": "o2",
+              "label": "91"
+            },
+            {
+              "id": "o3",
+              "label": "102"
+            },
+            {
+              "id": "o4",
+              "label": "82"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $92 + 1 = 93$.",
+            "incorrect": "Yana bir bor qarang: 1 ta katta — 1 qo‘shamiz."
+          },
+          "solution": [
+            "1 ta katta — 1 qo‘shamiz.",
+            "$92 + 1 = 93$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Har bir bo‘sh katakka uning rangiga mos katakdagi sondan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "cb10a196979713401aa2c27f1b97a4563bad9cde7e98df02d4a48946bedb45a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-14-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sardorning qalamlari Azizanikidan 2 ta kam» bo‘lsa, qaysi amal bajariladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qo‘shish"
+            },
+            {
+              "id": "o2",
+              "label": "Ayirish"
+            },
+            {
+              "id": "o3",
+              "label": "Hech qanday"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! «Kam» — ayiramiz.",
+            "incorrect": "Yana bir bor qarang: «Kam» — ayiramiz."
+          },
+          "solution": [
+            "«Kam» — ayiramiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Sardorning qalamlari esa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "cb10a196979713401aa2c27f1b97a4563bad9cde7e98df02d4a48946bedb45a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            28,
+            29
+          ],
+          "page_text_sha256": [
+            "ec3a5d7abb432f5539723eb0f2c2d90d9c0f051e67e2491db4093c620fe6e30a",
+            "cb10a196979713401aa2c27f1b97a4563bad9cde7e98df02d4a48946bedb45a6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p3-15-r1",
+      "sequence": 15,
+      "title": "Sonni bir necha birlikka orttirish va kamaytirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p030-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p030-1.webp",
+          "width": 1062,
+          "height": 315
+        },
+        {
+          "id": "p030-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p030-2.webp",
+          "width": 973,
+          "height": 145
+        },
+        {
+          "id": "p030-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p030-3.webp",
+          "width": 851,
+          "height": 285
+        },
+        {
+          "id": "p031-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p031-1.webp",
+          "width": 862,
+          "height": 154
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qanday son?",
+          "body": "«52 dan 17 ta ortiq» — $52 + 17 = 69$.\n\n«49 dan 18 ta kam» — $49 - 18 = 31$.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Bu son 52 dan 17 ta ortiq"
+            }
+          ],
+          "figures": [
+            "p030-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "54730795956f98618c9777f054b724564344a22589f9127ad4206ea5c58b1dcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘sish va kamayish",
+          "body": "O‘sish tartibi: 1, 3, 5, 7, 9 — har bir keyingi son **2 taga ortadi**.\n\nKamayish tartibi: 25, 20, 15, 10, 5 — har bir keyingi son **5 taga kamayadi**.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Sonlarni o'sish tartibida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "b42696559c1dfb242c7263e8a4d4981e51f5eca43382a33fdfec408422c25773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Murakkab topshiriqlar",
+          "problem": "Bolalar 10 ta sodda va ulardan 3 ta kam murakkab topshiriqni bajardi. Nechta murakkab topshiriq bajarilgan?",
+          "steps": [
+            "«3 ta kam» — ayiramiz.",
+            "$10 - 3 = 7$."
+          ],
+          "answer": "7 ta",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Bolalar 10 ta sodda va ulardan 3 ta kam murakkab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "b42696559c1dfb242c7263e8a4d4981e51f5eca43382a33fdfec408422c25773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-15-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tanlovda 15 nafar qiz qatnashdi. O‘g‘il bolalar 4 nafar kam. Nechta o‘g‘il bola?",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 - 4 = 11$.",
+            "incorrect": "Yana bir bor qarang: $15 - 4 = 11$."
+          },
+          "solution": [
+            "$15 - 4 = 11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "tanlovida 15 nafar qiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "b42696559c1dfb242c7263e8a4d4981e51f5eca43382a33fdfec408422c25773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bu son 70 dan 20 ta ortiq. Qaysi son?",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $70 + 20 = 90$.",
+            "incorrect": "Yana bir bor qarang: $70 + 20 = 90$."
+          },
+          "solution": [
+            "$70 + 20 = 90$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Bu son 70 dan 20 ta ortiq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "54730795956f98618c9777f054b724564344a22589f9127ad4206ea5c58b1dcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-15-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bu son 49 dan 18 ta kam. Qaysi son?",
+          "answer": {
+            "type": "number",
+            "value": "31"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $49 - 18 = 31$.",
+            "incorrect": "Yana bir bor qarang: $49 - 18 = 31$."
+          },
+          "solution": [
+            "$49 - 18 = 31$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Bu son 49 dan 18 ta kam"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "54730795956f98618c9777f054b724564344a22589f9127ad4206ea5c58b1dcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘garakda 14 bola. O‘g‘il bolalar qizlardan ko‘p. Qizlar ko‘pi bilan necha nafar bo‘lishi mumkin?",
+          "figure": "p030-2",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qizlar 7 dan kam: ko‘pi bilan 6 ($8 + 6 = 14$).",
+            "incorrect": "Yana bir bor qarang: $14 = 7 + 7$ bo‘lsa, teng bo‘lib qoladi."
+          },
+          "solution": [
+            "$14 = 7 + 7$ bo‘lsa, teng bo‘lib qoladi.",
+            "Qizlar 7 dan kam: ko‘pi bilan 6 ($8 + 6 = 14$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Informatika to‘garagiga 14 nafar bola qatnashadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "54730795956f98618c9777f054b724564344a22589f9127ad4206ea5c58b1dcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-15-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Xabardagi ortiqcha belgilarni olib tashlang: «!7A23V9%V61A5?L// >O‘(6Y4L54A-, 9K*E%2Y1>I<5N2! #S68O‘1 Y1@L!5A?.»",
+          "figure": "p031-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "AVVAL SO‘YLA, KEYIN O‘YLA"
+            },
+            {
+              "id": "o2",
+              "label": "AVVAL O‘YLA, KEYIN SO‘YLA"
+            },
+            {
+              "id": "o3",
+              "label": "OLDIN O‘QI, KEYIN YOZ"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Faqat harflarni o‘qiymiz: A V V A L, O‘ Y L A, K E Y I N, S O‘ Y L A.",
+            "incorrect": "Yana bir bor qarang: Faqat harflarni o‘qiymiz: A V V A L, O‘ Y L A, K E Y I N, S O‘ Y L A."
+          },
+          "solution": [
+            "Faqat harflarni o‘qiymiz: A V V A L, O‘ Y L A, K E Y I N, S O‘ Y L A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Shu xabarni o‘qiy olasizmi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "b42696559c1dfb242c7263e8a4d4981e51f5eca43382a33fdfec408422c25773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-15-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "5, 20, 25, 15, 10 ni kamayish tartibida yozsak, har bir keyingi son qanchaga kamayadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "5 ga"
+            },
+            {
+              "id": "o2",
+              "label": "10 ga"
+            },
+            {
+              "id": "o3",
+              "label": "1 ga"
+            },
+            {
+              "id": "o4",
+              "label": "15 ga"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har safar 5 ga kamayadi.",
+            "incorrect": "Yana bir bor qarang: 25, 20, 15, 10, 5."
+          },
+          "solution": [
+            "25, 20, 15, 10, 5.",
+            "Har safar 5 ga kamayadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Sonlarni kamayish tartibida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "b42696559c1dfb242c7263e8a4d4981e51f5eca43382a33fdfec408422c25773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-15-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$17 - 8 = ?$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "11"
+            },
+            {
+              "id": "o2",
+              "label": "8"
+            },
+            {
+              "id": "o3",
+              "label": "10"
+            },
+            {
+              "id": "o4",
+              "label": "9"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17 - 7 = 10$, yana 1 — 9.",
+            "incorrect": "Yana bir bor qarang: $17 - 7 = 10$, yana 1 — 9."
+          },
+          "solution": [
+            "$17 - 7 = 10$, yana 1 — 9."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "9. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "b42696559c1dfb242c7263e8a4d4981e51f5eca43382a33fdfec408422c25773"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "54730795956f98618c9777f054b724564344a22589f9127ad4206ea5c58b1dcd",
+            "b42696559c1dfb242c7263e8a4d4981e51f5eca43382a33fdfec408422c25773"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p3-16-r1",
+      "sequence": 16,
+      "title": "Orttirish va kamaytirish: sxemalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p032-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p032-1.webp",
+          "width": 1034,
+          "height": 293
+        },
+        {
+          "id": "p032-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p032-2.webp",
+          "width": 931,
+          "height": 195
+        },
+        {
+          "id": "p032-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p032-3.webp",
+          "width": 945,
+          "height": 381
+        },
+        {
+          "id": "p032-4",
+          "kind": "image",
+          "src": "matematika-1-p3/p032-4.webp",
+          "width": 803,
+          "height": 201
+        },
+        {
+          "id": "p033-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p033-1.webp",
+          "width": 1001,
+          "height": 418
+        },
+        {
+          "id": "p033-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p033-2.webp",
+          "width": 509,
+          "height": 84
+        },
+        {
+          "id": "p033-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p033-3.webp",
+          "width": 923,
+          "height": 187
+        }
+      ],
+      "cards": [
+        {
+          "title": "Shart bo‘yicha",
+          "body": "O‘g‘il bolalar — 18 ta doira, qiz bolalar — 3 ta kam.\n\nQiz bolalar: $18 - 3 = 15$ ta doira.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Sonni orttirish va kamaytirishga doir masalalar"
+            }
+          ],
+          "figures": [
+            "p032-1",
+            "p032-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "71ff8c86a0d9728fda926c9156cb8368c743b8e2d36dbd27dfe831ca3695dea3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Katakchalar xaritasi",
+          "body": "Jadvalda: yuqoriga — $-10$, pastga — $+10$, chapga — $-1$, o‘ngga — $+1$.\n\n74 ning tepasida 64, o‘ng tomonida 75 turadi.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Keyingi ikkita sonni yozing"
+            }
+          ],
+          "figures": [
+            "p033-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "64c5668885110d8595b495a50954502279c335eaa3fa49f1f2f5c6668f880108"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Albomdagi suratlar",
+          "problem": "Azizaning albomida 24 ta, Madinanikida 4 ta ko‘p surat bor. Madinada nechta surat?",
+          "steps": [
+            "«4 ta ko‘p» — qo‘shamiz.",
+            "$24 + 4 = 28$."
+          ],
+          "answer": "28 ta",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Azizaning albomida 24 ta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "64c5668885110d8595b495a50954502279c335eaa3fa49f1f2f5c6668f880108"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-16-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qizil — 6 ta katakcha, ko‘k — 10 ta ko‘p. Ko‘k nechta katakcha?",
+          "figure": "p032-3",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + 10 = 16$.",
+            "incorrect": "Yana bir bor qarang: $6 + 10 = 16$."
+          },
+          "solution": [
+            "$6 + 10 = 16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Sonni orttirish va kamaytirishga doir masalalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "71ff8c86a0d9728fda926c9156cb8368c743b8e2d36dbd27dfe831ca3695dea3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kompyuterlar zanjiri: 50 → $+10$ → $+20$ → $-40$ → $+30$ → $-10$ → $+40$. Oxirgi kompyuter qaysi sonni oladi?",
+          "figure": "p032-4",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 + 40 = 100$.",
+            "incorrect": "Yana bir bor qarang: 60, 80, 40, 70, 60."
+          },
+          "solution": [
+            "60, 80, 40, 70, 60.",
+            "$60 + 40 = 100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Sonni orttirish va kamaytirishga doir masalalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "71ff8c86a0d9728fda926c9156cb8368c743b8e2d36dbd27dfe831ca3695dea3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-16-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1, 5, 2, 6, 3, 7, … Keyingi son qaysi?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingisi — 4.",
+            "incorrect": "Yana bir bor qarang: Ikki qator aralashgan: 1, 2, 3, … va 5, 6, 7, …"
+          },
+          "solution": [
+            "Ikki qator aralashgan: 1, 2, 3, … va 5, 6, 7, …",
+            "Keyingisi — 4."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Keyingi ikkita sonni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "64c5668885110d8595b495a50954502279c335eaa3fa49f1f2f5c6668f880108"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "10, 90, 11, 89, 12, 88, … Keyingi son qaysi?",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingisi — 13.",
+            "incorrect": "Yana bir bor qarang: Bir qator ortadi: 10, 11, 12, …"
+          },
+          "solution": [
+            "Bir qator ortadi: 10, 11, 12, …",
+            "Keyingisi — 13."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Keyingi ikkita sonni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "64c5668885110d8595b495a50954502279c335eaa3fa49f1f2f5c6668f880108"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-16-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Misollarni yeching: E 22 − 20 + 3, R 66 + 2 − 60, P 49 − 30 − 10, I 14 − 12 + 1, N 45 − 41 + 6, T 13 + 14 − 20. Javoblar: 9, 8, 3, 10, 7, 5, 8. Qaysi so‘z?",
+          "figure": "p033-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "PRINTER"
+            },
+            {
+              "id": "o2",
+              "label": "PRINT"
+            },
+            {
+              "id": "o3",
+              "label": "TERMIN"
+            },
+            {
+              "id": "o4",
+              "label": "REPTIN"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 9 8 3 10 7 5 8 → P R I N T E R.",
+            "incorrect": "Yana bir bor qarang: E = 5, R = 8, P = 9, I = 3, N = 10, T = 7."
+          },
+          "solution": [
+            "E = 5, R = 8, P = 9, I = 3, N = 10, T = 7.",
+            "9 8 3 10 7 5 8 → P R I N T E R."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Misollarni yeching va yashiringan so'zni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "64c5668885110d8595b495a50954502279c335eaa3fa49f1f2f5c6668f880108"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-16-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qatordagi shakllar qanday tartibda almashadi?",
+          "figure": "p033-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Rangi o‘zgaradi"
+            },
+            {
+              "id": "o2",
+              "label": "O‘lchami kattalashadi"
+            },
+            {
+              "id": "o3",
+              "label": "Uchburchak har safar burilib turadi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir kvadratdagi uchburchak boshqa tomonga qaragan.",
+            "incorrect": "Yana bir bor qarang: Har bir kvadratdagi uchburchak boshqa tomonga qaragan."
+          },
+          "solution": [
+            "Har bir kvadratdagi uchburchak boshqa tomonga qaragan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Bo‘sh kvadratga kerakli shaklni chizib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "64c5668885110d8595b495a50954502279c335eaa3fa49f1f2f5c6668f880108"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            32,
+            33
+          ],
+          "page_text_sha256": [
+            "71ff8c86a0d9728fda926c9156cb8368c743b8e2d36dbd27dfe831ca3695dea3",
+            "64c5668885110d8595b495a50954502279c335eaa3fa49f1f2f5c6668f880108"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p3-17-r1",
+      "sequence": 17,
+      "title": "Orttirish va kamaytirish: masalalar yechish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p034-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p034-1.webp",
+          "width": 1034,
+          "height": 259
+        },
+        {
+          "id": "p034-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p034-2.webp",
+          "width": 557,
+          "height": 235
+        },
+        {
+          "id": "p034-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p034-3.webp",
+          "width": 945,
+          "height": 334
+        },
+        {
+          "id": "p035-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p035-1.webp",
+          "width": 904,
+          "height": 173
+        },
+        {
+          "id": "p035-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p035-2.webp",
+          "width": 959,
+          "height": 168
+        },
+        {
+          "id": "p035-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p035-3.webp",
+          "width": 945,
+          "height": 56
+        },
+        {
+          "id": "p035-4",
+          "kind": "image",
+          "src": "matematika-1-p3/p035-4.webp",
+          "width": 945,
+          "height": 168
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ikki son sxemasi",
+          "body": "Birinchi son 12, ikkinchisi 7 ta ortiq: $12 + 7 = 19$.\n\nBirinchi son 46, ikkinchisi 13 ta kam: $46 - 13 = 33$.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Birinchi son 12 ga teng"
+            }
+          ],
+          "figures": [
+            "p034-1",
+            "p034-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "77b0441d45c52c521a52887511a1797ed9f8a892ae92b15cdf134fe4e19ba6a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Katta son, kichik son, ayirma",
+          "body": "Katta son − kichik son = ayirma.\n\nKatta son − ayirma = kichik son.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Sonni orttirish va kamaytirishga doir masalalar"
+            }
+          ],
+          "figures": [
+            "p034-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "77b0441d45c52c521a52887511a1797ed9f8a892ae92b15cdf134fe4e19ba6a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Videorolik",
+          "problem": "Gidning surat haqidagi hikoyasi 12 minut. Videorolik 5 minut kam davom etadi. Videorolik necha minut?",
+          "steps": [
+            "«5 minut kam» — ayiramiz.",
+            "$12 - 5 = 7$."
+          ],
+          "answer": "7 minut",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Gidning surat haqidagi hikoyasi 12 minut"
+            }
+          ],
+          "figure": "p035-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "981d9cc1d66f87d0696725dfb3465ac91508fc8af88be424d4031de43c1e53e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-17-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sardorda 14 ta to‘rt baho, besh baho 3 ta ko‘p. Nechta besh baho bor?",
+          "answer": {
+            "type": "number",
+            "value": "17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $14 + 3 = 17$.",
+            "incorrect": "Yana bir bor qarang: $14 + 3 = 17$."
+          },
+          "solution": [
+            "$14 + 3 = 17$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Sardorning kundaligida 14 ta to‘rt baho bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "981d9cc1d66f87d0696725dfb3465ac91508fc8af88be424d4031de43c1e53e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-17-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "72 soni 2 ta birlikka orttirilsa, qanday son hosil bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "74"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72 + 2 = 74$.",
+            "incorrect": "Yana bir bor qarang: $72 + 2 = 74$."
+          },
+          "solution": [
+            "$72 + 2 = 74$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Sonni orttirish va kamaytirishga doir masalalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "77b0441d45c52c521a52887511a1797ed9f8a892ae92b15cdf134fe4e19ba6a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-17-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "61 soni 3 ta o‘nlikka kamaytirilsa, qanday son hosil bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "31"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $61 - 30 = 31$.",
+            "incorrect": "Yana bir bor qarang: 3 o‘nlik — 30."
+          },
+          "solution": [
+            "3 o‘nlik — 30.",
+            "$61 - 30 = 31$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Sonni orttirish va kamaytirishga doir masalalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "77b0441d45c52c521a52887511a1797ed9f8a892ae92b15cdf134fe4e19ba6a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-17-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Olma + olma + olma = 9, olma + nok + nok = 17. Olma + nok + olma = ?",
+          "figure": "p034-1",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 + 7 + 3 = 13$.",
+            "incorrect": "Yana bir bor qarang: Olma — 3."
+          },
+          "solution": [
+            "Olma — 3.",
+            "$3 + 2 \\cdot$ nok $= 17$ → nok — 7.",
+            "$3 + 7 + 3 = 13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Sonni orttirish va kamaytirishga doir masalalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "77b0441d45c52c521a52887511a1797ed9f8a892ae92b15cdf134fe4e19ba6a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-17-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$40 + \\square = 75$",
+          "figure": "p035-4",
+          "answer": {
+            "type": "number",
+            "value": "35"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $75 - 40 = 35$.",
+            "incorrect": "Yana bir bor qarang: $75 - 40 = 35$."
+          },
+          "solution": [
+            "$75 - 40 = 35$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Tushirib qoldirilgan sonlarni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "981d9cc1d66f87d0696725dfb3465ac91508fc8af88be424d4031de43c1e53e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-17-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "1 + 2, 2 + 3, 3 + 4, 4 + 5, 5 + 6, … Keyingi ifoda va uning qiymati?",
+          "figure": "p035-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$6 + 6 = 12$"
+            },
+            {
+              "id": "o2",
+              "label": "$5 + 7 = 12$"
+            },
+            {
+              "id": "o3",
+              "label": "$6 + 7 = 13$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + 7 = 13$.",
+            "incorrect": "Yana bir bor qarang: Ikkala qo‘shiluvchi 1 taga ortadi."
+          },
+          "solution": [
+            "Ikkala qo‘shiluvchi 1 taga ortadi.",
+            "$6 + 7 = 13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Keyingi ifodani yozing va uning qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "981d9cc1d66f87d0696725dfb3465ac91508fc8af88be424d4031de43c1e53e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-17-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Namuna: 38 ning chapida 37, o‘ngida 39, tepasida 28, pastida 48. 21 ning tepasida qaysi son?",
+          "figure": "p035-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "31"
+            },
+            {
+              "id": "o2",
+              "label": "20"
+            },
+            {
+              "id": "o3",
+              "label": "11"
+            },
+            {
+              "id": "o4",
+              "label": "22"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $21 - 10 = 11$.",
+            "incorrect": "Yana bir bor qarang: Tepasi — 10 ta kam."
+          },
+          "solution": [
+            "Tepasi — 10 ta kam.",
+            "$21 - 10 = 11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Bo‘sh katakchalarni namuna bo‘yicha to‘ldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "981d9cc1d66f87d0696725dfb3465ac91508fc8af88be424d4031de43c1e53e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            34,
+            35
+          ],
+          "page_text_sha256": [
+            "77b0441d45c52c521a52887511a1797ed9f8a892ae92b15cdf134fe4e19ba6a0",
+            "981d9cc1d66f87d0696725dfb3465ac91508fc8af88be424d4031de43c1e53e6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
