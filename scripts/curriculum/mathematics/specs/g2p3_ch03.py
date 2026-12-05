@@ -419,4 +419,199 @@ lesson(
             ["$7 \\cdot 6 = 42$ cm²."], 88, "Tomonlari 7 cm va 6 cm bo‘lgan to g ri to‘rtburchak yasang."),
     ])
 
+
+# 113-mavzu ------------------------------------------------------------
+lesson(
+    "Ko‘paytirish jadvali",
+    figures=B.figs(89, 90),
+    cards=[
+        card("Jadvaldagi manzil",
+             "Jadvaldagi har bir katakning manzili bor: avval satr raqami, keyin ustun raqami. Masalan, yashil beshburchakning manzili — (5; 7): 5-satr, 7-ustun.",
+             89, "Jadvalda har bir belgining manzili bor.", figs=[one(89, 2)]),
+        card("Ko‘paytirish jadvali",
+             "Ko‘paytirish jadvalida satr va ustun kesishgan katakda ularning ko‘paytmasi turadi. Masalan, 4-satr va 5-ustun kesishmasida $5 \\cdot 4 = 20$.\n\n"
+             "Jadvaldan bo‘lish ham topiladi: 5-ustunda 20 ni topib, satr raqamiga qaraymiz — $20 : 5 = 4$.",
+             90, "Yodda saqlash qulay bo‘lishi uchun ko‘paytirish jadvali quyidagi ko‘rinishda yoziladi:",
+             figs=[one(90, 1), one(90, 2)]),
+    ],
+    examples=[
+        ex("Jadvaldan bo‘lish",
+           "Ko‘paytirish jadvali yordamida $56 : 7$ ni toping.",
+           ["7-ustundan 56 ni topamiz.", "56 soni 8-satrda turibdi: $7 \\cdot 8 = 56$.", "Demak, $56 : 7 = 8$."],
+           "8", 90, "Ko‘paytirish jadvali yordamida hisoblang:"),
+    ],
+    qs=[
+        num("Rasmdagi 4×4 sehrli kvadratda har bir satr va ustun yig‘indisi 110. Uchinchi satr: 35, 21, ?, 32. Bo‘sh katakka qaysi son yoziladi?", "22",
+            ["$35 + 21 + 32 = 88$.", "$110 - 88 = 22$."], 89, "Jadval, qator, ustun.", fig=one(89, 1)),
+        num("Rasmdagi sehrli kvadratda (yig‘indi 110) uchinchi ustun: 29, ?, 22, 25. Bo‘sh katakka qaysi son yoziladi?", "34",
+            ["$29 + 22 + 25 = 76$.", "$110 - 76 = 34$."], 89, "Jadval, qator, ustun.", fig=one(89, 1)),
+        ch("Rasmdagi jadvalda (2; 1) manzilda qaysi belgi turibdi?", ["Tomchi", "Uchburchak", "Quyosh", "Kitob"],
+           ["2-satr va 1-ustun kesishmasida tomchi bor."], 89, "Jadvalda har bir belgining manzili bor.", fig=one(89, 2)),
+        ch("Rasmdagi jadvalda kitobning manzili qanday?", ["(5; 4)", "(4; 5)", "(6; 2)", "(7; 3)"],
+           ["Kitob 5-satr va 4-ustunda turibdi: (5; 4)."], 89, "Jadvalda har bir belgining manzili bor.", fig=one(89, 2)),
+        num("Rasmdagi jadvalning qaysi satrida birorta ham belgi yo‘q?", "4",
+            ["1, 2, 3, 5, 6, 7-satrlarda belgilar bor.", "4-satr bo‘sh."], 89, "birorta ham belgi yo‘q?", fig=one(89, 2)),
+        num("Ko‘p qavatli uyda 6 ta yo‘lak, har bir yo‘lakda 8 tadan xonadon bor. Uyda nechta xonadon bor?", "48",
+            ["$8 \\cdot 6 = 48$."], 89, "Ko‘p qavatli uyda 6 ta yo‘lak va har bir yo‘lakda 8 tadan xonadon bor."),
+        num("Hamid 5 ming so‘mlik 6 ta kupyur oldi. U necha ming so‘m oldi?", "30",
+            ["$5 \\cdot 6 = 30$."], 89, "Hamid 5 ming so‘mlik 6 ta kupyur oldi."),
+        num("Tumanda 83 ta 5 qavatli uy, 9 qavatli uylar esa 18 ta kam qurildi. Hammasi bo‘lib nechta uy qurilgan?", "148",
+            ["9 qavatli: $83 - 18 = 65$.", "Hammasi: $83 + 65 = 148$."], 90, "Bu tumanda hammasi bo‘lib nechta uy qurilgan?"),
+        ch("Ko‘paytirish jadvali yordamida hisoblang: $42 : 6$ va $81 : 9$.", ["7 va 9", "6 va 9", "7 va 8", "8 va 9"],
+           ["$6 \\cdot 7 = 42$, demak $42 : 6 = 7$.", "$9 \\cdot 9 = 81$, demak $81 : 9 = 9$."], 90, "Ko‘paytirish jadvali yordamida hisoblang:"),
+        num("Tomonlari 7 cm va 5 cm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha santimetr?", "24",
+            ["$(7 + 5) \\cdot 2 = 24$ cm."], 90, "tomonlari 7 cm va 5 cm bo‘lgan to‘g‘ri to‘rtburchak yasang."),
+    ])
+
+# 114-mavzu ------------------------------------------------------------
+lesson(
+    "Bo‘lish bilan ko‘paytirish orasidagi bog‘lanish",
+    figures=B.figs(91, 92),
+    cards=[
+        card("Teskari operatsiyalar",
+             "Ko‘paytirish va bo‘lish — bir-biriga teskari operatsiyalar. Qo‘shish va ayirish ham shunday.\n\n"
+             "$7 \\cdot 8 = 56$ bo‘lsa, $56 : 8 = 7$ va $56 : 7 = 8$.\n\n"
+             "$76 + 43 = 119$ bo‘lsa, $119 - 76 = 43$ va $119 - 43 = 76$.",
+             91, "Ko‘paytirish va bo‘lish - bir-biriga teskari operatsiyalar.", figs=[one(91, 2)]),
+        card("Yuqoridan ko‘rinish",
+             "Kublardan yasalgan shaklga tepadan qarang. Oltita tasvirdan qaysi biri shaklning yuqoridan ko‘rinishiga mos keladi?",
+             91, "Bo‘lish, ko‘paytirish, teskari operatsiyalar", figs=[one(91, 1)]),
+        card("Chiqindilar qancha vaqtda chiriydi",
+             "Diagrammada chiqindilarning chirish muddati ko‘rsatilgan: oziq-ovqat qoldiqlari 1–6 haftada, qog‘oz 1–3 oyda, mato 1–3 yilda, rezina etik 50–80 yilda, "
+             "temir idish 50–100 yilda, batareyalar 100 yilda, plastik shisha 450 yilda chiriydi. Tabiatni asrash uchun chiqindini to‘g‘ri tashlang.",
+             92, "Diagrammani o‘rganib chiqing.", figs=[one(92, 2)]),
+    ],
+    examples=[
+        ex("Noma’lum bo‘linuvchi",
+           "$x : 9 = 8$ bo‘lsa, $x$ ni toping.",
+           ["Bo‘linuvchi = bo‘linma · bo‘luvchi.", "$x = 8 \\cdot 9 = 72$.", "Tekshiramiz: $72 : 9 = 8$."],
+           "72", 91, "Noma‘lum kattaliklarni toping."),
+    ],
+    qs=[
+        num("$76 + 43 = 119$. Shunga ko‘ra $119 - 76$ nechaga teng?", "43",
+            ["Ayirish qo‘shishga teskari: $119 - 76 = 43$."], 91, "To‘g‘ri va teskari operatsiyalarni matematik tilda yozing."),
+        ch("Rasmdagi sxemada 19 ga 18 qo‘shildi. Natija nechaga teng va orqaga qaytish uchun qaysi amal kerak?",
+           ["37; 18 ni ayirish", "37; 18 ni qo‘shish", "1; 18 ni ayirish", "37; 19 ni ayirish"],
+           ["$19 + 18 = 37$.", "Qo‘shishga teskari amal — ayirish: $37 - 18 = 19$."], 91,
+           "To‘g‘ri va teskari operatsiyalarni matematik tilda yozing.", fig=one(91, 2)),
+        ch("Rasmdagi sxemada 9 ni 8 ga ko‘paytirdik. Natija nechaga teng va orqaga qaytish uchun qaysi amal kerak?",
+           ["72; 8 ga bo‘lish", "72; 8 ga ko‘paytirish", "17; 8 ni ayirish", "72; 9 ga ko‘paytirish"],
+           ["$9 \\cdot 8 = 72$.", "Ko‘paytirishga teskari amal — bo‘lish: $72 : 8 = 9$."], 91,
+           "To‘g‘ri va teskari operatsiyalarni matematik tilda yozing.", fig=one(91, 2)),
+        num("Noma’lumni toping: $m : 6 = 5$.", "30",
+            ["$m = 5 \\cdot 6 = 30$."], 91, "Noma‘lum kattaliklarni toping."),
+        num("Noma’lumni toping: $z \\cdot 9 = 54$.", "6",
+            ["Ko‘paytuvchi = ko‘paytma : ikkinchi ko‘paytuvchi.", "$z = 54 : 9 = 6$."], 91, "Noma‘lum kattaliklarni toping."),
+        num("Rasmdagi birinchi to‘g‘ri to‘rtburchakning tomonlari 8 cm va 3 cm. Uning yuzi necha kvadrat santimetr?", "24",
+            ["$8 \\cdot 3 = 24$ cm²."], 92, "Noma‘lum kattalikni toping.", fig=one(92, 1)),
+        num("Rasmdagi ikkinchi to‘g‘ri to‘rtburchakning yuzi 45 dm², bir tomoni 5 dm. Ikkinchi tomoni necha detsimetr?", "9",
+            ["$45 : 5 = 9$ dm, chunki $9 \\cdot 5 = 45$."], 92, "Noma‘lum kattalikni toping.", fig=one(92, 1)),
+        num("Rasmdagi uchinchi to‘g‘ri to‘rtburchakning yuzi 28 m², bir tomoni 7 m. Ikkinchi tomoni necha metr?", "4",
+            ["$28 : 7 = 4$ m."], 92, "Noma‘lum kattalikni toping.", fig=one(92, 1)),
+        num("Birinchi ko‘paytuvchi 6, ko‘paytma 54. Ikkinchi ko‘paytuvchi nechaga teng?", "9",
+            ["$54 : 6 = 9$."], 92, "Birinchi ko‘paytuvchi 6, ko‘paytma 54."),
+        num("Son 8 ga bo‘linganda bo‘linmada 7 hosil bo‘ldi. Bo‘linuvchi nechaga teng?", "56",
+            ["$7 \\cdot 8 = 56$."], 92, "8 ga bo‘lgandan keyin bo‘linmada 7 hosil bo‘ladi."),
+    ])
+
+
+# 115-mavzu ------------------------------------------------------------
+lesson(
+    "Bo‘luvchilar va karralilar",
+    figures=B.figs(93, 94),
+    cards=[
+        card("Bo‘luvchilar va karralilar",
+             "Agar $a : b = c$ bo‘lsa, $a$ soni — $b$ sonining karralisi, $b$ soni — $a$ sonining bo‘luvchisi.\n\n"
+             "Masalan, $45 : 9 = 5$: 45 soni 9 ga karrali, 9 soni 45 ning bo‘luvchisi.",
+             93, "a soni - b sonining karralisi."),
+        card("Teng guruhlar",
+             "8 nafar raqqosa qizni teng guruhlarga bo‘lish mumkin: 1 tadan, 2 tadan, 4 tadan yoki 8 tadan. Bular 8 ning bo‘luvchilari.",
+             93, "Har bir guruhda necha nafar qiz bo‘lishi mumkin?", figs=[one(93, 2)]),
+    ],
+    examples=[
+        ex("Tengliklar",
+           "9, 5 va 45 sonlaridan 4 ta tenglik tuzing.",
+           ["$9 \\cdot 5 = 45$, $5 \\cdot 9 = 45$.", "$45 : 9 = 5$, $45 : 5 = 9$.", "45 — 9 va 5 ning karralisi; 9 va 5 — 45 ning bo‘luvchilari."],
+           "$9 \\cdot 5 = 45$, $5 \\cdot 9 = 45$, $45 : 9 = 5$, $45 : 5 = 9$", 93, "9, 5 va 45 sonlaridan foydalanib, 4 ta tenglik yozing."),
+    ],
+    qs=[
+        num("Rasmdagi piramidada har bir katakdagi son ostidagi ikki katak sonlari yig‘indisiga teng (chapdagi namunadagi kabi: $4 + 7 = 11$). Eng yuqorida 56, ikkinchi qatorda ? va 9. Bo‘sh katakda qaysi son?", "47",
+            ["$56 = ? + 9$.", "$56 - 9 = 47$."], 93, "Bo‘sh kataklarni to‘ldiring.", fig=one(93, 1)),
+        num("Rasmdagi piramidada ikkinchi qator: 47 va 9, pastki qator: ?, 1, ?. Pastki chap katakda qaysi son?", "46",
+            ["$47 = ? + 1$.", "$47 - 1 = 46$."], 93, "Bo‘sh kataklarni to‘ldiring.", fig=one(93, 1)),
+        ch("28, 45, 35, 64, 56, 49, 29, 14, 17, 42 sonlaridan qaysilari 7 ga bo‘linadi?",
+           ["28, 35, 56, 49, 14, 42", "28, 45, 35, 56, 49, 14", "35, 64, 56, 49, 17, 42", "28, 35, 56, 29, 14, 42"],
+           ["$28 = 7 \\cdot 4$, $35 = 7 \\cdot 5$, $56 = 7 \\cdot 8$, $49 = 7 \\cdot 7$, $14 = 7 \\cdot 2$, $42 = 7 \\cdot 6$.",
+            "45, 64, 29, 17 sonlari 7 ga bo‘linmaydi."], 93, "sonlar qatoridan 7 ga bo‘linadigan sonlarni"),
+        ch("2, 5, 6, 7, 3, 4, 9, 8 sonlaridan qaysilari 24 ning bo‘luvchilari?",
+           ["2, 6, 3, 4, 8", "2, 5, 6, 3, 4", "2, 6, 7, 4, 8", "3, 4, 6, 8, 9"],
+           ["$24 : 2 = 12$, $24 : 3 = 8$, $24 : 4 = 6$, $24 : 6 = 4$, $24 : 8 = 3$.", "24 soni 5, 7 va 9 ga bo‘linmaydi."], 93,
+           "24 soni bo‘linadigan sonlarni ko‘chirib yozing."),
+        ch("Mahmud “64 soni 7 ga karrali” deydi, Laziz “6 soni 42 ning bo‘luvchisi” deydi. Qaysi biri nohaq?",
+           ["Mahmud", "Laziz", "Ikkalasi ham haq", "Ikkalasi ham nohaq"],
+           ["$7 \\cdot 9 = 63$, $7 \\cdot 10 = 70$ — 64 soni 7 ga bo‘linmaydi.", "$42 : 6 = 7$ — Laziz haq."], 93, "Ulardan qaysi biri nohaq?"),
+        num("Azimning soni 10 dan kichik hamda 2 ga ham, 3 ga ham karrali. Bu qaysi son?", "6",
+            ["2 ga karralilar: 2, 4, 6, 8.", "Ulardan 3 ga ham karralisi — 6."], 94, "Azim: U 10 dan kichik hamda 2 va 3 ga karrali."),
+        num("Suxrobning soni ikki xonali, 9 ga karrali va birinchi raqami 6. Bu qaysi son?", "63",
+            ["9 ga karrali ikki xonali sonlar: 18, 27, 36, 45, 54, 63, 72, 81, 90.", "Birinchi raqami 6 — 63."], 94,
+            "Suxrob: U ikki xonali va 9 ga karrali, uning birinchi raqami 6."),
+        num("Sumalak retseptida 1 kg bug‘doyga 4 kg un qo‘shiladi. 8 kg bug‘doyga necha kilogramm un kerak?", "32",
+            ["$4 \\cdot 8 = 32$ kg."], 94, "8 kg bug‘doyga qancha un kerak boladi?"),
+        num("Sotuvchi 28 ta taqinchoq, 9 ta kam haykalcha, taqinchoq va haykalchalar birgalikda qancha bo‘lsa, shuncha do‘ppi sotdi. Hammasi bo‘lib nechta buyum sotgan?", "94",
+            ["Haykalchalar: $28 - 9 = 19$.", "Do‘ppilar: $28 + 19 = 47$.", "Hammasi: $28 + 19 + 47 = 94$."], 94,
+            "Sotuvchi hammasi bo‘lib nechta buyum sotgan?", fig=one(94, 1)),
+        ch("12, 63, 45, 21, 28, 27, 36, 72 sonlaridan qaysilari 9 ga karrali?",
+           ["63, 45, 27, 36, 72", "12, 63, 45, 27, 36", "63, 45, 21, 36, 72", "45, 27, 28, 36, 72"],
+           ["$63 = 9 \\cdot 7$, $45 = 9 \\cdot 5$, $27 = 9 \\cdot 3$, $36 = 9 \\cdot 4$, $72 = 9 \\cdot 8$.", "12, 21, 28 sonlari 9 ga bo‘linmaydi."], 94,
+           "9 ga karrali sonlarni;"),
+    ])
+
+# 116-mavzu ------------------------------------------------------------
+lesson(
+    "Masalalar yechish (ko‘paytirish jadvali)",
+    figures=B.figs(95, 96),
+    cards=[
+        card("Dam olish turlari so‘rovi",
+             "Diagrammada har bir ustundagi belgilar soni shu dam olish turini tanlagan bolalar soniga teng: tog‘ sayohati 9, kitob o‘qish 8, suzish 6, tabiat qo‘ynida dam olish 7, kompyuter 4.",
+             96, "Savollarga diagramma bo‘yicha javob bering.", figs=[one(96, 1)]),
+        card("Yuz va tomonlar",
+             "To‘g‘ri to‘rtburchakning yuzi = bo‘yi · eni. Yuz va bir tomon ma’lum bo‘lsa, ikkinchi tomonni bo‘lish bilan topamiz: "
+             "ikkinchi tomon = yuz : ma’lum tomon. Masalan, tomonlari 9 cm va 6 cm bo‘lsa, yuzi $9 \\cdot 6 = 54$ cm².",
+             95, "Noma‘lum kattalikni toping."),
+    ],
+    examples=[
+        ex("Kabinalar",
+           "36 nafar sinfdosh tomosha halqasiga keldi. Bitta kabinaga 4 kishi o‘tiradi. Ular nechta kabinani band qiladi?",
+           ["$36 : 4 = 9$, chunki $4 \\cdot 9 = 36$."],
+           "9 ta kabina", 95, "Agar bitta kabinaga 4 kishi o‘tirsa"),
+    ],
+    qs=[
+        num("Rasmdagi sehrli kvadratda har bir satr, ustun va diagonal yig‘indisi 12. Yuqori satr: 5, ?, 7. Bo‘sh katakda qaysi son?", "0",
+            ["$5 + 7 = 12$.", "$12 - 12 = 0$."], 95, "Sehrli kvadratni to‘ldiring.", fig=one(95, 1)),
+        num("Rasmdagi sehrli kvadratda (yig‘indi 12) chap ustun: 5, 6, ?; pastki satr: ?, 8, ?. Markaziy katakda qaysi son?", "4",
+            ["Chap ustun: $12 - 5 - 6 = 1$.", "Pastki satr: $12 - 1 - 8 = 3$.", "O‘ng ustun: $12 - 7 - 3 = 2$.", "O‘rta satr: $12 - 6 - 2 = 4$."], 95,
+            "Sehrli kvadratni to‘ldiring.", fig=one(95, 1)),
+        num("2 ta avtobusning har biriga 34 kishidan o‘tirishdi. Guruhda necha kishi bo‘lgan?", "68",
+            ["$34 \\cdot 2 = 68$."], 95, "Har bir avtobusga 34 kishidan o‘tirishdi."),
+        num("Bitta attraksion 3 ming so‘m. Laziz 8 ta attraksionga necha ming so‘m sarflagan?", "24",
+            ["$3 \\cdot 8 = 24$."], 95, "Laziz 8 ta attraksionga tushishga qancha pul sarflagan?"),
+        num("$x$ ning qiymatini toping: $36 : x = 9$.", "4",
+            ["Bo‘luvchi = bo‘linuvchi : bo‘linma.", "$x = 36 : 9 = 4$."], 95, "x ning tengliklar to‘g‘ri bo‘ladigan qiymatlarini tanlang."),
+        num("Rasmdagi ikkinchi to‘g‘ri to‘rtburchakning yuzi 48 dm², bir tomoni 6 dm. Ikkinchi tomoni necha detsimetr?", "8",
+            ["$48 : 6 = 8$ dm."], 95, "Noma‘lum kattalikni toping.", fig=one(95, 2)),
+        num("Rasmdagi diagramma bo‘yicha eng mashhur dam olish turini necha nafar bola tanlagan?", "9",
+            ["Eng baland ustun — tog‘ sayohati: 9 ta belgi."], 96, "Eng mashhur dam olish turi qaysi?", fig=one(96, 1)),
+        num("Rasmdagi diagramma bo‘yicha so‘rovda necha nafar bola ishtirok etgan?", "34",
+            ["Ustunlar: 9, 8, 6, 7, 4.", "$9 + 8 + 6 + 7 + 4 = 34$."], 96, "Necha nafar bola so‘rovda ishtirok etgan?", fig=one(96, 1)),
+        ch("Hisoblang: N $78 - 8 \cdot 6$, B $9 \cdot 9 - 56$, E $4 \cdot 4 + 11$, K $84 - 7 \cdot 8$, I $7 \cdot 7 - 20$. Qaysi harfning qiymati eng kichik?",
+           ["B (25)", "E (27)", "K (28)", "N (30)"],
+           ["N: $78 - 48 = 30$. B: $81 - 56 = 25$. E: $16 + 11 = 27$.", "K: $84 - 56 = 28$. I: $49 - 20 = 29$.", "Eng kichigi — B: 25."],
+           96, "Hisoblang, sonlarni o‘sib borish tartibida joylashtiring."),
+        ch("Rasmdagi jadvalda har bir o‘yinni o‘z anjomi (to‘pi yoki shaybasi) bilan juftlang va kesishgan kataklardagi harflarni o‘yinlar tartibida (futbol, voleybol, tennis, basketbol, regbi, xokkey) o‘qing. Qaysi so‘z chiqadi?",
+           ["HORDIQ", "HOVLIQ", "DORIQ", "QIRDOH"],
+           ["Futbol — futbol to‘pi: H. Voleybol — voleybol to‘pi: O. Tennis — tennis to‘pi: R.",
+            "Basketbol — basketbol to‘pi: D. Regbi — regbi to‘pi: I. Xokkey — shayba: Q."], 96,
+           "Ustunlar va satrlar kesishgan kataklarda yotgan harflardan so‘z tuzing.", fig=one(96, 2)),
+    ])
+
 finish()

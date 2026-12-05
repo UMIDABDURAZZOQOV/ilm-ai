@@ -4668,6 +4668,2300 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-2-p3-43-r1",
+      "sequence": 43,
+      "title": "Ko‘paytirish jadvali",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p089-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p089-1.webp",
+          "width": 206,
+          "height": 235
+        },
+        {
+          "id": "p089-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p089-2.webp",
+          "width": 729,
+          "height": 424
+        },
+        {
+          "id": "p090-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p090-1.webp",
+          "width": 529,
+          "height": 390
+        },
+        {
+          "id": "p090-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p090-2.webp",
+          "width": 265,
+          "height": 429
+        }
+      ],
+      "cards": [
+        {
+          "title": "Jadvaldagi manzil",
+          "body": "Jadvaldagi har bir katakning manzili bor: avval satr raqami, keyin ustun raqami. Masalan, yashil beshburchakning manzili — (5; 7): 5-satr, 7-ustun.",
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Jadvalda har bir belgining manzili bor."
+            }
+          ],
+          "figures": [
+            "p089-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘paytirish jadvali",
+          "body": "Ko‘paytirish jadvalida satr va ustun kesishgan katakda ularning ko‘paytmasi turadi. Masalan, 4-satr va 5-ustun kesishmasida $5 \\cdot 4 = 20$.\n\nJadvaldan bo‘lish ham topiladi: 5-ustunda 20 ni topib, satr raqamiga qaraymiz — $20 : 5 = 4$.",
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Yodda saqlash qulay bo‘lishi uchun ko‘paytirish jadvali quyidagi ko‘rinishda yoziladi:"
+            }
+          ],
+          "figures": [
+            "p090-1",
+            "p090-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "a911da0e858b2bc7ad74532184e24e393823861d26f4c2c6232d7cc41a08a564"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Jadvaldan bo‘lish",
+          "problem": "Ko‘paytirish jadvali yordamida $56 : 7$ ni toping.",
+          "steps": [
+            "7-ustundan 56 ni topamiz.",
+            "56 soni 8-satrda turibdi: $7 \\cdot 8 = 56$.",
+            "Demak, $56 : 7 = 8$."
+          ],
+          "answer": "8",
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Ko‘paytirish jadvali yordamida hisoblang:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "a911da0e858b2bc7ad74532184e24e393823861d26f4c2c6232d7cc41a08a564"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p3-43-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi 4×4 sehrli kvadratda har bir satr va ustun yig‘indisi 110. Uchinchi satr: 35, 21, ?, 32. Bo‘sh katakka qaysi son yoziladi?",
+          "figure": "p089-1",
+          "answer": {
+            "type": "number",
+            "value": "22"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $110 - 88 = 22$.",
+            "incorrect": "Yana bir bor qarang: $35 + 21 + 32 = 88$."
+          },
+          "solution": [
+            "$35 + 21 + 32 = 88$.",
+            "$110 - 88 = 22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Jadval, qator, ustun."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi sehrli kvadratda (yig‘indi 110) uchinchi ustun: 29, ?, 22, 25. Bo‘sh katakka qaysi son yoziladi?",
+          "figure": "p089-1",
+          "answer": {
+            "type": "number",
+            "value": "34"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $110 - 76 = 34$.",
+            "incorrect": "Yana bir bor qarang: $29 + 22 + 25 = 76$."
+          },
+          "solution": [
+            "$29 + 22 + 25 = 76$.",
+            "$110 - 76 = 34$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Jadval, qator, ustun."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi jadvalda (2; 1) manzilda qaysi belgi turibdi?",
+          "figure": "p089-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Uchburchak"
+            },
+            {
+              "id": "o2",
+              "label": "Quyosh"
+            },
+            {
+              "id": "o3",
+              "label": "Kitob"
+            },
+            {
+              "id": "o4",
+              "label": "Tomchi"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2-satr va 1-ustun kesishmasida tomchi bor.",
+            "incorrect": "Yana bir bor qarang: 2-satr va 1-ustun kesishmasida tomchi bor."
+          },
+          "solution": [
+            "2-satr va 1-ustun kesishmasida tomchi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Jadvalda har bir belgining manzili bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi jadvalda kitobning manzili qanday?",
+          "figure": "p089-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "(4; 5)"
+            },
+            {
+              "id": "o2",
+              "label": "(6; 2)"
+            },
+            {
+              "id": "o3",
+              "label": "(5; 4)"
+            },
+            {
+              "id": "o4",
+              "label": "(7; 3)"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kitob 5-satr va 4-ustunda turibdi: (5; 4).",
+            "incorrect": "Yana bir bor qarang: Kitob 5-satr va 4-ustunda turibdi: (5; 4)."
+          },
+          "solution": [
+            "Kitob 5-satr va 4-ustunda turibdi: (5; 4)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Jadvalda har bir belgining manzili bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi jadvalning qaysi satrida birorta ham belgi yo‘q?",
+          "figure": "p089-2",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 4-satr bo‘sh.",
+            "incorrect": "Yana bir bor qarang: 1, 2, 3, 5, 6, 7-satrlarda belgilar bor."
+          },
+          "solution": [
+            "1, 2, 3, 5, 6, 7-satrlarda belgilar bor.",
+            "4-satr bo‘sh."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "birorta ham belgi yo‘q?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ko‘p qavatli uyda 6 ta yo‘lak, har bir yo‘lakda 8 tadan xonadon bor. Uyda nechta xonadon bor?",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\cdot 6 = 48$.",
+            "incorrect": "Yana bir bor qarang: $8 \\cdot 6 = 48$."
+          },
+          "solution": [
+            "$8 \\cdot 6 = 48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Ko‘p qavatli uyda 6 ta yo‘lak va har bir yo‘lakda 8 tadan xonadon bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hamid 5 ming so‘mlik 6 ta kupyur oldi. U necha ming so‘m oldi?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\cdot 6 = 30$.",
+            "incorrect": "Yana bir bor qarang: $5 \\cdot 6 = 30$."
+          },
+          "solution": [
+            "$5 \\cdot 6 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Hamid 5 ming so‘mlik 6 ta kupyur oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tumanda 83 ta 5 qavatli uy, 9 qavatli uylar esa 18 ta kam qurildi. Hammasi bo‘lib nechta uy qurilgan?",
+          "answer": {
+            "type": "number",
+            "value": "148"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hammasi: $83 + 65 = 148$.",
+            "incorrect": "Yana bir bor qarang: 9 qavatli: $83 - 18 = 65$."
+          },
+          "solution": [
+            "9 qavatli: $83 - 18 = 65$.",
+            "Hammasi: $83 + 65 = 148$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Bu tumanda hammasi bo‘lib nechta uy qurilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "a911da0e858b2bc7ad74532184e24e393823861d26f4c2c6232d7cc41a08a564"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ko‘paytirish jadvali yordamida hisoblang: $42 : 6$ va $81 : 9$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "6 va 9"
+            },
+            {
+              "id": "o2",
+              "label": "7 va 9"
+            },
+            {
+              "id": "o3",
+              "label": "7 va 8"
+            },
+            {
+              "id": "o4",
+              "label": "8 va 9"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9 \\cdot 9 = 81$, demak $81 : 9 = 9$.",
+            "incorrect": "Yana bir bor qarang: $6 \\cdot 7 = 42$, demak $42 : 6 = 7$."
+          },
+          "solution": [
+            "$6 \\cdot 7 = 42$, demak $42 : 6 = 7$.",
+            "$9 \\cdot 9 = 81$, demak $81 : 9 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Ko‘paytirish jadvali yordamida hisoblang:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "a911da0e858b2bc7ad74532184e24e393823861d26f4c2c6232d7cc41a08a564"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-43-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomonlari 7 cm va 5 cm bo‘lgan to‘g‘ri to‘rtburchakning perimetri necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(7 + 5) \\cdot 2 = 24$ cm.",
+            "incorrect": "Yana bir bor qarang: $(7 + 5) \\cdot 2 = 24$ cm."
+          },
+          "solution": [
+            "$(7 + 5) \\cdot 2 = 24$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "tomonlari 7 cm va 5 cm bo‘lgan to‘g‘ri to‘rtburchak yasang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "a911da0e858b2bc7ad74532184e24e393823861d26f4c2c6232d7cc41a08a564"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p3",
+          "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+          "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+          "pdf_pages": [
+            89,
+            90
+          ],
+          "page_text_sha256": [
+            "807481420fdf2bcb03215a2722ba7d1f213d03882b2604b5d35f15185360193e",
+            "a911da0e858b2bc7ad74532184e24e393823861d26f4c2c6232d7cc41a08a564"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p3-44-r1",
+      "sequence": 44,
+      "title": "Bo‘lish bilan ko‘paytirish orasidagi bog‘lanish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p091-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p091-1.webp",
+          "width": 428,
+          "height": 240
+        },
+        {
+          "id": "p091-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p091-2.webp",
+          "width": 479,
+          "height": 140
+        },
+        {
+          "id": "p092-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p092-1.webp",
+          "width": 773,
+          "height": 129
+        },
+        {
+          "id": "p092-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p092-2.webp",
+          "width": 940,
+          "height": 429
+        }
+      ],
+      "cards": [
+        {
+          "title": "Teskari operatsiyalar",
+          "body": "Ko‘paytirish va bo‘lish — bir-biriga teskari operatsiyalar. Qo‘shish va ayirish ham shunday.\n\n$7 \\cdot 8 = 56$ bo‘lsa, $56 : 8 = 7$ va $56 : 7 = 8$.\n\n$76 + 43 = 119$ bo‘lsa, $119 - 76 = 43$ va $119 - 43 = 76$.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Ko‘paytirish va bo‘lish - bir-biriga teskari operatsiyalar."
+            }
+          ],
+          "figures": [
+            "p091-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuqoridan ko‘rinish",
+          "body": "Kublardan yasalgan shaklga tepadan qarang. Oltita tasvirdan qaysi biri shaklning yuqoridan ko‘rinishiga mos keladi?",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Bo‘lish, ko‘paytirish, teskari operatsiyalar"
+            }
+          ],
+          "figures": [
+            "p091-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chiqindilar qancha vaqtda chiriydi",
+          "body": "Diagrammada chiqindilarning chirish muddati ko‘rsatilgan: oziq-ovqat qoldiqlari 1–6 haftada, qog‘oz 1–3 oyda, mato 1–3 yilda, rezina etik 50–80 yilda, temir idish 50–100 yilda, batareyalar 100 yilda, plastik shisha 450 yilda chiriydi. Tabiatni asrash uchun chiqindini to‘g‘ri tashlang.",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Diagrammani o‘rganib chiqing."
+            }
+          ],
+          "figures": [
+            "p092-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "e9c8b293ae0ccc43fdd02f470aa746b199296bea695121c731cbb3bea02f1714"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Noma’lum bo‘linuvchi",
+          "problem": "$x : 9 = 8$ bo‘lsa, $x$ ni toping.",
+          "steps": [
+            "Bo‘linuvchi = bo‘linma · bo‘luvchi.",
+            "$x = 8 \\cdot 9 = 72$.",
+            "Tekshiramiz: $72 : 9 = 8$."
+          ],
+          "answer": "72",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p3-44-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$76 + 43 = 119$. Shunga ko‘ra $119 - 76$ nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "43"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirish qo‘shishga teskari: $119 - 76 = 43$.",
+            "incorrect": "Yana bir bor qarang: Ayirish qo‘shishga teskari: $119 - 76 = 43$."
+          },
+          "solution": [
+            "Ayirish qo‘shishga teskari: $119 - 76 = 43$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "To‘g‘ri va teskari operatsiyalarni matematik tilda yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi sxemada 19 ga 18 qo‘shildi. Natija nechaga teng va orqaga qaytish uchun qaysi amal kerak?",
+          "figure": "p091-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "37; 18 ni qo‘shish"
+            },
+            {
+              "id": "o2",
+              "label": "37; 18 ni ayirish"
+            },
+            {
+              "id": "o3",
+              "label": "1; 18 ni ayirish"
+            },
+            {
+              "id": "o4",
+              "label": "37; 19 ni ayirish"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qo‘shishga teskari amal — ayirish: $37 - 18 = 19$.",
+            "incorrect": "Yana bir bor qarang: $19 + 18 = 37$."
+          },
+          "solution": [
+            "$19 + 18 = 37$.",
+            "Qo‘shishga teskari amal — ayirish: $37 - 18 = 19$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "To‘g‘ri va teskari operatsiyalarni matematik tilda yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi sxemada 9 ni 8 ga ko‘paytirdik. Natija nechaga teng va orqaga qaytish uchun qaysi amal kerak?",
+          "figure": "p091-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "72; 8 ga ko‘paytirish"
+            },
+            {
+              "id": "o2",
+              "label": "72; 8 ga bo‘lish"
+            },
+            {
+              "id": "o3",
+              "label": "17; 8 ni ayirish"
+            },
+            {
+              "id": "o4",
+              "label": "72; 9 ga ko‘paytirish"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘paytirishga teskari amal — bo‘lish: $72 : 8 = 9$.",
+            "incorrect": "Yana bir bor qarang: $9 \\cdot 8 = 72$."
+          },
+          "solution": [
+            "$9 \\cdot 8 = 72$.",
+            "Ko‘paytirishga teskari amal — bo‘lish: $72 : 8 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "To‘g‘ri va teskari operatsiyalarni matematik tilda yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Noma’lumni toping: $m : 6 = 5$.",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $m = 5 \\cdot 6 = 30$.",
+            "incorrect": "Yana bir bor qarang: $m = 5 \\cdot 6 = 30$."
+          },
+          "solution": [
+            "$m = 5 \\cdot 6 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Noma’lumni toping: $z \\cdot 9 = 54$.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $z = 54 : 9 = 6$.",
+            "incorrect": "Yana bir bor qarang: Ko‘paytuvchi = ko‘paytma : ikkinchi ko‘paytuvchi."
+          },
+          "solution": [
+            "Ko‘paytuvchi = ko‘paytma : ikkinchi ko‘paytuvchi.",
+            "$z = 54 : 9 = 6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi birinchi to‘g‘ri to‘rtburchakning tomonlari 8 cm va 3 cm. Uning yuzi necha kvadrat santimetr?",
+          "figure": "p092-1",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\cdot 3 = 24$ cm².",
+            "incorrect": "Yana bir bor qarang: $8 \\cdot 3 = 24$ cm²."
+          },
+          "solution": [
+            "$8 \\cdot 3 = 24$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Noma‘lum kattalikni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "e9c8b293ae0ccc43fdd02f470aa746b199296bea695121c731cbb3bea02f1714"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi ikkinchi to‘g‘ri to‘rtburchakning yuzi 45 dm², bir tomoni 5 dm. Ikkinchi tomoni necha detsimetr?",
+          "figure": "p092-1",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45 : 5 = 9$ dm, chunki $9 \\cdot 5 = 45$.",
+            "incorrect": "Yana bir bor qarang: $45 : 5 = 9$ dm, chunki $9 \\cdot 5 = 45$."
+          },
+          "solution": [
+            "$45 : 5 = 9$ dm, chunki $9 \\cdot 5 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Noma‘lum kattalikni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "e9c8b293ae0ccc43fdd02f470aa746b199296bea695121c731cbb3bea02f1714"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi uchinchi to‘g‘ri to‘rtburchakning yuzi 28 m², bir tomoni 7 m. Ikkinchi tomoni necha metr?",
+          "figure": "p092-1",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28 : 7 = 4$ m.",
+            "incorrect": "Yana bir bor qarang: $28 : 7 = 4$ m."
+          },
+          "solution": [
+            "$28 : 7 = 4$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Noma‘lum kattalikni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "e9c8b293ae0ccc43fdd02f470aa746b199296bea695121c731cbb3bea02f1714"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi ko‘paytuvchi 6, ko‘paytma 54. Ikkinchi ko‘paytuvchi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $54 : 6 = 9$.",
+            "incorrect": "Yana bir bor qarang: $54 : 6 = 9$."
+          },
+          "solution": [
+            "$54 : 6 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Birinchi ko‘paytuvchi 6, ko‘paytma 54."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "e9c8b293ae0ccc43fdd02f470aa746b199296bea695121c731cbb3bea02f1714"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-44-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Son 8 ga bo‘linganda bo‘linmada 7 hosil bo‘ldi. Bo‘linuvchi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "56"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 8 = 56$.",
+            "incorrect": "Yana bir bor qarang: $7 \\cdot 8 = 56$."
+          },
+          "solution": [
+            "$7 \\cdot 8 = 56$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "8 ga bo‘lgandan keyin bo‘linmada 7 hosil bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "e9c8b293ae0ccc43fdd02f470aa746b199296bea695121c731cbb3bea02f1714"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p3",
+          "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+          "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+          "pdf_pages": [
+            91,
+            92
+          ],
+          "page_text_sha256": [
+            "1048775da3bcc58df5c240673027ccb5b30f78e70c41fa5a3b0f81ddff3a4908",
+            "e9c8b293ae0ccc43fdd02f470aa746b199296bea695121c731cbb3bea02f1714"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p3-45-r1",
+      "sequence": 45,
+      "title": "Bo‘luvchilar va karralilar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p093-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p093-1.webp",
+          "width": 406,
+          "height": 234
+        },
+        {
+          "id": "p093-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p093-2.webp",
+          "width": 656,
+          "height": 151
+        },
+        {
+          "id": "p094-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p094-1.webp",
+          "width": 495,
+          "height": 79
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bo‘luvchilar va karralilar",
+          "body": "Agar $a : b = c$ bo‘lsa, $a$ soni — $b$ sonining karralisi, $b$ soni — $a$ sonining bo‘luvchisi.\n\nMasalan, $45 : 9 = 5$: 45 soni 9 ga karrali, 9 soni 45 ning bo‘luvchisi.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "a soni - b sonining karralisi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teng guruhlar",
+          "body": "8 nafar raqqosa qizni teng guruhlarga bo‘lish mumkin: 1 tadan, 2 tadan, 4 tadan yoki 8 tadan. Bular 8 ning bo‘luvchilari.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Har bir guruhda necha nafar qiz bo‘lishi mumkin?"
+            }
+          ],
+          "figures": [
+            "p093-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tengliklar",
+          "problem": "9, 5 va 45 sonlaridan 4 ta tenglik tuzing.",
+          "steps": [
+            "$9 \\cdot 5 = 45$, $5 \\cdot 9 = 45$.",
+            "$45 : 9 = 5$, $45 : 5 = 9$.",
+            "45 — 9 va 5 ning karralisi; 9 va 5 — 45 ning bo‘luvchilari."
+          ],
+          "answer": "$9 \\cdot 5 = 45$, $5 \\cdot 9 = 45$, $45 : 9 = 5$, $45 : 5 = 9$",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "9, 5 va 45 sonlaridan foydalanib, 4 ta tenglik yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p3-45-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi piramidada har bir katakdagi son ostidagi ikki katak sonlari yig‘indisiga teng (chapdagi namunadagi kabi: $4 + 7 = 11$). Eng yuqorida 56, ikkinchi qatorda ? va 9. Bo‘sh katakda qaysi son?",
+          "figure": "p093-1",
+          "answer": {
+            "type": "number",
+            "value": "47"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $56 - 9 = 47$.",
+            "incorrect": "Yana bir bor qarang: $56 = ? + 9$."
+          },
+          "solution": [
+            "$56 = ? + 9$.",
+            "$56 - 9 = 47$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Bo‘sh kataklarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi piramidada ikkinchi qator: 47 va 9, pastki qator: ?, 1, ?. Pastki chap katakda qaysi son?",
+          "figure": "p093-1",
+          "answer": {
+            "type": "number",
+            "value": "46"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $47 - 1 = 46$.",
+            "incorrect": "Yana bir bor qarang: $47 = ? + 1$."
+          },
+          "solution": [
+            "$47 = ? + 1$.",
+            "$47 - 1 = 46$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Bo‘sh kataklarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "28, 45, 35, 64, 56, 49, 29, 14, 17, 42 sonlaridan qaysilari 7 ga bo‘linadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "28, 45, 35, 56, 49, 14"
+            },
+            {
+              "id": "o2",
+              "label": "35, 64, 56, 49, 17, 42"
+            },
+            {
+              "id": "o3",
+              "label": "28, 35, 56, 49, 14, 42"
+            },
+            {
+              "id": "o4",
+              "label": "28, 35, 56, 29, 14, 42"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 45, 64, 29, 17 sonlari 7 ga bo‘linmaydi.",
+            "incorrect": "Yana bir bor qarang: $28 = 7 \\cdot 4$, $35 = 7 \\cdot 5$, $56 = 7 \\cdot 8$, $49 = 7 \\cdot 7$, $14 = 7 \\cdot 2$, $42 = 7 \\cdot 6$."
+          },
+          "solution": [
+            "$28 = 7 \\cdot 4$, $35 = 7 \\cdot 5$, $56 = 7 \\cdot 8$, $49 = 7 \\cdot 7$, $14 = 7 \\cdot 2$, $42 = 7 \\cdot 6$.",
+            "45, 64, 29, 17 sonlari 7 ga bo‘linmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "sonlar qatoridan 7 ga bo‘linadigan sonlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "2, 5, 6, 7, 3, 4, 9, 8 sonlaridan qaysilari 24 ning bo‘luvchilari?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2, 5, 6, 3, 4"
+            },
+            {
+              "id": "o2",
+              "label": "2, 6, 7, 4, 8"
+            },
+            {
+              "id": "o3",
+              "label": "2, 6, 3, 4, 8"
+            },
+            {
+              "id": "o4",
+              "label": "3, 4, 6, 8, 9"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 24 soni 5, 7 va 9 ga bo‘linmaydi.",
+            "incorrect": "Yana bir bor qarang: $24 : 2 = 12$, $24 : 3 = 8$, $24 : 4 = 6$, $24 : 6 = 4$, $24 : 8 = 3$."
+          },
+          "solution": [
+            "$24 : 2 = 12$, $24 : 3 = 8$, $24 : 4 = 6$, $24 : 6 = 4$, $24 : 8 = 3$.",
+            "24 soni 5, 7 va 9 ga bo‘linmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "24 soni bo‘linadigan sonlarni ko‘chirib yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Mahmud “64 soni 7 ga karrali” deydi, Laziz “6 soni 42 ning bo‘luvchisi” deydi. Qaysi biri nohaq?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Laziz"
+            },
+            {
+              "id": "o2",
+              "label": "Mahmud"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasi ham haq"
+            },
+            {
+              "id": "o4",
+              "label": "Ikkalasi ham nohaq"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $42 : 6 = 7$ — Laziz haq.",
+            "incorrect": "Yana bir bor qarang: $7 \\cdot 9 = 63$, $7 \\cdot 10 = 70$ — 64 soni 7 ga bo‘linmaydi."
+          },
+          "solution": [
+            "$7 \\cdot 9 = 63$, $7 \\cdot 10 = 70$ — 64 soni 7 ga bo‘linmaydi.",
+            "$42 : 6 = 7$ — Laziz haq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Ulardan qaysi biri nohaq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Azimning soni 10 dan kichik hamda 2 ga ham, 3 ga ham karrali. Bu qaysi son?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ulardan 3 ga ham karralisi — 6.",
+            "incorrect": "Yana bir bor qarang: 2 ga karralilar: 2, 4, 6, 8."
+          },
+          "solution": [
+            "2 ga karralilar: 2, 4, 6, 8.",
+            "Ulardan 3 ga ham karralisi — 6."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Azim: U 10 dan kichik hamda 2 va 3 ga karrali."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "cad4b81f9bdaa80ee5d12fdbf740294904e79b4cc1fa69245912670d82c0d9ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Suxrobning soni ikki xonali, 9 ga karrali va birinchi raqami 6. Bu qaysi son?",
+          "answer": {
+            "type": "number",
+            "value": "63"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi raqami 6 — 63.",
+            "incorrect": "Yana bir bor qarang: 9 ga karrali ikki xonali sonlar: 18, 27, 36, 45, 54, 63, 72, 81, 90."
+          },
+          "solution": [
+            "9 ga karrali ikki xonali sonlar: 18, 27, 36, 45, 54, 63, 72, 81, 90.",
+            "Birinchi raqami 6 — 63."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Suxrob: U ikki xonali va 9 ga karrali, uning birinchi raqami 6."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "cad4b81f9bdaa80ee5d12fdbf740294904e79b4cc1fa69245912670d82c0d9ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sumalak retseptida 1 kg bug‘doyga 4 kg un qo‘shiladi. 8 kg bug‘doyga necha kilogramm un kerak?",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\cdot 8 = 32$ kg.",
+            "incorrect": "Yana bir bor qarang: $4 \\cdot 8 = 32$ kg."
+          },
+          "solution": [
+            "$4 \\cdot 8 = 32$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "8 kg bug‘doyga qancha un kerak boladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "cad4b81f9bdaa80ee5d12fdbf740294904e79b4cc1fa69245912670d82c0d9ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sotuvchi 28 ta taqinchoq, 9 ta kam haykalcha, taqinchoq va haykalchalar birgalikda qancha bo‘lsa, shuncha do‘ppi sotdi. Hammasi bo‘lib nechta buyum sotgan?",
+          "figure": "p094-1",
+          "answer": {
+            "type": "number",
+            "value": "94"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hammasi: $28 + 19 + 47 = 94$.",
+            "incorrect": "Yana bir bor qarang: Haykalchalar: $28 - 9 = 19$."
+          },
+          "solution": [
+            "Haykalchalar: $28 - 9 = 19$.",
+            "Do‘ppilar: $28 + 19 = 47$.",
+            "Hammasi: $28 + 19 + 47 = 94$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Sotuvchi hammasi bo‘lib nechta buyum sotgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "cad4b81f9bdaa80ee5d12fdbf740294904e79b4cc1fa69245912670d82c0d9ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-45-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "12, 63, 45, 21, 28, 27, 36, 72 sonlaridan qaysilari 9 ga karrali?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "63, 45, 27, 36, 72"
+            },
+            {
+              "id": "o2",
+              "label": "12, 63, 45, 27, 36"
+            },
+            {
+              "id": "o3",
+              "label": "63, 45, 21, 36, 72"
+            },
+            {
+              "id": "o4",
+              "label": "45, 27, 28, 36, 72"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 12, 21, 28 sonlari 9 ga bo‘linmaydi.",
+            "incorrect": "Yana bir bor qarang: $63 = 9 \\cdot 7$, $45 = 9 \\cdot 5$, $27 = 9 \\cdot 3$, $36 = 9 \\cdot 4$, $72 = 9 \\cdot 8$."
+          },
+          "solution": [
+            "$63 = 9 \\cdot 7$, $45 = 9 \\cdot 5$, $27 = 9 \\cdot 3$, $36 = 9 \\cdot 4$, $72 = 9 \\cdot 8$.",
+            "12, 21, 28 sonlari 9 ga bo‘linmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "9 ga karrali sonlarni;"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "cad4b81f9bdaa80ee5d12fdbf740294904e79b4cc1fa69245912670d82c0d9ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p3",
+          "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+          "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+          "pdf_pages": [
+            93,
+            94
+          ],
+          "page_text_sha256": [
+            "add8063fa2b22789122c32b67728425ab958130892c59b9b720c1a13a35ca323",
+            "cad4b81f9bdaa80ee5d12fdbf740294904e79b4cc1fa69245912670d82c0d9ac"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p3-46-r1",
+      "sequence": 46,
+      "title": "Masalalar yechish (ko‘paytirish jadvali)",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p095-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p095-1.webp",
+          "width": 239,
+          "height": 246
+        },
+        {
+          "id": "p095-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p095-2.webp",
+          "width": 779,
+          "height": 128
+        },
+        {
+          "id": "p096-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p096-1.webp",
+          "width": 637,
+          "height": 387
+        },
+        {
+          "id": "p096-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p096-2.webp",
+          "width": 920,
+          "height": 328
+        }
+      ],
+      "cards": [
+        {
+          "title": "Dam olish turlari so‘rovi",
+          "body": "Diagrammada har bir ustundagi belgilar soni shu dam olish turini tanlagan bolalar soniga teng: tog‘ sayohati 9, kitob o‘qish 8, suzish 6, tabiat qo‘ynida dam olish 7, kompyuter 4.",
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Savollarga diagramma bo‘yicha javob bering."
+            }
+          ],
+          "figures": [
+            "p096-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0f5281e6b6a1da482ea04e6bc5f8bee9c3e086ac83323c4f1311121c220056f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuz va tomonlar",
+          "body": "To‘g‘ri to‘rtburchakning yuzi = bo‘yi · eni. Yuz va bir tomon ma’lum bo‘lsa, ikkinchi tomonni bo‘lish bilan topamiz: ikkinchi tomon = yuz : ma’lum tomon. Masalan, tomonlari 9 cm va 6 cm bo‘lsa, yuzi $9 \\cdot 6 = 54$ cm².",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Noma‘lum kattalikni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kabinalar",
+          "problem": "36 nafar sinfdosh tomosha halqasiga keldi. Bitta kabinaga 4 kishi o‘tiradi. Ular nechta kabinani band qiladi?",
+          "steps": [
+            "$36 : 4 = 9$, chunki $4 \\cdot 9 = 36$."
+          ],
+          "answer": "9 ta kabina",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Agar bitta kabinaga 4 kishi o‘tirsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p3-46-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi sehrli kvadratda har bir satr, ustun va diagonal yig‘indisi 12. Yuqori satr: 5, ?, 7. Bo‘sh katakda qaysi son?",
+          "figure": "p095-1",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 - 12 = 0$.",
+            "incorrect": "Yana bir bor qarang: $5 + 7 = 12$."
+          },
+          "solution": [
+            "$5 + 7 = 12$.",
+            "$12 - 12 = 0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Sehrli kvadratni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi sehrli kvadratda (yig‘indi 12) chap ustun: 5, 6, ?; pastki satr: ?, 8, ?. Markaziy katakda qaysi son?",
+          "figure": "p095-1",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘rta satr: $12 - 6 - 2 = 4$.",
+            "incorrect": "Yana bir bor qarang: Chap ustun: $12 - 5 - 6 = 1$."
+          },
+          "solution": [
+            "Chap ustun: $12 - 5 - 6 = 1$.",
+            "Pastki satr: $12 - 1 - 8 = 3$.",
+            "O‘ng ustun: $12 - 7 - 3 = 2$.",
+            "O‘rta satr: $12 - 6 - 2 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Sehrli kvadratni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "2 ta avtobusning har biriga 34 kishidan o‘tirishdi. Guruhda necha kishi bo‘lgan?",
+          "answer": {
+            "type": "number",
+            "value": "68"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $34 \\cdot 2 = 68$.",
+            "incorrect": "Yana bir bor qarang: $34 \\cdot 2 = 68$."
+          },
+          "solution": [
+            "$34 \\cdot 2 = 68$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Har bir avtobusga 34 kishidan o‘tirishdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bitta attraksion 3 ming so‘m. Laziz 8 ta attraksionga necha ming so‘m sarflagan?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 \\cdot 8 = 24$.",
+            "incorrect": "Yana bir bor qarang: $3 \\cdot 8 = 24$."
+          },
+          "solution": [
+            "$3 \\cdot 8 = 24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Laziz 8 ta attraksionga tushishga qancha pul sarflagan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x$ ning qiymatini toping: $36 : x = 9$.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 36 : 9 = 4$.",
+            "incorrect": "Yana bir bor qarang: Bo‘luvchi = bo‘linuvchi : bo‘linma."
+          },
+          "solution": [
+            "Bo‘luvchi = bo‘linuvchi : bo‘linma.",
+            "$x = 36 : 9 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "x ning tengliklar to‘g‘ri bo‘ladigan qiymatlarini tanlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi ikkinchi to‘g‘ri to‘rtburchakning yuzi 48 dm², bir tomoni 6 dm. Ikkinchi tomoni necha detsimetr?",
+          "figure": "p095-2",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $48 : 6 = 8$ dm.",
+            "incorrect": "Yana bir bor qarang: $48 : 6 = 8$ dm."
+          },
+          "solution": [
+            "$48 : 6 = 8$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Noma‘lum kattalikni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi diagramma bo‘yicha eng mashhur dam olish turini necha nafar bola tanlagan?",
+          "figure": "p096-1",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng baland ustun — tog‘ sayohati: 9 ta belgi.",
+            "incorrect": "Yana bir bor qarang: Eng baland ustun — tog‘ sayohati: 9 ta belgi."
+          },
+          "solution": [
+            "Eng baland ustun — tog‘ sayohati: 9 ta belgi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Eng mashhur dam olish turi qaysi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0f5281e6b6a1da482ea04e6bc5f8bee9c3e086ac83323c4f1311121c220056f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi diagramma bo‘yicha so‘rovda necha nafar bola ishtirok etgan?",
+          "figure": "p096-1",
+          "answer": {
+            "type": "number",
+            "value": "34"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9 + 8 + 6 + 7 + 4 = 34$.",
+            "incorrect": "Yana bir bor qarang: Ustunlar: 9, 8, 6, 7, 4."
+          },
+          "solution": [
+            "Ustunlar: 9, 8, 6, 7, 4.",
+            "$9 + 8 + 6 + 7 + 4 = 34$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Necha nafar bola so‘rovda ishtirok etgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0f5281e6b6a1da482ea04e6bc5f8bee9c3e086ac83323c4f1311121c220056f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: N $78 - 8 \\cdot 6$, B $9 \\cdot 9 - 56$, E $4 \\cdot 4 + 11$, K $84 - 7 \\cdot 8$, I $7 \\cdot 7 - 20$. Qaysi harfning qiymati eng kichik?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "E (27)"
+            },
+            {
+              "id": "o2",
+              "label": "K (28)"
+            },
+            {
+              "id": "o3",
+              "label": "N (30)"
+            },
+            {
+              "id": "o4",
+              "label": "B (25)"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichigi — B: 25.",
+            "incorrect": "Yana bir bor qarang: N: $78 - 48 = 30$. B: $81 - 56 = 25$. E: $16 + 11 = 27$."
+          },
+          "solution": [
+            "N: $78 - 48 = 30$. B: $81 - 56 = 25$. E: $16 + 11 = 27$.",
+            "K: $84 - 56 = 28$. I: $49 - 20 = 29$.",
+            "Eng kichigi — B: 25."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Hisoblang, sonlarni o‘sib borish tartibida joylashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0f5281e6b6a1da482ea04e6bc5f8bee9c3e086ac83323c4f1311121c220056f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-46-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi jadvalda har bir o‘yinni o‘z anjomi (to‘pi yoki shaybasi) bilan juftlang va kesishgan kataklardagi harflarni o‘yinlar tartibida (futbol, voleybol, tennis, basketbol, regbi, xokkey) o‘qing. Qaysi so‘z chiqadi?",
+          "figure": "p096-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "HOVLIQ"
+            },
+            {
+              "id": "o2",
+              "label": "HORDIQ"
+            },
+            {
+              "id": "o3",
+              "label": "DORIQ"
+            },
+            {
+              "id": "o4",
+              "label": "QIRDOH"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Basketbol — basketbol to‘pi: D. Regbi — regbi to‘pi: I. Xokkey — shayba: Q.",
+            "incorrect": "Yana bir bor qarang: Futbol — futbol to‘pi: H. Voleybol — voleybol to‘pi: O. Tennis — tennis to‘pi: R."
+          },
+          "solution": [
+            "Futbol — futbol to‘pi: H. Voleybol — voleybol to‘pi: O. Tennis — tennis to‘pi: R.",
+            "Basketbol — basketbol to‘pi: D. Regbi — regbi to‘pi: I. Xokkey — shayba: Q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Ustunlar va satrlar kesishgan kataklarda yotgan harflardan so‘z tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0f5281e6b6a1da482ea04e6bc5f8bee9c3e086ac83323c4f1311121c220056f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p3",
+          "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+          "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+          "pdf_pages": [
+            95,
+            96
+          ],
+          "page_text_sha256": [
+            "3811f90f14296fc6b41eb9c32912a8bddea533983fe75c17e4d9b147e7f97af3",
+            "0f5281e6b6a1da482ea04e6bc5f8bee9c3e086ac83323c4f1311121c220056f5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
