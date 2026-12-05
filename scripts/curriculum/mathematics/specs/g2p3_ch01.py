@@ -256,4 +256,362 @@ lesson(
            13, "burchaklar teng deb ataladi"),
     ])
 
+# 78-mavzu -------------------------------------------------------------
+lesson(
+    "To‘g‘ri burchak yasash: origami",
+    figures=B.figs(15, 16),
+    cards=[
+        card("Goniya bilan to‘g‘ri burchak",
+             "To‘g‘ri burchak yasash uchun goniyadan foydalanamiz: goniyaning to‘g‘ri burchagini tashkil etuvchi ikki tomoni bo‘ylab "
+             "to‘g‘ri chiziqlar o‘tkazamiz. $\\angle AOB$ — to‘g‘ri burchak.",
+             15, "To‘g‘ri burchak yasash uchun goniyadan foydalanish mumkin.", figs=[one(15, 3)]),
+        card("To‘g‘ri burchakli uchburchak",
+             "Agar uchburchakning burchaklaridan biri to‘g‘ri burchak bo‘lsa, u to‘g‘ri burchakli uchburchak deb ataladi.",
+             15, "bunday uchburchak to‘g‘ri burchakli uchburchak deb ataladi", figs=[one(15, 5)]),
+        card("Origami va uchburchaklar",
+             "Kvadrat qog‘ozni buklab kuchukcha yasaymiz. Uchburchak maydonini rangli bo‘laklar bilan to‘ldirib ko‘ring.",
+             15, "Yondosh mavzu: origamalar.", figs=[one(15, 1), one(15, 2)]),
+    ],
+    examples=[
+        ex("Perimetrni topamiz",
+           "To‘g‘ri burchakli uchburchakning tomonlari 6 cm va 8 cm, o‘lchanganda uchinchi tomoni 10 cm chiqdi. Perimetri qancha?",
+           ["$6 + 8 + 10 = 24$ cm."], "24 cm", 15, "To‘g‘ri burchakli uchburchakning bir tomoni 6 cm", fig=one(15, 5)),
+    ],
+    qs=[
+        ch("Rasmdagi origamida kvadratni ikki marta buklaganda (ikkinchi bosqich) qanday burchak hosil bo‘ladi?",
+           ["To‘g‘ri burchak", "O‘tkir burchak", "O‘tmas burchak"],
+           ["Kvadratning burchagi to‘g‘ri.", "Ikkinchi bosqichda uchburchakning pastki burchagi — to‘g‘ri burchak."],
+           15, "Ikkinchi bosqichda qanday burchak hosil bo‘ladi?", fig=one(15, 2)),
+        ch("Rasmdagi uchburchaklardan qaysi biri to‘g‘ri burchakli?", ["Yashil", "Qizil", "Ko‘k"],
+           ["Qizilning hamma burchaklari o‘tkir.", "Ko‘kda bitta o‘tmas burchak bor.", "Yashilning yuqori burchagi — to‘g‘ri burchak."],
+           15, "bunday uchburchak to‘g‘ri burchakli uchburchak deb ataladi", fig=one(15, 4)),
+        num("519 va 134 yig‘indisidan 379 ni ayiring.", "274",
+            ["$519 + 134 = 653$.", "$653 - 379 = 274$."], 16, "519 va 134 sonlari yig‘indisidan 379 sonini ayirish"),
+        num("920 dan 251 va 198 ayirmasini ayiring.", "867",
+            ["$251 - 198 = 53$.", "$920 - 53 = 867$."], 16, "920 sonidan 251 va 198 sonlari ayirmasini ayirish"),
+        num("Bolalar 18 ta baqa, 16 ta qarg‘a va 11 ta oqqush shaklini yig‘ishdi. Qush shakllari baqalardan nechta ko‘p?", "9",
+            ["Qushlar: $16 + 11 = 27$.", "$27 - 18 = 9$."], 16, "bolalar 18 ta baqa"),
+        num("$a = 37$ bo‘lsa, $a + 29$ ni toping.", "66",
+            ["$37 + 29 = 66$."], 16, "a 14 26 37 42 a + 29"),
+        num("$b = 41$ bo‘lsa, $b - 37$ ni toping.", "4",
+            ["$41 - 37 = 4$."], 16, "a 14 26 37 42 a + 29"),
+        num("Davron son o‘yladi, uni 245 ga orttirib, keyin 99 ga kamaytirdi va 485 hosil bo‘ldi. U qaysi sonni o‘ylagan?", "339",
+            ["Teskari amallar: $485 + 99 = 584$.", "$584 - 245 = 339$."], 16, "Davron bir son o‘yladi"),
+        num("To‘g‘ri burchakli uchburchakning tomonlari 5 cm va 12 cm, uchinchi tomoni 13 cm. Perimetri necha santimetr?", "30",
+            ["$5 + 12 + 13 = 30$ cm."], 16, "Daftaringizga tomonlari 5 cm va 12"),
+    ])
+
+# 79-mavzu -------------------------------------------------------------
+lesson(
+    "To‘g‘ri to‘rtburchak va kvadratning tomonlari xossalari",
+    figures=B.figs(17, 18),
+    cards=[
+        card("Qarama-qarshi tomonlar teng",
+             "To‘g‘ri to‘rtburchak va kvadratning qarama-qarshi tomonlari uzunliklari teng: $AB = CD$, $BC = AD$.\n\n"
+             "Shuning uchun perimetr: $P = a + b + a + b$.",
+             17, "qarama-qarshi tomonlari uzunliklari teng", figs=[one(17, 3)]),
+        card("Maydonni to‘ldiring",
+             "Kubiklardan yasalgan bo‘laklardan qaysilari maydonni to‘ldirishini o‘ylab ko‘ring.",
+             17, "Yondosh mavzu: arxitektura.", figs=[one(17, 1)]),
+    ],
+    examples=[
+        ex("Ulug‘bek madrasasi",
+           "Madrasa rejasi 80 m ga 60 m, ichki hovlisi 33 m ga 33 m. Madrasa va hovlining perimetrlarini toping.",
+           ["Madrasa: $80 + 60 + 80 + 60 = 280$ m.", "Hovli (kvadrat): $33 + 33 + 33 + 33 = 132$ m."],
+           "280 m va 132 m", 17, "Madrasa perimetri va ichki hovli perimetrini toping.", fig=one(17, 2)),
+    ],
+    qs=[
+        num("Daftarda tomonlari 12 va 6 katak bo‘lgan to‘g‘ri to‘rtburchak chizildi (1 katak = 5 mm). Perimetri necha santimetr?", "18",
+            ["$12$ katak $= 6$ cm, $6$ katak $= 3$ cm.", "$6 + 3 + 6 + 3 = 18$ cm."], 17, "Tomonlari 12 va 6 katakdan iborat"),
+        num("Qulay usulda hisoblang: $(67 + 55) + 33$", "155",
+            ["$67 + 33 = 100$.", "$100 + 55 = 155$."], 18, "Qulay usul bilan hisoblang. (67 + 55) + 33"),
+        num("Qulay usulda hisoblang: $163 - (63 + 12)$", "88",
+            ["$163 - 63 = 100$.", "$100 - 12 = 88$."], 18, "Qulay usul bilan hisoblang. (67 + 55) + 33"),
+        ch("Hisoblang: 60 dm 2 cm − 4 m 27 cm + 1 m 6 cm", ["2 m 81 cm", "3 m 81 cm", "2 m 71 cm"],
+           ["$602 - 427 = 175$ cm.", "$175 + 106 = 281$ cm $= 2$ m $81$ cm."], 18, "Kichikroq o‘lchov birligiga keltiring va hisoblang."),
+        num("Birinchi kun 285 dona, ikkinchi kun 165 dona ko‘p g‘isht keltirildi. 3 kunda 950 dona keltirildi. Uchinchi kun nechta?", "215",
+            ["Ikkinchi kun: $285 + 165 = 450$.", "$285 + 450 = 735$.", "$950 - 735 = 215$."], 18, "Uy qurish uchun birinchi kun 285 dona"),
+        ch("Taqqoslang: $258 - z$ … $300 - z$", ["<", ">", "="],
+           ["$z$ bir xil.", "$258 < 300$, demak $258 - z < 300 - z$."], 18, "Taqqoslang. x + 535"),
+        ch("Taqqoslang: $543 + b$ … $b + 543$", ["=", "<", ">"],
+           ["Qo‘shiluvchilar o‘rni almashsa, yig‘indi o‘zgarmaydi."], 18, "Taqqoslang. x + 535"),
+        num("To‘g‘ri to‘rtburchak tomonlari 8 cm va 4 cm. Tomoni 4 cm bo‘lgan kvadratning perimetri undan necha santimetr kichik?", "8",
+            ["To‘rtburchak: $8 + 4 + 8 + 4 = 24$ cm.", "Kvadrat: $4 + 4 + 4 + 4 = 16$ cm.", "$24 - 16 = 8$ cm."],
+            18, "Tomonlari 8 cm va 4 cm bo‘lgan to‘g‘ri to‘rtburchak yasang."),
+        num("Qulay usulda hisoblang: $(234 + 187) + 166$", "587",
+            ["$234 + 166 = 400$.", "$400 + 187 = 587$."], 18, "(234 + 187) + 166"),
+    ])
+
+# 80-mavzu -------------------------------------------------------------
+lesson(
+    "Katak qog‘ozga shakl yasash: haykaltaroshlik",
+    figures=B.figs(19, 20),
+    cards=[
+        card("Katakli qog‘ozda chizamiz",
+             "Katakli qog‘ozda to‘g‘ri to‘rtburchak va kvadratni kataklar bo‘yicha oson chizamiz: chiziqlar katak chiziqlari ustidan o‘tadi.",
+             19, "Bu xomaki nusxa qanday qismlardan tashkil topgan?", figs=[one(19, 2)]),
+        card("Qiyshiq to‘r",
+             "Haykaltarosh qiyshiq to‘rga shakl chizdi. Daftarga ko‘chirib, qanday shakl ekanini aniqlang.",
+             19, "Haykaltarosh qiyshiq to‘rga shakl chizdi.", figs=[one(19, 3)]),
+        card("Kubiklar minorasi",
+             "Kubiklar minorasiga yuqoridan qarab, har bir katakda nechta kubik borligini aniqlang.",
+             19, "Yondosh mavzu: haykaltaroshlik.", figs=[one(19, 1)]),
+    ],
+    examples=[
+        ex("Haykal karkasi",
+           "Haykalning qo‘llariga 3 m 2 dm 8 cm, tanasiga 2 m 3 dm, oyoqlariga 1 m 1 dm 6 cm sim ketdi. Jami qancha sim ketgan?",
+           ["Santimetrga: $328 + 230 + 116$.", "$328 + 230 = 558$, $558 + 116 = 674$ cm.", "$674$ cm $= 6$ m $7$ dm $4$ cm."],
+           "6 m 7 dm 4 cm", 19, "Haykalning qo‘llariga 3 m 2 dm 8 cm"),
+    ],
+    qs=[
+        num("Kvadratning nechta simmetriya o‘qi bor?", "4",
+            ["Ikkita o‘q — qarama-qarshi tomonlar o‘rtalaridan.", "Ikkita o‘q — diagonallar bo‘ylab.", "Jami $4$ ta."],
+            19, "Uning nechta simmetriya o‘qi bor?"),
+        num("Rasmdagi jadval: loydan $x + 245$ ta haykal bor edi, 132 tasi sotildi, 280 tasi qoldi. $x$ ni toping.", "167",
+            ["$x + 245 - 132 = 280$.", "$x + 245 = 412$.", "$x = 167$."], 20, "Jadval bo‘yicha uchta tenglama tuzing", fig=one(20, 1)),
+        num("Rasmdagi jadval: gipsdan 603 ta bor edi, $y + 18$ tasi sotildi, 415 tasi qoldi. $y$ ni toping.", "170",
+            ["$603 - 415 = 188$ sotilgan.", "$y + 18 = 188$, $y = 170$."], 20, "Jadval bo‘yicha uchta tenglama tuzing", fig=one(20, 1)),
+        num("Rasmdagi jadval: yog‘ochdan 841 ta bor edi, $501 - z$ tasi sotildi, 433 tasi qoldi. $z$ ni toping.", "93",
+            ["$841 - 433 = 408$ sotilgan.", "$501 - z = 408$, $z = 93$."], 20, "Jadval bo‘yicha uchta tenglama tuzing", fig=one(20, 1)),
+        ch("465 ta haykalchadan 132 tasi yong‘oqdan, 87 tasi qayrag‘ochdan, qolgani emandan. Emandanmi yoki yong‘oqdanmi ko‘p va qancha?",
+           ["Emandan, 114 taga ko‘p", "Yong‘oqdan, 114 taga ko‘p", "Emandan, 246 taga ko‘p"],
+           ["Emandan: $465 - 132 - 87 = 246$.", "$246 - 132 = 114$."], 20, "Suvenir do‘konida 465 ta yog‘och haykalcha"),
+        num("$275 + 359 = 634$ ekanini bilib, $634 - 357$ ni toping.", "277",
+            ["$634 - 359 = 275$.", "Ayriluvchi $2$ ga kam — ayirma $2$ ga ko‘p: $277$."], 20, "275 + 359 = 634 ekanini bilgan holda"),
+        num("$275 + 359 = 634$ ekanini bilib, $624 - 275$ ni toping.", "349",
+            ["$634 - 275 = 359$.", "Kamayuvchi $10$ ga kam — ayirma $10$ ga kam: $349$."], 20, "275 + 359 = 634 ekanini bilgan holda"),
+        num("Tenglamani yeching: $(254 + x) + 165 = 665$", "246",
+            ["$254 + x = 665 - 165 = 500$.", "$x = 500 - 254 = 246$."], 20, "(254 + x) + 165 = 665"),
+        num("Tenglamani yeching: $800 - (123 + y) = 209$", "468",
+            ["$123 + y = 800 - 209 = 591$.", "$y = 591 - 123 = 468$."], 20, "(254 + x) + 165 = 665"),
+    ])
+
+# 81-mavzu -------------------------------------------------------------
+lesson(
+    "Yuz tushunchasi: mozaika",
+    figures=B.figs(21, 22),
+    cards=[
+        card("Yuz",
+             "Yuz — bu shakl tekislikda qancha joyni egallashini ko‘rsatuvchi kattalik.\n\n"
+             "Qaysi shakl ko‘proq joy egallashini bilish uchun ikkala shaklni bir xil o‘lchov bilan o‘lchaymiz. "
+             "Masalan, $e$ katakcha bilan: yuz $= 8e$.",
+             21, "Yuz - bu shakl tekslikda qancha joyni egalashini", figs=[one(21, 3)]),
+        card("Kubiklar va mozaika",
+             "Kubiklar minorasiga yuqoridan qarab har bir katakdagi kubiklarni sanang.",
+             21, "Yondosh mavzu: mozaika.", figs=[one(21, 1)]),
+    ],
+    examples=[
+        ex("Mozaikadagi plitkalar",
+           "Devordagi mozaika 10 qator, har qatorda 10 ta plitka. Necha xil rangdagi va jami nechta plitka bor?",
+           ["Ranglar: qizil, sariq, havorang — $3$ xil.", "$10$ qatorda $10$ tadan: $10 + 10 + … + 10 = 100$."],
+           "3 xil rang, 100 ta plitka", 21, "Nechta turli rangdagi plitkalardan va jami nechta plitkadan", fig=one(21, 2)),
+    ],
+    qs=[
+        num("Rasmdagi katta shaklda nechta $a$ to‘rtburchak bor?", "8",
+            ["Shakl $4$ ustun va $2$ qatordan iborat.", "$4 + 4 = 8$ ta $a$."], 21, "Shaklda necha a, b va", fig=one(21, 4)),
+        num("Shu shaklda nechta $b$ uchburchak bor?", "16",
+            ["Har bir $a$ to‘rtburchak $2$ ta $b$ uchburchakka bo‘lingan.", "$8$ ta $a$ — $16$ ta $b$."], 21, "Shaklda necha a, b va", fig=one(21, 4)),
+        num("Shu shaklda nechta $c$ to‘rtburchak bor?", "4",
+            ["$c$ — ikkita $a$ ning ustma-ust qo‘yilgani.", "$8 : 2$ — $4$ ta $c$ (har ustunda bittadan)."],
+            21, "Shaklda necha a, b va", fig=one(21, 4)),
+        ch("Rasmdagi shakllarning yuzini $e$ bilan o‘lchang. Qaysi shaklning yuzi katta?", ["Pushti — 9e", "Binafsha — 8e", "Ko‘k — 8e"],
+           ["Pushti: $2 + 5 + 2 = 9$ katak.", "Binafsha: $3 + 2 + 3 = 8$ katak.", "Ko‘k: $4 + 4 = 8$ katak."],
+           21, "Ushbu shakllarning yuzlarini e o‘lchov bilan o‘lchang.", fig=one(21, 5)),
+        num("Bo‘yi 5 katak, eni 4 katak bo‘lgan to‘g‘ri to‘rtburchakning yuzi necha katak?", "20",
+            ["$4$ qator, har birida $5$ katak.", "$5 + 5 + 5 + 5 = 20$."], 22, "Bo‘yi 5 katak va eni 4 katak"),
+        num("Tenglamani yeching: $(x + 760) - 334 = 615$", "189",
+            ["$x + 760 = 615 + 334 = 949$.", "$x = 949 - 760 = 189$."], 22, "Tenglamalarni yeching. (x + 760)"),
+        ch("$540 + 376 - (560 + (834 - 659))$ ni hisoblang; natijalarni hosil bo‘lish tartibida qo‘ying: SH 175, I 735, A 181, SH 916. "
+           "Mozaika ko‘proq nimadan yasaladi?", ["SHISHA", "SHASHI", "ASHISH"],
+           ["$834 - 659 = 175$ (SH).", "$560 + 175 = 735$ (I).", "$540 + 376 = 916$ (SH).", "$916 - 735 = 181$ (A)."],
+           22, "Mozaika elementlari ko‘proq nimalardan hosil qilinishini aniqlang."),
+        num("Ustaga 218 ta ko‘k detal kerak, bu yashildan 97 ta ko‘p va oqdan 35 ta kam. Jami nechta detal?", "592",
+            ["Yashil: $218 - 97 = 121$.", "Oq: $218 + 35 = 253$.", "$218 + 121 + 253 = 592$."], 22, "ustaga 218 ta ko‘k detal kerak bo‘ldi"),
+        ch("Tomonlari 10 cm va 4 cm bo‘lgan to‘g‘ri to‘rtburchak va tomoni 6 cm bo‘lgan kvadrat. Qaysisining yuzi katta?",
+           ["To‘g‘ri to‘rtburchakniki", "Kvadratniki", "Teng"],
+           ["Daftar katagi $5$ mm: to‘rtburchak $20$ ga $8$ katak — $160$ katak.", "Kvadrat $12$ ga $12$ katak — $144$ katak.",
+            "$160 > 144$."], 22, "Daftaringizga tomonlari 10 cm va 4 cm"),
+        num("Bir devorga 236 ta plitka ishlatildi, bu ikkinchisidan 128 ta kam. 720 ta plitka olingan bo‘lsa, nechtasi qoldi?", "120",
+            ["Ikkinchi devor: $236 + 128 = 364$.", "$236 + 364 = 600$.", "$720 - 600 = 120$."], 22, "bir devorga 236 ta plitka ishlatildi"),
+    ])
+
+# 82-mavzu -------------------------------------------------------------
+lesson(
+    "Katak qog‘ozdagi yuzni hisoblash: devoriy rasm",
+    figures=B.figs(23, 24),
+    cards=[
+        card("Paletka",
+             "Shaklning yuzi ko‘pincha paletka yordamida hisoblanadi. Paletka — kvadratlarga bo‘lingan shaffof plyonka. "
+             "Har bir kvadrat birlik o‘lchov $e$ ni bildiradi.",
+             23, "Shaklning yuzi ko‘pincha paletka yordamida hisoblanadi.", figs=[one(23, 4)]),
+        card("Butun va yarim kataklar",
+             "Shakl ichidagi butun kataklarni sanaymiz. Ikki yarim katak — bitta butun katak. "
+             "Yuz $=$ butun kataklar $+$ yarim kataklar soni $: 2$.",
+             23, "Shakl ichiga tushgan butun kataklarni bo‘yang."),
+    ],
+    examples=[
+        ex("Uycha shaklining yuzi",
+           "Rasmdagi uycha: pastki qismi 4 ga 4 katak, tomi uchburchak. Tomda 12 ta butun va 8 ta yarim katak bor. Shaklning yuzi necha katak?",
+           ["Pastki qism: $4 + 4 + 4 + 4 = 16$ katak.", "Tom: $12$ butun va $8$ yarim $= 12 + 4 = 16$ katak.", "$16 + 16 = 32$ katak."],
+           "32 katak", 23, "Shakl ichiga tushgan butun kataklarni bo‘yang.", fig=one(23, 3)),
+    ],
+    qs=[
+        ch("Rasmdagi cho‘plardan bittasini olib, to‘g‘ri tenglik hosil qiling.", ["2 + 3 = 5", "2 + 8 = 10", "2 + 9 = 11"],
+           ["$9$ dan yuqori chap cho‘pni olsak, $3$ hosil bo‘ladi.", "$2 + 3 = 5$ — to‘g‘ri."],
+           23, "Bitta cho‘pni shunday olingki", fig=one(23, 1)),
+        num("Rasmdagi gulning havorang gulbarglari uchun nechta plitka kerak?", "20",
+            ["Qatorlar bo‘yicha: $3 + 5 + 4 + 5 + 3 = 20$ (o‘rtadagi sariq katak hisobga olinmaydi)."],
+            23, "Unga har bir gul uchun nechta plitka kerak bo‘ladi?", fig=one(23, 2)),
+        num("Shu gulning yashil poyasi va barglari uchun nechta plitka kerak?", "15",
+            ["Qatorlar bo‘yicha: $1 + 1 + 3 + 5 + 3 + 1 + 1 = 15$."],
+            23, "Unga har bir gul uchun nechta plitka kerak bo‘ladi?", fig=one(23, 2)),
+        num("Butun gulning yuzi necha katak?", "36",
+            ["Havorang $20$, sariq $1$, yashil $15$.", "$20 + 1 + 15 = 36$."],
+            23, "Unga har bir gul uchun nechta plitka kerak bo‘ladi?", fig=one(23, 2)),
+        ch("Faqat sonli ifodalarni hisoblang va qiymatlarni kamayish tartibida joylang: A $108 + 107$, K $727 - 439$, S $282 + 251$, "
+           "E $800 - 176$, R $702 + 182$, F $277 + 684$. Devorga chizish usulining nomi qanday?",
+           ["FRESKA", "FRESAK", "SKARFE"],
+           ["F $961$, R $884$, E $624$, S $533$, K $288$, A $215$.", "F R E S K A."], 24, "devor rasmi turlaridan birining nomini bilib oling"),
+        num("Aziz 45 ta fotosurat oldi, bu Loladan 28 ta kam. Ikkalasi jami nechta surat olgan?", "118",
+            ["Lola: $45 + 28 = 73$.", "$45 + 73 = 118$."], 24, "Aziz 45 ta fotosurat oldi"),
+        num("$x = 657$, $y = 298$, $t = 357$ bo‘lsa, $(x + y) - t$ ni toping.", "598",
+            ["$657 + 298 = 955$.", "$955 - 357 = 598$."], 24, "ifodaning qiymatini toping."),
+        num("$t - (235 + x) + 189$ ni hisoblang, bunda $t = 800$, $x = 127$.", "627",
+            ["$235 + 127 = 362$.", "$800 - 362 = 438$.", "$438 + 189 = 627$."], 24, "bunda t = 800, x = 127"),
+        num("$m + (n - 220) - 48$ ni hisoblang, bunda $m = 198$, $n = 419$.", "349",
+            ["$419 - 220 = 199$.", "$198 + 199 = 397$.", "$397 - 48 = 349$."], 24, "bunda m = 198, n = 419"),
+    ])
+
+# 83-mavzu -------------------------------------------------------------
+lesson(
+    "Yuz o‘lchov birliklari: applikatsiya",
+    figures=B.figs(25, 26),
+    cards=[
+        card("Kvadrat santimetr, detsimetr, metr",
+             "Kvadrat santimetr — tomoni $1$ cm bo‘lgan kvadrat: $1\\ \\text{cm}^2$.\n\n"
+             "Kvadrat detsimetr — tomoni $1$ dm bo‘lgan kvadrat: $1\\ \\text{dm}^2$.\n\n"
+             "Kvadrat metr — tomoni $1$ m bo‘lgan kvadrat: $1\\ \\text{m}^2$.",
+             25, "Kvadrat santimetr - tomoni 1 cm bo‘lgan kvadrat.", figs=[one(25, 2)]),
+        card("Birliklar orasidagi bog‘lanish",
+             "$1\\ \\text{dm}^2 = 100\\ \\text{cm}^2$ (tomoni $10$ cm, $10$ qator $10$ tadan).\n\n"
+             "$1\\ \\text{m}^2 = 100\\ \\text{dm}^2$.",
+             25, "Tomoni 1 dm bo‘lgan kvadrat yasang."),
+        card("Harflar va qo‘llar",
+             "Katakli qog‘ozdagi harflarning yuzini kataklarda sanang. Qo‘l rasmlari ortidagi sonlarni toping.",
+             25, "Harflarning yuzlarini kvadrat santimetrlarda o‘lchang.", figs=[one(25, 3), one(25, 1)]),
+    ],
+    examples=[
+        ex("1 dm² da nechta cm²?",
+           "Tomoni 1 dm bo‘lgan kvadratni tomoni 1 cm bo‘lgan kvadratchalarga bo‘ldik. Nechta kvadratcha hosil bo‘ldi?",
+           ["$1$ dm $= 10$ cm: $10$ qator, har birida $10$ ta.", "$10 + 10 + … + 10 = 100$ kvadratcha."],
+           "100 ta", 25, "Tomoni 1 dm bo‘lgan kvadrat yasang."),
+    ],
+    qs=[
+        num("$8\\ \\text{m}^2$ necha $\\text{dm}^2$?", "800",
+            ["$1\\ \\text{m}^2 = 100\\ \\text{dm}^2$.", "$8$ ta $100$ — $800$."], 26, "Amallarni bajaring. 454 cm2"),
+        num("$7\\ \\text{m}^2\\ 63\\ \\text{dm}^2$ necha $\\text{dm}^2$?", "763",
+            ["$7\\ \\text{m}^2 = 700\\ \\text{dm}^2$.", "$700 + 63 = 763$."], 26, "Amallarni bajaring. 454 cm2"),
+        num("$5\\ \\text{dm}^2\\ 17\\ \\text{cm}^2$ necha $\\text{cm}^2$?", "517",
+            ["$5\\ \\text{dm}^2 = 500\\ \\text{cm}^2$.", "$500 + 17 = 517$."], 26, "Amallarni bajaring. 454 cm2"),
+        num("Hisoblang: $920\\ \\text{dm}^2 - 475\\ \\text{dm}^2$ (javob $\\text{dm}^2$ da)", "445",
+            ["$920 - 475 = 445$."], 26, "Amallarni bajaring. 454 cm2 + 218 cm2"),
+        ch("Ishchi qism $40\\ \\text{dm}^2$, Dilnoza $18\\ \\text{dm}^2$ ni to‘ldirdi. Ishning yarmini bajardim deyishi mumkinmi?",
+           ["Yo‘q, yarmi 20 dm², u 18 dm² bajardi", "Ha, yarmidan ko‘pini bajardi", "Ha, aynan yarmini bajardi"],
+           ["Yarmi: $20 + 20 = 40$, ya’ni $20\\ \\text{dm}^2$.", "$18 < 20$ — hali yarmi emas.", "Yana $40 - 18 = 22\\ \\text{dm}^2$ qoldi."],
+           26, "Ishchi qismning yuzi 40 dm2."),
+        num("Sxema: bo‘yaldi $367\\ \\text{m}^2$, qolgani undan $32\\ \\text{m}^2$ kam. Hammasi necha $\\text{m}^2$?", "702",
+            ["Qoldi: $367 - 32 = 335$.", "$367 + 335 = 702\\ \\text{m}^2$."], 26, "Masalani sxema bo‘yicha yeching.", fig=one(26, 1)),
+        num("Hisoblang: $2\\ \\text{m}^2 + 65\\ \\text{dm}^2$ (javob $\\text{dm}^2$ da)", "265",
+            ["$2\\ \\text{m}^2 = 200\\ \\text{dm}^2$.", "$200 + 65 = 265$."], 26, "Amallarni bajaring. 725 m2"),
+        num("Hisoblang: $6\\ \\text{dm}^2 - 41\\ \\text{cm}^2$ (javob $\\text{cm}^2$ da)", "559",
+            ["$6\\ \\text{dm}^2 = 600\\ \\text{cm}^2$.", "$600 - 41 = 559$."], 26, "Amallarni bajaring. 725 m2"),
+    ])
+
+# 84-mavzu -------------------------------------------------------------
+lesson(
+    "Masalalar yechish: ganch o‘ymakorligi",
+    figures=B.figs(27, 28),
+    cards=[
+        card("Ganch naqshlari",
+             "Ganchkor ustalar o‘simlik va geometrik naqshlardan foydalanadilar: kvadrat, romb, doira, oltiburchak, sakkiz qirrali yulduz.",
+             27, "Ganchkorlar qanday geometrik shakllardan foydalanishlarini ayting.", figs=[one(27, 3)]),
+        card("Shakllar yuzini o‘lchaymiz",
+             "Har bir shaklning yuzini o‘zining $e$ o‘lchovi bilan o‘lchaymiz: kvadratcha, oltiburchakcha yoki uchburchakcha.",
+             27, "Shaklarning yuzlarini berilgan o‘lchov bilan o‘lchang.", figs=[one(27, 4)]),
+    ],
+    examples=[
+        ex("Devor perimetri va yuzi",
+           "Devorning eni 6 m, balandligi 4 m. Perimetri va yuzini toping.",
+           ["Perimetr: $6 + 4 + 6 + 4 = 20$ m.", "Yuz: $4$ qator, har birida $6$ ta $1\\ \\text{m}^2$: $6 + 6 + 6 + 6 = 24\\ \\text{m}^2$."],
+           "20 m va 24 m²", 27, "Bu devorning perimetri qanchaga teng?", fig=one(27, 2)),
+    ],
+    qs=[
+        ch("Rasmdagi cho‘plardan bittasini olib, to‘g‘ri tenglik hosil qiling.", ["6 − 5 = 1", "9 − 5 = 4", "8 − 7 = 1"],
+           ["$8$ dan yuqori o‘ng cho‘pni olsak, $6$ hosil bo‘ladi.", "$6 - 5 = 1$ — to‘g‘ri."],
+           27, "Bitta cho‘pni shunday olingki", fig=one(27, 1)),
+        num("Rasmdagi ko‘k shaklning yuzi nechta $e$?", "11",
+            ["O‘rta ustun: $5$ ta.", "O‘rta qatorda yana $2$ ta.", "Burchaklarda $4$ ta.", "$5 + 2 + 4 = 11$."],
+            27, "Shaklarning yuzlarini berilgan o‘lchov bilan o‘lchang.", fig=one(27, 4)),
+        ch("Hisoblang: 56 dm 7 cm + 1 m 28 cm", ["6 m 95 cm", "5 m 95 cm", "6 m 85 cm"],
+           ["$567 + 128 = 695$ cm.", "$695$ cm $= 6$ m $95$ cm."], 27, "Hisoblang. 56 dm 7 cm + 1 m 28 cm"),
+        num("Hisoblang: $9\\ \\text{m}^2 - 165\\ \\text{dm}^2$ (javob $\\text{dm}^2$ da)", "735",
+            ["$9\\ \\text{m}^2 = 900\\ \\text{dm}^2$.", "$900 - 165 = 735$."], 27, "Hisoblang. 56 dm 7 cm + 1 m 28 cm"),
+        num("Bir guruhda 42 o‘ymakor, ikkinchisida 16 nafar kam. Jami nechta o‘ymakor?", "68",
+            ["Ikkinchi: $42 - 16 = 26$.", "$42 + 26 = 68$."], 28, "bir guruhida 42 o‘ymakor"),
+        ch("Rasmdagi jadval bo‘yicha qaysi usta uzoqroq ishlagan?", ["Ikkinchi usta, 10 minut ko‘p", "Birinchi usta, 10 minut ko‘p", "Teng"],
+           ["Birinchi: $9$ h $30$ min $+ 11$ h $20$ min $+ 10$ h $40$ min $= 31$ h $30$ min.",
+            "Ikkinchi: $9$ h $50$ min $+ 10$ h $40$ min $+ 11$ h $10$ min $= 31$ h $40$ min."],
+           28, "Qaysi usta uzoqroq ishlaganini aniqlang.", fig=one(28, 1)),
+        num("Qulay usulda: 87 va 19 yig‘indisiga 13 ni qo‘shing.", "119",
+            ["$87 + 13 = 100$.", "$100 + 19 = 119$."], 28, "87 va 19 sonlari yig‘indisiga 13 ni qo‘shish"),
+        num("Qulay usulda: 165 dan 82 va 65 yig‘indisini ayiring.", "18",
+            ["$165 - 65 = 100$.", "$100 - 82 = 18$."], 28, "165 sonidan 82 va 65 sonlari yig‘indisini ayirish"),
+        ch("Yetishmayotgan raqamlarni qo‘ying: 8□ − □9 = 68", ["87 − 19 = 68", "86 − 18 = 68", "88 − 20 = 68"],
+           ["Birliklar: $□ - 9$ oxiri $8$ — kamayuvchida $7$ ($17 - 9 = 8$).", "O‘nliklar: $7 - □ = 6$ — ayriluvchida $1$.", "$87 - 19 = 68$."],
+           28, "Yetishmayotgan raqamlarni"),
+        num("Amir 248 ta oltiburchak va undan 119 ta kam kvadrat sanadi, yana 186 ta doira ko‘rdi. Nechta ko‘pburchak sanagan?", "377",
+            ["Kvadratlar: $248 - 119 = 129$.", "Doira ko‘pburchak emas.", "$248 + 129 = 377$."], 28, "248 ta oltiburchakni sanadi"),
+    ])
+
+# Mavzu bo'yicha yakuniy dars -----------------------------------------
+lesson(
+    "Mavzu bo‘yicha yakuniy dars: men va san’at",
+    figures=B.figs(29, 30),
+    cards=[
+        card("Festival",
+             "Festival — bu musiqa, teatr, estrada, sirk yoki kino san’ati yutuqlarini namoyish etuvchi bayram. "
+             "Festivalda ko‘rgazmalar, konsertlar va taniqli odamlar bilan uchrashuvlar bo‘ladi.",
+             29, "Festival - bu musiqa, teatr, estrada, sirk yoki kino"),
+        card("O‘tkir burchaklar",
+             "Bo‘lim bo‘yicha takrorlash: o‘tkir, to‘g‘ri va o‘tmas burchaklarni ajrating.",
+             30, "13 m va 9 m bo‘lgan to‘g‘ri to‘rtburchak", figs=[one(30, 1)]),
+    ],
+    examples=[
+        ex("Chipta yuzi",
+           "Festival chiptasi tomonlari 9 cm va 6 cm bo‘lgan to‘g‘ri to‘rtburchak. Uning yuzi necha kvadrat santimetr?",
+           ["$6$ qator, har birida $9$ ta $1\\ \\text{cm}^2$.", "$9 + 9 + 9 + 9 + 9 + 9 = 54\\ \\text{cm}^2$."],
+           "54 cm²", 29, "Festivalga kirish chiptasining tomonlari 9 cm va 6 cm"),
+    ],
+    qs=[
+        ch("Qaysi ifodaning qiymati uch xonali son: Raqs $267 - 178$, Grafika $905 - 237$, Kino $36 + 19$?", ["Grafika", "Raqs", "Kino"],
+           ["Raqs: $89$, Kino: $55$ — ikki xonali.", "Grafika: $668$ — uch xonali."], 29, "Chap ustunga barcha ikki xonali sonlarni"),
+        ch("Uch xonali sonlar ustuniga Haykaltaroshlik, Grafika va Rassomlik tushdi. Ularda qanday umumiylik bor?",
+           ["Tasviriy san’at turlari", "Sahna san’ati turlari", "Musiqa turlari"],
+           ["$317 + 184 = 501$, $905 - 237 = 668$, $120 + 189 = 309$.", "Bular ko‘z bilan ko‘riladigan tasviriy san’at."],
+           29, "Chap ustunga barcha ikki xonali sonlarni"),
+        ch("Rasmdagi shakllarni yuzi kichigidan kattasiga qarab joylang. Qaysi maydon nomi chiqadi?", ["REGISTON", "SIGNORET", "ROSTING"],
+           ["Har bir shaklning kataklarini sanaymiz.", "Kichigidan kattasiga: R, E, G, I, S, T, O, N.", "REGISTON — “Sharq taronalari” o‘tadigan maydon."],
+           29, "Eng kichik yuzga ega bo‘lgan shakldagi harfdan", fig=one(29, 1)),
+        num("Ko‘cha sahnasi tomonlari 13 m va 9 m bo‘lgan to‘g‘ri to‘rtburchak. Perimetri necha metr?", "44",
+            ["$13 + 9 + 13 + 9 = 44$ m."], 30, "13 m va 9 m bo‘lgan to‘g‘ri to‘rtburchak"),
+        ch("Qaysi shahar uchun qiymat $714\\ \\text{dm}^2$ dan katta, $832\\ \\text{dm}^2$ dan kichik? "
+           "Namangan $4\\ \\text{m}^2\\ 63\\ \\text{dm}^2 + 3\\ \\text{m}^2\\ 72\\ \\text{dm}^2$, Buxoro $9\\ \\text{m}^2\\ 24\\ \\text{dm}^2 - 1\\ \\text{m}^2\\ 68\\ \\text{dm}^2$, "
+           "Samarqand $3\\ \\text{m}^2\\ 27\\ \\text{dm}^2 + 3\\ \\text{m}^2\\ 69\\ \\text{dm}^2$.",
+           ["Buxoro", "Namangan", "Samarqand"],
+           ["Namangan: $463 + 372 = 835$ — katta.", "Buxoro: $924 - 168 = 756$ — mos.", "Samarqand: $327 + 369 = 696$ — kichik."],
+           30, "714 dm2 dan katta, biroq 832 dm2 dan kichik"),
+        num("Xiva: $8\\ \\text{m}^2\\ 35\\ \\text{dm}^2 - 4\\ \\text{m}^2\\ 56\\ \\text{dm}^2$. Natija necha $\\text{dm}^2$?", "379",
+            ["$835 - 456 = 379\\ \\text{dm}^2$."], 30, "714 dm2 dan katta, biroq 832 dm2 dan kichik"),
+    ])
+
 finish()
