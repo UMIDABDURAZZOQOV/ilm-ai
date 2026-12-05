@@ -1,0 +1,945 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 2,
+  "book_id": "math-uz-g2-p4",
+  "chapter": {
+    "id": "math-2-p4-ch02",
+    "order": 2,
+    "title": "Takrorlash va mantiqiy topshiriqlar"
+  },
+  "lessons": [
+    {
+      "key": "math-2-p4-33-r1",
+      "sequence": 33,
+      "title": "Takrorlash: kasblar va masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p069-1",
+          "kind": "image",
+          "src": "matematika-2-p4/p069-1.webp",
+          "width": 417,
+          "height": 279
+        },
+        {
+          "id": "p069-2",
+          "kind": "image",
+          "src": "matematika-2-p4/p069-2.webp",
+          "width": 918,
+          "height": 228
+        },
+        {
+          "id": "p070-1",
+          "kind": "image",
+          "src": "matematika-2-p4/p070-1.webp",
+          "width": 779,
+          "height": 440
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sxema bo‘yicha masala",
+          "body": "Sxema masaladagi miqdorlarni kesmalar bilan ko‘rsatadi. “Ko‘p” bo‘lsa — qo‘shamiz, “kam” bo‘lsa — ayiramiz, “marta ko‘p” bo‘lsa — ko‘paytiramiz.\n\nMasalan, pirojniylar 46 ta, kruassanlar 25 ta ko‘p: $46 + 25 = 71$; hammasi $46 + 71 = 117$.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Sxema bo‘yicha masala tuzing."
+            }
+          ],
+          "figures": [
+            "p069-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b36350253adc22866d76a3036ba5ac2ee5ac79388f66e184717da71be43eebcf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tenglamalarni takrorlaymiz",
+          "body": "Noma’lum bo‘linuvchi = bo‘linma · bo‘luvchi; noma’lum ko‘paytuvchi = ko‘paytma : ma’lum ko‘paytuvchi.\n\n$x : 5 = 100 \\Rightarrow x = 500$; $x \\cdot 40 = 400 \\Rightarrow x = 10$.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Tenglamalarni yeching. x : 5 = 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b6f43049ee207a8e503b22a298ecc0f8295728b868481233047c9a3b33f6c6bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘garaklar",
+          "problem": "75 nafar o‘quvchi ijodiy to‘garakda: 48 nafari tasviriy san’at, 15 nafari teatr, qolganlari kulolchilik to‘garagida. Kulolchilik to‘garagida necha nafar o‘quvchi bor?",
+          "steps": [
+            "$48 + 15 = 63$.",
+            "$75 - 63 = 12$."
+          ],
+          "answer": "12 nafar",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Ikkinchi sinflarning 75 nafar o‘quvchisi ijodiy to‘garakda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b36350253adc22866d76a3036ba5ac2ee5ac79388f66e184717da71be43eebcf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p4-33-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi a) sxema: pirojniylar 46 ta, kruassanlar 25 ta ko‘p. Hammasi bo‘lib nechta pishiriq?",
+          "figure": "p069-2",
+          "answer": {
+            "type": "number",
+            "value": "117"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hammasi: $46 + 71 = 117$.",
+            "incorrect": "Yana bir bor qarang: Kruassanlar: $46 + 25 = 71$."
+          },
+          "solution": [
+            "Kruassanlar: $46 + 25 = 71$.",
+            "Hammasi: $46 + 71 = 117$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Sxema bo‘yicha masala tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b36350253adc22866d76a3036ba5ac2ee5ac79388f66e184717da71be43eebcf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-33-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi b) sxema: jami 27 kg. Un 5 kg, shakar undan 4 marta ko‘p. Yong‘oq necha kilogramm?",
+          "figure": "p069-2",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yong‘oq: $27 - 5 - 20 = 2$ kg.",
+            "incorrect": "Yana bir bor qarang: Shakar: $5 \\cdot 4 = 20$ kg."
+          },
+          "solution": [
+            "Shakar: $5 \\cdot 4 = 20$ kg.",
+            "Yong‘oq: $27 - 5 - 20 = 2$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Sxema bo‘yicha masala tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b36350253adc22866d76a3036ba5ac2ee5ac79388f66e184717da71be43eebcf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-33-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ekskursiyalar sonini o‘sish tartibida joylashtiring: 214, 241, 201, 211, 125, 152.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "125, 152, 211, 201, 214, 241"
+            },
+            {
+              "id": "o2",
+              "label": "152, 125, 201, 211, 241, 214"
+            },
+            {
+              "id": "o3",
+              "label": "125, 152, 201, 211, 214, 241"
+            },
+            {
+              "id": "o4",
+              "label": "241, 214, 211, 201, 152, 125"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘ng o‘nliklar va birliklar: 201, 211, 214, 241.",
+            "incorrect": "Yana bir bor qarang: Avval yuzliklar: 1 yuzlikli — 125, 152; 2 yuzlikli — qolganlari."
+          },
+          "solution": [
+            "Avval yuzliklar: 1 yuzlikli — 125, 152; 2 yuzlikli — qolganlari.",
+            "So‘ng o‘nliklar va birliklar: 201, 211, 214, 241."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Bu barcha sonlarni o‘sish tartibida joylashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b36350253adc22866d76a3036ba5ac2ee5ac79388f66e184717da71be43eebcf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-33-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi uylar: birinchisida 140 ta xonadon, ikkinchisida 70 ta kam, uchinchisida ikkinchisidan 3 marta ko‘p. Uchinchi uyda nechta xonadon bor?",
+          "figure": "p070-1",
+          "answer": {
+            "type": "number",
+            "value": "210"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchinchi uy: $70 \\cdot 3 = 210$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi uy: $140 - 70 = 70$."
+          },
+          "solution": [
+            "Ikkinchi uy: $140 - 70 = 70$.",
+            "Uchinchi uy: $70 \\cdot 3 = 210$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Rasm bo‘yicha masala tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b6f43049ee207a8e503b22a298ecc0f8295728b868481233047c9a3b33f6c6bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-33-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $600 : x = 60$.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 600 : 60 = 10$.",
+            "incorrect": "Yana bir bor qarang: $x = 600 : 60 = 10$."
+          },
+          "solution": [
+            "$x = 600 : 60 = 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Tenglamalarni yeching. x : 5 = 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b6f43049ee207a8e503b22a298ecc0f8295728b868481233047c9a3b33f6c6bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-33-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $10 \\cdot x = 1000$.",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 1000 : 10 = 100$.",
+            "incorrect": "Yana bir bor qarang: $x = 1000 : 10 = 100$."
+          },
+          "solution": [
+            "$x = 1000 : 10 = 100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Tenglamalarni yeching. x : 5 = 100"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b6f43049ee207a8e503b22a298ecc0f8295728b868481233047c9a3b33f6c6bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-33-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tikuvchida 38 m yashil va 26 m sariq mato bor. Barchasidan 8 ta choyshab tikdi. Har bir choyshabga necha metr mato ketgan?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $64 : 8 = 8$ m.",
+            "incorrect": "Yana bir bor qarang: $38 + 26 = 64$ m."
+          },
+          "solution": [
+            "$38 + 26 = 64$ m.",
+            "$64 : 8 = 8$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Har bir choyshabga necha metr mato ketgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "b6f43049ee207a8e503b22a298ecc0f8295728b868481233047c9a3b33f6c6bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p4",
+          "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+          "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+          "pdf_pages": [
+            69,
+            70
+          ],
+          "page_text_sha256": [
+            "b36350253adc22866d76a3036ba5ac2ee5ac79388f66e184717da71be43eebcf",
+            "b6f43049ee207a8e503b22a298ecc0f8295728b868481233047c9a3b33f6c6bd"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p4-34-r1",
+      "sequence": 34,
+      "title": "Takrorlash: miyani mashq qildiramiz",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p071-1",
+          "kind": "image",
+          "src": "matematika-2-p4/p071-1.webp",
+          "width": 917,
+          "height": 162
+        },
+        {
+          "id": "p071-2",
+          "kind": "image",
+          "src": "matematika-2-p4/p071-2.webp",
+          "width": 890,
+          "height": 62
+        },
+        {
+          "id": "p072-1",
+          "kind": "image",
+          "src": "matematika-2-p4/p072-1.webp",
+          "width": 695,
+          "height": 250
+        },
+        {
+          "id": "p072-2",
+          "kind": "image",
+          "src": "matematika-2-p4/p072-2.webp",
+          "width": 851,
+          "height": 212
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sonli nurdagi qonuniyat",
+          "body": "Sonli nurda belgilangan sonlar: 0, 10, 30, 60, 100. Ularning orasidagi farqlar 10, 20, 30, 40 — har safar 10 ga ortadi. Keyingi farq 50, demak navbatdagi son $100 + 50 = 150$.",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Qonuniyatni aniqlang va sonli nurda qanday son oxirgi"
+            }
+          ],
+          "figures": [
+            "p071-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "444b7205309f7ac2743985fafe42d987d4ff47341347f67c501f54d6ebc8b862"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Harfli ifodalar",
+          "body": "Sotilgan $a$ ta va qolgan $b$ ta tovar — dastlab $a + b$ ta bo‘lgan. Narxi ikki marta arzon — $k : 2$. Bitta koptok $f$ so‘m bo‘lsa, 6 tasi — $f \\cdot 6$.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Shunday 6 ta koptok uchun qancha pul"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Velosipedchilar",
+          "problem": "Birinchi velosipedchi 12 km yurdi, ikkinchisi 6 km ko‘p yurdi. Ikkalasi birgalikda necha kilometr yurgan?",
+          "steps": [
+            "Ikkinchisi: $12 + 6 = 18$ km.",
+            "Birgalikda: $12 + 18 = 30$ km."
+          ],
+          "answer": "30 km",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sxema bo‘yicha masala tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p4-34-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi jadval: 1-jamoa 3 ta daraxtning har biridan 23 tadan narsa topdi. Jamoa jami nechta narsa topgan?",
+          "figure": "p071-1",
+          "answer": {
+            "type": "number",
+            "value": "69"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $23 \\cdot 3 = 69$.",
+            "incorrect": "Yana bir bor qarang: $23 \\cdot 3 = 69$."
+          },
+          "solution": [
+            "$23 \\cdot 3 = 69$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Har bir jamoa bog‘dagi daraxtlardan nechta narsa topgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "444b7205309f7ac2743985fafe42d987d4ff47341347f67c501f54d6ebc8b862"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi jadval: 1-jamoa 23 tadan 3 daraxtdan, 2-jamoa 41 tadan 2 daraxtdan, 3-jamoa 33 tadan 2 daraxtdan narsa topdi. Hammasi bo‘lib nechta narsa?",
+          "figure": "p071-1",
+          "answer": {
+            "type": "number",
+            "value": "217"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $69 + 82 + 66 = 217$.",
+            "incorrect": "Yana bir bor qarang: $23 \\cdot 3 = 69$, $41 \\cdot 2 = 82$, $33 \\cdot 2 = 66$."
+          },
+          "solution": [
+            "$23 \\cdot 3 = 69$, $41 \\cdot 2 = 82$, $33 \\cdot 2 = 66$.",
+            "$69 + 82 + 66 = 217$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Jamoalar hammasi bo‘lib nechta narsa topganlar?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "444b7205309f7ac2743985fafe42d987d4ff47341347f67c501f54d6ebc8b862"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi sonli nur: 0, 10, 30, 60, 100, ?. Oxirgi bo‘linmaga qaysi son mos keladi?",
+          "figure": "p071-2",
+          "answer": {
+            "type": "number",
+            "value": "150"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingi farq 50: $100 + 50 = 150$.",
+            "incorrect": "Yana bir bor qarang: Farqlar: 10, 20, 30, 40."
+          },
+          "solution": [
+            "Farqlar: 10, 20, 30, 40.",
+            "Keyingi farq 50: $100 + 50 = 150$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Qonuniyatni aniqlang va sonli nurda qanday son oxirgi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "444b7205309f7ac2743985fafe42d987d4ff47341347f67c501f54d6ebc8b862"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblamasdan eng katta qiymatli ifodani toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$30 \\cdot 100$"
+            },
+            {
+              "id": "o2",
+              "label": "$140 \\cdot 5$"
+            },
+            {
+              "id": "o3",
+              "label": "$100 \\cdot (40 + 40)$"
+            },
+            {
+              "id": "o4",
+              "label": "$290 - 12$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30 \\cdot 100 = 3000$, $140 \\cdot 5 = 700$, $290 - 12 = 278$.",
+            "incorrect": "Yana bir bor qarang: $100 \\cdot 80 = 8000$."
+          },
+          "solution": [
+            "$100 \\cdot 80 = 8000$.",
+            "$30 \\cdot 100 = 3000$, $140 \\cdot 5 = 700$, $290 - 12 = 278$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Hisoblamasdan eng katta qiymatga ega bo‘lgan ifodani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "444b7205309f7ac2743985fafe42d987d4ff47341347f67c501f54d6ebc8b862"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sport kostyumi $k$ so‘m, krossovka undan ikki marta arzon. Krossovka narxi qaysi ifoda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$k : 2$"
+            },
+            {
+              "id": "o2",
+              "label": "$k \\cdot 2$"
+            },
+            {
+              "id": "o3",
+              "label": "$k - 2$"
+            },
+            {
+              "id": "o4",
+              "label": "$k + 2$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki marta arzon — 2 ga bo‘lamiz.",
+            "incorrect": "Yana bir bor qarang: Ikki marta arzon — 2 ga bo‘lamiz."
+          },
+          "solution": [
+            "Ikki marta arzon — 2 ga bo‘lamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Krossovkalar narxi sport kastumlari narxidan ikki marta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi sxema: birinchi velosipedchi 12 km, ikkinchisi 6 km ko‘p yurdi. Jami necha kilometr?",
+          "figure": "p072-1",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 + 18 = 30$ km.",
+            "incorrect": "Yana bir bor qarang: $12 + 6 = 18$."
+          },
+          "solution": [
+            "$12 + 6 = 18$.",
+            "$12 + 18 = 30$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sxema bo‘yicha masala tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi topishmoq: ikki g‘ildirak 16 ga teng, uchta ikki g‘ildirakli velosiped 66 ga teng. Uch g‘ildirakli velosiped nechaga teng?",
+          "figure": "p072-2",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uch g‘ildirakli: $8 \\cdot 3 + 6 = 30$.",
+            "incorrect": "Yana bir bor qarang: Bitta g‘ildirak: $16 : 2 = 8$."
+          },
+          "solution": [
+            "Bitta g‘ildirak: $16 : 2 = 8$.",
+            "Bitta velosiped: $66 : 3 = 22$, ramasi $22 - 16 = 6$.",
+            "Uch g‘ildirakli: $8 \\cdot 3 + 6 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "O‘yiab ko‘ring. O + O = 16"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $7 \\cdot 45$.",
+          "answer": {
+            "type": "number",
+            "value": "315"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 40 + 7 \\cdot 5 = 280 + 35 = 315$.",
+            "incorrect": "Yana bir bor qarang: $7 \\cdot 40 + 7 \\cdot 5 = 280 + 35 = 315$."
+          },
+          "solution": [
+            "$7 \\cdot 40 + 7 \\cdot 5 = 280 + 35 = 315$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "7. Hisoblang. 42 - 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-34-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $34 \\cdot 7$.",
+          "answer": {
+            "type": "number",
+            "value": "238"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30 \\cdot 7 + 4 \\cdot 7 = 210 + 28 = 238$.",
+            "incorrect": "Yana bir bor qarang: $30 \\cdot 7 + 4 \\cdot 7 = 210 + 28 = 238$."
+          },
+          "solution": [
+            "$30 \\cdot 7 + 4 \\cdot 7 = 210 + 28 = 238$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "7. Hisoblang. 42 - 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p4",
+          "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+          "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+          "pdf_pages": [
+            71,
+            72
+          ],
+          "page_text_sha256": [
+            "444b7205309f7ac2743985fafe42d987d4ff47341347f67c501f54d6ebc8b862",
+            "863e2bdeaaa18e73f6a5fded7315ea27bc16671521f96f24518345f7d5f58482"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
