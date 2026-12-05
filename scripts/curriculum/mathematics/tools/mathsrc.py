@@ -180,7 +180,7 @@ def render(book_id: str, pdf_page: int) -> Path:
     if not 1 <= pdf_page <= item["pdf_pages"]:
         raise SystemExit(f"{book_id} has PDF pages 1..{item['pdf_pages']}, not {pdf_page}")
     out = sources_dir() / ".cache" / "render" / f"{book_id}-p{pdf_page:03d}.png"
-    if not out.exists():
+    if not out.exists() or out.stat().st_size == 0:  # an interrupted render leaves an empty file
         if sha256_file(pdf) != item["sha256"]:
             raise SystemExit(f"{pdf.name} does not match the registered sha256")
         import pymupdf  # imported lazily: only `render` needs it
