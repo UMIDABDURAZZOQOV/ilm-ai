@@ -1,0 +1,480 @@
+"""Matematika 2-sinf, 2-qism: kitobdagi 50-57-mavzular va yakuniy dars, 9-17-darslar. PDF 21-38."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lessonspec import *  # noqa: E402,F403
+from rep import Book  # noqa: E402
+
+B = Book(2, 2)
+one = B.one
+
+start("math-uz-g2-p2", 2, "Uch xonali sonlarni qo‘shish va ayirish",
+      "grade2/g2p2-ch02-qoshish-ayirish.json", first=9)
+
+# 50-mavzu -------------------------------------------------------------
+lesson(
+    "Uch xonali sonlarni qo‘shish: xonalar bo‘yicha",
+    figures=B.figs(21, 22),
+    cards=[
+        card("Xonalar bo‘yicha qo‘shish",
+             "Uch xonali sonlarni qo‘shishda birliklar birliklarga, o‘nliklar o‘nliklarga, "
+             "yuzliklar yuzliklarga qo‘shiladi.\n\n$245 + 312$: $5 + 2 = 7$ birlik, $4 + 1 = 5$ o‘nlik, "
+             "$2 + 3 = 5$ yuzlik. Javob: $557$.",
+             21, "Uch xonali sonlarni qo‘shish xonalar bo‘yicha bajariladi", figs=[one(21, 4)]),
+        card("G‘ishtlar modeli",
+             "Katta plastina — yuzlik, uzun tayoqcha — o‘nlik, kichik kubik — birlik.\n\n"
+             "Avval plastinalarni, keyin tayoqchalarni, oxirida kubiklarni sanaymiz.",
+             21, "Rasmlardan foydalanib, g‘ishtlarning umumiy miqdorini", figs=[one(21, 2), one(21, 3)]),
+        card("Uy rejasi",
+             "Uy qurishdan oldin uning rejasi chiziladi. Rasmdagi uyni rejalar bilan solishtirib ko‘ring.",
+             22, "Uy ushbu rejalarning qaysi biri asosida qurilgan?", figs=[one(22, 1)]),
+    ],
+    examples=[
+        ex("Ustun ko‘rinishida qo‘shish",
+           "$341 + 520$ ni hisoblang.",
+           ["Birliklar: $1 + 0 = 1$.", "O‘nliklar: $4 + 2 = 6$.", "Yuzliklar: $3 + 5 = 8$."],
+           "861", 22, "3 yuzl. 4 o‘nl. 1 birl. + 5 yuzl. 2 o‘nl. 0 birl."),
+    ],
+    qs=[
+        num("Rasmdagi uchburchak doirachalariga 1, 2, 3, 4, 5, 6 sonlarini shunday qo‘yingki, har bir tomon bo‘ylab "
+            "yig‘indi 12 bo‘lsin. Yuqori burchakka 6 qo‘yilsa, pastki tomonning o‘rtasidagi doirachaga qaysi son tushadi?", "3",
+            ["Uch tomon yig‘indisi $3 \\cdot 12 = 36$, sonlar yig‘indisi $21$.",
+             "Burchakdagi sonlar ikki marta sanaladi: $36 - 21 = 15$. Burchaklar: $6$, $4$, $5$.",
+             "Pastki tomon: $4 + ? + 5 = 12$, demak $? = 3$."],
+            21, "har bir tomon bo‘ylab sonlar yig‘indisi 12 ga teng bo‘lsin", fig=one(21, 1)),
+        num("Maktabga dastlab 564 ta g‘isht, kechga yaqin yana 225 ta g‘isht olib kelindi. Shu kuni qancha g‘isht keltirildi?", "789",
+            ["Birliklar: $4 + 5 = 9$.", "O‘nliklar: $6 + 2 = 8$.", "Yuzliklar: $5 + 2 = 7$.", "$789$ ta."],
+            21, "dastlab 564 ta g‘isht, kechga yaqin yana 225 ta g‘isht", fig=one(21, 2)),
+        num("Hisoblang: $108 + 371$", "479",
+            ["$8 + 1 = 9$, $0 + 7 = 7$, $1 + 3 = 4$."], 21, "Sonlarni qo‘shish amalini bajaring. 108 + 371"),
+        ch("Hisoblang: $836 + 62$", ["898", "456", "908"],
+           ["$6 + 2 = 8$ birlik, $3 + 6 = 9$ o‘nlik, yuzlik $8$.", "$898$."], 21, "Sonlarni qo‘shish amalini bajaring. 108 + 371"),
+        num("8 yuzl. 3 o‘nl. 5 birl. + 1 yuzl. 3 o‘nl. 2 birl. = ?", "967",
+            ["$835 + 132$.", "$5 + 2 = 7$, $3 + 3 = 6$, $8 + 1 = 9$.", "$967$."], 22, "8 yuzl. 3 o‘nl. 5 birl. + 1 yuzl. 3 o‘nl. 2 birl."),
+        num("Mahallada 32 ta ko‘p qavatli uy va ulardan 112 ta ko‘p bir qavatli uy qurildi. Jami nechta uy qurildi?", "176",
+            ["Bir qavatli uylar: $32 + 112 = 144$.", "Jami: $32 + 144 = 176$."],
+            22, "Mahallada 32 ta ko‘p qavatli va ulardan 112 ta"),
+        num("Yangi uyda 120 ta bir xonali, 125 ta ikki xonali va 112 ta uch xonali xonadon bor. Jami nechta xonadon bor?", "357",
+            ["$120 + 125 = 245$.", "$245 + 112 = 357$."], 22, "Yangi uyda 120 ta bir xonali"),
+        ch("Hisoblang: $602 + 147$", ["749", "745", "759"],
+           ["$2 + 7 = 9$, $0 + 4 = 4$, $6 + 1 = 7$.", "$749$."], 22, "783 + 115 602 + 147"),
+        num("Do‘konda 150 turdagi qog‘ozli, 124 turdagi vinilli va 212 turdagi matoli gulqog‘oz bor. Jami necha tur?", "486",
+            ["$150 + 124 = 274$.", "$274 + 212 = 486$."], 22, "Qurilish do‘konida 150 turdagi qog‘ozli"),
+    ])
+
+# 51-mavzu -------------------------------------------------------------
+lesson(
+    "Uch xonali sonlarni qo‘shish: xonadan o‘tkazish bilan",
+    figures=B.figs(23, 24),
+    cards=[
+        card("O‘tkazish bilan qo‘shish",
+             "Har bir xonaning o‘nta birligi keyingi katta xonaning bitta birligini hosil qiladi.\n\n"
+             "$317 + 254$: $7 + 4 = 11$ birlik — bu $1$ o‘nlik va $1$ birlik. O‘nliklar: $1 + 5 + 1 = 7$. "
+             "Yuzliklar: $3 + 2 = 5$. Javob: $571$.",
+             23, "Har bir xonaning o‘nta birligi keyingi katta xonaning bitta birligini hosil qiladi", figs=[one(23, 3)]),
+        card("Nonlar poddonlarda",
+             "Novvoy nonlarni poddonlarga o‘ntadan joylaydi. To‘la poddonlar o‘nliklarni, ortib qolgan nonlar birliklarni bildiradi.",
+             23, "U nonlarni yog‘och poddonlarga rasmda ko‘rsatilganidek joyladi.", figs=[one(23, 2)]),
+    ],
+    examples=[
+        ex("Ikki pechdagi nonlar",
+           "Novvoy birinchi pechdan 150 ta, ikkinchi pechdan 170 ta non oldi. Jami nechta non?",
+           ["$150 = 15$ o‘nlik, $170 = 17$ o‘nlik.", "$15 + 17 = 32$ o‘nlik.", "$32$ o‘nlik $= 320$."],
+           "320 ta non", 23, "Novvoy birinchi pechdan 150 ta non, ikkinchi pechdan 170 ta non oldi."),
+    ],
+    qs=[
+        ch("Rasmdagi tenglik $6 + 2 = 18$ noto‘g‘ri. Bitta cho‘pni ko‘chirib qaysi to‘g‘ri tenglikni hosil qilish mumkin?",
+           ["8 + 2 = 10", "6 + 2 = 8", "6 + 12 = 18"],
+           ["18 dagi 8 ning o‘rtadagi cho‘pini olsak, u 0 bo‘ladi: 10.", "Shu cho‘pni 6 ga qo‘ysak, u 8 bo‘ladi.", "$8 + 2 = 10$ — to‘g‘ri."],
+           23, "Cho‘pning o‘rnini shunday almashtiringki, natijada tenglik to‘g‘ri bo‘lsin.", fig=one(23, 1)),
+        num("7 o‘nl. + 8 o‘nl. = ? o‘nl.", "15",
+            ["$7 + 8 = 15$ o‘nlik.", "Bu $1$ yuzlik va $5$ o‘nlik, ya’ni $150$."], 23, "7 o‘nl. + 8 o‘nl."),
+        ch("Rasmdagi misollarni yeching va javoblarni o‘sish tartibida qo‘ying. Qaysi shirinlik nomi hosil bo‘ladi?",
+           ["MARSHMELLOU", "MELLOUMARSH", "MARMELAD"],
+           ["RSH: $358 + 173 = 531$, OU: $343 + 587 = 930$, MA: $180 + 194 = 374$.",
+            "ME: $227 + 386 = 613$, LL: $359 + 278 = 637$.",
+            "$374, 531, 613, 637, 930$ → MA RSH ME LL OU."],
+           23, "Sonlarni o‘sish tartibida qo‘yib chiqing.", fig=one(23, 4)),
+        num("Hisoblang: $343 + 587$", "930",
+            ["$3 + 7 = 10$ birlik → $0$, $1$ o‘nlik o‘tadi.", "$4 + 8 + 1 = 13$ o‘nlik → $3$, $1$ yuzlik o‘tadi.",
+             "$3 + 5 + 1 = 9$ yuzlik.", "$930$."], 23, "358 + 173 343 + 587"),
+        ch("Taqqoslang: $179 + 119$ … $280$", [">", "<", "="],
+           ["$179 + 119 = 298$.", "$298 > 280$."], 24, "Taqqoslang. 179 + 119"),
+        ch("Taqqoslang: $650$ … $320 + 390$", ["<", ">", "="],
+           ["$320 + 390 = 710$.", "$650 < 710$."], 24, "800 650 □ 320 + 390"),
+        num("180 kg shakarga undan 30 kg ko‘p kakao kukuni aralashtirildi. Necha kilogramm aralashma chiqdi?", "390",
+            ["Kakao: $180 + 30 = 210$ kg.", "Aralashma: $180 + 210 = 390$ kg."], 24, "180 kg shakarga undan 30 kg ko‘p"),
+        ch("Rasmdagi menyuda narxlar tangalarda yozilgan. O‘quvchida 6 tanga bor. Qaysi tushlik aynan 6 tangaga tushadi?",
+           ["Garnir bilan kotlet va olmali bulka", "Lag‘mon va kartoshkali sho‘rva", "Garnir bilan teftel va xamir ichida sosiska"],
+           ["Kotlet $4$ + olmali bulka $2$ = $6$.", "Lag‘mon $4$ + sho‘rva $3$ = $7$.", "Teftel $4$ + sosiska $3$ = $7$."],
+           24, "Agar o‘quvchida 6", fig=one(24, 1)),
+        num("Qandolat do‘konida 135 ta “Beze”, 282 ta “Medovik” va 137 ta “Chumoli uyasi” pirojni pishirildi. Jami nechta?", "554",
+            ["$135 + 282 = 417$.", "$417 + 137 = 554$."], 24, "Bir kunda qandolat do‘konida 135 ta", fig=one(24, 2)),
+        num("Hisoblang: $279 + 385$", "664",
+            ["$9 + 5 = 14$ → $4$, $1$ o‘tadi.", "$7 + 8 + 1 = 16$ → $6$, $1$ o‘tadi.", "$2 + 3 + 1 = 6$.", "$664$."],
+            24, "Qo‘shish amalini bajaring. 279 + 385"),
+    ])
+
+# 52-mavzu -------------------------------------------------------------
+lesson(
+    "Uch xonali sonlarni ayirish: xonalar bo‘yicha",
+    figures=B.figs(25, 26),
+    cards=[
+        card("Xonadan birlik olish",
+             "Agar ayirishda xonada birlik yetmasa, keyingi xonadan bir birlikni olib, uni shu xonaning 10 birligiga aylantiramiz.\n\n"
+             "$258 - 119$: $8 - 9$ bo‘lmaydi, 1 o‘nlik olamiz: $18 - 9 = 9$. O‘nliklar: $4 - 1 = 3$. Yuzliklar: $2 - 1 = 1$. Javob: $139$.",
+             25, "Agar ayirishda xonada birlik", figs=[one(25, 3)]),
+        card("Hunarmandlar",
+             "Buxoro zardo‘zlari chopon, kavush va do‘ppiga oltin ip bilan kashta tikadi. "
+             "So‘zanadagi naqsh bir-birining ustidagi halqalardan iborat.",
+             26, "Buxoroda zardo‘zlik iplari bilan kashta tikish", figs=[one(26, 1), one(26, 2)]),
+    ],
+    examples=[
+        ex("Laganlar",
+           "Ustaxonada 143 ta lagan bor edi. Kun davomida 50 tasi sotildi. Nechta lagan qoldi?",
+           ["$143 = 14$ o‘nlik $3$ birlik.", "$14 - 5 = 9$ o‘nlik.", "$90 + 3 = 93$."],
+           "93 ta lagan", 25, "Kulolchilik ustaxonasida sotishga 143 ta lagan", fig=one(25, 2)),
+    ],
+    qs=[
+        num("Rasmdagi boshqotirma: uchta likopcha birgalikda 15, kosa va qadah birgalikda 25. "
+            "Qadah, likopcha va kosa birgalikda qancha?", "30",
+            ["Bitta likopcha: $15 : 3 = 5$.", "Kosa + qadah $= 25$.", "$25 + 5 = 30$."],
+            25, "52. Uch xonali sonlarni ayirish Yondosh mavzu: hunarmandlar", fig=one(25, 1)),
+        ch("Rasmdagi misollarni yeching, javoblarni o‘sish tartibida qo‘ying. Rishton sopolining alohida sirlanishi qanday ataladi?",
+           ["ISHQOR", "QORISH", "SHIRQO"],
+           ["I: $283 - 129 = 154$, Sh: $171 + 45 = 216$, Q: $195 + 146 = 341$.",
+            "O: $620 - 260 = 360$, R: $727 - 118 = 609$.",
+            "$154, 216, 341, 360, 609$ → I SH Q O R."],
+           25, "Rishton mahsulotlari qoplamasining alohida sirlanishi", fig=one(25, 4)),
+        num("5 yuzl. 3 o‘nl. 8 birl. − (1 yuzl. 4 o‘nl. 7 birl. + 2 yuzl. 9 o‘nl. 4 birl.) = ?", "97",
+            ["$147 + 294 = 441$.", "$538 - 441 = 97$."], 25, "5 yuzl. 3 o‘nl. 8 birl. - (1 yuzl."),
+        num("Zardo‘z choponga 145 kun, kavushga 38 kun sarfladi. Chopon, kavush va do‘ppi birgalikda 218 kunda tikilgan bo‘lsa, "
+            "do‘ppiga necha kun ketgan?", "35",
+            ["$145 + 38 = 183$.", "$218 - 183 = 35$."], 26, "Agar chopon, kavush va do‘ppi 218 kun davomida tikilsa"),
+        num("Tenglamani yeching: $x + 267 = 985$", "718",
+            ["Noma’lum qo‘shiluvchi: $x = 985 - 267$.", "$x = 718$."], 26, "Tenglamalarni yeching. x + 267 = 985"),
+        ch("Tenglamani yeching: $875 - t = 117$", ["758", "992", "768"],
+           ["Noma’lum ayriluvchi: $t = 875 - 117$.", "$t = 758$."], 26, "Tenglamalarni yeching. x + 267 = 985"),
+        num("So‘zana halqalaridagi doiralar soni: 6, 9, 15, 24, 36. Oltinchi halqada nechta doira bo‘ladi?", "51",
+            ["Farqlar: $3, 6, 9, 12$ — har safar $3$ ga ortadi.", "Keyingi farq $15$.", "$36 + 15 = 51$."],
+            26, "Oltinchi halqada nechta doira bo‘ladi?", fig=one(26, 2)),
+        num("Muzeyda 977 ta kashta buyum bor, 492 tasi zardo‘zlik, qolgani ipak kashtachiligi. Ipak bilan tikilgan nechta buyum bor?", "485",
+            ["$977 - 492 = 485$."], 26, "977 ta kashta tikilgan buyumlar"),
+        ch("Hisoblang: $917 - 473$", ["444", "454", "544"],
+           ["$7 - 3 = 4$.", "$1 - 7$ bo‘lmaydi: $11 - 7 = 4$, yuzliklar $8 - 4 = 4$.", "$444$."], 26, "Hisoblang. 762 - 245"),
+        num("Ustaxonada 165 ta lagan, 520 ta piyola, 167 ta ko‘za va choynaklar bor. Jami 935 ta idish bo‘lsa, nechta choynak bor?", "83",
+            ["$165 + 520 + 167 = 852$.", "$935 - 852 = 83$."], 26, "u yerda nechta choynak bor?"),
+    ])
+
+# 53-mavzu -------------------------------------------------------------
+lesson(
+    "Uch xonali sonlarni ayirish: kiyim dizaynerlari",
+    figures=B.figs(27, 28),
+    cards=[
+        card("Olingan birlikni unutmang",
+             "Agar xonadan birlik olingan bo‘lsa, ayirishda uni albatta hisobga olamiz: o‘sha xonada bitta birlik kam qoladi.",
+             27, "Agar xonadan biriik oiingan bo‘lsa, ayirishda uni albatta hisobga olish kerak.", figs=[one(27, 3)]),
+        card("Qo‘shish va ayirish bog‘liq",
+             "$258 + 379 = 637$ bo‘lsa, $637 - 258 = 379$ va $637 - 379 = 258$.\n\n"
+             "Yig‘indidan bitta qo‘shiluvchini ayirsak, ikkinchisi qoladi.",
+             27, "Birinchi ifodaning qiymatini bilgan holda"),
+    ],
+    examples=[
+        ex("Yig‘indidan foydalanamiz",
+           "$258 + 379 = 637$. $637 - 259$ ni hisoblang.",
+           ["$637 - 258 = 379$.", "Ayriluvchi 1 ga ko‘p — natija 1 ga kam.", "$379 - 1 = 378$."],
+           "378", 27, "Birinchi ifodaning qiymatini bilgan holda"),
+    ],
+    qs=[
+        num("Rasmdagi boshqotirma: ikkita oq ko‘ylak 80 ga teng, oq ko‘ylakdan ko‘k ko‘ylak ayirilsa 30 qoladi. Ko‘k ko‘ylak nechaga teng?", "10",
+            ["Oq ko‘ylak: $80 : 2 = 40$.", "$40 - ? = 30$.", "Ko‘k ko‘ylak $10$."],
+            27, "53. Uch xonali sonlarni ayirish Yondosh mavzu: kiyim dizaynerlari", fig=one(27, 1)),
+        ch("Rasmdagi jadvalni to‘ldiring. Qaysi kasb nomi hosil bo‘ladi?", ["MODELYER", "DIZAYNER", "MODELLER"],
+           ["M: $637 - 259 = 378$, O: $259 + 379 = 638$, D: $637 - 258 = 379$, E: $637$.",
+            "L: $637 - 379 = 258$, Y: $378 + 258 = 636$, R: $637 - 248 = 389$.",
+            "$378, 638, 379, 637, 258, 636, 637, 389$ → M O D E L Y E R."],
+           27, "Qaysi kasb yangi turdagi kiyim-kechak", fig=one(27, 2)),
+        num("$637 - 248 = ?$", "389",
+            ["$637 - 258 = 379$.", "Ayriluvchi 10 ga kam — natija 10 ga ko‘p.", "$379 + 10 = 389$."],
+            27, "Birinchi ifodaning qiymatini bilgan holda"),
+        ch("Rasmdagi doiraviy misollarni T harfidan boshlab yeching. Qaysi kasb nomi chiqadi?",
+           ["TO‘QUVCHI", "TIKUVCHI", "QUVCHI"],
+           ["T: $297 + 158 = 455$ → O‘: $455 - 267 = 188$ → Q: $188 + 742 = 930$.",
+            "U: $930 - 654 = 276$ → V: $276 + 445 = 721$ → CH: $721 - 628 = 93$.",
+            "I: $93 + 204 = 297$ — yana boshiga qaytdik.", "TO‘QUVCHI."],
+           27, "Doiraviy misollarni yeching va kasb nomini ayting.", fig=one(27, 4)),
+        num("980 ta shimdan 545 tasi Toshkentga, 230 tasi Samarqandga, qolgani Nukusga jo‘natildi. Nukusga nechta?", "205",
+            ["$545 + 230 = 775$.", "$980 - 775 = 205$."], 27, "Tikilgan 980 ta shimdan 545 tasi Toshkentga"),
+        ch("Rasmdagi b) qatordagi sonlarni kamayish tartibida joylashtiring. Qaysi kasb nomi chiqadi?",
+           ["TIKUVCHI", "TO‘QUVCHI", "KUTUVCHI"],
+           ["T $920$, I $902$, K $290$, U $92$, V $89$, CH $78$, I $65$.", "TIKUVCHI."],
+           28, "b) kamayish tartibida", fig=one(28, 1)),
+        ch("Rasmdagi a) qatordagi sonlarni o‘sish tartibida joylashtiring. Qaysi kasb nomi chiqadi?",
+           ["TO‘QUVCHI", "TIKUVCHI", "QUVCHI"],
+           ["T $506$, O‘ $560$, Q $605$, U $655$, V $684$, CH $905$, I $914$.", "TO‘QUVCHI."],
+           28, "Kiyim yaratishda qanday kasblar yordam beradi?", fig=one(28, 1)),
+        num("Uzun ko‘ylakka 620 cm, kalta ko‘ylakka yana 135 cm mato ketdi. Tikuvchi necha santimetr mato ishlatgan?", "755",
+            ["$620 + 135 = 755$ cm."], 28, "Xonatlasdan uzun ko‘ylak tikish uchun 620 cm"),
+        num("$a = 823$, $b = 179$, $c = 121$ bo‘lsa, $a - (b + c)$ ning qiymatini toping.", "523",
+            ["$b + c = 179 + 121 = 300$.", "$823 - 300 = 523$."], 28, "Uchta formuladan faqat bittasi to‘g‘ri."),
+        num("Birinchi dizayner 25 xil model, ikkinchisi undan 16 ta ko‘p, uchinchisi birinchi va ikkinchisi birgalikda qancha bo‘lsa, "
+            "shuncha model olib keldi. Jami nechta model?", "132",
+            ["Ikkinchi: $25 + 16 = 41$.", "Uchinchi: $25 + 41 = 66$.", "Jami: $25 + 41 + 66 = 132$."],
+            28, "Birinchisi 25 xil kiyim modelini"),
+    ])
+
+# 54-mavzu -------------------------------------------------------------
+lesson(
+    "Uch xonali sonlarni ayirish: yaxlit sonlar",
+    figures=B.figs(29, 30),
+    cards=[
+        card("Yaxlit sondan ayirish",
+             "Yaxlit sondan ayirishda yuzlikni 9 o‘nlik va 10 birlikka almashtiramiz.\n\n"
+             "$500 - 146$: $500 = 4$ yuzl. $9$ o‘nl. $10$ birl. $10 - 6 = 4$, $9 - 4 = 5$, $4 - 1 = 3$. Javob: $354$.",
+             29, "Yaxlit sondan ayirishda yuzlikni 9 o‘nlik va 10 birlikka almashtirish mumkin.", figs=[one(29, 3)]),
+        card("Bir yuzlik nimaga teng",
+             "$1$ yuzlik $= 10$ o‘nlik $= 9$ o‘nlik $10$ birlik.\n\nRasmdagi sharlar qutilari shuni ko‘rsatadi.",
+             29, "1 yuzlik = 10 o‘nlik = 9 o‘nlik 10 birlik", figs=[one(29, 2)]),
+    ],
+    examples=[
+        ex("Yuzdan ayirish",
+           "$100 - 82$ ni hisoblang.",
+           ["$100 = 9$ o‘nlik $10$ birlik.", "$10 - 2 = 8$ birlik, $9 - 8 = 1$ o‘nlik.", "$18$."],
+           "18", 29, "Rasm yordamida misollarni qanday yechish mumkinligini"),
+    ],
+    qs=[
+        num("Rasmdagi shaklda nechta uchburchak bor?", "12",
+            ["Uchidan pastga 4 ta chiziq tushgan: asosda 5 ta nuqta bor.",
+             "Har ikki nuqta uch bilan uchburchak beradi: $10$ ta.",
+             "Ichkaridagi kesma yana $2$ ta uchburchak hosil qiladi.", "$10 + 2 = 12$."],
+            29, "Uchburchaklar nechta?", fig=one(29, 1)),
+        num("$100 - 36 = ?$", "64",
+            ["$100 = 9$ o‘nlik $10$ birlik.", "$10 - 6 = 4$, $9 - 3 = 6$.", "$64$."],
+            29, "Rasm yordamida misollarni qanday yechish mumkinligini"),
+        num("Hisoblang: $700 - 273$", "427",
+            ["$700 = 6$ yuzl. $9$ o‘nl. $10$ birl.", "$10 - 3 = 7$, $9 - 7 = 2$, $6 - 2 = 4$.", "$427$."],
+            29, "Hisoblang. 700 - 273"),
+        ch("Hisoblang: $800 - 254$", ["546", "654", "556"],
+           ["$800 = 7$ yuzl. $9$ o‘nl. $10$ birl.", "$10 - 4 = 6$, $9 - 5 = 4$, $7 - 2 = 5$.", "$546$."],
+           29, "Hisoblang. 700 - 273"),
+        ch("Taqqoslang: $700 - 240$ … $840 - 460$", [">", "<", "="],
+           ["$700 - 240 = 460$.", "$840 - 460 = 380$.", "$460 > 380$."], 29, "Taqqoslang. 600 - 500"),
+        ch("900 ta kubdan 465 tasi ko‘k, qolgani yashil. Qaysi kublar ko‘proq?", ["Ko‘k kublar", "Yashil kublar", "Teng"],
+           ["Yashil: $900 - 465 = 435$.", "$465 > 435$ — ko‘k kublar ko‘p."], 30, "Bolalar hovuzi uchun 900 ta yumshoq kub"),
+        num("800 metrga yugurishda sportchi 653 metrdan keyin oldinga chiqdi. Marragacha necha metr qoldi?", "147",
+            ["$800 - 653 = 147$ m."], 30, "653 metrdan keyin sportchi"),
+        num("Shtanga o‘qi 20 kg. Unga 2 ta qizil (25 kg), 2 ta ko‘k (20 kg), 1 ta sariq (15 kg) va 1 ta yashil (10 kg) disk o‘rnatildi. "
+            "Rasmdan foydalanib, shtanganing vaznini toping.", "135",
+            ["Qizil: $25 + 25 = 50$, ko‘k: $20 + 20 = 40$.", "$20 + 50 + 40 + 15 + 10 = 135$ kg."],
+            30, "2 ta qizil disk, 2 ta ko‘k, 1 ta sariq va 1 ta yashil disk", fig=one(30, 1)),
+        num("Rus shashkasida 64 ta, xalqaro shashkada 100 ta katak bor. Rus shashkasida nechta katak kam?", "36",
+            ["$100 - 64 = 36$."], 30, "Rus shashkasida 64 ta katak"),
+        num("Musobaqada 150 sportchi qatnashdi. Birinchi turda 75 tasi chiqdi, ikkinchi turda birinchi turdagidan 37 ta kam chiqdi. "
+            "Nechta kurashchi qoldi?", "37",
+            ["Ikkinchi turda: $75 - 37 = 38$.", "$150 - 75 - 38 = 37$."], 30, "Kurash musobaqasida 150 nafar sportchi"),
+    ])
+
+# 55-mavzu -------------------------------------------------------------
+lesson(
+    "Uch xonali sonlarni qo‘shish va ayirish: aktyorlar",
+    figures=B.figs(31, 32),
+    cards=[
+        card("Qo‘shish va ayirish birga",
+             "Masalada avval nimani topish kerakligini aniqlaymiz: jamini topish uchun qo‘shamiz, qolganini topish uchun ayiramiz.",
+             31, "55. Uch xonali sonlarni qo‘shish va ayirish Yondosh mavzu: aktyorlar va xonandalar"),
+        card("Soyalar teatri",
+             "Qo‘llarni chiroq va devor orasiga to‘g‘ri qo‘ysak, devorda hayvon soyasi paydo bo‘ladi. Rasmdagi qo‘llar va soyalarni solishtiring.",
+             32, "Unda soyalar aktyorlar sifatida ishlatiladi", figs=[one(32, 1)]),
+        card("Xotira mashqi",
+             "Artist yaxshi xotiraga ega bo‘lishi kerak. Rasmdagi shakllarga bir daqiqa qarang, keyin ko‘zni yumib tartibini eslang.",
+             32, "Artist ajoyib xotiraga ega", figs=[one(32, 2)]),
+    ],
+    examples=[
+        ex("Spektakl matni",
+           "Aktyor birinchi aktda 168, ikkinchisida 172, uchinchisida 224 qator aytadi. Jami nechta qator?",
+           ["$168 + 172 = 340$.", "$340 + 224 = 564$."],
+           "564 qator", 31, "Birinchi aktda aktyor matnning 168 qatorini"),
+    ],
+    qs=[
+        num("Rasmdagi shaklda nechta to‘rtburchak bor?", "11",
+            ["Kichik qismlar: $6$ ta.", "Ikki-uch qismdan tuzilganlari: $4$ ta.", "Butun shakl: $1$ ta.", "$6 + 4 + 1 = 11$."],
+            31, "To‘rtburchaklar nechta?", fig=one(31, 1)),
+        ch("Rasmdagi ifodalarning qiymatlarini o‘sish tartibida joylashtiring. Aktyorlarga matnni eslatuvchi kasb egasi kim?",
+           ["SUFLYOR", "RUFLYOS", "FOLYURS"],
+           ["S $358$, U $461$, F $472$, L $494$.", "Y $524$, O $845$, R $945$.", "SUFLYOR."],
+           31, "qaysi kasb egalari aktyorlarga sahnada matnni yodga", fig=one(31, 2)),
+        num("Aktyor jami 564 qatorni yodlashi kerak, 495 qatorni yod olgan. Yana nechta qator qoldi?", "69",
+            ["$564 - 495 = 69$."], 31, "Aktyor allaqachon 495 qatorni yod olgan."),
+        num("Qo‘g‘irchoq teatrida 200 ta joy bor. 176 ta chipta sotildi. Nechta bo‘sh joy qoldi?", "24",
+            ["$200 - 176 = 24$."], 31, "Qo‘g‘irchoq teatrida 200 ta joy bor."),
+        ch("$890 - b$ ning qiymatini toping, bunda $b = 154$.", ["736", "746", "1044"],
+           ["$890 - 154$: $10 - 4 = 6$, $8 - 5 = 3$, $8 - 1 = 7$.", "$736$."],
+           31, "Ifodalarning qiymatlarini ustun ko‘rinishida hisoblang."),
+        num("Tenglamani yeching: $x + 765 = 926$", "161",
+            ["$x = 926 - 765$.", "$x = 161$."], 31, "Tenglamalarni yeching."),
+        num("Tenglamani yeching: $z - 136 = 485$", "621",
+            ["Noma’lum kamayuvchi: $z = 485 + 136$.", "$z = 621$."], 31, "Tenglamalarni yeching."),
+        num("Filmda 600 kishi ishladi: 157 tasi aktyor, 85 tasi rassom, qolganlari boshqa kasb egalari. Boshqa kasb egalari nechta?", "358",
+            ["$157 + 85 = 242$.", "$600 - 242 = 358$."], 32, "Filmda 600 nafar kishi ishladi"),
+        ch("Rasmdagi jadvalda misollarni yeching, javoblarni o‘sish tartibida qo‘ying. Spektakl uchun narsalar yasaydigan odam kim?",
+           ["BUTAFOR", "FUTABOR", "TUBAROF"],
+           ["B $111$, U $403$, T $418$.", "A $676$, F $703$, O $745$, R $900$.", "BUTAFOR."],
+           32, "spektakl uchun zarur", fig=one(32, 3)),
+        num("Diskda 300 ta qo‘shiq bor: 143 tasi o‘zbek, 78 tasi rus tilida, qolgani ingliz tilida. Ingliz tilida nechta qo‘shiq bor?", "79",
+            ["$143 + 78 = 221$.", "$300 - 221 = 79$."], 32, "Ularning 143 tasi o‘zbek tilida"),
+    ])
+
+# 56-mavzu -------------------------------------------------------------
+lesson(
+    "Bir nechta sonni ustun ko‘rinishida qo‘shish",
+    figures=B.figs(33, 34),
+    cards=[
+        card("Ustun ko‘rinishida yozamiz",
+             "Bir nechta sonni qo‘shishda birliklar ostiga birliklar, o‘nliklar ostiga o‘nliklar, yuzliklar ostiga yuzliklar yoziladi. "
+             "Keyin xonalar bo‘yicha qo‘shamiz.",
+             33, "birliklar ostiga birliklar, o‘nliklar ostiga o‘nliklar", figs=[one(33, 3)]),
+        card("Fermer daftari",
+             "Fermer $136 + 270 + 124$ ni ustun qilib yozgan: birliklar $6 + 0 + 4 = 10$, bitta o‘nlik o‘tadi. Javob $530$ — to‘g‘ri.",
+             33, "Fermer sotuvga 136 qop kartoshka", figs=[one(33, 2)]),
+        card("Dalalar rejasi",
+             "Fermer dalalarini kataklarga bo‘lib chizdi. Shakli bir xil maydonlarni va bir xil sondagi kataklardan iborat maydonlarni qidiring.",
+             34, "Fermer o‘z dalalari rejasini tuzdi.", figs=[one(34, 1)]),
+    ],
+    examples=[
+        ex("Uchta sonni qo‘shamiz",
+           "$437 + 128 + 281$ ni hisoblang.",
+           ["Birliklar: $7 + 8 + 1 = 16$ → $6$, $1$ o‘tadi.", "O‘nliklar: $3 + 2 + 8 + 1 = 14$ → $4$, $1$ o‘tadi.",
+            "Yuzliklar: $4 + 1 + 2 + 1 = 8$."],
+           "846", 33, "Dastlabki uchta ustunda qo‘shish amallarini bajaring."),
+    ],
+    qs=[
+        num("Hisoblang: $225 + 368 + 254$", "847",
+            ["$5 + 8 + 4 = 17$ → $7$, $1$ o‘tadi.", "$2 + 6 + 5 + 1 = 14$ → $4$, $1$ o‘tadi.", "$2 + 3 + 2 + 1 = 8$.", "$847$."],
+            33, "Dastlabki uchta ustunda qo‘shish amallarini bajaring."),
+        num("Hisoblang: $118 + 439 + 291$", "848",
+            ["$8 + 9 + 1 = 18$ → $8$, $1$ o‘tadi.", "$1 + 3 + 9 + 1 = 14$ → $4$, $1$ o‘tadi.", "$1 + 4 + 2 + 1 = 8$.", "$848$."],
+            33, "Dastlabki uchta ustunda qo‘shish amallarini bajaring."),
+        ch("Dastlabki uch yig‘indi: 846, 847, 848. To‘rtinchi yig‘indi $550 + 259 + 40$ nechaga teng?", ["849", "850", "839"],
+           ["Yig‘indilar 1 tadan ortib bormoqda: keyingisi $849$.", "Tekshiramiz: $550 + 259 = 809$, $809 + 40 = 849$."],
+           33, "Oxirgi yig‘indi qanday bo‘lishi mumkin?"),
+        num("Fermer birinchi yerdan 257 kg, ikkinchisidan 280 kg, uchinchisidan ikkinchidagidan 47 kg kam kartoshka yig‘di. Jami necha kg?", "770",
+            ["Uchinchi yer: $280 - 47 = 233$ kg.", "$257 + 280 + 233 = 770$ kg."], 33, "Fermer birinchi yerdan 257 kilogramm"),
+        num("Qulay usulda hisoblang: $229 + 71 + 206 + 94$", "600",
+            ["$229 + 71 = 300$.", "$206 + 94 = 300$.", "$300 + 300 = 600$."], 34, "Qo‘shishni qulay usulda bajaring."),
+        ch("Qulay usulda hisoblang: $152 + 67 + 48 + 133$", ["400", "390", "410"],
+           ["$152 + 48 = 200$.", "$67 + 133 = 200$.", "$400$."], 34, "Qo‘shishni qulay usulda bajaring."),
+        num("Tenglamani yeching: $191 + x = 220 + 145$", "174",
+            ["$220 + 145 = 365$.", "$x = 365 - 191 = 174$."], 34, "191 + x = 220 + 145"),
+        num("Tenglamani yeching: $800 - z = 337 - 184$", "647",
+            ["$337 - 184 = 153$.", "$z = 800 - 153 = 647$."], 34, "Tenglamalarni yeching."),
+        ch("Rasmdagi jadvalda misollarni yeching va pastki qatordagi javoblar bo‘yicha harflarni qo‘ying. Qaysi kasb nomi chiqadi?",
+           ["AGRONOM", "AGRARON", "ORGANOM"],
+           ["A $526$, G $326$, R $239$, O $730$.", "N $516$, O $730$, M $62$.", "AGRONOM."],
+           34, "Hisoblang va ekishni, hosilni", fig=one(34, 2)),
+        num("Daraxtlarga 260 l, butalarga 270 l, tomorqaga 350 l suv ishlatildi. Jami qancha suv sarflangan?", "880",
+            ["$260 + 270 + 350 = 880$ l."], 34, "Mevali daraxtlarni sug‘orish uchun 260 litr suv"),
+    ])
+
+# 57-mavzu -------------------------------------------------------------
+lesson(
+    "Masalalar yechish: sotuvchilar va kassirlar",
+    figures=B.figs(35, 36),
+    cards=[
+        card("Natijadan foydalanamiz",
+             "$347 + 475 = 822$ bo‘lsa, $822 - 475 = 347$ va $822 - 347 = 475$.\n\n"
+             "Qo‘shiluvchi 1 ga ortsa, yig‘indi ham 1 ga ortadi: $347 + 476 = 823$.",
+             35, "Hosil bo‘lgan natijalardan foydalanib", figs=[one(35, 2), one(35, 3)]),
+        card("Tarozi",
+             "Tarozi muvozanatda bo‘lsa, ikki pallasidagi massalar teng. Shundan noma’lum qopning massasini topamiz.",
+             36, "Sotuvchiga qoplarning massasini aniqlashga yordam bering", figs=[one(36, 1)]),
+    ],
+    examples=[
+        ex("Bir xil yig‘indilar",
+           "$265 + 187 + 317$ ni hisoblang.",
+           ["$265 + 187 = 452$.", "$452 + 317 = 769$.",
+            "Qolgan misollarda ham ikkinchi va uchinchi qo‘shiluvchi yig‘indisi $504$, javob ham $769$."],
+           "769", 35, "Birinchi misolni yeching."),
+    ],
+    qs=[
+        num("Rasmdagi misoldan foydalanib hisoblang: $347 + 476$", "823",
+            ["$347 + 475 = 822$.", "Qo‘shiluvchi 1 ga ko‘p — yig‘indi ham 1 ga ko‘p.", "$823$."],
+            35, "Hosil bo‘lgan natijalardan foydalanib", fig=one(35, 2)),
+        ch("Rasmdagi misoldan foydalanib hisoblang: $624 - 184$", ["440", "438", "439"],
+           ["$624 - 185 = 439$.", "Ayriluvchi 1 ga kam — ayirma 1 ga ko‘p.", "$440$."],
+           35, "Hosil bo‘lgan natijalardan foydalanib", fig=one(35, 3)),
+        num("678 ni hosil qilish uchun qaysi songa 87 ni qo‘shish kerak?", "591",
+            ["$x + 87 = 678$.", "$x = 678 - 87 = 591$."], 35, "678 ni hosil qilish uchun qaysi songa 87 sonini"),
+        num("385 ni hosil qilish uchun qaysi sondan 171 ni ayirish kerak?", "556",
+            ["$x - 171 = 385$.", "$x = 385 + 171 = 556$."], 35, "385 ni hosil qilish uchun 171"),
+        ch("Taqqoslang: 4 yuzl. 3 o‘nl. 5 birl. … 3 yuzl. 9 o‘nl. 7 birl.", [">", "<", "="],
+           ["$435$ va $397$.", "Yuzliklar: $4 > 3$.", "$435 > 397$."], 35, "Sonlarni taqqoslang."),
+        num("Rasmdagi chap tarozida: x qop va 2 kg tosh bir tomonda, uchta 5 kg tosh boshqa tomonda. x qop necha kg?", "13",
+            ["O‘ng palla: $5 + 5 + 5 = 15$ kg.", "$x + 2 = 15$.", "$x = 13$ kg."],
+            36, "Sotuvchiga qoplarning massasini aniqlashga yordam bering", fig=one(36, 1)),
+        num("Rasmdagi o‘ng tarozida: y qop, 3 kg va 2 kg tosh bir tomonda, ikkita 10 kg tosh boshqa tomonda. y qop necha kg?", "15",
+            ["O‘ng palla: $10 + 10 = 20$ kg.", "$y + 3 + 2 = 20$.", "$y = 15$ kg."],
+            36, "Sotuvchiga qoplarning massasini aniqlashga yordam bering", fig=one(36, 1)),
+        num("Jadvalga qarang: yanvar oyida ikkala do‘kon jami necha qop kartoshka sotgan?", "462",
+            ["I do‘kon $235$, II do‘kon $227$.", "$235 + 227 = 462$."], 36, "Yanvar oyida jami qancha kartoshka sotilgan?", fig=one(36, 2)),
+        ch("Jadvalga qarang: ikki oyda qaysi do‘kon ko‘proq kartoshka sotgan?",
+           ["Ikkalasi teng — 399 qopdan", "I do‘kon", "II do‘kon"],
+           ["I do‘kon: $235 + 164 = 399$.", "II do‘kon: $227 + 172 = 399$.", "Teng."],
+           36, "Ikki oy ichida qaysi do‘kon ko‘p va qancha ko‘p kartoshka sotdi?", fig=one(36, 2)),
+        num("Ombordan birinchi kun 224 kg, ikkinchi kun 18 kg kam, uchinchi kun ikki kundagicha un sotildi. Jami necha kg sotildi?", "860",
+            ["Ikkinchi kun: $224 - 18 = 206$ kg.", "Uchinchi kun: $224 + 206 = 430$ kg.", "Jami: $224 + 206 + 430 = 860$ kg."],
+            36, "Omborda 950 kg un bor edi."),
+    ])
+
+# Mavzu bo'yicha yakuniy dars ------------------------------------------
+lesson(
+    "Mavzu bo‘yicha yakuniy dars: men va kasblar",
+    figures=B.figs(37, 38),
+    cards=[
+        card("Har bir kasb foydali",
+             "Insonga uning mehnatiga qarab baho beradilar. Dunyoda ko‘plab kasblar bor va ularning har biri qiziqarli.",
+             37, "Insonga uning mehnatiga qarab baho beradilar."),
+        card("Taklifnoma",
+             "Bayramga mehmonlar uchun taklifnoma tayyorlanadi: uzunligi 10 cm va eni 6 cm bo‘lgan to‘rtburchak.",
+             37, "Uzunligi 10 cm ga va eni 6 cm ga teng", figs=[one(37, 1)]),
+    ],
+    examples=[
+        ex("Qulay usul",
+           "$(62 + 37) - 32$ ni hisoblang.",
+           ["$62 - 32 = 30$.", "$30 + 37 = 67$."],
+           "67", 38, "Qulay usulda hisoblang"),
+    ],
+    qs=[
+        ch("Rasmdagi harflar jadvalida qaysi kasb nomi yashiringan?", ["MUHANDIS", "OSHPAZ", "KOSIB"],
+           ["M dan boshlaymiz: M → pastda U → o‘ngda H.", "Yuqorida A → N → D → I → pastda S.", "MUHANDIS."],
+           38, "Bu yerda qaysi kasb nomi yashiringan.", fig=one(38, 1)),
+        ch("Rasmdagi misollarni yeching va javoblar bo‘yicha harflarni qo‘ying. Qaysi kasb asta-sekin yo‘qolib bormoqda?",
+           ["POCHTALYON", "POLYACHTON", "TALYONPOCH"],
+           ["P $50$, O $89$, CH $5$, T $64$, A $67$.", "L $87$, Y $45$, O $89$, N $69$.", "POCHTALYON."],
+           38, "qaysi kasb hayotimizdan asta", fig=one(38, 2)),
+        num("Qulay usulda hisoblang: $(59 + 48) - 18$", "89",
+            ["$59 - 18 = 41$.", "$41 + 48 = 89$."], 38, "Qulay usulda hisoblang"),
+        num("Hisoblang: $87 - (67 + 15)$", "5",
+            ["$87 - 67 = 20$.", "$20 - 15 = 5$."], 38, "Qulay usulda hisoblang"),
+        ch("Rasmdagi ifodalar qiymatini kamayish tartibida yozing. Ovqatlarni sinab ko‘radigan odamning kasbi qanday ataladi?",
+           ["DEGUSTATOR", "TADEGUSTOR", "GUSTATORDE"],
+           ["DE: $695 + 162 + 135 = 992$, GUS: $418 + 167 + 148 = 733$.", "TA: $454 + 256 = 710$, TOR: $378 + 211 = 589$.",
+            "$992, 733, 710, 589$ → DEGUSTATOR."],
+           38, "vazifasi ovqatlarni sinab", fig=one(38, 3)),
+        num("Hisoblang: $695 + 162 + 135$", "992",
+            ["$695 + 135 = 830$.", "$830 + 162 = 992$."], 38, "vazifasi ovqatlarni sinab"),
+        ch("Rasmdagi ifodalar qiymatini o‘sish tartibida yozing. Parik yasaydigan odamning kasbi qanday ataladi?",
+           ["POSTIJOR", "ORSTIJPO", "IJPOSTOR"],
+           ["PO: $924 - 657 = 267$, ST: $418 - 99 = 319$.", "IJ: $806 - 477 = 329$, OR: $673 - 228 = 445$.",
+            "$267, 319, 329, 445$ → POSTIJOR."],
+           38, "ishi parik yasash bo‘lgan", fig=one(38, 4)),
+        num("Hisoblang: $924 - 657$", "267",
+            ["$14 - 7 = 7$.", "$11 - 5 = 6$.", "$8 - 6 = 2$.", "$267$."], 38, "ishi parik yasash bo‘lgan"),
+        num("Birinchi brigada 85 kg, 93 kg va 78 kg li uchta qop paxta terdi. Birinchi brigada jami necha kg terdi?", "256",
+            ["$85 + 93 = 178$.", "$178 + 78 = 256$ kg."], 38, "Bir kun ichida birinchi brigada 85 kg"),
+        num("Birinchi brigada 256 kg, ikkinchi brigada 45, 76, 52 va 47 kg li to‘rtta qop terdi. Birinchi brigada necha kg ko‘p terdi?", "36",
+            ["Ikkinchi brigada: $45 + 76 + 52 + 47 = 220$ kg.", "$256 - 220 = 36$ kg."], 38, "Bir kun ichida birinchi brigada 85 kg"),
+    ])
+
+finish()
