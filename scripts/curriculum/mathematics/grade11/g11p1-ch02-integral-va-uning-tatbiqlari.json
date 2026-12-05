@@ -1,0 +1,1502 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 11,
+  "book_id": "math-uz-g11-p1",
+  "chapter": {
+    "id": "math-11-p1-ch02",
+    "order": 2,
+    "title": "Integral va uning tatbiqlari"
+  },
+  "lessons": [
+    {
+      "key": "math-11-p1-13-r1",
+      "sequence": 13,
+      "title": "Boshlang‘ich funksiya va aniqmas integral tushunchalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p081-boshlangich-funksiyalar",
+          "kind": "image",
+          "src": "algebra-11-p1/p081-boshlangich-funksiyalar.webp",
+          "width": 681,
+          "height": 671
+        }
+      ],
+      "cards": [
+        {
+          "title": "Boshlang‘ich funksiya",
+          "body": "Oraliq bo‘ylab $F′(x)=f(x)$ bo‘lsa, $F$ shu oraliqda $f$ ning boshlang‘ich funksiyasidir.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "ning boshlang‘ich funksiyasi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "5671d1884c62e8ec7202849ec00738d098e1baf3a91d11fa733b8f7e74005c68"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniqmas integral",
+          "body": "Aniqmas integral barcha boshlang‘ich funksiyalarni ifodalaydi. Agar $F′=f$ bo‘lsa, $∫ f(x)\\,dx=F(x)+C$.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ko‘rinishidagi barcha funksiyalar to‘plami"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "14bef83ce1e6f82884350588c3a35d95b7f9a3064da422f9b0d167e30e4fa4d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grafikni siljitish",
+          "body": "$F(x)+C$ grafigi $F(x)$ grafigini vertikal siljitish orqali hosil bo‘ladi. Grafik $(a;b)$ dan o‘tishi uchun $F(a)+C=b$ tenglamani yeching.",
+          "figures": [
+            "p081-boshlangich-funksiyalar"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "funksiya grafigini Oy o‘q bo‘ylab siljitishdan hosil qilinadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "4e4560022837c8acf3f56d66342bdeb3f8e37a916e13695f75de194e523c53a9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Hosila bilan tekshirish",
+          "problem": "$F(x)=x^3/3$ funksiyasi $f(x)=x^2$ ning boshlang‘ich funksiyasi ekanini tekshiring.",
+          "steps": [
+            "$F′(x)=3x^2/3$.",
+            "Hosila $x^2$ ga teng."
+          ],
+          "answer": "$F′(x)=f(x)$",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "dagi boshlang‘ich funksiyasi bo‘ladi, chunki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "5671d1884c62e8ec7202849ec00738d098e1baf3a91d11fa733b8f7e74005c68"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Berilgan nuqtadan o‘tish",
+          "problem": "$f(x)=x^2$ ning grafigi $A(3;10)$ dan o‘tadigan boshlang‘ich funksiyasini toping.",
+          "steps": [
+            "Boshlang‘ich funksiyalar $F(x)=x^3/3+C$.",
+            "$F(3)=9+C=10$ dan $C=1$."
+          ],
+          "answer": "$F(x)=x^3/3+1$",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "nuqtadan o‘tadigan boshlang‘ich funksiyasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "4e4560022837c8acf3f56d66342bdeb3f8e37a916e13695f75de194e523c53a9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p1-13-r1:q1",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "jadvalidan foydalanib toping (2 — 6):"
+            }
+          ],
+          "prompt": "$f(x)=6x^5$ funksiyasining barcha boshlang‘ich funksiyalarini tanlang.",
+          "kind": "choice",
+          "answer": {
+            "choice": "o2"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$x^6+C$"
+            },
+            {
+              "id": "o3",
+              "label": "$x^5+C$"
+            },
+            {
+              "id": "o1",
+              "label": "$6x^6+C$"
+            }
+          ],
+          "feedback": {
+            "correct": "Istalgan o‘zgarmas $C$ ni qo‘shish hosilani o‘zgartirmaydi.",
+            "incorrect": "$x^6$ ning hosilasi $6x^5$."
+          },
+          "solution": [
+            "$x^6$ ning hosilasi $6x^5$.",
+            "Istalgan o‘zgarmas $C$ ni qo‘shish hosilani o‘zgartirmaydi."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "07b240f1391fb6c88be72394fe85d2fdc0eab15f5ee34184a239c337cd93e5c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-13-r1:q2",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "nuqtadan o‘tuvchi boshlang‘ich funksiyasini toping:"
+            }
+          ],
+          "prompt": "$f(x)=2x+3$ ning boshlang‘ich funksiyasi grafigi $(1;5)$ dan o‘tadi. $F(x)$ ifodasini yozing.",
+          "kind": "expression",
+          "answer": {
+            "type": "expression",
+            "value": "x^2+3*x+1",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "$F(1)=4+C=5$, demak $C=1$.",
+            "incorrect": "$F(x)=x^2+3x+C$."
+          },
+          "solution": [
+            "$F(x)=x^2+3x+C$.",
+            "$F(1)=4+C=5$, demak $C=1$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "07b240f1391fb6c88be72394fe85d2fdc0eab15f5ee34184a239c337cd93e5c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-13-r1:q3",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "nuqtadan o‘tuvchi boshlang‘ich funksiyasini toping:"
+            }
+          ],
+          "prompt": "$f(x)=-x^2+2x+5$ ning boshlang‘ich funksiyasi grafigi $(0;2)$ dan o‘tadi. $F(x)$ ifodasini yozing.",
+          "kind": "expression",
+          "answer": {
+            "type": "expression",
+            "value": "-x^3/3+x^2+5*x+2",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "$F(0)=C=2$.",
+            "incorrect": "$F(x)=-x^3/3+x^2+5x+C$."
+          },
+          "solution": [
+            "$F(x)=-x^3/3+x^2+5x+C$.",
+            "$F(0)=C=2$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "07b240f1391fb6c88be72394fe85d2fdc0eab15f5ee34184a239c337cd93e5c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-13-r1:q4",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "jadvalidan foydalanib toping (2 — 6):"
+            }
+          ],
+          "prompt": "$f(x)=\\sin x$ ning barcha boshlang‘ich funksiyalarini tanlang.",
+          "kind": "choice",
+          "answer": {
+            "choice": "o2"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\cos x+C$"
+            },
+            {
+              "id": "o2",
+              "label": "$-\\cos x+C$"
+            },
+            {
+              "id": "o3",
+              "label": "$-\\sin x+C$"
+            }
+          ],
+          "feedback": {
+            "correct": "Oldiga minus qo‘yilganda hosila $\\sin x$ bo‘ladi.",
+            "incorrect": "Kosinusning hosilasi $-\\sin x$."
+          },
+          "solution": [
+            "Kosinusning hosilasi $-\\sin x$.",
+            "Oldiga minus qo‘yilganda hosila $\\sin x$ bo‘ladi."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "07b240f1391fb6c88be72394fe85d2fdc0eab15f5ee34184a239c337cd93e5c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-13-r1:q5",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "nuqtadan o‘tuvchi boshlang‘ich funksiyasini toping:"
+            }
+          ],
+          "prompt": "$f(x)=\\sin x$ uchun $F(x)=-\\cos x+C$. Grafik $(0;3)$ dan o‘tishi uchun $C$ nechaga teng?",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "$F(0)=-1+C=3$, demak $C=4$.",
+            "incorrect": "$\\cos0=1$."
+          },
+          "solution": [
+            "$\\cos0=1$.",
+            "$F(0)=-1+C=3$, demak $C=4$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "07b240f1391fb6c88be72394fe85d2fdc0eab15f5ee34184a239c337cd93e5c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-13-r1:q6",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "ko‘rsatilgan nuqtadan o‘tuvchi boshlang‘ich funksiyasini toping:"
+            }
+          ],
+          "prompt": "$f(x)=\\cos x$ uchun $F(x)=\\sin x+C$. Grafik $(\\pi/2;8)$ dan o‘tishi uchun $C$ ni toping.",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "$1+C=8$ dan $C=7$.",
+            "incorrect": "$\\sin(\\pi/2)=1$."
+          },
+          "solution": [
+            "$\\sin(\\pi/2)=1$.",
+            "$1+C=8$ dan $C=7$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "36240ec966ad797de0a4d047a4ab558d36c9e29ee6d74ffd712cb88f24c83c68"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-13-r1:q7",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "ko‘rsatilgan nuqtadan o‘tuvchi boshlang‘ich funksiyasini toping:"
+            }
+          ],
+          "prompt": "$f(x)=\\sin x$ uchun $F(x)=-\\cos x+C$. Grafik $(\\pi;10)$ dan o‘tishi uchun $C$ ni toping.",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "$F(\\pi)=1+C=10$ dan $C=9$.",
+            "incorrect": "$\\cos\\pi=-1$."
+          },
+          "solution": [
+            "$\\cos\\pi=-1$.",
+            "$F(\\pi)=1+C=10$ dan $C=9$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "36240ec966ad797de0a4d047a4ab558d36c9e29ee6d74ffd712cb88f24c83c68"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p1",
+          "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+          "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+          "pdf_pages": [
+            79,
+            80,
+            81,
+            83,
+            85
+          ],
+          "page_text_sha256": [
+            "5671d1884c62e8ec7202849ec00738d098e1baf3a91d11fa733b8f7e74005c68",
+            "14bef83ce1e6f82884350588c3a35d95b7f9a3064da422f9b0d167e30e4fa4d2",
+            "4e4560022837c8acf3f56d66342bdeb3f8e37a916e13695f75de194e523c53a9",
+            "07b240f1391fb6c88be72394fe85d2fdc0eab15f5ee34184a239c337cd93e5c8",
+            "36240ec966ad797de0a4d047a4ab558d36c9e29ee6d74ffd712cb88f24c83c68"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p1-14-r1",
+      "sequence": 14,
+      "title": "Integrallar jadvali. Integrallashning eng sodda qoidalari",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Daraja va logarifm",
+          "body": "$p\\ne-1$ bo‘lsa, $∫ x^p\\,dx=\\frac{x^{p+1}}{p+1}+C$ ifoda funksiya aniqlangan mos oraliqda o‘rinli. $∫ dx/x=\\ln|x|+C$.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Integrallar jadvalini hosilalar jadvali yordamida tuzish mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "54a5bbaa64d898608426358e2c6e046d1b6897167b2cec9bc16a81257e60c2f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘zgarmas ko‘paytuvchi va yig‘indi",
+          "body": "O‘zgarmas ko‘paytuvchini integral belgisidan tashqariga chiqaring. Yig‘indi yoki ayirmani har bir hadi bo‘yicha integrallang.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Differensiyalash qoidalaridan foydalanib, integrallash qoidalarini bayon qilish mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "972a7083b597aa5e5e2d9cc034f1a07a96fe0edd347d44639bfaee2e19cbecff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘zgaruvchini almashtirish",
+          "body": "Murakkab ifodaga yangi o‘zgaruvchi bering. Uning differensiali integralda qatnashayotganini tekshiring va integrallagach eski o‘zgaruvchiga qayting.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Bu kabi misollarni yechishda o‘zgaruvchini almashtirish qulay."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "81121321864cf7d921576b072b68ca0d10445249045867ecd27df850e66ad7ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Chiziqli argumentli sinus",
+          "problem": "$∫5\\sin(3x+2)\\,dx$ integralni toping.",
+          "steps": [
+            "$u=3x+2$ deb olsak, $du=3\\,dx$.",
+            "$∫\\sin u\\,du=-\\cos u+C$.",
+            "O‘zgarmas $5/3$ ko‘paytuvchini hisobga oling."
+          ],
+          "answer": "$-\\frac53\\cos(3x+2)+C$",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "funksiyaning integralini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "972a7083b597aa5e5e2d9cc034f1a07a96fe0edd347d44639bfaee2e19cbecff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Logarifmga keltirish",
+          "problem": "$∫ \\frac{x}{x^2+8}\\,dx$ ni toping.",
+          "steps": [
+            "$u=x^2+8$ deb belgilang. $du=2x\\,dx$.",
+            "Integral $\\frac12∫ du/u$ ko‘rinishiga keladi.",
+            "$u>0$ bo‘lgani uchun $\\ln u$ ni qo‘llang."
+          ],
+          "answer": "$\\frac12\\ln(x^2+8)+C$",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Bu kabi misollarni yechishda o‘zgaruvchini almashtirish qulay."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "81121321864cf7d921576b072b68ca0d10445249045867ecd27df850e66ad7ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p1-14-r1:q1",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Berilgan funksiyaning boshlang‘ich funksiyalaridan birini toping"
+            }
+          ],
+          "prompt": "$3x^5-4x^3$ ning boshlang‘ich funksiyalaridan birini $C=0$ bilan yozing.",
+          "kind": "expression",
+          "answer": {
+            "type": "expression",
+            "value": "x^6/2-x^4",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "$3x^6/6-4x^4/4=x^6/2-x^4$.",
+            "incorrect": "Har bir darajani bittaga oshirib, yangi ko‘rsatkichga bo‘ling."
+          },
+          "solution": [
+            "Har bir darajani bittaga oshirib, yangi ko‘rsatkichga bo‘ling.",
+            "$3x^6/6-4x^4/4=x^6/2-x^4$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "9ae51711bf0de8ae5fd1fb3056de9d9a7a575a67293fcdddfbce74876142753f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-14-r1:q2",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Berilgan funksiyaning boshlang‘ich funksiyalaridan birini toping"
+            }
+          ],
+          "prompt": "$8x^7-5x^4$ ning boshlang‘ich funksiyalaridan birini $C=0$ bilan yozing.",
+          "kind": "expression",
+          "answer": {
+            "type": "expression",
+            "value": "x^8-x^5",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "$8x^8/8-5x^5/5=x^8-x^5$.",
+            "incorrect": "Darajalar $8$ va $5$ ga oshadi."
+          },
+          "solution": [
+            "Darajalar $8$ va $5$ ga oshadi.",
+            "$8x^8/8-5x^5/5=x^8-x^5$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "9ae51711bf0de8ae5fd1fb3056de9d9a7a575a67293fcdddfbce74876142753f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-14-r1:q3",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Berilgan funksiyaning boshlang‘ich funksiyalaridan birini toping"
+            }
+          ],
+          "prompt": "$(x-2)^3$ ning boshlang‘ich funksiyalaridan birini $C=0$ bilan yozing.",
+          "kind": "expression",
+          "answer": {
+            "type": "expression",
+            "value": "(x-2)^4/4",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "$(x-2)^4/4$ ning hosilasi $(x-2)^3$.",
+            "incorrect": "$x-2$ ning hosilasi $1$."
+          },
+          "solution": [
+            "$x-2$ ning hosilasi $1$.",
+            "$(x-2)^4/4$ ning hosilasi $(x-2)^3$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "9ae51711bf0de8ae5fd1fb3056de9d9a7a575a67293fcdddfbce74876142753f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-14-r1:q4",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Berilgan funksiyaning barcha boshlang‘ich funksiyalarini"
+            }
+          ],
+          "prompt": "$\\cos(5x+3)$ ning barcha boshlang‘ich funksiyalarini tanlang.",
+          "kind": "choice",
+          "answer": {
+            "choice": "o2"
+          },
+          "options": [
+            {
+              "id": "o3",
+              "label": "$-\\frac15\\sin(5x+3)+C$"
+            },
+            {
+              "id": "o1",
+              "label": "$5\\sin(5x+3)+C$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac15\\sin(5x+3)+C$"
+            }
+          ],
+          "feedback": {
+            "correct": "Ichki hosila $5$ bo‘lgani uchun sinusni $5$ ga bo‘ling.",
+            "incorrect": "Kosinus uchun boshlang‘ich funksiya sinusga bog‘liq."
+          },
+          "solution": [
+            "Kosinus uchun boshlang‘ich funksiya sinusga bog‘liq.",
+            "Ichki hosila $5$ bo‘lgani uchun sinusni $5$ ga bo‘ling."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "9ae51711bf0de8ae5fd1fb3056de9d9a7a575a67293fcdddfbce74876142753f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-14-r1:q5",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Berilgan funksiyaning barcha boshlang‘ich funksiyalarini"
+            }
+          ],
+          "prompt": "$\\sin(7x-6)$ ning barcha boshlang‘ich funksiyalarini tanlang.",
+          "kind": "choice",
+          "answer": {
+            "choice": "o2"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac17\\cos(7x-6)+C$"
+            },
+            {
+              "id": "o2",
+              "label": "$-\\frac17\\cos(7x-6)+C$"
+            },
+            {
+              "id": "o3",
+              "label": "$-7\\cos(7x-6)+C$"
+            }
+          ],
+          "feedback": {
+            "correct": "Ichki hosila $7$, shuning uchun koeffitsiyent $-1/7$.",
+            "incorrect": "Sinus uchun oldida minus turgan kosinusni oling."
+          },
+          "solution": [
+            "Sinus uchun oldida minus turgan kosinusni oling.",
+            "Ichki hosila $7$, shuning uchun koeffitsiyent $-1/7$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "9ae51711bf0de8ae5fd1fb3056de9d9a7a575a67293fcdddfbce74876142753f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-14-r1:q6",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Integrallarni toping"
+            }
+          ],
+          "prompt": "$x>-1$ oraliqda $∫ x/(x+1)\\,dx$ integralni tanlang.",
+          "kind": "choice",
+          "answer": {
+            "choice": "o2"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$x-\\ln(x+1)+C$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\ln(x+1)+C$"
+            },
+            {
+              "id": "o1",
+              "label": "$x+\\ln(x+1)+C$"
+            }
+          ],
+          "feedback": {
+            "correct": "Hadma-had integrallash $x-\\ln(x+1)+C$ ni beradi.",
+            "incorrect": "$x/(x+1)=1-1/(x+1)$."
+          },
+          "solution": [
+            "$x/(x+1)=1-1/(x+1)$.",
+            "Hadma-had integrallash $x-\\ln(x+1)+C$ ni beradi."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "baf296500b9674373c0b28ed870bd10589e9dca76d17f72d7a6072ec0ab1fae8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-14-r1:q7",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Berilgan funksiyaning boshlang‘ich funksiyalaridan birini toping"
+            }
+          ],
+          "prompt": "$5x^4+4x^3-2x^2$ ning boshlang‘ich funksiyalaridan birini $C=0$ bilan yozing.",
+          "kind": "expression",
+          "answer": {
+            "type": "expression",
+            "value": "x^5+x^4-2*x^3/3",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "$x^5+x^4-2x^3/3$ hosil bo‘ladi.",
+            "incorrect": "Har bir hadga darajali funksiyani integrallash qoidasini qo‘llang."
+          },
+          "solution": [
+            "Har bir hadga darajali funksiyani integrallash qoidasini qo‘llang.",
+            "$x^5+x^4-2x^3/3$ hosil bo‘ladi."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "9ae51711bf0de8ae5fd1fb3056de9d9a7a575a67293fcdddfbce74876142753f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p1",
+          "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+          "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+          "pdf_pages": [
+            86,
+            87,
+            88,
+            91,
+            92
+          ],
+          "page_text_sha256": [
+            "54a5bbaa64d898608426358e2c6e046d1b6897167b2cec9bc16a81257e60c2f3",
+            "972a7083b597aa5e5e2d9cc034f1a07a96fe0edd347d44639bfaee2e19cbecff",
+            "81121321864cf7d921576b072b68ca0d10445249045867ecd27df850e66ad7ec",
+            "9ae51711bf0de8ae5fd1fb3056de9d9a7a575a67293fcdddfbce74876142753f",
+            "baf296500b9674373c0b28ed870bd10589e9dca76d17f72d7a6072ec0ab1fae8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p1-15-r1",
+      "sequence": 15,
+      "title": "Aniq integral. Nyuton-Leybnis formulasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p096-trapetsiya",
+          "kind": "image",
+          "src": "algebra-11-p1/p096-trapetsiya.webp",
+          "width": 1103,
+          "height": 453
+        },
+        {
+          "id": "p097-yuza-orttirmasi",
+          "kind": "image",
+          "src": "algebra-11-p1/p097-yuza-orttirmasi.webp",
+          "width": 528,
+          "height": 449
+        },
+        {
+          "id": "p099-integral-yigindi",
+          "kind": "image",
+          "src": "algebra-11-p1/p099-integral-yigindi.webp",
+          "width": 843,
+          "height": 512
+        },
+        {
+          "id": "p100-parabola-yuzi",
+          "kind": "image",
+          "src": "algebra-11-p1/p100-parabola-yuzi.webp",
+          "width": 443,
+          "height": 487
+        },
+        {
+          "id": "p100-kosinus-yuzi",
+          "kind": "image",
+          "src": "algebra-11-p1/p100-kosinus-yuzi.webp",
+          "width": 543,
+          "height": 359
+        }
+      ],
+      "cards": [
+        {
+          "title": "Egri chiziqli trapetsiya",
+          "body": "Shakl yuqoridan $y=f(x)$ grafigi va pastdan $Ox$ o‘qi bilan chegaralanadi. Yon chegaralar $x=a$ va $x=b$.",
+          "figures": [
+            "p096-trapetsiya",
+            "p097-yuza-orttirmasi"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "2-rasmda tasvirlangan shakl egri chiziqli trapetsiya deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "f0d2339829f206c37c7763e598f910d65e00a15054653567dca89e480e9b2ef3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Integral yig‘indisi",
+          "body": "Kesmani kichik oraliqlarga bo‘ling. Har bir oraliq uchun eni bilan biror tanlangan nuqtadagi funksiya qiymatini ko‘paytirib, shu ko‘paytmalarni qo‘shing. Oraliqlar torayganda yig‘indi integralga intiladi.",
+          "figures": [
+            "p099-integral-yigindi"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "integral yig‘indisi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "263a5c880b0b536eeb40d35c33df6219e3045af219cfd7deaf63f349d8f16c37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nyuton–Leybnis formulasi",
+          "body": "$F′(x)=f(x)$ bo‘lsa, $∫_{a}^{b} f(x)\\,dx=F(b)-F(a)$. $f(x)\\ge0$ bo‘lganda bu integral grafik ostidagi yuzni beradi.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "formula Nyuton-Leybnis formulasi deb ataladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "a636ff2242affc74c0832fca59c1d7a8c02ade2563314a1e83b11728f4c3182b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Integralning chegaralari",
+          "body": "Chegaralar teng bo‘lsa, aniq integral nol. Yuqori va quyi chegaralarni almashtirsangiz, integral ishorasi o‘zgaradi.",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Aniq integral quyidagi xossalarga ega:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "3096d708e46954805235f23884ce968122244fe54baf9b0fe07c84337832469f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parabola ostidagi yuza",
+          "problem": "$y=x^2$ ostidagi $x=1$ va $x=4$ orasidagi yuzni toping.",
+          "steps": [
+            "Boshlang‘ich funksiya $F(x)=x^3/3$.",
+            "$F(4)-F(1)=(64-1)/3=21$."
+          ],
+          "answer": "$21$ kvadrat birlik",
+          "figures": [
+            "p100-parabola-yuzi"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "6-rasmda tasvirlangan egri chiziqli trapetsiyaning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "263a5c880b0b536eeb40d35c33df6219e3045af219cfd7deaf63f349d8f16c37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kosinus ostidagi yuza",
+          "problem": "$y=\\cos x$ ostidagi $[-\\pi/2;\\pi/2]$ kesmaga mos yuzni toping.",
+          "steps": [
+            "Boshlang‘ich funksiya $\\sin x$.",
+            "$\\sin(\\pi/2)-\\sin(-\\pi/2)=1-(-1)=2$."
+          ],
+          "answer": "$2$ kvadrat birlik",
+          "figures": [
+            "p100-kosinus-yuzi"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "7-rasmdagi shtrixlangan soha yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "263a5c880b0b536eeb40d35c33df6219e3045af219cfd7deaf63f349d8f16c37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p1-15-r1:q1",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Aniq integrallarni hisoblang (36 — 41):"
+            }
+          ],
+          "prompt": "$∫_{0}^{2} 3x^2\\,dx$ ni hisoblang.",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "Chegaralardagi ayirma $2^3-0^3=8$.",
+            "incorrect": "Boshlang‘ich funksiya $x^3$."
+          },
+          "solution": [
+            "Boshlang‘ich funksiya $x^3$.",
+            "Chegaralardagi ayirma $2^3-0^3=8$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-15-r1:q2",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Aniq integrallarni hisoblang (36 — 41):"
+            }
+          ],
+          "prompt": "$∫_{0}^{2} 2x\\,dx$ ni hisoblang.",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "$2^2-0^2=4$.",
+            "incorrect": "Boshlang‘ich funksiya $x^2$."
+          },
+          "solution": [
+            "Boshlang‘ich funksiya $x^2$.",
+            "$2^2-0^2=4$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-15-r1:q3",
+          "phase": "guided",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Aniq integrallarni hisoblang (36 — 41):"
+            }
+          ],
+          "prompt": "$∫_{1}^{2} 8x^3\\,dx$ ning qiymatini tanlang.",
+          "kind": "choice",
+          "answer": {
+            "choice": "o2"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$30$"
+            },
+            {
+              "id": "o3",
+              "label": "$28$"
+            },
+            {
+              "id": "o1",
+              "label": "$32$"
+            }
+          ],
+          "feedback": {
+            "correct": "$2(2^4-1^4)=30$.",
+            "incorrect": "Boshlang‘ich funksiya $2x^4$."
+          },
+          "solution": [
+            "Boshlang‘ich funksiya $2x^4$.",
+            "$2(2^4-1^4)=30$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-15-r1:q4",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Aniq integrallarni hisoblang (36 — 41):"
+            }
+          ],
+          "prompt": "$∫_{1}^{e} \\frac{dx}{x}$ ni hisoblang.",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "$\\ln e-\\ln1=1-0=1$.",
+            "incorrect": "$x>0$ da boshlang‘ich funksiya $\\ln x$."
+          },
+          "solution": [
+            "$x>0$ da boshlang‘ich funksiya $\\ln x$.",
+            "$\\ln e-\\ln1=1-0=1$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-15-r1:q5",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Aniq integrallarni hisoblang (36 — 41):"
+            }
+          ],
+          "prompt": "$∫_{3}^{4} \\frac{1}{x^2}\\,dx$ ni hisoblang. Javobni aniq kasrda yozing.",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "1/12"
+          },
+          "feedback": {
+            "correct": "$-1/4-(-1/3)=1/12$.",
+            "incorrect": "Boshlang‘ich funksiya $-1/x$."
+          },
+          "solution": [
+            "Boshlang‘ich funksiya $-1/x$.",
+            "$-1/4-(-1/3)=1/12$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-15-r1:q6",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Aniq integrallarni hisoblang (36 — 41):"
+            }
+          ],
+          "prompt": "$∫_{1}^{4} \\frac{2}{\\sqrt{x}}\\,dx$ ni hisoblang.",
+          "kind": "number",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "$4\\sqrt4-4\\sqrt1=4$.",
+            "incorrect": "Boshlang‘ich funksiya $4\\sqrt{x}$."
+          },
+          "solution": [
+            "Boshlang‘ich funksiya $4\\sqrt{x}$.",
+            "$4\\sqrt4-4\\sqrt1=4$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-15-r1:q7",
+          "phase": "independent",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Aniq integrallarni hisoblang (36 — 41):"
+            }
+          ],
+          "prompt": "$∫_8^{27}\\frac{dx}{\\sqrt[3]{x}}$ qiymatini tanlang.",
+          "kind": "choice",
+          "answer": {
+            "choice": "o2"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5$"
+            },
+            {
+              "id": "o2",
+              "label": "$15/2$"
+            },
+            {
+              "id": "o3",
+              "label": "$27/2$"
+            }
+          ],
+          "feedback": {
+            "correct": "$\\frac32(3^2-2^2)=15/2$.",
+            "incorrect": "$x^{-1/3}$ ning boshlang‘ich funksiyasi $3x^{2/3}/2$."
+          },
+          "solution": [
+            "$x^{-1/3}$ ning boshlang‘ich funksiyasi $3x^{2/3}/2$.",
+            "$\\frac32(3^2-2^2)=15/2$."
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p1",
+          "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+          "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+          "pdf_pages": [
+            96,
+            98,
+            99,
+            101,
+            102
+          ],
+          "page_text_sha256": [
+            "f0d2339829f206c37c7763e598f910d65e00a15054653567dca89e480e9b2ef3",
+            "a636ff2242affc74c0832fca59c1d7a8c02ade2563314a1e83b11728f4c3182b",
+            "263a5c880b0b536eeb40d35c33df6219e3045af219cfd7deaf63f349d8f16c37",
+            "3096d708e46954805235f23884ce968122244fe54baf9b0fe07c84337832469f",
+            "9355b90210eed78865cb68d04a4e95e012557a2c89d3fd1775f98c8543893cc6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
