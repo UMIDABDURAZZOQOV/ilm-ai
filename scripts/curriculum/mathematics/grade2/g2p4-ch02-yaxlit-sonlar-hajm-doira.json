@@ -8269,6 +8269,1007 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-2-p4-31-r1",
+      "sequence": 31,
+      "title": "Aylana va doira: masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p066-1",
+          "kind": "image",
+          "src": "matematika-2-p4/p066-1.webp",
+          "width": 184,
+          "height": 173
+        }
+      ],
+      "cards": [
+        {
+          "title": "Harfli ifodalar",
+          "body": "Diametri $a$ cm bo‘lgan aylananing radiusi — $a : 2$. Radiusi $d$ dm bo‘lsa, diametri — $d \\cdot 2$.\n\nTomoni $k$ mm bo‘lgan kvadrat perimetri — $k \\cdot 4$; tomonlari $m$ va $n$ bo‘lgan to‘g‘ri to‘rtburchak perimetri — $(m + n) \\cdot 2$.",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Diametri a santimetrga teng bo‘lgan aylananing radiusini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "1567f0daf42b010e5fdae455ad76a1497c4b35d3b1133eb3280b7da83ab8f175"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Doira yo‘lga sig‘adimi?",
+          "body": "Doira yo‘lga sig‘ishi uchun diametri yo‘l kengligidan katta bo‘lmasligi kerak. Radiusi 2 m bo‘lsa, diametri $2 \\cdot 2 = 4$ m — 3 metrli yo‘lga sig‘maydi.",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "eng katta doiraning radiusi 2 metr bo‘lishi mumkinmi?"
+            }
+          ],
+          "figures": [
+            "p066-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8852e6e0613c06b109b2b3b23fabf0811baa2f3b14e57b9b2150e6963fdaf532"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "“Doiralarni toping” o‘yini",
+          "problem": "Birinchi jamoa 18 ta dumaloq predmet topdi. Bu ikkinchi jamoanikidan 2 ta kam va uchinchi jamoanikidan 2 marta ko‘p. Jami nechta predmet topilgan?",
+          "steps": [
+            "Ikkinchi jamoa: $18 + 2 = 20$.",
+            "Uchinchi jamoa: $18 : 2 = 9$.",
+            "Jami: $18 + 20 + 9 = 47$."
+          ],
+          "answer": "47 ta predmet",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Birinchi jamoa 18 ta dumaloq predmet topdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "1567f0daf42b010e5fdae455ad76a1497c4b35d3b1133eb3280b7da83ab8f175"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p4-31-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tomonlari $m$ va $n$ metr bo‘lgan to‘g‘ri to‘rtburchakning perimetri qaysi ifoda bilan topiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$m \\cdot n$"
+            },
+            {
+              "id": "o2",
+              "label": "$m + n$"
+            },
+            {
+              "id": "o3",
+              "label": "$(m + n) \\cdot 2$"
+            },
+            {
+              "id": "o4",
+              "label": "$m \\cdot 4$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perimetr — barcha tomonlar yig‘indisi: $m + n + m + n = (m + n) \\cdot 2$.",
+            "incorrect": "Yana bir bor qarang: Perimetr — barcha tomonlar yig‘indisi: $m + n + m + n = (m + n) \\cdot 2$."
+          },
+          "solution": [
+            "Perimetr — barcha tomonlar yig‘indisi: $m + n + m + n = (m + n) \\cdot 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "perimetri nimaga teng?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "1567f0daf42b010e5fdae455ad76a1497c4b35d3b1133eb3280b7da83ab8f175"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-31-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bo‘yi $f$ cm, eni $g$ cm, balandligi $h$ cm bo‘lgan kuboidning hajmi qaysi ifoda bilan topiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(f + g + h) \\cdot 2$"
+            },
+            {
+              "id": "o2",
+              "label": "$f \\cdot g \\cdot h$"
+            },
+            {
+              "id": "o3",
+              "label": "$f \\cdot g$"
+            },
+            {
+              "id": "o4",
+              "label": "$f + g + h$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hajm = bo‘yi · eni · balandligi.",
+            "incorrect": "Yana bir bor qarang: Hajm = bo‘yi · eni · balandligi."
+          },
+          "solution": [
+            "Hajm = bo‘yi · eni · balandligi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "bo‘lgan kuboidning hajmi nimaga teng?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "1567f0daf42b010e5fdae455ad76a1497c4b35d3b1133eb3280b7da83ab8f175"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-31-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Diametri 14 cm bo‘lgan aylananing radiusi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Radius — diametrning yarmi: $14 : 2 = 7$ cm.",
+            "incorrect": "Yana bir bor qarang: Radius — diametrning yarmi: $14 : 2 = 7$ cm."
+          },
+          "solution": [
+            "Radius — diametrning yarmi: $14 : 2 = 7$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Diametri a santimetrga teng bo‘lgan aylananing radiusini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "1567f0daf42b010e5fdae455ad76a1497c4b35d3b1133eb3280b7da83ab8f175"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-31-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi yo‘lning kengligi 3 m. Unga radiusi 2 m bo‘lgan doira sig‘adimi?",
+          "figure": "p066-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ha, radiusi yo‘ldan kichik"
+            },
+            {
+              "id": "o2",
+              "label": "Ha, diametri 2 m"
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘q, radiusi 3 m dan katta"
+            },
+            {
+              "id": "o4",
+              "label": "Yo‘q, diametri 4 m — yo‘ldan keng"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 > 3$ — doira yo‘lga sig‘maydi.",
+            "incorrect": "Yana bir bor qarang: Diametr: $2 \\cdot 2 = 4$ m."
+          },
+          "solution": [
+            "Diametr: $2 \\cdot 2 = 4$ m.",
+            "$4 > 3$ — doira yo‘lga sig‘maydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "eng katta doiraning radiusi 2 metr bo‘lishi mumkinmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8852e6e0613c06b109b2b3b23fabf0811baa2f3b14e57b9b2150e6963fdaf532"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-31-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Radiusi 3 cm bo‘lgan aylana ichiga uzunligi 5 cm bo‘lgan kesmani joylash mumkinmi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yo‘q, chunki radius 3 cm"
+            },
+            {
+              "id": "o2",
+              "label": "Ha, chunki diametr 6 cm"
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘q, chunki diametr 5 cm dan kichik"
+            },
+            {
+              "id": "o4",
+              "label": "Faqat markazdan o‘tmasa"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 < 6$ — joylash mumkin.",
+            "incorrect": "Yana bir bor qarang: Aylana ichidagi eng uzun kesma — diametr: $3 \\cdot 2 = 6$ cm."
+          },
+          "solution": [
+            "Aylana ichidagi eng uzun kesma — diametr: $3 \\cdot 2 = 6$ cm.",
+            "$5 < 6$ — joylash mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "tutashtiruvchi kesma uzunligi 5 santimetrga teng bo‘lsin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8852e6e0613c06b109b2b3b23fabf0811baa2f3b14e57b9b2150e6963fdaf532"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-31-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $x : 100 = 9$.",
+          "answer": {
+            "type": "number",
+            "value": "900"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 9 \\cdot 100 = 900$.",
+            "incorrect": "Yana bir bor qarang: $x = 9 \\cdot 100 = 900$."
+          },
+          "solution": [
+            "$x = 9 \\cdot 100 = 900$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Tenglamalarni yeching. x • 20 = 200"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8852e6e0613c06b109b2b3b23fabf0811baa2f3b14e57b9b2150e6963fdaf532"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-31-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $800 : x = 10$.",
+          "answer": {
+            "type": "number",
+            "value": "80"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 800 : 10 = 80$.",
+            "incorrect": "Yana bir bor qarang: $x = 800 : 10 = 80$."
+          },
+          "solution": [
+            "$x = 800 : 10 = 80$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Tenglamalarni yeching. x • 20 = 200"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8852e6e0613c06b109b2b3b23fabf0811baa2f3b14e57b9b2150e6963fdaf532"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-31-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadratning tomoni 2 cm. Aylananing radiusi shu kvadrat perimetrining yarmiga teng. Radius necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yarmi: $8 : 2 = 4$ cm.",
+            "incorrect": "Yana bir bor qarang: Perimetr: $2 \\cdot 4 = 8$ cm."
+          },
+          "solution": [
+            "Perimetr: $2 \\cdot 4 = 8$ cm.",
+            "Yarmi: $8 : 2 = 4$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Radiusi tomoni 2 santimetr bo‘lgan kvadrat perimetrining yarmiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8852e6e0613c06b109b2b3b23fabf0811baa2f3b14e57b9b2150e6963fdaf532"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p4",
+          "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+          "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+          "pdf_pages": [
+            65,
+            66
+          ],
+          "page_text_sha256": [
+            "1567f0daf42b010e5fdae455ad76a1497c4b35d3b1133eb3280b7da83ab8f175",
+            "8852e6e0613c06b109b2b3b23fabf0811baa2f3b14e57b9b2150e6963fdaf532"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p4-32-r1",
+      "sequence": 32,
+      "title": "Yakuniy dars: sport va sog‘lom turmush",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p067-1",
+          "kind": "image",
+          "src": "matematika-2-p4/p067-1.webp",
+          "width": 956,
+          "height": 376
+        },
+        {
+          "id": "p067-2",
+          "kind": "image",
+          "src": "matematika-2-p4/p067-2.webp",
+          "width": 278,
+          "height": 85
+        },
+        {
+          "id": "p068-1",
+          "kind": "image",
+          "src": "matematika-2-p4/p068-1.webp",
+          "width": 923,
+          "height": 262
+        },
+        {
+          "id": "p068-2",
+          "kind": "image",
+          "src": "matematika-2-p4/p068-2.webp",
+          "width": 934,
+          "height": 196
+        }
+      ],
+      "cards": [
+        {
+          "title": "Shaxmat donalarining yurishi",
+          "body": "Ot “Г” harfi bo‘yicha yuradi; piyoda bir katak oldinga yuradi; rux gorizontal yoki vertikal yo‘nalishda, fil diagonal bo‘ylab istalgan miqdordagi katakka yuradi.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "piyoda bir katak oldinga yuradi"
+            }
+          ],
+          "figures": [
+            "p067-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "e1bcc23c54a62515fcb4c5e9af8dd9e0114b015b4c4aec62f1f570311ae57069"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yaxlit sonlar",
+          "body": "Oxiri nol bilan tugaydigan sonlar — yaxlit sonlar: 10, 90, 100, 320.\n\nMasalan, $450 : 45 = 10$ — yaxlit, $12 \\cdot 8 = 96$ — yaxlit emas.",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Birinchisiga javobida yaxlit son bo‘lganlarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Rahimning xatosi",
+          "problem": "Futbolchilar 26 nafar, bu basketbolchilardan 2 marta kam. Rahim $26 : 2 = 13$ deb yechdi. Basketbolchilar nechta?",
+          "steps": [
+            "Futbolchilar 2 marta kam — demak basketbolchilar 2 marta ko‘p.",
+            "$26 \\cdot 2 = 52$.",
+            "Rahim ko‘paytirish o‘rniga bo‘lgan."
+          ],
+          "answer": "52 nafar",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "U qayerda xato qilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p4-32-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi shaxmat doskasida 10 ta yurish qilinsa, bo‘g‘inlardan qaysi maqol hosil bo‘ladi?",
+          "figure": "p067-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Sog‘ tanda — sog‘lom aql!"
+            },
+            {
+              "id": "o2",
+              "label": "Sog‘lom tanda — sog‘ aql!"
+            },
+            {
+              "id": "o3",
+              "label": "Sog‘lik — tuman boylik!"
+            },
+            {
+              "id": "o4",
+              "label": "Aql — tanda sog‘lom!"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sog‘lom tanda — sog‘ aql!",
+            "incorrect": "Yana bir bor qarang: 1. h2 → f3: “sog‘”. 2. e7 → f5: “lom”. 3. a6 → a7: “tan”. 4. c2 → b4: “da”."
+          },
+          "solution": [
+            "1. h2 → f3: “sog‘”. 2. e7 → f5: “lom”. 3. a6 → a7: “tan”. 4. c2 → b4: “da”.",
+            "5. h1 → a1: “so”. 6. h8 → g7: “g‘”. 7. c5 → c6: “a”. 8. d3 → d4: “q”. 9. h3 → h4: “l”. 10. e2 → e3: “!”.",
+            "Sog‘lom tanda — sog‘ aql!"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "10 ta yurish qiling va maqolni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "e1bcc23c54a62515fcb4c5e9af8dd9e0114b015b4c4aec62f1f570311ae57069"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-32-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi to‘rtta shakl bilan belgilangan estafeta bosqichlarini necha xil tartibda joylash mumkin?",
+          "figure": "p067-2",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$.",
+            "incorrect": "Yana bir bor qarang: Birinchi bosqichga 4 ta variant, ikkinchisiga 3 ta, uchinchisiga 2 ta, oxirgisiga 1 ta."
+          },
+          "solution": [
+            "Birinchi bosqichga 4 ta variant, ikkinchisiga 3 ta, uchinchisiga 2 ta, oxirgisiga 1 ta.",
+            "$4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Variantlar nechta bo lishi mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "e1bcc23c54a62515fcb4c5e9af8dd9e0114b015b4c4aec62f1f570311ae57069"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-32-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi “$200 \\times 4$ ku” bo‘lagi qiymati teng bo‘lak bilan qo‘shilsa, qaysi sport turi hosil bo‘ladi?",
+          "figure": "p068-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tennis"
+            },
+            {
+              "id": "o2",
+              "label": "Kurash"
+            },
+            {
+              "id": "o3",
+              "label": "Suzish"
+            },
+            {
+              "id": "o4",
+              "label": "Basketbol"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 800 — “rash” bo‘lagi: ku + rash = kurash.",
+            "incorrect": "Yana bir bor qarang: $200 \\cdot 4 = 800$."
+          },
+          "solution": [
+            "$200 \\cdot 4 = 800$.",
+            "800 — “rash” bo‘lagi: ku + rash = kurash."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Bu yerda qanday sport turlari yashiringanini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-32-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi “$540 : 60$ basket” bo‘lagi qaysi bo‘lak bilan juftlanadi?",
+          "figure": "p068-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "“100 nis” — basketnis"
+            },
+            {
+              "id": "o2",
+              "label": "“800 rash” — basketrash"
+            },
+            {
+              "id": "o3",
+              "label": "“900 zish” — basketzish"
+            },
+            {
+              "id": "o4",
+              "label": "“9 bol” — basketbol"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 9 — “bol”: basket + bol = basketbol.",
+            "incorrect": "Yana bir bor qarang: $540 : 60 = 54 : 6 = 9$."
+          },
+          "solution": [
+            "$540 : 60 = 54 : 6 = 9$.",
+            "9 — “bol”: basket + bol = basketbol."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Bu yerda qanday sport turlari yashiringanini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-32-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Futbolchilar 26 nafar, bu basketbolchilardan 2 marta kam. Basketbolchilar necha nafar?",
+          "answer": {
+            "type": "number",
+            "value": "52"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Basketbolchilar 2 marta ko‘p: $26 \\cdot 2 = 52$.",
+            "incorrect": "Yana bir bor qarang: Basketbolchilar 2 marta ko‘p: $26 \\cdot 2 = 52$."
+          },
+          "solution": [
+            "Basketbolchilar 2 marta ko‘p: $26 \\cdot 2 = 52$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Futbolchilar - 26 nafar, 2 marta kam"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-32-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $10 \\cdot 32$.",
+          "answer": {
+            "type": "number",
+            "value": "320"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkinchi ko‘paytuvchi oxiriga nol qo‘shamiz: 320.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi ko‘paytuvchi oxiriga nol qo‘shamiz: 320."
+          },
+          "solution": [
+            "Ikkinchi ko‘paytuvchi oxiriga nol qo‘shamiz: 320."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Misollarni ikki guruhga ajrating."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-32-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi jadvalda javobi yaxlit son bo‘lgan misollar yonidagi so‘zlar sport anjomlari. Qaysi so‘z noto‘g‘ri tanlangan?",
+          "figure": "p068-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Halqa"
+            },
+            {
+              "id": "o2",
+              "label": "Koptok"
+            },
+            {
+              "id": "o3",
+              "label": "Finjon"
+            },
+            {
+              "id": "o4",
+              "label": "Raketka"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Finjon sport anjomi emas.",
+            "incorrect": "Yana bir bor qarang: Yaxlit javoblar: $450 : 45 = 10$ (Halqa), $20 \\cdot 5 = 100$ (Sakragich), $45 \\cdot 2 = 90$ (Koptok), $500 : 50 = 10$ (Raketka), $10 \\cdot 32 = 320$ (Finjon)."
+          },
+          "solution": [
+            "Yaxlit javoblar: $450 : 45 = 10$ (Halqa), $20 \\cdot 5 = 100$ (Sakragich), $45 \\cdot 2 = 90$ (Koptok), $500 : 50 = 10$ (Raketka), $10 \\cdot 32 = 320$ (Finjon).",
+            "Finjon sport anjomi emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Qaysi so‘z noto‘g‘ri tanlangan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p4-32-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $100 : 4$.",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100 : 4 = 25$.",
+            "incorrect": "Yana bir bor qarang: $100 = 4 \\cdot 25$."
+          },
+          "solution": [
+            "$100 = 4 \\cdot 25$.",
+            "$100 : 4 = 25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Misollarni ikki guruhga ajrating."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p4",
+              "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+              "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p4",
+          "file_name": "matematika-2-sinf-4-qism-infoedu.pdf",
+          "sha256": "52d82e4928fc5c8ae7257e4a9d32c6d5a68e446e1b3a91e11fb44f401303a843",
+          "pdf_pages": [
+            67,
+            68
+          ],
+          "page_text_sha256": [
+            "e1bcc23c54a62515fcb4c5e9af8dd9e0114b015b4c4aec62f1f570311ae57069",
+            "ee59ec4bb6df8f1dc873eefda3779af587441ed67a54b1f908fb00f10b60fc27"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
