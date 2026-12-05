@@ -951,4 +951,150 @@ lesson(
             ["Sut: $7 \\cdot 2 = 14$ tanga.", "Qaytim: $50 - 14 = 36$ tanga."], 66, "u 50 tangadan qancha qaytim oladi?"),
     ])
 
+# 103-mavzu ------------------------------------------------------------
+lesson(
+    "Bir necha marta orttirish",
+    figures=B.figs(67, 68),
+    cards=[
+        card("Sonni bir necha marta orttirish",
+             "Sonni $n$ marta orttirish uchun bu sonni $n$ ga ko‘paytirish kerak.\n\n"
+             "4 soni 3 marta orttirildi: $4 \\cdot 3 = 12$. Bu qiymat 4 dan 3 marta ortiq.",
+             67, "Sonni n marta orttirish uchun bu sonni n ga ko‘paytirish kerak.", figs=[one(67, 3)]),
+        card("Rasmlardagi xatolar",
+             "a) Chap tokchada o‘ng tokchadagidan 3 marta ko‘p kitob bo‘lishi kerak edi.\n\n"
+             "b) Pastki ipda yuqoridagidan 2 marta ko‘p munchoq bo‘lishi kerak edi.\n\nKitob va munchoqlarni sanab, xatoni toping.",
+             67, "Rasmlardagi xatolarni toping:", figs=[one(67, 4), one(67, 5)]),
+        card("Cho‘plardan uchburchaklar",
+             "4 ta cho‘pning o‘rnini shunday almashtiringki, 5 ta uchburchak hosil bo‘lsin.",
+             67, "marta katta, ... marta orttirish.", figs=[one(67, 1)]),
+    ],
+    examples=[
+        ex("Yong‘oqlar",
+           "Behruz 2 ta yong‘oq oldi, ukasi Shohruz esa 2 tadan 2 marta oldi. Shohruz nechta yong‘oq olgan?",
+           ["2 ni 2 marta orttiramiz: $2 \\cdot 2 = 4$."],
+           "4 ta", 67, "Shohruz nechta yong‘oq olgan?", fig=one(67, 2)),
+    ],
+    qs=[
+        num("9 sonini 2 marta orttiring.", "18", ["$9 \\cdot 2 = 18$."], 67, "7, 9, 11 sonlarini 2 marta orttiring."),
+        num("8 sonini 3 marta orttiring.", "24", ["$8 \\cdot 3 = 24$."], 67, "4, 7, 8 sonlarini 3 matra orttiring."),
+        num("5 sonini 6 marta orttiring.", "30", ["$5 \\cdot 6 = 30$."], 67, "2 va 5 sonlarini 6 marta orttiring."),
+        num("Salimning tug‘ilgan kunida 8 ta mehmon, bobosining yubileyida 3 marta ko‘p mehmon keldi. Yubileyda nechta mehmon bo‘ldi?", "24",
+            ["3 marta ko‘p — 3 ga ko‘paytiramiz.", "$8 \\cdot 3 = 24$."], 68, "Bobosining yubileyida qancha"),
+        ch("Hisoblang: A $(70 - 52) : 9$, K $178 - (7 \\cdot 4)$. Javoblar tartibi 2, 150, 2. Qaysi so‘z chiqadi?", ["AKA", "OPA", "UKA"],
+           ["A $= 18 : 9 = 2$.", "K $= 178 - 28 = 150$.", "2 150 2 → A K A."], 68, "Hisoblang va ortiqcha so‘zni toping"),
+        ch("Hisoblang: S $(14 + 31) : 9$, I $(60 - 36) : 3$, N $120 - (6 \\cdot 5)$, G $109 + (5 \\cdot 8)$, L $(7 \\cdot 3) + (3 \\cdot 2)$. "
+           "Javoblar tartibi 5, 8, 90, 149, 8, 27. Qaysi so‘z chiqadi?", ["SINGIL", "SIGNIL", "INGLIS"],
+           ["S $= 45 : 9 = 5$, I $= 24 : 3 = 8$, N $= 120 - 30 = 90$.", "G $= 109 + 40 = 149$, L $= 21 + 6 = 27$.", "5 8 90 149 8 27 → SINGIL."],
+           68, "Hisoblang va ortiqcha so‘zni toping"),
+        ch("Tomonlari 3 cm va 1 cm bo‘lgan to‘g‘ri to‘rtburchakning katta tomoni 2 marta, kichik tomoni 6 marta orttirildi. Qanday shakl hosil bo‘ldi?",
+           ["Tomoni 6 cm bo‘lgan kvadrat", "6 cm va 3 cm li to‘g‘ri to‘rtburchak", "Tomoni 3 cm bo‘lgan kvadrat"],
+           ["Katta tomon: $3 \\cdot 2 = 6$ cm.", "Kichik tomon: $1 \\cdot 6 = 6$ cm.", "Hamma tomonlari 6 cm — kvadrat."], 68,
+           "Uning katta tomoni 2 marta, kichik tomoni esa 6 marta"),
+        num("7 sonini 9 marta orttiring.", "63", ["$7 \\cdot 9 = 63$."], 68, "7 sonini 2 marta; 6 marta; 9 marta orttiring."),
+        ch("5 sonini 6 marta, 6 sonini esa 5 marta orttiring. Qaysi natija katta?",
+           ["Teng: ikkalasi 30", "5 ni 6 marta orttirish katta", "6 ni 5 marta orttirish katta"],
+           ["$5 \\cdot 6 = 30$, $6 \\cdot 5 = 30$.", "O‘rin almashtirish xossasi — natijalar teng."], 68,
+           "5 sonini 6 marta, 6 sonini esa 5 marta orttiring."),
+        num("Dasturxondan 6 ta piyola va 2 marta ko‘p likopcha yig‘ildi. Hammasi bo‘lib nechta idish?", "18",
+            ["Likopcha: $6 \\cdot 2 = 12$.", "Jami: $6 + 12 = 18$."], 68, "Hammasi bo‘lib nechta idish yig‘ib"),
+    ])
+
+# 104-mavzu ------------------------------------------------------------
+lesson(
+    "Bir necha marta kamaytirish",
+    figures=B.figs(69, 70),
+    cards=[
+        card("Sonni bir necha marta kamaytirish",
+             "Sonni $n$ marta kamaytirish uchun bu sonni $n$ ga bo‘lish kerak.\n\n"
+             "Yulduzchalar romblardan 2 marta ko‘p: $4 \\cdot 2 = 8$. Romblar yulduzchalardan 2 marta kam: $8 : 2 = 4$.",
+             69, "Sonni n marta kamaytirish uchun", figs=[one(69, 2)]),
+        card("Mos sxema",
+             "Ota 10 ta jo‘yak chopdi — bu Azizdan 5 marta ko‘p. Otaning kesmasi 10 ta, Azizniki undan 5 marta qisqa: $10 : 5 = 2$.",
+             70, "Mos sxemani tanlang va masalani yeching.", figs=[one(70, 2)]),
+        card("Cho‘plardan kvadratlar",
+             "2 ta cho‘pni shunday qo‘shingki, natijada 7 ta kvadrat hosil bo‘lsin.",
+             69, "2 ta cho‘pni shunday qo‘shingki", figs=[one(69, 1)]),
+    ],
+    examples=[
+        ex("Ertaklar",
+           "Bobo nabirasi Saiddan 4 marta ko‘p ertak o‘qidi. Said 6 ta ertak o‘qidi. Bobo nechta ertak o‘qigan?",
+           ["Sxemada boboning kesmasi Saidnikidan 4 marta uzun.", "$6 \\cdot 4 = 24$ ta."],
+           "24 ta", 70, "Bobo nechta ertak o‘qigan?", fig=one(70, 1)),
+    ],
+    qs=[
+        num("Onasi uchun 2 ta, buvisi uchun 2 marta ko‘p gul olishdi. Buvisi uchun nechta gul?", "4",
+            ["$2 \\cdot 2 = 4$."], 69, "Bolalar buvisi uchun nechta gul sotib olishdi?"),
+        num("3 ta doira va 2 marta ko‘p kvadrat chizildi. Nechta kvadrat chizildi?", "6",
+            ["$3 \\cdot 2 = 6$.", "Doiralar kvadratlardan 2 marta kam: $6 : 2 = 3$."], 69, "3 ta doira chizing. 2 marta ko‘p kvadrat chizing."),
+        num("40 sonini 8 marta kamaytiring.", "5", ["$40 : 8 = 5$."], 69, "40 sonini 8 marta, 5 marta, 10 marta kamaytiring."),
+        num("4 sonini 7 marta orttiring.", "28", ["$4 \\cdot 7 = 28$."], 69, "4 sonini 5 marta, 7 marta, 10 marta orttiring."),
+        ch("AB kesma 6 cm. CD undan 2 marta kichik, MN esa CD dan 2 marta katta. AB va MN ni taqqoslang.",
+           ["Teng: ikkalasi 6 cm", "AB uzunroq", "MN uzunroq"],
+           ["CD: $6 : 2 = 3$ cm.", "MN: $3 \\cdot 2 = 6$ cm.", "AB = MN = 6 cm."], 69, "AB va MN kesmalar uzunliklarini taqqoslang."),
+        num("Ota 10 ta jo‘yak chopdi, bu Aziz chopganidan 5 marta ko‘p. Aziz nechta jo‘yak chopgan?", "2",
+            ["5 marta kam — 5 ga bo‘lamiz.", "$10 : 5 = 2$."], 70, "Aziz nechta jo‘yakni chopgan?", fig=one(70, 2)),
+        num("27 sonini 3 marta kamaytiring.", "9", ["$27 : 3 = 9$."], 70, "30, 27, 21 sonlarini 3 marta kamaytiring."),
+        num("456 sonini 128 taga orttiring.", "584",
+            ["“Taga orttirish” — qo‘shish: $456 + 128 = 584$."], 70, "456 sonini 31 taga; 128 taga; 229 taga orttiring."),
+        num("876 sonini 207 taga kamaytiring.", "669",
+            ["“Taga kamaytirish” — ayirish: $876 - 207 = 669$."], 70, "876 sonini 49 taga; 190 taga; 207 taga kamaytiring."),
+        num("Halim 6 ta baliq tutdi. Otasi 2 marta ko‘p, bobosi esa otasidan 3 marta kam tutdi. Bobosi nechta baliq tutgan?", "4",
+            ["Otasi: $6 \\cdot 2 = 12$.", "Bobosi: $12 : 3 = 4$."], 70, "Ularning har biri nechta baliq tutgan?"),
+    ])
+
+# Yakuniy dars ---------------------------------------------------------
+lesson(
+    "Mavzu bo‘yicha yakuniy dars: men va sotsium",
+    figures=B.figs(71, 72),
+    cards=[
+        card("Sotsium",
+             "Sotsium — bu biz yashayotgan jamiyat: hovlimiz, maktabimiz, mamlakatimiz. "
+             "O‘zbekistonda turli millat, elat va an’analarga ega xalqlar tinch va totuv yashaydi.",
+             71, "bu biz yashayotgan jamiyat."),
+        card("Xalqaro kunlar",
+             "1-iyun — Xalqaro bolalar kuni.\n\n9-iyun — Xalqaro do‘stlar kuni.\n\n30-iyul — Xalqaro do‘stlik kuni.\n\n"
+             "20-dekabr — Xalqaro odamlar birdamligi kuni.",
+             71, "Bir xil javobli misollardan sana tuzing."),
+        card("Doiraviy diagramma",
+             "Diagrammada katta bo‘lak — ko‘p odam foydalanadigan manba, kichik bo‘lak — kam foydalaniladigan manba.",
+             72, "Diagrammaga qarab odamlar qaysi manbalardan", figs=[one(72, 3)]),
+    ],
+    examples=[
+        ex("Do‘stlik bayrami",
+           "Bayramga birinchi sinflardan 30 o‘quvchi, ikkinchi sinflardan 2 marta ko‘p o‘quvchi qatnashdi. Hammasi bo‘lib nechta?",
+           ["Ikkinchi sinflar: $30 \\cdot 2 = 60$.", "Jami: $30 + 60 = 90$."],
+           "90 o‘quvchi", 71, "Hammasi bo‘lib qancha o‘quvchi qatnashdi?"),
+    ],
+    qs=[
+        ch("1 $(81 - 53) : 4$ va iyun $(3 \\cdot 3) - (18 : 9)$ — javoblari bir xil. Bu sana qaysi kun?",
+           ["Xalqaro bolalar kuni", "Xalqaro do‘stlik kuni", "Xalqaro do‘stlar kuni", "Xalqaro odamlar birdamligi kuni"],
+           ["$(81 - 53) : 4 = 28 : 4 = 7$.", "$(3 \\cdot 3) - (18 : 9) = 9 - 2 = 7$.", "1-iyun — Xalqaro bolalar kuni."], 71, "Bu sana qaysi kunga"),
+        ch("30 $(17 + 23) : 4$ va iyul $5 + (25 : 5)$ — javoblari bir xil. Bu qaysi sana va kun?",
+           ["30-iyul — Xalqaro do‘stlik kuni", "30-iyun — Xalqaro do‘stlar kuni", "20-iyul — Xalqaro bolalar kuni"],
+           ["$(17 + 23) : 4 = 40 : 4 = 10$.", "$5 + (25 : 5) = 5 + 5 = 10$.", "30-iyul — Xalqaro do‘stlik kuni."], 71, "Bu sana qaysi kunga"),
+        num("Dekabr misoli: $3 \\cdot 7 - 16$. Kunlar: 1 $(81 - 53) : 4$, 9 $(90 - 50) : 5$, 20 $(17 + 3) : 4$, 30 $(17 + 23) : 4$. Dekabrning qaysi kuni chiqadi?", "20",
+            ["$3 \\cdot 7 - 16 = 21 - 16 = 5$.", "$(17 + 3) : 4 = 20 : 4 = 5$ — bu 20.", "20-dekabr — Xalqaro odamlar birdamligi kuni."], 71,
+            "Bir xil javobli misollardan sana tuzing."),
+        ch("85, 86, 88, 93 va 94-mavzulardagi ajratilgan so‘zlar: ikkita, yangi, do‘stdan, eskisi, afzal. Ulardan do‘stlik haqidagi maqolni tuzing.",
+           ["Ikkita yangi do‘stdan eskisi afzal", "Yangi do‘st eskisidan ikki marta afzal", "Eskisidan ikkita yangi do‘st afzal"],
+           ["So‘zlarni ma’noli tartibda joylaymiz.", "Eski do‘st ikkita yangi do‘stdan qadrliroq."], 71, "do‘stlik haqidagi maqolni tuzing."),
+        ch("Kartochkalar ko‘paytmasi ortib boradigan tartibda ustma-ust qo‘yilgan: $3 \\cdot 7$, $4 \\cdot 5$, $7 \\cdot 2$, $6 \\cdot 4$, $2 \\cdot 9$. Eng ustidagisi qaysi?",
+           ["$6 \\cdot 4$", "$3 \\cdot 7$", "$2 \\cdot 9$", "$4 \\cdot 5$"],
+           ["Ko‘paytmalar: 21, 20, 14, 24, 18.", "Tartib: $14, 18, 20, 21, 24$ — eng ustida $6 \\cdot 4 = 24$."], 72,
+           "Bu kartochkalar stol ustiga qanday tartibda", fig=one(72, 1)),
+        ch("Ustki kartochka $6 \\cdot 4 = 24$. Azizda $8 \\cdot 2$, $3 \\cdot 8$, $5 \\cdot 5$ bor. U qaysi kartochkani qo‘yadi?",
+           ["$5 \\cdot 5$", "$3 \\cdot 8$", "$8 \\cdot 2$", "Hech qaysi — hamma kartochkalarni oladi"],
+           ["$8 \\cdot 2 = 16$, $3 \\cdot 8 = 24$, $5 \\cdot 5 = 25$.", "Faqat $25 > 24$ — $5 \\cdot 5$ ni qo‘yadi."], 72,
+           "Agar Azizning qolida ushbu uchta kartochka", fig=one(72, 2)),
+        ch("Diagramma bo‘yicha odamlar boshqa davlatlar haqida ko‘proq qayerdan ma’lumot oladi?",
+           ["Radio va televideniye", "Gazeta va jurnallar", "Filmlar", "Kitoblar"],
+           ["Eng katta bo‘lak — radio va televideniye."], 72, "Diagrammaga qarab odamlar qaysi manbalardan", fig=one(72, 3)),
+        ch("Diagramma bo‘yicha qaysi manbadan eng kam foydalaniladi?",
+           ["Kitoblar", "Filmlar", "Do‘st va tanishlar hikoyalari", "Gazeta va jurnallar"],
+           ["Eng kichik bo‘lak — kitoblar."], 72, "Diagrammaga qarab odamlar qaysi manbalardan", fig=one(72, 3)),
+        num("Ikki o‘g‘il va ikki qiz suratga tushmoqda. Ikki qiz doim yonma-yon tursa, nechta turli ko‘rinishda suratga olish mumkin?", "12",
+            ["Ikki qizni bitta “juftlik” deb olamiz: juftlik, 1-o‘g‘il, 2-o‘g‘il — 6 xil tartib.",
+             "Juftlik ichida qizlar o‘rin almashishi mumkin: $6 \\cdot 2 = 12$."], 72, "u necha ko‘rinishda suratga olishi mumkin?"),
+    ])
+
 finish()
