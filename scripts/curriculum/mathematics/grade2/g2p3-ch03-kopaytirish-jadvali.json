@@ -6962,6 +6962,1093 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-2-p3-47-r1",
+      "sequence": 47,
+      "title": "Mavzu bo‘yicha yakuniy dars: ko‘paytirish jadvali",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p097-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p097-1.webp",
+          "width": 932,
+          "height": 767
+        },
+        {
+          "id": "p098-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p098-1.webp",
+          "width": 928,
+          "height": 595
+        }
+      ],
+      "cards": [
+        {
+          "title": "Jadvaldagi yashirin harflar",
+          "body": "Ko‘paytirish jadvalining ba’zi kataklariga son o‘rniga harf yozilgan. $a \\cdot b$ ko‘paytmaga mos harf $a$-satr va $b$-ustun kesishgan katakda turadi. Masalan, $2 \\cdot 3$ — 2-satr, 3-ustun: Y harfi.",
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Ko‘paytirish jadvali yordamida quyida qanday so‘zlar yashiringanini aniqlang."
+            }
+          ],
+          "figures": [
+            "p097-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "5f082bb550c3254466a0bc39df9f03065f3057a2e461f3c847e71b17d7906865"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Shifrlangan maqol",
+          "body": "Har bir belgi — shakl va bo‘yoq turi. Bo‘yoq turi jadvalning satrini, shakl esa ustunini ko‘rsatadi; kesishgan katakdagi harf — shu belgining harfi.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Maqolni ochib o‘qing."
+            }
+          ],
+          "figures": [
+            "p098-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yuzlarni solishtirish",
+          "problem": "Tomonlari 8 va 3 bo‘lgan “halol” to‘rtburchagi bilan tomonlari 6 va 4 bo‘lgan “lik” to‘rtburchagining yuzlari teng. Qanday so‘z hosil bo‘ladi?",
+          "steps": [
+            "$8 \\cdot 3 = 24$ va $6 \\cdot 4 = 24$ — yuzlar teng.",
+            "Bo‘laklarni birlashtiramiz: halol + lik."
+          ],
+          "answer": "HALOLLIK",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Bir xil yuzga ega bo‘lgan shakllarni birlashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p3-47-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi jadval bo‘yicha $5 \\cdot 5$, $7 \\cdot 7$, $2 \\cdot 2$, $4 \\cdot 4$, $8 \\cdot 8$, $6 \\cdot 6$, $3 \\cdot 3$, $10 \\cdot 10$, $9 \\cdot 9$ kataklaridagi harflardan qaysi so‘z chiqadi?",
+          "figure": "p097-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "XUSHCHAQCHAQ"
+            },
+            {
+              "id": "o2",
+              "label": "XUSHMUOMALA"
+            },
+            {
+              "id": "o3",
+              "label": "SHUXCHAQCHAQ"
+            },
+            {
+              "id": "o4",
+              "label": "XUSHCHAQMOQ"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 8·8: A; 6·6: Q; 3·3: CH; 10·10: A; 9·9: Q.",
+            "incorrect": "Yana bir bor qarang: 5-satr 5-ustun: X; 7·7: U; 2·2: SH; 4·4: CH."
+          },
+          "solution": [
+            "5-satr 5-ustun: X; 7·7: U; 2·2: SH; 4·4: CH.",
+            "8·8: A; 6·6: Q; 3·3: CH; 10·10: A; 9·9: Q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Ko‘paytirish jadvali yordamida quyida qanday so‘zlar yashiringanini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "5f082bb550c3254466a0bc39df9f03065f3057a2e461f3c847e71b17d7906865"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-47-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi jadval bo‘yicha 28, 48, 10, 56, 14, 32, 45, 63, 27, 15, 72 ko‘paytmalariga mos harflardan qaysi so‘z chiqadi?",
+          "figure": "p097-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "CHINKO‘NGILLI"
+            },
+            {
+              "id": "o2",
+              "label": "CHINQO‘NGIRLI"
+            },
+            {
+              "id": "o3",
+              "label": "KO‘NGILCHIN"
+            },
+            {
+              "id": "o4",
+              "label": "CHIROYLI"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $32 = 4 \\cdot 8$: N, $45 = 5 \\cdot 9$: G, $63 = 7 \\cdot 9$: I, $27 = 3 \\cdot 9$: L, $15 = 3 \\cdot 5$: L, $72 = 8 \\cdot 9$: I.",
+            "incorrect": "Yana bir bor qarang: $28 = 4 \\cdot 7$: CH, $48 = 6 \\cdot 8$: I, $10 = 2 \\cdot 5$: N, $56 = 7 \\cdot 8$: K, $14 = 2 \\cdot 7$: O‘."
+          },
+          "solution": [
+            "$28 = 4 \\cdot 7$: CH, $48 = 6 \\cdot 8$: I, $10 = 2 \\cdot 5$: N, $56 = 7 \\cdot 8$: K, $14 = 2 \\cdot 7$: O‘.",
+            "$32 = 4 \\cdot 8$: N, $45 = 5 \\cdot 9$: G, $63 = 7 \\cdot 9$: I, $27 = 3 \\cdot 9$: L, $15 = 3 \\cdot 5$: L, $72 = 8 \\cdot 9$: I."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Ko‘paytirish jadvali yordamida quyida qanday so‘zlar yashiringanini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "5f082bb550c3254466a0bc39df9f03065f3057a2e461f3c847e71b17d7906865"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-47-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "“Halol” to‘rtburchagining tomonlari 8 va 3. Uning yuzi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\cdot 3 = 24$.",
+            "incorrect": "Yana bir bor qarang: $8 \\cdot 3 = 24$."
+          },
+          "solution": [
+            "$8 \\cdot 3 = 24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Shakllarning yuzlarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-47-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "“Ishonch” to‘rtburchagining tomonlari 2 va 20. Uning yuzi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2 \\cdot 20 = 40$.",
+            "incorrect": "Yana bir bor qarang: $2 \\cdot 20 = 40$."
+          },
+          "solution": [
+            "$2 \\cdot 20 = 40$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Shakllarning yuzlarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-47-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "To‘rtburchaklar: “mehri” 15 va 2, “bon” 6 va 5, “lik” 10 va 3. Yuzlari teng — ular qaysi so‘zni hosil qiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "BONMEHRILIK"
+            },
+            {
+              "id": "o2",
+              "label": "MEHRIBONLIK"
+            },
+            {
+              "id": "o3",
+              "label": "MEHRILIK"
+            },
+            {
+              "id": "o4",
+              "label": "BONLIK"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! mehri + bon + lik = MEHRIBONLIK.",
+            "incorrect": "Yana bir bor qarang: $15 \\cdot 2 = 30$, $6 \\cdot 5 = 30$, $10 \\cdot 3 = 30$ — yuzlar teng."
+          },
+          "solution": [
+            "$15 \\cdot 2 = 30$, $6 \\cdot 5 = 30$, $10 \\cdot 3 = 30$ — yuzlar teng.",
+            "mehri + bon + lik = MEHRIBONLIK."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Bir xil yuzga ega bo‘lgan shakllarni birlashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-47-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "To‘rtburchaklar: “ishonch” 2 va 20, “li” 8 va 5, “lik” 10 va 4. Yuzlari teng — ular qaysi so‘zni hosil qiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ISHONCHLIK"
+            },
+            {
+              "id": "o2",
+              "label": "ISHONCHLILIK"
+            },
+            {
+              "id": "o3",
+              "label": "LIISHONCHLIK"
+            },
+            {
+              "id": "o4",
+              "label": "ISHONCHLI"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! ishonch + li + lik = ISHONCHLILIK.",
+            "incorrect": "Yana bir bor qarang: $2 \\cdot 20 = 40$, $8 \\cdot 5 = 40$, $10 \\cdot 4 = 40$ — yuzlar teng."
+          },
+          "solution": [
+            "$2 \\cdot 20 = 40$, $8 \\cdot 5 = 40$, $10 \\cdot 4 = 40$ — yuzlar teng.",
+            "ishonch + li + lik = ISHONCHLILIK."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Bir xil yuzga ega bo‘lgan shakllarni birlashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-47-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi shifrni oching. Qaysi maqol yashiringan?",
+          "figure": "p098-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Odobni bozordan sotib ololmaysan"
+            },
+            {
+              "id": "o2",
+              "label": "Do‘stni bozordan sotib ololmaysan"
+            },
+            {
+              "id": "o3",
+              "label": "Odob bozorda sotilmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "Bilimni bozordan sotib ololmaysan"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingi so‘zlar: BOZORDAN, SOTIB, OLOLMAYSAN.",
+            "incorrect": "Yana bir bor qarang: Oq doira — O, katakli romb — D, chiziqli kvadrat — B, chiziqli romb — N, chiziqli doira — I: ODOBNI."
+          },
+          "solution": [
+            "Oq doira — O, katakli romb — D, chiziqli kvadrat — B, chiziqli romb — N, chiziqli doira — I: ODOBNI.",
+            "Keyingi so‘zlar: BOZORDAN, SOTIB, OLOLMAYSAN."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Maqolni ochib o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p3",
+          "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+          "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+          "pdf_pages": [
+            97,
+            98
+          ],
+          "page_text_sha256": [
+            "5f082bb550c3254466a0bc39df9f03065f3057a2e461f3c847e71b17d7906865",
+            "2e75ec7f3373c04f4744d12fcf5f3e42942ca3d8c6409edfa81d2933195daa9f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-2-p3-48-r1",
+      "sequence": 48,
+      "title": "Mantiqiy masalalar (ko‘paytirish jadvali)",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p099-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p099-1.webp",
+          "width": 857,
+          "height": 251
+        },
+        {
+          "id": "p100-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p100-1.webp",
+          "width": 292,
+          "height": 229
+        },
+        {
+          "id": "p100-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p100-2.webp",
+          "width": 535,
+          "height": 212
+        },
+        {
+          "id": "p101-1",
+          "kind": "image",
+          "src": "matematika-2-p3/p101-1.webp",
+          "width": 317,
+          "height": 218
+        },
+        {
+          "id": "p101-2",
+          "kind": "image",
+          "src": "matematika-2-p3/p101-2.webp",
+          "width": 806,
+          "height": 170
+        }
+      ],
+      "cards": [
+        {
+          "title": "Venn diagrammasi",
+          "body": "Ikki to‘garakka qatnashadiganlar Venn diagrammasining kesishgan qismida turadi. Ikki guruh sonini qo‘shsak, ikkalasiga qatnashadiganlar ikki marta sanaladi: ular soni = ikki guruh yig‘indisi − jami odamlar.",
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Venn diagrammasi yordamida yeching."
+            }
+          ],
+          "figures": [
+            "p100-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2459a52696525bd9b588a62a5907fedaea493704ea51f317a15ca29dbc81547b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Orzular taxtasi",
+          "body": "Munisa orzular taxtasiga stikerlarni ustma-ust yelimlagan. Qaysi stiker qaysi stikerning ustida turganiga qarab, ular qanday tartibda yelimlanganini o‘ylab ko‘ring.",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "U o‘z stikerlarini qanday tartibda yelimlagan?"
+            }
+          ],
+          "figures": [
+            "p101-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "93443894d6d85c135683b1e05ba887697728cc7387ccad8a0f0f0e499b7b9fd5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qonuniyat",
+          "body": "753, 749, 745, 741, … — har safar 4 ga kamayadi: keyingilari 737, 733.\n\n901, 802, 703, 604, … — har safar 99 ga kamayadi: keyingilari 505, 406.",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Qonuniyatni toping va yana ikkitadan qiymat yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "93443894d6d85c135683b1e05ba887697728cc7387ccad8a0f0f0e499b7b9fd5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ustalar va xaltachalar",
+          "problem": "10 nafar usta 11 ta bir xil xaltacha tanga oldi. Har bir ustaga bir xaltacha va 5 tangadan tegdi. Bir xaltachada nechta tanga bo‘lgan?",
+          "steps": [
+            "10 ta xaltacha ustalarga bittadan berildi, bitta xaltacha ortib qoldi.",
+            "Shu xaltachadagi tangalar 10 ustaga 5 tadan bo‘lindi: $5 \\cdot 10 = 50$."
+          ],
+          "answer": "50 ta tanga",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Bir xaltachada nechta tanga bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "93443894d6d85c135683b1e05ba887697728cc7387ccad8a0f0f0e499b7b9fd5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-2-p3-48-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Nyu-York Toshkentdan 9 soat orqada, Rim Nyu-Yorkdan 5 soat oldinda. Rasmdagi soatlar 8:00, 5:00 va 1:00 ni ko‘rsatmoqda. Toshkentda soat necha?",
+          "figure": "p099-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "5:00"
+            },
+            {
+              "id": "o2",
+              "label": "8:00"
+            },
+            {
+              "id": "o3",
+              "label": "1:00"
+            },
+            {
+              "id": "o4",
+              "label": "9:00"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Toshkent 5:00 bo‘lsa: Rim 1:00, Nyu-York $5 - 9$ → 8:00 (oldingi kun kechqurun).",
+            "incorrect": "Yana bir bor qarang: Rim Toshkentdan $9 - 5 = 4$ soat orqada."
+          },
+          "solution": [
+            "Rim Toshkentdan $9 - 5 = 4$ soat orqada.",
+            "Toshkent 5:00 bo‘lsa: Rim 1:00, Nyu-York $5 - 9$ → 8:00 (oldingi kun kechqurun)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "Nyu-York (AQSH)da Toshkentdagidan 9 soat orqada."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "741c4a2c1696f5758cbff6c7d00ff4997b511c80c9198170ba7161a33751bf2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yuk mashinachasi = 5 ta askarcha, 1 askarcha = 6 ta sharcha, yuk mashinachasi = 10 ta qog‘oz samolyot. Bitta qog‘oz samolyotni nechta sharchaga almashtirish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta samolyot: $30 : 10 = 3$ sharcha.",
+            "incorrect": "Yana bir bor qarang: Yuk mashinachasi: $5 \\cdot 6 = 30$ sharcha."
+          },
+          "solution": [
+            "Yuk mashinachasi: $5 \\cdot 6 = 30$ sharcha.",
+            "Bitta samolyot: $30 : 10 = 3$ sharcha."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "qog‘oz samolyotni nechta sharchaga almashtirish mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "741c4a2c1696f5758cbff6c7d00ff4997b511c80c9198170ba7161a33751bf2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Azizning ikkita opasi bor. Uning singlisi Malikaning opalaridan ikki marta ko‘p akasi bor. Oilada nechta farzand bor?",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Farzandlar: 2 opa + 4 aka + Malika = 7.",
+            "incorrect": "Yana bir bor qarang: Malikaning opalari — o‘sha 2 opa, akalari esa $2 \\cdot 2 = 4$ ta (Aziz ham ular ichida)."
+          },
+          "solution": [
+            "Malikaning opalari — o‘sha 2 opa, akalari esa $2 \\cdot 2 = 4$ ta (Aziz ham ular ichida).",
+            "Farzandlar: 2 opa + 4 aka + Malika = 7."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "Oilada nechta farzand bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "741c4a2c1696f5758cbff6c7d00ff4997b511c80c9198170ba7161a33751bf2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bitta zinapoyada 10 ta pog‘ona, qavatdan qavatga 2 ta zinapoya. Birinchi qavatdan to‘rtinchi qavatga ko‘tarilish uchun nechta pog‘onadan o‘tish kerak?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 \\cdot 3 = 60$.",
+            "incorrect": "Yana bir bor qarang: 1-qavatdan 4-qavatgacha 3 ta qavat oralig‘i."
+          },
+          "solution": [
+            "1-qavatdan 4-qavatgacha 3 ta qavat oralig‘i.",
+            "$10 \\cdot 2 = 20$ pog‘ona bir oraliqda.",
+            "$20 \\cdot 3 = 60$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "nechta pog‘onadan o‘tishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "741c4a2c1696f5758cbff6c7d00ff4997b511c80c9198170ba7161a33751bf2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bekzod, Sherzod va Akmal to‘tiqush, quyon va toshbaqaga qarashdi. Sherzod o‘z jonivorining yungini taradi, Bekzod toshbaqa bilan shug‘ullanmadi. Akmal qaysi jonivorga qaragan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Quyon"
+            },
+            {
+              "id": "o2",
+              "label": "To‘tiqush"
+            },
+            {
+              "id": "o3",
+              "label": "Toshbaqa"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Akmalga toshbaqa qoladi.",
+            "incorrect": "Yana bir bor qarang: Yungi bor jonivor — quyon: Sherzod quyonga qaragan."
+          },
+          "solution": [
+            "Yungi bor jonivor — quyon: Sherzod quyonga qaragan.",
+            "Bekzod toshbaqaga qaramagan — demak, to‘tiqushga.",
+            "Akmalga toshbaqa qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Bekzod esa toshbaqa bilan shug‘ullanmagan bo‘lsa, kim qaysi jonivorga qaragan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2459a52696525bd9b588a62a5907fedaea493704ea51f317a15ca29dbc81547b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Temurning 12 do‘sti bor, hammasi sport to‘garagida: 10 nafari futbolga, 8 nafari basketbolga qatnashadi. Necha kishi ikkala to‘garakka qatnashadi?",
+          "figure": "p100-1",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18 - 12 = 6$ kishi ikki marta sanalgan.",
+            "incorrect": "Yana bir bor qarang: $10 + 8 = 18$."
+          },
+          "solution": [
+            "$10 + 8 = 18$.",
+            "$18 - 12 = 6$ kishi ikki marta sanalgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Venn diagrammasi yordamida yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2459a52696525bd9b588a62a5907fedaea493704ea51f317a15ca29dbc81547b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Diyora rasmdagi 3 ta buyumni har kuni turlicha tartibda joylashtiradi. U buni necha kun davom ettira oladi?",
+          "figure": "p100-2",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 \\cdot 2 \\cdot 1 = 6$ xil tartib.",
+            "incorrect": "Yana bir bor qarang: Birinchi o‘ringa 3 xil buyum, ikkinchisiga qolgan 2 tadan biri, uchinchisiga 1 ta."
+          },
+          "solution": [
+            "Birinchi o‘ringa 3 xil buyum, ikkinchisiga qolgan 2 tadan biri, uchinchisiga 1 ta.",
+            "$3 \\cdot 2 \\cdot 1 = 6$ xil tartib."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "U bu ishni necha kun davom ettira oladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2459a52696525bd9b588a62a5907fedaea493704ea51f317a15ca29dbc81547b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "10 nafar usta 11 ta bir xil xaltacha tanga oldi. Har biriga bir xaltacha va 5 tangadan tegdi. Bir xaltachada nechta tanga bo‘lgan?",
+          "answer": {
+            "type": "number",
+            "value": "50"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\cdot 10 = 50$.",
+            "incorrect": "Yana bir bor qarang: Ortib qolgan bitta xaltacha 10 ustaga 5 tadan bo‘lindi."
+          },
+          "solution": [
+            "Ortib qolgan bitta xaltacha 10 ustaga 5 tadan bo‘lindi.",
+            "$5 \\cdot 10 = 50$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Bir xaltachada nechta tanga bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "93443894d6d85c135683b1e05ba887697728cc7387ccad8a0f0f0e499b7b9fd5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Surat o‘lchamlari 27 cm ga 18 cm. Rasmdagi xaltachalardan qaysi biri ko‘proq mos keladi?",
+          "figure": "p101-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "20 cm ga 18 cm"
+            },
+            {
+              "id": "o2",
+              "label": "30 cm ga 22 cm"
+            },
+            {
+              "id": "o3",
+              "label": "13 cm ga 25 cm"
+            },
+            {
+              "id": "o4",
+              "label": "45 cm ga 40 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng mosi — 30 cm ga 22 cm.",
+            "incorrect": "Yana bir bor qarang: Surat sig‘ishi uchun xaltacha 27 cm dan baland va 18 cm dan keng bo‘lishi kerak."
+          },
+          "solution": [
+            "Surat sig‘ishi uchun xaltacha 27 cm dan baland va 18 cm dan keng bo‘lishi kerak.",
+            "20 va 13 cm past; 45 ga 40 cm juda katta.",
+            "Eng mosi — 30 cm ga 22 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Suratning o‘lchamlari 27 cm ga 18 cm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "93443894d6d85c135683b1e05ba887697728cc7387ccad8a0f0f0e499b7b9fd5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-2-p3-48-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qonuniyatni toping: 10, 10, 20, 30, 50, 80, … Keyingi son qaysi?",
+          "answer": {
+            "type": "number",
+            "value": "130"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50 + 80 = 130$.",
+            "incorrect": "Yana bir bor qarang: Har bir son oldingi ikkitasining yig‘indisi: $30 + 50 = 80$."
+          },
+          "solution": [
+            "Har bir son oldingi ikkitasining yig‘indisi: $30 + 50 = 80$.",
+            "$50 + 80 = 130$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Qonuniyatni toping va yana ikkitadan qiymat yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g2-p3",
+              "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+              "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "93443894d6d85c135683b1e05ba887697728cc7387ccad8a0f0f0e499b7b9fd5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g2-p3",
+          "file_name": "matematika-2-sinf-3-qism-infoedu.pdf",
+          "sha256": "b744781a1f2c4fad1e10743798a943e42e76e03790032361e19d3b12d544c07d",
+          "pdf_pages": [
+            99,
+            100,
+            101
+          ],
+          "page_text_sha256": [
+            "741c4a2c1696f5758cbff6c7d00ff4997b511c80c9198170ba7161a33751bf2f",
+            "2459a52696525bd9b588a62a5907fedaea493704ea51f317a15ca29dbc81547b",
+            "93443894d6d85c135683b1e05ba887697728cc7387ccad8a0f0f0e499b7b9fd5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
