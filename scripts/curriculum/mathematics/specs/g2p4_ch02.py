@@ -549,4 +549,185 @@ lesson(
             ["$32 \\cdot 3 = 30 \\cdot 3 + 2 \\cdot 3 = 90 + 6 = 96$."], 56,
             "Agar sinfda 32 nafar o‘quvchi bo‘lsa", fig=one(56, 3)),
     ])
+
+# 142-mavzu ------------------------------------------------------------
+lesson(
+    "Ikki xonali sonni ko‘paytirish: masalalar",
+    figures=B.figs(57, 58),
+    cards=[
+        card("Qatorlab joylashtirish",
+             "Narsalar teng qatorlarda tursa, ularning sonini ko‘paytirish bilan topamiz: bir qatordagi son × qatorlar soni.\n\n"
+             "Bir qatorda 34 ta o‘rindiq, 7 qator: $34 \\cdot 7 = 30 \\cdot 7 + 4 \\cdot 7 = 210 + 28 = 238$.",
+             57, "Sxemadan foydalanib, xiyobonga o‘rnatilgan o rindiqlar sonini aniqlang.", figs=[one(57, 1)]),
+        card("Kattaliklarni ko‘paytirish",
+             "Kattalikni songa ko‘paytirganda birlik o‘zgarmaydi: $45$ dm $\\cdot 5 = 225$ dm, $23$ kg $\\cdot 8 = 184$ kg.",
+             57, "Amallarni bajaring. 45 dm • 5"),
+    ],
+    examples=[
+        ex("Gullar",
+           "Bog‘ga 3 yashik lola, 4 yashik moychechak va 2 yashik atirgul keltirildi. Har bir yashikda 45 ta gul bor. Hammasi bo‘lib nechta gul?",
+           ["Yashiklar: $3 + 4 + 2 = 9$.", "$45 \\cdot 9 = 40 \\cdot 9 + 5 \\cdot 9 = 360 + 45 = 405$."],
+           "405 ta gul", 57, "Agar har bir yashikdagi gullar 45 tani tashkil etsa"),
+    ],
+    qs=[
+        num("Rasmdagi sxema: bir qatorda 34 ta o‘rindiq, qatorlar 7 ta. Xiyobonda nechta o‘rindiq bor?", "238",
+            ["$34 \\cdot 7 = 210 + 28 = 238$."], 57,
+            "Sxemadan foydalanib, xiyobonga o‘rnatilgan o rindiqlar sonini aniqlang.", fig=one(57, 1)),
+        num("Amalni bajaring: $54$ l $\\cdot 7$. Javobni litrda yozing.", "378",
+            ["$50 \\cdot 7 + 4 \\cdot 7 = 350 + 28 = 378$ l."], 57, "Amallarni bajaring. 45 dm • 5"),
+        num("Amalni bajaring: $13 \\cdot 8$ m. Javobni metrda yozing.", "104",
+            ["$10 \\cdot 8 + 3 \\cdot 8 = 80 + 24 = 104$ m."], 57, "Amallarni bajaring. 45 dm • 5"),
+        num("Hisoblang: $4 \\cdot 92$.", "368",
+            ["$4 \\cdot 90 + 4 \\cdot 2 = 360 + 8 = 368$."], 58, "Hisoblang. 3 - 4 6"),
+        num("Hisoblang: $74 \\cdot 5$.", "370",
+            ["$70 \\cdot 5 + 4 \\cdot 5 = 350 + 20 = 370$."], 58, "Hisoblang. 3 - 4 6"),
+        num("Bog‘ xodimlari qushlar uchun har kuni 2 kg don olishadi. Bir haftada necha kilogramm don kerak?", "14",
+            ["Haftada 7 kun.", "$2 \\cdot 7 = 14$ kg."], 58, "Bir haftada necha kilogramm don kerak bo‘ladi?"),
+        num("Har kuni 2 kg don. 30 kunlik bir oyga necha kilogramm don kerak?", "60",
+            ["$2 \\cdot 30 = 60$ kg."], 58, "Bir haftada necha kilogramm don kerak bo‘ladi?"),
+        num("Rasmdagi jadval: $a = 29$, $b = 7$. $a \\cdot b$ ni hisoblang.", "203",
+            ["$29 \\cdot 7 = 20 \\cdot 7 + 9 \\cdot 7 = 140 + 63 = 203$."], 58, "8. Hisoblang. a 14 25 18", fig=one(58, 1)),
+        num("Rasmdagi jadval: $a = 34$, $b = 4$. $a \\cdot b$ ni hisoblang.", "136",
+            ["$30 \\cdot 4 + 4 \\cdot 4 = 120 + 16 = 136$."], 58, "8. Hisoblang. a 14 25 18", fig=one(58, 1)),
+    ])
+
+# 143-mavzu ------------------------------------------------------------
+lesson(
+    "Hajmli shakllar",
+    figures=B.figs(59, 60),
+    cards=[
+        card("Kuboid va kub",
+             "Kuboid (to‘g‘ri burchakli parallelepiped)ning bo‘yi, eni va balandligi bor. Uning yoqlari — to‘g‘ri to‘rtburchaklar.\n\n"
+             "Kubning hamma qirralari teng, yoqlari — teng kvadratlar.",
+             60, "Kuboid bilan kub nimasi bilan o‘xshash va nimasi bilan farq qiladi?", figs=[one(60, 1)]),
+        card("Yoqlar va qirralar",
+             "Yoqlar — hajmli shakldagi bir-biri bilan bog‘langan yassi shakllar. Qirralar — yoqlarni tutashtiruvchi kesmalar.\n\n"
+             "Kuboid va kubning 6 tadan yog‘i va 12 tadan qirrasi bor.",
+             60, "Qirralar - bu hajmli shaklda yoqlarni tutashtiruvchi kesmalar."),
+        card("To‘la sirt yuzi",
+             "Kuboidning qarama-qarshi yoqlari teng. Hamma 6 ta yoq yuzlarining yig‘indisi — to‘la sirtining yuzi.",
+             60, "hamma yoqlar yuzlarining yig‘indisini (to‘la sirtining yuzini) toping."),
+    ],
+    examples=[
+        ex("Parallelepipedning sirti",
+           "To‘g‘ri burchakli parallelepipedning bo‘yi 5 cm, eni 4 cm, balandligi 2 cm. Uning to‘la sirti yuzini toping.",
+           ["Yoqlar: $5 \\cdot 4 = 20$, $5 \\cdot 2 = 10$, $4 \\cdot 2 = 8$ cm².", "Har biridan 2 tadan: $20 + 10 + 8 = 38$, $38 \\cdot 2 = 76$ cm²."],
+           "76 cm²", 60, "To‘g‘ri burchakli parallelepipedning bo‘yi 5 santimetrga"),
+    ],
+    qs=[
+        ch("Rasmdagi suv havzasining tubi 10 m ga 5 m. Uchta shakldan qaysi biri shunday havza bo‘lishi mumkin?",
+           ["O‘rtadagi (10 m, 5 m, balandligi 5 m)", "Chapdagi (10 m, 10 m, balandligi 5 m)", "O‘ngdagi (5 m, 5 m, 5 m)", "Hech biri"],
+           ["Tubi — pastki yoq: bo‘yi 10 m, eni 5 m bo‘lishi kerak.", "Chapdagining tubi 10 m ga 10 m, o‘ngdagisi 5 m ga 5 m.", "Faqat o‘rtadagisi mos."], 59,
+           "Agar suv havzasining tubi quyidagicha ko‘rinishda bo‘lsa", fig=one(59, 2)),
+        ch("Rasmdagi o‘ngdagi shaklning hamma qirralari 5 m. Bu shakl qanday ataladi?",
+           ["Kub", "Kvadrat", "Doira", "Uchburchak"],
+           ["Hamma qirralari teng hajmli shakl — kub."], 59, "Bu shakllar qanday ataladi?", fig=one(59, 2)),
+        num("Rasmdagi shaklning o‘lchamlari: 6 cm, 4 cm, 2 cm. Eng katta yog‘ining yuzi necha kvadrat santimetr?", "24",
+            ["Yoqlar: $6 \\cdot 4 = 24$, $6 \\cdot 2 = 12$, $4 \\cdot 2 = 8$.", "Eng kattasi — 24 cm²."], 59,
+            "Daftaringizga usbu shaklning uchta turli yoqlarini chizing.", fig=one(59, 3)),
+        num("Kuboidning nechta yog‘i bor?", "6",
+            ["Old va orqa, yuqori va pastki, chap va o‘ng — 6 ta yoq."], 60, "Kuboidning yoqlari nimaga 0‘xshaydi?"),
+        num("Kubning nechta qirrasi bor?", "12",
+            ["Yuqorida 4 ta, pastda 4 ta, yon tomonda 4 ta: $4 \\cdot 3 = 12$."], 60, "Ularda qirralar nechta?"),
+        num("Kuboid birinchi yog‘ining yuzi 24 dm², ikkinchisi birinchisidan 2 marta katta, uchinchisi ikkinchisidan 30 dm² kichik. Uchinchi yog‘ining yuzi necha kvadrat detsimetr?", "18",
+            ["Ikkinchi yoq: $24 \\cdot 2 = 48$ dm².", "Uchinchi yoq: $48 - 30 = 18$ dm²."], 60,
+            "Uchinchi yog‘ining yuzini toping."),
+        num("Parallelepipedning bo‘yi 5 cm, eni 4 cm, balandligi 2 cm. To‘la sirtining yuzi necha kvadrat santimetr?", "76",
+            ["$5 \\cdot 4 = 20$, $5 \\cdot 2 = 10$, $4 \\cdot 2 = 8$.", "$(20 + 10 + 8) \\cdot 2 = 76$ cm²."], 60,
+            "To‘g‘ri burchakli parallelepipedning bo‘yi 5 santimetrga"),
+        num("Hisoblang: $48 : 8 \\cdot 14$.", "84",
+            ["Chapdan o‘ngga: $48 : 8 = 6$.", "$6 \\cdot 14 = 84$."], 60, "7. Hisoblang. 48 8 14"),
+        num("Hisoblang: $72 : 8 \\cdot 16$.", "144",
+            ["$72 : 8 = 9$.", "$9 \\cdot 16 = 90 + 54 = 144$."], 60, "7. Hisoblang. 48 8 14"),
+    ])
+
+# 144-mavzu ------------------------------------------------------------
+lesson(
+    "Shakllarning hajmi",
+    figures=B.figs(61, 62),
+    cards=[
+        card("Hajm nima?",
+             "Shaklning hajmi — bu shakl fazoda qancha o‘rin egallashini ko‘rsatuvchi kattalik. Suyuqlik hajmi odatda litrlarda o‘lchanadi.\n\n"
+             "Kesmaning uzunligi, yassi shaklning yuzi, hajmli shaklning esa hajmi bo‘ladi.",
+             62, "Shaklning hajmi - bu shakl fazoda qancha o‘rinni egallashini ko‘rsatuvchi kattalik.", figs=[one(61, 2)]),
+        card("Kubiklar bilan o‘lchash",
+             "Qutining hajmini tomoni 1 cm bo‘lgan kubiklar bilan o‘lchaymiz (1 cm³).\n\n"
+             "Tubiga $7 \\cdot 2 = 14$ ta kubik sig‘adi, bunday qatlamlar 4 ta: $14 \\cdot 4 = 56$ cm³.",
+             62, "Qutining tubiga nechta kubik sig adi?", figs=[one(62, 1)]),
+    ],
+    examples=[
+        ex("Sharbatlar",
+           "Do‘konga 3 litrdan 25 banka olma sharbati va 2 litrdan 12 banka nok sharbati keltirildi. Ichimliklarning umumiy hajmi qancha?",
+           ["Olma sharbati: $3 \\cdot 25 = 75$ l.", "Nok sharbati: $2 \\cdot 12 = 24$ l.", "$75 + 24 = 99$ l."],
+           "99 litr", 61, "Ichimliklarning umumiy hajmini toping."),
+    ],
+    qs=[
+        num("Rasmdagi shakllardan nechtasi hajmli shakl (kub, konus, piramida, silindr, shar)?", "5",
+            ["Hajmli shakllar: kub, konus, piramida, silindr, shar — 5 ta."], 61,
+            "Ushbu shakllami qanday uchta guruhga ajratish mumkin?", fig=one(61, 2)),
+        ch("Rasmdagi kesmalarning qaysi kattaligini bilish mumkin?",
+           ["Uzunligini", "Yuzini", "Hajmini", "Massasini"],
+           ["Kesma — chiziq, uning faqat uzunligi bor."], 61,
+           "Ulardan qaysilarining uzunligini bilish mumkin?", fig=one(61, 2)),
+        num("Qutining bo‘yi 12 cm, eni 4 cm, balandligi 2 cm. Unga tomoni 1 cm bo‘lgan nechta kubik sig‘adi?", "96",
+            ["Tubiga: $12 \\cdot 4 = 48$ ta.", "2 qatlam: $48 \\cdot 2 = 96$ ta."], 61,
+            "Shunday qutiga tomoni 1 santimetr bo‘lgan o‘yin kubiklaridan nechta sig‘adi?"),
+        num("Rasmdagi quti: bo‘yi 7 cm, eni 2 cm, balandligi 4 cm. Qutining hajmi necha kub santimetr?", "56",
+            ["Bir qatlam: $7 \\cdot 2 = 14$ cm³.", "4 qatlam: $14 \\cdot 4 = 56$ cm³."], 62,
+            "Qutiga hammasi bo lib nechta kubik sig‘adi?", fig=one(62, 1)),
+        ch("Rasmdagi cho‘plardan “1 − 1 = 3” yozilgan. Bitta cho‘pni qayerga ko‘chirsak, to‘g‘ri tenglik hosil bo‘ladi?",
+           ["3 dagi bitta cho‘pni minusga qo‘yib, $1 + 1 = 2$ hosil qilamiz", "Tenglik belgisidan bitta cho‘pni olib, $1 - 1 - 3$ hosil qilamiz",
+            "Birinchi 1 ga qo‘shib, $2 - 1 = 3$ hosil qilamiz", "Minusni olib tashlab, $11 = 3$ hosil qilamiz"],
+           ["3 dan bitta cho‘p olinsa, 2 qoladi.", "Uni minusga tik qo‘ysak, plyus bo‘ladi: $1 + 1 = 2$ — to‘g‘ri."], 62,
+           "Bitta cho‘pning o‘rnini shunday almashtiringki", fig=one(62, 2)),
+        num("Sharbat qutisining tubi tomoni 7 cm bo‘lgan kvadrat, balandligi 20 cm. Qutining hajmi necha kub santimetr?", "980",
+            ["Tubining yuzi: $7 \\cdot 7 = 49$ cm².", "$49 \\cdot 20 = 980$ cm³."], 62, "Qutining hajmini toping."),
+        num("Hisoblang: $12 \\cdot 4 \\cdot 5$.", "240",
+            ["$12 \\cdot 4 = 48$.", "$48 \\cdot 5 = 240$."], 62, "8. Hisoblang. 10 31 5"),
+        num("Hisoblang: $22 \\cdot 4 \\cdot 8$.", "704",
+            ["$22 \\cdot 4 = 88$.", "$88 \\cdot 8 = 640 + 64 = 704$."], 62, "8. Hisoblang. 10 31 5"),
+    ])
+
+# 145-mavzu ------------------------------------------------------------
+lesson(
+    "Aylana va doira",
+    figures=B.figs(63, 64),
+    cards=[
+        card("Aylana va doira",
+             "Sirkulning ignali oyoqchasini O nuqtaga qo‘yib, qalamini aylantirsak, aylana hosil bo‘ladi. Aylana ichki qismi bilan birga doira deb ataladi.",
+             63, "Aylana uning ichki qismi bilan birga doira deb ataladi."),
+        card("Markaz, radius, diametr",
+             "O nuqta — aylananing markazi. Markazni aylana nuqtasi bilan tutashtiruvchi OA kesma — radius.\n\n"
+             "Markazdan o‘tib, aylananing ikki nuqtasini tutashtiruvchi kesma — diametr. Radius diametrning yarmiga teng.",
+             63, "OA kesma - aylananing radiusi.", figs=[one(64, 1)]),
+    ],
+    examples=[
+        ex("Sirk arenasi",
+           "Sirk arenasining diametri 12 m. Markazga savatcha qo‘yilgan, maymun arena chetidan koptok otmoqda. Koptok necha metr uchadi?",
+           ["Chetdan markazgacha masofa — radius.", "Radius diametrning yarmi: $12 : 2 = 6$ m."],
+           "6 metr", 63, "Sirk arenasining diametri 12 metr."),
+    ],
+    qs=[
+        num("Rasmdagi diagramma: sirkda 1000 ta o‘rin, yarmini bolalar, 350 tasini kattalar egalladi. Nechta o‘rin bo‘sh qoldi?", "150",
+            ["Bolalar: $1000 : 2 = 500$.", "$1000 - 500 - 350 = 150$."], 63,
+            "Nechta orin bo‘sh qoldi?", fig=one(63, 2)),
+        ch("Rasmdagi diagramma qanday shaklda tasvirlangan?",
+           ["Doira", "Kvadrat", "Uchburchak", "To‘g‘ri to‘rtburchak"],
+           ["Diagramma — bo‘laklarga ajratilgan doira."], 63,
+           "Masalaga doir diagramma qanday shaklda", fig=one(63, 2)),
+        num("Aylananing diametri 12 m. Radiusi necha metr?", "6",
+            ["Radius — diametrning yarmi: $12 : 2 = 6$ m."], 63, "Sirk arenasining diametri 12 metr."),
+        ch("Aylana markazini aylananing bir nuqtasi bilan tutashtiruvchi kesma qanday ataladi?",
+           ["Radius", "Diametr", "Markaz", "Doira"],
+           ["OA kesma — aylananing radiusi."], 63, "OA kesma - aylananing radiusi."),
+        num("Aylananing radiusi 4 cm. Diametri necha santimetr?", "8",
+            ["Radius diametrning yarmi, demak diametr radiusdan 2 marta katta.", "$4 \\cdot 2 = 8$ cm."], 64,
+            "Aylananing radiusi diametrning yarmini tashkil etadi."),
+        num("Rasmdagi jadval: 120 dona buyum bor edi. 25 donadan 2 quti, 30 donadan 8 quti va yana 35 dona sotib olindi. Necha dona buyum bo‘ldi?", "445",
+            ["$25 \\cdot 2 = 50$, $30 \\cdot 8 = 240$.", "$120 + 50 + 240 + 35 = 445$."], 64,
+            "Jadval bo‘yicha ifoda tuzing va masalani yeching.", fig=one(64, 2)),
+        num("Sirkda namoyish 70 minut. 10 minut masxarabozlarga va shuncha vaqt fokuschilarga ajratilgan; 7 minut va 11 minut ham boshqa chiqishlarga ketadi. Qolgan vaqt 8 ta hayvonlar chiqishiga teng bo‘lingan. Bittasiga necha minut?", "4",
+            ["$70 - 10 - 10 - 7 - 11 = 32$ minut qoldi.", "$32 : 8 = 4$ minut."], 64,
+            "Bitta o‘rgatilgan hayvonlar bilan chiqishga necha minut ajratilgan?"),
+    ])
 finish()
