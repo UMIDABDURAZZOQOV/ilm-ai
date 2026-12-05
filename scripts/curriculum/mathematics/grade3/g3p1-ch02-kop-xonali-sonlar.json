@@ -3022,6 +3022,633 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p1-15-r1",
+      "sequence": 15,
+      "title": "Xona qo‘shiluvchilari yig‘indisi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p047-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p047-1.webp",
+          "width": 431,
+          "height": 287
+        },
+        {
+          "id": "p047-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p047-2.webp",
+          "width": 895,
+          "height": 56
+        },
+        {
+          "id": "p047-3",
+          "kind": "image",
+          "src": "matematika-3-p1/p047-3.webp",
+          "width": 904,
+          "height": 153
+        },
+        {
+          "id": "p048-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p048-1.webp",
+          "width": 926,
+          "height": 204
+        },
+        {
+          "id": "p048-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p048-2.webp",
+          "width": 876,
+          "height": 145
+        },
+        {
+          "id": "p049-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p049-1.webp",
+          "width": 723,
+          "height": 195
+        }
+      ],
+      "cards": [
+        {
+          "title": "Xona qo‘shiluvchilari",
+          "body": "Ko‘p xonali sonni xona birliklarining yig‘indisi ko‘rinishida yozish mumkin:\n\n$34\\,792 = 30\\,000 + 4\\,000 + 700 + 90 + 2$.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "ko‘p xonali sonning xona birliklari"
+            }
+          ],
+          "figures": [
+            "p047-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8ab7573510729eb3aa6e74e111d1bb8cfe8bbae32884afedc067d68b89ec3d92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qanday yoziladi",
+          "body": "1) Sonning noldan boshqa har bir raqami uchun qo‘shiluvchi tuzamiz: raqamdan keyin sonda nechta raqam kelsa, shuncha nol yozamiz.\n2) Shu qo‘shiluvchilarning yig‘indisini yozamiz.\n\n$28\\,570 = 20\\,000 + 8\\,000 + 500 + 70$ (birlar 0 — qo‘shiluvchi yozilmaydi).",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "noldan boshqa har bir raqami uchun qo‘shiluvchi tuzing"
+            }
+          ],
+          "figures": [
+            "p047-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8ab7573510729eb3aa6e74e111d1bb8cfe8bbae32884afedc067d68b89ec3d92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qo‘y va echkilar",
+          "problem": "Qashqadaryoda 1 267 700 bosh qo‘y va echki bor edi. Bu sonni xona qo‘shiluvchilari yig‘indisi ko‘rinishida yozing.",
+          "steps": [
+            "Noldan boshqa raqamlar: 1 (millionlar), 2 (yuz minglar), 6 (o‘n minglar), 7 (minglar), 7 (yuzlar).",
+            "$1\\,267\\,700 = 1\\,000\\,000 + 200\\,000 + 60\\,000 + 7\\,000 + 700$."
+          ],
+          "answer": "$1\\,000\\,000 + 200\\,000 + 60\\,000 + 7\\,000 + 700$",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "1 267 700 bosh qo‘y va echki bor edi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7c26357ddb271596867057efc4f0eae76947f08e6a902a113659a2dfd5f68036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Asteroidlar",
+          "problem": "Astronomlar birinchi kun 79 ta yangi asteroid, ikkinchi kun undan 14 ta kam asteroid aniqlashdi. Ikki kunda jami nechta?",
+          "steps": [
+            "Ikkinchi kun: $79 - 14 = 65$ ta.",
+            "Jami: $79 + 65 = 144$ ta."
+          ],
+          "answer": "144 ta",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Shu ikki kun ichida jami nechta asteroid aniqlandi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7c26357ddb271596867057efc4f0eae76947f08e6a902a113659a2dfd5f68036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-15-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qarshidagi «Amir Temur ko‘prigi»ning uzunligi 122 metr. Unda nechta to‘liq o‘nlik metr bor?",
+          "figure": "p047-2",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 122 da to‘liq o‘nliklar soni — oxirgi raqamdan oldingi qism: 12 ta (1 ta to‘liq yuzlik ham bor).",
+            "incorrect": "Yana bir bor qarang: $122 = 100 + 20 + 2$."
+          },
+          "solution": [
+            "$122 = 100 + 20 + 2$.",
+            "122 da to‘liq o‘nliklar soni — oxirgi raqamdan oldingi qism: 12 ta (1 ta to‘liq yuzlik ham bor)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Unda nechta to‘liq yuzlik metr bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8ab7573510729eb3aa6e74e111d1bb8cfe8bbae32884afedc067d68b89ec3d92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qashqadaryo viloyatining maydoni 28 570 km². Bu sonda nechta to‘liq yuzlik bor?",
+          "figure": "p047-3",
+          "answer": {
+            "type": "number",
+            "value": "285"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28\\,570$ da 285 ta yuzlik (2 857 ta o‘nlik, 28 ta minglik).",
+            "incorrect": "Yana bir bor qarang: To‘liq yuzliklar soni — oxirgi ikki raqamdan oldingi qism."
+          },
+          "solution": [
+            "To‘liq yuzliklar soni — oxirgi ikki raqamdan oldingi qism.",
+            "$28\\,570$ da 285 ta yuzlik (2 857 ta o‘nlik, 28 ta minglik)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Unda necha yuzlik, o‘nlik va minglik bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8ab7573510729eb3aa6e74e111d1bb8cfe8bbae32884afedc067d68b89ec3d92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "560 400 803 sonining xona qo‘shiluvchilari yig‘indisi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$500\\,000\\,000 + 60\\,000\\,000 + 4\\,000\\,000 + 800 + 3$"
+            },
+            {
+              "id": "o2",
+              "label": "$500\\,000\\,000 + 6\\,000\\,000 + 400\\,000 + 800 + 3$"
+            },
+            {
+              "id": "o3",
+              "label": "$500\\,000\\,000 + 60\\,000\\,000 + 400\\,000 + 80 + 3$"
+            },
+            {
+              "id": "o4",
+              "label": "$500\\,000\\,000 + 60\\,000\\,000 + 400\\,000 + 800 + 3$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nollar uchun qo‘shiluvchi yozilmaydi.",
+            "incorrect": "Yana bir bor qarang: Raqamlar: 5 (yuz millionlar), 6 (o‘n millionlar), 4 (yuz minglar), 8 (yuzlar), 3 (birlar)."
+          },
+          "solution": [
+            "Raqamlar: 5 (yuz millionlar), 6 (o‘n millionlar), 4 (yuz minglar), 8 (yuzlar), 3 (birlar).",
+            "Nollar uchun qo‘shiluvchi yozilmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Xona qo‘shiluvchilari yig‘indisi ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7af9e531ca8dbe327858b840622b405f7aff77eb62c3684c11dd8c673d34bd8d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi uchinchi ustunda yig‘indini hisoblang: $800\\,000 + 30\\,000 + 900 + 2$.",
+          "figure": "p048-1",
+          "answer": {
+            "type": "number",
+            "value": "830902"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Javob: $830\\,902$ (minglar va o‘nlar xonasi yo‘q).",
+            "incorrect": "Yana bir bor qarang: Xonalar bo‘yicha yozamiz: 8 yuz minglik, 3 o‘n minglik, 0 minglik, 9 yuzlik, 0 o‘nlik, 2 birlik."
+          },
+          "solution": [
+            "Xonalar bo‘yicha yozamiz: 8 yuz minglik, 3 o‘n minglik, 0 minglik, 9 yuzlik, 0 o‘nlik, 2 birlik.",
+            "Javob: $830\\,902$ (minglar va o‘nlar xonasi yo‘q)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Yig‘indini hisoblang. Sonda qanday xona birliklari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7af9e531ca8dbe327858b840622b405f7aff77eb62c3684c11dd8c673d34bd8d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $t - 50 - 600 = 4\\,000$.",
+          "answer": {
+            "type": "number",
+            "value": "4650"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $t = 4\\,000 + 650 = 4\\,650$.",
+            "incorrect": "Yana bir bor qarang: $t - 650 = 4\\,000$."
+          },
+          "solution": [
+            "$t - 650 = 4\\,000$.",
+            "$t = 4\\,000 + 650 = 4\\,650$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Tenglamalarni yeching. Topilgan ildizlarni o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7af9e531ca8dbe327858b840622b405f7aff77eb62c3684c11dd8c673d34bd8d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $x - 70 - 300 - 40\\,000 = 500\\,000$.",
+          "answer": {
+            "type": "number",
+            "value": "540370"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 500\\,000 + 40\\,370 = 540\\,370$.",
+            "incorrect": "Yana bir bor qarang: Ayriluvchilar yig‘indisi: $70 + 300 + 40\\,000 = 40\\,370$."
+          },
+          "solution": [
+            "Ayriluvchilar yig‘indisi: $70 + 300 + 40\\,000 = 40\\,370$.",
+            "$x = 500\\,000 + 40\\,370 = 540\\,370$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Tenglamalarni yeching. Topilgan ildizlarni o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7af9e531ca8dbe327858b840622b405f7aff77eb62c3684c11dd8c673d34bd8d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Olimlar 578 ta kichik asteroid va ulardan 134 ta kam katta asteroidni sanashdi. Kometalar esa asteroidlardan 376 ta kam. Olimlar jami nechta kosmik jismni sanashgan?",
+          "answer": {
+            "type": "number",
+            "value": "1668"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $1\\,022 + 646 = 1\\,668$.",
+            "incorrect": "Yana bir bor qarang: Katta asteroidlar: $578 - 134 = 444$."
+          },
+          "solution": [
+            "Katta asteroidlar: $578 - 134 = 444$.",
+            "Hamma asteroidlar: $578 + 444 = 1\\,022$.",
+            "Kometalar: $1\\,022 - 376 = 646$.",
+            "Jami: $1\\,022 + 646 = 1\\,668$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Olimlar jami nechta kosmik jismni sanashgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7af9e531ca8dbe327858b840622b405f7aff77eb62c3684c11dd8c673d34bd8d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodani amallar tartibida bajaring. Har bir amal natijasiga mos harfni tartib bilan yozing. Rasadxona qurilgan hudud qanday ataladi?",
+          "figure": "p048-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "MAYDANAK"
+            },
+            {
+              "id": "o2",
+              "label": "MAYNADAK"
+            },
+            {
+              "id": "o3",
+              "label": "DAMNAYAK"
+            },
+            {
+              "id": "o4",
+              "label": "MAYDAKAN"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! M A Y D A N A K.",
+            "incorrect": "Yana bir bor qarang: $608 - 518 = 90$ (M), $90 \\cdot 7 = 630$ (A), $630 - 283 = 347$ (Y)."
+          },
+          "solution": [
+            "$608 - 518 = 90$ (M), $90 \\cdot 7 = 630$ (A), $630 - 283 = 347$ (Y).",
+            "$124 - 38 = 86$ (D), $5 \\cdot 86 = 430$ (A), $430 - 62 = 368$ (N).",
+            "$246 + 347 = 593$ (A), $593 - 368 = 225$ (K).",
+            "M A Y D A N A K."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "rasadxona qurilgan hudud nomini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7af9e531ca8dbe327858b840622b405f7aff77eb62c3684c11dd8c673d34bd8d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "245 soniga 456 va 289 sonlarining ayirmasini qo‘shing.",
+          "answer": {
+            "type": "number",
+            "value": "412"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $456 - 289 = 167$; $245 + 167 = 412$.",
+            "incorrect": "Yana bir bor qarang: Ifoda: $245 + (456 - 289)$."
+          },
+          "solution": [
+            "Ifoda: $245 + (456 - 289)$.",
+            "$456 - 289 = 167$; $245 + 167 = 412$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "245 soniga 456 va 289 sonlari ayirmasini qo‘shing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7c26357ddb271596867057efc4f0eae76947f08e6a902a113659a2dfd5f68036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-15-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi misollarni hisoblang va javoblarni jadvaldagi sonlarga mos harflar bilan almashtiring. Qarshi shahri qadimda qanday nomlangan?",
+          "figure": "p049-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "NAUSF"
+            },
+            {
+              "id": "o2",
+              "label": "NASAF"
+            },
+            {
+              "id": "o3",
+              "label": "SANAF"
+            },
+            {
+              "id": "o4",
+              "label": "NASIF"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 616, 694, 191, 694, 742 → N A S A F.",
+            "incorrect": "Yana bir bor qarang: A: $278 + 194 + 222 = 694$; N: $116 + 167 + 333 = 616$."
+          },
+          "solution": [
+            "A: $278 + 194 + 222 = 694$; N: $116 + 167 + 333 = 616$.",
+            "S: $453 - 262 = 191$; F: $760 - 18 = 742$ (I = 500, U = 379 kerak emas).",
+            "616, 694, 191, 694, 742 → N A S A F."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Qarshi shahri qadimda qanday nomlangan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7c26357ddb271596867057efc4f0eae76947f08e6a902a113659a2dfd5f68036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            47,
+            48,
+            49
+          ],
+          "page_text_sha256": [
+            "8ab7573510729eb3aa6e74e111d1bb8cfe8bbae32884afedc067d68b89ec3d92",
+            "7af9e531ca8dbe327858b840622b405f7aff77eb62c3684c11dd8c673d34bd8d",
+            "7c26357ddb271596867057efc4f0eae76947f08e6a902a113659a2dfd5f68036"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
