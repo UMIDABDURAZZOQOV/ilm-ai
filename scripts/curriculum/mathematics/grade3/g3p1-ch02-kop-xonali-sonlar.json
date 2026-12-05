@@ -1,0 +1,1809 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p1",
+  "chapter": {
+    "id": "math-3-p1-ch03",
+    "order": 3,
+    "title": "Ko‘p xonali sonlar, qo‘shish va ayirish"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p1-10-r1",
+      "sequence": 10,
+      "title": "Ko‘p xonali sonlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p032-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p032-1.webp",
+          "width": 423,
+          "height": 279
+        },
+        {
+          "id": "p033-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p033-1.webp",
+          "width": 839,
+          "height": 218
+        },
+        {
+          "id": "p033-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p033-2.webp",
+          "width": 929,
+          "height": 234
+        },
+        {
+          "id": "p034-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p034-1.webp",
+          "width": 351,
+          "height": 240
+        },
+        {
+          "id": "p034-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p034-2.webp",
+          "width": 490,
+          "height": 68
+        }
+      ],
+      "cards": [
+        {
+          "title": "Xona va sinflar",
+          "body": "Yozuvda sonning har bir raqami ma’lum o‘rinni egallaydi — bu o‘rin xona deyiladi: birlar, o‘nlar, yuzlar.\n\nKo‘p xonali sonlar o‘ngdan boshlab uchta raqamli guruhlarga — sinflarga bo‘linadi: birlar sinfi va minglar sinfi. Masalan, 258 169: minglar sinfida 258, birlar sinfida 169 — «ikki yuz ellik sakkiz ming bir yuz oltmish to‘qqiz».",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Bu o‘rin xona deb ataladi."
+            }
+          ],
+          "figures": [
+            "p033-1",
+            "p032-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "0d7b534091ddbf7beeb6638e65d27fe9235349f267de559405462b759c380415"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Minglar va birliklardan son tuzish",
+          "body": "Minglar sinfidagi son nechta minglik borligini, birlar sinfidagi son esa nechta birlik borligini bildiradi.\n\n65 ta minglik va 567 ta birlik: 65 567. 1 ta minglik va 355 ta birlik: 1 355. 70 ta minglik va 400 ta birlik: 70 400.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "uchta raqamdan iborat guruhlarga bo‘linadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "0d7b534091ddbf7beeb6638e65d27fe9235349f267de559405462b759c380415"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Muzey",
+          "problem": "Nukusdagi I. V. Savitskiy nomidagi san’at muzeyi soat 9:00 da ochilib, 17:00 da yopiladi. Muzey kuniga necha soat ishlaydi?",
+          "steps": [
+            "$17 - 9 = 8$."
+          ],
+          "answer": "8 soat",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Muzey kuniga necha soat ishlaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "67d2a693b6713553e8d335034f3665f5ab3610b66a0f21bcba457b4e0911807d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "76, 894, 308, 38, 3, 8, 17, 72, 172, 225, 95, 5 sonlaridan qaysilari uch xonali?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "894, 308, 172, 225, 95"
+            },
+            {
+              "id": "o2",
+              "label": "76, 894, 308, 172"
+            },
+            {
+              "id": "o3",
+              "label": "308, 172, 225, 72"
+            },
+            {
+              "id": "o4",
+              "label": "894, 308, 172, 225"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir xonalilar: 3, 8, 5; ikki xonalilar: 76, 38, 17, 72, 95.",
+            "incorrect": "Yana bir bor qarang: Uch xonali sonda uchta raqam bor: 894, 308, 172, 225."
+          },
+          "solution": [
+            "Uch xonali sonda uchta raqam bor: 894, 308, 172, 225.",
+            "Bir xonalilar: 3, 8, 5; ikki xonalilar: 76, 38, 17, 72, 95."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Sonlarni uchta guruhga bo‘ling:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "5eea056aea459c55d7688a2c46a6af0c9636704083d4ede54f3b35ddee12d819"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "325 sonida jami nechta o‘nlik bor?",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 3 yuzlik = 30 o‘nlik; $30 + 2 = 32$ o‘nlik.",
+            "incorrect": "Yana bir bor qarang: 325 = 3 yuzlik 2 o‘nlik 5 birlik."
+          },
+          "solution": [
+            "325 = 3 yuzlik 2 o‘nlik 5 birlik.",
+            "3 yuzlik = 30 o‘nlik; $30 + 2 = 32$ o‘nlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Har bir sonda nechta yuzlik, o‘nlik va birlik bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "5eea056aea459c55d7688a2c46a6af0c9636704083d4ede54f3b35ddee12d819"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qoraqalpog‘iston maydoni 166 600 kvadrat kilometr. Bu sonni yozishda nechta raqam ishtirok etgan?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 + 3 = 6$.",
+            "incorrect": "Yana bir bor qarang: Minglar sinfida 166 — 3 ta raqam."
+          },
+          "solution": [
+            "Minglar sinfida 166 — 3 ta raqam.",
+            "Birlar sinfida 600 — 3 ta raqam.",
+            "$3 + 3 = 6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Bu sonlarda nechta raqam ishtirok etgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "5eea056aea459c55d7688a2c46a6af0c9636704083d4ede54f3b35ddee12d819"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi jadvalda minglar sinfida 95, birlar sinfida 161 yozilgan. Bu son nechta raqamdan iborat?",
+          "figure": "p033-2",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Minglar sinfida 2 ta, birlar sinfida 3 ta raqam: $2 + 3 = 5$.",
+            "incorrect": "Yana bir bor qarang: Son: 95 161."
+          },
+          "solution": [
+            "Son: 95 161.",
+            "Minglar sinfida 2 ta, birlar sinfida 3 ta raqam: $2 + 3 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Yozilgan sonlarni o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "0d7b534091ddbf7beeb6638e65d27fe9235349f267de559405462b759c380415"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "380 ta minglik va 607 ta birlikdan iborat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "380607"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Son: 380 607.",
+            "incorrect": "Yana bir bor qarang: Minglar sinfi — 380, birlar sinfi — 607."
+          },
+          "solution": [
+            "Minglar sinfi — 380, birlar sinfi — 607.",
+            "Son: 380 607."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "b) 380 ta minglik 607 ta birlik;"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "0d7b534091ddbf7beeb6638e65d27fe9235349f267de559405462b759c380415"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $a : 7 = 29 + 41$.",
+          "answer": {
+            "type": "number",
+            "value": "490"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Noma’lum bo‘linuvchi: $a = 70 \\cdot 7 = 490$.",
+            "incorrect": "Yana bir bor qarang: $29 + 41 = 70$."
+          },
+          "solution": [
+            "$29 + 41 = 70$.",
+            "Noma’lum bo‘linuvchi: $a = 70 \\cdot 7 = 490$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "0d7b534091ddbf7beeb6638e65d27fe9235349f267de559405462b759c380415"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang (javobni santimetrda yozing): $9 \\text{ m} - 1 \\text{ m } 6 \\text{ cm} - (5 \\text{ m } 39 \\text{ cm} + 24 \\text{ dm } 5 \\text{ cm})$.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $900 - 106 - 784 = 10$ cm.",
+            "incorrect": "Yana bir bor qarang: Santimetrga o‘tkazamiz: 900, 106, 539, 245."
+          },
+          "solution": [
+            "Santimetrga o‘tkazamiz: 900, 106, 539, 245.",
+            "Qavs: $539 + 245 = 784$.",
+            "$900 - 106 - 784 = 10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "9 m - 1 m 6 cm - (5 m 39 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "0d7b534091ddbf7beeb6638e65d27fe9235349f267de559405462b759c380415"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Muzeyda 47 ta qoraqalpoq rassomlari asari, ulardan ikki marta ko‘p o‘zbek rassomlari asari bor. Jami 235 ta asar bo‘lsa, rus rassomlarining nechta asari bor?",
+          "figure": "p034-1",
+          "answer": {
+            "type": "number",
+            "value": "94"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rus rassomlari: $235 - 47 - 94 = 94$.",
+            "incorrect": "Yana bir bor qarang: O‘zbek rassomlari: $47 \\cdot 2 = 94$."
+          },
+          "solution": [
+            "O‘zbek rassomlari: $47 \\cdot 2 = 94$.",
+            "Rus rassomlari: $235 - 47 - 94 = 94$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "rus rassomlarining nechta asari joy olgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "67d2a693b6713553e8d335034f3665f5ab3610b66a0f21bcba457b4e0911807d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir nechta rassom ko‘rgazmaga 50 ta surat berdi. Har biri kamida bitta surat berdi va ularning suratlari soni har xil. Ko‘pi bilan nechta rassom bo‘lishi mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1 + 2 + \\dots + 10 = 55 > 50$ — 10 ta rassom bo‘lolmaydi.",
+            "incorrect": "Yana bir bor qarang: Rassomlar ko‘p bo‘lishi uchun eng kichik har xil sonlarni olamiz: 1, 2, 3, ..."
+          },
+          "solution": [
+            "Rassomlar ko‘p bo‘lishi uchun eng kichik har xil sonlarni olamiz: 1, 2, 3, ...",
+            "$1 + 2 + \\dots + 9 = 45 \\le 50$ — oxirgisi 14 ta bersa, jami 50.",
+            "$1 + 2 + \\dots + 10 = 55 > 50$ — 10 ta rassom bo‘lolmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "nechta rassom bo‘lishi mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "67d2a693b6713553e8d335034f3665f5ab3610b66a0f21bcba457b4e0911807d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-10-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: A $700 - 176 + 283$, E $543 + 207 - 615$, B $16 \\cdot 4 + 23 \\cdot 8$, R $500 : 5 - 720 : 9$, D $(673 - 594) \\cdot 3$, Q $26 \\cdot 5 + 14 \\cdot 7$. Rasmdagi jadval sonlariga mos harflarni o‘qing. Zamonaviy qoraqalpoq adabiy tili asoschisi kim?",
+          "figure": "p034-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "BERDAQ"
+            },
+            {
+              "id": "o2",
+              "label": "BEDRAQ"
+            },
+            {
+              "id": "o3",
+              "label": "BARDEQ"
+            },
+            {
+              "id": "o4",
+              "label": "QERDAB"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 248 135 20 237 807 228 — B E R D A Q.",
+            "incorrect": "Yana bir bor qarang: A 807, E 135, B 248, R 20, D 237, Q 228."
+          },
+          "solution": [
+            "A 807, E 135, B 248, R 20, D 237, Q 228.",
+            "248 135 20 237 807 228 — B E R D A Q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "qoraqalpoq adabiy tili asoschisi kimligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "67d2a693b6713553e8d335034f3665f5ab3610b66a0f21bcba457b4e0911807d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            32,
+            33,
+            34
+          ],
+          "page_text_sha256": [
+            "5eea056aea459c55d7688a2c46a6af0c9636704083d4ede54f3b35ddee12d819",
+            "0d7b534091ddbf7beeb6638e65d27fe9235349f267de559405462b759c380415",
+            "67d2a693b6713553e8d335034f3665f5ab3610b66a0f21bcba457b4e0911807d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p1-11-r1",
+      "sequence": 11,
+      "title": "Pozitsion sanoq sistemasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p035-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p035-1.webp",
+          "width": 423,
+          "height": 285
+        },
+        {
+          "id": "p035-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p035-2.webp",
+          "width": 951,
+          "height": 223
+        },
+        {
+          "id": "p035-3",
+          "kind": "image",
+          "src": "matematika-3-p1/p035-3.webp",
+          "width": 717,
+          "height": 106
+        },
+        {
+          "id": "p036-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p036-1.webp",
+          "width": 901,
+          "height": 107
+        },
+        {
+          "id": "p037-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p037-1.webp",
+          "width": 923,
+          "height": 218
+        },
+        {
+          "id": "p037-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p037-2.webp",
+          "width": 839,
+          "height": 156
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘nta raqam",
+          "body": "Biz sonlarni 10 ta raqam bilan yozamiz: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Ular arab raqamlari deyiladi, lekin Hindistonda kashf qilingan.\n\n0 raqami tufayli eng uzun sonlarni ham o‘nta raqam yordamida yozish mumkin bo‘ldi.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Boshqa xalqlarda bo‘lmagan 0 raqami"
+            }
+          ],
+          "figures": [
+            "p035-3",
+            "p035-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "30f7d8e88f6fa0036eae268c9f12beddc6857abe6daa70fe3a72572684c59b88"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Pozitsion sanoq sistemasi",
+          "body": "Raqamning qiymati uning qaysi xonada turganiga bog‘liq. 528 sonida 5 — 5 yuzlik, 2 — 2 o‘nlik, 8 — 8 birlik.\n\n528 da to‘liq o‘nliklar soni — 52, to‘liq yuzliklar soni — 5.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Bu raqamning qiymati uning joylashgan o‘rniga bog‘liqligini anglatadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "30f7d8e88f6fa0036eae268c9f12beddc6857abe6daa70fe3a72572684c59b88"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rim raqamlari",
+          "body": "Rim yozuvida: I = 1, V = 5, X = 10, L = 50, C = 100. Kichik raqam katta raqamdan keyin tursa qo‘shiladi, oldin tursa ayiriladi: XII = 12, IX = 9, XXV = 25, LIII = 53.",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Sonlarni arab raqamlarida yozing va amallarni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "3d11f794484ecad9c4eece12f731de6276b999c56517b28d78d84ebb6c426ada"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Esdalik sovg‘alar",
+          "problem": "3 ta magnitli esdalik sovg‘a uchun 60 000 so‘m to‘landi. 5 ta magnit uchun qancha to‘lash kerak?",
+          "steps": [
+            "Bitta magnit: $60\\,000 : 3 = 20\\,000$ so‘m.",
+            "5 ta magnit: $20\\,000 \\cdot 5 = 100\\,000$ so‘m."
+          ],
+          "answer": "100 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "5 ta magnit uchun qancha to‘lash kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "a7643132a12640c4163ce983bba366f0e7768ce696473a5d12091a953367a1c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-11-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi misollarni yeching (S $235 + 123$, O $683 - 541$, H $708 + 213$, N $562 - 319$, I $259 + 154$, D $302 - 187$, T $700 - 228$) va jadval sonlariga mos harflarni o‘qing. Qaysi mamlakat nomi yashirilgan?",
+          "figure": "p035-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "HINDSTON"
+            },
+            {
+              "id": "o2",
+              "label": "HINDISTON"
+            },
+            {
+              "id": "o3",
+              "label": "INDONEZIYA"
+            },
+            {
+              "id": "o4",
+              "label": "HISONDIT"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 921 413 243 115 413 358 472 142 243 — H I N D I S T O N.",
+            "incorrect": "Yana bir bor qarang: S 358, O 142, H 921, N 243, I 413, D 115, T 472."
+          },
+          "solution": [
+            "S 358, O 142, H 921, N 243, I 413, D 115, T 472.",
+            "921 413 243 115 413 358 472 142 243 — H I N D I S T O N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Bu yerda qaysi mamlakat nomi yashirilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "30f7d8e88f6fa0036eae268c9f12beddc6857abe6daa70fe3a72572684c59b88"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "2, 5, 8 raqamlaridan (har bir raqam bir martadan) nechta uch xonali son tuzish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 258, 285, 528, 582, 825, 852 — 6 ta.",
+            "incorrect": "Yana bir bor qarang: Yuzliklar xonasiga 3 xil raqam, o‘nliklarga qolgan 2 tasi, birliklarga oxirgisi."
+          },
+          "solution": [
+            "Yuzliklar xonasiga 3 xil raqam, o‘nliklarga qolgan 2 tasi, birliklarga oxirgisi.",
+            "258, 285, 528, 582, 825, 852 — 6 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "raqamlaridan tuzish mumkin bo‘lgan uch xonali sonlarni ayting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "30f7d8e88f6fa0036eae268c9f12beddc6857abe6daa70fe3a72572684c59b88"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi jadvaldan: LXXII − XXXIII ni arab raqamlarida hisoblang.",
+          "figure": "p036-1",
+          "answer": {
+            "type": "number",
+            "value": "39"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72 - 33 = 39$.",
+            "incorrect": "Yana bir bor qarang: LXXII = 50 + 10 + 10 + 2 = 72."
+          },
+          "solution": [
+            "LXXII = 50 + 10 + 10 + 2 = 72.",
+            "XXXIII = 30 + 3 = 33.",
+            "$72 - 33 = 39$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Sonlarni arab raqamlarida yozing va amallarni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "3d11f794484ecad9c4eece12f731de6276b999c56517b28d78d84ebb6c426ada"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 ta minglik va 304 ta birlikdan iborat sonni raqamlar bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "5304"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Son: 5 304.",
+            "incorrect": "Yana bir bor qarang: Minglar sinfi — 5, birlar sinfi — 304."
+          },
+          "solution": [
+            "Minglar sinfi — 5, birlar sinfi — 304.",
+            "Son: 5 304."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Sonlarni raqamlar bilan yozing, ularda:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "3d11f794484ecad9c4eece12f731de6276b999c56517b28d78d84ebb6c426ada"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sayyohlar 9:00 da chiqdi. Yodgorliklarga 5 soat 45 minut, tushlikka 35 minut, bozorga esa yodgorliklardan 2 soat 50 minut kam vaqt ajratdi. Ular soat nechada qaytib keladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "17:15"
+            },
+            {
+              "id": "o2",
+              "label": "18:15"
+            },
+            {
+              "id": "o3",
+              "label": "18:45"
+            },
+            {
+              "id": "o4",
+              "label": "15:20"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9{:}00 + 9 \\text{ h } 15 \\text{ min} = 18{:}15$.",
+            "incorrect": "Yana bir bor qarang: Bozor: $5 \\text{ h } 45 \\text{ min} - 2 \\text{ h } 50 \\text{ min} = 2 \\text{ h } 55 \\text{ min}$."
+          },
+          "solution": [
+            "Bozor: $5 \\text{ h } 45 \\text{ min} - 2 \\text{ h } 50 \\text{ min} = 2 \\text{ h } 55 \\text{ min}$.",
+            "Jami: $5 \\text{ h } 45 \\text{ min} + 35 \\text{ min} + 2 \\text{ h } 55 \\text{ min} = 9 \\text{ h } 15 \\text{ min}$.",
+            "$9{:}00 + 9 \\text{ h } 15 \\text{ min} = 18{:}15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "ular soat nechada qaytib kelishadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "3d11f794484ecad9c4eece12f731de6276b999c56517b28d78d84ebb6c426ada"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Eng katta ikki xonali son bilan eng kichik uch xonali sonning yig‘indisidan 3 marta orttirilgan eng katta bir xonali sonni ayiring.",
+          "answer": {
+            "type": "number",
+            "value": "172"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $199 - 27 = 172$.",
+            "incorrect": "Yana bir bor qarang: $99 + 100 = 199$."
+          },
+          "solution": [
+            "$99 + 100 = 199$.",
+            "$9 \\cdot 3 = 27$.",
+            "$199 - 27 = 172$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Eng katta ikki xonali son bilan eng kichik uch xonali sonning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "3d11f794484ecad9c4eece12f731de6276b999c56517b28d78d84ebb6c426ada"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Eng kichik uch xonali son bilan eng kichik natural sonning ayirmasini eng katta ikki xonali songa bo‘ling.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $99 : 99 = 1$.",
+            "incorrect": "Yana bir bor qarang: Eng kichik natural son — 1: $100 - 1 = 99$."
+          },
+          "solution": [
+            "Eng kichik natural son — 1: $100 - 1 = 99$.",
+            "$99 : 99 = 1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "eng katta ikki xonali songa bo‘ling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "3d11f794484ecad9c4eece12f731de6276b999c56517b28d78d84ebb6c426ada"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "8 dona sopol haykalcha uchun 720 000 so‘m to‘langan. 4 tasi uchun necha so‘m to‘lash kerak?",
+          "answer": {
+            "type": "number",
+            "value": "360000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $720\\,000 : 2 = 360\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: 4 ta — 8 tasining yarmi."
+          },
+          "solution": [
+            "4 ta — 8 tasining yarmi.",
+            "$720\\,000 : 2 = 360\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "haykalchalarning 4 tasi uchun qancha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "a7643132a12640c4163ce983bba366f0e7768ce696473a5d12091a953367a1c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: A $60 : 2 - 17$, G $48 : 6 + 8$, I $59 - 6 \\cdot 5$, L $180 : 9 - 6$, M $32 + 7 \\cdot 2$, O $54 : 9 + 18$, R $81 : 9 + 19$, T $64 - 8 \\cdot 3$. Javoblarga mos harflarni o‘sish tartibida qo‘ying. Al-Xorazmiy nomidan kelib chiqqan qaysi so‘z hosil bo‘ladi?",
+          "figure": "p037-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ALGORTIM"
+            },
+            {
+              "id": "o2",
+              "label": "LOGARITM"
+            },
+            {
+              "id": "o3",
+              "label": "ALGIRTOM"
+            },
+            {
+              "id": "o4",
+              "label": "ALGORITM"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sish tartibida: A L G O R I T M.",
+            "incorrect": "Yana bir bor qarang: A 13, L 14, G 16, O 24, R 28, I 29, T 40, M 46."
+          },
+          "solution": [
+            "A 13, L 14, G 16, O 24, R 28, I 29, T 40, M 46.",
+            "O‘sish tartibida: A L G O R I T M."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Javoblarga mos harflarni o‘sish tartibida qo‘yib chiqing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "a7643132a12640c4163ce983bba366f0e7768ce696473a5d12091a953367a1c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-11-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi doiraviy misollarda har bir misol oldingisining javobidan boshlanadi. A misolining javobidan boshlab harflarni tartib bilan o‘qing. Qaysi so‘z chiqadi?",
+          "figure": "p037-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ALGEBR"
+            },
+            {
+              "id": "o2",
+              "label": "ARGEBLA"
+            },
+            {
+              "id": "o3",
+              "label": "ABLEGRA"
+            },
+            {
+              "id": "o4",
+              "label": "ALGEBRA"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! A L G E B R A.",
+            "incorrect": "Yana bir bor qarang: A: $367 - 156 = 211$ → L: $211 + 508 = 719$ → G: $719 - 87 = 632$."
+          },
+          "solution": [
+            "A: $367 - 156 = 211$ → L: $211 + 508 = 719$ → G: $719 - 87 = 632$.",
+            "→ E: $632 + 109 = 741$ → B: $741 - 249 = 492$ → R: $492 - 125 = 367$ → yana A.",
+            "A L G E B R A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Doiraviy misollarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "a7643132a12640c4163ce983bba366f0e7768ce696473a5d12091a953367a1c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            35,
+            36,
+            37
+          ],
+          "page_text_sha256": [
+            "30f7d8e88f6fa0036eae268c9f12beddc6857abe6daa70fe3a72572684c59b88",
+            "3d11f794484ecad9c4eece12f731de6276b999c56517b28d78d84ebb6c426ada",
+            "a7643132a12640c4163ce983bba366f0e7768ce696473a5d12091a953367a1c5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p1-12-r1",
+      "sequence": 12,
+      "title": "Ko‘p xonali sonlarning o‘qilishi va yozilishi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p038-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p038-1.webp",
+          "width": 429,
+          "height": 290
+        },
+        {
+          "id": "p038-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p038-2.webp",
+          "width": 895,
+          "height": 329
+        },
+        {
+          "id": "p039-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p039-1.webp",
+          "width": 862,
+          "height": 212
+        },
+        {
+          "id": "p039-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p039-2.webp",
+          "width": 906,
+          "height": 335
+        },
+        {
+          "id": "p040-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p040-1.webp",
+          "width": 150,
+          "height": 212
+        },
+        {
+          "id": "p040-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p040-2.webp",
+          "width": 912,
+          "height": 62
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sinflar bo‘yicha o‘qish",
+          "body": "Sonlarni o‘qishda har bir sinf nomi alohida aytiladi: millionlar, minglar. Oxirgi — birliklar sinfi nomi aytilmaydi.\n\nAgar xonada 0 turgan bo‘lsa, bu xona o‘qilmaydi: 740 203 058 — «740 million 203 ming 58».",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Sonlarni o‘qishda har bir sinf nomi alohida aytiladi."
+            }
+          ],
+          "figures": [
+            "p038-2",
+            "p038-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "87748e8020eb8c7a40a0a048ba3bb65f1da8d868c8262235bccb2c97a5ae8727"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nollardan iborat sinf",
+          "body": "Agar sinfning uchala xonasida ham 0 tursa, bu sinf nomi aytilmaydi: 57 000 261 — «57 million 261».",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "bu sinf nomi aytilmaydi."
+            }
+          ],
+          "figures": [
+            "p039-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ee068ba97c797e23a241c7e9f69e89cc7a50774c23719ce157fd607e4776e2d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sonni o‘qish",
+          "problem": "12 345 678 sonini o‘qing.",
+          "steps": [
+            "Millionlar sinfi — 12, minglar sinfi — 345, birliklar sinfi — 678."
+          ],
+          "answer": "12 million 345 ming 678",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "12 345 678 soni 12 million 345 ming 678 kabi o‘qiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "87748e8020eb8c7a40a0a048ba3bb65f1da8d868c8262235bccb2c97a5ae8727"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-12-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Minorai Kalon masjidining hovlisi ikki yuz sakkizta g‘isht ustun bilan o‘ralgan. Bu sonni raqamlar bilan yozing.",
+          "answer": {
+            "type": "number",
+            "value": "208"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 208.",
+            "incorrect": "Yana bir bor qarang: Ikki yuz — 2 yuzlik, o‘nliklar yo‘q — 0, sakkiz — 8."
+          },
+          "solution": [
+            "Ikki yuz — 2 yuzlik, o‘nliklar yo‘q — 0, sakkiz — 8.",
+            "208."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "ikki yuz sakkizta g‘isht ustunlar bilan o‘ralgan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "87748e8020eb8c7a40a0a048ba3bb65f1da8d868c8262235bccb2c97a5ae8727"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi jadvalning birinchi qatorida yozilgan sonni raqamlar bilan yozing.",
+          "figure": "p039-2",
+          "answer": {
+            "type": "number",
+            "value": "11103270"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 11 103 270.",
+            "incorrect": "Yana bir bor qarang: Millionlar: 11, minglar: 103, birliklar: 270."
+          },
+          "solution": [
+            "Millionlar: 11, minglar: 103, birliklar: 270.",
+            "11 103 270."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Jadvalda yozilgan sonlarni o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ee068ba97c797e23a241c7e9f69e89cc7a50774c23719ce157fd607e4776e2d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi jadvalning uchinchi qatoridagi son qanday o‘qiladi?",
+          "figure": "p039-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "7 million 68 ming 85"
+            },
+            {
+              "id": "o2",
+              "label": "70 million 680 ming 85"
+            },
+            {
+              "id": "o3",
+              "label": "70 million 68 ming 85"
+            },
+            {
+              "id": "o4",
+              "label": "70 million 680 ming 850"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 085 dagi 0 o‘qilmaydi — 85.",
+            "incorrect": "Yana bir bor qarang: Millionlar: 70, minglar: 680, birliklar: 085."
+          },
+          "solution": [
+            "Millionlar: 70, minglar: 680, birliklar: 085.",
+            "085 dagi 0 o‘qilmaydi — 85."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Jadvalda yozilgan sonlarni o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ee068ba97c797e23a241c7e9f69e89cc7a50774c23719ce157fd607e4776e2d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "28 000 036 soni qanday o‘qiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "28 million 36 ming"
+            },
+            {
+              "id": "o2",
+              "label": "28 million 36"
+            },
+            {
+              "id": "o3",
+              "label": "28 ming 36"
+            },
+            {
+              "id": "o4",
+              "label": "2 million 800 ming 36"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 28 million 36.",
+            "incorrect": "Yana bir bor qarang: Minglar sinfida 000 — bu sinf nomi aytilmaydi."
+          },
+          "solution": [
+            "Minglar sinfida 000 — bu sinf nomi aytilmaydi.",
+            "28 million 36."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Sonlarni jadvalga yozing va ularni o‘qing:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ee068ba97c797e23a241c7e9f69e89cc7a50774c23719ce157fd607e4776e2d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $700 \\cdot (153 + 47)$.",
+          "answer": {
+            "type": "number",
+            "value": "140000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $700 \\cdot 200 = 140\\,000$.",
+            "incorrect": "Yana bir bor qarang: $153 + 47 = 200$."
+          },
+          "solution": [
+            "$153 + 47 = 200$.",
+            "$700 \\cdot 200 = 140\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Hosil bo‘lgan sonlarni o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ee068ba97c797e23a241c7e9f69e89cc7a50774c23719ce157fd607e4776e2d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $(5 + 683) \\cdot 10\\,000$.",
+          "answer": {
+            "type": "number",
+            "value": "6880000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $688 \\cdot 10\\,000 = 6\\,880\\,000$ — 6 million 880 ming.",
+            "incorrect": "Yana bir bor qarang: $5 + 683 = 688$."
+          },
+          "solution": [
+            "$5 + 683 = 688$.",
+            "$688 \\cdot 10\\,000 = 6\\,880\\,000$ — 6 million 880 ming."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Hosil bo‘lgan sonlarni o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "ee068ba97c797e23a241c7e9f69e89cc7a50774c23719ce157fd607e4776e2d8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "8 ta zar to‘n ustida 40 nafar chevar ishlaydi (har bir to‘nga bir xil). 7 ta to‘nni tikish uchun nechta chevar kerak?",
+          "figure": "p040-1",
+          "answer": {
+            "type": "number",
+            "value": "35"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 7 ta to‘nga: $5 \\cdot 7 = 35$.",
+            "incorrect": "Yana bir bor qarang: Bitta to‘nga: $40 : 8 = 5$ chevar."
+          },
+          "solution": [
+            "Bitta to‘nga: $40 : 8 = 5$ chevar.",
+            "7 ta to‘nga: $5 \\cdot 7 = 35$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "7 ta to‘nni tikish uchun nechta chevar kerak bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "86ddc8464cb0625967d4e8002387d8e0b4417a85640cdd9e710812cdb619063f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $860 - y = 119 + 237$.",
+          "answer": {
+            "type": "number",
+            "value": "504"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshirish: $860 - 504 = 356$.",
+            "incorrect": "Yana bir bor qarang: $119 + 237 = 356$."
+          },
+          "solution": [
+            "$119 + 237 = 356$.",
+            "Noma’lum ayriluvchi: $y = 860 - 356 = 504$.",
+            "Tekshirish: $860 - 504 = 356$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Tenglamalarni yeching va tekshiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "86ddc8464cb0625967d4e8002387d8e0b4417a85640cdd9e710812cdb619063f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Usta 3 cm² baxmalga 150 ta chok tikadi. 20 cm² naqsh uchun nechta chok kerak?",
+          "answer": {
+            "type": "number",
+            "value": "1000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 20 cm² ga: $50 \\cdot 20 = 1000$ chok.",
+            "incorrect": "Yana bir bor qarang: 1 cm² ga: $150 : 3 = 50$ chok."
+          },
+          "solution": [
+            "1 cm² ga: $150 : 3 = 50$ chok.",
+            "20 cm² ga: $50 \\cdot 20 = 1000$ chok."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "nechta chok tikilishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "86ddc8464cb0625967d4e8002387d8e0b4417a85640cdd9e710812cdb619063f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-12-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: G $259 + 317$, I $961 - 408$, U $345 - 117$, D $950 - 398$, L $322 + 167$, A $529 + 219$, Z $225 + 168$, O‘ $540 - 117$, N $300 - 225$. Rasmdagi jadval sonlariga mos harflarni o‘qing. Chevarlar tikadigan naqsh qanday ataladi?",
+          "figure": "p040-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "GULDO‘Z"
+            },
+            {
+              "id": "o2",
+              "label": "DULGO‘ZI"
+            },
+            {
+              "id": "o3",
+              "label": "GULDO‘ZI"
+            },
+            {
+              "id": "o4",
+              "label": "GULZO‘DI"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 576 228 489 552 423 393 553 — G U L D O‘ Z I.",
+            "incorrect": "Yana bir bor qarang: G 576, I 553, U 228, D 552, L 489, A 748, Z 393, O‘ 423, N 75."
+          },
+          "solution": [
+            "G 576, I 553, U 228, D 552, L 489, A 748, Z 393, O‘ 423, N 75.",
+            "576 228 489 552 423 393 553 — G U L D O‘ Z I."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "naqsh qanday atalishini bilib oling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "86ddc8464cb0625967d4e8002387d8e0b4417a85640cdd9e710812cdb619063f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            38,
+            39,
+            40
+          ],
+          "page_text_sha256": [
+            "87748e8020eb8c7a40a0a048ba3bb65f1da8d868c8262235bccb2c97a5ae8727",
+            "ee068ba97c797e23a241c7e9f69e89cc7a50774c23719ce157fd607e4776e2d8",
+            "86ddc8464cb0625967d4e8002387d8e0b4417a85640cdd9e710812cdb619063f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
