@@ -1,0 +1,1824 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "math-uz-g1-p3",
+  "chapter": {
+    "id": "math-1-p3-ch04",
+    "order": 4,
+    "title": "Taqqoslashga doir masalalar"
+  },
+  "lessons": [
+    {
+      "key": "math-1-p3-18-r1",
+      "sequence": 18,
+      "title": "Qancha ko‘p? Qancha kam?",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p036-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p036-1.webp",
+          "width": 1062,
+          "height": 260
+        },
+        {
+          "id": "p036-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p036-2.webp",
+          "width": 945,
+          "height": 159
+        },
+        {
+          "id": "p036-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p036-3.webp",
+          "width": 506,
+          "height": 173
+        },
+        {
+          "id": "p037-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p037-1.webp",
+          "width": 973,
+          "height": 176
+        },
+        {
+          "id": "p037-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p037-2.webp",
+          "width": 918,
+          "height": 437
+        }
+      ],
+      "cards": [
+        {
+          "title": "Taqqoslash qoidasi",
+          "body": "Bir son boshqasidan **qancha katta** ekanligini bilish uchun **katta sondan kichik sonni ayiramiz**.\n\nXuddi shu ayirma kichik son kattasidan **qancha kam** ekanini ham ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "bilish uchun katta sondan kichik sonni ayirish kerak"
+            }
+          ],
+          "figures": [
+            "p036-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "1354ad0d25b6c6da0cc349e775b32f374f8123ce72549228446026302616c296"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Namuna",
+          "body": "1-«A» sinf 8 ta, 1-«B» sinf 6 ta rasm chizdi.\n\n$8 > 6$ — 1-«A» ko‘p. $8 - 6 = 2$ — 2 ta rasm ko‘p.",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "sinf o'quvchilari esa 6 ta rasm chizishdi"
+            }
+          ],
+          "figures": [
+            "p036-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "1354ad0d25b6c6da0cc349e775b32f374f8123ce72549228446026302616c296"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tasmalar",
+          "problem": "Aziza 7 ta, Madina 9 ta tasma qirqdi. Kim ko‘p va qancha ko‘p qirqdi?",
+          "steps": [
+            "$9 > 7$ — Madina ko‘p.",
+            "$9 - 7 = 2$."
+          ],
+          "answer": "Madina, 2 ta ko‘p",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Aziza 7 ta tasma, Madina esa 9 ta tasma"
+            }
+          ],
+          "figure": "p036-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "1354ad0d25b6c6da0cc349e775b32f374f8123ce72549228446026302616c296"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-18-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Namoyishda 7 ta tank va 10 ta harbiy mashina. Mashinalar tanklardan nechta ko‘p?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 - 7 = 3$.",
+            "incorrect": "Yana bir bor qarang: $10 - 7 = 3$."
+          },
+          "solution": [
+            "$10 - 7 = 3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "harbiy namoyishda 7 ta tank va 10 ta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "1354ad0d25b6c6da0cc349e775b32f374f8123ce72549228446026302616c296"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Lola 8 satr, Komila 12 satr she’r yodlaydi. Komilaniki necha satr ko‘p?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 - 8 = 4$.",
+            "incorrect": "Yana bir bor qarang: $12 - 8 = 4$."
+          },
+          "solution": [
+            "$12 - 8 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Lola bayram uchun 8 satr, Komila esa 12 satr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "d18b08ca2ae46a050ec0df68ba05a3bab814ad6aa4d11550df2c36f7793d9c39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-18-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$6 + 12 + 2 - 7 = ?$",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 - 7 = 13$.",
+            "incorrect": "Yana bir bor qarang: $6 + 12 = 18$, $18 + 2 = 20$."
+          },
+          "solution": [
+            "$6 + 12 = 18$, $18 + 2 = 20$.",
+            "$20 - 7 = 13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "7. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "d18b08ca2ae46a050ec0df68ba05a3bab814ad6aa4d11550df2c36f7793d9c39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$40 + 20 + 30 - 50 = ?$",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $90 - 50 = 40$.",
+            "incorrect": "Yana bir bor qarang: $40 + 20 + 30 = 90$."
+          },
+          "solution": [
+            "$40 + 20 + 30 = 90$.",
+            "$90 - 50 = 40$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "7. Hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "d18b08ca2ae46a050ec0df68ba05a3bab814ad6aa4d11550df2c36f7793d9c39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-18-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Namuna: «10 gacha: 3 + 7». «20 gacha» qatorida 17 ni qanday to‘ldiramiz?",
+          "figure": "p037-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$17 + 3$"
+            },
+            {
+              "id": "o2",
+              "label": "$17 + 13$"
+            },
+            {
+              "id": "o3",
+              "label": "$17 - 3$"
+            },
+            {
+              "id": "o4",
+              "label": "$17 + 7$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 - 17 = 3$ → $17 + 3$.",
+            "incorrect": "Yana bir bor qarang: 20 gacha yetishi kerak."
+          },
+          "solution": [
+            "20 gacha yetishi kerak.",
+            "$20 - 17 = 3$ → $17 + 3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Jadvaldagi sonlarni ikkinchi ustundagi namuna"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "d18b08ca2ae46a050ec0df68ba05a3bab814ad6aa4d11550df2c36f7793d9c39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-18-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«12 gacha» qatorida 8 ni qanday to‘ldiramiz?",
+          "figure": "p037-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$8 + 2$"
+            },
+            {
+              "id": "o2",
+              "label": "$8 + 4$"
+            },
+            {
+              "id": "o3",
+              "label": "$8 + 12$"
+            },
+            {
+              "id": "o4",
+              "label": "$8 + 3$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 - 8 = 4$.",
+            "incorrect": "Yana bir bor qarang: $12 - 8 = 4$."
+          },
+          "solution": [
+            "$12 - 8 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Jadvaldagi sonlarni ikkinchi ustundagi namuna"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "d18b08ca2ae46a050ec0df68ba05a3bab814ad6aa4d11550df2c36f7793d9c39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-18-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Harbiy texnika rasmida avval nima qilish kerak?",
+          "figure": "p037-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Har bir texnika turini sanash"
+            },
+            {
+              "id": "o2",
+              "label": "Rasmni bo‘yash"
+            },
+            {
+              "id": "o3",
+              "label": "Faqat tanklarni sanash"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir turdagi vositalar sanaladi, keyin sonlar kattasidan kichigiga tartiblanadi.",
+            "incorrect": "Yana bir bor qarang: Har bir turdagi vositalar sanaladi, keyin sonlar kattasidan kichigiga tartiblanadi."
+          },
+          "solution": [
+            "Har bir turdagi vositalar sanaladi, keyin sonlar kattasidan kichigiga tartiblanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Rasmda harbiy texnika vositalarining har biri nechtadan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "d18b08ca2ae46a050ec0df68ba05a3bab814ad6aa4d11550df2c36f7793d9c39"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            36,
+            37
+          ],
+          "page_text_sha256": [
+            "1354ad0d25b6c6da0cc349e775b32f374f8123ce72549228446026302616c296",
+            "d18b08ca2ae46a050ec0df68ba05a3bab814ad6aa4d11550df2c36f7793d9c39"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p3-19-r1",
+      "sequence": 19,
+      "title": "Taqqoslash: sayyoralar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p038-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p038-1.webp",
+          "width": 1076,
+          "height": 242
+        },
+        {
+          "id": "p038-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p038-2.webp",
+          "width": 1015,
+          "height": 295
+        },
+        {
+          "id": "p038-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p038-3.webp",
+          "width": 1015,
+          "height": 154
+        },
+        {
+          "id": "p039-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p039-1.webp",
+          "width": 1006,
+          "height": 312
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qancha katta? Qancha kichik?",
+          "body": "Ikki sonni taqqoslab, **kattasidan kichigini ayiramiz**.\n\nUranning yo‘ldoshlari 27 ta, Neptunniki 14 ta: $27 - 14 = 13$ ta ko‘p.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Uranning yo'ldoshi ko‘pmi yoki Neptunnikimi"
+            }
+          ],
+          "figures": [
+            "p038-1",
+            "p038-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "886785a37f0fcfbf77979c91300e9a038abaa52fcd5ace122f013ba1432c737d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Quyosh tizimi",
+          "body": "Quyosh atrofida 8 ta sayyora aylanadi: Merkuriy, Venera, Yer, Mars, Yupiter, Saturn, Uran, Neptun.\n\nEng kattasi — Yupiter, eng kichigi — Merkuriy.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Quyosh atrofida aylanuvchi sayyoralar"
+            }
+          ],
+          "figures": [
+            "p038-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "886785a37f0fcfbf77979c91300e9a038abaa52fcd5ace122f013ba1432c737d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yulduzchalar",
+          "problem": "Birinchi qator 14 ta, ikkinchi qator 19 ta yulduzcha oldi. Ikkinchi qator qancha ko‘p oldi?",
+          "steps": [
+            "$19 > 14$.",
+            "$19 - 14 = 5$."
+          ],
+          "answer": "5 ta ko‘p",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "birinchi qator 14 ta yulduzcha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2a72420d805ef078e90ab95891c52705dac5c186f4cfc0d31cfd71293077cb56"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-19-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yupiterning yo‘ldoshlari 79 ta, Marsniki 2 ta. Yupiterniki nechta ko‘p?",
+          "figure": "p038-3",
+          "answer": {
+            "type": "number",
+            "value": "77"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $79 - 2 = 77$.",
+            "incorrect": "Yana bir bor qarang: $79 - 2 = 77$."
+          },
+          "solution": [
+            "$79 - 2 = 77$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Sayyoralarning yo'ldoshlari soni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "886785a37f0fcfbf77979c91300e9a038abaa52fcd5ace122f013ba1432c737d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-19-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "17 nafar o‘quvchi Yer, 8 nafari Yupiter maketini yasadi. Yer maketini yasaganlar necha nafar ko‘p?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17 - 8 = 9$.",
+            "incorrect": "Yana bir bor qarang: $17 - 8 = 9$."
+          },
+          "solution": [
+            "$17 - 8 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "17 nafar o‘quvchi Yerning maketini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2a72420d805ef078e90ab95891c52705dac5c186f4cfc0d31cfd71293077cb56"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-19-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(53 + 45)$ ifodaning qiymati 67 dan qancha ko‘p?",
+          "answer": {
+            "type": "number",
+            "value": "31"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $98 - 67 = 31$.",
+            "incorrect": "Yana bir bor qarang: $53 + 45 = 98$."
+          },
+          "solution": [
+            "$53 + 45 = 98$.",
+            "$98 - 67 = 31$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "ifodaning qiymati 67 sonidan qancha ko‘p"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2a72420d805ef078e90ab95891c52705dac5c186f4cfc0d31cfd71293077cb56"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "28 va 30 sonlari yig‘indisi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "58"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28 + 30 = 58$.",
+            "incorrect": "Yana bir bor qarang: $28 + 30 = 58$."
+          },
+          "solution": [
+            "$28 + 30 = 58$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "28 va 30 sonlari yig'indisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2a72420d805ef078e90ab95891c52705dac5c186f4cfc0d31cfd71293077cb56"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-19-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi sayyoraning yo‘ldoshi eng ko‘p?",
+          "figure": "p038-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Saturn (82)"
+            },
+            {
+              "id": "o2",
+              "label": "Yupiter (79)"
+            },
+            {
+              "id": "o3",
+              "label": "Uran (27)"
+            },
+            {
+              "id": "o4",
+              "label": "Neptun (14)"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Saturn.",
+            "incorrect": "Yana bir bor qarang: Jadvaldagi eng katta son — 82."
+          },
+          "solution": [
+            "Jadvaldagi eng katta son — 82.",
+            "Saturn."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Qaysi sayyoraning yo'ldoshi eng ko'p"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "886785a37f0fcfbf77979c91300e9a038abaa52fcd5ace122f013ba1432c737d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-19-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yashiringan so‘zlar: a1 d2 a4 e1 e3, b1 a3 d3 a3 d1 b2, b3 d2 a2 e4 e2 a3 d1, a4 a3 d1. Qaysi so‘z «ortiqcha»?",
+          "figure": "p039-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "VENERA"
+            },
+            {
+              "id": "o2",
+              "label": "QUYOSH"
+            },
+            {
+              "id": "o3",
+              "label": "YUPITER"
+            },
+            {
+              "id": "o4",
+              "label": "YER"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Venera, Yupiter, Yer — sayyoralar, Quyosh — yulduz.",
+            "incorrect": "Yana bir bor qarang: So‘zlar: QUYOSH, VENERA, YUPITER, YER."
+          },
+          "solution": [
+            "So‘zlar: QUYOSH, VENERA, YUPITER, YER.",
+            "Venera, Yupiter, Yer — sayyoralar, Quyosh — yulduz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Yashiringan so'zlarni aniqlab yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2a72420d805ef078e90ab95891c52705dac5c186f4cfc0d31cfd71293077cb56"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-19-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uchburchak qonuniyati: 9, 3, 3 → 15; 10, 5, 5 → 20. ?, 4, 4 → 13 bo‘lsa, ? qaysi son?",
+          "figure": "p038-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4"
+            },
+            {
+              "id": "o2",
+              "label": "9"
+            },
+            {
+              "id": "o3",
+              "label": "5"
+            },
+            {
+              "id": "o4",
+              "label": "13"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13 - 4 - 4 = 5$.",
+            "incorrect": "Yana bir bor qarang: Uchala son yig‘indisi o‘rtadagi songa teng."
+          },
+          "solution": [
+            "Uchala son yig‘indisi o‘rtadagi songa teng.",
+            "$13 - 4 - 4 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Qonuniyatni aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "886785a37f0fcfbf77979c91300e9a038abaa52fcd5ace122f013ba1432c737d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            38,
+            39
+          ],
+          "page_text_sha256": [
+            "886785a37f0fcfbf77979c91300e9a038abaa52fcd5ace122f013ba1432c737d",
+            "2a72420d805ef078e90ab95891c52705dac5c186f4cfc0d31cfd71293077cb56"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p3-20-r1",
+      "sequence": 20,
+      "title": "Taqqoslash: yulduzlar turkumi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p040-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p040-1.webp",
+          "width": 1062,
+          "height": 251
+        },
+        {
+          "id": "p040-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p040-2.webp",
+          "width": 973,
+          "height": 171
+        },
+        {
+          "id": "p040-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p040-3.webp",
+          "width": 959,
+          "height": 248
+        },
+        {
+          "id": "p041-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p041-1.webp",
+          "width": 1001,
+          "height": 159
+        },
+        {
+          "id": "p041-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p041-2.webp",
+          "width": 973,
+          "height": 243
+        },
+        {
+          "id": "p041-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p041-3.webp",
+          "width": 987,
+          "height": 167
+        }
+      ],
+      "cards": [
+        {
+          "title": "? ta ko‘p (kam)",
+          "body": "Qisqa yozuv: I — □, II — □, «? ta ko‘p (kam)».\n\nBo‘ri turkumida 70 ta, Kaptar turkumida 40 ta yulduz: $70 - 40 = 30$ ta ko‘p.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bo‘ri yulduzlar turkumida 70 ta"
+            }
+          ],
+          "figures": [
+            "p040-1",
+            "p041-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "b6df3432b88918695600b093609cb60915967ba540ccf0faeddc4446a208ac4d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yulduzlar turkumi",
+          "body": "Har bir turkumdagi yulduzlarni sanaymiz va taqqoslaymiz.\n\nKatta Ayiq va Kichik Ayiqda 7 tadan, Jirafa va Kassiopeyada 5 tadan yulduz bor.",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Har bir yulduzlar turkumida nechtadan yulduz bor"
+            }
+          ],
+          "figures": [
+            "p040-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "918508268d144f67802b4a47aa5b30087635d8b644035d305a991dc1e15120b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Topamiz",
+          "problem": "70 soni 85 sonidan qancha kam?",
+          "steps": [
+            "Kattasidan kichigini ayiramiz.",
+            "$85 - 70 = 15$."
+          ],
+          "answer": "15 ta kam",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "70 soni 85 sonidan qancha kam"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "918508268d144f67802b4a47aa5b30087635d8b644035d305a991dc1e15120b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-20-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "7 sonidan 8 ta ortiq sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 + 8 = 15$.",
+            "incorrect": "Yana bir bor qarang: $7 + 8 = 15$."
+          },
+          "solution": [
+            "$7 + 8 = 15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "7 sonidan 8 ta ortiq sonni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "918508268d144f67802b4a47aa5b30087635d8b644035d305a991dc1e15120b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "16 sonidan 9 ta kam sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16 - 9 = 7$.",
+            "incorrect": "Yana bir bor qarang: $16 - 9 = 7$."
+          },
+          "solution": [
+            "$16 - 9 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "16 sonidan 9 ta kam sonni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "918508268d144f67802b4a47aa5b30087635d8b644035d305a991dc1e15120b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-20-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "85 soni 71 dan nechta ortiq?",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $85 - 71 = 14$.",
+            "incorrect": "Yana bir bor qarang: $85 - 71 = 14$."
+          },
+          "solution": [
+            "$85 - 71 = 14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "85 soni 71 sonidan nechta ortiq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "b6df3432b88918695600b093609cb60915967ba540ccf0faeddc4446a208ac4d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-20-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Raketa 43 dan boshlab: $+22$, $-15$, $-40$, $+18$, $-15$, $-6$. Oxirgi yulduzchada qaysi son?",
+          "figure": "p041-2",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13 - 6 = 7$.",
+            "incorrect": "Yana bir bor qarang: 65, 50, 10, 28, 13."
+          },
+          "solution": [
+            "65, 50, 10, 28, 13.",
+            "$13 - 6 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Sinfdoshingiz bilan musobaqalashing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "b6df3432b88918695600b093609cb60915967ba540ccf0faeddc4446a208ac4d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-20-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Katta Ayiq turkumida nechta yulduz bor?",
+          "figure": "p040-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "7"
+            },
+            {
+              "id": "o2",
+              "label": "5"
+            },
+            {
+              "id": "o3",
+              "label": "6"
+            },
+            {
+              "id": "o4",
+              "label": "8"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rasmda yulduzlarni sanaymiz: 7 ta.",
+            "incorrect": "Yana bir bor qarang: Rasmda yulduzlarni sanaymiz: 7 ta."
+          },
+          "solution": [
+            "Rasmda yulduzlarni sanaymiz: 7 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Har bir yulduzlar turkumida nechtadan yulduz bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "918508268d144f67802b4a47aa5b30087635d8b644035d305a991dc1e15120b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-20-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qandil, lampa, gugurt, sham va Quyosh orasida eng yorqini qaysi?",
+          "figure": "p040-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Lampa"
+            },
+            {
+              "id": "o2",
+              "label": "Qandil"
+            },
+            {
+              "id": "o3",
+              "label": "Quyosh"
+            },
+            {
+              "id": "o4",
+              "label": "Sham"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Quyosh — eng yorqin yorug‘lik manbai.",
+            "incorrect": "Yana bir bor qarang: Quyosh — eng yorqin yorug‘lik manbai."
+          },
+          "solution": [
+            "Quyosh — eng yorqin yorug‘lik manbai."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Quyidagi predmetlar nomini ular yorqinligining ortib borishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "918508268d144f67802b4a47aa5b30087635d8b644035d305a991dc1e15120b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-20-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Me, Ve, …, Ma, …, Sa, …, Ne — tushirib qoldirilgan sayyoralar qaysilar?",
+          "figure": "p041-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Oy, Yupiter, Uran"
+            },
+            {
+              "id": "o2",
+              "label": "Yer, Pluton, Uran"
+            },
+            {
+              "id": "o3",
+              "label": "Yer, Yupiter, Uran"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tartib: Merkuriy, Venera, Yer, Mars, Yupiter, Saturn, Uran, Neptun.",
+            "incorrect": "Yana bir bor qarang: Tartib: Merkuriy, Venera, Yer, Mars, Yupiter, Saturn, Uran, Neptun."
+          },
+          "solution": [
+            "Tartib: Merkuriy, Venera, Yer, Mars, Yupiter, Saturn, Uran, Neptun."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "tushirib qoldirilgan sayyoralar nomini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "b6df3432b88918695600b093609cb60915967ba540ccf0faeddc4446a208ac4d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            40,
+            41
+          ],
+          "page_text_sha256": [
+            "918508268d144f67802b4a47aa5b30087635d8b644035d305a991dc1e15120b6",
+            "b6df3432b88918695600b093609cb60915967ba540ccf0faeddc4446a208ac4d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p3-21-r1",
+      "sequence": 21,
+      "title": "Taqqoslash: masalalar yechish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p042-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p042-1.webp",
+          "width": 1062,
+          "height": 251
+        },
+        {
+          "id": "p042-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p042-2.webp",
+          "width": 1001,
+          "height": 148
+        },
+        {
+          "id": "p042-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p042-3.webp",
+          "width": 667,
+          "height": 115
+        },
+        {
+          "id": "p043-1",
+          "kind": "image",
+          "src": "matematika-1-p3/p043-1.webp",
+          "width": 987,
+          "height": 165
+        },
+        {
+          "id": "p043-2",
+          "kind": "image",
+          "src": "matematika-1-p3/p043-2.webp",
+          "width": 973,
+          "height": 48
+        },
+        {
+          "id": "p043-3",
+          "kind": "image",
+          "src": "matematika-1-p3/p043-3.webp",
+          "width": 1020,
+          "height": 89
+        },
+        {
+          "id": "p043-4",
+          "kind": "image",
+          "src": "matematika-1-p3/p043-4.webp",
+          "width": 848,
+          "height": 259
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qisqa shart",
+          "body": "Teleskoplar — 45 ta, xaritalar — 12 ta. «? ta ko‘p».\n\nYechim: $45 - 12 = 33$ ta ko‘p.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Tayanch so‘zlar:"
+            }
+          ],
+          "figures": [
+            "p042-1",
+            "p042-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "6f8296cb9233e86142df8584529e708ee9e476da82c892b0dfb7d7863e3d98d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskari masala",
+          "body": "Sxema: 12 va 7. Masala: «12 dan 7 qancha kam?» — $12 - 7 = 5$.\n\nTeskari masala: «7 ga qancha qo‘shsak 12 bo‘ladi?» — yana 5.",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Sxema bo‘yicha masala tuzing"
+            }
+          ],
+          "figures": [
+            "p043-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "8bbf4d79c45ae3a944238e71e0daed9d80fe3aba705b25c48f7425dd15b94e04"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kosmonavtlar",
+          "problem": "Yuriy Gagarin 27 yoshida, Vladimir Janibekov 37 yoshida koinotga ilk bor uchgan. Kimning yoshi katta va necha yosh?",
+          "steps": [
+            "$37 > 27$ — Janibekov katta.",
+            "$37 - 27 = 10$."
+          ],
+          "answer": "Janibekov, 10 yosh katta",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Yuriy Gagarin 27 yoshida koinotga uchgan"
+            }
+          ],
+          "figure": "p043-4",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "8bbf4d79c45ae3a944238e71e0daed9d80fe3aba705b25c48f7425dd15b94e04"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p3-21-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "76 soni 88 sonidan qancha kichik?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $88 - 76 = 12$.",
+            "incorrect": "Yana bir bor qarang: $88 - 76 = 12$."
+          },
+          "solution": [
+            "$88 - 76 = 12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "76 soni 88 sonidan qancha kichik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "6f8296cb9233e86142df8584529e708ee9e476da82c892b0dfb7d7863e3d98d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-21-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "77 va 12 sonlari ayirmasi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "65"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $77 - 12 = 65$.",
+            "incorrect": "Yana bir bor qarang: $77 - 12 = 65$."
+          },
+          "solution": [
+            "$77 - 12 = 65$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "77 va 12 sonlari ayirmasini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "6f8296cb9233e86142df8584529e708ee9e476da82c892b0dfb7d7863e3d98d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-21-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$78 - (45 - 12) = ?$",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $78 - 33 = 45$.",
+            "incorrect": "Yana bir bor qarang: $45 - 12 = 33$."
+          },
+          "solution": [
+            "$45 - 12 = 33$.",
+            "$78 - 33 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "7. Misollarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "8bbf4d79c45ae3a944238e71e0daed9d80fe3aba705b25c48f7425dd15b94e04"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-21-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$54 + (13 + 21) = ?$",
+          "answer": {
+            "type": "number",
+            "value": "88"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $54 + 34 = 88$.",
+            "incorrect": "Yana bir bor qarang: $13 + 21 = 34$."
+          },
+          "solution": [
+            "$13 + 21 = 34$.",
+            "$54 + 34 = 88$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "7. Misollarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "8bbf4d79c45ae3a944238e71e0daed9d80fe3aba705b25c48f7425dd15b94e04"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-21-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Natijalarni o‘sish tartibida joylang: E 35 − 5, E 24 − 10, K 65 − 22, L 42 − 21, O 76 − 15, P 97 − 12, S 57 − 17, T 30 − 20. Qaysi so‘z?",
+          "figure": "p042-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "TELEFON"
+            },
+            {
+              "id": "o2",
+              "label": "TELESKOP"
+            },
+            {
+              "id": "o3",
+              "label": "SKELET"
+            },
+            {
+              "id": "o4",
+              "label": "POLKES"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! TELESKOP.",
+            "incorrect": "Yana bir bor qarang: T 10, E 14, L 21, E 30, S 40, K 43, O 61, P 85."
+          },
+          "solution": [
+            "T 10, E 14, L 21, E 30, S 40, K 43, O 61, P 85.",
+            "TELESKOP."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Hisoblash natijalarini o‘sish tartibida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "6f8296cb9233e86142df8584529e708ee9e476da82c892b0dfb7d7863e3d98d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p3-21-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sariq yulduzlar qizildan, qizil ko‘kdan, ko‘k yashildan ko‘p bo‘lishi kerak. 10 ta yulduz bo‘lsa, qaysi bo‘yash to‘g‘ri?",
+          "figure": "p043-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1 sariq, 2 qizil, 3 ko‘k, 4 yashil"
+            },
+            {
+              "id": "o2",
+              "label": "4 sariq, 3 qizil, 2 ko‘k, 1 yashil"
+            },
+            {
+              "id": "o3",
+              "label": "3 sariq, 3 qizil, 2 ko‘k, 2 yashil"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 + 3 + 2 + 1 = 10$.",
+            "incorrect": "Yana bir bor qarang: $4 > 3 > 2 > 1$."
+          },
+          "solution": [
+            "$4 > 3 > 2 > 1$.",
+            "$4 + 3 + 2 + 1 = 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Yulduzlarni shunday bo‘yangki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p3",
+              "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+              "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "8bbf4d79c45ae3a944238e71e0daed9d80fe3aba705b25c48f7425dd15b94e04"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p3",
+          "file_name": "matematika-1-sinf-3-qism-infoedu.pdf",
+          "sha256": "46183895898c54f0554bdc47238b2d9ae8312225712618f20d9a9c9c467b0adf",
+          "pdf_pages": [
+            42,
+            43
+          ],
+          "page_text_sha256": [
+            "6f8296cb9233e86142df8584529e708ee9e476da82c892b0dfb7d7863e3d98d6",
+            "8bbf4d79c45ae3a944238e71e0daed9d80fe3aba705b25c48f7425dd15b94e04"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
