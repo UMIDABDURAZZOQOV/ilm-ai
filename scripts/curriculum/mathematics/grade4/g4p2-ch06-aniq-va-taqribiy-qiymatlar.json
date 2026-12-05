@@ -1,0 +1,1448 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p2",
+  "chapter": {
+    "id": "math-4-p2-ch06",
+    "order": 6,
+    "title": "Aniq va taqribiy qiymatlar"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p2-18-r1",
+      "sequence": 18,
+      "title": "Aniq va taqribiy qiymatlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p055-yolak",
+          "kind": "image",
+          "src": "matematika-4-p2/p055-yolak.webp",
+          "width": 436,
+          "height": 291
+        },
+        {
+          "id": "p055-parta",
+          "kind": "image",
+          "src": "matematika-4-p2/p055-parta.webp",
+          "width": 846,
+          "height": 172
+        },
+        {
+          "id": "p056-olchov",
+          "kind": "image",
+          "src": "matematika-4-p2/p056-olchov.webp",
+          "width": 913,
+          "height": 306
+        },
+        {
+          "id": "p056-bozor",
+          "kind": "image",
+          "src": "matematika-4-p2/p056-bozor.webp",
+          "width": 922,
+          "height": 197
+        },
+        {
+          "id": "p057-jadval",
+          "kind": "image",
+          "src": "matematika-4-p2/p057-jadval.webp",
+          "width": 885,
+          "height": 192
+        }
+      ],
+      "cards": [
+        {
+          "title": "Aniq va taqribiy o‘lcham",
+          "body": "O‘lchab topilgan to‘liq qiymat aniq o‘lchamdir. Oxirgi kichik qismni tashlab yuborsak, taqribiy qiymat qoladi.",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "qiymat taqribiy qiymat deb ataladi."
+            }
+          ],
+          "figures": [
+            "p056-olchov",
+            "p055-yolak"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "6f118207621429ddabff8a7f2ae25ac6e3e84c441961d46eb3f7eb63a20d80d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘lchamlarni yozish",
+          "body": "Taxmin qilgan uzunligingizni jadvalga yozing. O‘lchagandan so‘ng aniq qiymatni ham yozing. So‘ng ikkisini solishtiring.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Uning aniq o‘lchamlarini jadvalga yozing."
+            }
+          ],
+          "figures": [
+            "p055-parta",
+            "p057-jadval"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "3dc275a56942f734a867718181f9887adcb18a8553840f7eaa2bf0bdf8b3ef0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bozordagi xarid",
+          "problem": "Rasmdagi o‘chirg‘ichlardan 45 dona sotib olindi. Har biri 2 700 so‘m. O‘chirg‘ichlar jami qancha turadi?",
+          "steps": [
+            "Bir donasini donalar soniga ko‘paytiring.",
+            "$2\\,700 \\times 45 = 121\\,500$ so‘m."
+          ],
+          "answer": "121 500 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "2700 so‘mdan 4100 so‘mdan 26 dona 45 dona 36 dona"
+            }
+          ],
+          "figure": "p056-bozor",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "6f118207621429ddabff8a7f2ae25ac6e3e84c441961d46eb3f7eb63a20d80d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p2-18-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "145 008 soni nechta to‘liq yuzlik va nechta birlik qoldiqdan iborat?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "145 yuzlik va 8 birlik"
+            },
+            {
+              "id": "o2",
+              "label": "1 450 yuzlik va 80 birlik"
+            },
+            {
+              "id": "o3",
+              "label": "1 450 yuzlik va 8 birlik"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\,450 \\times 100 = 145\\,000$. Qolgan qism 8 birlik.",
+            "incorrect": "Yana bir bor qarang: $1\\,450 \\times 100 = 145\\,000$. Qolgan qism 8 birlik."
+          },
+          "solution": [
+            "$1\\,450 \\times 100 = 145\\,000$. Qolgan qism 8 birlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "145 008 sonini yuzlik va birliklarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "3dc275a56942f734a867718181f9887adcb18a8553840f7eaa2bf0bdf8b3ef0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "145 008 mm ni metrlarga ajrating. Unda nechta to‘liq metr bor?",
+          "answer": {
+            "type": "number",
+            "value": "145"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $145\\,008 = 145 \\times 1\\,000 + 8$. Demak, 145 metr va 8 mm.",
+            "incorrect": "Yana bir bor qarang: 1 m = 1 000 mm."
+          },
+          "solution": [
+            "1 m = 1 000 mm.",
+            "$145\\,008 = 145 \\times 1\\,000 + 8$. Demak, 145 metr va 8 mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "145 008 sonini metr va millimetrlarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "3dc275a56942f734a867718181f9887adcb18a8553840f7eaa2bf0bdf8b3ef0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-18-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "2 800 mm va 280 dm ni taqqoslang. Qaysi belgi to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$=$"
+            },
+            {
+              "id": "o2",
+              "label": "$<$"
+            },
+            {
+              "id": "o3",
+              "label": "$>$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 800 mm kichik.",
+            "incorrect": "Yana bir bor qarang: 280 dm = 28 000 mm."
+          },
+          "solution": [
+            "280 dm = 28 000 mm.",
+            "2 800 mm kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "2 800 mm 280 dm 305 067 dm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "3dc275a56942f734a867718181f9887adcb18a8553840f7eaa2bf0bdf8b3ef0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bozordagi rasmda uch xil xarid bor. Sotuvchi 400 000 so‘m so‘radi. Hamma xaridning aniq narxi bundan necha so‘m ko‘p?",
+          "figure": "p056-bozor",
+          "answer": {
+            "type": "number",
+            "value": "4300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami 404 300 so‘m. $404\\,300 - 400\\,000 = 4\\,300$.",
+            "incorrect": "Yana bir bor qarang: Narxlar $5\\,200 \\times 26 = 135\\,200$, $2\\,700 \\times 45 = 121\\,500$, $4\\,100 \\times 36 = 147\\,600$ so‘m."
+          },
+          "solution": [
+            "Narxlar $5\\,200 \\times 26 = 135\\,200$, $2\\,700 \\times 45 = 121\\,500$, $4\\,100 \\times 36 = 147\\,600$ so‘m.",
+            "Jami 404 300 so‘m. $404\\,300 - 400\\,000 = 4\\,300$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Sotuvchi 400 000 so‘m bering dedi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "6f118207621429ddabff8a7f2ae25ac6e3e84c441961d46eb3f7eb63a20d80d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-18-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$72 \\times 502 - 17 \\times 14 + 23 \\times (45\\,289\\,000 - 45\\,288\\,813)$. Umida natija 47 800 dan katta deydi. Madina 36 000 bilan 42 000 orasida deydi. Aziza natija to‘rt xonali deydi. Kim haq?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Umida"
+            },
+            {
+              "id": "o2",
+              "label": "Madina"
+            },
+            {
+              "id": "o3",
+              "label": "Aziza"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36\\,144 - 238 + 4\\,301 = 40\\,207$. Bu 36 000 va 42 000 orasida.",
+            "incorrect": "Yana bir bor qarang: Qavs ichida 187 chiqadi. Ko‘paytmalar 36 144, 238 va 4 301."
+          },
+          "solution": [
+            "Qavs ichida 187 chiqadi. Ko‘paytmalar 36 144, 238 va 4 301.",
+            "$36\\,144 - 238 + 4\\,301 = 40\\,207$. Bu 36 000 va 42 000 orasida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Qizlardan qaysi biri haq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "041b14283616a5a98590106497c2ecf4c88ca166af953d7563c82c262b22c589"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-18-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "9 ga karrali ikki xonali sonlarda 7 raqami ham bo‘lsin. Qaysi ikkita son mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "27 va 78"
+            },
+            {
+              "id": "o2",
+              "label": "27 va 72"
+            },
+            {
+              "id": "o3",
+              "label": "72 va 79"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 27 va 72 da 7 bor.",
+            "incorrect": "Yana bir bor qarang: 9 ga karrali ikki xonali sonlar 18, 27, 36, 45, 54, 63, 72, 81, 90 va 99."
+          },
+          "solution": [
+            "9 ga karrali ikki xonali sonlar 18, 27, 36, 45, 54, 63, 72, 81, 90 va 99.",
+            "27 va 72 da 7 bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Qaysi sonlar ikkala to‘plamga ham tegishli bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "041b14283616a5a98590106497c2ecf4c88ca166af953d7563c82c262b22c589"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 ta partani ta’mirlash kerak. Bittasi 118 000 so‘m. Usta jami 600 000 so‘m, direktor 550 000 so‘m deb chamaladi. Direktorning xatosi ustanikidan necha so‘m katta?",
+          "answer": {
+            "type": "number",
+            "value": "30000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40\\,000 - 10\\,000 = 30\\,000$.",
+            "incorrect": "Yana bir bor qarang: Jami $118\\,000 \\times 5 = 590\\,000$ so‘m."
+          },
+          "solution": [
+            "Jami $118\\,000 \\times 5 = 590\\,000$ so‘m.",
+            "Usta 10 000 so‘mga, direktor 40 000 so‘mga xato qilgan.",
+            "$40\\,000 - 10\\,000 = 30\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Kim ko‘p va qancha ko‘p xato qildi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "041b14283616a5a98590106497c2ecf4c88ca166af953d7563c82c262b22c589"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p2",
+          "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+          "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+          "pdf_pages": [
+            55,
+            56,
+            57
+          ],
+          "page_text_sha256": [
+            "3dc275a56942f734a867718181f9887adcb18a8553840f7eaa2bf0bdf8b3ef0d",
+            "6f118207621429ddabff8a7f2ae25ac6e3e84c441961d46eb3f7eb63a20d80d1",
+            "041b14283616a5a98590106497c2ecf4c88ca166af953d7563c82c262b22c589"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p2-19-r1",
+      "sequence": 19,
+      "title": "O‘lchash xatoligi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p058-maktab",
+          "kind": "image",
+          "src": "matematika-4-p2/p058-maktab.webp",
+          "width": 429,
+          "height": 290
+        },
+        {
+          "id": "p058-saylov",
+          "kind": "image",
+          "src": "matematika-4-p2/p058-saylov.webp",
+          "width": 391,
+          "height": 344
+        },
+        {
+          "id": "p058-chiptalar",
+          "kind": "image",
+          "src": "matematika-4-p2/p058-chiptalar.webp",
+          "width": 959,
+          "height": 166
+        },
+        {
+          "id": "p058-sovgalar",
+          "kind": "image",
+          "src": "matematika-4-p2/p058-sovgalar.webp",
+          "width": 959,
+          "height": 170
+        },
+        {
+          "id": "p060-diagramma",
+          "kind": "image",
+          "src": "matematika-4-p2/p060-diagramma.webp",
+          "width": 420,
+          "height": 413
+        }
+      ],
+      "cards": [
+        {
+          "title": "Xatolikni topish",
+          "body": "Aniq qiymat bilan taxminiy qiymatni solishtiring. Kattasidan kichigini ayiring. Ayirma xatolikni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "katta qiymatdan kichigini ayiramiz."
+            }
+          ],
+          "figures": [
+            "p058-maktab",
+            "p058-chiptalar",
+            "p058-sovgalar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "89e7186f5033d163886e8677c4b6af944f833e8b1a6dd11b946dd9439ef7d482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ustun bo‘laklari",
+          "body": "Diagrammada har rang bitta guruhni bildiradi. Rangli bo‘lakning yuqori va pastki chiziqlari orasidagi farq shu guruhdagi bolalar sonini ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Buning uchun u ushbu diagrammani chizdi."
+            }
+          ],
+          "figures": [
+            "p060-diagramma"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "c029ad51ade03ba2a3253a95395b0ae01b39697374ea21f6aebc2208f927a533"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Maktabdagi o‘quvchilar",
+          "problem": "Maktabda 2 071 nafar o‘quvchi bor. Xabarda taxminan 2 000 nafar deyilgan. Xatolik nechaga teng?",
+          "steps": [
+            "Katta qiymatdan kichigini ayiring.",
+            "$2\\,071 - 2\\,000 = 71$."
+          ],
+          "answer": "71 nafar",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Xatolikning kattaligi: 2 071 - 2 000 = 71."
+            }
+          ],
+          "figure": "p058-maktab",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "89e7186f5033d163886e8677c4b6af944f833e8b1a6dd11b946dd9439ef7d482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p2-19-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi har bir ko‘k belgi bitta ovoz. Akmalning ovozlari to‘q sariq bo‘lakda. Akmal sinfning yarmi menga ovoz berdi dedi. U necha ovozga xato qildi?",
+          "figure": "p058-saylov",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Akmal 8 ta ovoz olgan. $9 - 8 = 1$.",
+            "incorrect": "Yana bir bor qarang: Ovozlar jami $8 + 6 + 4 = 18$ ta. Yarmi 9 ta."
+          },
+          "solution": [
+            "Ovozlar jami $8 + 6 + 4 = 18$ ta. Yarmi 9 ta.",
+            "Akmal 8 ta ovoz olgan. $9 - 8 = 1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "u qancha ovozga xato qilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "879199df5e8ba6cf4ea7eb1a9078618c2c5b7f3533affc6bac070aa767040165"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-19-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "8 764 ta sovg‘a to‘rtta maktabga teng tarqatildi. Rasmdagi qaysi taxmin aniq songa yaqin?",
+          "figure": "p058-sovgalar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2 200 ta"
+            },
+            {
+              "id": "o2",
+              "label": "2 100 ta"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasi bir xil yaqin"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 200 gacha farq 9 ta. 2 100 gacha farq 91 ta.",
+            "incorrect": "Yana bir bor qarang: $8\\,764 \\div 4 = 2\\,191$."
+          },
+          "solution": [
+            "$8\\,764 \\div 4 = 2\\,191$.",
+            "2 200 gacha farq 9 ta. 2 100 gacha farq 91 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Har bir maktab nechta sovg‘a oldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "879199df5e8ba6cf4ea7eb1a9078618c2c5b7f3533affc6bac070aa767040165"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-19-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Darslik aniq 347 g. Taxminiy massasi 350 g. Xatolik necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $350 - 347 = 3$ g.",
+            "incorrect": "Yana bir bor qarang: $350 - 347 = 3$ g."
+          },
+          "solution": [
+            "$350 - 347 = 3$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Bitta darslikning massasi 347 g."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "89e7186f5033d163886e8677c4b6af944f833e8b1a6dd11b946dd9439ef7d482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-19-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Doska taxminan 2 m 3 dm. Xatolik 2 cm. Qaysi ikki uzunlik mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "230 cm va 232 cm"
+            },
+            {
+              "id": "o2",
+              "label": "228 cm va 232 cm"
+            },
+            {
+              "id": "o3",
+              "label": "228 cm va 230 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Taxmin 230 cm. Aniq bo‘y 2 cm kam yoki 2 cm ko‘p bo‘lishi mumkin.",
+            "incorrect": "Yana bir bor qarang: Taxmin 230 cm. Aniq bo‘y 2 cm kam yoki 2 cm ko‘p bo‘lishi mumkin."
+          },
+          "solution": [
+            "Taxmin 230 cm. Aniq bo‘y 2 cm kam yoki 2 cm ko‘p bo‘lishi mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "u 2 cm xatolikka yo‘l qo‘ygan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "89e7186f5033d163886e8677c4b6af944f833e8b1a6dd11b946dd9439ef7d482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi sinflarda 138, ikkinchi sinflarda 142 o‘quvchi bor. Uchinchi sinflarda birinchilardan 27 nafar kam. To‘rtinchi sinflarda ikkinchilardek. Besh kunga nechta tushlik kerak?",
+          "answer": {
+            "type": "number",
+            "value": "2665"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $533 \\times 5 = 2\\,665$.",
+            "incorrect": "Yana bir bor qarang: Uchinchi sinflarda $138 - 27 = 111$ o‘quvchi."
+          },
+          "solution": [
+            "Uchinchi sinflarda $138 - 27 = 111$ o‘quvchi.",
+            "Bir kunda $138 + 142 + 111 + 142 = 533$ tushlik.",
+            "$533 \\times 5 = 2\\,665$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Maktab butun ish haftasi uchun qancha tushlik buyurtma qilishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "89e7186f5033d163886e8677c4b6af944f833e8b1a6dd11b946dd9439ef7d482"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Diagrammaga qarang. Uchta sinfda jami nechta ishtirokchi bor?",
+          "figure": "p060-diagramma",
+          "answer": {
+            "type": "number",
+            "value": "49"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $14 + 20 + 15 = 49$.",
+            "incorrect": "Yana bir bor qarang: 4-A ustuni 14 gacha, 4-B 20 gacha va 4-D 15 gacha yetgan."
+          },
+          "solution": [
+            "4-A ustuni 14 gacha, 4-B 20 gacha va 4-D 15 gacha yetgan.",
+            "$14 + 20 + 15 = 49$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Har bir sinfda jami nechta ishtirokchi bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "c029ad51ade03ba2a3253a95395b0ae01b39697374ea21f6aebc2208f927a533"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Stol sirti 1 m 2 dm ga 50 cm. Akmal uning yuzini 6 m² deb chamaladi. Xatolikni kvadrat metrlarda toping.",
+          "answer": {
+            "type": "number",
+            "value": "5.4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 - 0{,}6 = 5{,}4$ m².",
+            "incorrect": "Yana bir bor qarang: 1 m 2 dm = 1,2 m, 50 cm = 0,5 m."
+          },
+          "solution": [
+            "1 m 2 dm = 1,2 m, 50 cm = 0,5 m.",
+            "Aniq yuza $1{,}2 \\times 0{,}5 = 0{,}6$ m².",
+            "$6 - 0{,}6 = 5{,}4$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Akmal qanchaga xato qildi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "c029ad51ade03ba2a3253a95395b0ae01b39697374ea21f6aebc2208f927a533"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p2",
+          "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+          "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+          "pdf_pages": [
+            58,
+            59,
+            60
+          ],
+          "page_text_sha256": [
+            "879199df5e8ba6cf4ea7eb1a9078618c2c5b7f3533affc6bac070aa767040165",
+            "89e7186f5033d163886e8677c4b6af944f833e8b1a6dd11b946dd9439ef7d482",
+            "c029ad51ade03ba2a3253a95395b0ae01b39697374ea21f6aebc2208f927a533"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p2-20-r1",
+      "sequence": 20,
+      "title": "Taqribiy tenglik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p061-olam",
+          "kind": "image",
+          "src": "matematika-4-p2/p061-olam.webp",
+          "width": 427,
+          "height": 291
+        },
+        {
+          "id": "p061-qiymatlar",
+          "kind": "image",
+          "src": "matematika-4-p2/p061-qiymatlar.webp",
+          "width": 872,
+          "height": 300
+        },
+        {
+          "id": "p061-sonlar",
+          "kind": "image",
+          "src": "matematika-4-p2/p061-sonlar.webp",
+          "width": 909,
+          "height": 62
+        },
+        {
+          "id": "p061-olchamlar",
+          "kind": "image",
+          "src": "matematika-4-p2/p061-olchamlar.webp",
+          "width": 908,
+          "height": 211
+        },
+        {
+          "id": "p062-xarita",
+          "kind": "image",
+          "src": "matematika-4-p2/p062-xarita.webp",
+          "width": 627,
+          "height": 388
+        },
+        {
+          "id": "p063-tortburchaklar",
+          "kind": "image",
+          "src": "matematika-4-p2/p063-tortburchaklar.webp",
+          "width": 796,
+          "height": 229
+        },
+        {
+          "id": "p063-uchburchaklar",
+          "kind": "image",
+          "src": "matematika-4-p2/p063-uchburchaklar.webp",
+          "width": 332,
+          "height": 178
+        }
+      ],
+      "cards": [
+        {
+          "title": "Taqriban teng",
+          "body": "Aniq qiymatni bilmaganimizda taqribiy qiymat ishlatamiz. Uni $\\approx$ belgisi bilan yozamiz.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "taqribiy tengiik belgisi ishlatiladi."
+            }
+          ],
+          "figures": [
+            "p061-olam",
+            "p061-qiymatlar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "04341c7ce33967836e0f57cf82e28e22b862f36d8d0bd76db3d25789ee7abfba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xona qo‘shiluvchilari",
+          "body": "Har bir raqamning xona qiymatini yozing. Shu qiymatlarning yig‘indisi berilgan sonni beradi.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "xona qo‘shiluvchilari qig‘indisi ko‘rinishida yozing."
+            }
+          ],
+          "figures": [
+            "p061-sonlar",
+            "p061-olchamlar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "fc60e2d507ed998cbb0c1d02e8136e61054930cd99b8797b2749b3d0acd40b92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kataklar bilan yuzni chamalash",
+          "body": "Xaritadagi yuzni kataklar yordamida chamalang. Bitta katakning yuzi taqribiy bo‘lsa, umumiy yuza ham taqribiy chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Bitta katakcha taqriban 5612 km2 ga to‘g‘ri kelishini"
+            }
+          ],
+          "figures": [
+            "p062-xarita",
+            "p063-uchburchaklar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "04341c7ce33967836e0f57cf82e28e22b862f36d8d0bd76db3d25789ee7abfba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Taqribiy yuza",
+          "problem": "Rasmdagi o‘ng to‘rtburchakni ko‘ring. 5 cm va 3 cm yordamida taqribiy yuzini toping.",
+          "steps": [
+            "Tomonlarni ko‘paytiring.",
+            "$5 \\times 3 = 15$ cm²."
+          ],
+          "answer": "15 cm²",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Ushbu to‘g‘ri to‘rtburchakning aniq va taqribiy yuzini toping."
+            }
+          ],
+          "figure": "p063-tortburchaklar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "39dffd65fd692519564d6b7a35ccd14abb8db938834f3074e58d266d6002ee21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p2-20-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Quyidagilardan qaysi biri aniq qiymat?",
+          "figure": "p061-qiymatlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Jasurning bo‘yi 130 cm"
+            },
+            {
+              "id": "o2",
+              "label": "Ikki shahar orasidagi 268 km yo‘l"
+            },
+            {
+              "id": "o3",
+              "label": "Kvadratning 4 ta tomoni"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kvadratning tomonlarini sanash mumkin. Ularning soni 4.",
+            "incorrect": "Yana bir bor qarang: Kvadratning tomonlarini sanash mumkin. Ularning soni 4."
+          },
+          "solution": [
+            "Kvadratning tomonlarini sanash mumkin. Ularning soni 4."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Ushbu berilgan qiymatlarning qaysi biri aniq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "fc60e2d507ed998cbb0c1d02e8136e61054930cd99b8797b2749b3d0acd40b92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "12 908 sonida nechta to‘liq minglik bor?",
+          "figure": "p061-sonlar",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12\\,908 = 12 \\times 1\\,000 + 908$.",
+            "incorrect": "Yana bir bor qarang: $12\\,908 = 12 \\times 1\\,000 + 908$."
+          },
+          "solution": [
+            "$12\\,908 = 12 \\times 1\\,000 + 908$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Har bir sonda nechta to‘liq minglik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "fc60e2d507ed998cbb0c1d02e8136e61054930cd99b8797b2749b3d0acd40b92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-20-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi 349 m uzunlikning xona qo‘shiluvchilarini tanlang.",
+          "figure": "p061-olchamlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$300 + 4 + 9$"
+            },
+            {
+              "id": "o2",
+              "label": "$300 + 40 + 9$"
+            },
+            {
+              "id": "o3",
+              "label": "$300 + 90 + 4$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 3 yuzlik, 4 o‘nlik va 9 birlik bor.",
+            "incorrect": "Yana bir bor qarang: 3 yuzlik, 4 o‘nlik va 9 birlik bor."
+          },
+          "solution": [
+            "3 yuzlik, 4 o‘nlik va 9 birlik bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "xona qo‘shiluvchilari qig‘indisi ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "fc60e2d507ed998cbb0c1d02e8136e61054930cd99b8797b2749b3d0acd40b92"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-20-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$m \\approx 5$ kg yozuvi qanday o‘qiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Massa aniq 5 kg"
+            },
+            {
+              "id": "o2",
+              "label": "Massa 5 kg dan katta"
+            },
+            {
+              "id": "o3",
+              "label": "Massa taqriban 5 kg"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\approx$ belgisi taqriban teng degani.",
+            "incorrect": "Yana bir bor qarang: $\\approx$ belgisi taqriban teng degani."
+          },
+          "solution": [
+            "$\\approx$ belgisi taqriban teng degani."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Oxirgi yozuv nimani anglatadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "04341c7ce33967836e0f57cf82e28e22b862f36d8d0bd76db3d25789ee7abfba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-20-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Xaritadagi har bir katak taxminan 5 612 km² ga mos. Kataklar yordamida topilgan umumiy yuza qanday qiymat bo‘ladi?",
+          "figure": "p062-xarita",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Taqribiy"
+            },
+            {
+              "id": "o2",
+              "label": "Aniq"
+            },
+            {
+              "id": "o3",
+              "label": "Nol"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Katakning qiymati taqribiy. Kataklar yordamida topilgan umumiy yuza ham taqribiy.",
+            "incorrect": "Yana bir bor qarang: Katakning qiymati taqribiy. Kataklar yordamida topilgan umumiy yuza ham taqribiy."
+          },
+          "solution": [
+            "Katakning qiymati taqribiy. Kataklar yordamida topilgan umumiy yuza ham taqribiy."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Siz yuzning aniq qiymatini topdingizmi yoki taqribiy qiymatinimi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "04341c7ce33967836e0f57cf82e28e22b862f36d8d0bd76db3d25789ee7abfba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-20-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmda to‘rtburchakning aniq va taqribiy tomonlari berilgan. Taqribiy yuz aniq yuzdan necha kvadrat millimetr katta?",
+          "figure": "p063-tortburchaklar",
+          "answer": {
+            "type": "number",
+            "value": "44"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\,500 - 1\\,456 = 44$ mm².",
+            "incorrect": "Yana bir bor qarang: Aniq yuz $52 \\times 28 = 1\\,456$ mm²."
+          },
+          "solution": [
+            "Aniq yuz $52 \\times 28 = 1\\,456$ mm².",
+            "Taqribiy yuz $50 \\times 30 = 1\\,500$ mm².",
+            "$1\\,500 - 1\\,456 = 44$ mm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Xatolikning kattaligi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "39dffd65fd692519564d6b7a35ccd14abb8db938834f3074e58d266d6002ee21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-20-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 m 28 cm ga 3 m 9 dm 8 cm qo‘shing. So‘ng 42 dm 3 cm ni ayiring. Natijani eng yaqin butun metrga yaxlitlang.",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 703 cm = 7 m 3 cm. Eng yaqin butun metr 7.",
+            "incorrect": "Yana bir bor qarang: Santimetrda $728 + 398 - 423 = 703$."
+          },
+          "solution": [
+            "Santimetrda $728 + 398 - 423 = 703$.",
+            "703 cm = 7 m 3 cm. Eng yaqin butun metr 7."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Har bir natija uchun eng yaqin metrlar sonini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "39dffd65fd692519564d6b7a35ccd14abb8db938834f3074e58d266d6002ee21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p2",
+          "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+          "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+          "pdf_pages": [
+            61,
+            62,
+            63
+          ],
+          "page_text_sha256": [
+            "fc60e2d507ed998cbb0c1d02e8136e61054930cd99b8797b2749b3d0acd40b92",
+            "04341c7ce33967836e0f57cf82e28e22b862f36d8d0bd76db3d25789ee7abfba",
+            "39dffd65fd692519564d6b7a35ccd14abb8db938834f3074e58d266d6002ee21"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
