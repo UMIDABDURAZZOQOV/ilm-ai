@@ -162,4 +162,54 @@ lesson(
            ["G 576, I 553, U 228, D 552, L 489, A 748, Z 393, O‘ 423, N 75.", "576 228 489 552 423 393 553 — G U L D O‘ Z I."],
            40, "naqsh qanday atalishini bilib oling.", fig=one(40, 2)),
     ])
+
+# 13-mavzu ------------------------------------------------------------
+lesson(
+    "Birliklar, o‘nliklar, yuzliklar va minglar",
+    figures=B.figs(41, 43),
+    cards=[
+        card("Xona birliklari",
+             "1 o‘nlik = 10 birlik. 1 yuzlik = 10 o‘nlik = 100 birlik. 1 minglik = 10 yuzlik = 100 o‘nlik = 1 000 birlik. 1 million = 1 000 minglik = 1 000 000 birlik.\n\n"
+             "Masalan, 5 ta minglikda $5 \\cdot 100 = 500$ ta o‘nlik bor.",
+             41, "Bitta minglikda nechta birlik, o‘nlik, yuzlik bor?", figs=[one(41, 2), one(41, 1)]),
+        card("10, 100, 1 000 ga ko‘paytirish",
+             "Oxiri nol bilan tugagan sonlarni ko‘paytirishda nollarsiz qismlarni ko‘paytirib, keyin hamma nollarni oxiriga yozamiz:\n\n"
+             "$25 \\cdot 3\\,000 = 75\\,000$; $800 \\cdot 7\\,000 = 5\\,600\\,000$.",
+             42, "Ko‘paytirishni bajaring.", figs=[one(43, 1)]),
+    ],
+    examples=[
+        ex("Ruda tashish",
+           "7 ta yuk mashinasida 28 tonna ruda olib chiqildi. 15 ta mashina bilan qancha ruda tashish mumkin?",
+           ["Bitta mashina: $28 : 7 = 4$ t.", "15 ta mashina: $4 \\cdot 15 = 60$ t."],
+           "60 t", 42, "15 ta mashina bilan qancha ruda tashish mumkin?"),
+    ],
+    qs=[
+        num("4 ta minglik va 6 ta yuzlikda nechta o‘nlik bor?", "460",
+            ["4 minglik 6 yuzlik = 4 600 birlik.", "$4\\,600 : 10 = 460$ o‘nlik."], 41, "4 ta minglik va 6 ta yuzlikda necha o‘nlik bor?", fig=one(41, 2)),
+        num("27 minglik necha birlikka teng?", "27000",
+            ["1 minglik = 1 000 birlik.", "$27 \\cdot 1\\,000 = 27\\,000$."], 42, "Daftaringizga ko‘chirib yozing va bo‘sh joylarni to‘ldiring."),
+        num("Hisoblang: $2\\,800 \\cdot 70$.", "196000",
+            ["$28 \\cdot 7 = 196$.", "Uchta nolni yozamiz: $196\\,000$."], 42, "Ko‘paytirishni bajaring."),
+        num("Birinchi toifa vagonda chipta 160 000 so‘m. 2 nafar katta va 3 nafar boladan iborat oila necha so‘m to‘laydi?", "800000",
+            ["Oilada $2 + 3 = 5$ kishi.", "$160\\,000 \\cdot 5 = 800\\,000$ so‘m."], 42, "har ikki holat bo‘yicha qancha pul to‘lashi kerak?"),
+        num("Ekonom-klass chiptasi 98 000 so‘m, birinchi toifa — 160 000 so‘m. Birinchi toifa chiptasi necha so‘m qimmat?", "62000",
+            ["$160\\,000 - 98\\,000 = 62\\,000$ so‘m."], 42, "Birinchi toifa vagon narxi ekonom-klass vagoniga qaraganda"),
+        num("Muruntov konidan 2 yilda 100 t oltin qazib olindi. Qazib olish 75 yil davom etsa, kondagi oltin zaxirasi necha tonna?", "3750",
+            ["Bir yilda: $100 : 2 = 50$ t.", "75 yilda: $50 \\cdot 75 = 3\\,750$ t."], 42, "bu kondagi oltin zaxirasi qancha?"),
+        ch("Rasmdagi ifodani amallar tartibida yeching. Har bir amal natijasiga mos harfni amallar bajarilish tartibida yozing. Qoyatosh suratli g‘or qanday ataladi?",
+           ["SARMISHSOY", "SHARMISOY", "SARIMSHOY", "SARMISOY"],
+           ["$27 \\cdot 3 = 81$ (S), $81 + 319 = 400$ (A), $600 : 20 = 30$ (R), $217 - 30 = 187$ (M), $418 - 187 = 231$ (I).",
+            "$67 \\cdot 7 = 469$ (S), $400 : 2 = 200$ (Sh), $200 + 231 = 431$ (O), $431 + 469 = 900$ (Y).", "S A R M I S Sh O Y."],
+           43, "bu g‘or qanday atalishini bilib oling.", fig=one(43, 2)),
+        ch("4, 6, 7 raqamlaridan (har biri bir marta) uch xonali sonlar tuzildi. Qaysi sonlar ko‘proq chiqdi?",
+           ["Juft sonlar: 4 ta juft, 2 ta toq", "Toq sonlar: 4 ta toq, 2 ta juft", "Teng: 3 tadan", "Juft sonlar: 5 ta juft, 1 ta toq"],
+           ["Sonlar: 467, 476, 647, 674, 746, 764 — 6 ta.", "Juftlar (oxiri 4 yoki 6): 476, 674, 746, 764 — 4 ta.", "Toqlar (oxiri 7): 467, 647 — 2 ta."],
+           43, "Nechta son hosil bo‘ldi?"),
+        ch("Visola poyezd boshidan 17-vagonga, Malika oxiridan 9-vagonga chiqdi. Ular qo‘shni vagonlarda ketyapti. Poyezdda nechta vagon bo‘lishi mumkin?",
+           ["24 yoki 26", "25", "26", "24 yoki 25"],
+           ["Malikaning vagoni 16- yoki 18-vagon (boshidan).", "16-vagon oxiridan 9-chi bo‘lsa: $16 + 8 = 24$ ta vagon.", "18-vagon oxiridan 9-chi bo‘lsa: $18 + 8 = 26$ ta vagon."],
+           43, "Poyezdda nechta vagon bo‘lishi mumkin?"),
+        num("«Afrosiyob» poyezdida arzon chipta 146 ming so‘m, qimmati undan 136 ming so‘m ortiq. Ikkita qimmat chipta necha ming so‘m turadi?", "564",
+            ["Qimmat chipta: $146 + 136 = 282$ ming so‘m.", "Ikkitasi: $282 \\cdot 2 = 564$ ming so‘m."], 43, "Ikkita qimmat chipta uchun qancha to‘lash kerak bo‘ladi?"),
+    ])
 finish()

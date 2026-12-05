@@ -1804,6 +1804,585 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p1-13-r1",
+      "sequence": 13,
+      "title": "Birliklar, o‘nliklar, yuzliklar va minglar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p041-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p041-1.webp",
+          "width": 434,
+          "height": 290
+        },
+        {
+          "id": "p041-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p041-2.webp",
+          "width": 862,
+          "height": 273
+        },
+        {
+          "id": "p043-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p043-1.webp",
+          "width": 285,
+          "height": 223
+        },
+        {
+          "id": "p043-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p043-2.webp",
+          "width": 740,
+          "height": 168
+        }
+      ],
+      "cards": [
+        {
+          "title": "Xona birliklari",
+          "body": "1 o‘nlik = 10 birlik. 1 yuzlik = 10 o‘nlik = 100 birlik. 1 minglik = 10 yuzlik = 100 o‘nlik = 1 000 birlik. 1 million = 1 000 minglik = 1 000 000 birlik.\n\nMasalan, 5 ta minglikda $5 \\cdot 100 = 500$ ta o‘nlik bor.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bitta minglikda nechta birlik, o‘nlik, yuzlik bor?"
+            }
+          ],
+          "figures": [
+            "p041-2",
+            "p041-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "ccbb5f5d81ef3c217ef7c9e9b555f142914a7033cb036067a450db8fd6c69666"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "10, 100, 1 000 ga ko‘paytirish",
+          "body": "Oxiri nol bilan tugagan sonlarni ko‘paytirishda nollarsiz qismlarni ko‘paytirib, keyin hamma nollarni oxiriga yozamiz:\n\n$25 \\cdot 3\\,000 = 75\\,000$; $800 \\cdot 7\\,000 = 5\\,600\\,000$.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ko‘paytirishni bajaring."
+            }
+          ],
+          "figures": [
+            "p043-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ruda tashish",
+          "problem": "7 ta yuk mashinasida 28 tonna ruda olib chiqildi. 15 ta mashina bilan qancha ruda tashish mumkin?",
+          "steps": [
+            "Bitta mashina: $28 : 7 = 4$ t.",
+            "15 ta mashina: $4 \\cdot 15 = 60$ t."
+          ],
+          "answer": "60 t",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "15 ta mashina bilan qancha ruda tashish mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-13-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "4 ta minglik va 6 ta yuzlikda nechta o‘nlik bor?",
+          "figure": "p041-2",
+          "answer": {
+            "type": "number",
+            "value": "460"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4\\,600 : 10 = 460$ o‘nlik.",
+            "incorrect": "Yana bir bor qarang: 4 minglik 6 yuzlik = 4 600 birlik."
+          },
+          "solution": [
+            "4 minglik 6 yuzlik = 4 600 birlik.",
+            "$4\\,600 : 10 = 460$ o‘nlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "4 ta minglik va 6 ta yuzlikda necha o‘nlik bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "ccbb5f5d81ef3c217ef7c9e9b555f142914a7033cb036067a450db8fd6c69666"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "27 minglik necha birlikka teng?",
+          "answer": {
+            "type": "number",
+            "value": "27000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $27 \\cdot 1\\,000 = 27\\,000$.",
+            "incorrect": "Yana bir bor qarang: 1 minglik = 1 000 birlik."
+          },
+          "solution": [
+            "1 minglik = 1 000 birlik.",
+            "$27 \\cdot 1\\,000 = 27\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Daftaringizga ko‘chirib yozing va bo‘sh joylarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang: $2\\,800 \\cdot 70$.",
+          "answer": {
+            "type": "number",
+            "value": "196000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta nolni yozamiz: $196\\,000$.",
+            "incorrect": "Yana bir bor qarang: $28 \\cdot 7 = 196$."
+          },
+          "solution": [
+            "$28 \\cdot 7 = 196$.",
+            "Uchta nolni yozamiz: $196\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ko‘paytirishni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi toifa vagonda chipta 160 000 so‘m. 2 nafar katta va 3 nafar boladan iborat oila necha so‘m to‘laydi?",
+          "answer": {
+            "type": "number",
+            "value": "800000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $160\\,000 \\cdot 5 = 800\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Oilada $2 + 3 = 5$ kishi."
+          },
+          "solution": [
+            "Oilada $2 + 3 = 5$ kishi.",
+            "$160\\,000 \\cdot 5 = 800\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "har ikki holat bo‘yicha qancha pul to‘lashi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ekonom-klass chiptasi 98 000 so‘m, birinchi toifa — 160 000 so‘m. Birinchi toifa chiptasi necha so‘m qimmat?",
+          "answer": {
+            "type": "number",
+            "value": "62000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $160\\,000 - 98\\,000 = 62\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: $160\\,000 - 98\\,000 = 62\\,000$ so‘m."
+          },
+          "solution": [
+            "$160\\,000 - 98\\,000 = 62\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Birinchi toifa vagon narxi ekonom-klass vagoniga qaraganda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Muruntov konidan 2 yilda 100 t oltin qazib olindi. Qazib olish 75 yil davom etsa, kondagi oltin zaxirasi necha tonna?",
+          "answer": {
+            "type": "number",
+            "value": "3750"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 75 yilda: $50 \\cdot 75 = 3\\,750$ t.",
+            "incorrect": "Yana bir bor qarang: Bir yilda: $100 : 2 = 50$ t."
+          },
+          "solution": [
+            "Bir yilda: $100 : 2 = 50$ t.",
+            "75 yilda: $50 \\cdot 75 = 3\\,750$ t."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "bu kondagi oltin zaxirasi qancha?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodani amallar tartibida yeching. Har bir amal natijasiga mos harfni amallar bajarilish tartibida yozing. Qoyatosh suratli g‘or qanday ataladi?",
+          "figure": "p043-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "SHARMISOY"
+            },
+            {
+              "id": "o2",
+              "label": "SARMISHSOY"
+            },
+            {
+              "id": "o3",
+              "label": "SARIMSHOY"
+            },
+            {
+              "id": "o4",
+              "label": "SARMISOY"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! S A R M I S Sh O Y.",
+            "incorrect": "Yana bir bor qarang: $27 \\cdot 3 = 81$ (S), $81 + 319 = 400$ (A), $600 : 20 = 30$ (R), $217 - 30 = 187$ (M), $418 - 187 = 231$ (I)."
+          },
+          "solution": [
+            "$27 \\cdot 3 = 81$ (S), $81 + 319 = 400$ (A), $600 : 20 = 30$ (R), $217 - 30 = 187$ (M), $418 - 187 = 231$ (I).",
+            "$67 \\cdot 7 = 469$ (S), $400 : 2 = 200$ (Sh), $200 + 231 = 431$ (O), $431 + 469 = 900$ (Y).",
+            "S A R M I S Sh O Y."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "bu g‘or qanday atalishini bilib oling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c6611b311f7dd2277431614d40b7d00fb6a62069d8de7324947651a0ebfa356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "4, 6, 7 raqamlaridan (har biri bir marta) uch xonali sonlar tuzildi. Qaysi sonlar ko‘proq chiqdi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Toq sonlar: 4 ta toq, 2 ta juft"
+            },
+            {
+              "id": "o2",
+              "label": "Teng: 3 tadan"
+            },
+            {
+              "id": "o3",
+              "label": "Juft sonlar: 5 ta juft, 1 ta toq"
+            },
+            {
+              "id": "o4",
+              "label": "Juft sonlar: 4 ta juft, 2 ta toq"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Toqlar (oxiri 7): 467, 647 — 2 ta.",
+            "incorrect": "Yana bir bor qarang: Sonlar: 467, 476, 647, 674, 746, 764 — 6 ta."
+          },
+          "solution": [
+            "Sonlar: 467, 476, 647, 674, 746, 764 — 6 ta.",
+            "Juftlar (oxiri 4 yoki 6): 476, 674, 746, 764 — 4 ta.",
+            "Toqlar (oxiri 7): 467, 647 — 2 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Nechta son hosil bo‘ldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c6611b311f7dd2277431614d40b7d00fb6a62069d8de7324947651a0ebfa356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Visola poyezd boshidan 17-vagonga, Malika oxiridan 9-vagonga chiqdi. Ular qo‘shni vagonlarda ketyapti. Poyezdda nechta vagon bo‘lishi mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "24 yoki 26"
+            },
+            {
+              "id": "o2",
+              "label": "25"
+            },
+            {
+              "id": "o3",
+              "label": "26"
+            },
+            {
+              "id": "o4",
+              "label": "24 yoki 25"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 18-vagon oxiridan 9-chi bo‘lsa: $18 + 8 = 26$ ta vagon.",
+            "incorrect": "Yana bir bor qarang: Malikaning vagoni 16- yoki 18-vagon (boshidan)."
+          },
+          "solution": [
+            "Malikaning vagoni 16- yoki 18-vagon (boshidan).",
+            "16-vagon oxiridan 9-chi bo‘lsa: $16 + 8 = 24$ ta vagon.",
+            "18-vagon oxiridan 9-chi bo‘lsa: $18 + 8 = 26$ ta vagon."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Poyezdda nechta vagon bo‘lishi mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c6611b311f7dd2277431614d40b7d00fb6a62069d8de7324947651a0ebfa356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-13-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "«Afrosiyob» poyezdida arzon chipta 146 ming so‘m, qimmati undan 136 ming so‘m ortiq. Ikkita qimmat chipta necha ming so‘m turadi?",
+          "answer": {
+            "type": "number",
+            "value": "564"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkitasi: $282 \\cdot 2 = 564$ ming so‘m.",
+            "incorrect": "Yana bir bor qarang: Qimmat chipta: $146 + 136 = 282$ ming so‘m."
+          },
+          "solution": [
+            "Qimmat chipta: $146 + 136 = 282$ ming so‘m.",
+            "Ikkitasi: $282 \\cdot 2 = 564$ ming so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Ikkita qimmat chipta uchun qancha to‘lash kerak bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c6611b311f7dd2277431614d40b7d00fb6a62069d8de7324947651a0ebfa356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            41,
+            42,
+            43
+          ],
+          "page_text_sha256": [
+            "ccbb5f5d81ef3c217ef7c9e9b555f142914a7033cb036067a450db8fd6c69666",
+            "c7a6b20a29ee68014d6df90c8d2fdbc785d9c2adff955939bf9110220a38b7e2",
+            "4c6611b311f7dd2277431614d40b7d00fb6a62069d8de7324947651a0ebfa356"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
