@@ -7948,6 +7948,463 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p1-23-r1",
+      "sequence": 23,
+      "title": "Mavzu bo‘yicha yakuniy dars: Ko‘p xonali sonlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p073-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p073-1.webp",
+          "width": 960,
+          "height": 445
+        },
+        {
+          "id": "p073-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p073-2.webp",
+          "width": 904,
+          "height": 321
+        },
+        {
+          "id": "p074-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p074-1.webp",
+          "width": 528,
+          "height": 259
+        }
+      ],
+      "cards": [
+        {
+          "title": "Nimalarni o‘rgandik",
+          "body": "• Ko‘p xonali sonlarni o‘qish, yozish va sinflarga ajratishni.\n• Katta sonlarni taqqoslashni: avval raqamlar soni, teng bo‘lsa — yuqori xonadan.\n• Ko‘p xonali sonlarni ustun shaklida qo‘shish va ayirishni.\n• Ifodalarni amallar tartibida va qulay usulda hisoblashni.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Biz ko‘p xonali sonlar bilan tanishdik."
+            }
+          ],
+          "figures": [
+            "p073-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "1d713b27409339063cec28b16dc6517c42469b1af3654803d240def28744f28c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shish va ayirish",
+          "body": "Ko‘p xonali sonlarni xonama-xona, o‘ngdan boshlab qo‘shamiz va ayiramiz; kerak bo‘lsa, keyingi xonaga o‘tkazamiz yoki undan qarz olamiz.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Biz katta sonlarni qo‘shish va ayirishni bilib oldik."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "603396c7901c4f986abc6adc7df17a8cbd7b1b27df4ccf33a87bb2f5068e3dfa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Katta ifoda",
+          "problem": "Hisoblang: $13\\,745\\,087 + (76\\,232\\,600 - 52\\,128\\,091) + 10 \\cdot (7\\,658\\,997 - 2\\,996)$.",
+          "steps": [
+            "Qavslar: $76\\,232\\,600 - 52\\,128\\,091 = 24\\,104\\,509$; $7\\,658\\,997 - 2\\,996 = 7\\,656\\,001$.",
+            "Ko‘paytirish: $10 \\cdot 7\\,656\\,001 = 76\\,560\\,010$.",
+            "Qo‘shish: $13\\,745\\,087 + 24\\,104\\,509 + 76\\,560\\,010 = 114\\,409\\,606$."
+          ],
+          "answer": "$114\\,409\\,606$",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "13 745 087 + (76 232 600 - 52 128 091)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "603396c7901c4f986abc6adc7df17a8cbd7b1b27df4ccf33a87bb2f5068e3dfa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-23-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sxemaga qarang. Eng ko‘p aholi qaysi hududda yashaydi?",
+          "figure": "p073-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Farg‘ona viloyati"
+            },
+            {
+              "id": "o2",
+              "label": "Qashqadaryo viloyati"
+            },
+            {
+              "id": "o3",
+              "label": "Samarqand viloyati"
+            },
+            {
+              "id": "o4",
+              "label": "Andijon viloyati"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Farg‘ona — 3 878 034, Qashqadaryo — 3 388 896 (3 million).",
+            "incorrect": "Yana bir bor qarang: Yetti xonali sonlar ichida millionlari eng katta: Samarqand — 4 008 843."
+          },
+          "solution": [
+            "Yetti xonali sonlar ichida millionlari eng katta: Samarqand — 4 008 843.",
+            "Farg‘ona — 3 878 034, Qashqadaryo — 3 388 896 (3 million)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Eng ko‘p aholi qaysi hududda yashaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "1d713b27409339063cec28b16dc6517c42469b1af3654803d240def28744f28c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-23-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sxemaga qarang. Aholisi eng kam hudud qaysi?",
+          "figure": "p073-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Navoiy viloyati"
+            },
+            {
+              "id": "o2",
+              "label": "Sirdaryo viloyati"
+            },
+            {
+              "id": "o3",
+              "label": "Jizzax viloyati"
+            },
+            {
+              "id": "o4",
+              "label": "Xorazm viloyati"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolganlari yetti xonali, demak kattaroq.",
+            "incorrect": "Yana bir bor qarang: Sirdaryo — 873 798: yagona olti xonali son."
+          },
+          "solution": [
+            "Sirdaryo — 873 798: yagona olti xonali son.",
+            "Qolganlari yetti xonali, demak kattaroq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Aholisi eng kam hudud qaysi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "1d713b27409339063cec28b16dc6517c42469b1af3654803d240def28744f28c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-23-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sxemadagi 14 ta hudud aholisini qo‘shib, O‘zbekiston aholisining umumiy sonini toping.",
+          "figure": "p073-1",
+          "answer": {
+            "type": "number",
+            "value": "35161435"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $7\\,191\\,011 + 12\\,581\\,231 + 15\\,389\\,193 = 35\\,161\\,435$.",
+            "incorrect": "Yana bir bor qarang: Navoiy, Jizzax, Sirdaryo, Xorazm, Qoraqalpog‘iston: $1\\,028\\,352 + 1\\,434\\,964 + 873\\,798 + 1\\,914\\,434 + 1\\,939\\,463 = 7\\,191\\,011$."
+          },
+          "solution": [
+            "Navoiy, Jizzax, Sirdaryo, Xorazm, Qoraqalpog‘iston: $1\\,028\\,352 + 1\\,434\\,964 + 873\\,798 + 1\\,914\\,434 + 1\\,939\\,463 = 7\\,191\\,011$.",
+            "Samarqand, Farg‘ona, Buxoro, Surxondaryo: $4\\,008\\,843 + 3\\,878\\,034 + 1\\,968\\,268 + 2\\,726\\,086 = 12\\,581\\,231$.",
+            "Qashqadaryo, Andijon, Toshkent viloyati, Toshkent shahri, Namangan: $3\\,388\\,896 + 3\\,237\\,266 + 3\\,008\\,007 + 2\\,840\\,830 + 2\\,914\\,194 = 15\\,389\\,193$.",
+            "Jami: $7\\,191\\,011 + 12\\,581\\,231 + 15\\,389\\,193 = 35\\,161\\,435$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "aholisining umumiy soni qancha?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "1d713b27409339063cec28b16dc6517c42469b1af3654803d240def28744f28c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-23-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi juftliklarni taqqoslang. Qaysi yozuv to‘g‘ri?",
+          "figure": "p073-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$13\\,300$ l $< 9\\,870$ l"
+            },
+            {
+              "id": "o2",
+              "label": "$7\\,635\\,798$ kg $< 7\\,900\\,000$ kg"
+            },
+            {
+              "id": "o3",
+              "label": "$900$ km $< 50$ km"
+            },
+            {
+              "id": "o4",
+              "label": "$45$ mm $> 110$ mm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13\\,300 > 9\\,870$, $900 > 50$, $45 < 110$ — qolganlari noto‘g‘ri.",
+            "incorrect": "Yana bir bor qarang: $7\\,635\\,798$ va $7\\,900\\,000$: millionlar teng, yuz minglar: $6 < 9$ — to‘g‘ri."
+          },
+          "solution": [
+            "$7\\,635\\,798$ va $7\\,900\\,000$: millionlar teng, yuz minglar: $6 < 9$ — to‘g‘ri.",
+            "$13\\,300 > 9\\,870$, $900 > 50$, $45 < 110$ — qolganlari noto‘g‘ri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "belgilari yordamida taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "1d713b27409339063cec28b16dc6517c42469b1af3654803d240def28744f28c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-23-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir yilda O‘zbekistonga 290 456 sayyoh keldi. 98 945 nafari Chimyonda dam oldi, Samarqand, Buxoro va Xivaga ulardan 12 783 nafar ko‘p odam bordi, qolganlari Farg‘ona vodiysiga bordi. Farg‘onaga nechta sayyoh kelgan?",
+          "answer": {
+            "type": "number",
+            "value": "79783"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Farg‘ona: $290\\,456 - 98\\,945 - 111\\,728 = 79\\,783$.",
+            "incorrect": "Yana bir bor qarang: Samarqand, Buxoro, Xiva: $98\\,945 + 12\\,783 = 111\\,728$."
+          },
+          "solution": [
+            "Samarqand, Buxoro, Xiva: $98\\,945 + 12\\,783 = 111\\,728$.",
+            "Farg‘ona: $290\\,456 - 98\\,945 - 111\\,728 = 79\\,783$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Farg‘onaga qancha sayyoh kelgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "603396c7901c4f986abc6adc7df17a8cbd7b1b27df4ccf33a87bb2f5068e3dfa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-23-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Devonbegi suv havzasi sakkizburchak shaklida (rasmga qarang): ikki tomoni 25 m dan, ikki tomoni 20 m dan, to‘rtta qiya tomoni 11 m dan. Perimetri bo‘ylab o‘tkazilgan quvur necha metr?",
+          "figure": "p074-1",
+          "answer": {
+            "type": "number",
+            "value": "134"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50 + 40 + 44 = 134$ m.",
+            "incorrect": "Yana bir bor qarang: $25 \\cdot 2 = 50$ m, $20 \\cdot 2 = 40$ m, $11 \\cdot 4 = 44$ m."
+          },
+          "solution": [
+            "$25 \\cdot 2 = 50$ m, $20 \\cdot 2 = 40$ m, $11 \\cdot 4 = 44$ m.",
+            "$50 + 40 + 44 = 134$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Rasmdan quvurning uzunligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "603396c7901c4f986abc6adc7df17a8cbd7b1b27df4ccf33a87bb2f5068e3dfa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-23-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $76\\,232\\,600 - 52\\,128\\,091$.",
+          "answer": {
+            "type": "number",
+            "value": "24104509"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshiruv: $24\\,104\\,509 + 52\\,128\\,091 = 76\\,232\\,600$.",
+            "incorrect": "Yana bir bor qarang: Ustun shaklida ayiramiz, birlar xonasida qarz olinadi: $600 - 91 = 509$."
+          },
+          "solution": [
+            "Ustun shaklida ayiramiz, birlar xonasida qarz olinadi: $600 - 91 = 509$.",
+            "$76\\,232\\,600 - 52\\,128\\,091 = 24\\,104\\,509$.",
+            "Tekshiruv: $24\\,104\\,509 + 52\\,128\\,091 = 76\\,232\\,600$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "13 745 087 + (76 232 600 - 52 128 091)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "603396c7901c4f986abc6adc7df17a8cbd7b1b27df4ccf33a87bb2f5068e3dfa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            73,
+            74
+          ],
+          "page_text_sha256": [
+            "1d713b27409339063cec28b16dc6517c42469b1af3654803d240def28744f28c",
+            "603396c7901c4f986abc6adc7df17a8cbd7b1b27df4ccf33a87bb2f5068e3dfa"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }

@@ -807,4 +807,58 @@ lesson(
              "Ortadi: $9\\,000 - 6\\,000 = 3\\,000$ m."],
             72, "Ta‘mirdan keyin necha metr arqon ortib qoladi?"),
     ])
+# Yakuniy dars ----------------------------------------------------------
+lesson(
+    "Mavzu bo‘yicha yakuniy dars: Ko‘p xonali sonlar",
+    figures=B.figs(73, 74),
+    cards=[
+        card("Nimalarni o‘rgandik",
+             "• Ko‘p xonali sonlarni o‘qish, yozish va sinflarga ajratishni.\n"
+             "• Katta sonlarni taqqoslashni: avval raqamlar soni, teng bo‘lsa — yuqori xonadan.\n"
+             "• Ko‘p xonali sonlarni ustun shaklida qo‘shish va ayirishni.\n"
+             "• Ifodalarni amallar tartibida va qulay usulda hisoblashni.",
+             73, "Biz ko‘p xonali sonlar bilan tanishdik.", figs=[one(73, 1)]),
+        card("Qo‘shish va ayirish",
+             "Ko‘p xonali sonlarni xonama-xona, o‘ngdan boshlab qo‘shamiz va ayiramiz; kerak bo‘lsa, keyingi xonaga o‘tkazamiz yoki undan qarz olamiz.",
+             74, "Biz katta sonlarni qo‘shish va ayirishni bilib oldik."),
+    ],
+    examples=[
+        ex("Katta ifoda",
+           "Hisoblang: $13\\,745\\,087 + (76\\,232\\,600 - 52\\,128\\,091) + 10 \\cdot (7\\,658\\,997 - 2\\,996)$.",
+           ["Qavslar: $76\\,232\\,600 - 52\\,128\\,091 = 24\\,104\\,509$; $7\\,658\\,997 - 2\\,996 = 7\\,656\\,001$.",
+            "Ko‘paytirish: $10 \\cdot 7\\,656\\,001 = 76\\,560\\,010$.",
+            "Qo‘shish: $13\\,745\\,087 + 24\\,104\\,509 + 76\\,560\\,010 = 114\\,409\\,606$."],
+           "$114\\,409\\,606$", 74, "13 745 087 + (76 232 600 - 52 128 091)"),
+    ],
+    qs=[
+        ch("Sxemaga qarang. Eng ko‘p aholi qaysi hududda yashaydi?",
+           ["Samarqand viloyati", "Farg‘ona viloyati", "Qashqadaryo viloyati", "Andijon viloyati"],
+           ["Yetti xonali sonlar ichida millionlari eng katta: Samarqand — 4 008 843.", "Farg‘ona — 3 878 034, Qashqadaryo — 3 388 896 (3 million)."],
+           73, "Eng ko‘p aholi qaysi hududda yashaydi?", fig=one(73, 1)),
+        ch("Sxemaga qarang. Aholisi eng kam hudud qaysi?",
+           ["Sirdaryo viloyati", "Navoiy viloyati", "Jizzax viloyati", "Xorazm viloyati"],
+           ["Sirdaryo — 873 798: yagona olti xonali son.", "Qolganlari yetti xonali, demak kattaroq."],
+           73, "Aholisi eng kam hudud qaysi?", fig=one(73, 1)),
+        num("Sxemadagi 14 ta hudud aholisini qo‘shib, O‘zbekiston aholisining umumiy sonini toping.", "35161435",
+            ["Navoiy, Jizzax, Sirdaryo, Xorazm, Qoraqalpog‘iston: $1\\,028\\,352 + 1\\,434\\,964 + 873\\,798 + 1\\,914\\,434 + 1\\,939\\,463 = 7\\,191\\,011$.",
+             "Samarqand, Farg‘ona, Buxoro, Surxondaryo: $4\\,008\\,843 + 3\\,878\\,034 + 1\\,968\\,268 + 2\\,726\\,086 = 12\\,581\\,231$.",
+             "Qashqadaryo, Andijon, Toshkent viloyati, Toshkent shahri, Namangan: $3\\,388\\,896 + 3\\,237\\,266 + 3\\,008\\,007 + 2\\,840\\,830 + 2\\,914\\,194 = 15\\,389\\,193$.",
+             "Jami: $7\\,191\\,011 + 12\\,581\\,231 + 15\\,389\\,193 = 35\\,161\\,435$."],
+           73, "aholisining umumiy soni qancha?", fig=one(73, 1)),
+        ch("Rasmdagi juftliklarni taqqoslang. Qaysi yozuv to‘g‘ri?",
+           ["$7\\,635\\,798$ kg $< 7\\,900\\,000$ kg", "$13\\,300$ l $< 9\\,870$ l", "$900$ km $< 50$ km", "$45$ mm $> 110$ mm"],
+           ["$7\\,635\\,798$ va $7\\,900\\,000$: millionlar teng, yuz minglar: $6 < 9$ — to‘g‘ri.",
+            "$13\\,300 > 9\\,870$, $900 > 50$, $45 < 110$ — qolganlari noto‘g‘ri."],
+           73, "belgilari yordamida taqqoslang.", fig=one(73, 2)),
+        num("Bir yilda O‘zbekistonga 290 456 sayyoh keldi. 98 945 nafari Chimyonda dam oldi, Samarqand, Buxoro va Xivaga ulardan 12 783 nafar ko‘p odam bordi, qolganlari Farg‘ona vodiysiga bordi. Farg‘onaga nechta sayyoh kelgan?", "79783",
+            ["Samarqand, Buxoro, Xiva: $98\\,945 + 12\\,783 = 111\\,728$.", "Farg‘ona: $290\\,456 - 98\\,945 - 111\\,728 = 79\\,783$."],
+            74, "Farg‘onaga qancha sayyoh kelgan?"),
+        num("Devonbegi suv havzasi sakkizburchak shaklida (rasmga qarang): ikki tomoni 25 m dan, ikki tomoni 20 m dan, to‘rtta qiya tomoni 11 m dan. Perimetri bo‘ylab o‘tkazilgan quvur necha metr?", "134",
+            ["$25 \\cdot 2 = 50$ m, $20 \\cdot 2 = 40$ m, $11 \\cdot 4 = 44$ m.", "$50 + 40 + 44 = 134$ m."],
+            74, "Rasmdan quvurning uzunligini", fig=one(74, 1)),
+        num("Hisoblang: $76\\,232\\,600 - 52\\,128\\,091$.", "24104509",
+            ["Ustun shaklida ayiramiz, birlar xonasida qarz olinadi: $600 - 91 = 509$.",
+             "$76\\,232\\,600 - 52\\,128\\,091 = 24\\,104\\,509$.", "Tekshiruv: $24\\,104\\,509 + 52\\,128\\,091 = 76\\,232\\,600$."],
+            74, "13 745 087 + (76 232 600 - 52 128 091)"),
+    ])
 finish()
