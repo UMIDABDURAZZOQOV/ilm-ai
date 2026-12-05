@@ -187,4 +187,179 @@ lesson(
             ["$284 + 499 = 783$ m."], 40, "Hisoblang. 1 km - 900 m"),
     ])
 
+# 134-mavzu ------------------------------------------------------------
+lesson(
+    "Yaxlit sonlarni ko‘paytirish",
+    figures=B.figs(41, 42),
+    cards=[
+        card("Nollarni keyin qo‘shib yozamiz",
+             "Yaxlit sonlarni ko‘paytirishda bu sonlarning oxiridagi nollarni hayolan tashlab yuborish, ko‘paytmaga esa hammasi bo‘lib nechta nol tashlab yuborilgan bo‘lsa, shuncha nolni qo‘shib yozish mumkin.\n\n"
+             "$40 \\cdot 60 = (4 \\cdot 6) \\cdot 10 \\cdot 10 = 2400$.",
+             41, "Yaxlit sonlarni ko‘paytirishda bu sonlarning oxiridagi", figs=[one(41, 1)]),
+        card("Guruhlash yordam beradi",
+             "Uch sonni ko‘paytirganda 10 yoki 100 hosil qiluvchi juftlikni avval ko‘paytirish qulay: $2 \\cdot 80 \\cdot 5 = (2 \\cdot 5) \\cdot 80 = 10 \\cdot 80 = 800$.",
+             42, "Tanish ko‘paytirish qoidalarini qo‘llab hisoblang."),
+    ],
+    examples=[
+        ex("Namuna",
+           "Hisoblang: $30 \\cdot 80$.",
+           ["$30 \\cdot 80 = 3 \\cdot 10 \\cdot 8 \\cdot 10$.", "$= (3 \\cdot 8) \\cdot 10 \\cdot 10 = 24 \\cdot 100 = 2400$."],
+           "2400", 41, "Namuna bo‘yicha hisoblang."),
+    ],
+    qs=[
+        num("Har birida 20 tadan o‘quvchi bo‘lgan uchta sinf nonushtaga keldi. Har biriga bir porsiya bo‘tqa. Necha porsiya bo‘tqa kerak?", "60",
+            ["$20 \\cdot 3 = 60$."], 41, "Ular hammasi bo‘lib necha", fig=one(41, 2)),
+        num("Ko‘paytirishni qo‘shish bilan almashtirib hisoblang: $4 \\cdot 50$.", "200",
+            ["$50 + 50 + 50 + 50 = 200$."], 41, "Ko‘paytirishni qo‘shish bilan almashtirib hisoblang."),
+        num("Namuna bo‘yicha hisoblang: $60 \\cdot 70$.", "4200",
+            ["$6 \\cdot 7 = 42$.", "Ikkita nol qo‘shamiz: 4200."], 41, "Namuna bo‘yicha hisoblang."),
+        num("Namuna bo‘yicha hisoblang: $700 \\cdot 3$.", "2100",
+            ["$7 \\cdot 3 = 21$.", "Ikkita nol qo‘shamiz: 2100."], 41, "Namuna bo‘yicha hisoblang."),
+        num("Hisoblang: $5 \\cdot 3 \\cdot 40$.", "600",
+            ["$5 \\cdot 40 = 200$.", "$200 \\cdot 3 = 600$."], 42, "Tanish ko‘paytirish qoidalarini qo‘llab hisoblang."),
+        num("Rasmdagi sxema: rezavorlar 20 kg, mevalar rezavorlardan 2 marta ko‘p, sabzavotlar rezavorlardan 60 kg ko‘p. Hammasi necha kilogramm?", "140",
+            ["Mevalar: $20 \\cdot 2 = 40$ kg.", "Sabzavotlar: $20 + 60 = 80$ kg.", "Jami: $80 + 40 + 20 = 140$ kg."], 42,
+            "Masalani sxema bo‘yicha yeching.", fig=one(42, 1)),
+        num("Pishloq o‘rami 5 kg. Har bir peshtaxtaga 6 ta o‘ram sig‘adi. Yettita peshtaxtada necha kilogramm pishloq bor?", "210",
+            ["$5 \\cdot 6 \\cdot 7 = 5 \\cdot (6 \\cdot 7) = 5 \\cdot 42 = 210$ kg."], 42, "Yettita peshtaxtada necha", fig=one(42, 2)),
+        num("Jadvalni to‘ldiring: $80 \\cdot 20$.", "1600",
+            ["$8 \\cdot 2 = 16$.", "Ikkita nol: 1600."], 42, "Jadvalni to‘ldiring."),
+        num("Jadvalni to‘ldiring: $60 \\cdot 70$ va $50 \\cdot 40$ ko‘paytmalari ayirmasini toping.", "2200",
+            ["$60 \\cdot 70 = 4200$, $50 \\cdot 40 = 2000$.", "$4200 - 2000 = 2200$."], 42, "Jadvalni to‘ldiring."),
+        ch("Qaysi ko‘paytma eng katta?", ["$200 \\cdot 4$", "$30 \\cdot 4$", "$6 \\cdot 50$", "$20 \\cdot 7$"],
+           ["$200 \\cdot 4 = 800$; $30 \\cdot 4 = 120$; $6 \\cdot 50 = 300$; $20 \\cdot 7 = 140$."], 42, "Jadvalni to‘ldiring."),
+    ])
+
+# 135-mavzu ------------------------------------------------------------
+lesson(
+    "Yaxlit sonlarni ko‘paytirish: masalalar",
+    figures=B.figs(43, 44),
+    cards=[
+        card("Foydali taom",
+             "Meva va shirinliklar bayramlarda ko‘p sotiladi. Grafikda Yangi yil, 8-mart va Navro‘zdagi savdo kilogrammda ko‘rsatilgan.",
+             43, "Bayram kunlari meva va shirinliklar savdosini aks ettiruvchi", figs=[one(43, 1), one(43, 2)]),
+        card("Qulay usul",
+             "$(3 \\cdot 8) \\cdot 5 = 3 \\cdot (8 \\cdot 5) = 3 \\cdot 40 = 120$. Guruhlab, avval 10 ga karrali son hosil qilamiz.",
+             43, "usul bilan hisoblang."),
+    ],
+    examples=[
+        ex("Konfet fabrikasi",
+           "Fabrikada bir kunda 40 kg konfet tayyorlanadi. Besh ish kunida qancha? Ikki haftada-chi?",
+           ["Bir haftada: $40 \\cdot 5 = 200$ kg.", "Ikki haftada: $200 \\cdot 2 = 400$ kg."],
+           "200 kg va 400 kg", 43, "Haftaning besh ish kunida qancha konfet tayyorlanadi?"),
+    ],
+    qs=[
+        num("Rasmdagi grafik bo‘yicha Yangi yilda necha kilogramm shirinlik sotilgan?", "400",
+            ["Ko‘k chiziq Yangi yilda 400 da."], 43, "Yangi yilda necha kilogramm shirinlik sotilgan?", fig=one(43, 2)),
+        ch("Rasmdagi grafik bo‘yicha qaysi bayram kuni hammadan ko‘p meva sotilgan?", ["Navro‘z", "Yangi yil", "8-mart", "Hammasida bir xil"],
+           ["Qizil chiziq: Yangi yil 100, 8-mart 200, Navro‘z 400.", "Eng ko‘pi — Navro‘z."], 43, "Qaysi bayram kuni hammadan ko‘p meva sotilgan?", fig=one(43, 2)),
+        num("Qulay usul bilan hisoblang: $50 \\cdot (2 \\cdot 7)$.", "700",
+            ["$(50 \\cdot 2) \\cdot 7 = 100 \\cdot 7 = 700$."], 43, "usul bilan hisoblang."),
+        num("Qulay usul bilan hisoblang: $5 \\cdot (4 \\cdot 9)$.", "180",
+            ["$(5 \\cdot 4) \\cdot 9 = 20 \\cdot 9 = 180$."], 43, "usul bilan hisoblang."),
+        num("Bir qutidan 9 kg, ikkinchisidan ikki marta ko‘p asal olindi. Hamma asal 3 kg dan bankalarga solindi. Nechta banka kerak?", "9",
+            ["Ikkinchi: $9 \\cdot 2 = 18$ kg.", "Jami: $9 + 18 = 27$ kg.", "$27 : 3 = 9$ banka."], 44, "Nechta banka kerak bo‘lgan?", fig=one(44, 1)),
+        num("Qulupnay maydonining eni 50 m, bo‘yi ikki marta katta. Uni o‘rab olish uchun necha metr devor kerak?", "300",
+            ["Bo‘yi: $50 \\cdot 2 = 100$ m.", "Perimetr: $(50 + 100) \\cdot 2 = 300$ m."], 44, "Bu maydonni o‘rab olish uchun qanday uzunlikdagi taxta devor"),
+        num("Shu maydon (eni 50 m, bo‘yi 100 m) yuzi necha kvadrat metr?", "5000",
+            ["$50 \\cdot 100 = 5000$ m²."], 44, "Maydonning yuzi qanday?"),
+        num("Rasmdagi jadval: bitta grafinda 2 l, grafinlar 40 ta. Umumiy hajmi necha litr?", "80",
+            ["$2 \\cdot 40 = 80$ l."], 44, "Noma‘lum qiymatlarni topish uchun ifoda yozing.", fig=one(44, 2)),
+        num("Rasmdagi jadval: bitta grafinda 3 l, umumiy hajm 180 l. Nechta grafin?", "60",
+            ["$180 : 3 = 60$."], 44, "Noma‘lum qiymatlarni topish uchun ifoda yozing.", fig=one(44, 2)),
+        num("Hisoblang: $100 \\cdot 7$.", "700",
+            ["Ikkita nol qo‘shamiz: 700."], 44, "Noma‘lum qiymatlarni topish uchun ifoda yozing."),
+    ])
+
+
+# 136-mavzu ------------------------------------------------------------
+lesson(
+    "Yaxlit sonlarni bo‘lish",
+    figures=B.figs(45, 46),
+    cards=[
+        card("Kattaroq birliklarda bo‘lish",
+             "Yaxlit sonni bo‘lishda uni o‘nliklarda ifodalash qulay.\n\n"
+             "$60 : 3$: 60 — bu 6 ta o‘nlik. $6$ o‘nl. $: 3 = 2$ o‘nl. $= 20$.",
+             45, "Yaxlit sonlarni bo‘lish uchun ularni kattaroq birliklarda ifodalash mumkin", figs=[one(45, 2)]),
+        card("O‘nliklarni o‘nliklarga bo‘lish",
+             "Bo‘linuvchi ham, bo‘luvchi ham o‘nliklarda ifodalanadi: $150 : 30 = 15$ o‘nl. $: 3$ o‘nl. $= 5$.",
+             45, "Namuna: 150 : 30 = 15 o‘nl. : 3 o‘nl. = 5"),
+    ],
+    examples=[
+        ex("Sovunlar",
+           "Do‘konga 60 bo‘lak sovun keltirildi va 3 ta yashikka teng joylandi. Bitta yashikda nechta sovun bor?",
+           ["60 — bu 6 ta o‘nlik.", "$6$ o‘nl. $: 3 = 2$ o‘nl.", "2 o‘nlik — 20."],
+           "20 ta sovun", 45, "Do‘konga 60 bo‘lak sovun keltirildi."),
+    ],
+    qs=[
+        num("Hisoblang: $240 : 40$.", "6",
+            ["24 o‘nl. $: 4$ o‘nl. $= 6$."], 45, "Namuna bo‘yicha hisoblang."),
+        num("Hisoblang: $420 : 70$.", "6",
+            ["42 o‘nl. $: 7$ o‘nl. $= 6$."], 45, "Namuna bo‘yicha hisoblang."),
+        num("Hisoblang: $450 : 50$.", "9",
+            ["45 o‘nl. $: 5$ o‘nl. $= 9$."], 45, "Namuna bo‘yicha hisoblang."),
+        num("Tenglamani yeching: $x \\cdot 3 = 240$.", "80",
+            ["Noma’lum ko‘paytuvchi = ko‘paytma : ma’lum ko‘paytuvchi.", "$x = 240 : 3 = 80$."], 45,
+            "Tenglamalarni yeching. x ■ 3 = 240"),
+        num("Tenglamani yeching: $120 : m = 4$.", "30",
+            ["Bo‘luvchi = bo‘linuvchi : bo‘linma.", "$m = 120 : 4 = 30$."], 45, "Tenglamalarni yeching."),
+        num("Rasmdagi jadval: do‘konda 40 quti jigarrang poyabzal moyi bor, bu qora moydan 20 quti ko‘p. Hamma qutilar 3 ta peshtaxtaga teng bo‘lindi. Bitta peshtaxtada necha quti?", "20",
+            ["Qora moy: $40 - 20 = 20$ quti.", "Jami: $40 + 20 = 60$ quti.", "$60 : 3 = 20$."], 46,
+            "Har bir peshtaxtaga necha qutidan moy qo‘yilgan?", fig=one(46, 1)),
+        ch("Rasmdagi buyumlarga (taroq, tish cho‘tkasi, stakan, tish pastasi) yuqoridan qarasangiz, qaysi qatordagi shakllarni ko‘rasiz?",
+           ["2-qator", "1-qator", "4-qator", "6-qator"],
+           ["Taroq yuqoridan chiziq bo‘lib ko‘rinadi, cho‘tka — yashil nuqta.", "Stakan — doira, pasta qopqog‘i — qizil nuqta.", "Shu tartib 2-qatorda."], 46,
+           "Agar siz ularga yuqoridan qarasangiz, qanday shakllarni ko‘rasiz?", fig=one(46, 2)),
+        num("Ustun ko‘rinishida hisoblang: $704 - 98$.", "606",
+            ["$704 - 100 = 604$.", "$604 + 2 = 606$."], 46, "Ustun ko‘rinishida hisoblang."),
+        num("Hisoblang: $490 : 7$.", "70",
+            ["49 o‘nl. $: 7 = 7$ o‘nl. $= 70$."], 46, "Hisoblang. 400 : 2 140 : 2"),
+    ])
+
+# 137-mavzu ------------------------------------------------------------
+lesson(
+    "Yaxlit sonlarni bo‘lish: nollarni tashlab yuborish",
+    figures=B.figs(47, 48),
+    cards=[
+        card("Teng sondagi nollar",
+             "Bo‘linuvchi va bo‘luvchidan teng sondagi nollarni tashlab yuborish mumkin: $80 : 10 = 8 : 1 = 8$.\n\n"
+             "Masalan, $600 : 200 = 6 : 2 = 3$.",
+             47, "teng sondagi nollarni tashlab yuborish mumkin", figs=[one(47, 2)]),
+        card("Amallar tartibi",
+             "Avval qavs ichidagi amallar, keyin ko‘paytirish va bo‘lish, so‘ng qo‘shish va ayirish bajariladi.\n\n"
+             "$(1000 - 200) : 2 + 30 \\cdot 5 - 50 = 400 + 150 - 50 = 500$.",
+             48, "Amallarning bajarilish tartibini ko‘rsating."),
+    ],
+    examples=[
+        ex("Tennis korti",
+           "Tennis kortida tomoshabinlar uchun 80 ta o‘rindiq bor, ular 10 ta qatorga teng joylashgan. Bir qatorda nechta joy bor?",
+           ["$80 : 10$ — har ikkala sondan bitta nolni tashlaymiz.", "$8 : 1 = 8$."],
+           "8 ta joy", 47, "Tennis kortida tomoshabinlar uchun 80 ta orindiq bor."),
+    ],
+    qs=[
+        num("Rasmdagi jadval: bir jamoada 6 ishtirokchi, jamoalar 20 ta. Jami nechta ishtirokchi?", "120",
+            ["$6 \\cdot 20 = 120$."], 47, "Jadval bo‘yicha masala tuzing.", fig=one(47, 3)),
+        num("Rasmdagi jadval: jamoalar 50 ta, jami 200 ishtirokchi. Bir jamoada nechta ishtirokchi?", "4",
+            ["$200 : 50 = 20 : 5 = 4$."], 47, "Jadval bo‘yicha masala tuzing.", fig=one(47, 3)),
+        num("Hisoblang: $600 : 30$.", "20",
+            ["Bittadan nolni tashlaymiz: $60 : 3 = 20$."], 47, "Hisoblang, taqqoslang va davom ettiring."),
+        ch("Qaysi ifodaning qiymati eng katta?",
+           ["$500 : 10$", "$400 : 20$", "$900 : 300$", "$1000 : 500$"],
+           ["$500 : 10 = 50$, $400 : 20 = 20$.", "$900 : 300 = 3$, $1000 : 500 = 2$.", "Eng kattasi — 50."], 47,
+           "Hisoblang, taqqoslang va davom ettiring."),
+        num("Hisoblang: $(8 \\cdot 20 - 60) + 200 \\cdot 4 - (1000 - 500)$.", "400",
+            ["Qavslar: $160 - 60 = 100$, $1000 - 500 = 500$.", "$200 \\cdot 4 = 800$.", "$100 + 800 - 500 = 400$."], 48,
+            "Amallarning bajarilish tartibini ko‘rsating. Hisoblang."),
+        num("Tenglamani yeching: $a : 20 = 8$.", "160",
+            ["Bo‘linuvchi = bo‘linma · bo‘luvchi.", "$a = 8 \\cdot 20 = 160$."], 48, "Tenglamalarni yeching. a : 20 = 8"),
+        num("Tenglamani yeching: $n \\cdot 6 = 540$.", "90",
+            ["$n = 540 : 6 = 90$."], 48, "Tenglamalarni yeching."),
+        num("Jadvaldagi bo‘linmani toping: bo‘linuvchi 450, bo‘luvchi 50.", "9",
+            ["Nollarni tashlaymiz: $45 : 5 = 9$."], 48, "Jadvalni to‘ldiring."),
+        num("O‘yingohga kirish chiptasining mingtasidan 800 tasi sotildi. Qolganlari 40 tadan qilib sport maktablariga taqsimlandi. Nechta sport maktabi chipta olgan?", "5",
+            ["Qolgan: $1000 - 800 = 200$.", "$200 : 40 = 20 : 4 = 5$."], 48, "Nechta sport maktabi chipta olgan?"),
+        num("Rasmdagi sariq uchburchakning tomonlari 20 mm va 40 mm. U shunday tomonli to‘g‘ri to‘rtburchakning yarmi. Uchburchakning yuzi necha kvadrat millimetr?", "400",
+            ["To‘g‘ri to‘rtburchak yuzi: $20 \\cdot 40 = 800$ mm².", "Yarmi: $800 : 2 = 400$ mm²."], 48,
+            "Ushbu uchburchaklarning yuzlari nimaga teng", fig=one(48, 1)),
+    ])
 finish()
