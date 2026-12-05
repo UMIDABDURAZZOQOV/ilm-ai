@@ -809,4 +809,146 @@ lesson(
            ["$4 \\cdot 7 = 28$, $7 \\cdot 3 = 21$.", "$28 > 21$."], 60, "Taqqoslang. 6"),
     ])
 
+# 100-mavzu ------------------------------------------------------------
+lesson(
+    "Sonni 4 ga bo‘lish",
+    figures=B.figs(61, 62),
+    cards=[
+        card("Ko‘paytirish bilan bo‘lish orasidagi bog‘lanish",
+             "Noma’lum ko‘paytuvchini topish uchun ko‘paytmani ma’lum ko‘paytuvchiga bo‘lish kerak.\n\n"
+             "$x \\cdot 4 = 28$, demak $x = 28 : 4 = 7$.",
+             61, "ko‘paytmani ma‘lum ko‘paytuvchiga bo‘lish kerak."),
+        card("Hasharda guruhlar",
+             "12 kishi 4 kishilik guruhlarga bo‘lindi: $12 : 4 = 3$ guruh.\n\n"
+             "$4 \\cdot 3 = 12$, $3 \\cdot 4 = 12$, $12 : 3 = 4$ — bir oilaga tegishli ifodalar.",
+             61, "12 kishidan nechta guruh hosil", figs=[one(61, 2), one(61, 3)]),
+        card("Qavslar",
+             "Qavslar ichidagi amallar birinchi navbatda bajariladi: $(78 - 46) : 8 = 32 : 8 = 4$.",
+             61, "Qavslar ichidagi amallar birinchi navbatda bajariladi"),
+    ],
+    examples=[
+        ex("Uch hafta kasallik",
+           "Darslar: dushanba 4, seshanba 4, chorshanba 5, payshanba 5, juma 5 ta. Uch hafta kasal bo‘lgan o‘quvchi necha soat darsni o‘tkazib yuboradi?",
+           ["Bir haftada: $4 + 4 + 5 + 5 + 5 = 23$ soat.", "Uch haftada: $23 \\cdot 3 = 23 + 23 + 23 = 69$ soat."],
+           "69 soat", 62, "Uch hafta kasal bo‘lgan o‘quvchi", fig=one(62, 1)),
+    ],
+    qs=[
+        num("Piramidada har bir katakdagi son ostidagi ikki son yig‘indisiga teng. Birinchi piramidada (4, ?, 14) so‘roq o‘rnida qaysi son?", "7",
+            ["$4 + ? = 11$, demak $? = 7$.", "Tekshiruv: $7 + 14 = 21$, $11 + 21 = 32$."], 61, "Bo‘sh kataklarni to‘ldiring.", fig=one(61, 1)),
+        num("Ikkinchi piramidada tepada 60, ikkinchi qatorda o‘ngda 14 turibdi. Ikkinchi qatorning chap katagida qaysi son?", "46",
+            ["$? + 14 = 60$.", "$? = 60 - 14 = 46$."], 61, "Bo‘sh kataklarni to‘ldiring.", fig=one(61, 1)),
+        ch("Qaysi hisoblash xato bajarilgan?", ["$5 \\cdot 4 = 24$", "$3 \\cdot 9 = 27$", "$21 : 7 = 3$"],
+           ["Tekshiramiz: $5 \\cdot 4 = 20$, 24 emas.", "$3 \\cdot 9 = 27$ va $21 : 7 = 3$ ($3 \\cdot 7 = 21$) — to‘g‘ri."], 61,
+           "Hisoblashlar to g ri bajarilganmi"),
+        num("$x \\cdot 4 = 28$. $x$ nimaga teng?", "7",
+            ["Noma’lum ko‘paytuvchi: $x = 28 : 4$.", "$7 \\cdot 4 = 28$, demak $x = 7$."], 61, "rniga shunday qiymatlarni qo‘yingki"),
+        num("Hisoblang: $(78 - 46) : 8$.", "4",
+            ["Avval qavs: $78 - 46 = 32$.", "$32 : 8 = 4$."], 61, "Qavslar ichidagi amallar birinchi navbatda bajariladi"),
+        num("Hisoblang: $35 + (18 : 6)$.", "38",
+            ["Avval qavs: $18 : 6 = 3$.", "$35 + 3 = 38$."], 61, "Qavslar ichidagi amallar birinchi navbatda bajariladi"),
+        num("276 va 352 sonlari yig‘indisidan 128 sonini ayiring.", "500",
+            ["$276 + 352 = 628$.", "$628 - 128 = 500$."], 62, "276 va 352 sonlari yig‘indisidan 128 sonini ayirish."),
+        num("27 va 11 sonlari ayirmasini 4 ga bo‘ling.", "4",
+            ["$27 - 11 = 16$.", "$16 : 4 = 4$."], 62, "27 va 11 sonlari ayirmasini 4 ga bo‘lish."),
+        num("To‘g‘ri to‘rtburchakning tomonlari 8 cm va 3 cm. Uning perimetri necha santimetr?", "22",
+            ["$P = (8 + 3) \\cdot 2 = 11 \\cdot 2 = 22$ cm.", "Yuzi: $8 \\cdot 3 = 24\\ \\text{cm}^2$."], 62,
+            "Ushbu to‘g‘ri to‘rtburchaklarning perimetrlari va yuzlarini toping", fig=one(62, 2)),
+        ch("Hisoblang: N $(27 : 3) + 49$, S $(50 - 26) : 8$, T $42 - (24 : 6)$, H $(45 - 15) : 3$, E $(60 - 28) : 4$, O $22 + (16 : 4)$, "
+           "A $(18 + 22) : 10$, L $71 + (15 : 3)$, G‘ $(36 : 4) + 15$, U $(17 + 3) : 4$, M $50 - (21 : 3)$, I $(36 - 18) : 3$. "
+           "Javoblar tartibi: 6 58 3 26 58 | 43 8 10 58 4 38 76 4 | 5 76 5 24. Qanday maqol yashiringan?",
+           ["Inson mehnatla ulug‘", "Mehnat — baxt kaliti", "Ilm — aql chirog‘i", "Sabr tagi — sariq oltin"],
+           ["N $= 58$, S $= 3$, T $= 38$, H $= 10$, E $= 8$, O $= 26$, A $= 4$, L $= 76$, G‘ $= 24$, U $= 5$, M $= 43$, I $= 6$.",
+            "6 58 3 26 58 → INSON; 43 8 10 58 4 38 76 4 → MEHNATLA; 5 76 5 24 → ULUG‘."], 62, "Bu yerda qanday maqol yashiringan?"),
+    ])
+
+# 101-mavzu ------------------------------------------------------------
+lesson(
+    "5 sonini ko‘paytirish va 5 ga ko‘paytirish",
+    figures=B.figs(63, 64),
+    cards=[
+        card("5 ga ko‘paytirish jadvali",
+             "$1 \\cdot 5 = 5$, $2 \\cdot 5 = 10$, $3 \\cdot 5 = 15$, $4 \\cdot 5 = 20$, $5 \\cdot 5 = 25$,\n\n"
+             "$6 \\cdot 5 = 30$, $7 \\cdot 5 = 35$, $8 \\cdot 5 = 40$, $9 \\cdot 5 = 45$, $10 \\cdot 5 = 50$.",
+             63, "5 ga ko‘paytirish jadvali", figs=[one(63, 3)]),
+        card("Qadoq yoki alohida?",
+             "Ba’zan butun qadoq alohida xariddan arzon bo‘ladi. 5 quti sharbat alohida: $3 \\cdot 5 = 15$ tanga, qadoqda esa 14 tanga.",
+             64, "Besh quti sharbatdan iborat qadoq 14 tanga turadi.", figs=[one(64, 1)]),
+        card("Shakllar uchligi",
+             "Uch shakl ustma-ust qo‘yilgan. Rangli shakl qaysi uchlikning tashqi chegarasiga mos keladi?",
+             63, "Rangli shakl qaysi shakllar uchligiga", figs=[one(63, 1)]),
+    ],
+    examples=[
+        ex("Printer",
+           "1 minutda printer 5 ta reklama varag‘ini chop etadi. 2 minutda va 5 minutda-chi?",
+           ["Sonli nurda 5 tadan sakraymiz.", "$5 \\cdot 2 = 10$ ta, $5 \\cdot 5 = 25$ ta."],
+           "10 ta va 25 ta", 63, "minutda printer 5 ta reklama", fig=one(63, 2)),
+    ],
+    qs=[
+        num("Har bir reklama uzilishi 4 minut. 5 ta reklama necha minut egallaydi?", "20",
+            ["$4 \\cdot 5 = 20$ minut."], 63, "har bir uzilish 4 minut davom etsa"),
+        num("$(5 + 5 + 5 + 5 + 5 + 5 + 5) + 27$ ni ko‘paytirish bilan almashtirib hisoblang.", "62",
+            ["$5 \\cdot 7 = 35$.", "$35 + 27 = 62$."], 63, "Ko‘p sonli qo‘shishni ko‘paytirish bilan almashtiring va hisoblang"),
+        num("$78 - (8 + 8 + 8 + 8 + 8)$ ni ko‘paytirish bilan almashtirib hisoblang.", "38",
+            ["$8 \\cdot 5 = 40$.", "$78 - 40 = 38$."], 63, "Ko‘p sonli qo‘shishni ko‘paytirish bilan almashtiring va hisoblang"),
+        num("Beshburchakning barcha tomonlari 6 cm. Uning perimetri necha santimetr?", "30",
+            ["5 ta teng tomon: $6 \\cdot 5 = 30$ cm."], 63, "beshburchakning barcha tomonlari 6 cm ga", fig=one(63, 4)),
+        num("Tomoni 5 dm bo‘lgan kvadratning yuzi necha $\\text{dm}^2$?", "25",
+            ["$S = 5 \\cdot 5 = 25\\ \\text{dm}^2$."], 63, "tomoni 5 dm bo‘lgan kvadratning yuzini"),
+        num("Har bir bo‘g‘ini 5 cm bo‘lgan 7 bo‘g‘inli siniq chiziqning uzunligi necha santimetr?", "35",
+            ["$5 \\cdot 7 = 35$ cm."], 63, "5 cm dan bo‘lgan 7 bo‘g‘inli siniq"),
+        ch("5 quti sharbat alohida (har biri 3 tanga) yoki 14 tangalik qadoqda. Qaysi biri arzon va qanchaga?",
+           ["Qadoq — 1 tanga arzon", "Alohida — 1 tanga arzon", "Narxi teng", "Qadoq — 3 tanga arzon"],
+           ["Alohida: $3 \\cdot 5 = 15$ tanga.", "$15 - 14 = 1$ — qadoq 1 tanga arzon."], 64, "Qaysi biri arzon: alohida 5 quti", fig=one(64, 1)),
+        num("Kartoshka 5 kg (1 kg — 4 tanga), piyoz 3 kg (1 kg — 2 tanga), un 4 kg (1 kg — 4 tanga). Xarid uchun necha tanga to‘landi?", "42",
+            ["Kartoshka: $4 \\cdot 5 = 20$.", "Piyoz: $2 \\cdot 3 = 6$.", "Un: $4 \\cdot 4 = 16$.", "Jami: $20 + 6 + 16 = 42$ tanga."], 64,
+            "Xarid uchun qancha pul to‘landi?", fig=one(64, 2)),
+        num("Bir shisha yog‘ 9 ming so‘m. 5 shisha yog‘ necha ming so‘m turadi?", "45",
+            ["$9 \\cdot 5 = 45$ ming so‘m."], 64, "Bir shisha yog‘ 9 ming so‘m turadi."),
+        num("Daftar 5 tanga. Abror 8 ta oladi: alohida yoki 35 tangalik qadoqda. Qadoq olsa, necha tanga tejaydi?", "5",
+            ["Alohida: $5 \\cdot 8 = 40$ tanga.", "$40 - 35 = 5$ tanga tejaydi."], 64, "Qancha pul tejash mumkin?", fig=one(64, 3)),
+    ])
+
+# 102-mavzu ------------------------------------------------------------
+lesson(
+    "Sonni 5 ga bo‘lish",
+    figures=B.figs(65, 66),
+    cards=[
+        card("Kupyurlar va tangalar",
+             "Qog‘oz kupyurlarni tangalar bilan almashtirish mumkin: 1 ming so‘m — 1 tanga, 5 ming — 5 tanga, 10 ming — 10 tanga, 50 ming — 50 tanga.",
+             65, "Har bir qog‘oz kupyurni tangalar bilan almashtirish mumkin.", figs=[one(65, 2)]),
+        card("5 ga bo‘lish",
+             "$5 + 5 + 5 + 5 + 5 + 5 = 30$ — oltita beshlik. Qisqa yozuv: $30 : 5 = 6$, chunki $6 \\cdot 5 = 30$.",
+             65, "Bu yozuvni qanday qisqa amal bilan almashtirish mumkin?", figs=[one(65, 3)]),
+    ],
+    examples=[
+        ex("Pulni maydalash",
+           "Madinada 50 ming so‘mlik kupyur bor. Uni 5 ming so‘mlik va 10 ming so‘mlik kupyurlarga maydalasa, nechtadan oladi?",
+           ["5 ming so‘mlik: $50 : 5 = 10$ ta.", "10 ming so‘mlik: $50 : 10 = 5$ ta."],
+           "10 ta yoki 5 ta", 65, "U bu pulini maydaroq kupyurlarga almashtirmoqchi.", fig=one(65, 4)),
+    ],
+    qs=[
+        ch("Har bir qator va ustunda to‘rt xil shakl bittadan uchraydi. Ikkinchi qatordagi so‘roq o‘rnida qaysi shakl?",
+           ["Kvadrat", "Uchburchak", "Doira", "Oltiburchak"],
+           ["Ikkinchi qatorda uchburchak, doira va oltiburchak bor.", "Yetishmayotgani — kvadrat."], 65,
+           "Bo‘linuvchi, bo‘luvchi, bo‘linma.", fig=one(65, 1)),
+        num("Xarid 30 ming so‘m. Onasi 5 ming so‘mlik kupyurlardan nechtasini beradi?", "6",
+            ["$5 + 5 + 5 + 5 + 5 + 5 = 30$.", "$30 : 5 = 6$ ta."], 65, "Hamma xarid uchun 30 ming so‘m to‘lash kerak.", fig=one(65, 3)),
+        num("50 ming so‘mni 5 ming so‘mlik kupyurlarga maydalasa, nechta kupyur oladi?", "10",
+            ["$50 : 5 = 10$ ta."], 65, "Maydalashda u 5 ming so‘mlik kupyurlardan nechta oladi?", fig=one(65, 4)),
+        num("Sayohatga 30 quti pecheniy kerak. Pecheniy qadoqda 5 qutidan. Necha qadoq olish kerak?", "6",
+            ["$30 : 5 = 6$ qadoq."], 66, "Pecheniy qadoqda 5 qutidan sotiladi."),
+        num("30 quti sharbat kerak, qadoqda 6 quti bor. Necha qadoq olish kerak?", "5",
+            ["$30 : 6 = 5$ qadoq, chunki $6 \\cdot 5 = 30$."], 66, "Qadoqda 6 quti sharbat bo‘ladi."),
+        num("Azim donasi 3 ming so‘mdan 7 ta daftar olib, 50 ming so‘mlik kupyur berdi. Necha ming so‘m qaytim oladi?", "29",
+            ["Daftarlar: $3 \\cdot 7 = 21$ ming so‘m.", "Qaytim: $50 - 21 = 29$ ming so‘m."], 66, "Azim do‘kondan donasi 3 ming so‘mdan 7 ta daftar"),
+        num("Uzunligi 20 katak bo‘lgan kesma 5 ta teng qismga bo‘lindi. Bitta qism necha santimetr? (2 katak — 1 cm)", "2",
+            ["20 katak $= 10$ cm.", "$10 : 5 = 2$ cm."], 66, "Uzunligi 20 katak bo‘lgan kesma chizing."),
+        num("50 ming so‘mni 5 nafar ishchiga baravar bo‘ling. Har biriga necha ming so‘m?", "10",
+            ["$50 : 5 = 10$ ming so‘m."], 66, "50 ming so‘mni 5 nafar ishchiga"),
+        num("Hisoblang: $(14 + 18) : 8$.", "4",
+            ["$14 + 18 = 32$.", "$32 : 8 = 4$."], 66, "Hisoblashlarni bagaring."),
+        num("Madina 7 tangadan 2 quti sut oldi va 50 tanga berdi. Qancha qaytim oladi?", "36",
+            ["Sut: $7 \\cdot 2 = 14$ tanga.", "Qaytim: $50 - 14 = 36$ tanga."], 66, "u 50 tangadan qancha qaytim oladi?"),
+    ])
+
 finish()
