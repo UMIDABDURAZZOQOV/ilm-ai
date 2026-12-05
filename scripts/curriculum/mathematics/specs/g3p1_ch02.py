@@ -679,4 +679,65 @@ lesson(
             ["Nimcha: $12 : 4 = 3$ m.", "Ko‘ylak: $12 + 3 = 15$ m.", "Jami: $12 + 3 + 15 = 30$ m."],
             64, "Bu kiyimlarni tikish uchun jami qancha xonatlas"),
     ])
+# 21-mavzu ------------------------------------------------------------
+lesson(
+    "Ko‘p xonali sonlarni qo‘shish va ayirish: sana va qulay usullar",
+    figures=B.figs(67, 68, 69),
+    cards=[
+        card("Qo‘shish va ayirish xossalari",
+             "Qo‘shish va ayirishning hamma xossalari ko‘p xonali sonlar uchun ham o‘rinli:\n"
+             "• qo‘shiluvchilarning o‘rnini almashtirish va guruhlash mumkin;\n"
+             "• sondan yig‘indini ayirish uchun qo‘shiluvchilarni birin-ketin ayirish mumkin.\n\n"
+             "$67\\,000 + 924 + 33\\,000 + 76 = (67\\,000 + 33\\,000) + (924 + 76) = 100\\,000 + 1\\,000 = 101\\,000$.",
+             67, "ayirishning hamma xossalari ko‘p xonali sonlar", figs=[one(67, 1)]),
+        card("Qulay usulda hisoblash",
+             "Yig‘indisi «yumaloq» son bo‘ladigan qo‘shiluvchilarni birga guruhlaymiz:\n\n"
+             "$6\\,344 + 518 + 482 + 656 = (6\\,344 + 656) + (518 + 482) = 7\\,000 + 1\\,000 = 8\\,000$;\n"
+             "$30\\,000\\,000 - 1\\,790\\,000 - 8\\,210\\,000 = 30\\,000\\,000 - 10\\,000\\,000 = 20\\,000\\,000$.",
+             68, "Qulay usulda hisoblang."),
+    ],
+    examples=[
+        ex("Farg‘ona hukmdori",
+           "Bobur 1483-yilda tug‘ilgan va 1494-yilda Farg‘ona hokimi bo‘lgan. U necha yoshida Farg‘ona hukmdori bo‘lgan?",
+           ["$1\\,494 - 1\\,483 = 11$."],
+           "11 yoshida", 67, "U necha yoshida Farg‘ona hukmdori bo‘lgan?"),
+        ex("Qulay guruhlash",
+           "Hisoblang: $87\\,903 + 17\\,655 + 12\\,097 + 22\\,345$.",
+           ["$87\\,903 + 12\\,097 = 100\\,000$.", "$17\\,655 + 22\\,345 = 40\\,000$.", "$100\\,000 + 40\\,000 = 140\\,000$."],
+           "$140\\,000$", 69, "b) 87 903 + 17 655 + 12 097 + 22 345"),
+    ],
+    qs=[
+        num("Bobur 1526-yilda Hindistonda boburiylar saltanatiga asos solgan. Bu davlat 1848-yilgacha mavjud bo‘lgan. Boburiylar davlati necha yil hukmronlik qilgan?", "322",
+            ["$1\\,848 - 1\\,526 = 322$ yil."],
+            67, "Hindistonda Boburiylar davlati necha yil hukmronlik qildi?", fig=one(67, 2)),
+        ch("Bobur 1483-yil 14-fevralda tug‘ilib, 1530-yil 26-dekabrda vafot etgan. U necha yil umr ko‘rgan?",
+           ["47 yil", "48 yil", "46 yil", "57 yil"],
+           ["$1\\,530 - 1\\,483 = 47$.", "26-dekabr 14-fevraldan keyin keladi, demak 1530-yilda 47 yoshi to‘lgan edi."],
+           67, "Zahiriddin Muhammad Bobur qancha umr ko‘rgan?"),
+        num("Rasmga qarab masalani yeching: uch xil buyumdan jami 12 718 ta. Birinchisidan 5 689 ta, ikkinchisidan 3 715 ta. Uchinchi buyumdan nechta?", "3314",
+            ["Birinchi va ikkinchisi: $5\\,689 + 3\\,715 = 9\\,404$.", "Uchinchisi: $12\\,718 - 9\\,404 = 3\\,314$."],
+            68, "Rasmda berilgan ma‘lumotlar asosida masala tuzing", fig=one(68, 1)),
+        num("Amallar tartibiga ko‘ra hisoblang: $80\\,000 - (5\\,600 : 7 + 42\\,376) + 28\\,000 : 400$.", "36894",
+            ["Qavs ichida: $5\\,600 : 7 = 800$, $800 + 42\\,376 = 43\\,176$.", "$28\\,000 : 400 = 70$.",
+             "$80\\,000 - 43\\,176 = 36\\,824$, $36\\,824 + 70 = 36\\,894$."],
+            68, "Amallarning to‘g‘ri tartibini ko‘rsating."),
+        num("Rasmga qarang: pichoqning tig‘i 18 cm, dastasi tig‘idan 7 cm qisqa. Pichoqning uzunligi necha santimetr?", "29",
+            ["Dasta: $18 - 7 = 11$ cm.", "Pichoq: $18 + 11 = 29$ cm."],
+            68, "Pichoqning uzunligini santimetrlarda toping.", fig=one(68, 2)),
+        num("Hisoblang: $(5\\,600\\,000 + 13\\,759\\,900) - 11\\,759\\,300$.", "7600600",
+            ["Qulay usul: avval $13\\,759\\,900 - 11\\,759\\,300 = 2\\,000\\,600$.", "$5\\,600\\,000 + 2\\,000\\,600 = 7\\,600\\,600$."],
+            68, "d) (5 600 000 + 13 759 900) - 11 759 300"),
+        num("Bitta lagan 40 000 so‘m, bitta piyola 10 000 so‘m. 5 ta lagan va 30 ta piyola sotib olindi. Jami necha so‘m to‘landi?", "500000",
+            ["Laganlar: $40\\,000 \\cdot 5 = 200\\,000$.", "Piyolalar: $10\\,000 \\cdot 30 = 300\\,000$.", "Jami: $500\\,000$ so‘m."],
+            69, "Xarid uchun jami qancha to‘landi?"),
+        num("9 ta pichoq uchun 720 000 so‘m, 4 ta do‘ppi uchun 800 000 so‘m to‘landi. Bitta do‘ppi bitta pichoqdan necha so‘m qimmat?", "120000",
+            ["Pichoq: $720\\,000 : 9 = 80\\,000$.", "Do‘ppi: $800\\,000 : 4 = 200\\,000$.", "$200\\,000 - 80\\,000 = 120\\,000$ so‘m."],
+            69, "Do‘ppi pichoqdan qancha qimmat?"),
+        num("Qulay usulda hisoblang: $270\\,492 - (129\\,685 + 140\\,492)$.", "315",
+            ["Avval $140\\,492$ ni ayiramiz: $270\\,492 - 140\\,492 = 130\\,000$.", "$130\\,000 - 129\\,685 = 315$."],
+            69, "g) 270 492 - (129 685 + 140 492)"),
+        num("Rasmga qarab yeching: Rishtonda 65 ta buyum, Andijonda undan 17 ta kam, G‘ijduvonda Andijondagidan 6 marta kam buyum. Jami nechta buyum?", "121",
+            ["Andijon: $65 - 17 = 48$.", "G‘ijduvon: $48 : 6 = 8$.", "Jami: $65 + 48 + 8 = 121$."],
+            69, "Rasmda berilgan ma‘lumotlar asosida masala tuzing", fig=one(69, 1)),
+    ])
 finish()
