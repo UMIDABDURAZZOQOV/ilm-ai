@@ -2383,6 +2383,645 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p1-14-r1",
+      "sequence": 14,
+      "title": "Ko‘p xonali sonlarni taqqoslash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p044-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p044-1.webp",
+          "width": 429,
+          "height": 285
+        },
+        {
+          "id": "p044-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p044-2.webp",
+          "width": 937,
+          "height": 543
+        },
+        {
+          "id": "p044-3",
+          "kind": "image",
+          "src": "matematika-3-p1/p044-3.webp",
+          "width": 953,
+          "height": 151
+        },
+        {
+          "id": "p045-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p045-1.webp",
+          "width": 918,
+          "height": 231
+        },
+        {
+          "id": "p046-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p046-1.webp",
+          "width": 814,
+          "height": 348
+        }
+      ],
+      "cards": [
+        {
+          "title": "Raqamlar soni har xil bo‘lsa",
+          "body": "Ikki sonning raqamlari soni turlicha bo‘lsa, raqamlari ko‘p son katta bo‘ladi.\n\n$28\\,937 < 289\\,370$; $98 < 123$; $9\\,999 < 10\\,000$.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Agar sonlarning raqamlar miqdori turlicha"
+            }
+          ],
+          "figures": [
+            "p044-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Raqamlar soni teng bo‘lsa",
+          "body": "Raqamlar soni teng bo‘lsa, sonlarni yuqori xonadan boshlab xonama-xona taqqoslaymiz. Birinchi farq qilgan xonada qaysi sonning raqami katta bo‘lsa, o‘sha son katta.\n\n$3\\,450 < 3\\,540$ (yuzlar: $4 < 5$); $65\\,100\\,239 < 65\\,100\\,241$ (o‘nlar: $3 < 4$).",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "ularni yuqori xonadan boshlab xonalar bo‘yicha taqqoslaymiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yulduzchali sonlar",
+          "problem": "Taqqoslang: $9{*}{*}$ va $1{*}{*}{*}{*}$.",
+          "steps": [
+            "$9{*}{*}$ — uch xonali son, $1{*}{*}{*}{*}$ — besh xonali son.",
+            "Raqamlari ko‘p son katta, demak $9{*}{*} < 1{*}{*}{*}{*}$."
+          ],
+          "answer": "$9{*}{*} < 1{*}{*}{*}{*}$",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Sonlardagi ba‘zi raqamlar yulduzcha bilan almashtirildi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Diagrammaga qarang. Qaysi hududda eng ko‘p aholi yashaydi?",
+          "figure": "p044-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Farg‘ona viloyati"
+            },
+            {
+              "id": "o2",
+              "label": "Toshkent"
+            },
+            {
+              "id": "o3",
+              "label": "Samarqand viloyati"
+            },
+            {
+              "id": "o4",
+              "label": "Xorazm viloyati"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, eng ko‘p aholi Samarqand viloyatida.",
+            "incorrect": "Yana bir bor qarang: Eng katta sonlar: Samarqand — 4 008 843, Farg‘ona — 3 878 034."
+          },
+          "solution": [
+            "Eng katta sonlar: Samarqand — 4 008 843, Farg‘ona — 3 878 034.",
+            "Ikkalasi ham yetti xonali; millionlar: $4 > 3$.",
+            "Demak, eng ko‘p aholi Samarqand viloyatida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Qayerda eng ko‘p aholi yashaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "95b5b46e5be099f48f2a44b3c395279a8e145ff0559f4b8156fe2d7db894376c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi kubiklar bilan ifodalangan sonlarni yozing va taqqoslang. Qaysi to‘plamda kubiklar ko‘p?",
+          "figure": "p044-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘ngda: $1\\,313 > 2\\,235$"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkalasida teng"
+            },
+            {
+              "id": "o3",
+              "label": "Chapda: $2\\,230 > 1\\,310$"
+            },
+            {
+              "id": "o4",
+              "label": "Chapda: $2\\,235 > 1\\,313$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Minglar: $2 > 1$, demak chapda ko‘p.",
+            "incorrect": "Yana bir bor qarang: Chapda: 2 ta minglik, 2 ta yuzlik, 3 ta o‘nlik, 5 ta birlik — $2\\,235$."
+          },
+          "solution": [
+            "Chapda: 2 ta minglik, 2 ta yuzlik, 3 ta o‘nlik, 5 ta birlik — $2\\,235$.",
+            "O‘ngda: 1 ta minglik, 3 ta yuzlik, 1 ta o‘nlik, 3 ta birlik — $1\\,313$.",
+            "Minglar: $2 > 1$, demak chapda ko‘p."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Qaysi to‘plamda kubiklar ko‘p?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "95b5b46e5be099f48f2a44b3c395279a8e145ff0559f4b8156fe2d7db894376c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvaldagi eng katta son qaysi?",
+          "figure": "p045-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "999 999"
+            },
+            {
+              "id": "o2",
+              "label": "1 000 000"
+            },
+            {
+              "id": "o3",
+              "label": "999 998"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasi teng"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Raqamlari ko‘p son katta: 1 000 000 eng katta.",
+            "incorrect": "Yana bir bor qarang: 999 998 va 999 999 — olti xonali, 1 000 000 — yetti xonali."
+          },
+          "solution": [
+            "999 998 va 999 999 — olti xonali, 1 000 000 — yetti xonali.",
+            "Raqamlari ko‘p son katta: 1 000 000 eng katta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Jadvaldagi eng katta son qaysi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi taqqoslash to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$2\\,830 < 2\\,083$"
+            },
+            {
+              "id": "o2",
+              "label": "$280 < 267$"
+            },
+            {
+              "id": "o3",
+              "label": "$70\\,057 < 70\\,570$"
+            },
+            {
+              "id": "o4",
+              "label": "$834\\,921 < 98\\,567$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2\\,830 > 2\\,083$, $280 > 267$, $834\\,921 > 98\\,567$ — qolganlari noto‘g‘ri.",
+            "incorrect": "Yana bir bor qarang: $70\\,057$ va $70\\,570$: o‘n minglar va minglar teng, yuzlar: $0 < 5$ — to‘g‘ri."
+          },
+          "solution": [
+            "$70\\,057$ va $70\\,570$: o‘n minglar va minglar teng, yuzlar: $0 < 5$ — to‘g‘ri.",
+            "$2\\,830 > 2\\,083$, $280 > 267$, $834\\,921 > 98\\,567$ — qolganlari noto‘g‘ri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "834 921 □ 98 567 70 057 70 570"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "1925-yilda Samarqand O‘zbekistonning poytaxti bo‘lgan. 1, 9, 2, 5 raqamlaridan (har biri bir marta) tuzish mumkin bo‘lgan eng katta to‘rt xonali sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "9521"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! (Eng kichigi esa o‘sish tartibida: $1\\,259$.)",
+            "incorrect": "Yana bir bor qarang: Eng katta son uchun raqamlarni kamayish tartibida yozamiz: 9, 5, 2, 1 — $9\\,521$."
+          },
+          "solution": [
+            "Eng katta son uchun raqamlarni kamayish tartibida yozamiz: 9, 5, 2, 1 — $9\\,521$.",
+            "(Eng kichigi esa o‘sish tartibida: $1\\,259$.)"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "raqamlarining o‘rnini almashtirib, eng katta va eng kichik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ba’zi raqamlar yulduzcha bilan almashtirildi. Qaysi juftlikni aniq taqqoslab bo‘lmaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$283{*}{*}$ va $27{*}{*}{*}$"
+            },
+            {
+              "id": "o2",
+              "label": "$9{*}{*}$ va $1{*}{*}{*}{*}$"
+            },
+            {
+              "id": "o3",
+              "label": "$627{*}$ va $6\\,271$"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasini aniq taqqoslab bo‘ladi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $627{*}$ — 6270 dan 6279 gacha bo‘lishi mumkin: 6270 < 6271, 6272 > 6271. Aniq aytib bo‘lmaydi.",
+            "incorrect": "Yana bir bor qarang: $283{*}{*} > 27{*}{*}{*}$: ikkalasi besh xonali, o‘n minglar teng (2), minglar: $8 > 7$."
+          },
+          "solution": [
+            "$283{*}{*} > 27{*}{*}{*}$: ikkalasi besh xonali, o‘n minglar teng (2), minglar: $8 > 7$.",
+            "$9{*}{*} < 1{*}{*}{*}{*}$: raqamlari kam son kichik.",
+            "$627{*}$ — 6270 dan 6279 gacha bo‘lishi mumkin: 6270 < 6271, 6272 > 6271. Aniq aytib bo‘lmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Sonlardagi ba‘zi raqamlar yulduzcha bilan almashtirildi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sayyohlar avtobusi Toshkent – Samarqand – Shahrisabz – Qarshi yo‘lidan yurdi, keyin Qarshidan Samarqand orqali Toshkentga qaytdi. Chizma bo‘yicha avtobus necha kilometr yurgan?",
+          "figure": "p046-1",
+          "answer": {
+            "type": "number",
+            "value": "961"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $310 + 85 + 120 + 136 + 310 = 961$ km.",
+            "incorrect": "Yana bir bor qarang: Toshkent – Samarqand: 310 km; Samarqand – Shahrisabz: 85 km; Shahrisabz – Qarshi: 120 km."
+          },
+          "solution": [
+            "Toshkent – Samarqand: 310 km; Samarqand – Shahrisabz: 85 km; Shahrisabz – Qarshi: 120 km.",
+            "Qaytishda: Qarshi – Samarqand 136 km, Samarqand – Toshkent 310 km.",
+            "$310 + 85 + 120 + 136 + 310 = 961$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Chizma bo‘yicha avtobus necha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "210b3ee9fbad095c6d151bf7cb70e4a134f83ffb48881de87baaebdf0ddca5e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yahyo 5, 6, 7, 8, 9 raqamlaridan raqamlari takrorlanmaydigan besh xonali sonlarni yozib, ularni o‘sish tartibida joylashtirdi. 79 865 dan keyin qaysi son keladi?",
+          "answer": {
+            "type": "number",
+            "value": "85679"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Javob: $85\\,679$.",
+            "incorrect": "Yana bir bor qarang: 79 865 — 7 bilan boshlanadigan sonlarning eng kattasi (qolgan raqamlar kamayish tartibida)."
+          },
+          "solution": [
+            "79 865 — 7 bilan boshlanadigan sonlarning eng kattasi (qolgan raqamlar kamayish tartibida).",
+            "Keyingi son 8 bilan boshlanadigan eng kichik son: qolgan raqamlar 5, 6, 7, 9 o‘sish tartibida.",
+            "Javob: $85\\,679$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Yozuvda 79 865 sonidan keyin qaysi son"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "210b3ee9fbad095c6d151bf7cb70e4a134f83ffb48881de87baaebdf0ddca5e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sayyoh Toshkentdan Samarqandgacha 312 km, Samarqanddan Buxorogacha esa undan 57 km kam yo‘l bosdi. Sayyoh jami necha km yo‘l bosgan?",
+          "answer": {
+            "type": "number",
+            "value": "567"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $312 + 255 = 567$ km.",
+            "incorrect": "Yana bir bor qarang: Samarqand – Buxoro: $312 - 57 = 255$ km."
+          },
+          "solution": [
+            "Samarqand – Buxoro: $312 - 57 = 255$ km.",
+            "Jami: $312 + 255 = 567$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Sayyoh bosib o‘tgan umumiy masofa qancha?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "210b3ee9fbad095c6d151bf7cb70e4a134f83ffb48881de87baaebdf0ddca5e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-14-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sonlarni o‘sish tartibida yozing: 99 998, 315, 3 015, 23 009, 210, 3 150, 100 000.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "210, 315, 3 015, 3 150, 23 009, 99 998, 100 000"
+            },
+            {
+              "id": "o2",
+              "label": "210, 315, 3 150, 3 015, 23 009, 99 998, 100 000"
+            },
+            {
+              "id": "o3",
+              "label": "315, 210, 3 015, 3 150, 23 009, 99 998, 100 000"
+            },
+            {
+              "id": "o4",
+              "label": "210, 315, 3 015, 3 150, 99 998, 23 009, 100 000"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Besh xonalilar: $23\\,009 < 99\\,998$; oxirida olti xonali $100\\,000$.",
+            "incorrect": "Yana bir bor qarang: Uch xonalilar: $210 < 315$."
+          },
+          "solution": [
+            "Uch xonalilar: $210 < 315$.",
+            "To‘rt xonalilar: $3\\,015 < 3\\,150$ (yuzlar: $0 < 1$).",
+            "Besh xonalilar: $23\\,009 < 99\\,998$; oxirida olti xonali $100\\,000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Sonlarni o‘sish tartibida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "210b3ee9fbad095c6d151bf7cb70e4a134f83ffb48881de87baaebdf0ddca5e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            44,
+            45,
+            46
+          ],
+          "page_text_sha256": [
+            "95b5b46e5be099f48f2a44b3c395279a8e145ff0559f4b8156fe2d7db894376c",
+            "f5ce7951c23285f3d9bcee9f5560c58363529aa4e8df243afbe4c07350a71f27",
+            "210b3ee9fbad095c6d151bf7cb70e4a134f83ffb48881de87baaebdf0ddca5e8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
