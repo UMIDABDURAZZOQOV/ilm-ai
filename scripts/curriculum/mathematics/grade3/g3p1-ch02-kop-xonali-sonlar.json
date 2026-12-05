@@ -6153,6 +6153,627 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p1-20-r1",
+      "sequence": 20,
+      "title": "Ko‘p xonali sonlarni qo‘shish va ayirish: tenglamalar va amallar tartibi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p062-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p062-1.webp",
+          "width": 423,
+          "height": 278
+        },
+        {
+          "id": "p062-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p062-2.webp",
+          "width": 904,
+          "height": 349
+        },
+        {
+          "id": "p062-3",
+          "kind": "image",
+          "src": "matematika-3-p1/p062-3.webp",
+          "width": 890,
+          "height": 307
+        },
+        {
+          "id": "p063-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p063-1.webp",
+          "width": 918,
+          "height": 243
+        },
+        {
+          "id": "p064-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p064-1.webp",
+          "width": 845,
+          "height": 131
+        }
+      ],
+      "cards": [
+        {
+          "title": "Amallar tartibi",
+          "body": "Qavssiz ifodada avval ko‘paytirish va bo‘lish, keyin qo‘shish va ayirish chapdan o‘ngga bajariladi. Qavs bo‘lsa, avval qavs ichidagi amallar bajariladi.\n\n$19\\,100 - 5\\,500 : 11 + 14\\,960 = 19\\,100 - 500 + 14\\,960 = 33\\,560$.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Ularni amallar tartibiga ko‘ra hisoblang."
+            }
+          ],
+          "figures": [
+            "p062-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "e8074138fe5e3a37f3f4bcd3248e31bb8b1c72b65240de9c3e9ba1bfddcc5454"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uzunlik birliklari",
+          "body": "1 m $= 10$ dm $= 100$ cm, 1 dm $= 10$ cm.\n\n1 m 6 dm 2 cm $= 100 + 60 + 2 = 162$ cm; 790 cm $= 79$ dm $= 7$ m 9 dm.",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Tasmaning uzunligi 1 m 6 dm 2 cm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "9740a69f3f315ed66c1b68ecef98112cecf6df01fed494295bcd0cb90cfb880d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Rishton hunari",
+          "problem": "Tenglamani yeching: $100\\,000 - y = 45\\,367$. Javob qaysi hunar kartochkasidagi songa teng?",
+          "steps": [
+            "Noma’lum ayriluvchi: $y = 100\\,000 - 45\\,367 = 54\\,633$.",
+            "54 633 — «Kulolchilik» kartochkasida."
+          ],
+          "answer": "$y = 54\\,633$ — kulolchilik",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Tenglamalarni yeching va bu shaharlarga qanday hunar turlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "e8074138fe5e3a37f3f4bcd3248e31bb8b1c72b65240de9c3e9ba1bfddcc5454"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-20-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmga qarang. Marg‘ilon tenglamasini yeching: $x - 36\\,543 = 29\\,700$. Marg‘ilonga qaysi hunar xos?",
+          "figure": "p062-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Zardo‘zlik"
+            },
+            {
+              "id": "o2",
+              "label": "Misgarlik"
+            },
+            {
+              "id": "o3",
+              "label": "Pichoqchilik"
+            },
+            {
+              "id": "o4",
+              "label": "Ipakchilik"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 66 243 — «Ipakchilik» kartochkasida.",
+            "incorrect": "Yana bir bor qarang: Noma’lum kamayuvchi: $x = 29\\,700 + 36\\,543 = 66\\,243$."
+          },
+          "solution": [
+            "Noma’lum kamayuvchi: $x = 29\\,700 + 36\\,543 = 66\\,243$.",
+            "66 243 — «Ipakchilik» kartochkasida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Tenglamalarni yeching va bu shaharlarga qanday hunar turlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "e8074138fe5e3a37f3f4bcd3248e31bb8b1c72b65240de9c3e9ba1bfddcc5454"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi ikkinchi sxemani to‘ldiring va hisoblang: $63\\,000 : 7 - 4\\,935 + 1\\,400 : 20$.",
+          "figure": "p062-3",
+          "answer": {
+            "type": "number",
+            "value": "4135"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyin chapdan o‘ngga: $9\\,000 - 4\\,935 = 4\\,065$, $4\\,065 + 70 = 4\\,135$.",
+            "incorrect": "Yana bir bor qarang: Avval bo‘lish: $63\\,000 : 7 = 9\\,000$, $1\\,400 : 20 = 70$."
+          },
+          "solution": [
+            "Avval bo‘lish: $63\\,000 : 7 = 9\\,000$, $1\\,400 : 20 = 70$.",
+            "Keyin chapdan o‘ngga: $9\\,000 - 4\\,935 = 4\\,065$, $4\\,065 + 70 = 4\\,135$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Ularni amallar tartibiga ko‘ra hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "e8074138fe5e3a37f3f4bcd3248e31bb8b1c72b65240de9c3e9ba1bfddcc5454"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "To‘quvchi ikki bo‘lak shoyi to‘qidi (rasmga qarang). Qaysi bo‘lakning yuzi katta?",
+          "figure": "p063-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Birinchisi (7 m × 5 m): 35 m² > 36 m²"
+            },
+            {
+              "id": "o2",
+              "label": "Yuzalari teng"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkinchisi (6 m × 6 m): 36 m² > 35 m²"
+            },
+            {
+              "id": "o4",
+              "label": "Birinchisi, chunki u uzunroq"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36 > 35$ — ikkinchisi katta.",
+            "incorrect": "Yana bir bor qarang: Birinchi bo‘lak: $7 \\cdot 5 = 35$ m²."
+          },
+          "solution": [
+            "Birinchi bo‘lak: $7 \\cdot 5 = 35$ m².",
+            "Ikkinchi bo‘lak: $6 \\cdot 6 = 36$ m².",
+            "$36 > 35$ — ikkinchisi katta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Qaysi bo‘lakning yuzi katta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "9740a69f3f315ed66c1b68ecef98112cecf6df01fed494295bcd0cb90cfb880d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Fabrikaga 4 kunda 258 ta sayyoh keldi. Birinchi kun 49 nafar, ikkinchi kun birinchi kundan 18 nafar ko‘p, lekin uchinchi kundan 27 nafar kam sayyoh keldi. To‘rtinchi kuni nechta sayyoh kelgan?",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtinchi kun: $258 - 49 - 67 - 94 = 48$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi kun: $49 + 18 = 67$."
+          },
+          "solution": [
+            "Ikkinchi kun: $49 + 18 = 67$.",
+            "Uchinchi kun: $67 + 27 = 94$.",
+            "To‘rtinchi kun: $258 - 49 - 67 - 94 = 48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Fabrikaga to‘rtinchi kuni nechta sayyoh kelgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "9740a69f3f315ed66c1b68ecef98112cecf6df01fed494295bcd0cb90cfb880d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Shoyi dasturxonning uzunligi 2 m 32 cm, eni undan 2 marta kichik. Chetlariga tikish uchun necha santimetr popuk kerak?",
+          "answer": {
+            "type": "number",
+            "value": "696"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perimetr: $2 \\cdot (232 + 116) = 2 \\cdot 348 = 696$ cm = 6 m 96 cm.",
+            "incorrect": "Yana bir bor qarang: Uzunlik: 232 cm, eni: $232 : 2 = 116$ cm."
+          },
+          "solution": [
+            "Uzunlik: 232 cm, eni: $232 : 2 = 116$ cm.",
+            "Perimetr: $2 \\cdot (232 + 116) = 2 \\cdot 348 = 696$ cm = 6 m 96 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Dasturxonning chetlariga tikish uchun necha metr popuk"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "9740a69f3f315ed66c1b68ecef98112cecf6df01fed494295bcd0cb90cfb880d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bo‘sh joylarni to‘ldiring: 456 cm = ... m ... dm ... cm.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "45 m 6 dm 0 cm"
+            },
+            {
+              "id": "o2",
+              "label": "4 m 56 dm 0 cm"
+            },
+            {
+              "id": "o3",
+              "label": "0 m 45 dm 6 cm"
+            },
+            {
+              "id": "o4",
+              "label": "4 m 5 dm 6 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 400 cm = 4 m, 50 cm = 5 dm, 6 cm.",
+            "incorrect": "Yana bir bor qarang: $456 = 400 + 50 + 6$."
+          },
+          "solution": [
+            "$456 = 400 + 50 + 6$.",
+            "400 cm = 4 m, 50 cm = 5 dm, 6 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Bo‘sh joylarni to‘ldiring va daftaringizga ko‘chiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "9740a69f3f315ed66c1b68ecef98112cecf6df01fed494295bcd0cb90cfb880d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ifoda tuzing va hisoblang: 67 va 8 sonlari ko‘paytmasidan 245 ni ayiring.",
+          "answer": {
+            "type": "number",
+            "value": "291"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $67 \\cdot 8 = 536$; $536 - 245 = 291$.",
+            "incorrect": "Yana bir bor qarang: Ifoda: $67 \\cdot 8 - 245$."
+          },
+          "solution": [
+            "Ifoda: $67 \\cdot 8 - 245$.",
+            "$67 \\cdot 8 = 536$; $536 - 245 = 291$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "67 va 8 sonlari ko‘paytmasidan 245 ni ayirish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "9155253a39c13c45c86f78e8d94ec602e6da4f3bd9afc4978045d2b744bd5592"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Naqsh kvadratlar va beshburchaklardan iborat (har biridan kamida bitta). Hammasi bo‘lib 37 ta uchi bor. Naqshda nechta kvadrat bo‘lishi mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Faqat 3 ta"
+            },
+            {
+              "id": "o2",
+              "label": "Faqat 8 ta"
+            },
+            {
+              "id": "o3",
+              "label": "3 ta yoki 8 ta"
+            },
+            {
+              "id": "o4",
+              "label": "5 ta"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Boshqa $b$ (2, 3, 4, 6, 7) uchun $37 - 5b$ 4 ga bo‘linmaydi. Javob: 3 yoki 8 ta kvadrat.",
+            "incorrect": "Yana bir bor qarang: Kvadratda 4 ta, beshburchakda 5 ta uch: $4 \\cdot k + 5 \\cdot b = 37$."
+          },
+          "solution": [
+            "Kvadratda 4 ta, beshburchakda 5 ta uch: $4 \\cdot k + 5 \\cdot b = 37$.",
+            "$b = 1$: $4k = 32$, $k = 8$. $b = 5$: $4k = 12$, $k = 3$.",
+            "Boshqa $b$ (2, 3, 4, 6, 7) uchun $37 - 5b$ 4 ga bo‘linmaydi. Javob: 3 yoki 8 ta kvadrat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Naqshda nechta kvadrat bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "9155253a39c13c45c86f78e8d94ec602e6da4f3bd9afc4978045d2b744bd5592"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodani amallar tartibida hisoblang va natijalarga mos harflarni yozing. «Abr» so‘zi nimani bildiradi?",
+          "figure": "p064-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "BULUT"
+            },
+            {
+              "id": "o2",
+              "label": "TULUB"
+            },
+            {
+              "id": "o3",
+              "label": "BUTUL"
+            },
+            {
+              "id": "o4",
+              "label": "LUBUT"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! B U L U T.",
+            "incorrect": "Yana bir bor qarang: Qavs ichida: $78\\,009 - 77\\,928 = 81$ (B), $81 + 1\\,578 = 1\\,659$ (U)."
+          },
+          "solution": [
+            "Qavs ichida: $78\\,009 - 77\\,928 = 81$ (B), $81 + 1\\,578 = 1\\,659$ (U).",
+            "$9\\,904 - 4\\,539 = 5\\,365$ (L), $5\\,365 - 1\\,659 = 3\\,706$ (U), $3\\,706 - 3\\,679 = 27$ (T).",
+            "B U L U T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Hisoblang va bu nom nimadan kelib chiqqanini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "9155253a39c13c45c86f78e8d94ec602e6da4f3bd9afc4978045d2b744bd5592"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-20-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Xonatlasdan yubka uchun 12 m, nimcha uchun undan 4 marta kam, ko‘ylak uchun esa yubka va nimchaga birgalikda qancha ketsa, shuncha mato kerak. Jami necha metr xonatlas kerak?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $12 + 3 + 15 = 30$ m.",
+            "incorrect": "Yana bir bor qarang: Nimcha: $12 : 4 = 3$ m."
+          },
+          "solution": [
+            "Nimcha: $12 : 4 = 3$ m.",
+            "Ko‘ylak: $12 + 3 = 15$ m.",
+            "Jami: $12 + 3 + 15 = 30$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Bu kiyimlarni tikish uchun jami qancha xonatlas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "9155253a39c13c45c86f78e8d94ec602e6da4f3bd9afc4978045d2b744bd5592"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            62,
+            63,
+            64
+          ],
+          "page_text_sha256": [
+            "e8074138fe5e3a37f3f4bcd3248e31bb8b1c72b65240de9c3e9ba1bfddcc5454",
+            "9740a69f3f315ed66c1b68ecef98112cecf6df01fed494295bcd0cb90cfb880d",
+            "9155253a39c13c45c86f78e8d94ec602e6da4f3bd9afc4978045d2b744bd5592"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
