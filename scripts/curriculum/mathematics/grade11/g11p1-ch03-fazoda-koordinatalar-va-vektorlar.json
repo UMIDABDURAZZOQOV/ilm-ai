@@ -1,0 +1,2140 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 11,
+  "book_id": "math-uz-g11-p1",
+  "chapter": {
+    "id": "math-11-p1-ch03",
+    "order": 3,
+    "title": "Fazoda koordinatalar sistemasi va vektorlar"
+  },
+  "lessons": [
+    {
+      "key": "math-11-p1-16-r1",
+      "sequence": 16,
+      "title": "Fazoda dekart koordinatalari sistemasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p113-bob-rasmi",
+          "kind": "image",
+          "src": "geometriya-11-p1/p113-bob-rasmi.webp",
+          "width": 279,
+          "height": 251
+        },
+        {
+          "id": "p113-koordinata-tekisliklari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p113-koordinata-tekisliklari.webp",
+          "width": 976,
+          "height": 401
+        },
+        {
+          "id": "p114-nuqta-koordinatalari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p114-nuqta-koordinatalari.webp",
+          "width": 1021,
+          "height": 446
+        },
+        {
+          "id": "p114-stanok",
+          "kind": "image",
+          "src": "geometriya-11-p1/p114-stanok.webp",
+          "width": 418,
+          "height": 326
+        },
+        {
+          "id": "p117-koordinata-mashqlari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p117-koordinata-mashqlari.webp",
+          "width": 1014,
+          "height": 354
+        },
+        {
+          "id": "p118-nuqtalar-va-kvadratlar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p118-nuqtalar-va-kvadratlar.webp",
+          "width": 1101,
+          "height": 562
+        },
+        {
+          "id": "p114-masofa",
+          "kind": "image",
+          "src": "geometriya-11-p1/p114-masofa.webp",
+          "width": 440,
+          "height": 303
+        },
+        {
+          "id": "p119-kublar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p119-kublar.webp",
+          "width": 1062,
+          "height": 323
+        },
+        {
+          "id": "p115-sfera",
+          "kind": "image",
+          "src": "geometriya-11-p1/p115-sfera.webp",
+          "width": 409,
+          "height": 381
+        },
+        {
+          "id": "p116-kesma-va-diagonallar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p116-kesma-va-diagonallar.webp",
+          "width": 976,
+          "height": 326
+        },
+        {
+          "id": "p121-beruniy",
+          "kind": "image",
+          "src": "geometriya-11-p1/p121-beruniy.webp",
+          "width": 300,
+          "height": 426
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘qlar va tekisliklar",
+          "body": "Uchta o‘zaro perpendikular o‘q koordinatalar boshida kesishadi. Har bir juft o‘q koordinata tekisligini hosil qiladi.",
+          "figures": [
+            "p113-bob-rasmi",
+            "p113-koordinata-tekisliklari",
+            "p114-nuqta-koordinatalari",
+            "p114-stanok",
+            "p117-koordinata-mashqlari",
+            "p118-nuqtalar-va-kvadratlar"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Koordinatalar tekisliklari fazoni 8 ta oktantaga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "d671e1ecad1ad6160276a744016a3c83875fb5d767745daa10eba25a6c50200d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki nuqta orasidagi masofa",
+          "body": "Mos koordinatalar ayirmalarini kvadratga oshiring, yig‘ing va kvadrat ildiz oling.",
+          "figures": [
+            "p114-masofa",
+            "p119-kublar"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Demak, A va B nuqtalar orasidagi masofa:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "7d3b453b4f6fee77ebcd14db198c30e64a596008f4c836c169014d3988642e37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sfera va shar",
+          "body": "Markazdan masofa radiusga teng bo‘lsa, nuqta sferada yotadi. Shar uchun masofa radiusdan oshmaydi.",
+          "figures": [
+            "p115-sfera"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Sfera va shar tenglamasi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "7d3b453b4f6fee77ebcd14db198c30e64a596008f4c836c169014d3988642e37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesmaning o‘rtasi",
+          "body": "Har bir koordinata ikki uchning mos koordinatalari o‘rtacha qiymatidir.",
+          "figures": [
+            "p116-kesma-va-diagonallar"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Kesma o‘rtasining koordinatalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "527dd341c845b997f73b47aac3d077e49eab83745a2fd319aa29e4217f6d33b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tarixiy ma’lumot",
+          "body": "Beruniy yoritgichlarning osmondagi o‘rnini ikki koordinata bilan tavsiflagan. Ularning bir-birini to‘sishini hisobga olish uchun uchinchi koordinata kerak bo‘lgan.",
+          "figures": [
+            "p121-beruniy"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "Asarning oldingi kitoblarida muallif yoritgichlarning osmondagi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "eb65261fa0e8df0d515f76e5c6b1177b81461e1686e0c09c3894f66a20579958"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Perimetr",
+          "problem": "$A(9;3;-5)$, $B(2;10;-5)$ va $C(2;3;2)$ uchli uchburchak perimetrini toping.",
+          "steps": [
+            "$AB=\\sqrt{49+49}=7\\sqrt2$.",
+            "$AC=BC=7\\sqrt2$, chunki har safar ayirmalar moduli $7$, $7$ va $0$."
+          ],
+          "answer": "$21\\sqrt2$",
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "uchburchakning perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "527dd341c845b997f73b47aac3d077e49eab83745a2fd319aa29e4217f6d33b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir xil koordinatalar",
+          "problem": "$A(0;0;0)$ va $B(2;2;2)$ kesmasining o‘rtasini toping.",
+          "steps": [
+            "Mos koordinatalarni qo‘shing: $2$, $2$, $2$.",
+            "Har birini ikkiga bo‘ling."
+          ],
+          "answer": "$(1;1;1)$",
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "AB kesma o‘rtasining koordinatalarini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "8e83f22bed88894a367c7717521320dc50b19c5cfaefc26239bd7660eaac2dba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$A(2;0;-3)$ va $B(3;4;0)$ orasidagi masofani tanlang.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\sqrt{26}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\sqrt{24}$"
+            },
+            {
+              "id": "o3",
+              "label": "$8$"
+            }
+          ],
+          "feedback": {
+            "correct": "$\\sqrt{1+16+9}=\\sqrt{26}$.",
+            "incorrect": "Ayirmalar $1$, $4$ va $3$."
+          },
+          "solution": [
+            "Ayirmalar $1$, $4$ va $3$.",
+            "$\\sqrt{1+16+9}=\\sqrt{26}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "nuqtalar orasidagi masofani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "1f64c74a1598a902b603ddc314c22160d7d77c4c86489b8cbdd1be4376b2e24f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$M(2;-3;1)$ dan $Oxz$ tekisligigacha masofani toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "Masofa $|-3|=3$.",
+            "incorrect": "Tekislikda $y=0$."
+          },
+          "solution": [
+            "Tekislikda $y=0$.",
+            "Masofa $|-3|=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "nuqtadan koordinata tekisliklarigacha bo‘lgan masofalarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "1f64c74a1598a902b603ddc314c22160d7d77c4c86489b8cbdd1be4376b2e24f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-16-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$M(2;-3;1)$ dan $Oxy$ tekisligigacha masofani toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "Masofa $|1|=1$.",
+            "incorrect": "Tekislikda $z=0$."
+          },
+          "solution": [
+            "Tekislikda $z=0$.",
+            "Masofa $|1|=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "nuqtadan koordinata tekisliklarigacha bo‘lgan masofalarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "1f64c74a1598a902b603ddc314c22160d7d77c4c86489b8cbdd1be4376b2e24f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-1;0;0)$ va $B(1;2;0)$ kesmasi o‘rtasining $y$ koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "$(0+2)/2=1$.",
+            "incorrect": "$y$ koordinatalarini qo‘shing."
+          },
+          "solution": [
+            "$y$ koordinatalarini qo‘shing.",
+            "$(0+2)/2=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "AB kesma o‘rtasining koordinatalarini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "8e83f22bed88894a367c7717521320dc50b19c5cfaefc26239bd7660eaac2dba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-2;4;2)$ va $B(2;-4;2)$ kesmasi o‘rtasining $z$ koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "$(2+2)/2=2$.",
+            "incorrect": "Ikkala uchda ham $z=2$."
+          },
+          "solution": [
+            "Ikkala uchda ham $z=2$.",
+            "$(2+2)/2=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "AB kesma o‘rtasining koordinatalarini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "8e83f22bed88894a367c7717521320dc50b19c5cfaefc26239bd7660eaac2dba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-16-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Markazi $O$ va radiusi $5$ bo‘lgan shar tenglamasini tanlang.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$x^2+y^2+z^2=25$"
+            },
+            {
+              "id": "o3",
+              "label": "$x^2+y^2+z^2\\le5$"
+            },
+            {
+              "id": "o1",
+              "label": "$x^2+y^2+z^2\\le25$"
+            }
+          ],
+          "feedback": {
+            "correct": "Kvadratlar yig‘indisi $25$ dan oshmaydi.",
+            "incorrect": "Markazdan masofa $5$ dan oshmaydi."
+          },
+          "solution": [
+            "Markazdan masofa $5$ dan oshmaydi.",
+            "Kvadratlar yig‘indisi $25$ dan oshmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "radiusi 5 ga teng bo‘lgan sfera va shar tenglamalarini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "1f64c74a1598a902b603ddc314c22160d7d77c4c86489b8cbdd1be4376b2e24f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p1",
+          "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+          "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+          "pdf_pages": [
+            113,
+            115,
+            116,
+            119,
+            120,
+            121
+          ],
+          "page_text_sha256": [
+            "d671e1ecad1ad6160276a744016a3c83875fb5d767745daa10eba25a6c50200d",
+            "7d3b453b4f6fee77ebcd14db198c30e64a596008f4c836c169014d3988642e37",
+            "527dd341c845b997f73b47aac3d077e49eab83745a2fd319aa29e4217f6d33b3",
+            "1f64c74a1598a902b603ddc314c22160d7d77c4c86489b8cbdd1be4376b2e24f",
+            "8e83f22bed88894a367c7717521320dc50b19c5cfaefc26239bd7660eaac2dba",
+            "eb65261fa0e8df0d515f76e5c6b1177b81461e1686e0c09c3894f66a20579958"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p1-17-r1",
+      "sequence": 17,
+      "title": "Fazoda vektorlar va ular ustida amallar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p122-vektorlar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p122-vektorlar.webp",
+          "width": 1090,
+          "height": 420
+        },
+        {
+          "id": "p129-vektor-koordinatalari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p129-vektor-koordinatalari.webp",
+          "width": 412,
+          "height": 339
+        },
+        {
+          "id": "p123-vektorlar-yigindisi",
+          "kind": "image",
+          "src": "geometriya-11-p1/p123-vektorlar-yigindisi.webp",
+          "width": 1106,
+          "height": 315
+        },
+        {
+          "id": "p124-qoshish-qoidalari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p124-qoshish-qoidalari.webp",
+          "width": 1096,
+          "height": 226
+        },
+        {
+          "id": "p124-kopaytma-kollinear",
+          "kind": "image",
+          "src": "geometriya-11-p1/p124-kopaytma-kollinear.webp",
+          "width": 1048,
+          "height": 245
+        },
+        {
+          "id": "p130-yigindi-mashqi",
+          "kind": "image",
+          "src": "geometriya-11-p1/p130-yigindi-mashqi.webp",
+          "width": 1085,
+          "height": 256
+        },
+        {
+          "id": "p133-ortalar-va-tetraedr",
+          "kind": "image",
+          "src": "geometriya-11-p1/p133-ortalar-va-tetraedr.webp",
+          "width": 845,
+          "height": 304
+        },
+        {
+          "id": "p125-komplanar-vektorlar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p125-komplanar-vektorlar.webp",
+          "width": 1084,
+          "height": 270
+        },
+        {
+          "id": "p126-ortlar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p126-ortlar.webp",
+          "width": 798,
+          "height": 339
+        },
+        {
+          "id": "p130-kub-vektorlari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p130-kub-vektorlari.webp",
+          "width": 326,
+          "height": 287
+        },
+        {
+          "id": "p131-vektor-mashqlari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p131-vektor-mashqlari.webp",
+          "width": 1065,
+          "height": 345
+        },
+        {
+          "id": "p126-burchak-va-ish",
+          "kind": "image",
+          "src": "geometriya-11-p1/p126-burchak-va-ish.webp",
+          "width": 1107,
+          "height": 248
+        },
+        {
+          "id": "p127-vektor-burchagi",
+          "kind": "image",
+          "src": "geometriya-11-p1/p127-vektor-burchagi.webp",
+          "width": 406,
+          "height": 268
+        },
+        {
+          "id": "p131-tetraedr-va-kuchlar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p131-tetraedr-va-kuchlar.webp",
+          "width": 1087,
+          "height": 270
+        }
+      ],
+      "cards": [
+        {
+          "title": "Vektor koordinatalari",
+          "body": "Oxirgi nuqta koordinatalaridan bosh nuqtaning mos koordinatalarini ayiring.",
+          "figures": [
+            "p122-vektorlar",
+            "p129-vektor-koordinatalari"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "Fazoda vektor deb yo‘naltirilgan kesmaga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "d9ec6996040924013da45e954fb66605b91b6ee14b602a35f0be5acacbe00236"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yig‘indi va songa ko‘paytma",
+          "body": "Vektorlar yig‘indisida mos koordinatalarni qo‘shing. Songa ko‘paytirishda har bir koordinatani shu songa ko‘paytiring.",
+          "figures": [
+            "p123-vektorlar-yigindisi",
+            "p124-qoshish-qoidalari",
+            "p124-kopaytma-kollinear",
+            "p130-yigindi-mashqi",
+            "p133-ortalar-va-tetraedr"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "Vektorlarni qo‘shishning uchburchak qoidasi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "e2cf01dcbdd2623bb58a3a3fc7be6e80465931a7f334ff463b1a436788d284c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kollinear va komplanar vektorlar",
+          "body": "Noldan farqli kollinear vektorlardan biri ikkinchisining sonli ko‘paytmasi. Bitta yoki parallel tekisliklarda yotuvchi vektorlar komplanar deyiladi.",
+          "figures": [
+            "p125-komplanar-vektorlar",
+            "p126-ortlar",
+            "p130-kub-vektorlari",
+            "p131-vektor-mashqlari"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "Bitta tekislikda yoki parallel tekisliklarda yotuvchi vektorlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "0a0ebaac145280daadaeb499e870b502c3d81ed8e8b398a7c859f79112ba0204"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Skalar ko‘paytma",
+          "body": "Mos koordinatalar ko‘paytmalarini qo‘shing. Ikki noldan farqli vektor perpendikular bo‘lsa, natija nolga teng.",
+          "figures": [
+            "p126-burchak-va-ish",
+            "p127-vektor-burchagi",
+            "p131-tetraedr-va-kuchlar"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "ular orasidagi burchak kosinusi ko‘paytmasiga aytiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "0e0ff513a3054b792a343c538d85ad54836f56bf148d52778362f56c6c4ca8e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Teng vektorlar",
+          "problem": "$A(2;7;-3)$, $B(1;0;3)$, $C(-3;-4;5)$ va $D(-2;3;-1)$ berilgan. $\\vec{AB}$ va $\\vec{DC}$ ni solishtiring.",
+          "steps": [
+            "$\\vec{AB}=(-1;-7;6)$.",
+            "$\\vec{DC}=(-1;-7;6)$."
+          ],
+          "answer": "Vektorlar teng.",
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Teng vektorlarning mos koordinatalari teng bo‘ladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "b27e9fb26da04a0bcfa81adc355decf524e9c5a6eba9ca945b964754ad284f3b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Perpendikular vektorlar",
+          "problem": "$a=(1;2;0)$ va $b=(1;-1/2;0)$ orasidagi burchakni toping.",
+          "steps": [
+            "$a\\cdot b=1-1=0$.",
+            "Ikkala vektor ham noldan farqli, demak perpendikular."
+          ],
+          "answer": "$90^\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 128,
+              "quote": "vektorlar orasidagi burchakni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                128
+              ],
+              "page_text_sha256": [
+                "363b8246d04e06516cb5a78b4f815d6994e6f550958e9d78108844d0a6b1e0d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p1-17-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a=(1;-1;1)$ va $b=(0;2;-4)$ ning skalar ko‘paytmasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-6"
+          },
+          "feedback": {
+            "correct": "$0-2-4=-6$.",
+            "incorrect": "$1\\cdot0+(-1)\\cdot2+1\\cdot(-4)$."
+          },
+          "solution": [
+            "$1\\cdot0+(-1)\\cdot2+1\\cdot(-4)$.",
+            "$0-2-4=-6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "vektorlarning skalar ko‘paytmasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "89bce455a5f4b9857001e9b4c0768bd83a76f70698ecf04a48982956b75c9637"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-17-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$c=(2;3;-1)$ va $d=(1;2;5)$ ning skalar ko‘paytmasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "$2+6-5=3$.",
+            "incorrect": "Mos koordinatalarni ko‘paytiring."
+          },
+          "solution": [
+            "Mos koordinatalarni ko‘paytiring.",
+            "$2+6-5=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "vektorlarning skalar ko‘paytmasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "89bce455a5f4b9857001e9b4c0768bd83a76f70698ecf04a48982956b75c9637"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-17-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a=(2;-1;3)$ va $b=(1;3;n)$ perpendikular bo‘lishi uchun $n$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/3"
+          },
+          "feedback": {
+            "correct": "$n=1/3$.",
+            "incorrect": "$2-3+3n=0$."
+          },
+          "solution": [
+            "$2-3+3n=0$.",
+            "$n=1/3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "vektorlar perpendikular bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "89bce455a5f4b9857001e9b4c0768bd83a76f70698ecf04a48982956b75c9637"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-17-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Skalar ko‘paytmasi $1/2$ bo‘lgan ikki birlik vektor orasidagi burchakni tanlang.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$30^\\circ$"
+            },
+            {
+              "id": "o3",
+              "label": "$120^\\circ$"
+            },
+            {
+              "id": "o1",
+              "label": "$60^\\circ$"
+            }
+          ],
+          "feedback": {
+            "correct": "$\\cos60^\\circ=1/2$.",
+            "incorrect": "Ikki birlik vektor uchun skalar ko‘paytma burchak kosinusiga teng."
+          },
+          "solution": [
+            "Ikki birlik vektor uchun skalar ko‘paytma burchak kosinusiga teng.",
+            "$\\cos60^\\circ=1/2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "birlik vektorlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "1082d7abd4b3946417da3e1a845b67627a0bbe67fdc6b3f2d053c8a91698eafd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-17-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Skalar ko‘paytmasi nol bo‘lgan ikki birlik vektor orasidagi burchak necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "Nol skalar ko‘paytma $90^\\circ$ burchakni beradi.",
+            "incorrect": "Birlik vektorlar noldan farqli."
+          },
+          "solution": [
+            "Birlik vektorlar noldan farqli.",
+            "Nol skalar ko‘paytma $90^\\circ$ burchakni beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "birlik vektorlar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "1082d7abd4b3946417da3e1a845b67627a0bbe67fdc6b3f2d053c8a91698eafd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-17-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "20 N kuch siljish bilan $30^\\circ$ burchak tashkil etadi. Jism 3 m siljisa, ish qancha?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$30$ J"
+            },
+            {
+              "id": "o3",
+              "label": "$60$ J"
+            },
+            {
+              "id": "o1",
+              "label": "$30\\sqrt3$ J"
+            }
+          ],
+          "feedback": {
+            "correct": "$A=20\\cdot3\\cdot\\sqrt3/2=30\\sqrt3$ J.",
+            "incorrect": "$A=Fs\\cos\\varphi$."
+          },
+          "solution": [
+            "$A=Fs\\cos\\varphi$.",
+            "$A=20\\cdot3\\cdot\\sqrt3/2=30\\sqrt3$ J."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "Bu holatda bajarilgan ishni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "89bce455a5f4b9857001e9b4c0768bd83a76f70698ecf04a48982956b75c9637"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p1",
+          "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+          "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+          "pdf_pages": [
+            122,
+            123,
+            124,
+            125,
+            126,
+            128,
+            131,
+            132
+          ],
+          "page_text_sha256": [
+            "d9ec6996040924013da45e954fb66605b91b6ee14b602a35f0be5acacbe00236",
+            "b27e9fb26da04a0bcfa81adc355decf524e9c5a6eba9ca945b964754ad284f3b",
+            "e2cf01dcbdd2623bb58a3a3fc7be6e80465931a7f334ff463b1a436788d284c0",
+            "0a0ebaac145280daadaeb499e870b502c3d81ed8e8b398a7c859f79112ba0204",
+            "0e0ff513a3054b792a343c538d85ad54836f56bf148d52778362f56c6c4ca8e7",
+            "363b8246d04e06516cb5a78b4f815d6994e6f550958e9d78108844d0a6b1e0d3",
+            "1082d7abd4b3946417da3e1a845b67627a0bbe67fdc6b3f2d053c8a91698eafd",
+            "89bce455a5f4b9857001e9b4c0768bd83a76f70698ecf04a48982956b75c9637"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p1-18-r1",
+      "sequence": 18,
+      "title": "Fazoda almashtirishlar va o‘xshashlik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p134-parallel-kochirish",
+          "kind": "image",
+          "src": "geometriya-11-p1/p134-parallel-kochirish.webp",
+          "width": 1103,
+          "height": 292
+        },
+        {
+          "id": "p135-markaziy-simmetriya",
+          "kind": "image",
+          "src": "geometriya-11-p1/p135-markaziy-simmetriya.webp",
+          "width": 1087,
+          "height": 306
+        },
+        {
+          "id": "p135-simmetrik-parallelepipedlar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p135-simmetrik-parallelepipedlar.webp",
+          "width": 1090,
+          "height": 261
+        },
+        {
+          "id": "p140-simmetriya-markazlari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p140-simmetriya-markazlari.webp",
+          "width": 1085,
+          "height": 220
+        },
+        {
+          "id": "p135-tekislik-simmetriyasi",
+          "kind": "image",
+          "src": "geometriya-11-p1/p135-tekislik-simmetriyasi.webp",
+          "width": 1089,
+          "height": 312
+        },
+        {
+          "id": "p137-tabiatdagi-simmetriya",
+          "kind": "image",
+          "src": "geometriya-11-p1/p137-tabiatdagi-simmetriya.webp",
+          "width": 1095,
+          "height": 1012
+        },
+        {
+          "id": "p136-burish",
+          "kind": "image",
+          "src": "geometriya-11-p1/p136-burish.webp",
+          "width": 1034,
+          "height": 275
+        },
+        {
+          "id": "p136-kubni-burish",
+          "kind": "image",
+          "src": "geometriya-11-p1/p136-kubni-burish.webp",
+          "width": 359,
+          "height": 254
+        },
+        {
+          "id": "p138-oxshash-shakllar",
+          "kind": "image",
+          "src": "geometriya-11-p1/p138-oxshash-shakllar.webp",
+          "width": 1095,
+          "height": 271
+        },
+        {
+          "id": "p139-gomotetiya",
+          "kind": "image",
+          "src": "geometriya-11-p1/p139-gomotetiya.webp",
+          "width": 1120,
+          "height": 284
+        }
+      ],
+      "cards": [
+        {
+          "title": "Parallel ko‘chirish",
+          "body": "Vektorning har bir koordinatasini nuqtaning mos koordinatasiga qo‘shing.",
+          "figures": [
+            "p134-parallel-kochirish"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "Bu tengliklar parallel ko‘chirish formulalari deb ataladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "81a9262718acce11ef12c85c5a1434f38b4c90823805dfa6cb28c2a3560e6c40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Markaziy simmetriya",
+          "body": "Simmetriya markazi nuqta va uning aksini tutashtiruvchi kesmaning o‘rtasi.",
+          "figures": [
+            "p135-markaziy-simmetriya",
+            "p135-simmetrik-parallelepipedlar",
+            "p140-simmetriya-markazlari"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "nisbatan markaziy simmetrik shakldir."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "13bc1ce66294c6fdbd46638d23ace881efa1f3328fc57c0dbffed9927924792b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tekislikka nisbatan simmetriya",
+          "body": "Simmetriya tekisligi asl nuqta bilan aksini tutashtirgan kesmaga perpendikular va uni teng ikkiga bo‘ladi.",
+          "figures": [
+            "p135-tekislik-simmetriyasi",
+            "p137-tabiatdagi-simmetriya"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "Tekislikka nisbatan simmetriya — harakatdir."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "13bc1ce66294c6fdbd46638d23ace881efa1f3328fc57c0dbffed9927924792b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘qqa nisbatan simmetriya",
+          "body": "O‘qqa nisbatan simmetriya shu o‘q atrofida $180^\\circ$ burishdir.",
+          "figures": [
+            "p136-burish",
+            "p136-kubni-burish"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "Shaklning simmetriya markazi, o‘qi, tekisligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "1a5ee21052f5b73daa4de2870e7bd190a7fa49a6d7c1fcf5f1fd00275935f0a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gomotetiya",
+          "body": "Markazdan nuqtaga yo‘nalgan vektor $k$ ga ko‘payadi. Mos kesmalar uzunliklari $|k|$ marta o‘zgaradi.",
+          "figures": [
+            "p138-oxshash-shakllar",
+            "p139-gomotetiya"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "gomotetiya koeffitsiyenti deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "58d2134f7072f42371ac6b407700f19f92c05938e52a05c729178aa3ccd5c8d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Vektor bo‘yicha ko‘chirish",
+          "problem": "$P(-2;4;6)$ ni $(3;2;5)$ vektor bo‘yicha ko‘chiring.",
+          "steps": [
+            "Mos koordinatalarni qo‘shing.",
+            "$(-2+3;4+2;6+5)=(1;6;11)$."
+          ],
+          "answer": "$(1;6;11)$",
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "nuqta qaysi nuqtaga ko‘chadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "81a9262718acce11ef12c85c5a1434f38b4c90823805dfa6cb28c2a3560e6c40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Markazga nisbatan aks",
+          "problem": "$A(1;2;3)$ ni $O(2;4;6)$ ga nisbatan akslantiring.",
+          "steps": [
+            "$O$ nuqta $AA_1$ kesmaning o‘rtasi.",
+            "$A_1=(4-1;8-2;12-3)=(3;6;9)$."
+          ],
+          "answer": "$(3;6;9)$",
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "nuqta qaysi nuqtaga o‘tadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "13bc1ce66294c6fdbd46638d23ace881efa1f3328fc57c0dbffed9927924792b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p1-18-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$(3;-2;3)$ nuqta $(-2;1;4)$ bo‘yicha qayerga ko‘chadi?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(1;-1;7)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(5;-3;-1)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(1;-3;7)$"
+            }
+          ],
+          "feedback": {
+            "correct": "$(3-2;-2+1;3+4)=(1;-1;7)$.",
+            "incorrect": "Mos koordinatalarni qo‘shing."
+          },
+          "solution": [
+            "Mos koordinatalarni qo‘shing.",
+            "$(3-2;-2+1;3+4)=(1;-1;7)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "nuqta qaysi nuqtaga ko‘chadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "c1803d3afd7665711d8189dc9c37952aba4f75cc36836fd03db85bd360bdf292"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(0;2;-3)$ nuqta $(-2;1;4)$ bo‘yicha ko‘chiriladi. Yangi $z$ koordinatani toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "$-3+4=1$.",
+            "incorrect": "$z$ ga vektorning uchinchi koordinatasini qo‘shing."
+          },
+          "solution": [
+            "$z$ ga vektorning uchinchi koordinatasini qo‘shing.",
+            "$-3+4=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "nuqta qaysi nuqtaga ko‘chadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "c1803d3afd7665711d8189dc9c37952aba4f75cc36836fd03db85bd360bdf292"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-18-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(4;2;-3)$ nuqta $O(-2;3;-1)$ ga nisbatan akslantiriladi. Yangi $x$ koordinatani toping.",
+          "answer": {
+            "type": "number",
+            "value": "-8"
+          },
+          "feedback": {
+            "correct": "$-2=(4+x)/2$ dan $x=-8$.",
+            "incorrect": "$O$ ikki nuqtaning o‘rtasi."
+          },
+          "solution": [
+            "$O$ ikki nuqtaning o‘rtasi.",
+            "$-2=(4+x)/2$ dan $x=-8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "nuqta qaysi nuqtaga o‘tadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "c1803d3afd7665711d8189dc9c37952aba4f75cc36836fd03db85bd360bdf292"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-18-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(2;4;-1)$ nuqta $(2;-4;-1)$ ga akslandi. Simmetriya tekisligi qaysi?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$Oxy$"
+            },
+            {
+              "id": "o3",
+              "label": "$Oyz$"
+            },
+            {
+              "id": "o1",
+              "label": "$Oxz$"
+            }
+          ],
+          "feedback": {
+            "correct": "$y=0$ tekisligi $Oxz$.",
+            "incorrect": "Faqat $y$ ishorasi o‘zgardi."
+          },
+          "solution": [
+            "Faqat $y$ ishorasi o‘zgardi.",
+            "$y=0$ tekisligi $Oxz$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Akslantirish qaysi koordinata tekisligiga nis- batan amalga oshirilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "af80703c05e64adabf119c05e66c331dea55b71a03a37a610ee617e2f29336ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qirrasi 12 cm tetraedr $k=-4$ gomotetiyada o‘tadigan tetraedr qirrasi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "$12\\cdot4=48$.",
+            "incorrect": "Uzunlik $|k|$ marta o‘zgaradi."
+          },
+          "solution": [
+            "Uzunlik $|k|$ marta o‘zgaradi.",
+            "$12\\cdot4=48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Muntazam tetraedr qirrasining uzunligi 12 cm ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "eec95e8651e68436f62483a8636db2bd22729a83577e76012e9c2c66977530e1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qirrasi 12 cm tetraedr uchun $k=-1/3$ gomotetiyada hosil bo‘lgan qirra necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "$12/3=4$.",
+            "incorrect": "Koeffitsiyent moduli $1/3$."
+          },
+          "solution": [
+            "Koeffitsiyent moduli $1/3$.",
+            "$12/3=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Muntazam tetraedr qirrasining uzunligi 12 cm ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "eec95e8651e68436f62483a8636db2bd22729a83577e76012e9c2c66977530e1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p1",
+          "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+          "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+          "pdf_pages": [
+            134,
+            135,
+            136,
+            138,
+            139,
+            140,
+            141
+          ],
+          "page_text_sha256": [
+            "81a9262718acce11ef12c85c5a1434f38b4c90823805dfa6cb28c2a3560e6c40",
+            "13bc1ce66294c6fdbd46638d23ace881efa1f3328fc57c0dbffed9927924792b",
+            "1a5ee21052f5b73daa4de2870e7bd190a7fa49a6d7c1fcf5f1fd00275935f0a0",
+            "58d2134f7072f42371ac6b407700f19f92c05938e52a05c729178aa3ccd5c8d4",
+            "c1803d3afd7665711d8189dc9c37952aba4f75cc36836fd03db85bd360bdf292",
+            "af80703c05e64adabf119c05e66c331dea55b71a03a37a610ee617e2f29336ad",
+            "eec95e8651e68436f62483a8636db2bd22729a83577e76012e9c2c66977530e1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p1-19-r1",
+      "sequence": 19,
+      "title": "Bobni takrorlashga doir amaliy mashqlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p142-takrorlash-chizmalari",
+          "kind": "image",
+          "src": "geometriya-11-p1/p142-takrorlash-chizmalari.webp",
+          "width": 1115,
+          "height": 298
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘qqacha masofa",
+          "body": "$Oz$ o‘qigacha masofa $\\sqrt{x^2+y^2}$ ga teng.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "nuqtadan Oz o‘qigacha bo‘lgan masofani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "a072ccd69dab1723f2e867c43e51e803dc4a03ba87166b9b7187e2d912b33b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Komplanarlik",
+          "body": "Umumiy boshli ikki vektor aniqlagan tekislikda uchinchi vektorning oxiri yotmasa, vektorlar komplanar emas.",
+          "figures": [
+            "p142-takrorlash-chizmalari"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "B nuqta AOC tekislikda yotmaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "a072ccd69dab1723f2e867c43e51e803dc4a03ba87166b9b7187e2d912b33b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kollinearlik",
+          "body": "Kollinear noldan farqli vektorlarni bog‘lovchi ko‘paytuvchi barcha koordinatalar uchun bir xil.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "m ning qaysi qiymatida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "a072ccd69dab1723f2e867c43e51e803dc4a03ba87166b9b7187e2d912b33b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Eng yaqin nuqta",
+          "problem": "$A(3;4;-3)$ dan $Oz$ o‘qigacha masofani toping.",
+          "steps": [
+            "Eng yaqin nuqta $(0;0;-3)$.",
+            "Masofa $\\sqrt{3^2+4^2}=5$."
+          ],
+          "answer": "$5$",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "nuqtadan Oz o‘qigacha bo‘lgan masofani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "a072ccd69dab1723f2e867c43e51e803dc4a03ba87166b9b7187e2d912b33b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nol skalar ko‘paytma",
+          "problem": "$a=(1;m;-2)$ va $b=(m;3;-4)$ perpendikular bo‘lishi uchun $m$ ni toping.",
+          "steps": [
+            "$a\\cdot b=m+3m+8$.",
+            "$4m+8=0$."
+          ],
+          "answer": "$-2$",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "vektorlar perpendikular bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "16afe2130ce2b0d38fdf1e1bdba0d5b18d4f75fd0c86be292b13671dc7039227"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p1-19-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$(1;2;3)$ nuqtaning $Oxy$ ga nisbatan aksini tanlang.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(1;2;-3)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(-1;-2;3)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(1;-2;3)$"
+            }
+          ],
+          "feedback": {
+            "correct": "Faqat $z$ ishorasi o‘zgaradi.",
+            "incorrect": "$Oxy$ da $z=0$."
+          },
+          "solution": [
+            "$Oxy$ da $z=0$.",
+            "Faqat $z$ ishorasi o‘zgaradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Oxy tekisligiga nisbatan (1; 2; 3) nuqtaga simmetrik bo‘lgan nuqtani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "16afe2130ce2b0d38fdf1e1bdba0d5b18d4f75fd0c86be292b13671dc7039227"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-19-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a=(m;4;-3)$ va $b=(4;8;-6)$ kollinear bo‘lishi uchun $m$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "$4=2m$ dan $m=2$.",
+            "incorrect": "Ikkinchi va uchinchi koordinatalar $b=2a$ ekanini ko‘rsatadi."
+          },
+          "solution": [
+            "Ikkinchi va uchinchi koordinatalar $b=2a$ ekanini ko‘rsatadi.",
+            "$4=2m$ dan $m=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "m ning qaysi qiymatida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "a072ccd69dab1723f2e867c43e51e803dc4a03ba87166b9b7187e2d912b33b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-19-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a=(2;-3;4)$ va $b=(-2;-3;1)$ ning skalar ko‘paytmasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "$-4+9+4=9$.",
+            "incorrect": "Mos koordinatalarni ko‘paytiring."
+          },
+          "solution": [
+            "Mos koordinatalarni ko‘paytiring.",
+            "$-4+9+4=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "vektorlarning skalar ko‘paytmasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "16afe2130ce2b0d38fdf1e1bdba0d5b18d4f75fd0c86be292b13671dc7039227"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$m=(-1;5;3)$ va $n=(2;-2;4)$ ning skalar ko‘paytmasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "$-2-10+12=0$.",
+            "incorrect": "Mos koordinatalarni ko‘paytiring."
+          },
+          "solution": [
+            "Mos koordinatalarni ko‘paytiring.",
+            "$-2-10+12=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "vektorlarning skalar ko‘paytmasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "16afe2130ce2b0d38fdf1e1bdba0d5b18d4f75fd0c86be292b13671dc7039227"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$B(-3;2;-5)$ nuqta $Oxz$ tekisligidan necha birlik uzoqda?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "Masofa $|2|=2$.",
+            "incorrect": "Bu tekislikda $y=0$."
+          },
+          "solution": [
+            "Bu tekislikda $y=0$.",
+            "Masofa $|2|=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "nuqta Oxz tekislikdan qanday masofada yotibdi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "de55fa4fdad59487d99f4b4e6e1e658a53ff490a5b7eabd5b868f07d82e7fd36"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p1-19-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\vec{CD}+\\vec{DE}+\\vec{EF}$ yig‘indisini tanlang.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$\\vec{DF}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\vec{CE}$"
+            },
+            {
+              "id": "o1",
+              "label": "$\\vec{CF}$"
+            }
+          ],
+          "feedback": {
+            "correct": "$\\vec{CE}+\\vec{EF}=\\vec{CF}$.",
+            "incorrect": "Birinchi ikki vektor yig‘indisi $\\vec{CE}$."
+          },
+          "solution": [
+            "Birinchi ikki vektor yig‘indisi $\\vec{CE}$.",
+            "$\\vec{CE}+\\vec{EF}=\\vec{CF}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "vektorlar yig‘indisini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p1",
+              "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+              "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "a072ccd69dab1723f2e867c43e51e803dc4a03ba87166b9b7187e2d912b33b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p1",
+          "file_name": "matematika-11-sinf-1-qism-infoedu.pdf",
+          "sha256": "a8b3018845fdf34574cb18ec834ed5cb81e6269df96bf63d94757d84ec36d858",
+          "pdf_pages": [
+            142,
+            143,
+            145
+          ],
+          "page_text_sha256": [
+            "a072ccd69dab1723f2e867c43e51e803dc4a03ba87166b9b7187e2d912b33b33",
+            "de55fa4fdad59487d99f4b4e6e1e658a53ff490a5b7eabd5b868f07d82e7fd36",
+            "16afe2130ce2b0d38fdf1e1bdba0d5b18d4f75fd0c86be292b13671dc7039227"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

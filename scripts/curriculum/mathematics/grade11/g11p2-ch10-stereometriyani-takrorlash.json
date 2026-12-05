@@ -1,0 +1,547 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 11,
+  "book_id": "math-uz-g11-p2",
+  "chapter": {
+    "id": "math-11-p2-ch10",
+    "order": 10,
+    "title": "Takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-11-p2-21-r1",
+      "sequence": 21,
+      "title": "Stereometriyani takrorlashga doir test topshiriqlari",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Koordinatalar va vektorlar",
+          "body": "Vektorlarni qo‘shishda mos koordinatalarni qo‘shing. Skalar ko‘paytma uchun mos koordinatalarni ko‘paytirib, natijalarni qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "vektorlarning skalar ko‘paytmasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "fd30444d87112563beb4fe1f331741f9c3e3155d75b3dda12ceae210f6f3e1fd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Prizma va parallelepiped",
+          "body": "To‘g‘ri burchakli parallelepiped diagonal kesimining tomonlari asos diagonali va balandlikdan iborat. Prizma hajmi asos yuzining balandlikka ko‘paytmasi.",
+          "evidence": [
+            {
+              "pdf_page": 178,
+              "quote": "Diagonal kesimining yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                178
+              ],
+              "page_text_sha256": [
+                "d902f385f37dab8fac2c04ceb5ba646ba73009e3f064878387a4f5574d35f468"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylanish jismlari",
+          "body": "Konus yoyilmasida sektor yoyi asos aylanasining uzunligiga teng. Konus hajmi $\\frac13\\pi r^2H$, silindr hajmi $\\pi r^2H$.",
+          "evidence": [
+            {
+              "pdf_page": 187,
+              "quote": "Konus asosining diametrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                187
+              ],
+              "page_text_sha256": [
+                "fba7c4e065136c364bedc5c11a70bc75753ba8295ab6ad67670ad3bf3f7946c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sharning tekislik bilan kesimi",
+          "body": "Kesim radiusi $r$, shar radiusi $R$, markazdan tekislikkacha masofa $d$ bo‘lsa, $r^2+d^2=R^2$.",
+          "evidence": [
+            {
+              "pdf_page": 186,
+              "quote": "Sharning markazidan qanday masofada o‘tkazilgan tekislik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                186
+              ],
+              "page_text_sha256": [
+                "44fdc157e5e7fe18f60bd54a340734a920c0bf895680b0b2c97c0c35d9537eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Fazoda ikki nuqta orasidagi masofa",
+          "problem": "$M(3;-2;0)$ va $N(-1;1;12)$ orasidagi masofani toping.",
+          "steps": [
+            "Mos koordinatalar ayirmalari $-4$, $3$ va $12$.",
+            "$MN=\\sqrt{(-4)^2+3^2+12^2}=\\sqrt{169}=13$."
+          ],
+          "answer": "$13$",
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "nuqtalar orasidagi masofani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "fd30444d87112563beb4fe1f331741f9c3e3155d75b3dda12ceae210f6f3e1fd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ichki shar va piramida sirti",
+          "problem": "Piramida hajmi 25. Unga ichki chizilgan shar radiusi 1,5. Piramidaning to‘la sirtini toping.",
+          "steps": [
+            "Shar markazidan piramida yoqlarigacha masofa 1,5.",
+            "Piramidani shu balandlikdagi piramidalarga ajratsak, $V=\\frac13SR$.",
+            "$S=\\frac{3\\cdot25}{1,5}=50$."
+          ],
+          "answer": "$50$",
+          "evidence": [
+            {
+              "pdf_page": 186,
+              "quote": "Piramidaning to‘la sirtini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                186
+              ],
+              "page_text_sha256": [
+                "44fdc157e5e7fe18f60bd54a340734a920c0bf895680b0b2c97c0c35d9537eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-21-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$\\vec a=(-3;2;-1)$ va $\\vec b=(-4;4;1)$. Yig‘indini toping.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(-7;6;0)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(7;6;0)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(-7;6;-1)$"
+            }
+          ],
+          "feedback": {
+            "correct": "Natija $(-7;6;0)$.",
+            "incorrect": "Mos koordinatalarni juftlab qo‘shing: $-3-4$, $2+4$, $-1+1$."
+          },
+          "solution": [
+            "Mos koordinatalarni juftlab qo‘shing: $-3-4$, $2+4$, $-1+1$.",
+            "Natija $(-7;6;0)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "ularning yig‘indisini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "fd30444d87112563beb4fe1f331741f9c3e3155d75b3dda12ceae210f6f3e1fd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-21-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\vec a=(-1;3;2)$ va $\\vec b=(-2;4;-3)$. Skalar ko‘paytmani toping.",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "$2+12-6=8$.",
+            "incorrect": "Mos koordinatalar ko‘paytmalari $(-1)(-2)$, $3\\cdot4$ va $2(-3)$."
+          },
+          "solution": [
+            "Mos koordinatalar ko‘paytmalari $(-1)(-2)$, $3\\cdot4$ va $2(-3)$.",
+            "$2+12-6=8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 177,
+              "quote": "vektorlarning skalar ko‘paytmasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                177
+              ],
+              "page_text_sha256": [
+                "fd30444d87112563beb4fe1f331741f9c3e3155d75b3dda12ceae210f6f3e1fd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-21-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli parallelepiped asosining tomonlari 7 va 24 cm, balandligi 8 cm. Diagonal kesimining yuzini cm² da toping.",
+          "answer": {
+            "type": "number",
+            "value": "200"
+          },
+          "feedback": {
+            "correct": "Kesim yuzi $25·8=200$ cm².",
+            "incorrect": "Asosning diagonali $\\sqrt{7^2+24^2}=25$ cm."
+          },
+          "solution": [
+            "Asosning diagonali $\\sqrt{7^2+24^2}=25$ cm.",
+            "Kesim yuzi $25·8=200$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 178,
+              "quote": "Diagonal kesimining yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                178
+              ],
+              "page_text_sha256": [
+                "d902f385f37dab8fac2c04ceb5ba646ba73009e3f064878387a4f5574d35f468"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-21-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Silindrning balandligi 3, o‘q kesimining diagonali 5. Asos radiusini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "Radius diametrning yarmi: $4:2=2$.",
+            "incorrect": "O‘q kesimi to‘g‘ri to‘rtburchak. Asos diametri $\\sqrt{5^2-3^2}=4$."
+          },
+          "solution": [
+            "O‘q kesimi to‘g‘ri to‘rtburchak. Asos diametri $\\sqrt{5^2-3^2}=4$.",
+            "Radius diametrning yarmi: $4:2=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 179,
+              "quote": "Silindrning balandligi 3 ga, o‘q kesimining diagonali 5 ga teng."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                179
+              ],
+              "page_text_sha256": [
+                "86155eb5f3d1f941f6adde215ace208decac8524ad28f18f18bcdfb7dca8c690"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-21-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sharning katta doirasi yuzi $25\\pi$, tekislik bilan kesim yuzi $9\\pi$. Markazdan kesuvchi tekislikkacha masofani toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "$d=\\sqrt{5^2-3^2}=4$.",
+            "incorrect": "Shar radiusi 5, kesim radiusi 3."
+          },
+          "solution": [
+            "Shar radiusi 5, kesim radiusi 3.",
+            "$d=\\sqrt{5^2-3^2}=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 186,
+              "quote": "Sharning markazidan qanday masofada o‘tkazilgan tekislik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                186
+              ],
+              "page_text_sha256": [
+                "44fdc157e5e7fe18f60bd54a340734a920c0bf895680b0b2c97c0c35d9537eb5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-21-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Konus yasovchisi 15, yon sirt yoyilmasining markaziy burchagi $120^\\circ$. Asos diametrini toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "Radius $15:3=5$, diametr $2·5=10$.",
+            "incorrect": "Sektor burchagi butun aylananing $\\frac13$ qismi."
+          },
+          "solution": [
+            "Sektor burchagi butun aylananing $\\frac13$ qismi.",
+            "Radius $15:3=5$, diametr $2·5=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 187,
+              "quote": "Konus asosining diametrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                187
+              ],
+              "page_text_sha256": [
+                "fba7c4e065136c364bedc5c11a70bc75753ba8295ab6ad67670ad3bf3f7946c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-21-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Silindr balandligi 5. Uning asosiga ichki chizilgan teng tomonli uchburchak tomoni $3\\sqrt3$. Silindr hajmini toping.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$45\\pi$"
+            },
+            {
+              "id": "o2",
+              "label": "$15\\pi$"
+            },
+            {
+              "id": "o3",
+              "label": "$135\\pi$"
+            }
+          ],
+          "feedback": {
+            "correct": "$V=\\pi\\cdot3^2\\cdot5=45\\pi$.",
+            "incorrect": "Uchburchakning tashqi aylana radiusi $3\\sqrt3:\\sqrt3=3$."
+          },
+          "solution": [
+            "Uchburchakning tashqi aylana radiusi $3\\sqrt3:\\sqrt3=3$.",
+            "$V=\\pi\\cdot3^2\\cdot5=45\\pi$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 187,
+              "quote": "Silindrning hajmini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                187
+              ],
+              "page_text_sha256": [
+                "fba7c4e065136c364bedc5c11a70bc75753ba8295ab6ad67670ad3bf3f7946c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-21-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qirrasi 12 bo‘lgan kubning ostki yog‘iga konusning asosi ichki chizilgan. Konusning uchi ustki yoq markazida. Konus hajmini toping.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$432\\pi$"
+            },
+            {
+              "id": "o3",
+              "label": "$48\\pi$"
+            },
+            {
+              "id": "o1",
+              "label": "$144\\pi$"
+            }
+          ],
+          "feedback": {
+            "correct": "$V=\\frac13\\pi\\cdot6^2\\cdot12=144\\pi$.",
+            "incorrect": "Konusning asos radiusi 6, balandligi 12."
+          },
+          "solution": [
+            "Konusning asos radiusi 6, balandligi 12.",
+            "$V=\\frac13\\pi\\cdot6^2\\cdot12=144\\pi$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 187,
+              "quote": "Konusning hajmini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                187
+              ],
+              "page_text_sha256": [
+                "fba7c4e065136c364bedc5c11a70bc75753ba8295ab6ad67670ad3bf3f7946c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            177,
+            178,
+            179,
+            186,
+            187
+          ],
+          "page_text_sha256": [
+            "fd30444d87112563beb4fe1f331741f9c3e3155d75b3dda12ceae210f6f3e1fd",
+            "d902f385f37dab8fac2c04ceb5ba646ba73009e3f064878387a4f5574d35f468",
+            "86155eb5f3d1f941f6adde215ace208decac8524ad28f18f18bcdfb7dca8c690",
+            "44fdc157e5e7fe18f60bd54a340734a920c0bf895680b0b2c97c0c35d9537eb5",
+            "fba7c4e065136c364bedc5c11a70bc75753ba8295ab6ad67670ad3bf3f7946c0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
