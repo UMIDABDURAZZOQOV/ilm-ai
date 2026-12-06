@@ -1,0 +1,1164 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p2",
+  "chapter": {
+    "id": "math-4-p2-ch10",
+    "order": 10,
+    "title": "Yuzni hisoblash usuli"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p2-29-r1",
+      "sequence": 29,
+      "title": "Yuzni hisoblash usuli: birlikni sanash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p088-asal",
+          "kind": "image",
+          "src": "matematika-4-p2/p088-asal.webp",
+          "width": 427,
+          "height": 284
+        },
+        {
+          "id": "p088-asalari-kodi",
+          "kind": "image",
+          "src": "matematika-4-p2/p088-asalari-kodi.webp",
+          "width": 814,
+          "height": 182
+        },
+        {
+          "id": "p088-uya",
+          "kind": "image",
+          "src": "matematika-4-p2/p088-uya.webp",
+          "width": 166,
+          "height": 173
+        },
+        {
+          "id": "p088-guruch",
+          "kind": "image",
+          "src": "matematika-4-p2/p088-guruch.webp",
+          "width": 398,
+          "height": 280
+        },
+        {
+          "id": "p089-jadval",
+          "kind": "image",
+          "src": "matematika-4-p2/p089-jadval.webp",
+          "width": 835,
+          "height": 645
+        },
+        {
+          "id": "p089-ulushlar",
+          "kind": "image",
+          "src": "matematika-4-p2/p089-ulushlar.webp",
+          "width": 845,
+          "height": 177
+        },
+        {
+          "id": "p089-kataklar",
+          "kind": "image",
+          "src": "matematika-4-p2/p089-kataklar.webp",
+          "width": 577,
+          "height": 192
+        },
+        {
+          "id": "p090-idishlar",
+          "kind": "image",
+          "src": "matematika-4-p2/p090-idishlar.webp",
+          "width": 205,
+          "height": 144
+        },
+        {
+          "id": "p090-soatlar",
+          "kind": "image",
+          "src": "matematika-4-p2/p090-soatlar.webp",
+          "width": 350,
+          "height": 184
+        },
+        {
+          "id": "p090-asalari-ini",
+          "kind": "image",
+          "src": "matematika-4-p2/p090-asalari-ini.webp",
+          "width": 791,
+          "height": 265
+        },
+        {
+          "id": "p090-bochkalar",
+          "kind": "image",
+          "src": "matematika-4-p2/p090-bochkalar.webp",
+          "width": 249,
+          "height": 245
+        }
+      ],
+      "cards": [
+        {
+          "title": "Guruch donalari bilan chamalash",
+          "body": "Avval 1 kvadrat santimetrga nechta dona sig‘ishini biling. Keyin shaklga sig‘gan donalarni sanang.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "1 sm2 ga 8 ta guruch donasi sig‘ishini aniqladi."
+            }
+          ],
+          "figures": [
+            "p088-asal",
+            "p088-guruch",
+            "p089-jadval"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "cc5bf462f24225440591bc6af010861ae22ecf3ec7e94dffb246909a1a2d5a75"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yarim, uchdan bir, chorak",
+          "body": "Shakl ikki teng bo‘lakka bo‘linsa, bitta bo‘lak — yarim. Uch teng bo‘lakdan biri — uchdan bir. To‘rt teng bo‘lakdan biri — chorak.",
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Bo‘yalgan qismlar nima uchun bunday atalishini o‘ylab ko‘ring."
+            }
+          ],
+          "figure": "p089-ulushlar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "8e018e98e09947ab0e1d5c3dfd73cb69c79b5051f6128e8f6daa1493b027906c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Guruch bilan yuzni topamiz",
+          "problem": "1 kvadrat santimetrga 8 dona guruch sig‘adi. Oltiburchakka 43 dona sig‘sa, uning yuzi butun kvadrat santimetrda taxminan qancha?",
+          "steps": [
+            "$43\\div8=5$ va qoldiq 3.",
+            "$5\\times8=40$ va $6\\times8=48$. 43 soni 40 ga yaqinroq."
+          ],
+          "answer": "Taxminan 5 kvadrat santimetr.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Oltiburchakning yuzini butun kvadrat santimetrlarda toping."
+            }
+          ],
+          "figure": "p088-guruch",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "cc5bf462f24225440591bc6af010861ae22ecf3ec7e94dffb246909a1a2d5a75"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p2-29-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bo‘lish natijalariga mos harflarni toping. Kataklardagi ikki so‘zni o‘qing.",
+          "figure": "p088-asalari-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ASALARI USTI"
+            },
+            {
+              "id": "o2",
+              "label": "ASALARI UYASI"
+            },
+            {
+              "id": "o3",
+              "label": "ASALCHI UYASI"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ketma-ket harflar A-S-A-L-A-R-I va U-Y-A-S-I.",
+            "incorrect": "Yana bir bor qarang: $24\\div12=2$ — A, $56\\div7=8$ — S, $45\\div5=9$ — L, $54\\div9=6$ — R, $36\\div9=4$ — I."
+          },
+          "solution": [
+            "$24\\div12=2$ — A, $56\\div7=8$ — S, $45\\div5=9$ — L, $54\\div9=6$ — R, $36\\div9=4$ — I.",
+            "$40\\div8=5$ — U, $12\\div4=3$ — Y.",
+            "Ketma-ket harflar A-S-A-L-A-R-I va U-Y-A-S-I."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Bo‘lishni bajaring. Bu qanday so‘z?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "cc5bf462f24225440591bc6af010861ae22ecf3ec7e94dffb246909a1a2d5a75"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-29-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi asalari uyasining bitta katagi qanday shakl?",
+          "figure": "p088-uya",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Beshburchak"
+            },
+            {
+              "id": "o2",
+              "label": "Oltiburchak"
+            },
+            {
+              "id": "o3",
+              "label": "To‘rtburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uning oltita tomoni bor.",
+            "incorrect": "Yana bir bor qarang: Bir katakning tomonlarini sanang."
+          },
+          "solution": [
+            "Bir katakning tomonlarini sanang.",
+            "Uning oltita tomoni bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Indira asalarining uyasi ajoyib shaklda ekanini ko‘rib qoldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "cc5bf462f24225440591bc6af010861ae22ecf3ec7e94dffb246909a1a2d5a75"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-29-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda qaysi guruhdagi kataklarning choragida asalari bor?",
+          "figure": "p089-kataklar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘rtadagi guruhda"
+            },
+            {
+              "id": "o2",
+              "label": "Chapdagi guruhda"
+            },
+            {
+              "id": "o3",
+              "label": "O‘ngdagi guruhda"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16\\div4=4$. Demak, bu kataklarning choragi.",
+            "incorrect": "Yana bir bor qarang: O‘rtada jami 16 ta katak bor. Shulardan 4 tasida asalari bor."
+          },
+          "solution": [
+            "O‘rtada jami 16 ta katak bor. Shulardan 4 tasida asalari bor.",
+            "$16\\div4=4$. Demak, bu kataklarning choragi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Qaysi rasmda yarim, uchdan bir va chorak qismlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "8e018e98e09947ab0e1d5c3dfd73cb69c79b5051f6128e8f6daa1493b027906c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-29-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Asalarichida 12 ta bir litrlik idish va 23 ta ikki litrlik idish bor. Hammasi asalga to‘la. Jami necha litr asal bor?",
+          "figure": "p090-idishlar",
+          "answer": {
+            "type": "number",
+            "value": "58"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12+46=58$.",
+            "incorrect": "Yana bir bor qarang: $23\\times2=46$ litr."
+          },
+          "solution": [
+            "$23\\times2=46$ litr.",
+            "$12+46=58$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Unda jami necha litr asal bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "4107317e4ccba144c75ca3d719f2487c0435b6c19d74a660e42e47a8b70c1c83"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-29-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chapdagi soat ertalabni, o‘ngdagi soat kechni ko‘rsatadi. Asalari necha minut ishlagan?",
+          "figure": "p090-soatlar",
+          "answer": {
+            "type": "number",
+            "value": "810"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13\\times60+30=810$ minut.",
+            "incorrect": "Yana bir bor qarang: Chapdagi vaqt 06:45. O‘ngdagi vaqt 20:15."
+          },
+          "solution": [
+            "Chapdagi vaqt 06:45. O‘ngdagi vaqt 20:15.",
+            "Orada 13 soat 30 minut bor.",
+            "$13\\times60+30=810$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "qancha vaqt tinmay ishlashini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "4107317e4ccba144c75ca3d719f2487c0435b6c19d74a660e42e47a8b70c1c83"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-29-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi asalari inida har bir rangli katakning yuzi 5 kvadrat santimetr. Rangli kataklarning jami yuzi necha kvadrat santimetr?",
+          "figure": "p090-asalari-ini",
+          "answer": {
+            "type": "number",
+            "value": "145"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $29\\times5=145$.",
+            "incorrect": "Yana bir bor qarang: Rangli kataklarni chapdan o‘ngga sanang. Jami 29 ta."
+          },
+          "solution": [
+            "Rangli kataklarni chapdan o‘ngga sanang. Jami 29 ta.",
+            "$29\\times5=145$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "bu asalari inining yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "4107317e4ccba144c75ca3d719f2487c0435b6c19d74a660e42e47a8b70c1c83"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-29-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kichik idishdagi asal 48 ta ikki litrlik bankaga sig‘adi. Katta idishda undan uch baravar ko‘p asal bor. Katta idishda necha litr asal bor?",
+          "figure": "p090-bochkalar",
+          "answer": {
+            "type": "number",
+            "value": "288"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Katta idish: $96\\times3=288$ litr.",
+            "incorrect": "Yana bir bor qarang: Kichik idish: $48\\times2=96$ litr."
+          },
+          "solution": [
+            "Kichik idish: $48\\times2=96$ litr.",
+            "Katta idish: $96\\times3=288$ litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Katta idishda qancha asal bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "4107317e4ccba144c75ca3d719f2487c0435b6c19d74a660e42e47a8b70c1c83"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-29-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kichik idishdagi asal 48 ta ikki litrlik bankaga sig‘adi. Katta idishda undan uch baravar ko‘p asal bor. Ikki idishda jami necha litr asal bor?",
+          "figure": "p090-bochkalar",
+          "answer": {
+            "type": "number",
+            "value": "384"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $96+288=384$.",
+            "incorrect": "Yana bir bor qarang: Kichik idish: $48\\times2=96$ litr."
+          },
+          "solution": [
+            "Kichik idish: $48\\times2=96$ litr.",
+            "Katta idish: $96\\times3=288$ litr.",
+            "$96+288=384$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Ikkala idishda jami qancha asal bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "4107317e4ccba144c75ca3d719f2487c0435b6c19d74a660e42e47a8b70c1c83"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p2",
+          "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+          "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+          "pdf_pages": [
+            88,
+            89,
+            90
+          ],
+          "page_text_sha256": [
+            "cc5bf462f24225440591bc6af010861ae22ecf3ec7e94dffb246909a1a2d5a75",
+            "8e018e98e09947ab0e1d5c3dfd73cb69c79b5051f6128e8f6daa1493b027906c",
+            "4107317e4ccba144c75ca3d719f2487c0435b6c19d74a660e42e47a8b70c1c83"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p2-30-r1",
+      "sequence": 30,
+      "title": "Yuzni hisoblash usuli: bo‘laklarga ajratish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p091-ormon",
+          "kind": "image",
+          "src": "matematika-4-p2/p091-ormon.webp",
+          "width": 431,
+          "height": 285
+        },
+        {
+          "id": "p091-yogoch",
+          "kind": "image",
+          "src": "matematika-4-p2/p091-yogoch.webp",
+          "width": 900,
+          "height": 266
+        },
+        {
+          "id": "p091-tokcha",
+          "kind": "image",
+          "src": "matematika-4-p2/p091-tokcha.webp",
+          "width": 271,
+          "height": 220
+        },
+        {
+          "id": "p091-shakllar",
+          "kind": "image",
+          "src": "matematika-4-p2/p091-shakllar.webp",
+          "width": 896,
+          "height": 223
+        },
+        {
+          "id": "p092-uchburchak",
+          "kind": "image",
+          "src": "matematika-4-p2/p092-uchburchak.webp",
+          "width": 411,
+          "height": 251
+        },
+        {
+          "id": "p092-shkaf",
+          "kind": "image",
+          "src": "matematika-4-p2/p092-shkaf.webp",
+          "width": 265,
+          "height": 306
+        },
+        {
+          "id": "p093-tokcha",
+          "kind": "image",
+          "src": "matematika-4-p2/p093-tokcha.webp",
+          "width": 846,
+          "height": 186
+        },
+        {
+          "id": "p093-evkalipt",
+          "kind": "image",
+          "src": "matematika-4-p2/p093-evkalipt.webp",
+          "width": 440,
+          "height": 406
+        },
+        {
+          "id": "p093-daraxt",
+          "kind": "image",
+          "src": "matematika-4-p2/p093-daraxt.webp",
+          "width": 392,
+          "height": 334
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kvadratning yarmi",
+          "body": "Kvadratni bir burchagidan qarshi burchagigacha bo‘ling. Ikkita teng uchburchak chiqadi. Har birining yuzi kvadrat yuzining yarmi.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Taxtadan uchburchak shaklidagi tokcha qirqish kerak."
+            }
+          ],
+          "figures": [
+            "p091-ormon",
+            "p091-tokcha"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "0dfc3c6cadf1f62afe5ac65a68f803a8d835520bfee611d9d55b7ea124fb6ab3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘laklar yuzi",
+          "body": "Shaklni yuzi oson topiladigan qismlarga ajrating. Qismlarning yuzlarini qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Bu shakilaming yuzini qanday topish mumkinligini o‘ylab ko‘ring."
+            }
+          ],
+          "figure": "p091-shakllar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "0dfc3c6cadf1f62afe5ac65a68f803a8d835520bfee611d9d55b7ea124fb6ab3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yog‘och ranglari",
+          "body": "Jadvaldagi misollarni yeching va natijalarga mos harflarni toping. Harflar daraxt nomini beradi.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Qaysi daraxtning yog‘ochi kamalak rangida?"
+            }
+          ],
+          "figure": "p093-daraxt",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "0a4344e95985e07da87e01350fad50d8d93be44c0fbcd0459ee7db3c1240536a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchburchak tokcha",
+          "problem": "Rasmdagi kvadrat taxtadan qirqilgan bitta tokchaning yuzi qancha?",
+          "steps": [
+            "Kvadrat yuzi: $30\\times30=900$ kvadrat santimetr.",
+            "Uchburchak kvadratning yarmi: $900\\div2=450$."
+          ],
+          "answer": "450 kvadrat santimetr.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Bu tokchaning yuzi qanday bo‘ladi?"
+            }
+          ],
+          "figure": "p091-tokcha",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "0dfc3c6cadf1f62afe5ac65a68f803a8d835520bfee611d9d55b7ea124fb6ab3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p2-30-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda 340 yozilgan yog‘och qaysi daraxtga tegishli?",
+          "figure": "p091-yogoch",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Eman"
+            },
+            {
+              "id": "o2",
+              "label": "Olcha"
+            },
+            {
+              "id": "o3",
+              "label": "Yong‘oq"
+            },
+            {
+              "id": "o4",
+              "label": "Qayin"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $620-280=340$.",
+            "incorrect": "Yana bir bor qarang: Qayin ustunida $31\\times20-280$ yozilgan."
+          },
+          "solution": [
+            "Qayin ustunida $31\\times20-280$ yozilgan.",
+            "$620-280=340$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Rasmdagi yog‘och qaysi daraxtga tegishli ekanini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "0dfc3c6cadf1f62afe5ac65a68f803a8d835520bfee611d9d55b7ea124fb6ab3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmning o‘ngidagi yashil shaklning jami yuzi necha kvadrat santimetr?",
+          "figure": "p091-shakllar",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15+3=18$.",
+            "incorrect": "Yana bir bor qarang: O‘rtadagi to‘g‘ri to‘rtburchak: $5\\times3=15$."
+          },
+          "solution": [
+            "O‘rtadagi to‘g‘ri to‘rtburchak: $5\\times3=15$.",
+            "Ikki yon uchburchak birga $1\\times3=3$ kvadrat santimetr.",
+            "$15+3=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Bu shakilaming yuzini qanday topish mumkinligini o‘ylab ko‘ring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "0dfc3c6cadf1f62afe5ac65a68f803a8d835520bfee611d9d55b7ea124fb6ab3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi uchburchakning yuzi necha kvadrat santimetr?",
+          "figure": "p092-uchburchak",
+          "answer": {
+            "type": "number",
+            "value": "33"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $11\\times6\\div2=33$.",
+            "incorrect": "Yana bir bor qarang: Pastki tomon $3+8=11$ sm. Balandlik 6 sm."
+          },
+          "solution": [
+            "Pastki tomon $3+8=11$ sm. Balandlik 6 sm.",
+            "$11\\times6\\div2=33$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Bu uchburchakni daftaringizga ko‘chirib chizing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "74df210c969cc13473f270791b70b12b6f36e7793bdb69a7236bf55d368f7703"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Shkafning ikkala oynasi birga necha kvadrat santimetr?",
+          "figure": "p092-shkaf",
+          "answer": {
+            "type": "number",
+            "value": "3600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\,800\\times2=3\\,600$.",
+            "incorrect": "Yana bir bor qarang: Bir oyna $30\\times60=1\\,800$ kvadrat santimetr."
+          },
+          "solution": [
+            "Bir oyna $30\\times60=1\\,800$ kvadrat santimetr.",
+            "$1\\,800\\times2=3\\,600$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "shkaf oynasining yuzini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "74df210c969cc13473f270791b70b12b6f36e7793bdb69a7236bf55d368f7703"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi hisob to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$780-90\\times6=340$"
+            },
+            {
+              "id": "o2",
+              "label": "$48-24\\div6=4$"
+            },
+            {
+              "id": "o3",
+              "label": "$19\\times10+340\\div5=268$"
+            },
+            {
+              "id": "o4",
+              "label": "$30-12\\div4=27$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12\\div4=3$ va $30-3=27$.",
+            "incorrect": "Yana bir bor qarang: Ko‘paytirish va bo‘lishni avval bajaring."
+          },
+          "solution": [
+            "Ko‘paytirish va bo‘lishni avval bajaring.",
+            "Boshqa hisoblarda 240, 44 yoki 258 chiqadi.",
+            "$12\\div4=3$ va $30-3=27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Hisoblashlarni tekshiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "74df210c969cc13473f270791b70b12b6f36e7793bdb69a7236bf55d368f7703"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 o‘quvchi 5 kg dan, 3 o‘quvchi 9 kg dan makulatura keltirdi. 80 kg bo‘lishi uchun yana necha kilogramm kerak?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yetishmaydi: $80-62=18$ kg.",
+            "incorrect": "Yana bir bor qarang: Yig‘ilgan: $7\\times5+3\\times9=35+27=62$ kg."
+          },
+          "solution": [
+            "Yig‘ilgan: $7\\times5+3\\times9=35+27=62$ kg.",
+            "Yetishmaydi: $80-62=18$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "yana qancha makulatura olib kelishlari kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "74df210c969cc13473f270791b70b12b6f36e7793bdb69a7236bf55d368f7703"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘rmonchi va yordamchisi daraxtlarni doira bo‘ylab bir tomonga sanadi. O‘rmonchining 7-daraxti yordamchining 20-daraxti. Yordamchining 7-daraxti o‘rmonchining 93-daraxti. Jami nechta daraxt bor?",
+          "answer": {
+            "type": "number",
+            "value": "99"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 7 qadam yangi aylanishga ketadi. $13-7=6$. Jami $93+6=99$.",
+            "incorrect": "Yana bir bor qarang: Yordamchining 7-daraxtidan 20-daraxtigacha 13 qadam bor."
+          },
+          "solution": [
+            "Yordamchining 7-daraxtidan 20-daraxtigacha 13 qadam bor.",
+            "O‘rmonchi 93-daraxtdan 7-daraxtgacha aylana bo‘ylab shu 13 qadamni bosadi.",
+            "7 qadam yangi aylanishga ketadi. $13-7=6$. Jami $93+6=99$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Bu yalanglikda nechta daraxt bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "0a4344e95985e07da87e01350fad50d8d93be44c0fbcd0459ee7db3c1240536a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi tokchaning uchta detali birga necha kvadrat santimetr?",
+          "figure": "p093-tokcha",
+          "answer": {
+            "type": "number",
+            "value": "2520"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $600+1\\,920=2\\,520$.",
+            "incorrect": "Yana bir bor qarang: Ikkita uchburchak: $20\\times30=600$ kvadrat santimetr."
+          },
+          "solution": [
+            "Ikkita uchburchak: $20\\times30=600$ kvadrat santimetr.",
+            "To‘g‘ri to‘rtburchak: $60\\times32=1\\,920$ kvadrat santimetr.",
+            "$600+1\\,920=2\\,520$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Bu tokchani yasash uchun qancha material kerak bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "0a4344e95985e07da87e01350fad50d8d93be44c0fbcd0459ee7db3c1240536a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p2-30-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jadvaldagi misollarni yeching. Javoblarni kichikdan kattaga yozing. Harflar qaysi daraxt nomini beradi?",
+          "figure": "p093-evkalipt",
+          "options": [
+            {
+              "id": "o1",
+              "label": "EVKALTIP"
+            },
+            {
+              "id": "o2",
+              "label": "EKVALIPT"
+            },
+            {
+              "id": "o3",
+              "label": "EVKALIPT"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harflar E-V-K-A-L-I-P-T.",
+            "incorrect": "Yana bir bor qarang: O‘sish tartibi: 44 E, 54 V, 59 K, 63 A."
+          },
+          "solution": [
+            "O‘sish tartibi: 44 E, 54 V, 59 K, 63 A.",
+            "Keyin 67 L, 77 I, 78 P, 90 T.",
+            "Harflar E-V-K-A-L-I-P-T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Javoblarni o‘sish tartibida joylashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p2",
+              "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+              "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "0a4344e95985e07da87e01350fad50d8d93be44c0fbcd0459ee7db3c1240536a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p2",
+          "file_name": "matematika-4-sinf-2-qism-infoedu.pdf",
+          "sha256": "d689670a713c8f64f54db3a4f0d708e65d319bdcbfe7a3d51266d05097c34224",
+          "pdf_pages": [
+            91,
+            92,
+            93
+          ],
+          "page_text_sha256": [
+            "0dfc3c6cadf1f62afe5ac65a68f803a8d835520bfee611d9d55b7ea124fb6ab3",
+            "74df210c969cc13473f270791b70b12b6f36e7793bdb69a7236bf55d368f7703",
+            "0a4344e95985e07da87e01350fad50d8d93be44c0fbcd0459ee7db3c1240536a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

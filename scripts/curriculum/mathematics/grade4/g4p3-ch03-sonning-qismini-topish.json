@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch03",
+    "order": 3,
+    "title": "Sonning qismini topish"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-05-r1",
+      "sequence": 5,
+      "title": "Sonning qismini topish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p017-tova",
+          "kind": "image",
+          "src": "matematika-4-p3/p017-tova.webp",
+          "width": 438,
+          "height": 290
+        },
+        {
+          "id": "p017-shakllar",
+          "kind": "image",
+          "src": "matematika-4-p3/p017-shakllar.webp",
+          "width": 930,
+          "height": 236
+        },
+        {
+          "id": "p017-tuxumlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p017-tuxumlar.webp",
+          "width": 917,
+          "height": 132
+        },
+        {
+          "id": "p018-shakar",
+          "kind": "image",
+          "src": "matematika-4-p3/p018-shakar.webp",
+          "width": 499,
+          "height": 112
+        },
+        {
+          "id": "p018-sariyog",
+          "kind": "image",
+          "src": "matematika-4-p3/p018-sariyog.webp",
+          "width": 350,
+          "height": 115
+        },
+        {
+          "id": "p019-boshqotirma",
+          "kind": "image",
+          "src": "matematika-4-p3/p019-boshqotirma.webp",
+          "width": 821,
+          "height": 322
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bitta ulush",
+          "body": "Sonning $\\frac{1}{n}$ qismini topish uchun sonni $n$ ga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "ulushini topish uchun uni n ga bo‘lish kerak."
+            }
+          ],
+          "figure": "p017-tova",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "9ffadeec443d5b9aed935d0ecc0d55d1a4a8a081bdfcbf4afc7ba36a8eb33585"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir necha ulush",
+          "body": "Avval sonni maxrajga bo‘ling. Keyin chiqqan sonni suratga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "maxrajga bo‘lib, keyin uni m suratga ko‘paytirish kerak."
+            }
+          ],
+          "figure": "p018-sariyog",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "eed2bee14b3db333bd446cddd516224ff9ec0bb05cd26670e3481a62c2e30bee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Shakarni bo‘lamiz",
+          "problem": "1 kg 200 g shakar teng uch qismga bo‘lindi. Bir qism necha gramm?",
+          "steps": [
+            "$1$ kg $200$ g $=1\\,200$ g.",
+            "$1\\,200\\div3=400$."
+          ],
+          "answer": "400 g.",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Har bir qism qanday ulushni tashkil etadi?"
+            }
+          ],
+          "figure": "p018-shakar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "eed2bee14b3db333bd446cddd516224ff9ec0bb05cd26670e3481a62c2e30bee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-05-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda sariq bo‘laklar to‘g‘ri to‘rtburchakning qanday qismini egallagan?",
+          "figure": "p017-shakllar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{3}{5}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{7}{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{3}{10}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ulardan 3 tasi sariq.",
+            "incorrect": "Yana bir bor qarang: Jami 10 teng katak bor."
+          },
+          "solution": [
+            "Jami 10 teng katak bor.",
+            "Ulardan 3 tasi sariq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Har bir shaklning qanday qismi bo‘yalgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "9ffadeec443d5b9aed935d0ecc0d55d1a4a8a081bdfcbf4afc7ba36a8eb33585"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda chapdan uchinchi tuxum qutisi avval to‘la edi. Tuxumlarning qanday qismi ishlatilgan?",
+          "figure": "p017-tuxumlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{3}{10}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{7}{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{7}{3}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10-3=7$ ta tuxum olingan. Bu $\\frac{7}{10}$.",
+            "incorrect": "Yana bir bor qarang: Jami 10 joy bor. 3 ta tuxum qolgan."
+          },
+          "solution": [
+            "Jami 10 joy bor. 3 ta tuxum qolgan.",
+            "$10-3=7$ ta tuxum olingan. Bu $\\frac{7}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Tuxumlarning qanday qismi ishlatilganligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "9ffadeec443d5b9aed935d0ecc0d55d1a4a8a081bdfcbf4afc7ba36a8eb33585"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir qopda 60 kg un bor. Unning $\\frac{1}{20}$ qismi necha kilogramm?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60\\div20=3$.",
+            "incorrect": "Yana bir bor qarang: 60 ni maxrajga bo‘ling."
+          },
+          "solution": [
+            "60 ni maxrajga bo‘ling.",
+            "$60\\div20=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Bir qop unning massasi 60 kg."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "9ffadeec443d5b9aed935d0ecc0d55d1a4a8a081bdfcbf4afc7ba36a8eb33585"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "48 ta konfetning $\\frac{1}{3}$ qismi vazaga solindi. Vazada nechta konfet bor?",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $48\\div3=16$.",
+            "incorrect": "Yana bir bor qarang: 48 ni uchta teng qismga bo‘ling."
+          },
+          "solution": [
+            "48 ni uchta teng qismga bo‘ling.",
+            "$48\\div3=16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Vazada nechta konfet bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "eed2bee14b3db333bd446cddd516224ff9ec0bb05cd26670e3481a62c2e30bee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tort uchun 128 ta olchaning $\\frac{1}{4}$ qismi ajratildi. Nechta olcha ajratildi?",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $128\\div4=32$.",
+            "incorrect": "Yana bir bor qarang: 128 ni 4 ga bo‘ling."
+          },
+          "solution": [
+            "128 ni 4 ga bo‘ling.",
+            "$128\\div4=32$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Akmal bir kilogrammda 128 ta olcha borligini sanadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "eed2bee14b3db333bd446cddd516224ff9ec0bb05cd26670e3481a62c2e30bee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir qadoqdagi 250 g sariyog‘ besh teng qismga bo‘lindi. Kremga uch qismi ishlatildi. Necha gramm sariyog‘ ishlatildi?",
+          "figure": "p018-sariyog",
+          "answer": {
+            "type": "number",
+            "value": "150"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uch qism $50\\times3=150$ g.",
+            "incorrect": "Yana bir bor qarang: Bir qism $250\\div5=50$ g."
+          },
+          "solution": [
+            "Bir qism $250\\div5=50$ g.",
+            "Uch qism $50\\times3=150$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Krem uchun qancha sariyog‘ ishlatilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "eed2bee14b3db333bd446cddd516224ff9ec0bb05cd26670e3481a62c2e30bee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "432 ta quymoqning $\\frac{5}{8}$ qismi go‘shtli. Qolganlari murabboli. Murabboli quymoqlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "162"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Murabboli quymoq: $432-270=162$.",
+            "incorrect": "Yana bir bor qarang: Go‘shtli quymoq: $432\\div8\\times5=54\\times5=270$."
+          },
+          "solution": [
+            "Go‘shtli quymoq: $432\\div8\\times5=54\\times5=270$.",
+            "Murabboli quymoq: $432-270=162$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Oshpaz 432ta quymoq pishirdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "eed2bee14b3db333bd446cddd516224ff9ec0bb05cd26670e3481a62c2e30bee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmda chapdagi boshqotirmaning oxirgi yig‘indisini toping.",
+          "figure": "p019-boshqotirma",
+          "answer": {
+            "type": "number",
+            "value": "43893"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qizil taom: $35\\,260\\div20=1\\,763$. Yig‘indi: $1\\,763+42\\,130=43\\,893$.",
+            "incorrect": "Yana bir bor qarang: Go‘sht: $84\\,260\\div2=42\\,130$."
+          },
+          "solution": [
+            "Go‘sht: $84\\,260\\div2=42\\,130$.",
+            "Sariq taom: $42\\,130-6\\,870=35\\,260$.",
+            "Qizil taom: $35\\,260\\div20=1\\,763$. Yig‘indi: $1\\,763+42\\,130=43\\,893$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Boshqotirmani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "60283eba7cdccaf435bf00e799ce8a01231356e815f34d63b93faba7b5854fbc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmda o‘ngdagi boshqotirmaning oxirgi ayirmasini toping. Sonlar musbat.",
+          "figure": "p019-boshqotirma",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40-13=27$.",
+            "incorrect": "Yana bir bor qarang: Shisha $40$, chunki $40\\times40=1\\,600$."
+          },
+          "solution": [
+            "Shisha $40$, chunki $40\\times40=1\\,600$.",
+            "Kosa: $690-40=650$. Qizil shakl: $650\\div50=13$.",
+            "$40-13=27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Boshqotirmani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "60283eba7cdccaf435bf00e799ce8a01231356e815f34d63b93faba7b5854fbc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-05-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "12 kg kartoshkaning $\\frac{1}{6}$ qismi pyurega, $\\frac{2}{3}$ qismi fri uchun ishlatildi. Necha kilogramm qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12-2-8=2$.",
+            "incorrect": "Yana bir bor qarang: Pyure uchun $12\\div6=2$ kg. Fri uchun $12\\div3\\times2=8$ kg."
+          },
+          "solution": [
+            "Pyure uchun $12\\div6=2$ kg. Fri uchun $12\\div3\\times2=8$ kg.",
+            "$12-2-8=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Qancha kartoshka qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "60283eba7cdccaf435bf00e799ce8a01231356e815f34d63b93faba7b5854fbc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            17,
+            18,
+            19
+          ],
+          "page_text_sha256": [
+            "9ffadeec443d5b9aed935d0ecc0d55d1a4a8a081bdfcbf4afc7ba36a8eb33585",
+            "eed2bee14b3db333bd446cddd516224ff9ec0bb05cd26670e3481a62c2e30bee",
+            "60283eba7cdccaf435bf00e799ce8a01231356e815f34d63b93faba7b5854fbc"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
