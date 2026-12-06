@@ -261,4 +261,64 @@ lesson(
            60, "Bu hayvonlar guruhi qanday atalishini toping."),
     ],
 )
+
+# 58-mavzu ------------------------------------------------------------
+lesson(
+    "Sonlarni bo‘lish: amallar tartibi",
+    figures=B.figs(61, 62, 63),
+    cards=[
+        card("Amallar dasturi",
+             "Murakkab ifodani hisoblashdan oldin amallar dasturini tuzamiz: avval qavslar ichidagi amallar, "
+             "so‘ng chapdan o‘ngga ko‘paytirish va bo‘lish, oxirida qo‘shish va ayirish.\n\n"
+             "Masalan, $9000 : 3 : 30 + 8 \\cdot (202 : 2 - 100) = 100 + 8 \\cdot 1 = 108$.",
+             61, "Amallar dasturini tuzib, hisoblang."),
+        card("Bo‘lishni ko‘paytirish bilan tekshirish",
+             "Bo‘linmani bo‘luvchiga ko‘paytirsak, bo‘linuvchi chiqishi kerak.\n\n"
+             "$431600 : 830 = 520$, chunki $520 \\cdot 830 = 431600$.",
+             61, "so‘ng javobini ko‘paytirish bilan tekshirib"),
+    ],
+    examples=[
+        ex("Apelsinlar",
+           "Ikki yashikda jami 40 ta apelsin bor. Har biridan bir xil miqdorda olingach, birinchisida 15 ta, ikkinchisida 9 ta qoldi. Dastlab har birida nechta bo‘lgan?",
+           ["Qolgani: $15 + 9 = 24$; olingani: $40 - 24 = 16$.", "Har biridan: $16 : 2 = 8$ ta.", "Birinchisida $15 + 8 = 23$, ikkinchisida $9 + 8 = 17$ ta."],
+           "23 ta va 17 ta", 63, "Ikkita yashikka jami 40 ta apelsin solingan.", fig=one(63, 1)),
+        ex("Kungaboqar yog‘i",
+           "Onam 2000 so‘mdan 3 bog‘ ko‘kat, 6000 so‘mdan 4 kg kartoshka, 12 000 so‘mdan 2 kg guruch va 3 shisha yog‘ oldi. Jami 159 000 so‘m. Bir shisha yog‘ necha so‘m?",
+           ["Ko‘kat: $6000$; kartoshka: $24000$; guruch: $24000$. Jami $54000$ so‘m.", "Yog‘ga: $159000 - 54000 = 105000$ so‘m.", "Bir shisha: $105000 : 3 = 35000$ so‘m."],
+           "35 000 so‘m", 63, "Barcha xarid 159 000 so‘m", fig=one(63, 2)),
+    ],
+    qs=[
+        ch("O‘simliklar va mevalarni ifodalarning qiymatiga ko‘ra tutashtiring. To‘rtinchi o‘simlik ostida $3549 : 7$ yozilgan. Uning mevasi ostidagi ifoda qaysi?",
+           ["$39 \\cdot 13$", "$167 \\cdot 3$", "$26 \\cdot 8$", "$11 \\cdot 55$"],
+           ["$3549 : 7 = 507$.", "$39 \\cdot 13 = 507$, $167 \\cdot 3 = 501$, $26 \\cdot 8 = 208$, $11 \\cdot 55 = 605$."],
+           61, "Bu mevalar qaysi o‘simlikdan uzib olinganini", fig=one(61, 2)),
+        num("$1248 : 6$ ni hisoblang.", "208",
+            ["$12 : 6 = 2$; $4 < 6$ — bo‘linmaga 0; $48 : 6 = 8$.", "$1248 : 6 = 208$."],
+            61, "Bu mevalar qaysi o‘simlikdan uzib olinganini", fig=one(61, 3)),
+        num("Hisoblang: $(40 \\cdot 80) : 100 + (8 \\cdot 70 - 657 \\cdot 0) : 10 - 10 \\cdot (9 \\cdot 3 : 27 + 4)$.", "38",
+            ["$3200 : 100 = 32$.", "$(560 - 0) : 10 = 56$.", "$9 \\cdot 3 : 27 + 4 = 1 + 4 = 5$, $10 \\cdot 5 = 50$.", "$32 + 56 - 50 = 38$."],
+            61, "Amallar dasturini tuzib, hisoblang."),
+        num("$151300 : 170$ ni bajaring.", "890",
+            ["Bittadan 0 olib tashlaymiz: $15130 : 17$.", "$151 : 17 = 8$ (q. 15); $153 : 17 = 9$; $0 : 17 = 0$.", "Javob: $890$."],
+            61, "so‘ng javobini ko‘paytirish bilan tekshirib"),
+        num("$461760 : 1248$ ni bajaring.", "370",
+            ["4617 — to‘liqsiz bo‘linuvchi: $1248 \\cdot 3 = 3744$, qoldiq 873.", "8736: $1248 \\cdot 7 = 8736$, qoldiq 0; oxirgi 0 — bo‘linmaga 0.", "Javob: $370$."],
+            61, "so‘ng javobini ko‘paytirish bilan tekshirib"),
+        num("Bog‘da tushlikkacha 880 kg, tushlikdan keyin 730 kg olma terildi. Bir yashikka 35 kg sig‘sa, nechta yashik kerak?", "46",
+            ["Jami: $880 + 730 = 1610$ kg.", "$1610 : 35 = 46$ ta yashik."],
+            62, "Bir yashikka 35 kg olma"),
+        num("Sabzi uchun ifodani hisoblang: $18046 : 7 - 578$.", "2000",
+            ["$18046 : 7 = 2578$.", "$2578 - 578 = 2000$."],
+            63, "Yaxlit javoblarni yozib chiqib"),
+        num("Yong‘oq uchun ifodani hisoblang: $25512 : 8 + 811$.", "4000",
+            ["$25512 : 8 = 3189$.", "$3189 + 811 = 4000$."],
+            63, "Yaxlit javoblarni yozib chiqib"),
+        num("Piyoz uchun ifodani hisoblang: $173847 : 501 - 47$.", "300",
+            ["$173847 : 501 = 347$.", "$347 - 47 = 300$."],
+            63, "Yaxlit javoblarni yozib chiqib"),
+        num("No‘xat uchun ifodani hisoblang: $284000 : 400 + 90$.", "800",
+            ["$2840 : 4 = 710$.", "$710 + 90 = 800$."],
+            63, "Yaxlit javoblarni yozib chiqib"),
+    ],
+)
 finish()
