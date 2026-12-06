@@ -2471,6 +2471,620 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p1-40-r1",
+      "sequence": 40,
+      "title": "Soatlar, minutlar, sekundlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p123-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p123-1.webp",
+          "width": 417,
+          "height": 273
+        },
+        {
+          "id": "p124-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p124-1.webp",
+          "width": 954,
+          "height": 157
+        },
+        {
+          "id": "p124-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p124-2.webp",
+          "width": 317,
+          "height": 296
+        },
+        {
+          "id": "p125-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p125-1.webp",
+          "width": 570,
+          "height": 315
+        }
+      ],
+      "cards": [
+        {
+          "title": "Vaqt birliklari",
+          "body": "Vaqt soat, minut va sekundlarda o‘lchanadi.\n\n$1$ h $= 60$ min; $1$ min $= 60$ s. Bir sutkada 24 soat bor.",
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Bir soatda 60 minut va bir minutda 60 sekund bor."
+            }
+          ],
+          "figures": [
+            "p123-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Birlikdan birlikka o‘tish",
+          "body": "Katta birlikdan kichigiga o‘tishda ko‘paytiramiz: $6$ h $= 6 \\cdot 60 = 360$ min.\n\nKichik birlikdan kattasiga o‘tishda bo‘lamiz: $300$ s $= 300 : 60 = 5$ min.",
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Necha minut bor: 6 soatda 10 soatda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtni qo‘shish va ayirish",
+          "body": "Soatni soatga, minutni minutga qo‘shamiz. 60 minut to‘lsa, 1 soatga aylantiramiz; minut yetmasa, 1 soatni 60 minutga maydalaymiz.\n\n$14$ h $56$ min $+ 2$ h $47$ min $= 16$ h $103$ min $= 17$ h $43$ min.",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "b) 14 h 56 min + 2 h 47 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ayirish",
+          "problem": "Hisoblang: $5$ h $13$ min $- 2$ h $46$ min.",
+          "steps": [
+            "13 minutdan 46 minut ayrilmaydi: 1 soatni maydalaymiz — $4$ h $73$ min.",
+            "$73 - 46 = 27$ min, $4 - 2 = 2$ h.",
+            "Javob: $2$ h $27$ min."
+          ],
+          "answer": "2 h 27 min",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "a) 5 h 13 min - 2 h 46 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sekundlarni qo‘shish",
+          "problem": "Hisoblang: $7$ min $25$ s $+ 3$ min $45$ s.",
+          "steps": [
+            "$25 + 45 = 70$ s $= 1$ min $10$ s.",
+            "$7 + 3 + 1 = 11$ min.",
+            "Javob: $11$ min $10$ s."
+          ],
+          "answer": "11 min 10 s",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "d) 7 min 25 s + 3 min 45 s"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-40-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Madina maktabga 8:00 da keladi va 15:00 da uyiga ketadi. Uning o‘qish vaqti necha minut?",
+          "answer": {
+            "type": "number",
+            "value": "420"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Minutlarda: $7 \\cdot 60 = 420$ min.",
+            "incorrect": "Yana bir bor qarang: Soatlarda: $15 - 8 = 7$ soat."
+          },
+          "solution": [
+            "Soatlarda: $15 - 8 = 7$ soat.",
+            "Minutlarda: $7 \\cdot 60 = 420$ min."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Madina maktabga 8:00 da keladi va 15:00 da uyiga ketadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1 haftada necha minut bor?",
+          "answer": {
+            "type": "number",
+            "value": "10080"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $168 \\cdot 60 = 10\\,080$ min.",
+            "incorrect": "Yana bir bor qarang: 1 hafta $= 7$ kun, 1 kun $= 24$ soat: $7 \\cdot 24 = 168$ soat."
+          },
+          "solution": [
+            "1 hafta $= 7$ kun, 1 kun $= 24$ soat: $7 \\cdot 24 = 168$ soat.",
+            "$168 \\cdot 60 = 10\\,080$ min."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "300 sekundda 1 haftada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "67 minutda necha sekund bor?",
+          "answer": {
+            "type": "number",
+            "value": "4020"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $67 \\cdot 60 = 4\\,020$ s.",
+            "incorrect": "Yana bir bor qarang: 1 min $= 60$ s."
+          },
+          "solution": [
+            "1 min $= 60$ s.",
+            "$67 \\cdot 60 = 4\\,020$ s."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "10 minutda 1 soatda 67 minutda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi biri uzoqroq davom etadi: bir sutkami yoki 86 500 sekundmi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bir sutka"
+            },
+            {
+              "id": "o2",
+              "label": "86 500 sekund"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasi teng"
+            },
+            {
+              "id": "o4",
+              "label": "Aniqlab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $86\\,500 > 86\\,400$ — demak 86 500 sekund uzoqroq.",
+            "incorrect": "Yana bir bor qarang: Bir sutka: $24 \\cdot 60 \\cdot 60 = 86\\,400$ s."
+          },
+          "solution": [
+            "Bir sutka: $24 \\cdot 60 \\cdot 60 = 86\\,400$ s.",
+            "$86\\,500 > 86\\,400$ — demak 86 500 sekund uzoqroq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Qaysi biri uzoqroq davom etadi: bir sutkami yoki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘qituvchiga ish vaqtining bir minuti uchun 290 so‘m to‘lanadi. U bu oyda kuniga 8 soatdan 25 kun ishladi. Oylik maoshi necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "3480000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maosh: $290 \\cdot 12\\,000 = 3\\,480\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Bir kunda: $8 \\cdot 60 = 480$ min; oyda: $480 \\cdot 25 = 12\\,000$ min."
+          },
+          "solution": [
+            "Bir kunda: $8 \\cdot 60 = 480$ min; oyda: $480 \\cdot 25 = 12\\,000$ min.",
+            "Maosh: $290 \\cdot 12\\,000 = 3\\,480\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "Agar o‘qituvchi bu oyda kuniga 8 soatdan 25 kun ishlagan bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$322\\,578 + 789\\,456 = 1\\,112\\,034$ ekanini bilgan holda toping: $322\\,578 + 789\\,458$.",
+          "answer": {
+            "type": "number",
+            "value": "1112036"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi ham 2 taga ortadi: $1\\,112\\,034 + 2 = 1\\,112\\,036$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi qo‘shiluvchi 2 taga ortdi: $789\\,458 = 789\\,456 + 2$."
+          },
+          "solution": [
+            "Ikkinchi qo‘shiluvchi 2 taga ortdi: $789\\,458 = 789\\,456 + 2$.",
+            "Yig‘indi ham 2 taga ortadi: $1\\,112\\,034 + 2 = 1\\,112\\,036$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "ekanligini bilgan holda quyidagilarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi chiptalarga qarang. Qaysi film uzoqroq davom etadi?",
+          "figure": "p124-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "17:30 da boshlanib 18:50 da tugaydigan film"
+            },
+            {
+              "id": "o2",
+              "label": "19:20 da boshlanib 21:10 da tugaydigan film"
+            },
+            {
+              "id": "o3",
+              "label": "11:50 da boshlanib 12:20 da tugaydigan film"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasi teng"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng uzoq — birinchi film.",
+            "incorrect": "Yana bir bor qarang: 1-film: 19:20 dan 21:10 gacha — 1 soat 50 min (110 min)."
+          },
+          "solution": [
+            "1-film: 19:20 dan 21:10 gacha — 1 soat 50 min (110 min).",
+            "2-film: 1 soat 20 min (80 min); 3-film: 30 min.",
+            "Eng uzoq — birinchi film."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "Qaysi film uzoqroq davom etishini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomonlari 4 cm 6 mm, 5 cm 7 mm va 6 cm 3 mm bo‘lgan uchburchakning perimetri necha millimetr?",
+          "answer": {
+            "type": "number",
+            "value": "166"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $46 + 57 + 63 = 166$ mm (16 cm 6 mm).",
+            "incorrect": "Yana bir bor qarang: Millimetrlarda: 46 mm, 57 mm, 63 mm."
+          },
+          "solution": [
+            "Millimetrlarda: 46 mm, 57 mm, 63 mm.",
+            "$46 + 57 + 63 = 166$ mm (16 cm 6 mm)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "uchburchakning perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi soatlarga qarang: poyezd 2:45 da chiqib, 6:55 da yetib keldi. Poyezd necha minut yo‘l yurdi?",
+          "figure": "p125-1",
+          "answer": {
+            "type": "number",
+            "value": "250"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $240 + 10 = 250$ min.",
+            "incorrect": "Yana bir bor qarang: 2:45 dan 6:45 gacha — 4 soat $= 240$ min."
+          },
+          "solution": [
+            "2:45 dan 6:45 gacha — 4 soat $= 240$ min.",
+            "6:45 dan 6:55 gacha — yana 10 min.",
+            "$240 + 10 = 250$ min."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "Poyezd necha minut yo‘l yurdi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Amal tartibini belgilang va hisoblang: $345 \\cdot (865 - 864) : 1 + (565 - 547) \\cdot 0 - 9 \\cdot (765 - 760)$.",
+          "answer": {
+            "type": "number",
+            "value": "300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $345 + 0 - 45 = 300$.",
+            "incorrect": "Yana bir bor qarang: Qavslar: $865 - 864 = 1$, $565 - 547 = 18$, $765 - 760 = 5$."
+          },
+          "solution": [
+            "Qavslar: $865 - 864 = 1$, $565 - 547 = 18$, $765 - 760 = 5$.",
+            "$345 \\cdot 1 : 1 = 345$; $18 \\cdot 0 = 0$; $9 \\cdot 5 = 45$.",
+            "$345 + 0 - 45 = 300$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "Amal tartibini belgilang va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            123,
+            124,
+            125
+          ],
+          "page_text_sha256": [
+            "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3",
+            "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc",
+            "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
