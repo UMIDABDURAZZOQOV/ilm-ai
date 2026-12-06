@@ -415,4 +415,68 @@ lesson(
             22, "5 ta qutida 625 ta sovun bor."),
     ],
 )
+
+# 46-mavzu ------------------------------------------------------------
+lesson(
+    "Burchakli bo‘lish: to‘liqsiz bo‘linuvchi",
+    figures=B.figs(23, 24, 25),
+    cards=[
+        card("To‘liqsiz bo‘linuvchi bo‘luvchidan kichik bo‘lmasin",
+             "To‘liqsiz bo‘linuvchi bo‘luvchidan kichik bo‘lmasligi kerak. Agar birinchi raqam bo‘luvchidan kichik bo‘lsa, "
+             "dastlabki ikkita raqamni olamiz.\n\n"
+             "$1000 : 8$ da 1 ming 8 ga bo‘linmaydi, shuning uchun 1 mingni 10 ta yuzlik deb olamiz: $10 : 8 = 1$ (qoldiq 2).",
+             24, "To‘liqsiz bo‘linuvchi bo‘luvchidan katta bo‘lishi kerak.", figs=[one(24, 1)]),
+        card("Bo‘linmadagi raqamlar soni",
+             "To‘liqsiz bo‘linuvchi bitta raqamdan iborat bo‘lsa, uch xonali sonni bo‘lganda bo‘linma uch xonali bo‘ladi: $963 : 3 = 321$.\n\n"
+             "Birinchi to‘liqsiz bo‘linuvchi ikki raqamli bo‘lsa, bo‘linma ikki xonali bo‘ladi: $147 : 7 = 21$.",
+             24, "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"),
+    ],
+    examples=[
+        ex("1000 : 8",
+           "Sakkizta quymoq uchun 1000 g un ketadi. Bitta quymoqqa qancha un kerak?",
+           ["Birinchi to‘liqsiz bo‘linuvchi 10 (yuzlik): $10 : 8 = 1$ (qoldiq 2).",
+            "0 ni tushiramiz: $20 : 8 = 2$ (qoldiq 4).", "0 ni tushiramiz: $40 : 8 = 5$.", "Javob: $125$ g."],
+           "125 g", 24, "Sakkizta quymoq qilish uchun 1000 gramm un ketadi."),
+        ex("448 : 8",
+           "$448 : 8$ ni bajaring.",
+           ["4 soni 8 dan kichik, shuning uchun 44 ni olamiz: $44 : 8 = 5$ (qoldiq 4).",
+            "8 ni tushiramiz: $48 : 8 = 6$.", "Javob: $56$."],
+           "56", 24, "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"),
+    ],
+    qs=[
+        ch("Rasmdagi sonlarni o‘sish tartibida joylashtirib, harflarni o‘qing. Qandolatchilar ishlatadigan xushbo‘y masalliq nima?",
+           ["VANIL", "VALIN", "AVNIL", "NAVIL"],
+           ["O‘sish tartibi: 90, 179, 225, 290, 590.", "Harflar: V, A, N, I, L."],
+           23, "Barcha qandolatchilar ishlatadigan xushbo‘y masalliq nima?", fig=one(23, 2)),
+        num("Jadvalga qarang: 59 ta ponchik qutilarga 8 tadan solinadi. Nechta ponchik ortib qoladi?", "3",
+            ["$8 \\cdot 7 = 56$ — 7 ta quti to‘ladi.", "$59 - 56 = 3$: $59 : 8 = 7$ (qoldiq 3)."],
+            23, "Nechta pishiriq ortib qoladi?", fig=one(23, 3)),
+        ch("$708 : 6$ ning qiymatini toping.",
+           ["118", "128", "18", "108"],
+           ["$7 : 6 = 1$ (q. 1); $10 : 6 = 1$ (q. 4); $48 : 6 = 8$.", "Tekshirish: $118 \\cdot 6 = 708$."],
+           24, "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"),
+        num("Hisoblang: $216 : 9$.", "24",
+            ["2 soni 9 dan kichik — 21 ni olamiz: $21 : 9 = 2$ (q. 3).", "$36 : 9 = 4$. Javob: $24$."],
+            24, "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"),
+        num("Qahvaxonada 16 ta to‘rt o‘rinli stol bor, qolganlari olti o‘rinli. Qahvaxona jami 172 kishini sig‘diradi. Nechta olti o‘rinli stol bor?", "18",
+            ["To‘rt o‘rinli stollarga: $16 \\cdot 4 = 64$ kishi.", "Qolgan o‘rinlar: $172 - 64 = 108$.", "$108 : 6 = 18$ ta stol."],
+            24, "Qahvaxonada 16 ta to‘rt o‘rinli stol bor"),
+        num("Ifodaning qiymatini toping: $(233926 + 157632 - 1939 \\cdot 200) : 2$.", "1879",
+            ["$233926 + 157632 = 391558$; $1939 \\cdot 200 = 387800$.", "$391558 - 387800 = 3758$.", "$3758 : 2 = 1879$."],
+            25, "Misolni yechib, sutli qattiq shokolad bozorga birinchi", fig=one(25, 1)),
+        num("Jumadan yakshanbagacha qahvaxonaga 980 kishi keldi, dam olish kunlari (shanba va yakshanba) 725 kishi. Shanba kuni jumadagidan 123 kishi ko‘p bo‘lgan. Yakshanba kuni necha kishi kelgan?", "347",
+            ["Juma: $980 - 725 = 255$ kishi.", "Shanba: $255 + 123 = 378$ kishi.", "Yakshanba: $725 - 378 = 347$ kishi."],
+            25, "dam olish kunlari qahvaxonaga 725 kishi tashrif buyurgan"),
+        num("Fabrikada 24 ta tort bor, har biriga beze yoki muzqaymoq qo‘shilgan. Bezeli tortlar 15 ta, muzqaymoqli tortlar 19 ta. Ham beze, ham muzqaymoq qo‘shilgan tortlar nechta?", "10",
+            ["$15 + 19 = 34$ — bunda ikkalasi qo‘shilgan tortlar ikki marta sanaldi.", "$34 - 24 = 10$ ta tort."],
+            25, "Bezeli tortlar 15 ta, muzqaymoqli tortlar 19 ta"),
+        num("Burchakli bo‘lishni bajaring: $139302 : 9$.", "15478",
+            ["$13 : 9 = 1$ (q. 4); $49 : 9 = 5$ (q. 4); $43 : 9 = 4$ (q. 7).", "$70 : 9 = 7$ (q. 7); $72 : 9 = 8$.",
+             "Tekshirish: $15478 \\cdot 9 = 139302$."],
+            25, "Burchakli bolishdan foydalanib, teskari amal"),
+        num("Rasmga qarang: 8 qop unning massasi jami 440 kg, 9 qop shakarniki jami 468 kg. Bir qop un bir qop shakardan necha kilogramm og‘irroq?", "3",
+            ["Bir qop un: $440 : 8 = 55$ kg.", "Bir qop shakar: $468 : 9 = 52$ kg.", "$55 - 52 = 3$ kg."],
+            25, "Bir qop unning massasi bir qop shakarning massasidan qancha og‘irroq?", fig=one(25, 2)),
+    ],
+)
 finish()

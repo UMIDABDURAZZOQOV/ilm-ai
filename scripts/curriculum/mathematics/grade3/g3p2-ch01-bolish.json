@@ -3929,6 +3929,622 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-07-r1",
+      "sequence": 7,
+      "title": "Burchakli bo‘lish: to‘liqsiz bo‘linuvchi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p023-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p023-1.webp",
+          "width": 414,
+          "height": 274
+        },
+        {
+          "id": "p023-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p023-2.webp",
+          "width": 815,
+          "height": 104
+        },
+        {
+          "id": "p023-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p023-3.webp",
+          "width": 954,
+          "height": 329
+        },
+        {
+          "id": "p023-4",
+          "kind": "image",
+          "src": "matematika-3-p2/p023-4.webp",
+          "width": 940,
+          "height": 195
+        },
+        {
+          "id": "p024-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p024-1.webp",
+          "width": 790,
+          "height": 345
+        },
+        {
+          "id": "p025-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p025-1.webp",
+          "width": 98,
+          "height": 153
+        },
+        {
+          "id": "p025-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p025-2.webp",
+          "width": 876,
+          "height": 278
+        }
+      ],
+      "cards": [
+        {
+          "title": "To‘liqsiz bo‘linuvchi bo‘luvchidan kichik bo‘lmasin",
+          "body": "To‘liqsiz bo‘linuvchi bo‘luvchidan kichik bo‘lmasligi kerak. Agar birinchi raqam bo‘luvchidan kichik bo‘lsa, dastlabki ikkita raqamni olamiz.\n\n$1000 : 8$ da 1 ming 8 ga bo‘linmaydi, shuning uchun 1 mingni 10 ta yuzlik deb olamiz: $10 : 8 = 1$ (qoldiq 2).",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "To‘liqsiz bo‘linuvchi bo‘luvchidan katta bo‘lishi kerak."
+            }
+          ],
+          "figures": [
+            "p024-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘linmadagi raqamlar soni",
+          "body": "To‘liqsiz bo‘linuvchi bitta raqamdan iborat bo‘lsa, uch xonali sonni bo‘lganda bo‘linma uch xonali bo‘ladi: $963 : 3 = 321$.\n\nBirinchi to‘liqsiz bo‘linuvchi ikki raqamli bo‘lsa, bo‘linma ikki xonali bo‘ladi: $147 : 7 = 21$.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "1000 : 8",
+          "problem": "Sakkizta quymoq uchun 1000 g un ketadi. Bitta quymoqqa qancha un kerak?",
+          "steps": [
+            "Birinchi to‘liqsiz bo‘linuvchi 10 (yuzlik): $10 : 8 = 1$ (qoldiq 2).",
+            "0 ni tushiramiz: $20 : 8 = 2$ (qoldiq 4).",
+            "0 ni tushiramiz: $40 : 8 = 5$.",
+            "Javob: $125$ g."
+          ],
+          "answer": "125 g",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Sakkizta quymoq qilish uchun 1000 gramm un ketadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "448 : 8",
+          "problem": "$448 : 8$ ni bajaring.",
+          "steps": [
+            "4 soni 8 dan kichik, shuning uchun 44 ni olamiz: $44 : 8 = 5$ (qoldiq 4).",
+            "8 ni tushiramiz: $48 : 8 = 6$.",
+            "Javob: $56$."
+          ],
+          "answer": "56",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi sonlarni o‘sish tartibida joylashtirib, harflarni o‘qing. Qandolatchilar ishlatadigan xushbo‘y masalliq nima?",
+          "figure": "p023-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "VALIN"
+            },
+            {
+              "id": "o2",
+              "label": "AVNIL"
+            },
+            {
+              "id": "o3",
+              "label": "NAVIL"
+            },
+            {
+              "id": "o4",
+              "label": "VANIL"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harflar: V, A, N, I, L.",
+            "incorrect": "Yana bir bor qarang: O‘sish tartibi: 90, 179, 225, 290, 590."
+          },
+          "solution": [
+            "O‘sish tartibi: 90, 179, 225, 290, 590.",
+            "Harflar: V, A, N, I, L."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Barcha qandolatchilar ishlatadigan xushbo‘y masalliq nima?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "d9f902df2c29217b107d299062bfa77466ae8d74b12aecbc875fe563934b296c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalga qarang: 59 ta ponchik qutilarga 8 tadan solinadi. Nechta ponchik ortib qoladi?",
+          "figure": "p023-3",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $59 - 56 = 3$: $59 : 8 = 7$ (qoldiq 3).",
+            "incorrect": "Yana bir bor qarang: $8 \\cdot 7 = 56$ — 7 ta quti to‘ladi."
+          },
+          "solution": [
+            "$8 \\cdot 7 = 56$ — 7 ta quti to‘ladi.",
+            "$59 - 56 = 3$: $59 : 8 = 7$ (qoldiq 3)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Nechta pishiriq ortib qoladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "d9f902df2c29217b107d299062bfa77466ae8d74b12aecbc875fe563934b296c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$708 : 6$ ning qiymatini toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "128"
+            },
+            {
+              "id": "o2",
+              "label": "18"
+            },
+            {
+              "id": "o3",
+              "label": "118"
+            },
+            {
+              "id": "o4",
+              "label": "108"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshirish: $118 \\cdot 6 = 708$.",
+            "incorrect": "Yana bir bor qarang: $7 : 6 = 1$ (q. 1); $10 : 6 = 1$ (q. 4); $48 : 6 = 8$."
+          },
+          "solution": [
+            "$7 : 6 = 1$ (q. 1); $10 : 6 = 1$ (q. 4); $48 : 6 = 8$.",
+            "Tekshirish: $118 \\cdot 6 = 708$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $216 : 9$.",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36 : 9 = 4$. Javob: $24$.",
+            "incorrect": "Yana bir bor qarang: 2 soni 9 dan kichik — 21 ni olamiz: $21 : 9 = 2$ (q. 3)."
+          },
+          "solution": [
+            "2 soni 9 dan kichik — 21 ni olamiz: $21 : 9 = 2$ (q. 3).",
+            "$36 : 9 = 4$. Javob: $24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bo‘lishni bajaring. Har bir ustundagi misollarning nimasi bir xil?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qahvaxonada 16 ta to‘rt o‘rinli stol bor, qolganlari olti o‘rinli. Qahvaxona jami 172 kishini sig‘diradi. Nechta olti o‘rinli stol bor?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $108 : 6 = 18$ ta stol.",
+            "incorrect": "Yana bir bor qarang: To‘rt o‘rinli stollarga: $16 \\cdot 4 = 64$ kishi."
+          },
+          "solution": [
+            "To‘rt o‘rinli stollarga: $16 \\cdot 4 = 64$ kishi.",
+            "Qolgan o‘rinlar: $172 - 64 = 108$.",
+            "$108 : 6 = 18$ ta stol."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Qahvaxonada 16 ta to‘rt o‘rinli stol bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ifodaning qiymatini toping: $(233926 + 157632 - 1939 \\cdot 200) : 2$.",
+          "figure": "p025-1",
+          "answer": {
+            "type": "number",
+            "value": "1879"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3758 : 2 = 1879$.",
+            "incorrect": "Yana bir bor qarang: $233926 + 157632 = 391558$; $1939 \\cdot 200 = 387800$."
+          },
+          "solution": [
+            "$233926 + 157632 = 391558$; $1939 \\cdot 200 = 387800$.",
+            "$391558 - 387800 = 3758$.",
+            "$3758 : 2 = 1879$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Misolni yechib, sutli qattiq shokolad bozorga birinchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "bb952c19900b48c62c2c051d595b39857b4ab1e2b6c9e3496e0ee0673a6e8569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jumadan yakshanbagacha qahvaxonaga 980 kishi keldi, dam olish kunlari (shanba va yakshanba) 725 kishi. Shanba kuni jumadagidan 123 kishi ko‘p bo‘lgan. Yakshanba kuni necha kishi kelgan?",
+          "answer": {
+            "type": "number",
+            "value": "347"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yakshanba: $725 - 378 = 347$ kishi.",
+            "incorrect": "Yana bir bor qarang: Juma: $980 - 725 = 255$ kishi."
+          },
+          "solution": [
+            "Juma: $980 - 725 = 255$ kishi.",
+            "Shanba: $255 + 123 = 378$ kishi.",
+            "Yakshanba: $725 - 378 = 347$ kishi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "dam olish kunlari qahvaxonaga 725 kishi tashrif buyurgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "bb952c19900b48c62c2c051d595b39857b4ab1e2b6c9e3496e0ee0673a6e8569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Fabrikada 24 ta tort bor, har biriga beze yoki muzqaymoq qo‘shilgan. Bezeli tortlar 15 ta, muzqaymoqli tortlar 19 ta. Ham beze, ham muzqaymoq qo‘shilgan tortlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $34 - 24 = 10$ ta tort.",
+            "incorrect": "Yana bir bor qarang: $15 + 19 = 34$ — bunda ikkalasi qo‘shilgan tortlar ikki marta sanaldi."
+          },
+          "solution": [
+            "$15 + 19 = 34$ — bunda ikkalasi qo‘shilgan tortlar ikki marta sanaldi.",
+            "$34 - 24 = 10$ ta tort."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Bezeli tortlar 15 ta, muzqaymoqli tortlar 19 ta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "bb952c19900b48c62c2c051d595b39857b4ab1e2b6c9e3496e0ee0673a6e8569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Burchakli bo‘lishni bajaring: $139302 : 9$.",
+          "answer": {
+            "type": "number",
+            "value": "15478"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshirish: $15478 \\cdot 9 = 139302$.",
+            "incorrect": "Yana bir bor qarang: $13 : 9 = 1$ (q. 4); $49 : 9 = 5$ (q. 4); $43 : 9 = 4$ (q. 7)."
+          },
+          "solution": [
+            "$13 : 9 = 1$ (q. 4); $49 : 9 = 5$ (q. 4); $43 : 9 = 4$ (q. 7).",
+            "$70 : 9 = 7$ (q. 7); $72 : 9 = 8$.",
+            "Tekshirish: $15478 \\cdot 9 = 139302$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Burchakli bolishdan foydalanib, teskari amal"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "bb952c19900b48c62c2c051d595b39857b4ab1e2b6c9e3496e0ee0673a6e8569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-07-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmga qarang: 8 qop unning massasi jami 440 kg, 9 qop shakarniki jami 468 kg. Bir qop un bir qop shakardan necha kilogramm og‘irroq?",
+          "figure": "p025-2",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $55 - 52 = 3$ kg.",
+            "incorrect": "Yana bir bor qarang: Bir qop un: $440 : 8 = 55$ kg."
+          },
+          "solution": [
+            "Bir qop un: $440 : 8 = 55$ kg.",
+            "Bir qop shakar: $468 : 9 = 52$ kg.",
+            "$55 - 52 = 3$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Bir qop unning massasi bir qop shakarning massasidan qancha og‘irroq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "bb952c19900b48c62c2c051d595b39857b4ab1e2b6c9e3496e0ee0673a6e8569"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "d9f902df2c29217b107d299062bfa77466ae8d74b12aecbc875fe563934b296c",
+            "8c8e04b68ccabe541b4c67eadff7a51a60382978c67c2605e976da99dba99c34",
+            "bb952c19900b48c62c2c051d595b39857b4ab1e2b6c9e3496e0ee0673a6e8569"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
