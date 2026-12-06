@@ -390,4 +390,60 @@ lesson(
            66, "dunyodagi eng tez"),
     ],
 )
+
+# 60-mavzu ------------------------------------------------------------
+lesson(
+    "Amaliy masalalar: tabiatni asrash",
+    figures=B.figs(67, 68, 69),
+    cards=[
+        card("Jadval va diagramma",
+             "Jadvalda ma’lumot qatorlar va ustunlarda yoziladi, ustunli diagrammada esa har bir son ustunning balandligi bilan ko‘rsatiladi.\n\n"
+             "Qo‘riqxonalar diagrammasida eng baland ustun — 1-qo‘riqxona (Hisor, 806 km²).",
+             68, "Jadval va diagrammani o‘rganib chiqib", figs=[one(68, 2)]),
+        card("Murakkab ifoda",
+             "Murakkab ifodada avval qavslar, so‘ng ko‘paytirish va bo‘lish, oxirida qo‘shish va ayirish bajariladi.\n\n"
+             "$85 \\cdot 17 - 1420 = 1445 - 1420 = 25$.",
+             67, "jonzotlarning necha turi kiritilganini"),
+    ],
+    examples=[
+        ex("Daraxt eking!",
+           "Bitta katta daraxtdan 3 kishiga yetadigan kislorod ajraladi. Toshkentda 2 394 000 kishi yashaydi. Ularni kislorod bilan ta’minlash uchun nechta daraxt kerak?",
+           ["$2394000 : 3$.", "$2394$ ming $: 3 = 798$ ming.", "798 000 ta daraxt."],
+           "798 000 ta daraxt", 68, "Toshkent shahrida 2 394 000 kishi yashaydi."),
+        ex("Tanlov ballari",
+           "To‘g‘ri javobga 3 ball beriladi, noto‘g‘ri javob uchun 5 ball olib tashlanadi. Saidabror 20 ta savolga javob berib, 36 ball to‘pladi. Nechta to‘g‘ri javob bergan?",
+           ["Agar hammasi to‘g‘ri bo‘lsa: $20 \\cdot 3 = 60$ ball.", "Har bir xato $3 + 5 = 8$ ball kamaytiradi: $60 - 36 = 24$, $24 : 8 = 3$ ta xato.",
+            "To‘g‘ri javoblar: $20 - 3 = 17$ ta."],
+           "17 ta", 69, "Saidabror 20 ta savolga javob berib"),
+    ],
+    qs=[
+        num("«Qizil kitob»ga kiritilgan sut emizuvchilar soni $85 \\cdot 17 - 1420$ ga teng. Ular nechta?", "25",
+            ["$85 \\cdot 17 = 1445$.", "$1445 - 1420 = 25$."],
+            67, "jonzotlarning necha turi kiritilganini", fig=one(67, 2)),
+        num("Qushlar soni $1536 - 16 \\cdot 93$ ga teng. Ular nechta?", "48",
+            ["$16 \\cdot 93 = 1488$.", "$1536 - 1488 = 48$."],
+            67, "jonzotlarning necha turi kiritilganini"),
+        num("Umurtqasizlar soni $(49 - 42) \\cdot 11$ ga teng. Ular nechta?", "77",
+            ["$49 - 42 = 7$.", "$7 \\cdot 11 = 77$."],
+            67, "jonzotlarning necha turi kiritilganini"),
+        ch("Diagrammaga qarang. Qaysi qo‘riqxona eng katta va u qaysi viloyatda?",
+           ["Hisor, Qashqadaryo", "Chotqol, Toshkent", "Zomin, Jizzax", "Qizilqum, Buxoro"],
+           ["Eng baland ustun 1-qo‘riqxona — 806 km².", "Jadvalda 1-qo‘riqxona — Hisor, Qashqadaryo viloyatida."],
+           68, "Qaysi qo‘riqxona eng katta?", fig=one(68, 2)),
+        ch("Jadvalga qarang. Eng birinchi tashkil qilingan qo‘riqxona qaysi?",
+           ["Chotqol (1947-yil)", "Zomin (1960-yil)", "Qizilqum (1971-yil)", "Surxon (1986-yil)"],
+           ["Sanalarni solishtiramiz: 1947 eng kichik yil.", "1947-yilda Chotqol qo‘riqxonasi tashkil qilingan."],
+           68, "Eng birinchi tashkil qilingan", fig=one(68, 1)),
+        num("Diagrammadagi qo‘riqxonalar maydonlari: 806, 269, 54, 103, 178, 238 va 353 km². Umumiy maydon necha km²?", "2001",
+            ["$806 + 269 = 1075$; $1075 + 54 = 1129$; $1129 + 103 = 1232$.", "$1232 + 178 = 1410$; $1410 + 238 = 1648$; $1648 + 353 = 2001$ km²."],
+            68, "umumiy maydoni qancha?", fig=one(68, 2)),
+        ch("A $18 \\cdot 44$, E $14225 : 25$, I $687 - 158$, O $283 + 159$, G $93 \\cdot 7$, L $11926 : 89$, N $790 - 164$, P $559 + 105$. 664, 134, 442, 651, 651, 529, 626, 651 kataklariga harflarni qo‘ysak, mashg‘ulot nomi chiqadi. U qaysi?",
+           ["PLOGGING", "PLOGIGNG", "POLGGING", "PLAGGING"],
+           ["P $664$, L $134$, O $442$, G $651$, I $529$, N $626$.", "664-134-442-651-651-529-626-651: P-L-O-G-G-I-N-G."],
+           69, "Bu mashg‘ulotning nomini toping.", fig=one(69, 1)),
+        num("Birinchi jamoa 270 ta plastik idish to‘pladi, ikkinchisi 60 ta ko‘p, uchinchisi birinchi va ikkinchisi birgalikda to‘plaganidan 3 marta kam. Uchinchi jamoa nechta idish to‘plagan?", "200",
+            ["Ikkinchi: $270 + 60 = 330$.", "Birgalikda: $270 + 330 = 600$.", "Uchinchi: $600 : 3 = 200$."],
+            69, "Birinchi jamoa 270 ta plastik idish"),
+    ],
+)
 finish()
