@@ -326,4 +326,67 @@ lesson(
              "$345 + 0 - 45 = 300$."],
             125, "Amal tartibini belgilang va hisoblang."),
     ])
+# Yakuniy dars ----------------------------------------------------------
+lesson(
+    "Mavzu bo‘yicha yakuniy dars: Ko‘paytirish, narx va vaqt",
+    figures=B.figs(126, 127),
+    cards=[
+        card("Nimalarni o‘rgandik",
+             "• Yaxlit va katta sonlarni ko‘paytirishni.\n"
+             "• Narx, miqdor va qiymat bir-biriga qanday bog‘liqligini: qiymat $=$ narx $\\cdot$ miqdor.\n"
+             "• Xaridlarning narxini aniqlashni.\n"
+             "• Soatlar, minutlar va sekundlar bilan ishlashni.",
+             126, "Biz katta sonlarni ko‘paytirishni o‘rgandik.", figs=[one(126, 1)]),
+        card("Xarid qiymati",
+             "Har bir mahsulot uchun narxni miqdorga ko‘paytiramiz, keyin hammasini qo‘shamiz.\n\n"
+             "Suvoq materiali: $28\\,000 \\cdot 23 = 644\\,000$ so‘m.",
+             127, "Biz xaridlarning narxini aniqlashni o‘rgandik.", figs=[one(127, 1)]),
+    ],
+    examples=[
+        ex("Qulay usul",
+           "Hisoblang: $60\\,400 \\cdot 5\\,000$.",
+           ["Nollarni xayolan olib tashlaymiz: $604 \\cdot 5 = 3\\,020$.", "Nollar: $2 + 3 = 5$ ta.", "$302\\,000\\,000$."],
+           "302 000 000", 126, "Ko‘paytirishni qulay usulda bajaring."),
+        ex("Vaqtni qo‘shish",
+           "Hisoblang: $8$ h $46$ min $+ 3$ h $59$ min.",
+           ["$46 + 59 = 105$ min $= 1$ h $45$ min.", "$8 + 3 + 1 = 12$ h.", "Javob: $12$ h $45$ min."],
+           "12 h 45 min", 127, "8 h 46 min + 3 h 59 min"),
+    ],
+    qs=[
+        num("Rasmdagi birinchi to‘plamda 73 ta 1 000 so‘mlik kupyura bor. To‘plamda necha so‘m bor?", "73000",
+            ["$1\\,000 \\cdot 73 = 73\\,000$ so‘m."],
+            126, "To‘plamlarda qanchadan pul borligini hisoblang.", fig=one(126, 1)),
+        num("Rasmdagi uchinchi to‘plamda 60 ta 50 000 so‘mlik kupyura bor. To‘plamda necha so‘m bor?", "3000000",
+            ["$50\\,000 \\cdot 60$: $5 \\cdot 6 = 30$, nollar: $4 + 1 = 5$ ta.", "$3\\,000\\,000$ so‘m."],
+            126, "To‘plamlarda qanchadan pul borligini hisoblang.", fig=one(126, 1)),
+        num("Ko‘paytirishni bajaring: $24\\,567 \\cdot 75$.", "1842525",
+            ["$24\\,567 \\cdot 5 = 122\\,835$.", "$24\\,567 \\cdot 70 = 1\\,719\\,690$.", "$122\\,835 + 1\\,719\\,690 = 1\\,842\\,525$."],
+            126, "Ko‘paytirishni qulay usulda bajaring."),
+        num("Ko‘paytirishni bajaring: $28 \\cdot 74\\,800$.", "2094400",
+            ["O‘rin almashtiramiz: $748 \\cdot 28 = 20\\,944$.", "Ikkita nolni qo‘shamiz: $2\\,094\\,400$."],
+            126, "Ko‘paytirishni qulay usulda bajaring."),
+        num("Maktab uchun 3 200 so‘mlik 578 ta foto qog‘oz va 13 700 so‘mlik 97 ta foto ramka sotib olindi. Xaridning umumiy qiymati necha so‘m?", "3178500",
+            ["Qog‘oz: $3\\,200 \\cdot 578 = 1\\,849\\,600$.", "Ramka: $13\\,700 \\cdot 97 = 1\\,328\\,900$.",
+             "Jami: $1\\,849\\,600 + 1\\,328\\,900 = 3\\,178\\,500$ so‘m."],
+            126, "Xaridning umumiy qiymatini toping."),
+        num("Jadvalga qarang. Uyni ta’mirlash uchun jami necha so‘m kerak?", "10345550",
+            ["Suvoq: $28\\,000 \\cdot 23 = 644\\,000$; kafel yelimi: $36\\,500 \\cdot 125 = 4\\,562\\,500$.",
+             "Kafel: $330 \\cdot 25 = 8\\,250$; gulqog‘oz: $715\\,000 \\cdot 7 = 5\\,005\\,000$; bo‘yoq: $31\\,450 \\cdot 4 = 125\\,800$.",
+             "Jami: $10\\,345\\,550$ so‘m."],
+            127, "Uyni ta‘mirlash uchun qancha pul kerakligini hisoblang.", fig=one(127, 1)),
+        ch("Jadvalga qarang. Qaysi xarid eng qimmatga tushadi?",
+           ["Gulqog‘ozlar", "Kafel yelimi", "Suvoq materiali", "Bo‘yoq"],
+           ["Gulqog‘oz: $715\\,000 \\cdot 7 = 5\\,005\\,000$ so‘m.", "Kafel yelimi: $4\\,562\\,500$; suvoq: $644\\,000$; bo‘yoq: $125\\,800$ so‘m."],
+           127, "Uyni ta‘mirlash uchun qancha pul kerakligini hisoblang.", fig=one(127, 1)),
+        num("21 minutni sekundlarda ifodalang.", "1260",
+            ["1 min $= 60$ s.", "$21 \\cdot 60 = 1\\,260$ s."],
+            127, "21 minutni sekundlarda"),
+        num("3 haftani soatlarda ifodalang.", "504",
+            ["3 hafta $= 21$ kun.", "$21 \\cdot 24 = 504$ soat."],
+            127, "3 haftani soatlarda"),
+        ch("Hisoblang: $45$ h $18$ min $- 37$ h $38$ min.",
+           ["$7$ h $40$ min", "$8$ h $20$ min", "$8$ h $40$ min", "$7$ h $20$ min"],
+           ["18 minutdan 38 ayrilmaydi: $45$ h $18$ min $= 44$ h $78$ min.", "$78 - 38 = 40$ min, $44 - 37 = 7$ h.", "Javob: $7$ h $40$ min."],
+           127, "45 h 18 min - 37 h 38 min"),
+    ])
 finish()
