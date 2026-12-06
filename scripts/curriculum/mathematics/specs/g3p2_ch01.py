@@ -276,4 +276,72 @@ lesson(
             16, "Yoyilgan metalining yuzini toping", fig=one(16, 1)),
     ],
 )
+
+# 44-mavzu ------------------------------------------------------------
+lesson(
+    "Burchakli bo‘lish",
+    figures=B.figs(17, 18, 19),
+    cards=[
+        card("Bo‘lishni uch usulda yozish",
+             "Ikki xonali sonni xona qo‘shiluvchilariga ajratib bo‘lish mumkin:\n\n"
+             "$96 : 3 = (90 + 6) : 3 = 90 : 3 + 6 : 3 = 30 + 2 = 32$.\n\n"
+             "Xuddi shu bo‘lishni burchak shaklida ham yozish mumkin.",
+             17, "Bo‘lishni uch usulda bajaring.", figs=[one(17, 4)]),
+        card("Burchakli bo‘lish",
+             "Bo‘linuvchini burchakdan chapga, bo‘luvchini burchakka yozamiz. "
+             "Bo‘linmani burchak ostiga yozib boramiz.",
+             18, "Bo‘linuvchini burchakdan chapga, bo‘luvchini burchakka yozamiz.", figs=[one(18, 1)]),
+        card("Chapdan o‘ngga",
+             "Bo‘lishni katta xonadan boshlaymiz: xonani bo‘luvchiga bo‘lamiz, bo‘linmani yozamiz, "
+             "ayirib qoldiqni topamiz va keyingi xonaga o‘tamiz.\n\n"
+             "Masalan, $9663 : 3$: $9 : 3 = 3$, $6 : 3 = 2$, $6 : 3 = 2$, $3 : 3 = 1$ — javob $3221$.",
+             18, "Bo‘lishni chapdan o‘ngga qarab, katta xonali sonlardan boshlaymiz."),
+    ],
+    examples=[
+        ex("86 : 2",
+           "$86 : 2$ ni xona qo‘shiluvchilari yordamida bajaring.",
+           ["$86 = 80 + 6$.", "$80 : 2 = 40$, $6 : 2 = 3$.", "$40 + 3 = 43$."],
+           "43", 17, "Bo‘lishni uch usulda bajaring."),
+        ex("48 : 4",
+           "$48 : 4$ ni bajaring.",
+           ["$48 = 40 + 8$.", "$40 : 4 = 10$, $8 : 4 = 2$.", "$10 + 2 = 12$."],
+           "12", 17, "Bo‘lishni uch usulda bajaring."),
+    ],
+    qs=[
+        ch("Rasmdagi sonlardan qaysilari 5 ga qoldiqsiz bo‘linadi?",
+           ["55, 85, 75, 45, 15", "47, 59, 29, 31", "55, 59, 75, 15", "85, 45, 31, 29"],
+           ["5 ga qoldiqsiz bo‘linadigan sonlar 0 yoki 5 raqami bilan tugaydi.",
+            "Bular: 55, 85, 75, 45, 15."],
+           17, "Qaysi sonlar 5 ga qoldiqsiz bo‘linadi?", fig=one(17, 2)),
+        num("Bitta ko‘ylakka 3 m gazmol ketadi. 25 m gazmoldan nechta ko‘ylak chiqadi?", "8",
+            ["$25 : 3 = 8$ (qoldiq 1).", "8 ta ko‘ylak chiqadi, 1 m gazmol ortadi."],
+            17, "Bitta ko‘ylakka 3 m gazmol ketadi.", fig=one(17, 3)),
+        num("Burchakli bo‘lishni bajaring: $9663 : 3$.", "3221",
+            ["$9 : 3 = 3$, $6 : 3 = 2$, $6 : 3 = 2$, $3 : 3 = 1$.", "Javob: $3221$. Tekshirish: $3221 \\cdot 3 = 9663$."],
+            18, "Burchakli bo‘lishni bajaring."),
+        ch("$66993 : 3$ ning qiymatini toping.",
+           ["22331", "2231", "22231", "23331"],
+           ["$6 : 3 = 2$, $6 : 3 = 2$, $9 : 3 = 3$, $9 : 3 = 3$, $3 : 3 = 1$.", "Tekshirish: $22331 \\cdot 3 = 66993$."],
+           18, "Burchakli bo‘lishni bajaring."),
+        num("Tenglamani yeching: $x + 2678 = 46464 : 2$.", "20554",
+            ["$46464 : 2 = 23232$.", "$x = 23232 - 2678 = 20554$."],
+            18, "Tenglamalarni yeching."),
+        num("Tenglamani yeching: $50000 - y = 84848 : 4$.", "28788",
+            ["$84848 : 4 = 21212$.", "$y = 50000 - 21212 = 28788$."],
+            18, "Tenglamalarni yeching."),
+        num("Rasmdagi 4 ta o‘ramda jami 484 m mato bor. O‘ramlarda teng miqdorda bo‘lsa, bir o‘ramda necha metr mato bor?", "121",
+            ["$484 : 4$: $4 : 4 = 1$, $8 : 4 = 2$, $4 : 4 = 1$.", "Bir o‘ramda $121$ m."],
+            18, "Qolgan xonali sonlarda ham xuddi shu amallarni takrorlaymiz.", fig=one(18, 4)),
+        num("Rasmdagi 3 ta qopda jami 669 kg yuk bor. Qoplar teng bo‘lsa, bir qopda necha kilogramm?", "223",
+            ["$669 : 3$: $6 : 3 = 2$, $6 : 3 = 2$, $9 : 3 = 3$.", "Bir qopda $223$ kg."],
+            18, "Qolgan xonali sonlarda ham xuddi shu amallarni takrorlaymiz.", fig=one(18, 3)),
+        num("12 metrlik matodan 4 ta ko‘ylak tiksa bo‘ladi. 28 ta ko‘ylak uchun necha metr mato kerak?", "84",
+            ["Bitta ko‘ylakka: $12 : 4 = 3$ m.", "28 ta ko‘ylakka: $3 \\cdot 28 = 84$ m."],
+            19, "12 metrlik matodan 4 ta ko‘ylak tiksa bo‘ladi."),
+        ch("Ifodani soddalashtiring: $a + 369 : 3 + 202 : 2$.",
+           ["$a + 224$", "$a + 123$", "$a + 571$", "$a + 222$"],
+           ["$369 : 3 = 123$, $202 : 2 = 101$.", "$123 + 101 = 224$, demak $a + 224$."],
+           18, "Ifodani soddalashtiring."),
+    ],
+)
 finish()
