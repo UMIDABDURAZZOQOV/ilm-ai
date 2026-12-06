@@ -265,4 +265,73 @@ lesson(
             "558, 225, 348, 558, 91, 164, 168 → VULVORT (Vulvort)."],
            86, "narx yorlig‘ini osishni o‘ylab topgan odamning", fig=one(86, 2)),
     ])
+# 27-mavzu ------------------------------------------------------------
+lesson(
+    "Uch xonali sonni bir xonali songa ko‘paytirish",
+    figures=B.figs(87, 88, 89),
+    cards=[
+        card("Yig‘indini songa ko‘paytirish",
+             "Uch xonali sonni xona qo‘shiluvchilariga ajratib, har birini ko‘paytiramiz va natijalarni qo‘shamiz:\n\n"
+             "$354 \\cdot 7 = (300 + 50 + 4) \\cdot 7 = 300 \\cdot 7 + 50 \\cdot 7 + 4 \\cdot 7 = 2100 + 350 + 28 = 2478$.",
+             87, "Ikki xil usulda ifodalangan ko‘paytirishni o‘rganing.", figs=[one(87, 3), one(87, 1)]),
+        card("Ustun ko‘rinishida ko‘paytirish",
+             "1) Bir xonali sonni uch xonali sonning tagiga yozamiz.\n"
+             "2) Birliklarni ko‘paytiramiz: hosil bo‘lgan birliklarni ostiga yozamiz, o‘nliklarni yodda tutamiz.\n"
+             "3) O‘nliklar va yuzliklar bilan ham xuddi shunday qilamiz (yoddagini qo‘shib).\n"
+             "4) Hosil bo‘lgan sonni o‘qiymiz.\n\n"
+             "Masalan: $592 \\cdot 8 = 4736$; $897 \\cdot 6 = 5382$; $907 \\cdot 4 = 3628$.",
+             88, "bir xonali sonni uch xonali sonning tagiga yozamiz", figs=[one(88, 1)]),
+    ],
+    examples=[
+        ex("Namuna bo‘yicha",
+           "Hisoblang: $243 \\cdot 9$.",
+           ["$243 \\cdot 9 = 200 \\cdot 9 + 40 \\cdot 9 + 3 \\cdot 9$.", "$1800 + 360 + 27 = 2187$."],
+           "2187", 87, "Ko‘paytirishni namunaga qarab bajaring."),
+        ex("Sovg‘alar",
+           "Bitta guldasta 125 000 so‘m, bir quti konfet 47 000 so‘m. Har birida gul va konfet bo‘lgan 3 ta sovg‘aga qancha pul kerak?",
+           ["Bitta sovg‘a: $125\\,000 + 47\\,000 = 172\\,000$ so‘m.", "3 ta sovg‘a: $172\\,000 \\cdot 3 = 516\\,000$ so‘m."],
+           "516 000 so‘m", 88, "Har birida gul va konfet bo‘lgan 3 ta sovg‘aga"),
+    ],
+    qs=[
+        ch("Rasmdagi diagrammaga qarang. Narxi yozilgan sutlardan eng arzoni necha so‘m?",
+           ["6 500 so‘m", "7 300 so‘m", "8 000 so‘m", "9 800 so‘m"],
+           ["Yozilgan narxlar: 7 300, 8 000, 9 800 va 6 500 so‘m.", "O‘sish tartibida: 6 500 < 7 300 < 8 000 < 9 800.", "Eng arzoni — 6 500 so‘m."],
+           87, "Sutning narxlarini o‘sish tartibida yozing.", fig=one(87, 2)),
+        num("Namuna bo‘yicha hisoblang: $441 \\cdot 4$.", "1764",
+            ["$400 \\cdot 4 + 40 \\cdot 4 + 1 \\cdot 4$.", "$1600 + 160 + 4 = 1764$."],
+            87, "Ko‘paytirishni namunaga qarab bajaring."),
+        num("Namuna bo‘yicha hisoblang: $723 \\cdot 5$.", "3615",
+            ["$700 \\cdot 5 + 20 \\cdot 5 + 3 \\cdot 5$.", "$3500 + 100 + 15 = 3615$."],
+            87, "Ko‘paytirishni namunaga qarab bajaring."),
+        num("Ustun ko‘rinishida bajaring: $781 \\cdot 4$.", "3124",
+            ["Birliklar: $1 \\cdot 4 = 4$.", "O‘nliklar: $8 \\cdot 4 = 32$ — 2 ni yozamiz, 3 yodda.", "Yuzliklar: $7 \\cdot 4 + 3 = 31$.", "Javob: 3124."],
+            88, "Ko‘paytirishni ustun ko‘rinishida bajaring."),
+        num("Ustun ko‘rinishida bajaring (katta sonni kichik songa ko‘paytiring): $3 \\cdot 776$.", "2328",
+            ["$776 \\cdot 3$: birliklar $6 \\cdot 3 = 18$ — 8 ni yozamiz, 1 yodda.", "O‘nliklar: $7 \\cdot 3 + 1 = 22$ — 2 ni yozamiz, 2 yodda.", "Yuzliklar: $7 \\cdot 3 + 2 = 23$.", "Javob: 2328."],
+            88, "katta son kichik songa ko‘paytirilishi kerak."),
+        ch("Qaysi juftliklarni taqqoslashda hisoblash talab qilinmaydi? a) $234 \\cdot 5$ va $243 \\cdot 6$; b) $728 \\cdot 4$ va $532 \\cdot 8$; d) $820 \\cdot 8$ va $913 \\cdot 9$; e) $316 \\cdot 4$ va $128 \\cdot 9$.",
+           ["a) va d)", "b) va e)", "Faqat b)", "Hammasida hisoblash kerak"],
+           ["a) da $243 > 234$ va $6 > 5$ — ikkala ko‘paytuvchi ham katta, demak $234 \\cdot 5 < 243 \\cdot 6$.",
+            "d) da ham $913 > 820$ va $9 > 8$, demak $820 \\cdot 8 < 913 \\cdot 9$.",
+            "b) va e) da bir ko‘paytuvchi katta, ikkinchisi kichik — hisoblash kerak."],
+           88, "Qaysi holatlarda hisoblash talab qilinmaydi?"),
+        num("Do‘konda maktab formasi 428 000 so‘m, chegirmada esa 299 000 so‘m. Chegirma vaqtida 3 ta forma olinsa, necha so‘m tejaladi?", "387000",
+            ["Bitta formada tejash: $428\\,000 - 299\\,000 = 129\\,000$ so‘m.", "3 ta formada: $129\\,000 \\cdot 3 = 387\\,000$ so‘m."],
+            88, "qancha pulni tejash mumkin?"),
+        num("Rasmdagi ro‘yxat bo‘yicha xarid qiling: 2 kg sabzi, 2 l yog‘, 5 kg guruch va 3 kg go‘sht. Hammasi necha ming so‘m bo‘ladi?", "249",
+            ["Sabzi: $6 \\cdot 2 = 12$; yog‘: $12 \\cdot 2 = 24$.", "Guruch: $9 \\cdot 5 = 45$; go‘sht: $56 \\cdot 3 = 168$.", "Jami: $12 + 24 + 45 + 168 = 249$ ming so‘m."],
+            89, "Bu mahsulotlarni sotib olish uchun qancha pul ketadi?", fig=one(89, 1)),
+        ch("Oilada to‘rtta bola bor — Malika, Imron, Madina va Lola. Ular 5, 8, 13 va 15 yoshlarda. Qizlardan biri bog‘chaga boradi, Malika Imrondan kattaroq, Malika va Madina yoshining yig‘indisi 3 ga bo‘linadi. Har birining yoshi qanday?",
+           ["Malika 13, Madina 5, Imron 8, Lola 15", "Malika 15, Madina 5, Imron 13, Lola 8", "Malika 13, Madina 8, Imron 5, Lola 15", "Malika 8, Madina 13, Imron 5, Lola 15"],
+           ["Bog‘chaga boradigan qiz 5 yoshda.", "3 ga bo‘linadigan yig‘indilar: $5 + 13 = 18$ va $8 + 13 = 21$.",
+            "Agar Malika va Madina 8 va 13 bo‘lsa, 5 yoshli qiz Lola, Imron esa 15 yoshda — Malika undan katta bo‘lolmaydi.",
+            "Demak Malika 13, Madina 5, Imron 8 (Malikadan kichik), Lola 15."],
+           89, "Har bir bolaning yoshini toping."),
+        ch("Rasmdagi misollarni yeching va to‘rt xonali natijalarni kamayish tartibida qo‘yib chiqing. Tovarlarga qo‘yiladigan chegirma yana qanday ataladi?",
+           ["DISKONT", "DISKOTN", "SIDKONT", "DIKSONT"],
+           ["D: $954 \\cdot 9 = 8586$; I: $768 \\cdot 5 = 3840$; S: $658 \\cdot 4 = 2632$; K: $297 \\cdot 8 = 2376$.",
+            "O: $313 \\cdot 6 = 1878$; N: $556 \\cdot 3 = 1668$; T: $129 \\cdot 9 = 1161$; A: $225 \\cdot 4 = 900$ — uch xonali, olinmaydi.",
+            "8586 > 3840 > 2632 > 2376 > 1878 > 1668 > 1161 → DISKONT."],
+           89, "Tovarlarga qo‘yiladigan chegirma yana qanday ataladi?", fig=one(89, 2)),
+    ])
 finish()
