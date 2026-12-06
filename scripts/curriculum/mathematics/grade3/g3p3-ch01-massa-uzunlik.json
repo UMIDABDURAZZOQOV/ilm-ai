@@ -1884,6 +1884,622 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-04-r1",
+      "sequence": 4,
+      "title": "Uzunlik birliklari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p014-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p014-1.webp",
+          "width": 437,
+          "height": 285
+        },
+        {
+          "id": "p014-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p014-2.webp",
+          "width": 918,
+          "height": 173
+        },
+        {
+          "id": "p014-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p014-3.webp",
+          "width": 723,
+          "height": 151
+        },
+        {
+          "id": "p014-4",
+          "kind": "image",
+          "src": "matematika-3-p3/p014-4.webp",
+          "width": 589,
+          "height": 142
+        },
+        {
+          "id": "p015-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p015-1.webp",
+          "width": 890,
+          "height": 315
+        },
+        {
+          "id": "p015-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p015-2.webp",
+          "width": 937,
+          "height": 209
+        },
+        {
+          "id": "p015-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p015-3.webp",
+          "width": 904,
+          "height": 215
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kesmaning uzunligi",
+          "body": "Kesmaning uzunligi — unga joylashadigan birlik kesmalar soni.\n\nQadimda barmoq bo‘g‘ini (duym), qo‘l uzunligi (tirsak) va tovon uzunligi (fut) o‘lchov bo‘lgan. 1 duym taxminan 2 cm 5 mm ga teng.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Kesmaning uzunligi - bu birlik"
+            }
+          ],
+          "figures": [
+            "p014-1",
+            "p014-2",
+            "p014-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "e92c1ad4163e80e1253682dcb435ef6c6ac69a84ebd9a8a0792cc2c9217063c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Metr va uning qismlari",
+          "body": "Hozir butun dunyoda uzunlik birligi — metr. Metrni teng qismlarga bo‘lib, detsimetr, santimetr va millimetr olinadi.\n\n1 cm $= 10$ mm, 1 dm $= 10$ cm, 1 m $= 10$ dm $= 100$ cm $= 1000$ mm.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Hozirgi vaqtda butun dunyoda"
+            }
+          ],
+          "figures": [
+            "p014-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "e92c1ad4163e80e1253682dcb435ef6c6ac69a84ebd9a8a0792cc2c9217063c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sxema bo‘yicha hisoblash",
+          "problem": "(4 dm 5 cm + 67 cm 3 mm) · 5 − 4 m 3 dm 5 mm ni hisoblang.",
+          "steps": [
+            "Millimetrlarda: $450 + 673 = 1123$ mm.",
+            "$1123 \\cdot 5 = 5615$ mm; 4 m 3 dm 5 mm $= 4305$ mm.",
+            "$5615 - 4305 = 1310$ mm $= 1$ m 3 dm 1 cm."
+          ],
+          "answer": "1310 mm = 1 m 3 dm 1 cm",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Ifodalarni sxema bo‘yicha yozing"
+            }
+          ],
+          "figure": "p015-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Plintus",
+          "problem": "Xonaning bo‘yi 7 m 15 cm, eni undan 2 m 8 dm qisqa. Perimetr bo‘ylab plintus yotqiziladi, eni 85 cm li eshik bundan mustasno. Qancha plintus kerak?",
+          "steps": [
+            "Eni: $715 - 280 = 435$ cm.",
+            "Perimetr: $(715 + 435) \\cdot 2 = 2300$ cm.",
+            "Eshiksiz: $2300 - 85 = 2215$ cm $= 22$ m 15 cm."
+          ],
+          "answer": "22 m 15 cm",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Maktab xonasining bo‘yi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "5779f8b3e176e89e1d5f7aba56a2e5c5491c703629d6c6e36af4fa8a132aa1f4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-04-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Chizg‘ichdagi yashil kesma 0 dan 14 gacha cho‘zilgan. Uning uzunligi necha millimetr?",
+          "figure": "p014-2",
+          "answer": {
+            "type": "number",
+            "value": "140"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 cm $= 10$ mm: $14 \\cdot 10 = 140$ mm, ya’ni 1 dm 4 cm.",
+            "incorrect": "Yana bir bor qarang: Kesma 14 cm."
+          },
+          "solution": [
+            "Kesma 14 cm.",
+            "1 cm $= 10$ mm: $14 \\cdot 10 = 140$ mm, ya’ni 1 dm 4 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Rasmdagi kesma uzunligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "e92c1ad4163e80e1253682dcb435ef6c6ac69a84ebd9a8a0792cc2c9217063c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "58 m 6 dm 2 cm necha santimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "5862"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5800 + 60 + 2 = 5862$ cm.",
+            "incorrect": "Yana bir bor qarang: 58 m $= 5800$ cm, 6 dm $= 60$ cm."
+          },
+          "solution": [
+            "58 m $= 5800$ cm, 6 dm $= 60$ cm.",
+            "$5800 + 60 + 2 = 5862$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Uzunliklarni berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "5 dm 7 cm 1 mm necha millimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "571"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $500 + 70 + 1 = 571$ mm.",
+            "incorrect": "Yana bir bor qarang: 5 dm $= 500$ mm, 7 cm $= 70$ mm."
+          },
+          "solution": [
+            "5 dm $= 500$ mm, 7 cm $= 70$ mm.",
+            "$500 + 70 + 1 = 571$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Uzunliklarni berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "56 000 mm necha detsimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "560"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $56000 : 100 = 560$ dm.",
+            "incorrect": "Yana bir bor qarang: 1 dm $= 100$ mm."
+          },
+          "solution": [
+            "1 dm $= 100$ mm.",
+            "$56000 : 100 = 560$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Uzunliklarni berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxema: (7 m 8 cm + 24 dm 6 mm) · 4 : 8. Natija necha millimetr?",
+          "answer": {
+            "type": "number",
+            "value": "4743"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9486 \\cdot 4 = 37944$, $37944 : 8 = 4743$ mm.",
+            "incorrect": "Yana bir bor qarang: $7080 + 2406 = 9486$ mm."
+          },
+          "solution": [
+            "$7080 + 2406 = 9486$ mm.",
+            "$9486 \\cdot 4 = 37944$, $37944 : 8 = 4743$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Ifodalarni sxema bo‘yicha yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Maktabga 2300 ta uchburchak chizg‘ich (30 g dan) va undan 2 marta ko‘p to‘g‘ri chizg‘ich (25 g dan) olindi. Qaysi transport kerak?",
+          "figure": "p015-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "20 kg gacha — moped"
+            },
+            {
+              "id": "o2",
+              "label": "101 kg dan 300 kg gacha — yuk mashinasi"
+            },
+            {
+              "id": "o3",
+              "label": "21 kg dan 100 kg gacha — furgon"
+            },
+            {
+              "id": "o4",
+              "label": "Hech biri yetmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $184000$ g $= 184$ kg — 101–300 kg oralig‘ida.",
+            "incorrect": "Yana bir bor qarang: Uchburchak: $2300 \\cdot 30 = 69000$ g; to‘g‘ri: $4600 \\cdot 25 = 115000$ g."
+          },
+          "solution": [
+            "Uchburchak: $2300 \\cdot 30 = 69000$ g; to‘g‘ri: $4600 \\cdot 25 = 115000$ g.",
+            "Jami $184000$ g $= 184$ kg — 101–300 kg oralig‘ida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Xaridlarning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Likopchalarning diametrlari: 80 mm, 12 cm, 1 dm, 9 cm. Qaysi biriniki eng katta?",
+          "figure": "p015-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "12 cm"
+            },
+            {
+              "id": "o2",
+              "label": "80 mm"
+            },
+            {
+              "id": "o3",
+              "label": "1 dm"
+            },
+            {
+              "id": "o4",
+              "label": "9 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kattasi — 12 cm.",
+            "incorrect": "Yana bir bor qarang: Santimetrlarda: 8, 12, 10, 9."
+          },
+          "solution": [
+            "Santimetrlarda: 8, 12, 10, 9.",
+            "Eng kattasi — 12 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Qaysi likopchaning diametri"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Plintus 2000 mm li plankalarda sotiladi. Xonaga 22 m 15 cm plintus kerak. Nechta planka olish kerak?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 11 ta planka yetmaydi, yana bittasi kerak: 12 ta.",
+            "incorrect": "Yana bir bor qarang: 2000 mm $= 2$ m; $2215 : 200 = 11$ (qoldiq 15 cm)."
+          },
+          "solution": [
+            "2000 mm $= 2$ m; $2215 : 200 = 11$ (qoldiq 15 cm).",
+            "11 ta planka yetmaydi, yana bittasi kerak: 12 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Xona uchun nechta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "5779f8b3e176e89e1d5f7aba56a2e5c5491c703629d6c6e36af4fa8a132aa1f4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘tgan yili qizlar o‘g‘il bolalardan 42 nafar ko‘p edi. Bu yil 18 o‘g‘il va 15 qiz qabul qilindi. Endi qizlar o‘g‘il bolalardan necha nafar ko‘p?",
+          "answer": {
+            "type": "number",
+            "value": "39"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Farq: $42 - 3 = 39$ nafar.",
+            "incorrect": "Yana bir bor qarang: O‘g‘il bolalar 3 nafar ko‘proq qo‘shildi: $18 - 15 = 3$."
+          },
+          "solution": [
+            "O‘g‘il bolalar 3 nafar ko‘proq qo‘shildi: $18 - 15 = 3$.",
+            "Farq: $42 - 3 = 39$ nafar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Maktabda kimlar ko‘proq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "5779f8b3e176e89e1d5f7aba56a2e5c5491c703629d6c6e36af4fa8a132aa1f4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-04-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Maktabda 876 o‘g‘il va ulardan 48 nafar ko‘p qiz o‘qiydi. Dushanba 27 o‘g‘il va ulardan 3 marta kam qiz kelmadi. Maktabda necha o‘quvchi bo‘lgan?",
+          "answer": {
+            "type": "number",
+            "value": "1764"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1800 - 36 = 1764$.",
+            "incorrect": "Yana bir bor qarang: Qizlar: $876 + 48 = 924$; jami $1800$."
+          },
+          "solution": [
+            "Qizlar: $876 + 48 = 924$; jami $1800$.",
+            "Kelmaganlar: $27 + 27 : 3 = 27 + 9 = 36$.",
+            "$1800 - 36 = 1764$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Dushanba kuni maktabda qancha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "5779f8b3e176e89e1d5f7aba56a2e5c5491c703629d6c6e36af4fa8a132aa1f4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            14,
+            15,
+            16
+          ],
+          "page_text_sha256": [
+            "e92c1ad4163e80e1253682dcb435ef6c6ac69a84ebd9a8a0792cc2c9217063c2",
+            "4fc269d93d0cd3d3221fbbe042649070cb209275dfb0684fd7cc31f999d20a02",
+            "5779f8b3e176e89e1d5f7aba56a2e5c5491c703629d6c6e36af4fa8a132aa1f4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
