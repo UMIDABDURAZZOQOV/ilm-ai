@@ -1,0 +1,678 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p2",
+  "chapter": {
+    "id": "math-3-p2-ch03",
+    "order": 3,
+    "title": "Ko‘p xonali sonlarni bo‘lish"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p2-09-r1",
+      "sequence": 9,
+      "title": "Ko‘p xonali sonlarni qoldiqli bo‘lish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p029-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p029-1.webp",
+          "width": 421,
+          "height": 274
+        },
+        {
+          "id": "p029-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p029-2.webp",
+          "width": 918,
+          "height": 95
+        },
+        {
+          "id": "p029-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p029-3.webp",
+          "width": 210,
+          "height": 176
+        },
+        {
+          "id": "p029-4",
+          "kind": "image",
+          "src": "matematika-3-p2/p029-4.webp",
+          "width": 595,
+          "height": 160
+        },
+        {
+          "id": "p030-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p030-1.webp",
+          "width": 779,
+          "height": 412
+        },
+        {
+          "id": "p031-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p031-1.webp",
+          "width": 270,
+          "height": 125
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qoldiq 0 bo‘lsa va bo‘lmasa",
+          "body": "$21 : 7 = 3$ — qoldiq 0 ga teng: 21 soni 7 ga butun (qoldiqsiz) bo‘linadi.\n\n$20 : 7 = 2$ (qoldiq 6) — qoldiq 0 ga teng emas: 20 soni 7 ga qoldiqli bo‘linadi.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Qoldiq 0 ga teng emas."
+            }
+          ],
+          "figures": [
+            "p029-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "6e0a9914d25f676ab573f2976b2b8423b1f398a79ed6a690b44abc6d19030720"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qanday qoldiqlar bo‘lishi mumkin",
+          "body": "Qoldiq bo‘luvchidan kichik bo‘ladi. 10 ga bo‘lganda qoldiq 0 dan 9 gacha, 5 ga bo‘lganda 0 dan 4 gacha bo‘lishi mumkin. 1 ga bo‘lganda qoldiq faqat 0 bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Sonni 10 ga bo‘lganda qanday qoldiq qolishi mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "0d0ca90725aad5c18ac25becb1c4abc3580b0f6dd41b3188b75bd26512d1ab7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvartal",
+          "body": "Kvartal — yilning uch oylik davri.\n\n1 yil $=$ 4 kvartal, 1 kvartal $=$ 3 oy.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Kvartal - yilning uch oylik davri."
+            }
+          ],
+          "figures": [
+            "p030-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "0d0ca90725aad5c18ac25becb1c4abc3580b0f6dd41b3188b75bd26512d1ab7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sochiqlar",
+          "problem": "27 ta sochiqni 6 tadan taxlasak, nechta to‘liq taxlam chiqadi va nechta sochiq ortadi?",
+          "steps": [
+            "$6 \\cdot 4 = 24$, $6 \\cdot 5 = 30$ — 30 dan 27 kichik.",
+            "$27 - 24 = 3$: $27 : 6 = 4$ (qoldiq 3)."
+          ],
+          "answer": "4 ta taxlam, 3 ta sochiq ortadi",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "27 ta sochiqni shunday qilib taxlasak"
+            }
+          ],
+          "figure": "p029-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "6e0a9914d25f676ab573f2976b2b8423b1f398a79ed6a690b44abc6d19030720"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "899566 : 5",
+          "problem": "$899566 : 5$ ni qoldiqli bo‘ling.",
+          "steps": [
+            "$8 : 5 = 1$ (q. 3); $39 : 5 = 7$ (q. 4); $49 : 5 = 9$ (q. 4).",
+            "$45 : 5 = 9$; $6 : 5 = 1$ (q. 1); $16 : 5 = 3$ (q. 1).",
+            "Javob: $179913$ (qoldiq 1). Tekshirish: $179913 \\cdot 5 + 1 = 899566$."
+          ],
+          "answer": "179913 (qoldiq 1)",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Qoldiqli bo‘lishni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "f467efcbd0f0f417b422553ce6d39e87a3cc63a4a8ac9cd62926826fc5bb2019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi ko‘k katakchalardagi 27, 25, 35, 9, 55 sonlarini 2 ga bo‘lganda qanday qoldiq qoladi va bu sonlar qanday ataladi?",
+          "figure": "p029-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qoldiq 0; juft sonlar"
+            },
+            {
+              "id": "o2",
+              "label": "Qoldiq 1; juft sonlar"
+            },
+            {
+              "id": "o3",
+              "label": "Qoldiq 1; toq sonlar"
+            },
+            {
+              "id": "o4",
+              "label": "Qoldiq 2; toq sonlar"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 ga bo‘lganda qoldiq 1 qoladigan sonlar toq sonlardir.",
+            "incorrect": "Yana bir bor qarang: $27 = 2 \\cdot 13 + 1$, $25 = 2 \\cdot 12 + 1$ — har birida qoldiq 1."
+          },
+          "solution": [
+            "$27 = 2 \\cdot 13 + 1$, $25 = 2 \\cdot 12 + 1$ — har birida qoldiq 1.",
+            "2 ga bo‘lganda qoldiq 1 qoladigan sonlar toq sonlardir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Ko‘k rangli katakchadagi sonlarni 2 ga bo‘lganda qanday qoldiq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "6e0a9914d25f676ab573f2976b2b8423b1f398a79ed6a690b44abc6d19030720"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sartarosh 6 soatda 8 kishini qabul qildi. U har bir mijozga necha minut sarflagan?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $360 : 8 = 45$ minut.",
+            "incorrect": "Yana bir bor qarang: 6 soat $= 6 \\cdot 60 = 360$ minut."
+          },
+          "solution": [
+            "6 soat $= 6 \\cdot 60 = 360$ minut.",
+            "$360 : 8 = 45$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Sartarosh 6 soatda 8 kishini qabul qildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "6e0a9914d25f676ab573f2976b2b8423b1f398a79ed6a690b44abc6d19030720"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sonni 8 ga bo‘lganda qanday qoldiqlar qolishi mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1, 2, 3, 4, 5, 6, 7, 8"
+            },
+            {
+              "id": "o2",
+              "label": "faqat 0"
+            },
+            {
+              "id": "o3",
+              "label": "0 dan 9 gacha"
+            },
+            {
+              "id": "o4",
+              "label": "0, 1, 2, 3, 4, 5, 6, 7"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, qoldiq 0 dan 7 gacha bo‘lishi mumkin.",
+            "incorrect": "Yana bir bor qarang: Qoldiq bo‘luvchi 8 dan kichik bo‘ladi."
+          },
+          "solution": [
+            "Qoldiq bo‘luvchi 8 dan kichik bo‘ladi.",
+            "Demak, qoldiq 0 dan 7 gacha bo‘lishi mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "8 ga bo‘lganda-chi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "0d0ca90725aad5c18ac25becb1c4abc3580b0f6dd41b3188b75bd26512d1ab7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$53478$ ni 3 ga bo‘lgandagi qoldiqni toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $53478 : 3 = 17826$, qoldiq 0.",
+            "incorrect": "Yana bir bor qarang: $5 : 3 = 1$ (q. 2); $23 : 3 = 7$ (q. 2); $24 : 3 = 8$; $7 : 3 = 2$ (q. 1); $18 : 3 = 6$."
+          },
+          "solution": [
+            "$5 : 3 = 1$ (q. 2); $23 : 3 = 7$ (q. 2); $24 : 3 = 8$; $7 : 3 = 2$ (q. 1); $18 : 3 = 6$.",
+            "$53478 : 3 = 17826$, qoldiq 0."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Sonni bo‘lishdagi qoldiqni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "0d0ca90725aad5c18ac25becb1c4abc3580b0f6dd41b3188b75bd26512d1ab7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$12987$ ni 7 ga bo‘lgandagi qoldiqni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12987 : 7 = 1855$ (qoldiq 2).",
+            "incorrect": "Yana bir bor qarang: $12 : 7 = 1$ (q. 5); $59 : 7 = 8$ (q. 3); $38 : 7 = 5$ (q. 3); $37 : 7 = 5$ (q. 2)."
+          },
+          "solution": [
+            "$12 : 7 = 1$ (q. 5); $59 : 7 = 8$ (q. 3); $38 : 7 = 5$ (q. 3); $37 : 7 = 5$ (q. 2).",
+            "$12987 : 7 = 1855$ (qoldiq 2)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Sonni bo‘lishdagi qoldiqni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "0d0ca90725aad5c18ac25becb1c4abc3580b0f6dd41b3188b75bd26512d1ab7e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi usta noyabrda 282 kishining sochini oldi, ikkinchisi undan 3 marta kam. Uchinchi usta birinchi va ikkinchisi birgalikda olganidan 2 baravar kam kishining sochini oldi. Uchinchi usta necha kishining sochini olgan?",
+          "answer": {
+            "type": "number",
+            "value": "188"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchinchi usta: $376 : 2 = 188$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi usta: $282 : 3 = 94$."
+          },
+          "solution": [
+            "Ikkinchi usta: $282 : 3 = 94$.",
+            "Birgalikda: $282 + 94 = 376$.",
+            "Uchinchi usta: $376 : 2 = 188$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Noyabr oyida birinchi usta 282 ta kishining sochini oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "f467efcbd0f0f417b422553ce6d39e87a3cc63a4a8ac9cd62926826fc5bb2019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: I $(234 + 163) \\cdot 6$, S $(5890 - 4895) \\cdot 3$, L $(22167 - 4058) : 7$, T $4344 : 8 + 2039$. Javoblarni 2985, 2582, 2382, 2587, 2382, 2985, 2582 tartibida tering. Qaysi kasb chiqadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "STLIIST"
+            },
+            {
+              "id": "o2",
+              "label": "STILIST"
+            },
+            {
+              "id": "o3",
+              "label": "SILTIST"
+            },
+            {
+              "id": "o4",
+              "label": "TISLIST"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2985 S, 2582 T, 2382 I, 2587 L, 2382 I, 2985 S, 2582 T.",
+            "incorrect": "Yana bir bor qarang: I $= 2382$, S $= 2985$, L $= 2587$, T $= 2582$."
+          },
+          "solution": [
+            "I $= 2382$, S $= 2985$, L $= 2587$, T $= 2582$.",
+            "2985 S, 2582 T, 2382 I, 2587 L, 2382 I, 2985 S, 2582 T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "eng mos kiyimni tanlab beradigan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "f467efcbd0f0f417b422553ce6d39e87a3cc63a4a8ac9cd62926826fc5bb2019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Elektron soat faqat soat va minutni ko‘rsatadi. Ertalab 9:00 dan kechqurun 20:00 gacha soatda necha marta to‘rtta bir xil raqam ko‘rinadi?",
+          "figure": "p031-1",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 9:00 bilan 20:00 orasida faqat 11:11 bor.",
+            "incorrect": "Yana bir bor qarang: To‘rtta bir xil raqam: 00:00, 11:11, 22:22."
+          },
+          "solution": [
+            "To‘rtta bir xil raqam: 00:00, 11:11, 22:22.",
+            "9:00 bilan 20:00 orasida faqat 11:11 bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "necha marta to‘rtta bir xil sonni ko‘rish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "f467efcbd0f0f417b422553ce6d39e87a3cc63a4a8ac9cd62926826fc5bb2019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$334116 : 8$ ni bajaring. Qoldiq nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $334116 : 8 = 41764$ (qoldiq 4). Tekshirish: $41764 \\cdot 8 + 4 = 334116$.",
+            "incorrect": "Yana bir bor qarang: $33 : 8 = 4$ (q. 1); $14 : 8 = 1$ (q. 6); $61 : 8 = 7$ (q. 5); $51 : 8 = 6$ (q. 3); $36 : 8 = 4$ (q. 4)."
+          },
+          "solution": [
+            "$33 : 8 = 4$ (q. 1); $14 : 8 = 1$ (q. 6); $61 : 8 = 7$ (q. 5); $51 : 8 = 6$ (q. 3); $36 : 8 = 4$ (q. 4).",
+            "$334116 : 8 = 41764$ (qoldiq 4). Tekshirish: $41764 \\cdot 8 + 4 = 334116$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Qoldiqli bo‘lishni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "f467efcbd0f0f417b422553ce6d39e87a3cc63a4a8ac9cd62926826fc5bb2019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-09-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uchta taroqli to‘plam 18 600 so‘m, beshtaligi undan 7 200 so‘m qimmat. Qaysi to‘plamda bitta taroq arzonroq?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Beshtalik to‘plamda: bittasi 5160 so‘m"
+            },
+            {
+              "id": "o2",
+              "label": "Uchtalik to‘plamda: bittasi 6200 so‘m"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasida bir xil"
+            },
+            {
+              "id": "o4",
+              "label": "Beshtalik to‘plamda: bittasi 5200 so‘m"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5160 < 6200$.",
+            "incorrect": "Yana bir bor qarang: Uchtalik: $18600 : 3 = 6200$ so‘m."
+          },
+          "solution": [
+            "Uchtalik: $18600 : 3 = 6200$ so‘m.",
+            "Beshtalik: $18600 + 7200 = 25800$, $25800 : 5 = 5160$ so‘m.",
+            "$5160 < 6200$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Uchta taroqdan iborat to‘plamning narxi 18 600 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "f467efcbd0f0f417b422553ce6d39e87a3cc63a4a8ac9cd62926826fc5bb2019"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            29,
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "6e0a9914d25f676ab573f2976b2b8423b1f398a79ed6a690b44abc6d19030720",
+            "0d0ca90725aad5c18ac25becb1c4abc3580b0f6dd41b3188b75bd26512d1ab7e",
+            "f467efcbd0f0f417b422553ce6d39e87a3cc63a4a8ac9cd62926826fc5bb2019"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
