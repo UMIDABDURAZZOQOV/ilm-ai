@@ -4228,6 +4228,922 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-31-r1",
+      "sequence": 31,
+      "title": "Yakuniy dars",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p094-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p094-1.webp",
+          "width": 929,
+          "height": 473
+        },
+        {
+          "id": "p094-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p094-2.webp",
+          "width": 890,
+          "height": 212
+        },
+        {
+          "id": "p094-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p094-3.webp",
+          "width": 909,
+          "height": 207
+        },
+        {
+          "id": "p095-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p095-1.webp",
+          "width": 668,
+          "height": 348
+        },
+        {
+          "id": "p095-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p095-2.webp",
+          "width": 862,
+          "height": 348
+        }
+      ],
+      "cards": [
+        {
+          "title": "Burchakli bo‘lish va qoldiq",
+          "body": "Ko‘p xonali sonni burchakli bo‘lishda to‘liqsiz bo‘linuvchini topamiz, bo‘linmaning raqamini tanlaymiz, ko‘paytirib ayiramiz va keyingi raqamni tushiramiz.\n\nQoldiq har doim bo‘luvchidan kichik bo‘ladi: $23 : 7 = 3$ (qoldiq 2).",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Biz sonlarni burchakli bo‘lishni o‘rgandik."
+            }
+          ],
+          "figures": [
+            "p094-1",
+            "p094-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a67555283502ec30032fcef9b38e8368b31eca0f267dd1868e7fadf6b11e9f73"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Perimetr va yuz",
+          "body": "Perimetr — barcha tomonlar uzunliklarining yig‘indisi.\n\nMurakkab shaklning yuzini topish uchun uni to‘rtburchak va uchburchaklarga bo‘lib, bo‘laklar yuzlarini qo‘shamiz.",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "istalgan shaklning perimetrini topishni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "460f717a2917795401582175bfbd01a5c7b39d45fb73d58dcf6a4e7d356e0134"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Burchakli bo‘lish",
+          "problem": "$13692 : 21$ ni bajaring.",
+          "steps": [
+            "136 — to‘liqsiz bo‘linuvchi: $21 \\cdot 6 = 126$, qoldiq 10.",
+            "109: $21 \\cdot 5 = 105$, qoldiq 4.",
+            "42: $21 \\cdot 2 = 42$, qoldiq 0. Javob: 652."
+          ],
+          "answer": "652",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Biz sonlarni burchakli bo‘lishni o‘rgandik."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a67555283502ec30032fcef9b38e8368b31eca0f267dd1868e7fadf6b11e9f73"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Dalalar yuzi",
+          "problem": "Sariq dala — 30 m ga 40 m to‘rtburchakning yarmi, qizil dala — 70 m ga 40 m to‘rtburchak. Ikkalasining yuzi qancha?",
+          "steps": [
+            "Sariq: $30 \\cdot 40 : 2 = 600$ m².",
+            "Qizil: $70 \\cdot 40 = 2800$ m².",
+            "Birga: $600 + 2800 = 3400$ m²."
+          ],
+          "answer": "3400 m²",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Dalalarning umumiy yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "460f717a2917795401582175bfbd01a5c7b39d45fb73d58dcf6a4e7d356e0134"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-31-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "G $26325 : 25$, I $17680 : 34$, Z $16660 : 17$, L $13692 : 21$, O $47436 : 59$, Y $23140 : 13$, A — 284. 980, 804, 804, 652, 804, 1053, 520, 1780, 284 kataklaridan qanday so‘z chiqadi?",
+          "figure": "p094-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ZOOLOGIAY"
+            },
+            {
+              "id": "o2",
+              "label": "ZOLOOGIYA"
+            },
+            {
+              "id": "o3",
+              "label": "ZOOLOGIYA"
+            },
+            {
+              "id": "o4",
+              "label": "ZOOLOGYIA"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 980-804-804-652-804-1053-520-1780-284: Z-O-O-L-O-G-I-Y-A. Zoologiya — hayvonlar haqidagi fan.",
+            "incorrect": "Yana bir bor qarang: Z 980, O 804, L 652, G 1053, I 520, Y 1780; 284 — A."
+          },
+          "solution": [
+            "Z 980, O 804, L 652, G 1053, I 520, Y 1780; 284 — A.",
+            "980-804-804-652-804-1053-520-1780-284: Z-O-O-L-O-G-I-Y-A. Zoologiya — hayvonlar haqidagi fan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Qanday so‘z hosili bo‘ldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a67555283502ec30032fcef9b38e8368b31eca0f267dd1868e7fadf6b11e9f73"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-31-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$26325 : 25$ ni bajaring.",
+          "answer": {
+            "type": "number",
+            "value": "1053"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Javob: 1053.",
+            "incorrect": "Yana bir bor qarang: 263 : 25 = 10 (q. 13); 132 : 25 = 5 (q. 7); 75 : 25 = 3."
+          },
+          "solution": [
+            "263 : 25 = 10 (q. 13); 132 : 25 = 5 (q. 7); 75 : 25 = 3.",
+            "Javob: 1053."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Qanday so‘z hosili bo‘ldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a67555283502ec30032fcef9b38e8368b31eca0f267dd1868e7fadf6b11e9f73"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-31-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Fillar bir kunda 7 km gacha yo‘l yurishadi. 23 km masofani necha kunda bosib o‘tishadi?",
+          "figure": "p094-3",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 3 kun to‘liq 7 km dan, qolgan 2 km uchun yana 1 kun: $3 + 1 = 4$ kun.",
+            "incorrect": "Yana bir bor qarang: $23 : 7 = 3$ (qoldiq 2)."
+          },
+          "solution": [
+            "$23 : 7 = 3$ (qoldiq 2).",
+            "3 kun to‘liq 7 km dan, qolgan 2 km uchun yana 1 kun: $3 + 1 = 4$ kun."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Ular 23 kilometr masofani necha kunda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a67555283502ec30032fcef9b38e8368b31eca0f267dd1868e7fadf6b11e9f73"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-31-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Fillar bir kunda 7 km gacha yurib, 23 km masofani bosib o‘tishdi. Oxirgi kun ular necha kilometr yurishdi?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirgi kun qoldiq — 2 km.",
+            "incorrect": "Yana bir bor qarang: $23 : 7 = 3$ (qoldiq 2)."
+          },
+          "solution": [
+            "$23 : 7 = 3$ (qoldiq 2).",
+            "Oxirgi kun qoldiq — 2 km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Ular 23 kilometr masofani necha kunda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a67555283502ec30032fcef9b38e8368b31eca0f267dd1868e7fadf6b11e9f73"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-31-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yaylov tomoni 7 m bo‘lgan uchta bir xil kvadratdan iborat burchak shaklida. Tashqi devorning uzunligi necha metr?",
+          "figure": "p095-1",
+          "answer": {
+            "type": "number",
+            "value": "56"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 8 = 56$ m.",
+            "incorrect": "Yana bir bor qarang: Tashqi chegarada 8 ta 7 metrlik tomon bor."
+          },
+          "solution": [
+            "Tashqi chegarada 8 ta 7 metrlik tomon bor.",
+            "$7 \\cdot 8 = 56$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tashqi devorning uzunligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "460f717a2917795401582175bfbd01a5c7b39d45fb73d58dcf6a4e7d356e0134"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-31-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Dala uch bo‘lakdan iborat: balandligi 40 m. Sariq uchburchak asosi 30 m, qizil to‘rtburchak eni 70 m, yashil uchburchak asosi 60 m. Umumiy yuz necha kvadrat metr?",
+          "figure": "p095-2",
+          "answer": {
+            "type": "number",
+            "value": "4600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $600 + 2800 + 1200 = 4600$ m².",
+            "incorrect": "Yana bir bor qarang: Sariq: $30 \\cdot 40 : 2 = 600$ m²; qizil: $70 \\cdot 40 = 2800$ m²."
+          },
+          "solution": [
+            "Sariq: $30 \\cdot 40 : 2 = 600$ m²; qizil: $70 \\cdot 40 = 2800$ m².",
+            "Yashil: $60 \\cdot 40 : 2 = 1200$ m².",
+            "Jami: $600 + 2800 + 1200 = 4600$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Dalalarning umumiy yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "460f717a2917795401582175bfbd01a5c7b39d45fb73d58dcf6a4e7d356e0134"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            94,
+            95
+          ],
+          "page_text_sha256": [
+            "a67555283502ec30032fcef9b38e8368b31eca0f267dd1868e7fadf6b11e9f73",
+            "460f717a2917795401582175bfbd01a5c7b39d45fb73d58dcf6a4e7d356e0134"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p2-32-r1",
+      "sequence": 32,
+      "title": "Mantiqiy masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p096-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p096-1.webp",
+          "width": 254,
+          "height": 168
+        },
+        {
+          "id": "p096-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p096-2.webp",
+          "width": 951,
+          "height": 256
+        },
+        {
+          "id": "p097-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p097-1.webp",
+          "width": 190,
+          "height": 120
+        },
+        {
+          "id": "p097-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p097-2.webp",
+          "width": 612,
+          "height": 228
+        },
+        {
+          "id": "p098-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p098-1.webp",
+          "width": 557,
+          "height": 428
+        }
+      ],
+      "cards": [
+        {
+          "title": "Venn diagrammasi",
+          "body": "Ikki guruhni ikkita kesishgan doira bilan tasvirlaymiz. Ikkala guruhga kirganlar doiralarning umumiy qismida turadi.\n\nIkki guruh sonlarining yig‘indisidan jami bolalar sonini ayirsak, ikkala guruhga qatnashganlar soni chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Venn diagrammasi yordamida yeching."
+            }
+          ],
+          "figures": [
+            "p096-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "277b40836aff65a1a36b8a012ab1579f073f4314a47c370b2051df222307fc80"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sehrli kvadrat",
+          "body": "Sehrli kvadratda har bir qator va har bir ustundagi sonlar yig‘indisi bir xil bo‘ladi.\n\nBo‘sh katakni topish uchun shu qatordagi ma’lum sonlar yig‘indisini umumiy yig‘indidan ayiramiz.",
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Sehrli kvadratni shunday"
+            }
+          ],
+          "figures": [
+            "p097-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "fc4b1e927c6789e0d0abb9848fc1d78a25fc91ec6e0a05f8e08d1c501266f1a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Toshsiz tarozi",
+          "problem": "Pallali tarozi va 8 kg un solingan qop bor, tarozi toshlari yo‘q. Roppa-rosa 2 kg unni qanday ajratish mumkin?",
+          "steps": [
+            "Unni ikki pallaga muvozanat bo‘lguncha solamiz: har birida $8 : 2 = 4$ kg.",
+            "Bitta palladagi 4 kg ni yana ikki pallaga teng bo‘lamiz: $4 : 2 = 2$ kg.",
+            "Bir palladagi un — roppa-rosa 2 kg."
+          ],
+          "answer": "8 kg ni ikki marta teng ikkiga bo‘lamiz: 8 → 4 → 2",
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "2 kg unni xaltaga solish mumkin?"
+            }
+          ],
+          "figure": "p097-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "fc4b1e927c6789e0d0abb9848fc1d78a25fc91ec6e0a05f8e08d1c501266f1a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Shakllar vazni",
+          "problem": "Osma tarozining jami vazni 80. U ikki marta teng ikkiga bo‘linadi, shuning uchun har bir qutining vazni 20. Birinchi qutida 4 ta binafsha (har biri 2) va 2 ta sariq shakl bor. Sariq shakl vazni qancha?",
+          "steps": [
+            "$80 : 2 = 40$, $40 : 2 = 20$ — har bir quti.",
+            "Binafshalar: $4 \\cdot 2 = 8$.",
+            "Sariqlar: $20 - 8 = 12$, bittasi $12 : 2 = 6$."
+          ],
+          "answer": "sariq = 6",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Har bir shaklning vaznini toping."
+            }
+          ],
+          "figure": "p098-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "7cdc7824143bce7f7d23736b4c071f26678fc0392d76bb1b56c27dd3806433e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-32-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Temurning 12 ta o‘rtog‘i bor. 10 tasi futbol, 8 tasi basketbol to‘garagiga qatnashadi. Nechta bola ikkala to‘garakka ham qatnashadi?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bolalar esa 12 ta: $18 - 12 = 6$ tasi ikki marta sanalgan — ular ikkala to‘garakda.",
+            "incorrect": "Yana bir bor qarang: Futbol va basketbol birga: $10 + 8 = 18$."
+          },
+          "solution": [
+            "Futbol va basketbol birga: $10 + 8 = 18$.",
+            "Bolalar esa 12 ta: $18 - 12 = 6$ tasi ikki marta sanalgan — ular ikkala to‘garakda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Venn diagrammasi yordamida yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "277b40836aff65a1a36b8a012ab1579f073f4314a47c370b2051df222307fc80"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-32-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Diyora 4 ta buyumni (qo‘g‘irchoq, anor, quti, sandiqcha) har kuni boshqacha tartibda qo‘yadi. U necha kun tartibni takrorlamasligi mumkin?",
+          "figure": "p096-2",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$ kun.",
+            "incorrect": "Yana bir bor qarang: Birinchi joyga 4 xil, ikkinchisiga 3 xil, uchinchisiga 2 xil, oxirgisiga 1 ta buyum qoladi."
+          },
+          "solution": [
+            "Birinchi joyga 4 xil, ikkinchisiga 3 xil, uchinchisiga 2 xil, oxirgisiga 1 ta buyum qoladi.",
+            "$4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$ kun."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "necha kungacha takrorlamasligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "277b40836aff65a1a36b8a012ab1579f073f4314a47c370b2051df222307fc80"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-32-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "10 ta ustaga 11 ta bir xil tanga qopi berildi. Har biriga bittadan qop va yana 5 tadan tanga tegdi. Bir qopda nechta tanga bo‘lgan?",
+          "answer": {
+            "type": "number",
+            "value": "50"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har biriga 5 tadan: $10 \\cdot 5 = 50$ tanga — bitta qopda.",
+            "incorrect": "Yana bir bor qarang: 10 ta usta 10 ta qopni oldi, 11-qop ularga bo‘lib berildi."
+          },
+          "solution": [
+            "10 ta usta 10 ta qopni oldi, 11-qop ularga bo‘lib berildi.",
+            "Har biriga 5 tadan: $10 \\cdot 5 = 50$ tanga — bitta qopda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Bir qopda nechta tanga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "277b40836aff65a1a36b8a012ab1579f073f4314a47c370b2051df222307fc80"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-32-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sehrli kvadrat: yuqori qatorda 17, ?, 19; markazda 20; pastki chap burchakda 21. Har bir qator va ustun yig‘indisi 60. Yuqori qatordagi bo‘sh katakda qanday son turadi?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 - 36 = 24$.",
+            "incorrect": "Yana bir bor qarang: $17 + 19 = 36$."
+          },
+          "solution": [
+            "$17 + 19 = 36$.",
+            "$60 - 36 = 24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Sehrli kvadratni shunday"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "fc4b1e927c6789e0d0abb9848fc1d78a25fc91ec6e0a05f8e08d1c501266f1a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-32-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Shu sehrli kvadratda chap ustun: 17, ?, 21; o‘rta qator: ?, 20, ?. Chap ustundagi bo‘sh katakni toping.",
+          "answer": {
+            "type": "number",
+            "value": "22"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 - 38 = 22$.",
+            "incorrect": "Yana bir bor qarang: $17 + 21 = 38$."
+          },
+          "solution": [
+            "$17 + 21 = 38$.",
+            "$60 - 38 = 22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Sehrli kvadratni shunday"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "fc4b1e927c6789e0d0abb9848fc1d78a25fc91ec6e0a05f8e08d1c501266f1a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-32-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yuk mashinasini 5 ta askarchaga yoki 10 ta qog‘oz samolyotga almashish mumkin. Bitta askarcha 6 ta koptokka teng. Bitta samolyotni nechta koptokka almashsa bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 samolyot $= 6$ koptok, 1 samolyot $= 6 : 2 = 3$ koptok.",
+            "incorrect": "Yana bir bor qarang: 5 ta askarcha $= 10$ ta samolyot, demak 1 askarcha $= 2$ samolyot."
+          },
+          "solution": [
+            "5 ta askarcha $= 10$ ta samolyot, demak 1 askarcha $= 2$ samolyot.",
+            "2 samolyot $= 6$ koptok, 1 samolyot $= 6 : 2 = 3$ koptok."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "samolyotni nechta koptokka"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "7cdc7824143bce7f7d23736b4c071f26678fc0392d76bb1b56c27dd3806433e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-32-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Osma tarozida har bir qutining vazni 20. Ikkinchi qutida 2 ta ko‘k va 2 ta binafsha (har biri 2) shakl bor. Ko‘k shaklning vazni qancha?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘klar: $20 - 4 = 16$, bittasi $16 : 2 = 8$.",
+            "incorrect": "Yana bir bor qarang: Binafshalar: $2 \\cdot 2 = 4$."
+          },
+          "solution": [
+            "Binafshalar: $2 \\cdot 2 = 4$.",
+            "Ko‘klar: $20 - 4 = 16$, bittasi $16 : 2 = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Har bir shaklning vaznini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "7cdc7824143bce7f7d23736b4c071f26678fc0392d76bb1b56c27dd3806433e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-32-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchinchi qutida (vazni 20) 2 ta to‘q sariq va 3 ta binafsha (har biri 2) shakl bor. To‘q sariq shaklning vazni qancha?",
+          "figure": "p098-1",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘q sariqlar: $20 - 6 = 14$, bittasi $14 : 2 = 7$.",
+            "incorrect": "Yana bir bor qarang: Binafshalar: $3 \\cdot 2 = 6$."
+          },
+          "solution": [
+            "Binafshalar: $3 \\cdot 2 = 6$.",
+            "To‘q sariqlar: $20 - 6 = 14$, bittasi $14 : 2 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Har bir shaklning vaznini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "7cdc7824143bce7f7d23736b4c071f26678fc0392d76bb1b56c27dd3806433e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            96,
+            97,
+            98
+          ],
+          "page_text_sha256": [
+            "277b40836aff65a1a36b8a012ab1579f073f4314a47c370b2051df222307fc80",
+            "fc4b1e927c6789e0d0abb9848fc1d78a25fc91ec6e0a05f8e08d1c501266f1a6",
+            "7cdc7824143bce7f7d23736b4c071f26678fc0392d76bb1b56c27dd3806433e7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }

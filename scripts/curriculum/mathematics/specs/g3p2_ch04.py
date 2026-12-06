@@ -444,4 +444,104 @@ lesson(
            93, "kamalak rangida ekanini", fig=one(93, 2)),
     ],
 )
+
+# Yakuniy dars --------------------------------------------------------
+lesson(
+    "Yakuniy dars",
+    figures=B.figs(94, 95),
+    cards=[
+        card("Burchakli bo‘lish va qoldiq",
+             "Ko‘p xonali sonni burchakli bo‘lishda to‘liqsiz bo‘linuvchini topamiz, bo‘linmaning raqamini tanlaymiz, ko‘paytirib ayiramiz va keyingi raqamni tushiramiz.\n\n"
+             "Qoldiq har doim bo‘luvchidan kichik bo‘ladi: $23 : 7 = 3$ (qoldiq 2).",
+             94, "Biz sonlarni burchakli bo‘lishni o‘rgandik.", figs=[one(94, 1), one(94, 2)]),
+        card("Perimetr va yuz",
+             "Perimetr — barcha tomonlar uzunliklarining yig‘indisi.\n\n"
+             "Murakkab shaklning yuzini topish uchun uni to‘rtburchak va uchburchaklarga bo‘lib, bo‘laklar yuzlarini qo‘shamiz.",
+             95, "istalgan shaklning perimetrini topishni"),
+    ],
+    examples=[
+        ex("Burchakli bo‘lish",
+           "$13692 : 21$ ni bajaring.",
+           ["136 — to‘liqsiz bo‘linuvchi: $21 \\cdot 6 = 126$, qoldiq 10.", "109: $21 \\cdot 5 = 105$, qoldiq 4.", "42: $21 \\cdot 2 = 42$, qoldiq 0. Javob: 652."],
+           "652", 94, "Biz sonlarni burchakli bo‘lishni o‘rgandik."),
+        ex("Dalalar yuzi",
+           "Sariq dala — 30 m ga 40 m to‘rtburchakning yarmi, qizil dala — 70 m ga 40 m to‘rtburchak. Ikkalasining yuzi qancha?",
+           ["Sariq: $30 \\cdot 40 : 2 = 600$ m².", "Qizil: $70 \\cdot 40 = 2800$ m².", "Birga: $600 + 2800 = 3400$ m²."],
+           "3400 m²", 95, "Dalalarning umumiy yuzini toping."),
+    ],
+    qs=[
+        ch("G $26325 : 25$, I $17680 : 34$, Z $16660 : 17$, L $13692 : 21$, O $47436 : 59$, Y $23140 : 13$, A — 284. 980, 804, 804, 652, 804, 1053, 520, 1780, 284 kataklaridan qanday so‘z chiqadi?",
+           ["ZOOLOGIYA", "ZOOLOGIAY", "ZOLOOGIYA", "ZOOLOGYIA"],
+           ["Z 980, O 804, L 652, G 1053, I 520, Y 1780; 284 — A.", "980-804-804-652-804-1053-520-1780-284: Z-O-O-L-O-G-I-Y-A. Zoologiya — hayvonlar haqidagi fan."],
+           94, "Qanday so‘z hosili bo‘ldi?", fig=one(94, 1)),
+        num("$26325 : 25$ ni bajaring.", "1053",
+            ["263 : 25 = 10 (q. 13); 132 : 25 = 5 (q. 7); 75 : 25 = 3.", "Javob: 1053."],
+            94, "Qanday so‘z hosili bo‘ldi?"),
+        num("Fillar bir kunda 7 km gacha yo‘l yurishadi. 23 km masofani necha kunda bosib o‘tishadi?", "4",
+            ["$23 : 7 = 3$ (qoldiq 2).", "3 kun to‘liq 7 km dan, qolgan 2 km uchun yana 1 kun: $3 + 1 = 4$ kun."],
+            94, "Ular 23 kilometr masofani necha kunda", fig=one(94, 3)),
+        num("Fillar bir kunda 7 km gacha yurib, 23 km masofani bosib o‘tishdi. Oxirgi kun ular necha kilometr yurishdi?", "2",
+            ["$23 : 7 = 3$ (qoldiq 2).", "Oxirgi kun qoldiq — 2 km."],
+            94, "Ular 23 kilometr masofani necha kunda"),
+        num("Yaylov tomoni 7 m bo‘lgan uchta bir xil kvadratdan iborat burchak shaklida. Tashqi devorning uzunligi necha metr?", "56",
+            ["Tashqi chegarada 8 ta 7 metrlik tomon bor.", "$7 \\cdot 8 = 56$ m."],
+            95, "Tashqi devorning uzunligini toping.", fig=one(95, 1)),
+        num("Dala uch bo‘lakdan iborat: balandligi 40 m. Sariq uchburchak asosi 30 m, qizil to‘rtburchak eni 70 m, yashil uchburchak asosi 60 m. Umumiy yuz necha kvadrat metr?", "4600",
+            ["Sariq: $30 \\cdot 40 : 2 = 600$ m²; qizil: $70 \\cdot 40 = 2800$ m².", "Yashil: $60 \\cdot 40 : 2 = 1200$ m².", "Jami: $600 + 2800 + 1200 = 4600$ m²."],
+            95, "Dalalarning umumiy yuzini toping.", fig=one(95, 2)),
+    ],
+)
+
+# Mantiqiy masalalar --------------------------------------------------
+lesson(
+    "Mantiqiy masalalar",
+    figures=B.figs(96, 97, 98),
+    cards=[
+        card("Venn diagrammasi",
+             "Ikki guruhni ikkita kesishgan doira bilan tasvirlaymiz. Ikkala guruhga kirganlar doiralarning umumiy qismida turadi.\n\n"
+             "Ikki guruh sonlarining yig‘indisidan jami bolalar sonini ayirsak, ikkala guruhga qatnashganlar soni chiqadi.",
+             96, "Venn diagrammasi yordamida yeching.", figs=[one(96, 1)]),
+        card("Sehrli kvadrat",
+             "Sehrli kvadratda har bir qator va har bir ustundagi sonlar yig‘indisi bir xil bo‘ladi.\n\n"
+             "Bo‘sh katakni topish uchun shu qatordagi ma’lum sonlar yig‘indisini umumiy yig‘indidan ayiramiz.",
+             97, "Sehrli kvadratni shunday", figs=[one(97, 1)]),
+    ],
+    examples=[
+        ex("Toshsiz tarozi",
+           "Pallali tarozi va 8 kg un solingan qop bor, tarozi toshlari yo‘q. Roppa-rosa 2 kg unni qanday ajratish mumkin?",
+           ["Unni ikki pallaga muvozanat bo‘lguncha solamiz: har birida $8 : 2 = 4$ kg.", "Bitta palladagi 4 kg ni yana ikki pallaga teng bo‘lamiz: $4 : 2 = 2$ kg.",
+            "Bir palladagi un — roppa-rosa 2 kg."],
+           "8 kg ni ikki marta teng ikkiga bo‘lamiz: 8 → 4 → 2", 97, "2 kg unni xaltaga solish mumkin?", fig=one(97, 2)),
+        ex("Shakllar vazni",
+           "Osma tarozining jami vazni 80. U ikki marta teng ikkiga bo‘linadi, shuning uchun har bir qutining vazni 20. Birinchi qutida 4 ta binafsha (har biri 2) va 2 ta sariq shakl bor. Sariq shakl vazni qancha?",
+           ["$80 : 2 = 40$, $40 : 2 = 20$ — har bir quti.", "Binafshalar: $4 \\cdot 2 = 8$.", "Sariqlar: $20 - 8 = 12$, bittasi $12 : 2 = 6$."],
+           "sariq = 6", 98, "Har bir shaklning vaznini toping.", fig=one(98, 1)),
+    ],
+    qs=[
+        num("Temurning 12 ta o‘rtog‘i bor. 10 tasi futbol, 8 tasi basketbol to‘garagiga qatnashadi. Nechta bola ikkala to‘garakka ham qatnashadi?", "6",
+            ["Futbol va basketbol birga: $10 + 8 = 18$.", "Bolalar esa 12 ta: $18 - 12 = 6$ tasi ikki marta sanalgan — ular ikkala to‘garakda."],
+            96, "Venn diagrammasi yordamida yeching."),
+        num("Diyora 4 ta buyumni (qo‘g‘irchoq, anor, quti, sandiqcha) har kuni boshqacha tartibda qo‘yadi. U necha kun tartibni takrorlamasligi mumkin?", "24",
+            ["Birinchi joyga 4 xil, ikkinchisiga 3 xil, uchinchisiga 2 xil, oxirgisiga 1 ta buyum qoladi.", "$4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$ kun."],
+            96, "necha kungacha takrorlamasligi", fig=one(96, 2)),
+        num("10 ta ustaga 11 ta bir xil tanga qopi berildi. Har biriga bittadan qop va yana 5 tadan tanga tegdi. Bir qopda nechta tanga bo‘lgan?", "50",
+            ["10 ta usta 10 ta qopni oldi, 11-qop ularga bo‘lib berildi.", "Har biriga 5 tadan: $10 \\cdot 5 = 50$ tanga — bitta qopda."],
+            96, "Bir qopda nechta tanga"),
+        num("Sehrli kvadrat: yuqori qatorda 17, ?, 19; markazda 20; pastki chap burchakda 21. Har bir qator va ustun yig‘indisi 60. Yuqori qatordagi bo‘sh katakda qanday son turadi?", "24",
+            ["$17 + 19 = 36$.", "$60 - 36 = 24$."],
+            97, "Sehrli kvadratni shunday"),
+        num("Shu sehrli kvadratda chap ustun: 17, ?, 21; o‘rta qator: ?, 20, ?. Chap ustundagi bo‘sh katakni toping.", "22",
+            ["$17 + 21 = 38$.", "$60 - 38 = 22$."],
+            97, "Sehrli kvadratni shunday"),
+        num("Yuk mashinasini 5 ta askarchaga yoki 10 ta qog‘oz samolyotga almashish mumkin. Bitta askarcha 6 ta koptokka teng. Bitta samolyotni nechta koptokka almashsa bo‘ladi?", "3",
+            ["5 ta askarcha $= 10$ ta samolyot, demak 1 askarcha $= 2$ samolyot.", "2 samolyot $= 6$ koptok, 1 samolyot $= 6 : 2 = 3$ koptok."],
+            98, "samolyotni nechta koptokka"),
+        num("Osma tarozida har bir qutining vazni 20. Ikkinchi qutida 2 ta ko‘k va 2 ta binafsha (har biri 2) shakl bor. Ko‘k shaklning vazni qancha?", "8",
+            ["Binafshalar: $2 \\cdot 2 = 4$.", "Ko‘klar: $20 - 4 = 16$, bittasi $16 : 2 = 8$."],
+            98, "Har bir shaklning vaznini toping."),
+        num("Uchinchi qutida (vazni 20) 2 ta to‘q sariq va 3 ta binafsha (har biri 2) shakl bor. To‘q sariq shaklning vazni qancha?", "7",
+            ["Binafshalar: $3 \\cdot 2 = 6$.", "To‘q sariqlar: $20 - 6 = 14$, bittasi $14 : 2 = 7$."],
+            98, "Har bir shaklning vaznini toping.", fig=one(98, 1)),
+    ],
+)
 finish()
