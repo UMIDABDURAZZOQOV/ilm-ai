@@ -136,4 +136,63 @@ lesson(
             28, "Uchinchi kunga qancha gektar"),
     ],
 )
+
+# 77-mavzu ------------------------------------------------------------
+lesson(
+    "Yuz birliklarining bog‘lanishlari",
+    figures=B.figs(29, 30, 31),
+    cards=[
+        card("Barcha yuz birliklari bog‘langan",
+             "Yuz birliklari zanjiri: ha → a → m² → dm² → cm² → mm². Har bir qo‘shni birlik keyingisidan 100 marta katta.\n\n"
+             "Kattadan kichikka o‘tishda 100 ga ko‘paytiramiz, kichikdan kattaga o‘tishda 100 ga bo‘lamiz.",
+             29, "Barcha yuz birliklari", figs=[one(29, 3), one(29, 1)]),
+        card("Bir ar qancha?",
+             "Tomoni 10 m bo‘lgan kvadratning yuzi $10 \\cdot 10 = 100$ m², ya’ni 1 ar.\n\n"
+             "1 a $= 100$ m² $= 10\\,000$ dm², 1 ha $= 100$ a $= 10\\,000$ m².",
+             30, "Rasmdan foydalanib, bu kvadratda", figs=[one(30, 1)]),
+    ],
+    examples=[
+        ex("Quroq yostiq",
+           "Madina 10 cm × 10 cm li bir xil parchalar tayyorladi. Yostiqning har bir tomonida 4 tadan parcha bor. Yostiq qanday o‘lchamda va unga nechta parcha ketadi?",
+           ["Tomoni: $4 \\cdot 10 = 40$ cm.", "Parchalar: $4 \\cdot 4 = 16$ ta."],
+           "40 cm × 40 cm, 16 ta parcha", 29, "Yostiq uchun qancha", fig=one(29, 2)),
+        ex("Quroq tikish texnikasi",
+           "$72000 : 60 \\cdot 3 + 90000 : (63000 : 70 + 100) - 2100$ ni amallar tartibida hisoblang. Natijalar: V 3600, K 1590, O 90, P 900, R 3690, CH 1200, E 1000.",
+           ["Qavs ichida: $63000 : 70 = 900$ (P), $900 + 100 = 1000$ (E).", "So‘ng: $72000 : 60 = 1200$ (CH), $1200 \\cdot 3 = 3600$ (V), $90000 : 1000 = 90$ (O).", "Oxirida: $3600 + 90 = 3690$ (R), $3690 - 2100 = 1590$ (K)."],
+           "PECHVORK", 31, "Quroq tikish texnikasi nima deb", fig=one(31, 1)),
+    ],
+    qs=[
+        num("Ko‘rpa 180 cm × 220 cm, uning ikkala tomoni ham tomoni 1 dm li kvadrat parchalardan tikiladi. Nechta parcha kerak?", "792",
+            ["Bir tomoni: $18 \\cdot 22 = 396$ ta parcha.", "Ikki tomoni: $396 \\cdot 2 = 792$ ta."],
+            29, "Ko‘rpaning har ikki tomoni"),
+        num("Kvadrat millimetrlarda hisoblang: (400 000 mm² − 30 dm² 4 cm²) · 501.", "49899600",
+            ["30 dm² 4 cm² $= 3004$ cm² $= 300400$ mm².", "$400000 - 300400 = 99600$; $99600 \\cdot 501 = 49899600$ mm²."],
+            29, "(400 000 mm2 - 30 dm2 4 cm2)"),
+        num("Kvadrat santimetrlarda hisoblang: 45 m² 30 dm² : 6 + 1 200 cm² · 82.", "173900",
+            ["$4530$ dm² $: 6 = 755$ dm² $= 75500$ cm².", "$1200 \\cdot 82 = 98400$; $75500 + 98400 = 173900$ cm²."],
+            29, "45 m2 30 dm2: 6 + 1 200 cm2"),
+        num("7 ha necha kvadrat metr bo‘ladi?", "70000",
+            ["1 ha $= 10000$ m².", "$7 \\cdot 10000 = 70000$ m²."],
+            30, "Keltirilgan o‘lchov birliklarida"),
+        num("80 ha necha ar bo‘ladi?", "8000",
+            ["1 ha $= 100$ a.", "$80 \\cdot 100 = 8000$ a."],
+            30, "Keltirilgan o‘lchov birliklarida"),
+        num("Quroq ko‘rpada eng kichik kvadrat 8 cm × 8 cm. To‘g‘ri to‘rtburchak bo‘lak 2 ta kichik kvadratga, katta kvadrat 2 ta to‘g‘ri to‘rtburchakka teng. Ko‘rpa har tomonda 6 ta kichik kvadrat uzunligiga teng. Ko‘rpaning yuzi necha cm²?", "2304",
+            ["Tomoni: $6 \\cdot 8 = 48$ cm.", "Yuzi: $48 \\cdot 48 = 2304$ cm²."],
+            30, "bu ko‘rpaning yuzini toping", fig=one(30, 2)),
+        ch("Ko‘rpa tikish darsi 11:30 da boshlandi: 45 minutlik ikki dars, ular orasida 10 minut tanaffus. Dars soat nechada tugadi?",
+           ["13:10", "13:00", "12:40", "13:20"],
+           ["Jami: $45 + 10 + 45 = 100$ minut $= 1$ soat 40 minut.", "11:30 $+$ 1 soat 40 minut $=$ 13:10."],
+           31, "Ko‘rpa tikish darsi soat"),
+        num("Naqsh ko‘rinishi va o‘lchamlari bir xil bo‘lgan 4 ta shakldan iborat. Butun naqshning yuzi 784 cm². Har bir shaklning yuzi necha cm²?", "196",
+            ["Shakllar bir xil, demak yuz 4 ga teng bo‘linadi.", "$784 : 4 = 196$ cm²."],
+            31, "Agar butun naqshning yuzi", fig=one(31, 2)),
+        num("Kvadrat santimetrlarda hisoblang: 14 dm² 53 cm² · 18.", "26154",
+            ["14 dm² 53 cm² $= 1453$ cm².", "$1453 \\cdot 18 = 26154$ cm²."],
+            31, "Eng kichik yuz birligiga keltirib"),
+        num("Eng katta quroq choyshabning uzunligi 200 m, kengligi undan 3000 cm qisqa. Uning yuzi necha kvadrat metr?", "34000",
+            ["3000 cm $= 30$ m; kengligi $200 - 30 = 170$ m.", "Yuzi: $200 \\cdot 170 = 34000$ m² $= 3$ ha 40 a."],
+            31, "Ushbu quroq choyshabning yuzi"),
+    ],
+)
 finish()
