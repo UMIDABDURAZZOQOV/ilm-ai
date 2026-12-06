@@ -1,0 +1,1029 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch20",
+    "order": 20,
+    "title": "Foiz va yakuniy dars"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-39-r1",
+      "sequence": 39,
+      "title": "Foiz",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p115-statistika",
+          "kind": "image",
+          "src": "matematika-4-p3/p115-statistika.webp",
+          "width": 438,
+          "height": 254
+        },
+        {
+          "id": "p115-togaraklar-diagrammasi",
+          "kind": "image",
+          "src": "matematika-4-p3/p115-togaraklar-diagrammasi.webp",
+          "width": 278,
+          "height": 277
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yuzdan bir ulush",
+          "body": "Bir foiz — yuzdan bir ulush. $\\frac1{100}=1\\%$.",
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Sonning yuzdan bir qismi foiz deb ataladi."
+            }
+          ],
+          "figure": "p115-statistika",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "0331813b7ed0b6a7d2b6480d983a491918f0e497a6535abdc0bbd65781fa8643"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yarmi va choragi",
+          "body": "Butunning hammasi $100\\%$. Uning yarmi $50\\%$, choragi $25\\%$.",
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "400 ning 50 foizini. Bu ifodani sonning yarmi bilan solishtiring."
+            }
+          ],
+          "figure": "p115-togaraklar-diagrammasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sport guruhidagi farq",
+          "problem": "Guruhda 100 kishi bor. $20\\%$ futbolchi va $25\\%$ voleybolchi. Voleybolchilar nechta ko‘p?",
+          "steps": [
+            "$100\\div100=1$. Demak, $20\\%$ 20 kishi, $25\\%$ 25 kishi.",
+            "$25-20=5$."
+          ],
+          "answer": "5 kishi",
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Voleybolchilar futbolchilardan qancha ko‘p?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-39-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Diagrammada qizil — musiqa, ko‘k — texnika, sariq — sport. Sinfda 24 o‘quvchi bor. Har to‘garakdagi o‘quvchilar sonini shu tartibda tanlang.",
+          "figure": "p115-togaraklar-diagrammasi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "12, 6, 6"
+            },
+            {
+              "id": "o2",
+              "label": "8, 8, 8"
+            },
+            {
+              "id": "o3",
+              "label": "6, 6, 12"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sariq qism yarim. $24\\div2=12$.",
+            "incorrect": "Yana bir bor qarang: Qizil va ko‘k qismlarning har biri chorak. $24\\div4=6$."
+          },
+          "solution": [
+            "Qizil va ko‘k qismlarning har biri chorak. $24\\div4=6$.",
+            "Sariq qism yarim. $24\\div2=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Har bir to‘garakka sinfdan necha nafar o‘quvchi qatnashadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "0331813b7ed0b6a7d2b6480d983a491918f0e497a6535abdc0bbd65781fa8643"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Diagrammada sariq qism sport to‘garagini bildiradi. Bu butun doiraning qanday qismi?",
+          "figure": "p115-togaraklar-diagrammasi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac14$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac34$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac12$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sariq qism doiraning teng ikki bo‘lagidan bittasini egallagan.",
+            "incorrect": "Yana bir bor qarang: Sariq qism doiraning teng ikki bo‘lagidan bittasini egallagan."
+          },
+          "solution": [
+            "Sariq qism doiraning teng ikki bo‘lagidan bittasini egallagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Bu butun sinfga nisbatan qanday ulushni tashkil etadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "0331813b7ed0b6a7d2b6480d983a491918f0e497a6535abdc0bbd65781fa8643"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$67\\%$ ni maxraji 100 bo‘lgan kasr shaklida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "67/100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $67\\%$ — yuzdan 67 ulush. Javob $\\frac{67}{100}$.",
+            "incorrect": "Yana bir bor qarang: $67\\%$ — yuzdan 67 ulush. Javob $\\frac{67}{100}$."
+          },
+          "solution": [
+            "$67\\%$ — yuzdan 67 ulush. Javob $\\frac{67}{100}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Yuzdan bir ulushlar ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "0331813b7ed0b6a7d2b6480d983a491918f0e497a6535abdc0bbd65781fa8643"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{74}{100}$ necha foiz? Faqat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "74"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzdan 74 ulush $74\\%$ ga teng.",
+            "incorrect": "Yana bir bor qarang: Yuzdan 74 ulush $74\\%$ ga teng."
+          },
+          "solution": [
+            "Yuzdan 74 ulush $74\\%$ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Foizlar ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "0331813b7ed0b6a7d2b6480d983a491918f0e497a6535abdc0bbd65781fa8643"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "400 ning $50\\%$ ini toping.",
+          "answer": {
+            "type": "number",
+            "value": "200"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50\\%$ — yarim. $400\\div2=200$.",
+            "incorrect": "Yana bir bor qarang: $50\\%$ — yarim. $400\\div2=200$."
+          },
+          "solution": [
+            "$50\\%$ — yarim. $400\\div2=200$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "400 ning 50 foizini."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "300 kishining $50\\%$ i uyida it yoki mushuk boqadi. Bunday odamlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "150"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Odamlarning yarmi it yoki mushuk boqadi. $300\\div2=150$.",
+            "incorrect": "Yana bir bor qarang: Odamlarning yarmi it yoki mushuk boqadi. $300\\div2=150$."
+          },
+          "solution": [
+            "Odamlarning yarmi it yoki mushuk boqadi. $300\\div2=150$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Necha nafar odam uyida it yoki mushuk boqadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "2 000 o‘quvchining $25\\%$ i boshlang‘ich sinflarda o‘qiydi. Boshlang‘ich sinf o‘quvchilari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $25\\%$ — chorak. $2000\\div4=500$.",
+            "incorrect": "Yana bir bor qarang: $25\\%$ — chorak. $2000\\div4=500$."
+          },
+          "solution": [
+            "$25\\%$ — chorak. $2000\\div4=500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Boshlang‘ich sinflarda necha nafar bola o‘qiydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "500 cm ning $25\\%$ i necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "125"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $500\\div4=125$ cm.",
+            "incorrect": "Yana bir bor qarang: $500\\div4=125$ cm."
+          },
+          "solution": [
+            "$500\\div4=125$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "500 santimetrning 25% ini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-39-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "2 200 o‘quvchi savolga javob berdi. $25\\%$ i erta turishni yoqtirmaydi, $25\\%$ i juda erta turadi, $50\\%$ iga farqi yo‘q. Har guruhda nechtadan o‘quvchi bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "500, 500, 1 200"
+            },
+            {
+              "id": "o2",
+              "label": "550, 550, 1 100"
+            },
+            {
+              "id": "o3",
+              "label": "550, 1 100, 550"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi ikki guruhda 550 tadan, uchinchisida 1 100 o‘quvchi bor.",
+            "incorrect": "Yana bir bor qarang: Chorak $2200\\div4=550$. Yarim $2200\\div2=1100$."
+          },
+          "solution": [
+            "Chorak $2200\\div4=550$. Yarim $2200\\div2=1100$.",
+            "Birinchi ikki guruhda 550 tadan, uchinchisida 1 100 o‘quvchi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "javob berganlarning har bir guruhida necha nafardan o‘quvchi bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            115,
+            116
+          ],
+          "page_text_sha256": [
+            "0331813b7ed0b6a7d2b6480d983a491918f0e497a6535abdc0bbd65781fa8643",
+            "23065cab8e1c7923362a7674dd98d5519d65196cf7c70bba607505a22894fae6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-40-r1",
+      "sequence": 40,
+      "title": "Yakuniy dars: o‘nli kasrlar va foizlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p117-onli-kasrlar-kartochkalari",
+          "kind": "image",
+          "src": "matematika-4-p3/p117-onli-kasrlar-kartochkalari.webp",
+          "width": 728,
+          "height": 182
+        },
+        {
+          "id": "p117-aralash-kasrlar-kartochkalari",
+          "kind": "image",
+          "src": "matematika-4-p3/p117-aralash-kasrlar-kartochkalari.webp",
+          "width": 729,
+          "height": 182
+        },
+        {
+          "id": "p118-kasblar-va-foizlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p118-kasblar-va-foizlar.webp",
+          "width": 1006,
+          "height": 1182
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘nli kasrni oddiy kasrga aylantiring",
+          "body": "Verguldan keyingi raqamlarni suratga yozing. Bitta raqam uchun maxraj 10, ikkita raqam uchun 100.",
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Aralash kasrga aylantiring."
+            }
+          ],
+          "figures": [
+            "p117-onli-kasrlar-kartochkalari",
+            "p117-aralash-kasrlar-kartochkalari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Foizni kasrga aylantiring",
+          "body": "Foiz soni kasrning suratiga yoziladi. Masalan, $70\\%=\\frac{70}{100}$.",
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "Biz foizlar bilan tanishdik."
+            }
+          ],
+          "figure": "p118-kasblar-va-foizlar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "5119d9bcad3150df4a7e4ede15af96e29ad4af7734392074f1d84dba6b220b3a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Avtomobil yo‘lda",
+          "problem": "Avtomobil tuproq yo‘lda $1\\frac23$ soat, shosseda $1\\frac13$ soat va shahar ko‘chalarida $1\\frac23$ soat yurdi. Jami qancha vaqt yurdi?",
+          "steps": [
+            "Dastlabki ikki vaqt $1\\frac23+1\\frac13=3$ soat.",
+            "Shahardagi vaqtni qo‘shamiz. $3+1\\frac23=4\\frac23$ soat."
+          ],
+          "answer": "$4\\frac23$ soat",
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Avtomobil jami qancha vaqt yurgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-40-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yuqori qatordagi birinchi ikki sonning kasr ko‘rinishini tanlang.",
+          "figure": "p117-onli-kasrlar-kartochkalari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{25}{10}$ va $3\\frac4{100}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{25}{100}$ va $3\\frac4{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{25}{100}$ va $4\\frac3{10}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}25$ yuzdan 25. $3{,}4$ uch butun o‘ndan 4.",
+            "incorrect": "Yana bir bor qarang: $0{,}25$ yuzdan 25. $3{,}4$ uch butun o‘ndan 4."
+          },
+          "solution": [
+            "$0{,}25$ yuzdan 25. $3{,}4$ uch butun o‘ndan 4."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Aralash kasrga aylantiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yuqori qatordagi oxirgi ikki sonning kasr ko‘rinishini tanlang.",
+          "figure": "p117-onli-kasrlar-kartochkalari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$4\\frac6{100}$ va $\\frac1{10}$"
+            },
+            {
+              "id": "o2",
+              "label": "$4\\frac6{10}$ va $\\frac1{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$4\\frac6{10}$ va $\\frac1{100}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4{,}6=4\\frac6{10}$. $0{,}1=\\frac1{10}$.",
+            "incorrect": "Yana bir bor qarang: $4{,}6=4\\frac6{10}$. $0{,}1=\\frac1{10}$."
+          },
+          "solution": [
+            "$4{,}6=4\\frac6{10}$. $0{,}1=\\frac1{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Aralash kasrga aylantiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Pastki qatordagi birinchi kasrni o‘nli kasrga aylantiring.",
+          "figure": "p117-aralash-kasrlar-kartochkalari",
+          "answer": {
+            "type": "number",
+            "value": "1,1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\frac1{10}=1{,}1$.",
+            "incorrect": "Yana bir bor qarang: $1\\frac1{10}=1{,}1$."
+          },
+          "solution": [
+            "$1\\frac1{10}=1{,}1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "O‘nli kasrga aylantiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Pastki qatordagi ikkinchi kasrni o‘nli kasrga aylantiring.",
+          "figure": "p117-aralash-kasrlar-kartochkalari",
+          "answer": {
+            "type": "number",
+            "value": "3,05"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\frac5{100}=3{,}05$.",
+            "incorrect": "Yana bir bor qarang: $3\\frac5{100}=3{,}05$."
+          },
+          "solution": [
+            "$3\\frac5{100}=3{,}05$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "O‘nli kasrga aylantiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Pastki qatordagi uchinchi kasrni o‘nli kasrga aylantiring.",
+          "figure": "p117-aralash-kasrlar-kartochkalari",
+          "answer": {
+            "type": "number",
+            "value": "0,82"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{82}{100}=0{,}82$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{82}{100}=0{,}82$."
+          },
+          "solution": [
+            "$\\frac{82}{100}=0{,}82$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "O‘nli kasrga aylantiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Pastki qatordagi oxirgi kasrni o‘nli kasrga aylantiring.",
+          "figure": "p117-aralash-kasrlar-kartochkalari",
+          "answer": {
+            "type": "number",
+            "value": "0,04"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac4{100}=0{,}04$.",
+            "incorrect": "Yana bir bor qarang: $\\frac4{100}=0{,}04$."
+          },
+          "solution": [
+            "$\\frac4{100}=0{,}04$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "O‘nli kasrga aylantiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Viktorinada 60 savol bor. Qizlar savollarning $\\frac13$ qismiga, o‘g‘il bolalar $\\frac14$ qismiga javob berdi. Nechtasiga javob berilmadi?",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60-20-15=25$.",
+            "incorrect": "Yana bir bor qarang: Qizlar $60\\div3=20$ savolga javob berdi. O‘g‘il bolalar $60\\div4=15$ savolga javob berdi."
+          },
+          "solution": [
+            "Qizlar $60\\div3=20$ savolga javob berdi. O‘g‘il bolalar $60\\div4=15$ savolga javob berdi.",
+            "$60-20-15=25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Qancha savolga javob berilmagan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi oshpaz va shifokorga mos foizlarni yuzdan ulushlar shaklida yozing. Avval oshpaznikini yozing.",
+          "figure": "p118-kasblar-va-foizlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{10}{100}$ va $\\frac{70}{100}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac1{100}$ va $\\frac6{100}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{10}{100}$ va $\\frac{60}{100}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shifokorga $60\\%$ mos. Bu $\\frac{60}{100}$.",
+            "incorrect": "Yana bir bor qarang: Oshpazga $10\\%$ mos. Bu $\\frac{10}{100}$."
+          },
+          "solution": [
+            "Oshpazga $10\\%$ mos. Bu $\\frac{10}{100}$.",
+            "Shifokorga $60\\%$ mos. Bu $\\frac{60}{100}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "Biz foizlar bilan tanishdik."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "5119d9bcad3150df4a7e4ede15af96e29ad4af7734392074f1d84dba6b220b3a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-40-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kasblar rasmini ko‘ring. Sportchi va o‘qituvchi uchun berilgan foizlarni kasrga aylantirib, ayirmasini yozing.",
+          "figure": "p118-kasblar-va-foizlar",
+          "answer": {
+            "type": "number",
+            "value": "40/100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma $\\frac{70-30}{100}=\\frac{40}{100}$.",
+            "incorrect": "Yana bir bor qarang: Sportchi uchun $\\frac{70}{100}$, o‘qituvchi uchun $\\frac{30}{100}$."
+          },
+          "solution": [
+            "Sportchi uchun $\\frac{70}{100}$, o‘qituvchi uchun $\\frac{30}{100}$.",
+            "Ayirma $\\frac{70-30}{100}=\\frac{40}{100}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "Biz foizlar bilan tanishdik."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "5119d9bcad3150df4a7e4ede15af96e29ad4af7734392074f1d84dba6b220b3a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            117,
+            118
+          ],
+          "page_text_sha256": [
+            "db0262a7b66e409ee799cbff2723b8bc2b48af7e13eb2b797fc99fbcd74554d6",
+            "5119d9bcad3150df4a7e4ede15af96e29ad4af7734392074f1d84dba6b220b3a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

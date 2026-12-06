@@ -1,0 +1,1101 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch02",
+    "order": 2,
+    "title": "Markaziy simmetriya va masalalar"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-03-r1",
+      "sequence": 3,
+      "title": "Markaziy simmetriya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p011-gul-simmetriyasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p011-gul-simmetriyasi.webp",
+          "width": 440,
+          "height": 296
+        },
+        {
+          "id": "p011-naqsh-rapportlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p011-naqsh-rapportlari.webp",
+          "width": 906,
+          "height": 209
+        },
+        {
+          "id": "p011-sektorlar-yasash",
+          "kind": "image",
+          "src": "matematika-4-p4/p011-sektorlar-yasash.webp",
+          "width": 170,
+          "height": 313
+        },
+        {
+          "id": "p011-markaz-va-nuqtalar",
+          "kind": "image",
+          "src": "matematika-4-p4/p011-markaz-va-nuqtalar.webp",
+          "width": 244,
+          "height": 273
+        },
+        {
+          "id": "p012-oltiburchak-markazi",
+          "kind": "image",
+          "src": "matematika-4-p4/p012-oltiburchak-markazi.webp",
+          "width": 181,
+          "height": 184
+        },
+        {
+          "id": "p012-uchburchak-markazi",
+          "kind": "image",
+          "src": "matematika-4-p4/p012-uchburchak-markazi.webp",
+          "width": 210,
+          "height": 172
+        },
+        {
+          "id": "p012-markaziy-simmetriya-shakllari",
+          "kind": "image",
+          "src": "matematika-4-p4/p012-markaziy-simmetriya-shakllari.webp",
+          "width": 893,
+          "height": 186
+        },
+        {
+          "id": "p013-naqshli-likopcha",
+          "kind": "image",
+          "src": "matematika-4-p4/p013-naqshli-likopcha.webp",
+          "width": 206,
+          "height": 204
+        }
+      ],
+      "cards": [
+        {
+          "title": "Takrorlanuvchi naqsh",
+          "body": "Naqshning takrorlanuvchi qismi rapport deyiladi. Doiradagi bir naqsh burilganda keyingisining o‘rniga tushishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Ornamentdagi rasmning takrorlanuvchi qismi rapport deb ataladi."
+            }
+          ],
+          "figures": [
+            "p011-gul-simmetriyasi",
+            "p011-sektorlar-yasash",
+            "p013-naqshli-likopcha"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "a96ba09e2d62af4d0105f2ba354fa3645ed6c02afda25af8232d4b06c2d491e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Markazning qarama-qarshi tomoni",
+          "body": "$A$ va $A_1$ bir chiziqda joylashadi. Markaz $O$ ularning o‘rtasida. Shaklning har bir nuqtasi uchun uning aksi ham shu shaklda bo‘lsa, markaziy simmetriya bor.",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "bu shakl markaziy simmetriyaga ega bo‘ladi."
+            }
+          ],
+          "figures": [
+            "p011-markaz-va-nuqtalar",
+            "p012-oltiburchak-markazi",
+            "p012-uchburchak-markazi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0a54d3bf5b2a7e95faead58879f617ae25c91dee1eaf828f40c9977f0707854b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sektorning yuzi",
+          "problem": "Doiraning 12 ta teng sektoridan bittasining yuzi 220 cm². Shu doira 5 ta teng sektorga bo‘linsa, bittasining yuzi qancha?",
+          "steps": [
+            "Doira yuzi $12\\times220=2640$ cm².",
+            "Yangi sektor yuzi $2640\\div5=528$ cm²."
+          ],
+          "answer": "528 cm²",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Agar bu doira 5 ta teng sektorga bo‘linsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-03-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi birinchi uch naqshning katta qismlarini sanang. Oxirgi naqshda aylana bo‘ylab tizilgan sariq dog‘larni sanang. Nechtadan chiqadi?",
+          "figure": "p011-naqsh-rapportlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4, 3, 4, 24"
+            },
+            {
+              "id": "o2",
+              "label": "4, 4, 4, 24"
+            },
+            {
+              "id": "o3",
+              "label": "4, 3, 4, 20"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchinchida tashqi to‘q sariq romblar 4 ta. Oxirgida sariq dog‘lar 24 ta.",
+            "incorrect": "Yana bir bor qarang: Birinchi naqshdagi keng yashil qismlar 4 ta. Ikkinchida to‘q sariq yaproqlar 3 ta."
+          },
+          "solution": [
+            "Birinchi naqshdagi keng yashil qismlar 4 ta. Ikkinchida to‘q sariq yaproqlar 3 ta.",
+            "Uchinchida tashqi to‘q sariq romblar 4 ta. Oxirgida sariq dog‘lar 24 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Har bir naqshda rapport necha marta takrorlangan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "a96ba09e2d62af4d0105f2ba354fa3645ed6c02afda25af8232d4b06c2d491e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi shakl belgilangan markaziga nisbatan markaziy simmetriyaga ega emas?",
+          "figure": "p012-markaziy-simmetriya-shakllari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ko‘k kvadrat"
+            },
+            {
+              "id": "o2",
+              "label": "Sariq parallelogramm"
+            },
+            {
+              "id": "o3",
+              "label": "Binafsha trapetsiya"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Trapetsiyaning pastki asosi yuqoridagidan uzun. Markazdan qarama-qarshi o‘tganda pastki burchaklardan biri shakl tashqarisiga tushadi.",
+            "incorrect": "Yana bir bor qarang: Trapetsiyaning pastki asosi yuqoridagidan uzun. Markazdan qarama-qarshi o‘tganda pastki burchaklardan biri shakl tashqarisiga tushadi."
+          },
+          "solution": [
+            "Trapetsiyaning pastki asosi yuqoridagidan uzun. Markazdan qarama-qarshi o‘tganda pastki burchaklardan biri shakl tashqarisiga tushadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Bu rasmdagi qaysi shakl markaziy simmetriyaga ega emas?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0a54d3bf5b2a7e95faead58879f617ae25c91dee1eaf828f40c9977f0707854b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Chizmadagi $O$ nuqta $A$ va $A_1$ kesmasining qayerida joylashgan?",
+          "figure": "p011-markaz-va-nuqtalar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$A$ ga yaqinroq"
+            },
+            {
+              "id": "o2",
+              "label": "O‘rtasida"
+            },
+            {
+              "id": "o3",
+              "label": "$A_1$ ga yaqinroq"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kesmadagi bir xil belgilar $AO$ va $OA_1$ uzunliklari teng ekanini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Kesmadagi bir xil belgilar $AO$ va $OA_1$ uzunliklari teng ekanini ko‘rsatadi."
+          },
+          "solution": [
+            "Kesmadagi bir xil belgilar $AO$ va $OA_1$ uzunliklari teng ekanini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "simmetriya markaziga nisbatan A nuqtaga simmetrik nuqta deb ataladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "a96ba09e2d62af4d0105f2ba354fa3645ed6c02afda25af8232d4b06c2d491e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$800-(90x+173)=357$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $90x=270$, $x=270\\div90=3$.",
+            "incorrect": "Yana bir bor qarang: $90x+173=800-357=443$."
+          },
+          "solution": [
+            "$90x+173=800-357=443$.",
+            "$90x=270$, $x=270\\div90=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2400\\div(y\\div150)-80=520$. $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y\\div150=2400\\div600=4$. $y=4\\times150=600$.",
+            "incorrect": "Yana bir bor qarang: $2400\\div(y\\div150)=600$."
+          },
+          "solution": [
+            "$2400\\div(y\\div150)=600$.",
+            "$y\\div150=2400\\div600=4$. $y=4\\times150=600$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x$ eng katta to‘rt xonali son, $y$ eng kichik besh xonali son. $76990-x\\div11+y\\div(2419-2\\times17\\times71)$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "78081"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $76990-909+2000=78081$.",
+            "incorrect": "Yana bir bor qarang: $x=9999$, $y=10000$. $9999\\div11=909$."
+          },
+          "solution": [
+            "$x=9999$, $y=10000$. $9999\\div11=909$.",
+            "$2\\times17\\times71=2414$. Qavs $2419-2414=5$. $10000\\div5=2000$.",
+            "$76990-909+2000=78081$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "ushbu ifodaning qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 ga 5 katakli kvadratning o‘rtasidagi bir katak qirqildi. Qolgan shakl yuzi teng ikki qismga bo‘lindi. Har qism nechta katak?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolgan shakl $5\\times5-1=24$ katak. $24\\div2=12$.",
+            "incorrect": "Yana bir bor qarang: Qolgan shakl $5\\times5-1=24$ katak. $24\\div2=12$."
+          },
+          "solution": [
+            "Qolgan shakl $5\\times5-1=24$ katak. $24\\div2=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Uning markazidagi katakcha qirqib olingan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Likopchaning bir sektoriga naqsh o‘ylash uchun 4 soat 24 daqiqa ketdi. Boshqa har bir sektorga nusxa olish 25 daqiqa, har bir sektorni bo‘yash 45 daqiqa. Likopchaga jami necha daqiqa ketdi?",
+          "figure": "p013-naqshli-likopcha",
+          "answer": {
+            "type": "number",
+            "value": "589"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 4 nusxa uchun $4\\times25=100$ daqiqa, bo‘yash uchun $5\\times45=225$ daqiqa. Jami 589 daqiqa.",
+            "incorrect": "Yana bir bor qarang: Naqshda 5 ta teng sektor bor. Dastlabki ish $4\\times60+24=264$ daqiqa."
+          },
+          "solution": [
+            "Naqshda 5 ta teng sektor bor. Dastlabki ish $4\\times60+24=264$ daqiqa.",
+            "4 nusxa uchun $4\\times25=100$ daqiqa, bo‘yash uchun $5\\times45=225$ daqiqa. Jami 589 daqiqa."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Bitta sektorni bo‘yashga 45 min ketsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-03-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Doira 12 ta teng sektorga bo‘lingan. Bitta sektorning yuzi 220 cm². Butun doiraning yuzi necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "2640"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12\\times220=2640$ cm².",
+            "incorrect": "Yana bir bor qarang: $12\\times220=2640$ cm²."
+          },
+          "solution": [
+            "$12\\times220=2640$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Bitta sektorning yuzi 220 cm2."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ],
+          "page_text_sha256": [
+            "a96ba09e2d62af4d0105f2ba354fa3645ed6c02afda25af8232d4b06c2d491e9",
+            "0a54d3bf5b2a7e95faead58879f617ae25c91dee1eaf828f40c9977f0707854b",
+            "78e40330687dd79232b598aa71de14f77f0977727b4d62ff303dd8f6c3417d21"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-04-r1",
+      "sequence": 4,
+      "title": "Masalalar yechish: ajoyib simmetriya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p014-tabiatdagi-fraktal",
+          "kind": "image",
+          "src": "matematika-4-p4/p014-tabiatdagi-fraktal.webp",
+          "width": 434,
+          "height": 295
+        },
+        {
+          "id": "p014-spiral-naqsh",
+          "kind": "image",
+          "src": "matematika-4-p4/p014-spiral-naqsh.webp",
+          "width": 355,
+          "height": 257
+        },
+        {
+          "id": "p014-fraktal-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p014-fraktal-kodi.webp",
+          "width": 824,
+          "height": 267
+        },
+        {
+          "id": "p014-burilgan-shakllar",
+          "kind": "image",
+          "src": "matematika-4-p4/p014-burilgan-shakllar.webp",
+          "width": 930,
+          "height": 240
+        },
+        {
+          "id": "p015-serpinskiy-uchburchaklari",
+          "kind": "image",
+          "src": "matematika-4-p4/p015-serpinskiy-uchburchaklari.webp",
+          "width": 926,
+          "height": 229
+        },
+        {
+          "id": "p015-uchburchaklar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p015-uchburchaklar-jadvali.webp",
+          "width": 929,
+          "height": 210
+        },
+        {
+          "id": "p015-tortta-naqsh",
+          "kind": "image",
+          "src": "matematika-4-p4/p015-tortta-naqsh.webp",
+          "width": 929,
+          "height": 223
+        },
+        {
+          "id": "p016-pifagor-daraxti",
+          "kind": "image",
+          "src": "matematika-4-p4/p016-pifagor-daraxti.webp",
+          "width": 943,
+          "height": 318
+        }
+      ],
+      "cards": [
+        {
+          "title": "Takrorlanuvchi kichik shakllar",
+          "body": "Fraktalda kichik qismlar butun shaklga o‘xshaydi. Serpinskiy uchburchagida har qadamda bo‘yalgan uchburchakning o‘rtasi kesib olinadi.",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "har bir bo‘yalgan uchburchakning markazidagi uchburchak kesib olinadi."
+            }
+          ],
+          "figures": [
+            "p014-tabiatdagi-fraktal",
+            "p014-spiral-naqsh",
+            "p015-serpinskiy-uchburchaklari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "12c2f0998e18f281aaac2abac8a9d54c3f2d247d3a71b14db12dc202997ba5f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Shoxlanish",
+          "body": "Pifagor daraxtida har novda uchidan ikki yangi novda chiqadi. Keyingi novdalar oldingilaridan ikki marta qisqa.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "uzunligi 2 katak bo‘lgan 2 tadan novda chiqaring."
+            }
+          ],
+          "figure": "p016-pifagor-daraxti",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "1db11857d2961fddaf18c0fde01574d2b04ab0e231b8b97555c42275916f0580"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ochiq dars guruhlari",
+          "problem": "Dastlab 6 ta guruhga 5 nafardan o‘quvchi bo‘linishi kerak edi. Ikki o‘quvchi kelmadi. Qolganlari 7 ta teng guruhga bo‘lindi. Har guruhda necha o‘quvchi bor?",
+          "steps": [
+            "Dastlab $6\\times5=30$ o‘quvchi edi. $30-2=28$ o‘quvchi keldi.",
+            "$28\\div7=4$."
+          ],
+          "answer": "4 o‘quvchi",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "har bir guruhda necha nafardan o‘quvchi bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "12c2f0998e18f281aaac2abac8a9d54c3f2d247d3a71b14db12dc202997ba5f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-04-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kodni yeching. 61 785 ga mos harfni A deb o‘qing. Sonlar qatoriga mos harflar bilan qaysi so‘z chiqadi?",
+          "figure": "p014-fraktal-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "FRAKTAL"
+            },
+            {
+              "id": "o2",
+              "label": "FRATKAL"
+            },
+            {
+              "id": "o3",
+              "label": "FRAKTLA"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qatordagi 61 785 ikki marta uchraydi. So‘z FRAKTAL.",
+            "incorrect": "Yana bir bor qarang: $26901\\div7=3843$ F, $229665-187354=42311$ R, $43556+18229=61785$ A."
+          },
+          "solution": [
+            "$26901\\div7=3843$ F, $229665-187354=42311$ R, $43556+18229=61785$ A.",
+            "$46020\\div5=9204$ K, $342\\times78=26676$ T, $45676+23099=68775$ L.",
+            "Qatordagi 61 785 ikki marta uchraydi. So‘z FRAKTAL."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "naqsh yaratish usulining nomini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "e463f1e53a638f650d93d8c6f814f11e24685747eca9a3aacb0c02a279fe234f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-04-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi shakl bir xil yo‘nalishda burilib boryapti. To‘rtinchisining turtib chiqqan qismi qayerda bo‘ladi?",
+          "figure": "p014-burilgan-shakllar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yuqorida"
+            },
+            {
+              "id": "o2",
+              "label": "O‘ngda"
+            },
+            {
+              "id": "o3",
+              "label": "Chapda"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi shaklda tepada. Keyin o‘ngda, so‘ng pastda. Navbatdagi burilishda chapda bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Birinchi shaklda tepada. Keyin o‘ngda, so‘ng pastda. Navbatdagi burilishda chapda bo‘ladi."
+          },
+          "solution": [
+            "Birinchi shaklda tepada. Keyin o‘ngda, so‘ng pastda. Navbatdagi burilishda chapda bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Shakllardagi qonuniyatni aniqlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "e463f1e53a638f650d93d8c6f814f11e24685747eca9a3aacb0c02a279fe234f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-04-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalga qarang. Oltinchi rasmda nechta bo‘yalgan uchburchak hosil bo‘ladi?",
+          "figure": "p015-uchburchaklar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "243"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $81\\times3=243$.",
+            "incorrect": "Yana bir bor qarang: Har qadamda oldingi har bir uchburchakdan 3 ta kichik bo‘yalgan uchburchak qoladi."
+          },
+          "solution": [
+            "Har qadamda oldingi har bir uchburchakdan 3 ta kichik bo‘yalgan uchburchak qoladi.",
+            "$81\\times3=243$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Oltinchi rasmda nechta bo‘yalgan uchburchak hosil bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "12c2f0998e18f281aaac2abac8a9d54c3f2d247d3a71b14db12dc202997ba5f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-04-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi naqsh ostidagi ifodaning qiymatini toping.",
+          "figure": "p015-tortta-naqsh",
+          "answer": {
+            "type": "number",
+            "value": "390"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $554+226=780$. $780\\div2=390$.",
+            "incorrect": "Yana bir bor qarang: $554+226=780$. $780\\div2=390$."
+          },
+          "solution": [
+            "$554+226=780$. $780\\div2=390$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Uning tagidagi ifoda boshqa ifodalardan nimasi bilan farq qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "12c2f0998e18f281aaac2abac8a9d54c3f2d247d3a71b14db12dc202997ba5f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-04-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi ifodada qavs ichidagi yig‘indi keyin ko‘paytiriladi?",
+          "figure": "p015-tortta-naqsh",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Birinchi naqsh ostidagi"
+            },
+            {
+              "id": "o2",
+              "label": "To‘rtinchi naqsh ostidagi"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkinchi naqsh ostidagi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtinchi ifoda $(82+182)\\times2$. Qavs ichida yig‘indi, keyin ko‘paytirish.",
+            "incorrect": "Yana bir bor qarang: To‘rtinchi ifoda $(82+182)\\times2$. Qavs ichida yig‘indi, keyin ko‘paytirish."
+          },
+          "solution": [
+            "To‘rtinchi ifoda $(82+182)\\times2$. Qavs ichida yig‘indi, keyin ko‘paytirish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Uning tagidagi ifoda boshqa ifodalardan nimasi bilan farq qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "12c2f0998e18f281aaac2abac8a9d54c3f2d247d3a71b14db12dc202997ba5f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-04-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a=48$ bo‘lsa, $120-a\\div4$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "108"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval $48\\div4=12$. Keyin $120-12=108$.",
+            "incorrect": "Yana bir bor qarang: Avval $48\\div4=12$. Keyin $120-12=108$."
+          },
+          "solution": [
+            "Avval $48\\div4=12$. Keyin $120-12=108$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "harfiy ifodaning qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "1db11857d2961fddaf18c0fde01574d2b04ab0e231b8b97555c42275916f0580"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-04-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "65 ta kartochka to‘rt xil rangda. Kamida nechta kartochka albatta bir xil rangda bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 65-kartochka mavjud to‘rt rangdan biriga tegishli. Shu rangdan kamida 17 ta bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Har rangdan 16 tadan bo‘lsa, jami $16\\times4=64$ ta bo‘ladi."
+          },
+          "solution": [
+            "Har rangdan 16 tadan bo‘lsa, jami $16\\times4=64$ ta bo‘ladi.",
+            "65-kartochka mavjud to‘rt rangdan biriga tegishli. Shu rangdan kamida 17 ta bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Nechta bir xil rangli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "1db11857d2961fddaf18c0fde01574d2b04ab0e231b8b97555c42275916f0580"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-04-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$18054\\div6-24048\\div8$, $3\\times343\\div(980\\div4\\div5)$ va $24650\\div17\\div50-17$ ifodalarning qiymatini tartib bilan toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4, 21, 12"
+            },
+            {
+              "id": "o2",
+              "label": "3, 12, 21"
+            },
+            {
+              "id": "o3",
+              "label": "3, 21, 12"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $24650\\div17\\div50-17=1450\\div50-17=12$.",
+            "incorrect": "Yana bir bor qarang: $18054\\div6-24048\\div8=3009-3006=3$."
+          },
+          "solution": [
+            "$18054\\div6-24048\\div8=3009-3006=3$.",
+            "$3\\times343\\div(980\\div4\\div5)=1029\\div49=21$.",
+            "$24650\\div17\\div50-17=1450\\div50-17=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Olingan qiymatlar to‘plamini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "1db11857d2961fddaf18c0fde01574d2b04ab0e231b8b97555c42275916f0580"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            14,
+            15,
+            16
+          ],
+          "page_text_sha256": [
+            "e463f1e53a638f650d93d8c6f814f11e24685747eca9a3aacb0c02a279fe234f",
+            "12c2f0998e18f281aaac2abac8a9d54c3f2d247d3a71b14db12dc202997ba5f5",
+            "1db11857d2961fddaf18c0fde01574d2b04ab0e231b8b97555c42275916f0580"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
