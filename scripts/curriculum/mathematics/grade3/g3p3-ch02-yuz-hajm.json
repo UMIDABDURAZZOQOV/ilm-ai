@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p3",
+  "chapter": {
+    "id": "math-3-p3-ch02",
+    "order": 2,
+    "title": "Yuz va hajm birliklari"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p3-07-r1",
+      "sequence": 7,
+      "title": "Yuz birliklari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p023-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p023-1.webp",
+          "width": 428,
+          "height": 245
+        },
+        {
+          "id": "p023-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p023-2.webp",
+          "width": 346,
+          "height": 351
+        },
+        {
+          "id": "p023-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p023-3.webp",
+          "width": 896,
+          "height": 251
+        },
+        {
+          "id": "p024-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p024-1.webp",
+          "width": 301,
+          "height": 306
+        },
+        {
+          "id": "p024-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p024-2.webp",
+          "width": 190,
+          "height": 199
+        },
+        {
+          "id": "p024-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p024-3.webp",
+          "width": 917,
+          "height": 135
+        },
+        {
+          "id": "p025-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p025-1.webp",
+          "width": 873,
+          "height": 370
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yuz nima?",
+          "body": "Shaklning yuzi — uning ichiga joylashtirish mumkin bo‘lgan o‘lchov kvadratlari soni.\n\nBirlik sifatida tomoni 1 mm, 1 cm, 1 dm, 1 m bo‘lgan kvadratlar olinadi. Ularning yuzi 1 mm², 1 cm², 1 dm², 1 m² deb belgilanadi.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Shaklning yuzi - bu uning ichki"
+            }
+          ],
+          "figures": [
+            "p023-1",
+            "p023-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "4ea2a0c02ea355f99cc912efa7fc1d631fc207338bfb3cbfe27fd0f72747863e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuz birliklarining bog‘lanishi",
+          "body": "1 dm² kvadratga 10 qator, har birida 10 tadan 1 cm² li kvadrat joylashadi: 1 dm² $= 100$ cm².\n\n1 cm² $= 100$ mm², 1 m² $= 100$ dm² $= 10\\,000$ cm².",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "1 kvadrat detsimetrda necha kvadrat"
+            }
+          ],
+          "figures": [
+            "p024-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Pavilyon maydoni",
+          "problem": "Maydonning bo‘yi 8 m, eni undan 4 m 6 dm qisqa. Uni tomoni 20 cm li kvadrat plitkalar bilan qoplashadi. Maydon yuzi qancha va nechta plitka kerak?",
+          "steps": [
+            "Eni: 80 dm $-$ 46 dm $= 34$ dm.",
+            "Yuzi: $80 \\cdot 34 = 2720$ dm² $= 27$ m² 20 dm².",
+            "Bitta plitka: 2 dm $\\cdot$ 2 dm $= 4$ dm²; $2720 : 4 = 680$ ta."
+          ],
+          "answer": "27 m² 20 dm², 680 ta plitka",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Avtobus bekati pavilyonining"
+            }
+          ],
+          "figure": "p024-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yo‘l qanday ataladi?",
+          "problem": "Hisoblang va javoblarni jadvaldagi tartibda harflarga almashtiring: 60, 738, 1379, 215, 93, 160, 1000, 331, 160. A $400 : 50 \\cdot 20$, B $6000 : (72 + 28)$, K $93 - 12 \\cdot 7 + 322$, R $42 \\cdot 20 - 17 \\cdot 6$, S $(180 : 3 - 17) \\cdot 5$, T $8000 : (80 : 10)$, U $175 \\cdot 1 + 602 \\cdot 2$, CH $1000 - (222 \\cdot 4 + 19)$.",
+          "steps": [
+            "A 160, B 60, K 331, R 738.",
+            "S 215, T 1000, U 1379, CH 93.",
+            "60 B, 738 R, 1379 U, 215 S, 93 CH, 160 A, 1000 T, 331 K, 160 A."
+          ],
+          "answer": "BRUSCHATKA — kub yoki parallelepiped shaklidagi toshlar yotqizilgan yo‘l",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Hisoblang. To‘g‘ri burchakli parallelepiped"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-07-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchta maydon har xil kvadrat plitkalar bilan qoplangan. Eng kichik plitkalar 10 qator, har birida 10 tadan, tomoni 1 dm. Maydonning yuzi necha kvadrat detsimetr?",
+          "figure": "p023-3",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har biri 1 dm², demak yuz $100$ dm² $= 1$ m².",
+            "incorrect": "Yana bir bor qarang: Eng mayda plitkalar: $10 \\cdot 10 = 100$ ta — eng ko‘p plitka shu holatda kerak."
+          },
+          "solution": [
+            "Eng mayda plitkalar: $10 \\cdot 10 = 100$ ta — eng ko‘p plitka shu holatda kerak.",
+            "Har biri 1 dm², demak yuz $100$ dm² $= 1$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "maydonning yuzi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "4ea2a0c02ea355f99cc912efa7fc1d631fc207338bfb3cbfe27fd0f72747863e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1 m² necha kvadrat santimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "10000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100 \\cdot 100 = 10000$ cm².",
+            "incorrect": "Yana bir bor qarang: 1 m² $= 100$ dm², 1 dm² $= 100$ cm²."
+          },
+          "solution": [
+            "1 m² $= 100$ dm², 1 dm² $= 100$ cm².",
+            "$100 \\cdot 100 = 10000$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bo‘sh joylarni to‘ldirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 21 cm² va 2100 mm².",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$=$"
+            },
+            {
+              "id": "o2",
+              "label": "$>$"
+            },
+            {
+              "id": "o3",
+              "label": "$<$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 21 cm² $= 2100$ mm² — teng.",
+            "incorrect": "Yana bir bor qarang: 1 cm² $= 100$ mm²."
+          },
+          "solution": [
+            "1 cm² $= 100$ mm².",
+            "21 cm² $= 2100$ mm² — teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Taqqoslang. 5 dm2 30 cm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 75 dm² va 7 m² 5 dm².",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$>$"
+            },
+            {
+              "id": "o2",
+              "label": "$=$"
+            },
+            {
+              "id": "o3",
+              "label": "$<$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $75 < 705$.",
+            "incorrect": "Yana bir bor qarang: 7 m² 5 dm² $= 705$ dm²."
+          },
+          "solution": [
+            "7 m² 5 dm² $= 705$ dm².",
+            "$75 < 705$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Taqqoslang. 5 dm2 30 cm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat detsimetrlarda hisoblang: 33 m² 75 dm² + 42 m² 18 dm² − 19 m² 67 dm².",
+          "answer": {
+            "type": "number",
+            "value": "5626"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7593 - 1967 = 5626$ dm² $= 56$ m² 26 dm².",
+            "incorrect": "Yana bir bor qarang: $3375 + 4218 = 7593$ dm²."
+          },
+          "solution": [
+            "$3375 + 4218 = 7593$ dm².",
+            "$7593 - 1967 = 5626$ dm² $= 56$ m² 26 dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Qulaylik uchun eng kichik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat millimetrlarda hisoblang: 426 cm² : 10 + 4 · (5 cm² 32 mm² − 278 mm²).",
+          "answer": {
+            "type": "number",
+            "value": "5276"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $532 - 278 = 254$, $4 \\cdot 254 = 1016$; $4260 + 1016 = 5276$ mm².",
+            "incorrect": "Yana bir bor qarang: 426 cm² $= 42600$ mm², $42600 : 10 = 4260$."
+          },
+          "solution": [
+            "426 cm² $= 42600$ mm², $42600 : 10 = 4260$.",
+            "$532 - 278 = 254$, $4 \\cdot 254 = 1016$; $4260 + 1016 = 5276$ mm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Qulaylik uchun eng kichik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "O‘yin maydonchalari bir xil uchta bo‘lakdan (sariq, yashil, to‘q sariq) turlicha yig‘ilgan. Birinchi shaklning yuzi 4 cm². Qaysi shaklning yuzi eng katta?",
+          "figure": "p025-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Birinchisiniki"
+            },
+            {
+              "id": "o2",
+              "label": "Uyga o‘xshaganiniki"
+            },
+            {
+              "id": "o3",
+              "label": "Eng balandiniki"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasining yuzi teng — 4 cm² dan"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘laklar yuzlari yig‘indisi o‘zgarmaydi: har birining yuzi 4 cm².",
+            "incorrect": "Yana bir bor qarang: Har bir shakl aynan o‘sha uchta bo‘lakdan tuzilgan."
+          },
+          "solution": [
+            "Har bir shakl aynan o‘sha uchta bo‘lakdan tuzilgan.",
+            "Bo‘laklar yuzlari yig‘indisi o‘zgarmaydi: har birining yuzi 4 cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Qaysi shaklning yuzi eng katta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: 42 dm² 26 cm² − 15 dm² 63 cm² + 14 dm² 19 cm².",
+          "answer": {
+            "type": "number",
+            "value": "4082"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2663 + 1419 = 4082$ cm².",
+            "incorrect": "Yana bir bor qarang: $4226 - 1563 = 2663$ cm²."
+          },
+          "solution": [
+            "$4226 - 1563 = 2663$ cm².",
+            "$2663 + 1419 = 4082$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Eng kichik yuz o‘lchov birligiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: 300 · (4 dm² − 193 cm²).",
+          "answer": {
+            "type": "number",
+            "value": "62100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $300 \\cdot 207 = 62100$ cm².",
+            "incorrect": "Yana bir bor qarang: 4 dm² $= 400$ cm²; $400 - 193 = 207$ cm²."
+          },
+          "solution": [
+            "4 dm² $= 400$ cm²; $400 - 193 = 207$ cm².",
+            "$300 \\cdot 207 = 62100$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Eng kichik yuz o‘lchov birligiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi yo‘lka 17 m 40 cm ga 1 m 48 cm, ikkinchisi 15 m 80 cm ga 1 m 12 cm. Qaysi yo‘lkaning yuzi katta va qancha katta?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Birinchisiniki, 80 560 cm² ga"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkinchisiniki, 80 560 cm² ga"
+            },
+            {
+              "id": "o3",
+              "label": "Birinchisiniki, 8 056 cm² ga"
+            },
+            {
+              "id": "o4",
+              "label": "Ikkalasi teng"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $257520 - 176960 = 80560$ cm² $= 8$ m² 5 dm² 60 cm².",
+            "incorrect": "Yana bir bor qarang: Birinchi: $1740 \\cdot 148 = 257520$ cm²; ikkinchi: $1580 \\cdot 112 = 176960$ cm²."
+          },
+          "solution": [
+            "Birinchi: $1740 \\cdot 148 = 257520$ cm²; ikkinchi: $1580 \\cdot 112 = 176960$ cm².",
+            "$257520 - 176960 = 80560$ cm² $= 8$ m² 5 dm² 60 cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Qaysi yo‘lkaning yuzi katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "4ea2a0c02ea355f99cc912efa7fc1d631fc207338bfb3cbfe27fd0f72747863e",
+            "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd",
+            "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
