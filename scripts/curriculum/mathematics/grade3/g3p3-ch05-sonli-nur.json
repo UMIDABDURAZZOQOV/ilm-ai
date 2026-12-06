@@ -1279,6 +1279,637 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-32-r1",
+      "sequence": 32,
+      "title": "Koordinata nuri",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p093-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p093-1.webp",
+          "width": 526,
+          "height": 217
+        },
+        {
+          "id": "p093-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p093-2.webp",
+          "width": 792,
+          "height": 140
+        },
+        {
+          "id": "p093-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p093-3.webp",
+          "width": 853,
+          "height": 223
+        },
+        {
+          "id": "p094-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p094-1.webp",
+          "width": 932,
+          "height": 76
+        },
+        {
+          "id": "p094-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p094-2.webp",
+          "width": 842,
+          "height": 162
+        }
+      ],
+      "cards": [
+        {
+          "title": "Koordinata nuri",
+          "body": "Koordinata nuri — sanoq boshi berilgan, sanoq yo‘nalishi ko‘rsatilgan va bir xil kesmalar (shtrixlar) bilan bo‘lingan nur. U chizg‘ichga o‘xshaydi.\n\nBoshlanish nuqtasi — 0. Qo‘shni shtrixlar orasidagi kesma — birlik kesma. Strelka sonlarning o‘sib borish yo‘nalishini ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "sanoq boshi berilgan, sanoq"
+            }
+          ],
+          "figures": [
+            "p093-3",
+            "p093-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "0880ca80e8acb0cd8c6894ec1eae814ab42ea036f91aa8814e22140d68bbd5f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nuqtaning koordinatasi",
+          "body": "Sonli nurda nuqtalarni ham belgilash mumkin. Nuqta tagidagi son uning noldan qanday masofada turganini bildiradi — bu nuqtaning koordinatasi.\n\nBelgilanishi: A(5) — A nuqta noldan 5 birlik uzoqlikda. Ikki nuqta orasidagi masofa koordinatalar ayirmasiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "nuqtaning koordinatasi deb ataladi"
+            }
+          ],
+          "figures": [
+            "p094-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a6d5a66f8e5afc1fcd82b2c532989690e90f15ebb48ae830172bb583eb90880b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tushirib qoldirilgan sonlar",
+          "problem": "Koordinata nurida faqat 0, 2, 3, 6, 12, 15 yozilgan. Qaysi sonlar tushirib qoldirilgan?",
+          "steps": [
+            "Shtrixlar bir xil oraliqda: har bir shtrix 1 birlik.",
+            "0 dan 15 gacha yozilmaganlari: 1, 4, 5, 7, 8, 9, 10, 11, 13, 14."
+          ],
+          "answer": "1, 4, 5, 7, 8, 9, 10, 11, 13, 14",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "tushirib qoldirilgan sonlarni"
+            }
+          ],
+          "figure": "p094-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a6d5a66f8e5afc1fcd82b2c532989690e90f15ebb48ae830172bb583eb90880b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Fotoalbomlar",
+          "problem": "Kichik fotoalbomga 32 ta, kattasiga undan 3 marta ko‘p fotosurat sig‘adi. Bitta katta va 4 ta kichik albom to‘la. Jami nechta fotosurat?",
+          "steps": [
+            "Katta albom: $32 \\cdot 3 = 96$ ta.",
+            "Kichiklar: $4 \\cdot 32 = 128$ ta.",
+            "$96 + 128 = 224$ ta."
+          ],
+          "answer": "224 ta",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Kichik fotoalbomga 32 ta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-32-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ilgaklar 1, 2, 3, … deb nomerlangan. Fotosuratlar qaysi nomerdagi ilgaklarga ilingan?",
+          "figure": "p093-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1 va 4"
+            },
+            {
+              "id": "o2",
+              "label": "3 va 6"
+            },
+            {
+              "id": "o3",
+              "label": "2 va 4"
+            },
+            {
+              "id": "o4",
+              "label": "2 va 5"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Suratlar 2- va 5-ilgak tagida.",
+            "incorrect": "Yana bir bor qarang: Nur bo‘ylab ilgaklarni 0 dan sanaymiz."
+          },
+          "solution": [
+            "Nur bo‘ylab ilgaklarni 0 dan sanaymiz.",
+            "Suratlar 2- va 5-ilgak tagida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "qaysi nomerdagi ilgaklarga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "0880ca80e8acb0cd8c6894ec1eae814ab42ea036f91aa8814e22140d68bbd5f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Koordinata nurida A(3), T(8), R(5) nuqtalar belgilandi. Chapdan o‘ngga qanday so‘z hosil bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "RAT"
+            },
+            {
+              "id": "o2",
+              "label": "ART"
+            },
+            {
+              "id": "o3",
+              "label": "TAR"
+            },
+            {
+              "id": "o4",
+              "label": "ATR"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harflar: A-R-T.",
+            "incorrect": "Yana bir bor qarang: Koordinatalar o‘sish tartibida: A(3), R(5), T(8)."
+          },
+          "solution": [
+            "Koordinatalar o‘sish tartibida: A(3), R(5), T(8).",
+            "Harflar: A-R-T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "koordinatali nuqtalarni belgilang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a6d5a66f8e5afc1fcd82b2c532989690e90f15ebb48ae830172bb583eb90880b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "A(3) va T(8) nuqtalar orasidagi masofa necha birlik?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 - 3 = 5$ birlik.",
+            "incorrect": "Yana bir bor qarang: Masofa — koordinatalar ayirmasi."
+          },
+          "solution": [
+            "Masofa — koordinatalar ayirmasi.",
+            "$8 - 3 = 5$ birlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "nuqtalar orasidagi masofalarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "a6d5a66f8e5afc1fcd82b2c532989690e90f15ebb48ae830172bb583eb90880b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Fotosuratlar sanalari: 2022-yil 25-yanvar, 13.05.23, 2021-yil 14-mart, 20.11.20, 2022-yil 3-dekabr, 12.12.19. Eng eskisi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "12.12.19"
+            },
+            {
+              "id": "o2",
+              "label": "20.11.20"
+            },
+            {
+              "id": "o3",
+              "label": "2021-yil 14-mart"
+            },
+            {
+              "id": "o4",
+              "label": "13.05.23"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichik yil — 2019: 12.12.19 (2019-yil 12-dekabr).",
+            "incorrect": "Yana bir bor qarang: Avval yillarni solishtiramiz: 2019, 2020, 2021, 2022, 2022, 2023."
+          },
+          "solution": [
+            "Avval yillarni solishtiramiz: 2019, 2020, 2021, 2022, 2022, 2023.",
+            "Eng kichik yil — 2019: 12.12.19 (2019-yil 12-dekabr)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "eng eskisidan eng yangisiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: 12 km 350 m $-$ 2789 m. Javobni metrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "9561"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12350 - 2789 = 9561$ m.",
+            "incorrect": "Yana bir bor qarang: 12 km 350 m $= 12350$ m."
+          },
+          "solution": [
+            "12 km 350 m $= 12350$ m.",
+            "$12350 - 2789 = 9561$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Amallarni bajaring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: 5 t 620 kg $-$ 8 q 76 kg $+$ 4 t 13 kg. Javobni kilogrammda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "8757"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4744 + 4013 = 8757$ kg.",
+            "incorrect": "Yana bir bor qarang: $5620 - 876 = 4744$ kg."
+          },
+          "solution": [
+            "$5620 - 876 = 4744$ kg.",
+            "$4744 + 4013 = 8757$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Amallarni bajaring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: 2 kg 102 g $-$ 769 g $+$ 1 kg 475 g. Javobni grammda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "2808"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1333 + 1475 = 2808$ g.",
+            "incorrect": "Yana bir bor qarang: $2102 - 769 = 1333$ g."
+          },
+          "solution": [
+            "$2102 - 769 = 1333$ g.",
+            "$1333 + 1475 = 2808$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Amallarni bajaring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "336 ta fotosuratning chorak qismi tog‘larda, uchdan biri dengizda, qolganlari shaharda olingan. Shaharda nechta?",
+          "answer": {
+            "type": "number",
+            "value": "140"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shaharda: $336 - 84 - 112 = 140$.",
+            "incorrect": "Yana bir bor qarang: Tog‘larda: $336 : 4 = 84$; dengizda: $336 : 3 = 112$."
+          },
+          "solution": [
+            "Tog‘larda: $336 : 4 = 84$; dengizda: $336 : 3 = 112$.",
+            "Shaharda: $336 - 84 - 112 = 140$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "shaharda olingan nechta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birligi 2 katak bo‘lgan nurda A(153 : 51), I(203 − 199), N(729 : 81), P(331 : 331), T(143 : 13) belgilandi. Qanday so‘z hosil bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "PAINT"
+            },
+            {
+              "id": "o2",
+              "label": "PATIN"
+            },
+            {
+              "id": "o3",
+              "label": "TAPIN"
+            },
+            {
+              "id": "o4",
+              "label": "NIPAT"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sish tartibida: P(1), A(3), I(4), N(9), T(11).",
+            "incorrect": "Yana bir bor qarang: A(3), I(4), N(9), P(1), T(11)."
+          },
+          "solution": [
+            "A(3), I(4), N(9), P(1), T(11).",
+            "O‘sish tartibida: P(1), A(3), I(4), N(9), T(11)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Qanday so‘z hosil bo‘ldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-32-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: 4378 l $+$ 2 m³ 478 dm³. Javobni litrda yozing (1 dm³ $= 1$ l).",
+          "answer": {
+            "type": "number",
+            "value": "6856"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4378 + 2478 = 6856$ l.",
+            "incorrect": "Yana bir bor qarang: 2 m³ 478 dm³ $= 2478$ dm³ $= 2478$ l."
+          },
+          "solution": [
+            "2 m³ 478 dm³ $= 2478$ dm³ $= 2478$ l.",
+            "$4378 + 2478 = 6856$ l."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Amallarni bajaring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            93,
+            94,
+            95
+          ],
+          "page_text_sha256": [
+            "0880ca80e8acb0cd8c6894ec1eae814ab42ea036f91aa8814e22140d68bbd5f5",
+            "a6d5a66f8e5afc1fcd82b2c532989690e90f15ebb48ae830172bb583eb90880b",
+            "b7bb316feda3a52979dce9ac0a5cbc055fc3305be825c55e6638863cc00a2036"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
