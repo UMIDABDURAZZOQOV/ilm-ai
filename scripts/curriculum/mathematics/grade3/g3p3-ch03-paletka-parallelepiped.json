@@ -1,0 +1,610 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p3",
+  "chapter": {
+    "id": "math-3-p3-ch03",
+    "order": 3,
+    "title": "Paletka, parallelepiped va kub"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p3-15-r1",
+      "sequence": 15,
+      "title": "Yuzni paletka yordamida hisoblash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p046-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p046-1.webp",
+          "width": 421,
+          "height": 273
+        },
+        {
+          "id": "p046-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p046-2.webp",
+          "width": 301,
+          "height": 306
+        },
+        {
+          "id": "p046-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p046-3.webp",
+          "width": 292,
+          "height": 292
+        },
+        {
+          "id": "p046-4",
+          "kind": "image",
+          "src": "matematika-3-p3/p046-4.webp",
+          "width": 334,
+          "height": 245
+        },
+        {
+          "id": "p047-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p047-1.webp",
+          "width": 187,
+          "height": 221
+        },
+        {
+          "id": "p047-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p047-2.webp",
+          "width": 912,
+          "height": 195
+        },
+        {
+          "id": "p048-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p048-1.webp",
+          "width": 807,
+          "height": 120
+        }
+      ],
+      "cards": [
+        {
+          "title": "Paletka",
+          "body": "Paletka — har qanday shaklning yuzini o‘lchash asbobi. U birlik o‘lchov sifatida olingan kvadratchalarga bo‘lingan shaffof plastinka.\n\nPaletka o‘rniga daftar kataklaridan ham foydalanish mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Paletka - har qanday shaklning"
+            }
+          ],
+          "figures": [
+            "p046-1",
+            "p046-3",
+            "p046-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "ad2d2adfa1627a71186245ca3963d1c24b2479f435237ac0693653afbad859f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Taxminiy hisoblash algoritmi",
+          "body": "1) Shaklni paletka bilan to‘liq yopamiz. 2) Shakl ichida to‘liq yotgan kvadratlarni sanaymiz. 3) Shaklni qisman qoplaydigan kvadratlarni sanaymiz. 4) To‘liq kvadratlar soniga qisman kvadratlar sonining yarmini qo‘shamiz.\n\nRasmdagi doira: 16 ta to‘liq, 20 ta qisman kvadrat: $16 + 20 : 2 = 26$ katak.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "To‘liq kvadratlar soniga to‘liq"
+            }
+          ],
+          "figures": [
+            "p047-1",
+            "p047-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "ad2d2adfa1627a71186245ca3963d1c24b2479f435237ac0693653afbad859f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mozaika yuzi",
+          "problem": "Mozaika 11 qator, har birida 11 tadan plitkadan iborat. Bitta plitkaning yuzi 10 cm². Naqshda nechta plitka bor va butun naqshning yuzi qancha?",
+          "steps": [
+            "Plitkalar: $11 \\cdot 11 = 121$ ta.",
+            "Yuzi: $121 \\cdot 10 = 1210$ cm²."
+          ],
+          "answer": "121 ta plitka, 1210 cm²",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Agar bitta plitkaning yuzi"
+            }
+          ],
+          "figure": "p046-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "773646ce0f41410579de3eb9cc1eed1757a15fb9c4b3a8655624f2e19304460a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Toshlar zanjiri",
+          "problem": "129 ta toshdan iborat zanjir «oq, kulrang, qora» tartibida takrorlanadi. Oxiridan sanaganda 18-tosh qanday rangda?",
+          "steps": [
+            "$129 = 43 \\cdot 3$, demak zanjir qora tosh bilan tugaydi.",
+            "Oxiridan: qora, kulrang, oq, qora, kulrang, oq, ... — har 3-tosh oq.",
+            "18 soni 3 ga bo‘linadi, demak 18-tosh oq."
+          ],
+          "answer": "Oq",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Oxiridan boshlab sanaganda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-15-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sxemada $x$ 4 ta teng bo‘lakdan biri, butun kesma $5691 - 2115$. $x$ ni toping.",
+          "figure": "p048-1",
+          "answer": {
+            "type": "number",
+            "value": "894"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 3576 : 4 = 894$; tekshirish: $894 \\cdot 4 = 3576$.",
+            "incorrect": "Yana bir bor qarang: $5691 - 2115 = 3576$."
+          },
+          "solution": [
+            "$5691 - 2115 = 3576$.",
+            "$x = 3576 : 4 = 894$; tekshirish: $894 \\cdot 4 = 3576$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Sxemalar bo‘yicha masalalar tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sxemada $y$ 7 ta teng bo‘lakdan biri, butun kesma $7526 + 1938$. $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1352"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 9464 : 7 = 1352$; tekshirish: $1352 \\cdot 7 = 9464$.",
+            "incorrect": "Yana bir bor qarang: $7526 + 1938 = 9464$."
+          },
+          "solution": [
+            "$7526 + 1938 = 9464$.",
+            "$y = 9464 : 7 = 1352$; tekshirish: $1352 \\cdot 7 = 9464$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Sxemalar bo‘yicha masalalar tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Mozaikaga 354 ta feruza plitka kerak — bu ko‘k plitkadan 127 ta ko‘p. Ko‘k plitka nechta?",
+          "answer": {
+            "type": "number",
+            "value": "227"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘k: $354 - 127 = 227$ ta.",
+            "incorrect": "Yana bir bor qarang: Feruza ko‘kdan 127 ta ko‘p."
+          },
+          "solution": [
+            "Feruza ko‘kdan 127 ta ko‘p.",
+            "Ko‘k: $354 - 127 = 227$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Mozaika uchun unga 354ta feruza"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Feruza plitka 354 ta, bu ko‘kdan 127 ta ko‘p va oqdan 207 ta kam. Mozaikaga jami nechta plitka kerak?",
+          "answer": {
+            "type": "number",
+            "value": "1142"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $354 + 227 + 561 = 1142$ ta.",
+            "incorrect": "Yana bir bor qarang: Ko‘k: $354 - 127 = 227$; oq: $354 + 207 = 561$."
+          },
+          "solution": [
+            "Ko‘k: $354 - 127 = 227$; oq: $354 + 207 = 561$.",
+            "Jami: $354 + 227 + 561 = 1142$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Mozaika uchun unga qancha plitka"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $261783 + 193740$.",
+          "answer": {
+            "type": "number",
+            "value": "455523"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $261783 + 193740 = 455523$.",
+            "incorrect": "Yana bir bor qarang: Yuzlar va minglar bo‘yicha qo‘shamiz."
+          },
+          "solution": [
+            "Yuzlar va minglar bo‘yicha qo‘shamiz.",
+            "$261783 + 193740 = 455523$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ifodalarni hisoblang va mos harflar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $543100 - 291928$.",
+          "answer": {
+            "type": "number",
+            "value": "251172"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $543100 - 291928 = 251172$.",
+            "incorrect": "Yana bir bor qarang: Xonalab ayiramiz."
+          },
+          "solution": [
+            "Xonalab ayiramiz.",
+            "$543100 - 291928 = 251172$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ifodalarni hisoblang va mos harflar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $308 \\cdot 71$.",
+          "answer": {
+            "type": "number",
+            "value": "21868"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $21560 + 308 = 21868$.",
+            "incorrect": "Yana bir bor qarang: $308 \\cdot 70 = 21560$, $308 \\cdot 1 = 308$."
+          },
+          "solution": [
+            "$308 \\cdot 70 = 21560$, $308 \\cdot 1 = 308$.",
+            "$21560 + 308 = 21868$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ifodalarni hisoblang va mos harflar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $98956 : 11$.",
+          "answer": {
+            "type": "number",
+            "value": "8996"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $44 : 11 = 4$, demak $9000 - 4 = 8996$.",
+            "incorrect": "Yana bir bor qarang: $11 \\cdot 9000 = 99000$ — bu 44 ga ko‘p."
+          },
+          "solution": [
+            "$11 \\cdot 9000 = 99000$ — bu 44 ga ko‘p.",
+            "$44 : 11 = 4$, demak $9000 - 4 = 8996$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ifodalarni hisoblang va mos harflar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $471000 : 6$.",
+          "answer": {
+            "type": "number",
+            "value": "78500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshirish: $78500 \\cdot 6 = 471000$.",
+            "incorrect": "Yana bir bor qarang: $471000 : 6 = 78500$."
+          },
+          "solution": [
+            "$471000 : 6 = 78500$.",
+            "Tekshirish: $78500 \\cdot 6 = 471000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ifodalarni hisoblang va mos harflar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-15-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Umida dekabr va yanvar oylarida har kuni olmosli mozaika tikdi: dekabrda kuniga 40 minut, yanvarda 50 minut. Jami qancha vaqt sarfladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "46 soat 30 minut"
+            },
+            {
+              "id": "o2",
+              "label": "45 soat"
+            },
+            {
+              "id": "o3",
+              "label": "90 soat"
+            },
+            {
+              "id": "o4",
+              "label": "31 soat 30 minut"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $2790$ min; $2790 : 60 = 46$ (qoldiq 30) — 46 soat 30 minut.",
+            "incorrect": "Yana bir bor qarang: Ikkala oyda 31 kundan: $31 \\cdot 40 = 1240$ min, $31 \\cdot 50 = 1550$ min."
+          },
+          "solution": [
+            "Ikkala oyda 31 kundan: $31 \\cdot 40 = 1240$ min, $31 \\cdot 50 = 1550$ min.",
+            "Jami $2790$ min; $2790 : 60 = 46$ (qoldiq 30) — 46 soat 30 minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Umida necha soat vaqt sarflagan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            46,
+            47,
+            48
+          ],
+          "page_text_sha256": [
+            "773646ce0f41410579de3eb9cc1eed1757a15fb9c4b3a8655624f2e19304460a",
+            "ad2d2adfa1627a71186245ca3963d1c24b2479f435237ac0693653afbad859f3",
+            "e7496d76c68d41b8663d2c907c04986f0e856a487c94cbcb14451b496282e235"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
