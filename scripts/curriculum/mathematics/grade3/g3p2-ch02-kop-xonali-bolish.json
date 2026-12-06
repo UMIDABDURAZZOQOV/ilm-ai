@@ -3208,6 +3208,1132 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-14-r1",
+      "sequence": 14,
+      "title": "Masalalar yechish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p044-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p044-1.webp",
+          "width": 418,
+          "height": 259
+        },
+        {
+          "id": "p044-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p044-2.webp",
+          "width": 162,
+          "height": 107
+        },
+        {
+          "id": "p044-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p044-3.webp",
+          "width": 201,
+          "height": 112
+        },
+        {
+          "id": "p045-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p045-1.webp",
+          "width": 882,
+          "height": 204
+        },
+        {
+          "id": "p045-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p045-2.webp",
+          "width": 910,
+          "height": 459
+        },
+        {
+          "id": "p046-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p046-1.webp",
+          "width": 278,
+          "height": 321
+        },
+        {
+          "id": "p046-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p046-2.webp",
+          "width": 400,
+          "height": 223
+        }
+      ],
+      "cards": [
+        {
+          "title": "Marta katta, marta kichik",
+          "body": "Sondan bir necha marta katta sonni topish uchun ko‘paytiramiz, bir necha marta kichik sonni topish uchun bo‘lamiz.\n\n$265$ dan 5 marta katta: $265 \\cdot 5 = 1325$. $224$ dan 7 marta kichik: $224 : 7 = 32$.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "265 dan 5 marta katta sonni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b8721d069ec277d51b37998778d08dd289aad9291b631e0ca3f6d5ba48600477"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskari amallar",
+          "body": "Har bir amalning teskarisi bor: 5 marta orttirishning teskarisi — 5 marta kamaytirish, 18 ni ayirishning teskarisi — 18 ni qo‘shish.\n\nTenglamani yechishda teskari amallarni oxiridan boshlab bajaramiz: $(x - 45) \\cdot 7 = 336$ bo‘lsa, $x - 45 = 336 : 7 = 48$, $x = 93$.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Teskari operatsiyalarni tanglang:"
+            }
+          ],
+          "figures": [
+            "p045-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e98764a82959d47138f54074baf324eac7278cae7e66b012a39a38a1d9848512"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uch kunlik hosil",
+          "problem": "Birinchi kun 127 000 kg bug‘doy yig‘ildi. Bu ikkinchi kundagidan 36 000 kg ko‘p, uchinchi kundagidan 18 000 kg kam. Uch kunda jami qancha?",
+          "steps": [
+            "Ikkinchi kun: $127000 - 36000 = 91000$ kg.",
+            "Uchinchi kun: $127000 + 18000 = 145000$ kg.",
+            "Jami: $127000 + 91000 + 145000 = 363000$ kg."
+          ],
+          "answer": "363 000 kg",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Sxemadan foydalanib, masalani yeching."
+            }
+          ],
+          "figure": "p045-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e98764a82959d47138f54074baf324eac7278cae7e66b012a39a38a1d9848512"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Amallar tartibi",
+          "problem": "$3000 - 9 \\cdot (345 + 187) : 2 + 7 \\cdot (650 - 118)$ ni hisoblang.",
+          "steps": [
+            "Qavslar: $345 + 187 = 532$, $650 - 118 = 532$.",
+            "Ko‘paytirish va bo‘lish: $9 \\cdot 532 = 4788$, $4788 : 2 = 2394$, $7 \\cdot 532 = 3724$.",
+            "Qo‘shish va ayirish: $3000 - 2394 + 3724 = 4330$."
+          ],
+          "answer": "4330",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Amallarning to‘g‘ri tartibini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b8721d069ec277d51b37998778d08dd289aad9291b631e0ca3f6d5ba48600477"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-14-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Pomidorlar har biriga 80 kg dan yashiklarga solinyapti. 2 000 kg pomidorga nechta yashik kerak?",
+          "figure": "p044-2",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bittadan 0 olib tashlaymiz: $200 : 8 = 25$ ta yashik.",
+            "incorrect": "Yana bir bor qarang: Bittadan 0 olib tashlaymiz: $200 : 8 = 25$ ta yashik."
+          },
+          "solution": [
+            "Bittadan 0 olib tashlaymiz: $200 : 8 = 25$ ta yashik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "2 000 kg pomidorga nechta yashik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b8721d069ec277d51b37998778d08dd289aad9291b631e0ca3f6d5ba48600477"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Dalaning 1 m² maydoniga 20 gramm o‘g‘it ketadi. Yuzi 3 780 m² bo‘lgan dalaga necha gramm o‘g‘it ketadi?",
+          "figure": "p044-3",
+          "answer": {
+            "type": "number",
+            "value": "75600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3780 \\cdot 20 = 75600$ g.",
+            "incorrect": "Yana bir bor qarang: $3780 \\cdot 20 = 75600$ g."
+          },
+          "solution": [
+            "$3780 \\cdot 20 = 75600$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Yuzi 3 780 m2 bo‘lgan dalaga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b8721d069ec277d51b37998778d08dd289aad9291b631e0ca3f6d5ba48600477"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$3000 - 9 \\cdot (345 + 187) : 2 + 7 \\cdot (650 - 118)$ ifodada amal belgilari ustiga harflar yozilgan: $-$ ustida O, $\\cdot 9$ yonidagi ko‘paytirish ustida R, qavsdagi $+$ ustida A, $: 2$ ustida O, keyingi $+$ ustida M, $7 \\cdot$ ustida N, qavsdagi $-$ ustida G. Amallar bajariladigan tartibda harflarni o‘qisak, qaysi kasb chiqadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ORAOMNG"
+            },
+            {
+              "id": "o2",
+              "label": "AGRONMO"
+            },
+            {
+              "id": "o3",
+              "label": "GARONOM"
+            },
+            {
+              "id": "o4",
+              "label": "AGRONOM"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirida qo‘shish va ayirish: O, M. Natija: AGRONOM.",
+            "incorrect": "Yana bir bor qarang: Avval qavslar: A, G."
+          },
+          "solution": [
+            "Avval qavslar: A, G.",
+            "So‘ng chapdan o‘ngga ko‘paytirish va bo‘lish: R, O, N.",
+            "Oxirida qo‘shish va ayirish: O, M. Natija: AGRONOM."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Ekinni qachon, qanday ekishni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b8721d069ec277d51b37998778d08dd289aad9291b631e0ca3f6d5ba48600477"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kartoshka unumdorligi 3 baravar ortib, bir maydondan 25 200 kg hosil olindi. Ilgari shu maydondan necha kilogramm hosil olingan?",
+          "answer": {
+            "type": "number",
+            "value": "8400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $25200 : 3 = 8400$ kg.",
+            "incorrect": "Yana bir bor qarang: $25200 : 3 = 8400$ kg."
+          },
+          "solution": [
+            "$25200 : 3 = 8400$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "unumdorligi 3 baravar ortib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b8721d069ec277d51b37998778d08dd289aad9291b631e0ca3f6d5ba48600477"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "ZA $628000 : 800$, LAR $789000 : 300$, ME $158000 : 400$, TOR $594000 : 600$, NI $657000 : 900$, XA $427000 : 700$. Javoblarni o‘sish tartibida joylashtirsak, qaysi kasb chiqadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "MEXANIZATORLAR"
+            },
+            {
+              "id": "o2",
+              "label": "MEXAZANITORLAR"
+            },
+            {
+              "id": "o3",
+              "label": "MENIXAZATORLAR"
+            },
+            {
+              "id": "o4",
+              "label": "XAMENIZATORLAR"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sish tartibida: ME-XA-NI-ZA-TOR-LAR.",
+            "incorrect": "Yana bir bor qarang: ME $395$, XA $610$, NI $730$, ZA $785$, TOR $990$, LAR $2630$."
+          },
+          "solution": [
+            "ME $395$, XA $610$, NI $730$, ZA $785$, TOR $990$, LAR $2630$.",
+            "O‘sish tartibida: ME-XA-NI-ZA-TOR-LAR."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Qaysi kasb egalari qishloq xo‘jalik mashinalarini boshqaradi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e98764a82959d47138f54074baf324eac7278cae7e66b012a39a38a1d9848512"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«18 ni ayirish» amaliga teskari amal qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "18 ga ko‘paytirish"
+            },
+            {
+              "id": "o2",
+              "label": "18 ni qo‘shish"
+            },
+            {
+              "id": "o3",
+              "label": "18 ga bo‘lish"
+            },
+            {
+              "id": "o4",
+              "label": "18 ni ayirish"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 18 ni ayirib, keyin 18 ni qo‘shsak, boshlang‘ich son qaytadi.",
+            "incorrect": "Yana bir bor qarang: Ayirishning teskarisi qo‘shish."
+          },
+          "solution": [
+            "Ayirishning teskarisi qo‘shish.",
+            "18 ni ayirib, keyin 18 ni qo‘shsak, boshlang‘ich son qaytadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Teskari operatsiyalarni tanglang:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e98764a82959d47138f54074baf324eac7278cae7e66b012a39a38a1d9848512"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $(800 - t) : 3 = 37$.",
+          "answer": {
+            "type": "number",
+            "value": "689"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $t = 800 - 111 = 689$.",
+            "incorrect": "Yana bir bor qarang: $800 - t = 37 \\cdot 3 = 111$."
+          },
+          "solution": [
+            "$800 - t = 37 \\cdot 3 = 111$.",
+            "$t = 800 - 111 = 689$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "1ac9d6fdf3c885726385e49c132d243d4330970451f5949f9bdf379052eb2ae3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki o‘rmonchi ko‘l atrofidagi daraxtlarni bir tomonga qarab, har xil daraxtdan boshlab sanadi. Bir daraxtda qizil 20, ko‘k 6; boshqasida qizil 8, ko‘k 49 deb yozilgan. Ko‘l atrofida nechta daraxt bor?",
+          "figure": "p046-1",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Daraxtlar soni: $14 + 41 = 55$.",
+            "incorrect": "Yana bir bor qarang: Birinchi daraxtda qizil nomer ko‘kdan 14 ta katta: $20 - 6 = 14$."
+          },
+          "solution": [
+            "Birinchi daraxtda qizil nomer ko‘kdan 14 ta katta: $20 - 6 = 14$.",
+            "Ikkinchi daraxtda esa ko‘k nomer qizildan 41 ta katta: $49 - 8 = 41$. Sanoq aylana bo‘ylab qayta boshlangan.",
+            "Daraxtlar soni: $14 + 41 = 55$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Ko‘lning atrofida jami nechta daraxt"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "1ac9d6fdf3c885726385e49c132d243d4330970451f5949f9bdf379052eb2ae3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Amallar tartibiga rioya qilib hisoblang: $(26800 : 200 + 436) : 30$.",
+          "answer": {
+            "type": "number",
+            "value": "19"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $570 : 30 = 19$.",
+            "incorrect": "Yana bir bor qarang: $26800 : 200 = 134$."
+          },
+          "solution": [
+            "$26800 : 200 = 134$.",
+            "$134 + 436 = 570$.",
+            "$570 : 30 = 19$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Amallarning to‘g‘ri tartibiga rioya qilib hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "1ac9d6fdf3c885726385e49c132d243d4330970451f5949f9bdf379052eb2ae3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-14-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Olmazorning maydoni 240 800 m², u polizning maydonidan 20 baravar katta. Polizning maydoni necha m²?",
+          "figure": "p046-2",
+          "answer": {
+            "type": "number",
+            "value": "12040"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $240800 : 20 = 12040$ m².",
+            "incorrect": "Yana bir bor qarang: $240800 : 20 = 12040$ m²."
+          },
+          "solution": [
+            "$240800 : 20 = 12040$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "polizning maydonidan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "1ac9d6fdf3c885726385e49c132d243d4330970451f5949f9bdf379052eb2ae3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            44,
+            45,
+            46
+          ],
+          "page_text_sha256": [
+            "b8721d069ec277d51b37998778d08dd289aad9291b631e0ca3f6d5ba48600477",
+            "e98764a82959d47138f54074baf324eac7278cae7e66b012a39a38a1d9848512",
+            "1ac9d6fdf3c885726385e49c132d243d4330970451f5949f9bdf379052eb2ae3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p2-15-r1",
+      "sequence": 15,
+      "title": "Yakuniy dars: ko‘p xonali sonlarni bo‘lish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p047-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p047-1.webp",
+          "width": 968,
+          "height": 240
+        },
+        {
+          "id": "p047-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p047-2.webp",
+          "width": 968,
+          "height": 223
+        },
+        {
+          "id": "p048-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p048-1.webp",
+          "width": 945,
+          "height": 304
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yig‘indini songa bo‘lish",
+          "body": "Bir nechta to‘plamni teng bo‘lishda har birini alohida bo‘lib, natijalarni qo‘shish mumkin.\n\n$(400 + 150 + 350) : 5 = 80 + 30 + 70 = 180$ kg.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Yig‘indini songa bo‘lishni o‘rgandik."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "01c07375fcb20b6df88863f984fcd1094f4b54e68e295874b1529afd145f2d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qoldiqli bo‘lish masalalarda",
+          "body": "Masalada qoldiq — taqsimlashdan keyin ortib qolgan narsalar soni. U har doim bo‘luvchidan kichik.\n\n50 ta tugmani 8 tadan qadasak: $50 : 8 = 6$ (qoldiq 2) — 6 ta ko‘ylak, 2 ta tugma ortadi.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Nechta tugma ortib qoladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "01c07375fcb20b6df88863f984fcd1094f4b54e68e295874b1529afd145f2d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uch maydon",
+          "problem": "Birinchi maydondan 612 000 kg bug‘doy yig‘ildi, bu uchinchi maydondagidan 4 marta ko‘p. Ikkinchi maydondan birinchidagidan 3 marta kam yig‘ildi. Jami qancha?",
+          "steps": [
+            "Uchinchi maydon: $612000 : 4 = 153000$ kg.",
+            "Ikkinchi maydon: $612000 : 3 = 204000$ kg.",
+            "Jami: $612000 + 204000 + 153000 = 969000$ kg."
+          ],
+          "answer": "969 000 kg",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Hosilni yig‘ishda birinchi maydondan 612 000 kg"
+            }
+          ],
+          "figure": "p048-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7095fd7f151c6b073bfdb8be54184320c65562c3844e8353cb9140ceaebdd169"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$621120 : 30$",
+          "problem": "$621120 : 30$ ni burchakli usulda bajaring.",
+          "steps": [
+            "Bittadan 0 olib tashlaymiz: $62112 : 3$.",
+            "$6 : 3 = 2$; $2 < 3$ — 0; $21 : 3 = 7$; $1 < 3$ — 0; $12 : 3 = 4$.",
+            "Javob: $20704$."
+          ],
+          "answer": "20704",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Sonlarni burchakli bo‘ling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7095fd7f151c6b073bfdb8be54184320c65562c3844e8353cb9140ceaebdd169"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-15-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchta uy bekasi 1200 ta shaftolini teng bo‘lib olishi kerak. Har biriga nechtadan to‘g‘ri keladi?",
+          "answer": {
+            "type": "number",
+            "value": "400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1200 : 3 = 400$ ta.",
+            "incorrect": "Yana bir bor qarang: $1200 : 3 = 400$ ta."
+          },
+          "solution": [
+            "$1200 : 3 = 400$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Uchta uy bekasi bu mevalarni teng bo‘lib olishi kerak."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "01c07375fcb20b6df88863f984fcd1094f4b54e68e295874b1529afd145f2d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Beshta sotuvchi 400 kg, 150 kg va 350 kg sabzavotni teng bo‘lib oladi. Har biriga jami necha kilogramm to‘g‘ri keladi?",
+          "figure": "p047-2",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80 + 30 + 70 = 180$ kg.",
+            "incorrect": "Yana bir bor qarang: $400 : 5 = 80$, $150 : 5 = 30$, $350 : 5 = 70$."
+          },
+          "solution": [
+            "$400 : 5 = 80$, $150 : 5 = 30$, $350 : 5 = 70$.",
+            "$80 + 30 + 70 = 180$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Beshta sotuvchi bu sabzavotlarni bo‘lib olishi kerak."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "01c07375fcb20b6df88863f984fcd1094f4b54e68e295874b1529afd145f2d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-15-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Har bir o‘quvchiga 5 ta daftar kerak. 153 ta daftar nechta o‘quvchiga yetadi va nechta daftar ortadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "31 o‘quvchiga, 2 ta ortadi"
+            },
+            {
+              "id": "o2",
+              "label": "30 o‘quvchiga, 3 ta ortadi"
+            },
+            {
+              "id": "o3",
+              "label": "30 o‘quvchiga, 2 ta ortadi"
+            },
+            {
+              "id": "o4",
+              "label": "29 o‘quvchiga, 8 ta ortadi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshirish: $30 \\cdot 5 + 3 = 153$.",
+            "incorrect": "Yana bir bor qarang: $153 : 5 = 30$ (qoldiq 3)."
+          },
+          "solution": [
+            "$153 : 5 = 30$ (qoldiq 3).",
+            "Tekshirish: $30 \\cdot 5 + 3 = 153$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "153 ta daftar nechta o‘quvchiga yetadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "01c07375fcb20b6df88863f984fcd1094f4b54e68e295874b1529afd145f2d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-15-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "380 000 ta detalni 50 000 tadan yashiklarga joylashdi. Nechta yashik to‘ldi va nechta detal ortdi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "7 ta yashik, 3 000 detal ortdi"
+            },
+            {
+              "id": "o2",
+              "label": "7 ta yashik, 30 000 detal ortdi"
+            },
+            {
+              "id": "o3",
+              "label": "8 ta yashik, 0 detal ortdi"
+            },
+            {
+              "id": "o4",
+              "label": "76 ta yashik, 0 detal ortdi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qoldiq 3 o‘n minglik $= 30000$ detal.",
+            "incorrect": "Yana bir bor qarang: Ikkala sondan to‘rttadan 0 olib tashlaymiz: $38 : 5 = 7$ (qoldiq 3)."
+          },
+          "solution": [
+            "Ikkala sondan to‘rttadan 0 olib tashlaymiz: $38 : 5 = 7$ (qoldiq 3).",
+            "Qoldiq 3 o‘n minglik $= 30000$ detal."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "380 000 ta detalni 50 000 tadan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "01c07375fcb20b6df88863f984fcd1094f4b54e68e295874b1529afd145f2d67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$5614 : 7$ ni burchakli usulda bajaring.",
+          "answer": {
+            "type": "number",
+            "value": "802"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5614 : 7 = 802$.",
+            "incorrect": "Yana bir bor qarang: $56 : 7 = 8$; $1 < 7$ — bo‘linmaga 0; $14 : 7 = 2$."
+          },
+          "solution": [
+            "$56 : 7 = 8$; $1 < 7$ — bo‘linmaga 0; $14 : 7 = 2$.",
+            "$5614 : 7 = 802$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Sonlarni burchakli bo‘ling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7095fd7f151c6b073bfdb8be54184320c65562c3844e8353cb9140ceaebdd169"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-15-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$9480 : 60$ ni bajaring.",
+          "answer": {
+            "type": "number",
+            "value": "158"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9 : 6 = 1$ (q. 3); $34 : 6 = 5$ (q. 4); $48 : 6 = 8$. Javob: $158$.",
+            "incorrect": "Yana bir bor qarang: Bittadan 0 olib tashlaymiz: $948 : 6$."
+          },
+          "solution": [
+            "Bittadan 0 olib tashlaymiz: $948 : 6$.",
+            "$9 : 6 = 1$ (q. 3); $34 : 6 = 5$ (q. 4); $48 : 6 = 8$. Javob: $158$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Sonlarni burchakli bo‘ling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7095fd7f151c6b073bfdb8be54184320c65562c3844e8353cb9140ceaebdd169"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$133200 : 9$ ni bajaring.",
+          "answer": {
+            "type": "number",
+            "value": "14800"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolgan ikkita 0 ni bo‘linmaga yozamiz: $14800$.",
+            "incorrect": "Yana bir bor qarang: $13 : 9 = 1$ (q. 4); $43 : 9 = 4$ (q. 7); $72 : 9 = 8$."
+          },
+          "solution": [
+            "$13 : 9 = 1$ (q. 4); $43 : 9 = 4$ (q. 7); $72 : 9 = 8$.",
+            "Qolgan ikkita 0 ni bo‘linmaga yozamiz: $14800$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Sonlarni burchakli bo‘ling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7095fd7f151c6b073bfdb8be54184320c65562c3844e8353cb9140ceaebdd169"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-15-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi usta bir oyda 5 970 ta detal yasadi. Bu ikkinchi ustadan 2 baravar, uchinchi ustadan 3 baravar ko‘p. Uchala usta jami nechta detal yasagan?",
+          "answer": {
+            "type": "number",
+            "value": "10945"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $5970 + 2985 + 1990 = 10945$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi usta: $5970 : 2 = 2985$."
+          },
+          "solution": [
+            "Ikkinchi usta: $5970 : 2 = 2985$.",
+            "Uchinchi usta: $5970 : 3 = 1990$.",
+            "Jami: $5970 + 2985 + 1990 = 10945$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Birinchi usta bir oyda 5 970 ta detal yasabdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "7095fd7f151c6b073bfdb8be54184320c65562c3844e8353cb9140ceaebdd169"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            47,
+            48
+          ],
+          "page_text_sha256": [
+            "01c07375fcb20b6df88863f984fcd1094f4b54e68e295874b1529afd145f2d67",
+            "7095fd7f151c6b073bfdb8be54184320c65562c3844e8353cb9140ceaebdd169"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
