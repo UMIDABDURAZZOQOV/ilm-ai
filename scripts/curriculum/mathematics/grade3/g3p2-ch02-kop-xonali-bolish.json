@@ -2545,6 +2545,669 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-13-r1",
+      "sequence": 13,
+      "title": "Bo‘lishning geometrik ma’nosi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p041-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p041-1.webp",
+          "width": 418,
+          "height": 260
+        },
+        {
+          "id": "p041-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p041-2.webp",
+          "width": 706,
+          "height": 107
+        },
+        {
+          "id": "p041-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p041-3.webp",
+          "width": 834,
+          "height": 90
+        },
+        {
+          "id": "p041-4",
+          "kind": "image",
+          "src": "matematika-3-p2/p041-4.webp",
+          "width": 909,
+          "height": 107
+        },
+        {
+          "id": "p042-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p042-1.webp",
+          "width": 506,
+          "height": 259
+        },
+        {
+          "id": "p042-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p042-2.webp",
+          "width": 690,
+          "height": 104
+        },
+        {
+          "id": "p042-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p042-3.webp",
+          "width": 690,
+          "height": 98
+        },
+        {
+          "id": "p043-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p043-1.webp",
+          "width": 453,
+          "height": 173
+        },
+        {
+          "id": "p043-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p043-2.webp",
+          "width": 215,
+          "height": 279
+        },
+        {
+          "id": "p043-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p043-3.webp",
+          "width": 284,
+          "height": 287
+        },
+        {
+          "id": "p043-4",
+          "kind": "image",
+          "src": "matematika-3-p2/p043-4.webp",
+          "width": 700,
+          "height": 112
+        },
+        {
+          "id": "p043-5",
+          "kind": "image",
+          "src": "matematika-3-p2/p043-5.webp",
+          "width": 700,
+          "height": 107
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qoldiqli bo‘lish kesmada",
+          "body": "$a : b = c$ (qoldiq $r$) bo‘lsa, to‘liqsiz bo‘linma $c$ uzunligi $a$ bo‘lgan kesmaga uzunligi $b$ bo‘lgan kesma necha marta joylashishini ko‘rsatadi. Kesmaning qolgan qismi uzunligi aynan $r$ qoldiqqa teng.\n\nMasalan, $14 = 4 \\cdot 3 + 2$: 14 ga 4 uch marta joylashadi, 2 qoladi.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "to‘liqsiz bo‘linma a uzunlikdagi kesmaga necha marta b"
+            }
+          ],
+          "figures": [
+            "p042-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘linuvchini tiklash",
+          "body": "Bo‘linuvchi $=$ bo‘luvchi $\\cdot$ to‘liqsiz bo‘linma $+$ qoldiq.\n\nMasalan, 8 ga bo‘lganda to‘liqsiz bo‘linma 24, qoldiq 3 bo‘lsa: $x = 8 \\cdot 24 + 3 = 195$.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "qoldiq esa 3 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Guldonlar",
+          "problem": "Yo‘lakning uzunligi 300 m, har 40 metrda bitta guldon turadi. Oxirgi guldondan yo‘lak oxirigacha necha metr qoladi?",
+          "steps": [
+            "$300 : 40 = 7$ (qoldiq 20): 40 m lik bo‘lak 7 marta joylashadi.",
+            "Oxirgi guldon $7 \\cdot 40 = 280$ m da; qolgan qism $300 - 280 = 20$ m."
+          ],
+          "answer": "20 m",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Yo‘lakning uzunligi 300 m bo‘lib"
+            }
+          ],
+          "figure": "p041-4",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7753a5d677dfdae2d4b2ebed01f2361c7a60b7972c7d1c606adae2a1cd3bb727"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Naqsh",
+          "problem": "Rapportning uzunligi 3 m, devor uzunligi 73 m. Naqsh necha marta takrorlanadi va devorning qancha qismiga yetmay qoladi?",
+          "steps": [
+            "$73 : 3 = 24$ (qoldiq 1).",
+            "Naqsh 24 marta takrorlanadi, 1 m qismga yetmay qoladi."
+          ],
+          "answer": "24 marta, 1 m qoladi",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Agar devorning uzunligi 73 metr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7753a5d677dfdae2d4b2ebed01f2361c7a60b7972c7d1c606adae2a1cd3bb727"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-13-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi freziyalarni har bir guldastaga 5 tadan qo‘shilsa, nechta guldasta chiqadi?",
+          "figure": "p041-3",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $24 : 5 = 4$ (qoldiq 4): 4 ta guldasta chiqadi, 4 ta freziya ortadi.",
+            "incorrect": "Yana bir bor qarang: Rasmda 24 ta freziya bor."
+          },
+          "solution": [
+            "Rasmda 24 ta freziya bor.",
+            "$24 : 5 = 4$ (qoldiq 4): 4 ta guldasta chiqadi, 4 ta freziya ortadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Har bir guldastaga 5 tadan freziya"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7753a5d677dfdae2d4b2ebed01f2361c7a60b7972c7d1c606adae2a1cd3bb727"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Son nurida 0 dan boshlab 14 lik qadamlar 98 gacha boriladi, so‘ng 103 gacha yana bir oz qoladi. Bu qaysi bo‘lishni ko‘rsatadi?",
+          "figure": "p042-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$103 : 14 = 7$ (qoldiq 5)"
+            },
+            {
+              "id": "o2",
+              "label": "$103 : 7 = 14$ (qoldiq 5)"
+            },
+            {
+              "id": "o3",
+              "label": "$98 : 14 = 7$"
+            },
+            {
+              "id": "o4",
+              "label": "$103 : 14 = 8$ (qoldiq 1)"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolgan qism: $103 - 98 = 5$. Demak $103 : 14 = 7$ (qoldiq 5).",
+            "incorrect": "Yana bir bor qarang: 14 lik qadam 7 marta joylashadi: $14 \\cdot 7 = 98$."
+          },
+          "solution": [
+            "14 lik qadam 7 marta joylashadi: $14 \\cdot 7 = 98$.",
+            "Qolgan qism: $103 - 98 = 5$. Demak $103 : 14 = 7$ (qoldiq 5)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Rasm bo‘yicha, bo‘linuvchi, bo‘luvchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Son nurida 23 lik qadamlar 115 gacha boriladi va yana 7 qoladi. Bo‘linuvchi nechaga teng?",
+          "figure": "p042-3",
+          "answer": {
+            "type": "number",
+            "value": "122"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘linuvchi: $115 + 7 = 122$; $122 : 23 = 5$ (qoldiq 7).",
+            "incorrect": "Yana bir bor qarang: $23 \\cdot 5 = 115$."
+          },
+          "solution": [
+            "$23 \\cdot 5 = 115$.",
+            "Bo‘linuvchi: $115 + 7 = 122$; $122 : 23 = 5$ (qoldiq 7)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Rasm bo‘yicha, bo‘linuvchi, bo‘luvchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ansamblda 60 kishi bor. Ularni 3, 4, 6 va 8 ta teng guruhga bo‘lmoqchi. Qaysi holatda teng bo‘lishning iloji yo‘q?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "8 ta guruhga"
+            },
+            {
+              "id": "o2",
+              "label": "3 ta guruhga"
+            },
+            {
+              "id": "o3",
+              "label": "4 ta guruhga"
+            },
+            {
+              "id": "o4",
+              "label": "6 ta guruhga"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 : 8 = 7$ (qoldiq 4) — teng bo‘lib bo‘lmaydi.",
+            "incorrect": "Yana bir bor qarang: $60 : 3 = 20$, $60 : 4 = 15$, $60 : 6 = 10$ — qoldiqsiz."
+          },
+          "solution": [
+            "$60 : 3 = 20$, $60 : 4 = 15$, $60 : 6 = 10$ — qoldiqsiz.",
+            "$60 : 8 = 7$ (qoldiq 4) — teng bo‘lib bo‘lmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Qaysi holatda ansamblni teng guruhlarga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 ga bo‘lganda to‘liqsiz bo‘linma 132, qoldiq 5 bo‘lsa, $y$ sonini toping.",
+          "answer": {
+            "type": "number",
+            "value": "929"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $924 + 5 = 929$.",
+            "incorrect": "Yana bir bor qarang: $y = 7 \\cdot 132 + 5$."
+          },
+          "solution": [
+            "$y = 7 \\cdot 132 + 5$.",
+            "$924 + 5 = 929$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "7 ga bo‘lganda to‘liqsiz bo‘linma 132 ga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Palitrada 7 ta turli rang bor. 2 tadan rangni aralashtirib nechta turlicha yangi rang hosil qilish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + 5 + 4 + 3 + 2 + 1 = 21$.",
+            "incorrect": "Yana bir bor qarang: Birinchi rangni qolgan 6 tasi bilan, ikkinchisini qolgan 5 tasi bilan, ... juftlaymiz."
+          },
+          "solution": [
+            "Birinchi rangni qolgan 6 tasi bilan, ikkinchisini qolgan 5 tasi bilan, ... juftlaymiz.",
+            "$6 + 5 + 4 + 3 + 2 + 1 = 21$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Rassomning palitrasida 7 ta turli ranglar bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tasmadagi takrorlanuvchi bo‘lakning uzunligi 7 cm. 2 m tasmaga nechta butun nilufar sig‘adi?",
+          "figure": "p043-1",
+          "answer": {
+            "type": "number",
+            "value": "28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $200 : 7 = 28$ (qoldiq 4) — 28 ta butun nilufar.",
+            "incorrect": "Yana bir bor qarang: 2 m $= 200$ cm."
+          },
+          "solution": [
+            "2 m $= 200$ cm.",
+            "$200 : 7 = 28$ (qoldiq 4) — 28 ta butun nilufar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "2 m tasmaga nechta butun nilufar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "0a4d1e6573dfe0f9603cee2bafdd47603992129f9dafee27f3202835acb9176d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Son nurida 18 lik qadamlar 126 gacha boriladi, keyin 133 gacha yana bir oz qoladi. Bo‘linma va qoldiq qanday?",
+          "figure": "p043-4",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bo‘linma 7, qoldiq 6"
+            },
+            {
+              "id": "o2",
+              "label": "Bo‘linma 8, qoldiq 7"
+            },
+            {
+              "id": "o3",
+              "label": "Bo‘linma 6, qoldiq 25"
+            },
+            {
+              "id": "o4",
+              "label": "Bo‘linma 7, qoldiq 7"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $133 - 126 = 7$. Demak $133 : 18 = 7$ (qoldiq 7).",
+            "incorrect": "Yana bir bor qarang: $18 \\cdot 7 = 126$."
+          },
+          "solution": [
+            "$18 \\cdot 7 = 126$.",
+            "$133 - 126 = 7$. Demak $133 : 18 = 7$ (qoldiq 7)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Rasm bo‘yicha bo‘linuvchi, bo‘luvchi, bo‘linma va qoldiqni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "0a4d1e6573dfe0f9603cee2bafdd47603992129f9dafee27f3202835acb9176d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Son nurida 45 lik qadamlar 225 gacha boriladi va yana 13 qoladi. Bo‘linuvchi nechaga teng?",
+          "figure": "p043-5",
+          "answer": {
+            "type": "number",
+            "value": "238"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘linuvchi: $225 + 13 = 238$; $238 : 45 = 5$ (qoldiq 13).",
+            "incorrect": "Yana bir bor qarang: $45 \\cdot 5 = 225$."
+          },
+          "solution": [
+            "$45 \\cdot 5 = 225$.",
+            "Bo‘linuvchi: $225 + 13 = 238$; $238 : 45 = 5$ (qoldiq 13)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Rasm bo‘yicha bo‘linuvchi, bo‘luvchi, bo‘linma va qoldiqni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "0a4d1e6573dfe0f9603cee2bafdd47603992129f9dafee27f3202835acb9176d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-13-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 ga bo‘lganda to‘liqsiz bo‘linma 380, qoldiq 5 bo‘ladigan $x$ sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2665"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2660 + 5 = 2665$.",
+            "incorrect": "Yana bir bor qarang: $x = 7 \\cdot 380 + 5$."
+          },
+          "solution": [
+            "$x = 7 \\cdot 380 + 5$.",
+            "$2660 + 5 = 2665$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "7 ga bo‘lganda toliqsiz bo‘linma 380 chiqadigan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "0a4d1e6573dfe0f9603cee2bafdd47603992129f9dafee27f3202835acb9176d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            41,
+            42,
+            43
+          ],
+          "page_text_sha256": [
+            "7753a5d677dfdae2d4b2ebed01f2361c7a60b7972c7d1c606adae2a1cd3bb727",
+            "db18c589d68eb7585e9669e58cc6e26b6513112e02268db99fe0c8f97c6a363a",
+            "0a4d1e6573dfe0f9603cee2bafdd47603992129f9dafee27f3202835acb9176d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }

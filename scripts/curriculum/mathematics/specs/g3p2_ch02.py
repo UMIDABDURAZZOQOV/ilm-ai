@@ -282,4 +282,66 @@ lesson(
             40, "Bu xandaqning atrofini o‘rab chiqish uchun"),
     ],
 )
+
+# 52-mavzu ------------------------------------------------------------
+lesson(
+    "Bo‘lishning geometrik ma’nosi",
+    figures=B.figs(41, 42, 43),
+    cards=[
+        card("Qoldiqli bo‘lish kesmada",
+             "$a : b = c$ (qoldiq $r$) bo‘lsa, to‘liqsiz bo‘linma $c$ uzunligi $a$ bo‘lgan kesmaga uzunligi $b$ bo‘lgan kesma necha marta joylashishini ko‘rsatadi. "
+             "Kesmaning qolgan qismi uzunligi aynan $r$ qoldiqqa teng.\n\n"
+             "Masalan, $14 = 4 \\cdot 3 + 2$: 14 ga 4 uch marta joylashadi, 2 qoladi.",
+             42, "to‘liqsiz bo‘linma a uzunlikdagi kesmaga necha marta b", figs=[one(42, 1)]),
+        card("Bo‘linuvchini tiklash",
+             "Bo‘linuvchi $=$ bo‘luvchi $\\cdot$ to‘liqsiz bo‘linma $+$ qoldiq.\n\n"
+             "Masalan, 8 ga bo‘lganda to‘liqsiz bo‘linma 24, qoldiq 3 bo‘lsa: $x = 8 \\cdot 24 + 3 = 195$.",
+             42, "qoldiq esa 3 ga teng"),
+    ],
+    examples=[
+        ex("Guldonlar",
+           "Yo‘lakning uzunligi 300 m, har 40 metrda bitta guldon turadi. Oxirgi guldondan yo‘lak oxirigacha necha metr qoladi?",
+           ["$300 : 40 = 7$ (qoldiq 20): 40 m lik bo‘lak 7 marta joylashadi.", "Oxirgi guldon $7 \\cdot 40 = 280$ m da; qolgan qism $300 - 280 = 20$ m."],
+           "20 m", 41, "Yo‘lakning uzunligi 300 m bo‘lib", fig=one(41, 4)),
+        ex("Naqsh",
+           "Rapportning uzunligi 3 m, devor uzunligi 73 m. Naqsh necha marta takrorlanadi va devorning qancha qismiga yetmay qoladi?",
+           ["$73 : 3 = 24$ (qoldiq 1).", "Naqsh 24 marta takrorlanadi, 1 m qismga yetmay qoladi."],
+           "24 marta, 1 m qoladi", 41, "Agar devorning uzunligi 73 metr"),
+    ],
+    qs=[
+        num("Rasmdagi freziyalarni har bir guldastaga 5 tadan qo‘shilsa, nechta guldasta chiqadi?", "4",
+            ["Rasmda 24 ta freziya bor.", "$24 : 5 = 4$ (qoldiq 4): 4 ta guldasta chiqadi, 4 ta freziya ortadi."],
+            41, "Har bir guldastaga 5 tadan freziya", fig=one(41, 3)),
+        ch("Son nurida 0 dan boshlab 14 lik qadamlar 98 gacha boriladi, so‘ng 103 gacha yana bir oz qoladi. Bu qaysi bo‘lishni ko‘rsatadi?",
+           ["$103 : 14 = 7$ (qoldiq 5)", "$103 : 7 = 14$ (qoldiq 5)", "$98 : 14 = 7$", "$103 : 14 = 8$ (qoldiq 1)"],
+           ["14 lik qadam 7 marta joylashadi: $14 \\cdot 7 = 98$.", "Qolgan qism: $103 - 98 = 5$. Demak $103 : 14 = 7$ (qoldiq 5)."],
+           42, "Rasm bo‘yicha, bo‘linuvchi, bo‘luvchi", fig=one(42, 2)),
+        num("Son nurida 23 lik qadamlar 115 gacha boriladi va yana 7 qoladi. Bo‘linuvchi nechaga teng?", "122",
+            ["$23 \\cdot 5 = 115$.", "Bo‘linuvchi: $115 + 7 = 122$; $122 : 23 = 5$ (qoldiq 7)."],
+            42, "Rasm bo‘yicha, bo‘linuvchi, bo‘luvchi", fig=one(42, 3)),
+        ch("Ansamblda 60 kishi bor. Ularni 3, 4, 6 va 8 ta teng guruhga bo‘lmoqchi. Qaysi holatda teng bo‘lishning iloji yo‘q?",
+           ["8 ta guruhga", "3 ta guruhga", "4 ta guruhga", "6 ta guruhga"],
+           ["$60 : 3 = 20$, $60 : 4 = 15$, $60 : 6 = 10$ — qoldiqsiz.", "$60 : 8 = 7$ (qoldiq 4) — teng bo‘lib bo‘lmaydi."],
+           42, "Qaysi holatda ansamblni teng guruhlarga"),
+        num("7 ga bo‘lganda to‘liqsiz bo‘linma 132, qoldiq 5 bo‘lsa, $y$ sonini toping.", "929",
+            ["$y = 7 \\cdot 132 + 5$.", "$924 + 5 = 929$."],
+            42, "7 ga bo‘lganda to‘liqsiz bo‘linma 132 ga"),
+        num("Palitrada 7 ta turli rang bor. 2 tadan rangni aralashtirib nechta turlicha yangi rang hosil qilish mumkin?", "21",
+            ["Birinchi rangni qolgan 6 tasi bilan, ikkinchisini qolgan 5 tasi bilan, ... juftlaymiz.", "$6 + 5 + 4 + 3 + 2 + 1 = 21$."],
+            42, "Rassomning palitrasida 7 ta turli ranglar bor."),
+        num("Tasmadagi takrorlanuvchi bo‘lakning uzunligi 7 cm. 2 m tasmaga nechta butun nilufar sig‘adi?", "28",
+            ["2 m $= 200$ cm.", "$200 : 7 = 28$ (qoldiq 4) — 28 ta butun nilufar."],
+            43, "2 m tasmaga nechta butun nilufar", fig=one(43, 1)),
+        ch("Son nurida 18 lik qadamlar 126 gacha boriladi, keyin 133 gacha yana bir oz qoladi. Bo‘linma va qoldiq qanday?",
+           ["Bo‘linma 7, qoldiq 7", "Bo‘linma 7, qoldiq 6", "Bo‘linma 8, qoldiq 7", "Bo‘linma 6, qoldiq 25"],
+           ["$18 \\cdot 7 = 126$.", "$133 - 126 = 7$. Demak $133 : 18 = 7$ (qoldiq 7)."],
+           43, "Rasm bo‘yicha bo‘linuvchi, bo‘luvchi, bo‘linma va qoldiqni toping.", fig=one(43, 4)),
+        num("Son nurida 45 lik qadamlar 225 gacha boriladi va yana 13 qoladi. Bo‘linuvchi nechaga teng?", "238",
+            ["$45 \\cdot 5 = 225$.", "Bo‘linuvchi: $225 + 13 = 238$; $238 : 45 = 5$ (qoldiq 13)."],
+            43, "Rasm bo‘yicha bo‘linuvchi, bo‘luvchi, bo‘linma va qoldiqni toping.", fig=one(43, 5)),
+        num("7 ga bo‘lganda to‘liqsiz bo‘linma 380, qoldiq 5 bo‘ladigan $x$ sonni toping.", "2665",
+            ["$x = 7 \\cdot 380 + 5$.", "$2660 + 5 = 2665$."],
+            43, "7 ga bo‘lganda toliqsiz bo‘linma 380 chiqadigan"),
+    ],
+)
 finish()
