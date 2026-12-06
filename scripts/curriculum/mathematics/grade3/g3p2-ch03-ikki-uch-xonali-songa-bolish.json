@@ -4291,6 +4291,664 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-23-r1",
+      "sequence": 23,
+      "title": "Amaliy topshiriqlar: kalendar va vaqt",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p070-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p070-1.webp",
+          "width": 323,
+          "height": 262
+        },
+        {
+          "id": "p070-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p070-2.webp",
+          "width": 876,
+          "height": 167
+        },
+        {
+          "id": "p070-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p070-3.webp",
+          "width": 157,
+          "height": 148
+        },
+        {
+          "id": "p071-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p071-1.webp",
+          "width": 918,
+          "height": 104
+        },
+        {
+          "id": "p071-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p071-2.webp",
+          "width": 868,
+          "height": 129
+        }
+      ],
+      "cards": [
+        {
+          "title": "Vaqt birliklari",
+          "body": "1 yil = 365 kun (kabisa yilida 366 kun), 1 hafta = 7 kun, 1 sutka = 24 soat.\n\n1 soat = 60 minut, 1 minut = 60 sekund.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Soatlar, minutlar, sekundlar."
+            }
+          ],
+          "figures": [
+            "p070-1",
+            "p070-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "4556567051a82caaf8bfef8ff31c06e4412fe4f75ac94a9a6567b6f660379f60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kabisa yili",
+          "body": "Agar yil 4 ga karrali bo‘lsa, u 366 kunlik — kabisa yili bo‘ladi.\n\nLekin 100 ga karrali yil 365 kunlik, 400 ga karrali yil esa yana 366 kunlik bo‘ladi. Masalan, 1900 — oddiy yil, 2000 — kabisa yili.",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "agar yil 400 ga karrali"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rim raqamlari",
+          "body": "I = 1, V = 5, X = 10, L = 50, C = 100.\n\nKichik raqam kattasidan keyin kelsa qo‘shiladi: XI = 11, LX = 60. Oldin kelsa ayiriladi: IX = 9, XL = 40, XC = 90.",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Rim raqamlarini eslab, jadvalni"
+            }
+          ],
+          "figures": [
+            "p071-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Anvarning rejasi",
+          "problem": "Anvar yangi yildan boshlab har 2-kuni sport, har 3-kuni kitob, har 4-kuni shaxmat, har 5-kuni ingliz tili, har 6-kuni do‘stlari bilan uchrashuvni reja qildi. Hammasi birinchi marta qaysi kuni bir kunga to‘g‘ri keladi?",
+          "steps": [
+            "Kun raqami 2, 3, 4, 5 va 6 ga bo‘linishi kerak.",
+            "Bunday eng kichik son — 60: $60 : 4 = 15$, $60 : 5 = 12$, $60 : 6 = 10$.",
+            "Yanvarda 31, fevralda 28 kun: $31 + 28 = 59$, demak 60-kun — 1-mart. Kabisa yilida fevral 29 kun, 60-kun — 29-fevral."
+          ],
+          "answer": "60-kun: oddiy yilda 1-mart, kabisa yilida 29-fevral",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Anvar yangi yildan boshlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "742d5adf7a576f5991fee9616dafd6e029c0ac12193c0d42054a30ae8d9f1336"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtni taqqoslash",
+          "problem": "Taqqoslang: 197 minut va 3 soat 7 minut.",
+          "steps": [
+            "3 soat $= 3 \\cdot 60 = 180$ minut.",
+            "3 soat 7 minut $= 180 + 7 = 187$ minut.",
+            "$197 > 187$."
+          ],
+          "answer": "197 minut > 3 soat 7 minut",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "11. Taqqoslang. a) 197 minut"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "742d5adf7a576f5991fee9616dafd6e029c0ac12193c0d42054a30ae8d9f1336"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-23-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yilning qaysi faslida kunlar soni farq qilishi mumkin?",
+          "figure": "p070-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bahorda"
+            },
+            {
+              "id": "o2",
+              "label": "Yozda"
+            },
+            {
+              "id": "o3",
+              "label": "Kuzda"
+            },
+            {
+              "id": "o4",
+              "label": "Qishda"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Fevral oddiy yilda 28, kabisa yilida 29 kun, shuning uchun qishda 90 yoki 91 kun bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Qish — dekabr, yanvar, fevral."
+          },
+          "solution": [
+            "Qish — dekabr, yanvar, fevral.",
+            "Fevral oddiy yilda 28, kabisa yilida 29 kun, shuning uchun qishda 90 yoki 91 kun bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Har bir faslda necha kun bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "4556567051a82caaf8bfef8ff31c06e4412fe4f75ac94a9a6567b6f660379f60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir soatda necha sekund bor?",
+          "answer": {
+            "type": "number",
+            "value": "3600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 \\cdot 60 = 3600$ sekund.",
+            "incorrect": "Yana bir bor qarang: 1 soat = 60 minut, 1 minut = 60 sekund."
+          },
+          "solution": [
+            "1 soat = 60 minut, 1 minut = 60 sekund.",
+            "$60 \\cdot 60 = 3600$ sekund."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Bir soatda necha sekund bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "4556567051a82caaf8bfef8ff31c06e4412fe4f75ac94a9a6567b6f660379f60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir haftada necha soat bor?",
+          "answer": {
+            "type": "number",
+            "value": "168"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 24 = 168$ soat.",
+            "incorrect": "Yana bir bor qarang: 1 hafta = 7 sutka, 1 sutka = 24 soat."
+          },
+          "solution": [
+            "1 hafta = 7 sutka, 1 sutka = 24 soat.",
+            "$7 \\cdot 24 = 168$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Bir haftada necha soat bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "4556567051a82caaf8bfef8ff31c06e4412fe4f75ac94a9a6567b6f660379f60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "365 kunlik yilda necha to‘liq hafta bor?",
+          "answer": {
+            "type": "number",
+            "value": "52"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 52 ta to‘liq hafta va yana 1 kun.",
+            "incorrect": "Yana bir bor qarang: $365 : 7 = 52$ (qoldiq 1)."
+          },
+          "solution": [
+            "$365 : 7 = 52$ (qoldiq 1).",
+            "52 ta to‘liq hafta va yana 1 kun."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "e) Bir yilda necha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "4556567051a82caaf8bfef8ff31c06e4412fe4f75ac94a9a6567b6f660379f60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bir yilda 527 040 minut bor. Bu yil kabisa yilimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yo‘q, unda 365 kun bor"
+            },
+            {
+              "id": "o2",
+              "label": "Ha, unda 366 kun bor"
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘q, unda 364 kun bor"
+            },
+            {
+              "id": "o4",
+              "label": "Aniqlab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $527040 : 1440 = 366$ kun — kabisa yili.",
+            "incorrect": "Yana bir bor qarang: Bir sutkada $24 \\cdot 60 = 1440$ minut."
+          },
+          "solution": [
+            "Bir sutkada $24 \\cdot 60 = 1440$ minut.",
+            "$527040 : 1440 = 366$ kun — kabisa yili."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Bir yilda 527 040 minut bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "830, 1700, 1800, 2000, 2022, 2056, 2300, 3000 yillaridan qaysilari kabisa yili?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1700, 1800 va 2000"
+            },
+            {
+              "id": "o2",
+              "label": "2000, 2300 va 3000"
+            },
+            {
+              "id": "o3",
+              "label": "2022 va 2056"
+            },
+            {
+              "id": "o4",
+              "label": "2000 va 2056"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2000 — 400 ga karrali, 2056 — 4 ga karrali va 100 ga karrali emas. Ikkalasi kabisa yili.",
+            "incorrect": "Yana bir bor qarang: 830, 2022 — 4 ga karrali emas. 1700, 1800, 2300, 3000 — 100 ga karrali, lekin 400 ga emas: 365 kunlik."
+          },
+          "solution": [
+            "830, 2022 — 4 ga karrali emas. 1700, 1800, 2300, 3000 — 100 ga karrali, lekin 400 ga emas: 365 kunlik.",
+            "2000 — 400 ga karrali, 2056 — 4 ga karrali va 100 ga karrali emas. Ikkalasi kabisa yili."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Bulardan qaysilari kabisa yili ekanini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "40 soni rim raqamlarida qanday yoziladi?",
+          "figure": "p071-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "LX"
+            },
+            {
+              "id": "o2",
+              "label": "XXXX"
+            },
+            {
+              "id": "o3",
+              "label": "IL"
+            },
+            {
+              "id": "o4",
+              "label": "XL"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! X raqami L dan oldin kelsa ayiriladi: $50 - 10 = 40$, ya’ni XL.",
+            "incorrect": "Yana bir bor qarang: L = 50, X = 10."
+          },
+          "solution": [
+            "L = 50, X = 10.",
+            "X raqami L dan oldin kelsa ayiriladi: $50 - 10 = 40$, ya’ni XL."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Rim raqamlarini eslab, jadvalni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Arab raqamlariga o‘tkazib hisoblang: XC + LXXIX.",
+          "figure": "p071-2",
+          "answer": {
+            "type": "number",
+            "value": "169"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $90 + 79 = 169$.",
+            "incorrect": "Yana bir bor qarang: XC = 90, LXXIX = 79."
+          },
+          "solution": [
+            "XC = 90, LXXIX = 79.",
+            "$90 + 79 = 169$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "7. Arab raqamlariga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Arab raqamlariga o‘tkazib hisoblang: CCC − CLXI.",
+          "answer": {
+            "type": "number",
+            "value": "139"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $300 - 161 = 139$.",
+            "incorrect": "Yana bir bor qarang: CCC = 300, CLXI = 161."
+          },
+          "solution": [
+            "CCC = 300, CLXI = 161.",
+            "$300 - 161 = 139$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "7. Arab raqamlariga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-23-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalda 24 ta yil bor: 2214, 2020, 1771, 1660, 2000, 1630, 1729, 2737, 1232, 2100, 1939, 2500, 2608, 1231, 3000, 2212, 2272, 1940, 1396, 4000, 3174, 1800, 2487, 2857. Ulardan nechtasi kabisa yili?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qoladi: $14 - 4 = 10$ ta kabisa yili.",
+            "incorrect": "Yana bir bor qarang: 4 ga karralilar: 2020, 1660, 2000, 1232, 2100, 2500, 2608, 3000, 2212, 2272, 1940, 1396, 4000, 1800."
+          },
+          "solution": [
+            "4 ga karralilar: 2020, 1660, 2000, 1232, 2100, 2500, 2608, 3000, 2212, 2272, 1940, 1396, 4000, 1800.",
+            "2100, 2500, 3000, 1800 — 100 ga karrali, 400 ga emas: kabisa emas.",
+            "Qoladi: $14 - 4 = 10$ ta kabisa yili."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Jadvaldan barcha kabisa yillarini topib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "742d5adf7a576f5991fee9616dafd6e029c0ac12193c0d42054a30ae8d9f1336"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            70,
+            71,
+            72
+          ],
+          "page_text_sha256": [
+            "4556567051a82caaf8bfef8ff31c06e4412fe4f75ac94a9a6567b6f660379f60",
+            "bcaa28d3b84571149220bf623be5846af8e2f29938f4937836180bcb868715a4",
+            "742d5adf7a576f5991fee9616dafd6e029c0ac12193c0d42054a30ae8d9f1336"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
