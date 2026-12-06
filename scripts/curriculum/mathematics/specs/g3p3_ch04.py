@@ -80,4 +80,68 @@ lesson(
            65, "Aylananing markazidan o‘tib, uning ikkita nuqtasini", fig=one(65, 3)),
     ],
 )
+# 90-mavzu ------------------------------------------------------------
+lesson(
+    "Aylana yasash",
+    figures=B.figs(68, 69, 70),
+    cards=[
+        card("Sirkul bilan aylana yasash",
+             "1) Aylananing markazi bo‘lgan nuqta belgilanadi.\n"
+             "2) Sirkulning ignali uchi bilan qalamli uchi orasidagi masofa radiusga teng qilib ochiladi.\n"
+             "3) Sirkul holatini o‘zgartirmay, ignali uchi markazga qo‘yiladi va qalamli uchi bilan aylana chiziladi.",
+             68, "Aylana sirkul yordamida yasaladi", figs=[one(68, 3), one(68, 1)]),
+        card("Qo‘lda va sirkulda",
+             "Qo‘lda chizilgan aylana sirkulda chizilganiga to‘liq ustma-ust tushmaydi: aylananing barcha nuqtalari markazdan bir xil masofada bo‘lishi kerak.\n\n"
+             "Aylanaga markazdan bir nechta radius o‘tkazilsa, ular aylanani shuncha bo‘lakka bo‘ladi: 3 ta radius — 3 bo‘lak, 6 ta radius — 6 bo‘lak.",
+             69, "qo‘lda chizgan aylana bilan sirkulda", figs=[one(69, 1), one(70, 1)]),
+        card("Shakllar",
+             "Ko‘pburchakning tomonlari kesmalardan iborat va u yopiq. Uchburchak, kvadrat, beshburchak, oltiburchak — ko‘pburchaklar.\n\n"
+             "Aylana — yopiq egri chiziq, unda burchak yo‘q.",
+             68, "Ushbu shakllar orasidan", figs=[one(68, 2)]),
+    ],
+    examples=[
+        ex("Qulay usulda",
+           "Qulay usulda hisoblang: $459 + 819 + 541$ va $8 \\cdot 426 \\cdot 125$.",
+           ["$459 + 541 = 1000$, $1000 + 819 = 1819$.", "$8 \\cdot 125 = 1000$, $1000 \\cdot 426 = 426000$."],
+           "1 819 va 426 000", 69, "Qulay usulda hisoblang"),
+        ex("Katakchalar",
+           "Katakchalarga mos sonlarni yozing: $481 + \\square = 491$, $900 - \\square = 899$, $518 \\cdot \\square = 0$, $972 : \\square = 1$.",
+           ["$491 - 481 = 10$; $900 - 899 = 1$.", "Songa 0 ni ko‘paytirsak 0 chiqadi; son o‘ziga bo‘linsa 1 chiqadi."],
+           "10; 1; 0; 972", 70, "Katakchalarga shunday sonlar yozingki"),
+    ],
+    qs=[
+        ch("Rasmdagi shakllar orasida nechta ko‘pburchak bor?",
+           ["5 ta", "3 ta", "7 ta", "9 ta"],
+           ["Ko‘pburchaklar: uchburchak, ikkita kvadrat, oltiburchak, beshburchak.",
+            "Yurak, aylana, kesma va to‘lqinsimon chiziq ko‘pburchak emas. Demak, 5 ta."],
+           68, "ko‘pburchaklarni; d) to‘g‘ri to‘rtburchaklarni", fig=one(68, 2)),
+        num("Bir markazdan ikki aylana chizildi: birining radiusi 5 cm, ikkinchisiniki undan 20 mm kichik. Ikkinchi aylananing radiusi necha santimetr?", "3",
+            ["20 mm $= 2$ cm.", "$5 - 2 = 3$ cm."],
+            68, "ikkinchisining radiusi esa undan 20 mm kichik"),
+        num("Radiusi 4 cm bo‘lgan aylanada 3 ta radius o‘tkazildi. Ular aylanani nechta bo‘lakka bo‘ladi?", "3",
+            ["Har ikki qo‘shni radius orasida bitta bo‘lak hosil bo‘ladi.", "3 ta radius — 3 ta bo‘lak."],
+            69, "Bu radiuslar aylanani nechta bo‘lakka bo‘ladi?"),
+        num("Qulay usulda hisoblang: $583 + 186 + 417 + 114$.", "1300",
+            ["$583 + 417 = 1000$, $186 + 114 = 300$.", "$1000 + 300 = 1300$."],
+            69, "Qulay usulda hisoblang"),
+        num("Qulay usulda hisoblang: $56 \\cdot 5 \\cdot 2 \\cdot 4 \\cdot 25$.", "56000",
+            ["$5 \\cdot 2 = 10$, $4 \\cdot 25 = 100$.", "$56 \\cdot 10 \\cdot 100 = 56000$."],
+            69, "Qulay usulda hisoblang"),
+        num("Mehmonxonaga 18 ta shar ilindi. Bu yo‘lakdagidan 7 ta kam, Azizaning xonasidagidan 5 ta ko‘p. Uyga jami nechta shar ilingan?", "56",
+            ["Yo‘lakda: $18 + 7 = 25$ ta.", "Azizaning xonasida: $18 - 5 = 13$ ta.", "$18 + 25 + 13 = 56$ ta."],
+            69, "U mehmonxonaga 18 ta shar ildi"),
+        num("Har bir sovg‘ada $x$ ta konfet bor. 80 ta sovg‘aga 960 ta konfet ketdi. $x$ = ?", "12",
+            ["Tenglama: $x \\cdot 80 = 960$.", "$x = 960 : 80 = 12$. Tekshirish: $12 \\cdot 80 = 960$."],
+            70, "hamma sovg‘alarga 960 ta konfet"),
+        num("Qizlar 270 ta, o‘g‘il bolalar $y$ ta tabriknoma tayyorlashdi, jami 420 ta. $y$ = ?", "150",
+            ["Tenglama: $270 + y = 420$.", "$y = 420 - 270 = 150$."],
+            70, "Jami 420 ta tabriknoma"),
+        num("Tenglamani yeching: $x \\cdot 3 = 201 \\cdot 20$. $x$ = ?", "1340",
+            ["$201 \\cdot 20 = 4020$.", "$x = 4020 : 3 = 1340$. Tekshirish: $1340 \\cdot 3 = 4020$."],
+            70, "Tenglamalarni tekshirishlar bilan yeching"),
+        num("Tenglamani yeching: $y : 30 = 521 + 427$. $y$ = ?", "28440",
+            ["$521 + 427 = 948$.", "$y = 948 \\cdot 30 = 28440$. Tekshirish: $28440 : 30 = 948$."],
+            70, "Tenglamalarni tekshirishlar bilan yeching"),
+    ],
+)
 finish()
