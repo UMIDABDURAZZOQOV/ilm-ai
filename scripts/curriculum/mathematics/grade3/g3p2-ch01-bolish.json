@@ -1948,6 +1948,663 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-04-r1",
+      "sequence": 4,
+      "title": "Qoldiqli bo‘lish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p014-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p014-1.webp",
+          "width": 423,
+          "height": 274
+        },
+        {
+          "id": "p014-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p014-2.webp",
+          "width": 876,
+          "height": 59
+        },
+        {
+          "id": "p015-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p015-1.webp",
+          "width": 904,
+          "height": 81
+        },
+        {
+          "id": "p015-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p015-2.webp",
+          "width": 131,
+          "height": 134
+        },
+        {
+          "id": "p015-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p015-3.webp",
+          "width": 90,
+          "height": 126
+        },
+        {
+          "id": "p016-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p016-1.webp",
+          "width": 718,
+          "height": 251
+        },
+        {
+          "id": "p016-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p016-2.webp",
+          "width": 715,
+          "height": 198
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qoldiqli bo‘lish algoritmi",
+          "body": "1) Bo‘linuvchidan katta bo‘lmagan va bo‘luvchiga bo‘linadigan eng katta sonni toping.\n\n2) Shu sonni bo‘luvchiga bo‘lib, to‘liqsiz bo‘linmani toping.\n\n3) Bo‘linuvchidan shu sonni ayiring — qoldiq chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Bo‘linuvchidagi bo‘luvchiga bo‘linadigan eng katta sonni toping"
+            }
+          ],
+          "figures": [
+            "p014-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "23887cf8b7da0dd9fc05d240a897d02ff769d2f06b0f555d33b772125254b90d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qoldiqli bo‘lishni tekshirish",
+          "body": "Bo‘luvchini to‘liqsiz bo‘linmaga ko‘paytirib, qoldiqni qo‘shsak, bo‘linuvchi chiqadi.\n\n$21 : 4 = 5$ (qoldiq 1), chunki $4 \\cdot 5 + 1 = 21$.",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "bo‘luvchini bo‘linmaga ko‘paytirib, qoldiqni qo‘shish bilan tekshirib"
+            }
+          ],
+          "figures": [
+            "p015-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qoldiq bo‘luvchidan kichik",
+          "body": "Qoldiq har doim bo‘luvchidan kichik bo‘ladi. Masalan, 8 ga bo‘lganda qoldiq 0 dan 7 gacha bo‘lishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "31 : 8 = 3 (qoldiq - 7)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "23887cf8b7da0dd9fc05d240a897d02ff769d2f06b0f555d33b772125254b90d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "31 ni 8 ga bo‘lamiz",
+          "problem": "$31 : 8$ ni algoritm bo‘yicha bajaring.",
+          "steps": [
+            "31 dan katta bo‘lmagan va 8 ga bo‘linadigan eng katta son — 24.",
+            "$24 : 8 = 3$.",
+            "$31 - 24 = 7$ — qoldiq."
+          ],
+          "answer": "3 (qoldiq 7)",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "31 : 8 = 3 (qoldiq - 7)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "23887cf8b7da0dd9fc05d240a897d02ff769d2f06b0f555d33b772125254b90d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "73 : 8",
+          "problem": "$73 : 8$ ni bajaring va tekshiring.",
+          "steps": [
+            "73 dan katta bo‘lmagan, 8 ga bo‘linadigan eng katta son — 72.",
+            "$72 : 8 = 9$, $73 - 72 = 1$.",
+            "Tekshirish: $8 \\cdot 9 + 1 = 73$."
+          ],
+          "answer": "9 (qoldiq 1)",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Qoldiqli bo‘linadigan sonni yozib oling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-04-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi 11 ta detalni tokar qutilarga 4 tadan joylayapti. Nechta detal ortib qoladi?",
+          "figure": "p014-2",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $11 - 8 = 3$ — $11 : 4 = 2$ (qoldiq 3).",
+            "incorrect": "Yana bir bor qarang: 4 tadan 2 ta quti to‘ladi: $4 \\cdot 2 = 8$."
+          },
+          "solution": [
+            "4 tadan 2 ta quti to‘ladi: $4 \\cdot 2 = 8$.",
+            "$11 - 8 = 3$ — $11 : 4 = 2$ (qoldiq 3)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "har bir qutiga 4 tadan joylayapti"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "23887cf8b7da0dd9fc05d240a897d02ff769d2f06b0f555d33b772125254b90d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "28 dan katta bo‘lmagan, 5 ga bo‘linadigan eng katta son qaysi va $28 : 5$ da qanday qoldiq qoladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "30, qoldiq 2"
+            },
+            {
+              "id": "o2",
+              "label": "20, qoldiq 8"
+            },
+            {
+              "id": "o3",
+              "label": "25, qoldiq 2"
+            },
+            {
+              "id": "o4",
+              "label": "25, qoldiq 3"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28 - 25 = 3$ — qoldiq.",
+            "incorrect": "Yana bir bor qarang: 5 ga bo‘linadigan sonlar: 20, 25, 30. 28 dan katta bo‘lmagani — 25."
+          },
+          "solution": [
+            "5 ga bo‘linadigan sonlar: 20, 25, 30. 28 dan katta bo‘lmagani — 25.",
+            "$28 - 25 = 3$ — qoldiq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "28 dan katta bo‘lmagan, 5 ga bo‘linadigan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "23887cf8b7da0dd9fc05d240a897d02ff769d2f06b0f555d33b772125254b90d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "76 dan katta bo‘lmagan, 9 ga bo‘linadigan eng katta sonni toping. $76 : 9$ da qoldiq nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $76 - 72 = 4$ — $76 : 9 = 8$ (qoldiq 4).",
+            "incorrect": "Yana bir bor qarang: 9 ga bo‘linadigan eng katta son — 72 ($9 \\cdot 8$)."
+          },
+          "solution": [
+            "9 ga bo‘linadigan eng katta son — 72 ($9 \\cdot 8$).",
+            "$76 - 72 = 4$ — $76 : 9 = 8$ (qoldiq 4)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "76 dan katta bo‘lmagan, 9 ga bo‘linadigan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "23887cf8b7da0dd9fc05d240a897d02ff769d2f06b0f555d33b772125254b90d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$65 : 7$ ni bajaring. Qaysi javob to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "8 (qoldiq 9)"
+            },
+            {
+              "id": "o2",
+              "label": "9 (qoldiq 2)"
+            },
+            {
+              "id": "o3",
+              "label": "9 (qoldiq 1)"
+            },
+            {
+              "id": "o4",
+              "label": "10 (qoldiq 5)"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshirish: $7 \\cdot 9 + 2 = 65$.",
+            "incorrect": "Yana bir bor qarang: $7 \\cdot 9 = 63$, $65 - 63 = 2$."
+          },
+          "solution": [
+            "$7 \\cdot 9 = 63$, $65 - 63 = 2$.",
+            "Tekshirish: $7 \\cdot 9 + 2 = 65$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Qoldiqli bo‘lishni bajarib, keyin uni tekshirib ko‘ring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qoldiqli bo‘lishda bo‘luvchi 9, to‘liqsiz bo‘linma 4, qoldiq 3. Bo‘linuvchi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "39"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qoldiqni qo‘shamiz: $36 + 3 = 39$.",
+            "incorrect": "Yana bir bor qarang: Bo‘luvchini bo‘linmaga ko‘paytiramiz: $9 \\cdot 4 = 36$."
+          },
+          "solution": [
+            "Bo‘luvchini bo‘linmaga ko‘paytiramiz: $9 \\cdot 4 = 36$.",
+            "Qoldiqni qo‘shamiz: $36 + 3 = 39$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "bo‘luvchini bo‘linmaga ko‘paytirib, qoldiqni qo‘shish bilan tekshirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bitta o‘yinchoqni yig‘ish uchun 6 ta vint kerak. Ustaning qutisida 50 ta vint bor. 3 ta o‘yinchoqni yig‘gandan keyin nechta vint qoladi?",
+          "figure": "p015-2",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50 - 18 = 32$ ta vint qoladi.",
+            "incorrect": "Yana bir bor qarang: 3 ta o‘yinchoqqa: $6 \\cdot 3 = 18$ ta vint."
+          },
+          "solution": [
+            "3 ta o‘yinchoqqa: $6 \\cdot 3 = 18$ ta vint.",
+            "$50 - 18 = 32$ ta vint qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Ustaning qutisida 50 ta vint bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kichik tokchaga 4 ta, katta tokchaga 7 ta burama mix kerak. 4 ta kichik va 2 ta katta tokcha o‘rnatish uchun nechta burama mix kerak?",
+          "figure": "p015-3",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16 + 14 = 30$ ta.",
+            "incorrect": "Yana bir bor qarang: Kichik tokchalarga: $4 \\cdot 4 = 16$."
+          },
+          "solution": [
+            "Kichik tokchalarga: $4 \\cdot 4 = 16$.",
+            "Katta tokchalarga: $7 \\cdot 2 = 14$.",
+            "$16 + 14 = 30$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "4 ta kichik, 2 ta katta tokcha o‘rnatish uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ifodaning qiymatini toping: $8100 : 9 - 153$.",
+          "answer": {
+            "type": "number",
+            "value": "747"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyin ayirish: $900 - 153 = 747$.",
+            "incorrect": "Yana bir bor qarang: Avval bo‘lish: $8100 : 9 = 900$."
+          },
+          "solution": [
+            "Avval bo‘lish: $8100 : 9 = 900$.",
+            "Keyin ayirish: $900 - 153 = 747$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Maxsus dastgohda metall yoki yog‘ochdan detallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Amallar tartibiga rioya qilib hisoblang: $920750 - 400 \\cdot (450 : 90 + 789) + 62 \\cdot (225 + 175)$.",
+          "answer": {
+            "type": "number",
+            "value": "627950"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $920750 - 317600 = 603150$; $603150 + 24800 = 627950$.",
+            "incorrect": "Yana bir bor qarang: Qavslar: $450 : 90 = 5$, $5 + 789 = 794$; $225 + 175 = 400$."
+          },
+          "solution": [
+            "Qavslar: $450 : 90 = 5$, $5 + 789 = 794$; $225 + 175 = 400$.",
+            "Ko‘paytirish: $400 \\cdot 794 = 317600$; $62 \\cdot 400 = 24800$.",
+            "$920750 - 317600 = 603150$; $603150 + 24800 = 627950$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Amallar tartibiga rioya qilib, misollarni yechsangiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "28f29f54c5cb0dfbf06dfbf720b00a328611ab4031ab61ac4c36057395a58fc9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-04-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmda tomonlari 8 dm va 6 dm bo‘lgan to‘g‘ri to‘rtburchak hamda tomoni 7 dm bo‘lgan kvadrat shaklidagi metall bor. Qaysi birining yuzi kattaroq?",
+          "figure": "p016-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "To‘g‘ri to‘rtburchakniki: $48$ dm²"
+            },
+            {
+              "id": "o2",
+              "label": "Kvadratniki: $49$ dm²"
+            },
+            {
+              "id": "o3",
+              "label": "Yuzlari teng"
+            },
+            {
+              "id": "o4",
+              "label": "Kvadratniki: $28$ dm²"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $49 > 48$.",
+            "incorrect": "Yana bir bor qarang: To‘g‘ri to‘rtburchak: $8 \\cdot 6 = 48$ dm²."
+          },
+          "solution": [
+            "To‘g‘ri to‘rtburchak: $8 \\cdot 6 = 48$ dm².",
+            "Kvadrat: $7 \\cdot 7 = 49$ dm².",
+            "$49 > 48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Yoyilgan metalining yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "28f29f54c5cb0dfbf06dfbf720b00a328611ab4031ab61ac4c36057395a58fc9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            14,
+            15,
+            16
+          ],
+          "page_text_sha256": [
+            "23887cf8b7da0dd9fc05d240a897d02ff769d2f06b0f555d33b772125254b90d",
+            "cbc73402b83205389347da9416264ad5a64f048ffdbec8528ea28af2e7b8b600",
+            "28f29f54c5cb0dfbf06dfbf720b00a328611ab4031ab61ac4c36057395a58fc9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
