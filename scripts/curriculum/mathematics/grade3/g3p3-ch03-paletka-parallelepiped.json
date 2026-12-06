@@ -1933,6 +1933,574 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-18-r1",
+      "sequence": 18,
+      "title": "Kub qirralari uzunliklari yig‘indisi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p055-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p055-1.webp",
+          "width": 417,
+          "height": 237
+        },
+        {
+          "id": "p055-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p055-2.webp",
+          "width": 876,
+          "height": 176
+        },
+        {
+          "id": "p055-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p055-3.webp",
+          "width": 267,
+          "height": 240
+        },
+        {
+          "id": "p056-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p056-1.webp",
+          "width": 178,
+          "height": 178
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kub qirralari yig‘indisi",
+          "body": "Kub 12 ta bir xil qirradan iborat. Qirra uzunligi $a$ bo‘lsa, barcha qirralari uzunliklari yig‘indisi:\n\n$$L = a \\cdot 12$$\n\nMasalan, qirrasi 15 cm bo‘lgan kubga $15 \\cdot 12 = 180$ cm sim ketadi.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kub 12 ta bir xil qirradan iborat"
+            }
+          ],
+          "figures": [
+            "p055-3",
+            "p055-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qirrani topish",
+          "body": "Qirralar yig‘indisi ma’lum bo‘lsa, qirra uzunligi bo‘lish bilan topiladi:\n\n$$a = L : 12$$\n\nQirralari bir xil kubga ko‘proq sim ketishi uchun uning qirrasi uzunroq bo‘lishi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "qaysi kubga ko‘proq sim ketganini"
+            }
+          ],
+          "figures": [
+            "p055-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Haykal nomi",
+          "problem": "Hisoblang: $5593 + 638 - 4 \\cdot (378 - 296) \\cdot 13$. Harflar amallar ustida: M ($+$), O (birinchi $-$), L (birinchi $\\cdot$), A (qavs ichidagi $-$), A (ikkinchi $\\cdot$). Harflarni amallar tartibida yozing.",
+          "steps": [
+            "1) qavs: $378 - 296 = 82$ (A); 2) $4 \\cdot 82 = 328$ (L); 3) $328 \\cdot 13 = 4264$ (A).",
+            "4) $5593 + 638 = 6231$ (M); 5) $6231 - 4264 = 1967$ (O).",
+            "Harflar: A-L-A-M-O."
+          ],
+          "answer": "ALAMO haykali, 1967-yilda o‘rnatilgan",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "haykalning nomini bilib olasiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Amallar tartibi",
+          "problem": "Hisoblang: $1321 + (1600 - 500 \\cdot 255 : 100) \\cdot 809$.",
+          "steps": [
+            "Qavs ichida: $500 \\cdot 255 = 127500$, $127500 : 100 = 1275$, $1600 - 1275 = 325$.",
+            "$325 \\cdot 809 = 262925$.",
+            "$1321 + 262925 = 264246$."
+          ],
+          "answer": "264 246",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Amallar tartibiga rioya qilgan holda hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-18-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Simdan qirrasi 15 cm bo‘lgan kub yasash kerak. Necha santimetr sim kerak?",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 \\cdot 12 = 180$ cm.",
+            "incorrect": "Yana bir bor qarang: Kubning 12 ta qirrasi bor."
+          },
+          "solution": [
+            "Kubning 12 ta qirrasi bor.",
+            "$15 \\cdot 12 = 180$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Simdan tomoni 15 cm bo‘lgan kub yasash kerak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kub yasash uchun 540 dm sim ketdi. Kub qirrasi necha detsimetr?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $540 : 12 = 45$ dm.",
+            "incorrect": "Yana bir bor qarang: $a = L : 12$."
+          },
+          "solution": [
+            "$a = L : 12$.",
+            "$540 : 12 = 45$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kub yasash uchun 540 dm sim ketdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uzunligi 180 cm simdan qirrasi 12 cm bo‘lgan kub yasaldi. Necha santimetr sim ortib qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180 - 144 = 36$ cm.",
+            "incorrect": "Yana bir bor qarang: Kubga ketgan sim: $12 \\cdot 12 = 144$ cm."
+          },
+          "solution": [
+            "Kubga ketgan sim: $12 \\cdot 12 = 144$ cm.",
+            "$180 - 144 = 36$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Qancha sim ortib qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub qirrasi 16 cm. Uning qirralari uzunliklari yig‘indisi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "192"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16 \\cdot 12 = 192$ cm.",
+            "incorrect": "Yana bir bor qarang: $L = a \\cdot 12$."
+          },
+          "solution": [
+            "$L = a \\cdot 12$.",
+            "$16 \\cdot 12 = 192$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kub qirrasining uzunligi 16 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qirrasi 16 cm bo‘lgan kubning har bir qirrasi 3 cm ga uzaytirildi. Qirralar yig‘indisi necha santimetrga ortadi?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekshirish: $19 \\cdot 12 = 228$, $228 - 192 = 36$ cm.",
+            "incorrect": "Yana bir bor qarang: 12 ta qirraning har biri 3 cm ga uzaydi: $3 \\cdot 12 = 36$ cm."
+          },
+          "solution": [
+            "12 ta qirraning har biri 3 cm ga uzaydi: $3 \\cdot 12 = 36$ cm.",
+            "Tekshirish: $19 \\cdot 12 = 228$, $228 - 192 = 36$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "har bir qirrasini 3 cm ga uzaytirsak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi kubning barcha qirralari uzunliklari yig‘indisi 144 cm. AB qirrasi necha santimetr?",
+          "figure": "p056-1",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $144 : 12 = 12$ cm.",
+            "incorrect": "Yana bir bor qarang: Kubning 12 ta teng qirrasi bor (AB, BD, DL, LA, PT, TK, KC, CP, AP, BT, DK, LC)."
+          },
+          "solution": [
+            "Kubning 12 ta teng qirrasi bor (AB, BD, DL, LA, PT, TK, KC, CP, AP, BT, DK, LC).",
+            "$144 : 12 = 12$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "yig‘indisi 144 cm bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $12 \\cdot x = 34 \\cdot 42$. $x$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "119"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 1428 : 12 = 119$. Tekshirish: $12 \\cdot 119 = 1428$.",
+            "incorrect": "Yana bir bor qarang: $34 \\cdot 42 = 1428$."
+          },
+          "solution": [
+            "$34 \\cdot 42 = 1428$.",
+            "$x = 1428 : 12 = 119$. Tekshirish: $12 \\cdot 119 = 1428$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Tenglamalarni tekshirishlar bilan yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $t \\cdot 12 = 72000 : 60$. $t$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $t = 1200 : 12 = 100$. Tekshirish: $100 \\cdot 12 = 1200$.",
+            "incorrect": "Yana bir bor qarang: $72000 : 60 = 1200$."
+          },
+          "solution": [
+            "$72000 : 60 = 1200$.",
+            "$t = 1200 : 12 = 100$. Tekshirish: $100 \\cdot 12 = 1200$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Tenglamalarni tekshirishlar bilan yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ko‘rgazmada 63 ta rassomning asarlari bor. Rassomlarning uchdan bir qismi 5 tadan, qolganlari 2 tadan asar olib keldi. Jami nechta asar?",
+          "answer": {
+            "type": "number",
+            "value": "189"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $105 + 84 = 189$ ta.",
+            "incorrect": "Yana bir bor qarang: $63 : 3 = 21$ rassom, $21 \\cdot 5 = 105$ asar."
+          },
+          "solution": [
+            "$63 : 3 = 21$ rassom, $21 \\cdot 5 = 105$ asar.",
+            "$63 - 21 = 42$ rassom, $42 \\cdot 2 = 84$ asar.",
+            "$105 + 84 = 189$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "63 ta mashhur rassomning asarlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-18-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 14 cm 3 mm ... 143 cm",
+          "options": [
+            {
+              "id": "o1",
+              "label": "<"
+            },
+            {
+              "id": "o2",
+              "label": ">"
+            },
+            {
+              "id": "o3",
+              "label": "="
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 143 cm $= 1430$ mm, demak $143$ mm $< 1430$ mm.",
+            "incorrect": "Yana bir bor qarang: 14 cm 3 mm $= 143$ mm."
+          },
+          "solution": [
+            "14 cm 3 mm $= 143$ mm.",
+            "143 cm $= 1430$ mm, demak $143$ mm $< 1430$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "14 cm 3 mm □ 143 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            55,
+            56
+          ],
+          "page_text_sha256": [
+            "bb28b0030bca494f00fb95cbf5f5be0e451d1d51ac2a75df0713a8a475af24fe",
+            "b947bf1cc64cc8b6f929d771ce9dbae307dfca7d7521dab1cb6fb649a063a451"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
