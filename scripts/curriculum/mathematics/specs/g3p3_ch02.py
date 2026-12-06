@@ -255,4 +255,63 @@ lesson(
             34, "Sxema bo‘yicha masala o‘ylab", fig=one(34, 2)),
     ],
 )
+
+# 79-mavzu ------------------------------------------------------------
+lesson(
+    "Hajm birliklari",
+    figures=B.figs(35, 36, 37),
+    cards=[
+        card("Hajm nima?",
+             "Shaklning hajmi — hajmli shakl ichiga sig‘adigan o‘lchov kublari soni.\n\n"
+             "O‘lchov birligi sifatida tomoni 1 mm, 1 cm, 1 dm bo‘lgan kublar olinadi. Ularning hajmi 1 mm³, 1 cm³, 1 dm³ deb belgilanadi.",
+             35, "Shaklning hajmi - bu hajmli", figs=[one(35, 1), one(35, 2), one(35, 3)]),
+        card("Hajm birliklarining bog‘lanishi",
+             "Bir qatorda 10 ta kubik — 10 cm³, bir qatlamda 100 cm³, 10 ta qatlam — tomoni 1 dm li kub: 1 dm³ $= 1000$ cm³.\n\n"
+             "1 cm³ $= 1000$ mm³, 1 m³ $= 1000$ dm³. Qo‘shni birliklar 1000 marta farq qiladi.",
+             36, "1 cm3 10 cm3 100 cm3", figs=[one(36, 1), one(36, 2), one(35, 4)]),
+    ],
+    examples=[
+        ex("Taxtalar bloki",
+           "Har bir blokning pastki qatorida 6 tadan taxta, blokda 9 tadan shunday qator bor. Bitta blokda va 7 ta blokda nechta taxta bor?",
+           ["Bitta blok: $6 \\cdot 9 = 54$ ta.", "7 ta blok: $7 \\cdot 54 = 378$ ta."],
+           "54 ta va 378 ta", 36, "Har bir blokning pastki qatorida", fig=one(36, 3)),
+        ex("Algoritm bo‘yicha",
+           "$x$ ga 2693 qo‘shiladi. Natija 3000 dan katta bo‘lsa, 1548 ayiriladi, aks holda 271 qo‘shiladi. $x$: 378 (O), 317 (X), 174 (K), 110 (P), 329 (L), 121 (O). Javoblarni o‘sish tartibida joylashtiring.",
+           ["378 → 3071 → 1523; 317 → 3010 → 1462; 329 → 3022 → 1474.", "174 → 2867 → 3138; 110 → 2803 → 3074; 121 → 2814 → 3085.", "O‘sish tartibida: 1462 X, 1474 L, 1523 O, 3074 P, 3085 O, 3138 K."],
+           "XLOPOK", 37, "Amallarni algoritm bo‘yicha bajaring.", fig=one(37, 1)),
+    ],
+    qs=[
+        num("5 dm³ necha kub millimetr bo‘ladi?", "5000000",
+            ["1 dm³ $= 1000$ cm³ $= 1000000$ mm³.", "$5 \\cdot 1000000 = 5000000$ mm³."],
+            36, "Ko‘rsatilgan o‘lchov birliklarida yozing."),
+        ch("4 dm³ necha kub santimetr?",
+           ["4000 cm³", "400 cm³", "40 cm³", "40 000 cm³"],
+           ["1 dm³ $= 1000$ cm³.", "$4 \\cdot 1000 = 4000$ cm³."],
+           36, "Ko‘rsatilgan o‘lchov birliklarida yozing."),
+        num("Kub millimetrlarda hisoblang: 1 cm³ 124 mm³ + 8 cm³ 3 mm³ − 5 cm³ 420 mm³.", "3707",
+            ["$1124 + 8003 = 9127$ mm³.", "$9127 - 5420 = 3707$ mm³."],
+            36, "Qulay o‘lchov birligiga keltirib"),
+        num("Kub santimetrlarda hisoblang: 16 dm³ 308 cm³ : 6 + 1 235 cm³.", "3953",
+            ["$16308 : 6 = 2718$ cm³.", "$2718 + 1235 = 3953$ cm³."],
+            36, "Qulay o‘lchov birligiga keltirib"),
+        num("Kub detsimetrlarda hisoblang: (2 m³ − 1 m³ 7 dm³) : 3.", "331",
+            ["$2000 - 1007 = 993$ dm³.", "$993 : 3 = 331$ dm³."],
+            36, "Qulay o‘lchov birligiga keltirib"),
+        num("Solning yo‘li chizmada to‘rt bo‘lakdan iborat: 1 cm 6 mm, 7 cm 5 mm, 7 cm 1 mm, 6 cm 8 mm. Chiziqning uzunligi necha millimetr?", "230",
+            ["Millimetrlarda: $16 + 75 + 71 + 68$.", "$= 230$ mm $= 23$ cm."],
+            37, "Chizmadagi chiziq uzunligi qanday?", fig=one(37, 2)),
+        num("Chizmadagi 1 cm 2 km yo‘lga to‘g‘ri keladi, chiziq 23 cm. Sol necha kilometr yo‘l bosgan?", "46",
+            ["Har santimetr — 2 km.", "$23 \\cdot 2 = 46$ km."],
+            37, "Sol qanday masofani bosib", fig=one(37, 2)),
+        num("Beshta bir xil o‘ramda varaqlar teng. Har biridan 60 tadan varaq olingach, oldin ikkita o‘ramda qancha bo‘lsa, shuncha qoldi. Dastlab har bir o‘ramda necha varaq bo‘lgan?", "100",
+            ["Olingan varaqlar: $5 \\cdot 60 = 300$ ta — bu uchta o‘ramga teng (5 dan 2 qoldi).", "Bir o‘ram: $300 : 3 = 100$ varaq."],
+            37, "Dastlab har bir o‘ramda necha varaqdan"),
+        num("Kub millimetrlarda hisoblang: 6 cm³ 176 mm³ · 20.", "123520",
+            ["6 cm³ 176 mm³ $= 6176$ mm³.", "$6176 \\cdot 20 = 123520$ mm³."],
+            37, "Eng kichik hajm birligiga keltirib"),
+        num("Yupqa qog‘oz o‘ramida 200 varaq, qalin o‘ramda undan 300 varaq ko‘p. 7 ta yupqa va 4 ta qalin o‘ramda jami necha varaq bor?", "3400",
+            ["Qalin o‘ram: $200 + 300 = 500$ varaq.", "$7 \\cdot 200 + 4 \\cdot 500 = 1400 + 2000 = 3400$ varaq."],
+            37, "Xonada 7 ta yupqa va 4 ta"),
+    ],
+)
 finish()
