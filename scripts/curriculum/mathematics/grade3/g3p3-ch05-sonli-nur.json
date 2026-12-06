@@ -651,6 +651,634 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-31-r1",
+      "sequence": 31,
+      "title": "Perpendikular to‘g‘ri chiziqlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p090-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p090-1.webp",
+          "width": 473,
+          "height": 215
+        },
+        {
+          "id": "p090-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p090-2.webp",
+          "width": 326,
+          "height": 264
+        },
+        {
+          "id": "p091-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p091-1.webp",
+          "width": 770,
+          "height": 165
+        },
+        {
+          "id": "p091-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p091-2.webp",
+          "width": 340,
+          "height": 229
+        }
+      ],
+      "cards": [
+        {
+          "title": "Perpendikular to‘g‘ri chiziqlar",
+          "body": "Agar to‘g‘ri chiziqlar to‘g‘ri burchak ostida kesishsa, ular perpendikular to‘g‘ri chiziqlar deb ataladi.\n\nQog‘ozni o‘rtasidan ikki marta buklab yoysak, bukish chiziqlari to‘g‘ri burchak ostida kesishadi — ular perpendikular.",
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "to‘g‘ri burchak ostida kesishsa"
+            }
+          ],
+          "figures": [
+            "p090-2",
+            "p090-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "f85a5e82f34633db3a561c54a8f8097ee525145c08d56a136c127aed96739048"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘g‘ri to‘rtburchakda",
+          "body": "To‘g‘ri to‘rtburchakning qarama-qarshi tomonlari parallel, qo‘shni tomonlari esa perpendikular: barcha burchaklari to‘g‘ri.\n\nABCD da: AB va CD, BC va AD — parallel; AB va BC — perpendikular.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Rasmdan parallel va perpendikular chiziqlarni toping"
+            }
+          ],
+          "figures": [
+            "p091-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "868191111ce908c357284d75cd29b3e1bdfad7ec0f2825468b25e6fce85f7f69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Musiqiy atama",
+          "problem": "Hisoblang: $532 - (1092 - 336) : 4 + 26 \\cdot 41$. Javoblar: A 1066, I 189, O 1409, P 756, V 1036, L 1257, N 343, R 1136. Harflarni amallar tartibida yozing.",
+          "steps": [
+            "Qavs: $1092 - 336 = 756$ (P).",
+            "$756 : 4 = 189$ (I), $26 \\cdot 41 = 1066$ (A).",
+            "$532 - 189 = 343$ (N), $343 + 1066 = 1409$ (O). So‘z: P-I-A-N-O."
+          ],
+          "answer": "PIANO — musiqada sekin, past ovozda ijro etish",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "musiqiy atama yashiringan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "f6a7dd784e88c1e2b7e4d4aafcd92ba615b923576e58c5d6e151ff36fa563ef6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ifodani tiklash",
+          "problem": "O‘quvchilar ifodani hisoblab, quyidagi amallarni bajarishdi: $229 - 152$, $687 : 3$, $879 - 192$. Ular qanday tartibda bajarilgan? Ifodani tiklang.",
+          "steps": [
+            "$879 - 192 = 687$ — birinchi amal (687 keyingi amalda bor).",
+            "$687 : 3 = 229$ — ikkinchi, $229 - 152 = 77$ — uchinchi.",
+            "Ifoda: $(879 - 192) : 3 - 152 = 77$."
+          ],
+          "answer": "$(879 - 192) : 3 - 152 = 77$",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Ular bu amallarni qanday tartibda bajarishgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "868191111ce908c357284d75cd29b3e1bdfad7ec0f2825468b25e6fce85f7f69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-31-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hech qachon kesishmaydigan to‘g‘ri chiziqlar qanday ataladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Perpendikular"
+            },
+            {
+              "id": "o2",
+              "label": "Parallel"
+            },
+            {
+              "id": "o3",
+              "label": "Kesishuvchi"
+            },
+            {
+              "id": "o4",
+              "label": "Siniq"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har qancha davom ettirilsa ham kesishmaydigan to‘g‘ri chiziqlar — parallel.",
+            "incorrect": "Yana bir bor qarang: Har qancha davom ettirilsa ham kesishmaydigan to‘g‘ri chiziqlar — parallel."
+          },
+          "solution": [
+            "Har qancha davom ettirilsa ham kesishmaydigan to‘g‘ri chiziqlar — parallel."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Hech qachon kesishmaydigan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "f85a5e82f34633db3a561c54a8f8097ee525145c08d56a136c127aed96739048"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qog‘oz o‘rtasidan ikki marta buklanib yoyildi. Bukish chiziqlari qanday burchak ostida kesishadi?",
+          "figure": "p090-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘tkir burchak ostida"
+            },
+            {
+              "id": "o2",
+              "label": "O‘tmas burchak ostida"
+            },
+            {
+              "id": "o3",
+              "label": "Kesishmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "To‘g‘ri burchak ostida"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shuning uchun ular to‘g‘ri burchak ostida kesishadi — perpendikular.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi buklash birinchi bukish chizig‘ini ustma-ust tushiradi."
+          },
+          "solution": [
+            "Ikkinchi buklash birinchi bukish chizig‘ini ustma-ust tushiradi.",
+            "Shuning uchun ular to‘g‘ri burchak ostida kesishadi — perpendikular."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Ular qanday burchak ostida kesishdi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "f85a5e82f34633db3a561c54a8f8097ee525145c08d56a136c127aed96739048"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "ABCD to‘g‘ri to‘rtburchakda AB tomonga qaysi tomon parallel?",
+          "figure": "p091-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "BC"
+            },
+            {
+              "id": "o2",
+              "label": "CD"
+            },
+            {
+              "id": "o3",
+              "label": "AD"
+            },
+            {
+              "id": "o4",
+              "label": "Hech qaysi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘g‘ri to‘rtburchakning qarama-qarshi tomonlari parallel.",
+            "incorrect": "Yana bir bor qarang: AB va CD — qarama-qarshi tomonlar."
+          },
+          "solution": [
+            "AB va CD — qarama-qarshi tomonlar.",
+            "To‘g‘ri to‘rtburchakning qarama-qarshi tomonlari parallel."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Rasmdan parallel va perpendikular chiziqlarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "868191111ce908c357284d75cd29b3e1bdfad7ec0f2825468b25e6fce85f7f69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "ABCD to‘g‘ri to‘rtburchakda qaysi tomonlar perpendikular?",
+          "figure": "p091-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "AB va CD"
+            },
+            {
+              "id": "o2",
+              "label": "BC va AD"
+            },
+            {
+              "id": "o3",
+              "label": "Hech qaysi"
+            },
+            {
+              "id": "o4",
+              "label": "AB va BC"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! AB va BC B uchida to‘g‘ri burchak ostida kesishadi.",
+            "incorrect": "Yana bir bor qarang: Qo‘shni tomonlar to‘g‘ri burchak hosil qiladi."
+          },
+          "solution": [
+            "Qo‘shni tomonlar to‘g‘ri burchak hosil qiladi.",
+            "AB va BC B uchida to‘g‘ri burchak ostida kesishadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Rasmdan parallel va perpendikular chiziqlarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "868191111ce908c357284d75cd29b3e1bdfad7ec0f2825468b25e6fce85f7f69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchak ichiga radiusi 2 cm bo‘lgan 6 ta doira (3 ta 2 qatorda) zich joylashtirilgan. To‘g‘ri to‘rtburchakning perimetri necha santimetr?",
+          "figure": "p091-2",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P = (12 + 8) \\cdot 2 = 40$ cm.",
+            "incorrect": "Yana bir bor qarang: Diametr $2 \\cdot 2 = 4$ cm."
+          },
+          "solution": [
+            "Diametr $2 \\cdot 2 = 4$ cm.",
+            "Bo‘yi $3 \\cdot 4 = 12$ cm, eni $2 \\cdot 4 = 8$ cm.",
+            "$P = (12 + 8) \\cdot 2 = 40$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "tomonlari va perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "868191111ce908c357284d75cd29b3e1bdfad7ec0f2825468b25e6fce85f7f69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tanlovda 75 kishi: uchdan bir qismi musiqa maktabida o‘qiydi, qolganlari havaskor. Havaskorlar professionallardan necha marta ko‘p?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50 : 25 = 2$ marta.",
+            "incorrect": "Yana bir bor qarang: Professional: $75 : 3 = 25$ kishi."
+          },
+          "solution": [
+            "Professional: $75 : 3 = 25$ kishi.",
+            "Havaskor: $75 - 25 = 50$ kishi.",
+            "$50 : 25 = 2$ marta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "havaskorlar professional qo‘shiqchilardan necha marta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "868191111ce908c357284d75cd29b3e1bdfad7ec0f2825468b25e6fce85f7f69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a = 567$, $b = 198$ bo‘lsa, $2 \\cdot a + 3 \\cdot b$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1728"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1134 + 594 = 1728$.",
+            "incorrect": "Yana bir bor qarang: $2 \\cdot 567 = 1134$, $3 \\cdot 198 = 594$."
+          },
+          "solution": [
+            "$2 \\cdot 567 = 1134$, $3 \\cdot 198 = 594$.",
+            "$1134 + 594 = 1728$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "ifodalarning qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "f6a7dd784e88c1e2b7e4d4aafcd92ba615b923576e58c5d6e151ff36fa563ef6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a = 567$, $b = 198$, $c = 738$ bo‘lsa, $(a + b + c) : 9$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "167"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1503 : 9 = 167$.",
+            "incorrect": "Yana bir bor qarang: $567 + 198 + 738 = 1503$."
+          },
+          "solution": [
+            "$567 + 198 + 738 = 1503$.",
+            "$1503 : 9 = 167$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "ifodalarning qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "f6a7dd784e88c1e2b7e4d4aafcd92ba615b923576e58c5d6e151ff36fa563ef6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $2 \\cdot x + 234478 = 618324$. $x$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "191923"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 383846 : 2 = 191923$.",
+            "incorrect": "Yana bir bor qarang: $2 \\cdot x = 618324 - 234478 = 383846$."
+          },
+          "solution": [
+            "$2 \\cdot x = 618324 - 234478 = 383846$.",
+            "$x = 383846 : 2 = 191923$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "f6a7dd784e88c1e2b7e4d4aafcd92ba615b923576e58c5d6e151ff36fa563ef6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-31-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $300000 - y \\cdot 7 = 28687$. $y$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "38759"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 271313 : 7 = 38759$.",
+            "incorrect": "Yana bir bor qarang: $y \\cdot 7 = 300000 - 28687 = 271313$."
+          },
+          "solution": [
+            "$y \\cdot 7 = 300000 - 28687 = 271313$.",
+            "$y = 271313 : 7 = 38759$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "f6a7dd784e88c1e2b7e4d4aafcd92ba615b923576e58c5d6e151ff36fa563ef6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            90,
+            91,
+            92
+          ],
+          "page_text_sha256": [
+            "f85a5e82f34633db3a561c54a8f8097ee525145c08d56a136c127aed96739048",
+            "868191111ce908c357284d75cd29b3e1bdfad7ec0f2825468b25e6fce85f7f69",
+            "f6a7dd784e88c1e2b7e4d4aafcd92ba615b923576e58c5d6e151ff36fa563ef6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
