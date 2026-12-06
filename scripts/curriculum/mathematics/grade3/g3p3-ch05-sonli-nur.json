@@ -1910,6 +1910,657 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-33-r1",
+      "sequence": 33,
+      "title": "Koordinata nuri yordamida taqqoslash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p096-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p096-1.webp",
+          "width": 423,
+          "height": 237
+        },
+        {
+          "id": "p096-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p096-2.webp",
+          "width": 890,
+          "height": 223
+        },
+        {
+          "id": "p096-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p096-3.webp",
+          "width": 834,
+          "height": 78
+        },
+        {
+          "id": "p096-4",
+          "kind": "image",
+          "src": "matematika-3-p3/p096-4.webp",
+          "width": 960,
+          "height": 167
+        },
+        {
+          "id": "p097-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p097-1.webp",
+          "width": 820,
+          "height": 146
+        },
+        {
+          "id": "p097-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p097-2.webp",
+          "width": 440,
+          "height": 173
+        },
+        {
+          "id": "p098-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p098-1.webp",
+          "width": 701,
+          "height": 256
+        }
+      ],
+      "cards": [
+        {
+          "title": "Taqqoslash",
+          "body": "Nuqtaning koordinatasi — nurning boshidan shu nuqtagacha bo‘lgan masofa. Koordinatasi kichikroq nuqta sonli nurda koordinatasi kattaroq nuqtadan chaproqda yotadi.\n\nMasalan, A(3) nuqta B(7) nuqtadan chapda, chunki $3 < 7$.",
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Koordinatasi kichikroq nuqta"
+            }
+          ],
+          "figures": [
+            "p097-1",
+            "p096-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "3dad5ea1eba26eec5666ea74b6637f4a58f0bc585d4827c2759c0b60d9d15a25"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘linish qiymati",
+          "body": "Ko‘pincha koordinata nurida hamma natural sonlar belgilanmaydi. Ko‘proq sonlarni joylashtirish uchun bitta bo‘linma bir nechta birlikka teng qilib olinadi.\n\nBo‘linish qiymati — qo‘shni shtrixlar orasidagi farq: 0, 4, 8, 12, … nurida u 4 ga teng.",
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "hamma natural sonlar ham belgilanavermaydi"
+            }
+          ],
+          "figures": [
+            "p096-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "c9c724aa37a226b710e0a1499f17ec4b92e960032a60d5874d7c76ea724d5957"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sehrli kvadrat",
+          "problem": "Kataklarga 6, 11, 5, 12, 10, 9 sonlarini shunday joylashtiringki, har bir qator, ustun va diagonal yig‘indisi bir xil bo‘lsin. Berilgan: chap-yuqorida 7, markazda 8, o‘rta qatorning o‘ngida 4.",
+          "steps": [
+            "Sehrli yig‘indi markazdagi sonning 3 baravari: $8 \\cdot 3 = 24$.",
+            "O‘rta qator: $24 - 8 - 4 = 12$. Diagonal: $24 - 7 - 8 = 9$ (o‘ng-past). Chap ustun: $24 - 7 - 12 = 5$.",
+            "Ikkinchi diagonal: $24 - 8 - 5 = 11$ (o‘ng-yuqori); yuqori o‘rta $24 - 7 - 11 = 6$; past o‘rta $24 - 5 - 9 = 10$."
+          ],
+          "answer": "7 6 11 / 12 8 4 / 5 10 9",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "sehrli kvadratlar hosil bo‘lsin"
+            }
+          ],
+          "figure": "p098-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "31776db3dda91f597b0ff1e28aa7de12d93e7be5dbea1a336c7997d0374a8d96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Poyezd",
+          "problem": "Poyezdda 11 o‘rinli 2 ta, 26 o‘rinli 2 ta va 36 o‘rinli 4 ta vagon bor. Jami necha kishi sig‘adi?",
+          "steps": [
+            "$11 \\cdot 2 = 22$, $26 \\cdot 2 = 52$, $36 \\cdot 4 = 144$.",
+            "$22 + 52 + 144 = 218$."
+          ],
+          "answer": "218 kishi",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "Bu poyezdga jami necha kishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "31776db3dda91f597b0ff1e28aa7de12d93e7be5dbea1a336c7997d0374a8d96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-33-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tokchadagi maketlar koordinata nurida 2, 4, 7 va 9 nuqtalarda turibdi. 0 dan eng uzoqdagi maketning koordinatasi qaysi?",
+          "figure": "p096-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "9"
+            },
+            {
+              "id": "o2",
+              "label": "7"
+            },
+            {
+              "id": "o3",
+              "label": "4"
+            },
+            {
+              "id": "o4",
+              "label": "2"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng katta koordinata 9 — u noldan eng uzoqda.",
+            "incorrect": "Yana bir bor qarang: Koordinata — noldan masofa."
+          },
+          "solution": [
+            "Koordinata — noldan masofa.",
+            "Eng katta koordinata 9 — u noldan eng uzoqda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Qaysi maket 0 dan eng uzoqda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "c9c724aa37a226b710e0a1499f17ec4b92e960032a60d5874d7c76ea724d5957"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qizil nurda 0, 6, 12, 18, … yozilgan. Bo‘linish qiymati nimaga teng?",
+          "figure": "p096-4",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 - 0 = 6$.",
+            "incorrect": "Yana bir bor qarang: Qo‘shni shtrixlar: 0 va 6, 6 va 12."
+          },
+          "solution": [
+            "Qo‘shni shtrixlar: 0 va 6, 6 va 12.",
+            "$6 - 0 = 6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "bo‘linish qiymati nimaga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "c9c724aa37a226b710e0a1499f17ec4b92e960032a60d5874d7c76ea724d5957"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yashil nurda 0 dan 12 gacha 4 ta teng bo‘linma bor. Bo‘linish qiymati nimaga teng?",
+          "figure": "p096-4",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 : 4 = 3$.",
+            "incorrect": "Yana bir bor qarang: 0 dan 12 gacha 4 ta bo‘linma."
+          },
+          "solution": [
+            "0 dan 12 gacha 4 ta bo‘linma.",
+            "$12 : 4 = 3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "bo‘linish qiymati nimaga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "c9c724aa37a226b710e0a1499f17ec4b92e960032a60d5874d7c76ea724d5957"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "M(2933) va P(293) nuqtalardan qaysi biri sonli nurda chaproqda yotadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "M"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkalasi bir joyda"
+            },
+            {
+              "id": "o3",
+              "label": "Aniqlab bo‘lmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "P"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $293 < 2933$, demak P chaproqda.",
+            "incorrect": "Yana bir bor qarang: Koordinatasi kichikroq nuqta chaproqda."
+          },
+          "solution": [
+            "Koordinatasi kichikroq nuqta chaproqda.",
+            "$293 < 2933$, demak P chaproqda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "qaysi nuqta chaproqda yotishini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "3dad5ea1eba26eec5666ea74b6637f4a58f0bc585d4827c2759c0b60d9d15a25"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A((1728 − 28 · (96 − 45)) : 100) va B(400 − 320 : (56 − 48) − 349). Qaysi nuqta chaproqda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "B"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkalasi bir joyda"
+            },
+            {
+              "id": "o3",
+              "label": "Aniqlab bo‘lmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "A"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 < 11$ — A chaproqda.",
+            "incorrect": "Yana bir bor qarang: A: $96 - 45 = 51$, $28 \\cdot 51 = 1428$, $1728 - 1428 = 300$, $300 : 100 = 3$."
+          },
+          "solution": [
+            "A: $96 - 45 = 51$, $28 \\cdot 51 = 1428$, $1728 - 1428 = 300$, $300 : 100 = 3$.",
+            "B: $56 - 48 = 8$, $320 : 8 = 40$, $400 - 40 - 349 = 11$.",
+            "$3 < 11$ — A chaproqda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Qaysi nuqta chaproqda yotadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "3dad5ea1eba26eec5666ea74b6637f4a58f0bc585d4827c2759c0b60d9d15a25"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Xaritada yo‘l 4 cm 5 mm, 3 cm 2 mm va 4 cm 1 mm. Xaritadagi 1 cm amalda 20 km. Aziza amalda necha kilometr yurgan?",
+          "figure": "p097-2",
+          "answer": {
+            "type": "number",
+            "value": "236"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $118 \\cdot 2 = 236$ km.",
+            "incorrect": "Yana bir bor qarang: Xaritada: $45 + 32 + 41 = 118$ mm $= 11$ cm 8 mm."
+          },
+          "solution": [
+            "Xaritada: $45 + 32 + 41 = 118$ mm $= 11$ cm 8 mm.",
+            "1 mm amalda $20 : 10 = 2$ km.",
+            "$118 \\cdot 2 = 236$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "amalda 20 km ga mos keladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "3dad5ea1eba26eec5666ea74b6637f4a58f0bc585d4827c2759c0b60d9d15a25"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Xaritadagi 1 cm amalda 20 km bo‘lsa, 1 mm amalda necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "2000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20$ km $: 10 = 2$ km $= 2000$ m.",
+            "incorrect": "Yana bir bor qarang: 1 cm $= 10$ mm."
+          },
+          "solution": [
+            "1 cm $= 10$ mm.",
+            "$20$ km $: 10 = 2$ km $= 2000$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "1 millimetr yo‘l amalda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "3dad5ea1eba26eec5666ea74b6637f4a58f0bc585d4827c2759c0b60d9d15a25"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Toshkentdan Termizga samolyotda 1 h 40 min, avtomobilda 8 h 20 min. Samolyot necha marta tez yetib boradi?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $500 : 100 = 5$ marta.",
+            "incorrect": "Yana bir bor qarang: 1 h 40 min $= 100$ min, 8 h 20 min $= 500$ min."
+          },
+          "solution": [
+            "1 h 40 min $= 100$ min, 8 h 20 min $= 500$ min.",
+            "$500 : 100 = 5$ marta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "necha marta tez yetib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "31776db3dda91f597b0ff1e28aa7de12d93e7be5dbea1a336c7997d0374a8d96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Toshkentdan Buxorogacha $n = 557$ km, Buxorodan Nukusgacha $m = 547$ km. Toshkentdan Buxoro orqali Nukusgacha necha km?",
+          "answer": {
+            "type": "number",
+            "value": "1104"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $557 + 547 = 1104$ km.",
+            "incorrect": "Yana bir bor qarang: Yo‘l $n + m$."
+          },
+          "solution": [
+            "Yo‘l $n + m$.",
+            "$557 + 547 = 1104$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "557 km, m = 547 km"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "31776db3dda91f597b0ff1e28aa7de12d93e7be5dbea1a336c7997d0374a8d96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-33-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A((6120 − 3600) : 6 + 116 · (201 − 192)), B(2097 − 6 · (306 + 5) + 1991), C(2582 − (15 · 3 + 20 · 2) : 17). Ular nurda chapdan o‘ngga qanday tartibda joylashadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "B, A, C"
+            },
+            {
+              "id": "o2",
+              "label": "A, B, C"
+            },
+            {
+              "id": "o3",
+              "label": "C, B, A"
+            },
+            {
+              "id": "o4",
+              "label": "A, C, B"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1464 < 2222 < 2577$.",
+            "incorrect": "Yana bir bor qarang: A: $2520 : 6 + 116 \\cdot 9 = 420 + 1044 = 1464$."
+          },
+          "solution": [
+            "A: $2520 : 6 + 116 \\cdot 9 = 420 + 1044 = 1464$.",
+            "B: $2097 - 1866 + 1991 = 2222$; C: $2582 - 85 : 17 = 2577$.",
+            "$1464 < 2222 < 2577$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "qanday tartibda joylashishini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "31776db3dda91f597b0ff1e28aa7de12d93e7be5dbea1a336c7997d0374a8d96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            96,
+            97,
+            98
+          ],
+          "page_text_sha256": [
+            "c9c724aa37a226b710e0a1499f17ec4b92e960032a60d5874d7c76ea724d5957",
+            "3dad5ea1eba26eec5666ea74b6637f4a58f0bc585d4827c2759c0b60d9d15a25",
+            "31776db3dda91f597b0ff1e28aa7de12d93e7be5dbea1a336c7997d0374a8d96"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
