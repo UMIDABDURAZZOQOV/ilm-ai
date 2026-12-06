@@ -2501,6 +2501,594 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-19-r1",
+      "sequence": 19,
+      "title": "Parallelepiped qirralari uzunliklari yig‘indisi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p057-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p057-1.webp",
+          "width": 424,
+          "height": 237
+        },
+        {
+          "id": "p057-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p057-2.webp",
+          "width": 379,
+          "height": 170
+        },
+        {
+          "id": "p057-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p057-3.webp",
+          "width": 279,
+          "height": 246
+        },
+        {
+          "id": "p058-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p058-1.webp",
+          "width": 232,
+          "height": 171
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qirralar yig‘indisi formulasi",
+          "body": "To‘g‘ri burchakli parallelepiped 12 ta qirradan iborat. Bo‘yi $a$, eni $b$, balandligi $c$ bo‘lsa:\n\n$$L = a \\cdot 4 + b \\cdot 4 + c \\cdot 4$$\n\nMasalan, bo‘yi 5 cm, eni 4 cm, balandligi 3 cm bo‘lsa: $20 + 16 + 12 = 48$ cm.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "barcha qirralari uzunliklari yig‘indisi"
+            }
+          ],
+          "figures": [
+            "p057-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "cb7e82411c519f0af4f02e9d4f8628a142fa6e14bb9c0135f1b899e726e490f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir xil qirralar",
+          "body": "Parallelepipedda bir xil uzunlikdagi qirralar 4 tadan: 4 ta bo‘yi, 4 ta eni va 4 ta balandligi.\n\nShuning uchun naychalardan parallelepiped yasash uchun 12 ta naycha kerak, ulardan har xil uzunlikdagi uch guruhning har birida 4 tadan naycha bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Turli uzunlikdagi naychalardan"
+            }
+          ],
+          "figures": [
+            "p057-2",
+            "p057-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "cb7e82411c519f0af4f02e9d4f8628a142fa6e14bb9c0135f1b899e726e490f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sharshara nomi",
+          "problem": "Hisoblang: $10800 \\cdot (4200 : 700) : 100 + 328 \\cdot (432 - 371)$. Javoblar: A 61, D 20656, K 6, S 64800, A 20008, E 28800, K 648, T 13128. Harflarni amallar tartibida yozing.",
+          "steps": [
+            "Qavslar: $4200 : 700 = 6$ (K), $432 - 371 = 61$ (A).",
+            "$10800 \\cdot 6 = 64800$ (S), $64800 : 100 = 648$ (K), $328 \\cdot 61 = 20008$ (A).",
+            "$648 + 20008 = 20656$ (D). Harflar: K-A-S-K-A-D."
+          ],
+          "answer": "KASKAD — zinapoyasimon sharshara; qiymati 20 656",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "sharshara qanday ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘prikcha",
+          "problem": "Ko‘prikcha g‘o‘lalardan yasalgan. Aziza turgan g‘o‘la chapdan sanaganda 29-, o‘ngdan sanaganda 45-g‘o‘la. Ko‘prikcha nechta g‘o‘ladan yasalgan?",
+          "steps": [
+            "Chapda 28 ta, o‘ngda 44 ta g‘o‘la bor, ular orasida Aziza turgan g‘o‘la.",
+            "$28 + 1 + 44 = 73$ (yoki $29 + 45 - 1 = 73$)."
+          ],
+          "answer": "73 ta g‘o‘la",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "chapdan sanaganda 29-g‘o‘la"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-19-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Naychalardan to‘g‘ri burchakli parallelepiped yasaldi. Nechta naycha kerak bo‘ldi va bir xil uzunlikdagilari nechtadan?",
+          "figure": "p057-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "8 ta, bir xillari 2 tadan"
+            },
+            {
+              "id": "o2",
+              "label": "12 ta, bir xillari 6 tadan"
+            },
+            {
+              "id": "o3",
+              "label": "12 ta, bir xillari 4 tadan"
+            },
+            {
+              "id": "o4",
+              "label": "6 ta, hammasi bir xil"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘yi, eni va balandligi bo‘yicha qirralar 4 tadan.",
+            "incorrect": "Yana bir bor qarang: Parallelepipedning 12 ta qirrasi bor."
+          },
+          "solution": [
+            "Parallelepipedning 12 ta qirrasi bor.",
+            "Bo‘yi, eni va balandligi bo‘yicha qirralar 4 tadan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Uzunligi bir xil bo‘lgan nechta naycha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "cb7e82411c519f0af4f02e9d4f8628a142fa6e14bb9c0135f1b899e726e490f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Simdan bo‘yi 5 cm, eni 4 cm, balandligi 3 cm bo‘lgan parallelepiped yasash uchun necha santimetr sim kerak?",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\cdot 4 + 4 \\cdot 4 + 3 \\cdot 4 = 20 + 16 + 12 = 48$ cm.",
+            "incorrect": "Yana bir bor qarang: $L = a \\cdot 4 + b \\cdot 4 + c \\cdot 4$."
+          },
+          "solution": [
+            "$L = a \\cdot 4 + b \\cdot 4 + c \\cdot 4$.",
+            "$5 \\cdot 4 + 4 \\cdot 4 + 3 \\cdot 4 = 20 + 16 + 12 = 48$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Uning bo‘yi 5 cm, eni 4 cm, balandligi esa 3 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "cb7e82411c519f0af4f02e9d4f8628a142fa6e14bb9c0135f1b899e726e490f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Parallelepiped uchun 12 cm li 4 ta naycha va undan 20 mm qisqa 8 ta naycha kerak. Qirralar uzunliklari yig‘indisi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "128"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 \\cdot 4 + 10 \\cdot 8 = 48 + 80 = 128$ cm.",
+            "incorrect": "Yana bir bor qarang: 20 mm $= 2$ cm, qisqa naycha $12 - 2 = 10$ cm."
+          },
+          "solution": [
+            "20 mm $= 2$ cm, qisqa naycha $12 - 2 = 10$ cm.",
+            "$12 \\cdot 4 + 10 \\cdot 8 = 48 + 80 = 128$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "uzunligi undan 20 mm qisqa bo‘lgan 8 ta naycha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "cb7e82411c519f0af4f02e9d4f8628a142fa6e14bb9c0135f1b899e726e490f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelepipedning balandligi 5 cm, eni balandligidan 2 marta, bo‘yi 4 marta katta. Qirralar yig‘indisi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "140"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 \\cdot 4 + 10 \\cdot 4 + 5 \\cdot 4 = 80 + 40 + 20 = 140$ cm.",
+            "incorrect": "Yana bir bor qarang: Eni $5 \\cdot 2 = 10$ cm, bo‘yi $5 \\cdot 4 = 20$ cm."
+          },
+          "solution": [
+            "Eni $5 \\cdot 2 = 10$ cm, bo‘yi $5 \\cdot 4 = 20$ cm.",
+            "$20 \\cdot 4 + 10 \\cdot 4 + 5 \\cdot 4 = 80 + 40 + 20 = 140$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "parallelepipedning balandligi 5 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "cb7e82411c519f0af4f02e9d4f8628a142fa6e14bb9c0135f1b899e726e490f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi parallelepipedning bo‘yi 8 cm, eni 5 cm, balandligi 6 cm. Barcha qirralari uzunliklari yig‘indisi necha santimetr?",
+          "figure": "p058-1",
+          "answer": {
+            "type": "number",
+            "value": "76"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 \\cdot 4 + 5 \\cdot 4 + 6 \\cdot 4 = 32 + 20 + 24 = 76$ cm.",
+            "incorrect": "Yana bir bor qarang: Har bir o‘lchamdan 4 tadan qirra."
+          },
+          "solution": [
+            "Har bir o‘lchamdan 4 tadan qirra.",
+            "$8 \\cdot 4 + 5 \\cdot 4 + 6 \\cdot 4 = 32 + 20 + 24 = 76$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "bo‘yi 8 cm, eni 5 cm, balandligi esa 6 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $x + 45000 + 21378 = 98206$. $x$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "31828"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 98206 - 66378 = 31828$.",
+            "incorrect": "Yana bir bor qarang: $45000 + 21378 = 66378$."
+          },
+          "solution": [
+            "$45000 + 21378 = 66378$.",
+            "$x = 98206 - 66378 = 31828$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Tenglamalarni tekshirishlar bilan yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $y - 38 \\cdot 702 = 56000$. $y$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "82676"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 56000 + 26676 = 82676$.",
+            "incorrect": "Yana bir bor qarang: $38 \\cdot 702 = 26676$."
+          },
+          "solution": [
+            "$38 \\cdot 702 = 26676$.",
+            "$y = 56000 + 26676 = 82676$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Tenglamalarni tekshirishlar bilan yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Devor 45 bo‘lakdan iborat. 11 ta bo‘lakka 539 kg cho‘yan sarflandi. Qolgan bo‘laklarga necha kilogramm cho‘yan kerak?",
+          "answer": {
+            "type": "number",
+            "value": "1666"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolgan bo‘laklar: $45 - 11 = 34$ ta, $34 \\cdot 49 = 1666$ kg.",
+            "incorrect": "Yana bir bor qarang: Bitta bo‘lakka: $539 : 11 = 49$ kg."
+          },
+          "solution": [
+            "Bitta bo‘lakka: $539 : 11 = 49$ kg.",
+            "Qolgan bo‘laklar: $45 - 11 = 34$ ta, $34 \\cdot 49 = 1666$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "11 ta bo‘lakni yasash uchun 539 kg"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "26 703, 54 291 va 27 588 sonlaridan tuzilgan qaysi tenglik to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$54291 + 26703 = 27588$"
+            },
+            {
+              "id": "o2",
+              "label": "$27588 - 26703 = 54291$"
+            },
+            {
+              "id": "o3",
+              "label": "$26703 + 27588 = 54291$"
+            },
+            {
+              "id": "o4",
+              "label": "$26703 - 27588 = 54291$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Undan: $54291 - 26703 = 27588$, $54291 - 27588 = 26703$.",
+            "incorrect": "Yana bir bor qarang: $26703 + 27588 = 54291$."
+          },
+          "solution": [
+            "$26703 + 27588 = 54291$.",
+            "Undan: $54291 - 26703 = 27588$, $54291 - 27588 = 26703$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Quyidagi sonlardan 4 ta turli tenglik tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-19-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Parallelepipedning bo‘yi 12 cm, eni 10 cm, balandligi 2 cm. Qirralar yig‘indisi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "96"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $48 + 40 + 8 = 96$ cm.",
+            "incorrect": "Yana bir bor qarang: $12 \\cdot 4 + 10 \\cdot 4 + 2 \\cdot 4$."
+          },
+          "solution": [
+            "$12 \\cdot 4 + 10 \\cdot 4 + 2 \\cdot 4$.",
+            "$48 + 40 + 8 = 96$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "bo‘yi 12 cm, eni 10 cm, balandligi esa 2 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            57,
+            58
+          ],
+          "page_text_sha256": [
+            "cb7e82411c519f0af4f02e9d4f8628a142fa6e14bb9c0135f1b899e726e490f6",
+            "a0b8911d74a91d2019a3517e0ba3f16fc1ccada7dec5a7b8d2fdb110f2eb88ee"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
