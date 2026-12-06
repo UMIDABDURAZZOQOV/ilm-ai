@@ -3101,6 +3101,651 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-12-r1",
+      "sequence": 12,
+      "title": "Kub detsimetr va litr",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p038-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p038-1.webp",
+          "width": 418,
+          "height": 274
+        },
+        {
+          "id": "p038-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p038-2.webp",
+          "width": 757,
+          "height": 181
+        },
+        {
+          "id": "p038-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p038-3.webp",
+          "width": 340,
+          "height": 434
+        },
+        {
+          "id": "p039-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-1.webp",
+          "width": 871,
+          "height": 229
+        },
+        {
+          "id": "p039-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-2.webp",
+          "width": 248,
+          "height": 151
+        },
+        {
+          "id": "p039-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-3.webp",
+          "width": 467,
+          "height": 135
+        },
+        {
+          "id": "p039-4",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-4.webp",
+          "width": 295,
+          "height": 278
+        }
+      ],
+      "cards": [
+        {
+          "title": "Litr",
+          "body": "Tomoni 1 dm bo‘lgan kubga sig‘adigan suv bir litrli bankani bo‘g‘izigacha to‘ldiradi: 1 l $= 1$ dm³.\n\n1 dm³ $= 1000$ cm³, 1 l $= 1000$ ml, demak 1 ml $= 1$ cm³.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Yodda tuting! 1 dm3 = 1 000 cm3"
+            }
+          ],
+          "figures": [
+            "p038-1",
+            "p038-3",
+            "p038-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "d8a070c3fe7d01ebaf181a371f3dd1be9e567b717b3f08bd7da65ca96bff2637"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ifodalarni soddalashtirish",
+          "body": "Harfli ifodada sonlarni o‘zaro qo‘shib, ifodani soddalashtiramiz.\n\n$421 + a + 328 = a + 749$, $t + 45 + 59 + 55 = t + 159$.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Ifodalarni soddalashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Muz eridi",
+          "problem": "Stakanga tomoni 3 cm bo‘lgan 14 ta bir xil muz kubik solindi. Muz erib, suvga aylandi. Necha millilitr suv hosil bo‘ldi?",
+          "steps": [
+            "Bitta kubik: 3 qatlam, har birida $3 \\cdot 3 = 9$ ta 1 cm³ — jami $27$ cm³.",
+            "14 ta kubik: $14 \\cdot 27 = 378$ cm³.",
+            "1 cm³ $= 1$ ml, demak 378 ml."
+          ],
+          "answer": "378 ml",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Stakanga tomoni 3 cm"
+            }
+          ],
+          "figure": "p039-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kompot",
+          "problem": "Buvim 37 ta uch litrli va 48 ta ikki litrli bankada kompot yopdi. Jami necha litr? Aziza buvisi 200 dm³ dan ortiq kompot tayyorlaganini aytdi. Aziza haqmi?",
+          "steps": [
+            "$37 \\cdot 3 = 111$ l, $48 \\cdot 2 = 96$ l.",
+            "Jami: $111 + 96 = 207$ l $= 207$ dm³.",
+            "$207 > 200$."
+          ],
+          "answer": "207 l; ha, Aziza haq",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Buvim qish uchun 37 ta uch litrli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-12-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "8000 cm³ necha kub detsimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8000 : 1000 = 8$ dm³.",
+            "incorrect": "Yana bir bor qarang: 1 dm³ $= 1000$ cm³."
+          },
+          "solution": [
+            "1 dm³ $= 1000$ cm³.",
+            "$8000 : 1000 = 8$ dm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Ko‘rsatilgan o‘lchov birliklariga keltiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchinchi stakanda 178 ml suv va har biri 8 cm³ li 3 ta muz kubik bor. Muz erigach, stakanda necha millilitr suv bo‘ladi?",
+          "figure": "p039-1",
+          "answer": {
+            "type": "number",
+            "value": "202"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $178 + 24 = 202$ ml.",
+            "incorrect": "Yana bir bor qarang: Muz: $3 \\cdot 8 = 24$ cm³ $= 24$ ml."
+          },
+          "solution": [
+            "Muz: $3 \\cdot 8 = 24$ cm³ $= 24$ ml.",
+            "$178 + 24 = 202$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Har bir stakanda qancha suv bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikkinchi stakanda 124 ml suv va har biri 8 cm³ li 2 ta muz kubik bor. Muz erigach, necha millilitr suv bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "140"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $124 + 16 = 140$ ml.",
+            "incorrect": "Yana bir bor qarang: Muz: $2 \\cdot 8 = 16$ ml."
+          },
+          "solution": [
+            "Muz: $2 \\cdot 8 = 16$ ml.",
+            "$124 + 16 = 140$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Har bir stakanda qancha suv bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Stakanda 173 ml suv bor edi. Unga 5 ta bir xil muz kubik ($x$ ml dan) solingach, 228 ml bo‘ldi. $173 + 5 \\cdot x = 228$ dan $x$ ni toping.",
+          "figure": "p039-4",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 55 : 5 = 11$ ml.",
+            "incorrect": "Yana bir bor qarang: $5 \\cdot x = 228 - 173 = 55$."
+          },
+          "solution": [
+            "$5 \\cdot x = 228 - 173 = 55$.",
+            "$x = 55 : 5 = 11$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Rasm bo‘yicha tenglama tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ifodani soddalashtiring: $1155 : 7 + z + 13 \\cdot 8$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$z + 165$"
+            },
+            {
+              "id": "o2",
+              "label": "$z + 269$"
+            },
+            {
+              "id": "o3",
+              "label": "$z + 104$"
+            },
+            {
+              "id": "o4",
+              "label": "$z + 1176$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $165 + 104 = 269$, ya’ni $z + 269$.",
+            "incorrect": "Yana bir bor qarang: $1155 : 7 = 165$, $13 \\cdot 8 = 104$."
+          },
+          "solution": [
+            "$1155 : 7 = 165$, $13 \\cdot 8 = 104$.",
+            "$165 + 104 = 269$, ya’ni $z + 269$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Ifodalarni soddalashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblamasdan taqqoslang: $129 + 325$ va $325 + 192$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$>$"
+            },
+            {
+              "id": "o2",
+              "label": "$<$"
+            },
+            {
+              "id": "o3",
+              "label": "$=$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $129 < 192$, demak chap tomon kichik.",
+            "incorrect": "Yana bir bor qarang: Ikkalasida 325 bor."
+          },
+          "solution": [
+            "Ikkalasida 325 bor.",
+            "$129 < 192$, demak chap tomon kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Hisoblashlarni bajarmasdan taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblamasdan taqqoslang: $228 : 12$ va $228 : 19$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$<$"
+            },
+            {
+              "id": "o2",
+              "label": "$=$"
+            },
+            {
+              "id": "o3",
+              "label": "Taqqoslab bo‘lmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "$>$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik songa bo‘lsak, bo‘linma katta: $12 < 19$, demak $228 : 12 > 228 : 19$.",
+            "incorrect": "Yana bir bor qarang: Bo‘linuvchi bir xil."
+          },
+          "solution": [
+            "Bo‘linuvchi bir xil.",
+            "Kichik songa bo‘lsak, bo‘linma katta: $12 < 19$, demak $228 : 12 > 228 : 19$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Hisoblashlarni bajarmasdan taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "23 va 45 sonlari ko‘paytmasini 3 ga bo‘ling.",
+          "answer": {
+            "type": "number",
+            "value": "345"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1035 : 3 = 345$.",
+            "incorrect": "Yana bir bor qarang: $23 \\cdot 45 = 1035$."
+          },
+          "solution": [
+            "$23 \\cdot 45 = 1035$.",
+            "$1035 : 3 = 345$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "23 va 45 sonlari ko‘paytmasini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Madina 14, Jasur 18, Aziza 27, Akmal 13, Umida 20, Sardor 10 ta kubik oldi. Kim o‘zining barcha kubiklaridan kub yasay oladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Aziza"
+            },
+            {
+              "id": "o2",
+              "label": "Madina"
+            },
+            {
+              "id": "o3",
+              "label": "Umida"
+            },
+            {
+              "id": "o4",
+              "label": "Jasur"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Faqat Azizada 27 ta kubik bor: $3 \\cdot 3 \\cdot 3$.",
+            "incorrect": "Yana bir bor qarang: Kub yasash uchun kubiklar soni $2 \\cdot 2 \\cdot 2 = 8$, $3 \\cdot 3 \\cdot 3 = 27$, ... bo‘lishi kerak."
+          },
+          "solution": [
+            "Kub yasash uchun kubiklar soni $2 \\cdot 2 \\cdot 2 = 8$, $3 \\cdot 3 \\cdot 3 = 27$, ... bo‘lishi kerak.",
+            "Faqat Azizada 27 ta kubik bor: $3 \\cdot 3 \\cdot 3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Bolalarning qaysi biri o‘zining barcha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Litrlarda hisoblang: (228 l − 192 dm³) : 12.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36 : 12 = 3$ l.",
+            "incorrect": "Yana bir bor qarang: 192 dm³ $= 192$ l; $228 - 192 = 36$ l."
+          },
+          "solution": [
+            "192 dm³ $= 192$ l; $228 - 192 = 36$ l.",
+            "$36 : 12 = 3$ l."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Qulay o‘lchov birligiga keltirib hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            38,
+            39,
+            40
+          ],
+          "page_text_sha256": [
+            "d8a070c3fe7d01ebaf181a371f3dd1be9e567b717b3f08bd7da65ca96bff2637",
+            "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9",
+            "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
