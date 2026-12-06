@@ -1,0 +1,1122 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch07",
+    "order": 7,
+    "title": "Kasrlarni taqqoslash"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-13-r1",
+      "sequence": 13,
+      "title": "Kasrlarni taqqoslash: maxrajlar teng",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p041-tarozi",
+          "kind": "image",
+          "src": "matematika-4-p3/p041-tarozi.webp",
+          "width": 442,
+          "height": 254
+        },
+        {
+          "id": "p041-stakanlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p041-stakanlar.webp",
+          "width": 309,
+          "height": 265
+        },
+        {
+          "id": "p041-kataklar",
+          "kind": "image",
+          "src": "matematika-4-p3/p041-kataklar.webp",
+          "width": 866,
+          "height": 206
+        },
+        {
+          "id": "p042-etalon",
+          "kind": "image",
+          "src": "matematika-4-p3/p042-etalon.webp",
+          "width": 850,
+          "height": 128
+        },
+        {
+          "id": "p042-bezmen",
+          "kind": "image",
+          "src": "matematika-4-p3/p042-bezmen.webp",
+          "width": 850,
+          "height": 134
+        },
+        {
+          "id": "p043-diagramma",
+          "kind": "image",
+          "src": "matematika-4-p3/p043-diagramma.webp",
+          "width": 810,
+          "height": 350
+        }
+      ],
+      "cards": [
+        {
+          "title": "Suratlarni solishtiring",
+          "body": "Maxrajlar teng bo‘lsa, surati katta kasr kattaroq bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bir xil maxrajli ikkita kasrdan surati katta bolgani katta."
+            }
+          ],
+          "figure": "p041-tarozi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "83ab1d70f82bb83499fca9f7db4f3e36bd45c947c120d13e9ade50d4b67284b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Katakli shakllar",
+          "body": "Kataklar soni bir xil bo‘lsa, bo‘yalgan kataklarni sanang. Ko‘proq katak bo‘yalgan shakl kattaroq kasrni ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Ikki kasrdan qaysi biri ko‘proq ulushga ega bo‘lsa, o‘sha kasr katta bo‘ladi."
+            }
+          ],
+          "figure": "p041-kataklar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "83ab1d70f82bb83499fca9f7db4f3e36bd45c947c120d13e9ade50d4b67284b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Stakandagi suv",
+          "problem": "250 ml suv sig‘adigan stakan $\\frac{2}{5}$ qismigacha to‘ldirildi. Unda necha millilitr suv bor?",
+          "steps": [
+            "Bir ulush $250\\div5=50$ ml.",
+            "Ikki ulush $50\\times2=100$ ml."
+          ],
+          "answer": "100 ml.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Stakanga 250 ml suv sig‘adi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "d0b34a63618d3ef1e3b91939cf2c51c4e3d9b9620097ed58a3224428d1127b0f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-13-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda tarozining qaysi pallasi pastga og‘ishi kerak? Stakanlar bir xil.",
+          "figure": "p041-stakanlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chap pallasi"
+            },
+            {
+              "id": "o2",
+              "label": "Pallalar teng turadi"
+            },
+            {
+              "id": "o3",
+              "label": "O‘ng pallasi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ng palla og‘irroq.",
+            "incorrect": "Yana bir bor qarang: O‘ngdagi stakanda suv ko‘proq."
+          },
+          "solution": [
+            "O‘ngdagi stakanda suv ko‘proq.",
+            "O‘ng palla og‘irroq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Tarozining qaysi pallasi pastga og‘ishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "83ab1d70f82bb83499fca9f7db4f3e36bd45c947c120d13e9ade50d4b67284b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi eng katta kasrga mos shaklda nechta katak bo‘yalgan?",
+          "figure": "p041-kataklar",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng ko‘p katak chapdan to‘rtinchi shaklda bo‘yalgan: $3\\times3=9$.",
+            "incorrect": "Yana bir bor qarang: Har bir shaklda 12 ta katak bor."
+          },
+          "solution": [
+            "Har bir shaklda 12 ta katak bor.",
+            "Eng ko‘p katak chapdan to‘rtinchi shaklda bo‘yalgan: $3\\times3=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Qaysi kasr eng katta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "83ab1d70f82bb83499fca9f7db4f3e36bd45c947c120d13e9ade50d4b67284b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvaldagi kasrlarni kichikdan kattaga joylang. Harflar qanday so‘z beradi?",
+          "figure": "p042-etalon",
+          "options": [
+            {
+              "id": "o1",
+              "label": "EATLON"
+            },
+            {
+              "id": "o2",
+              "label": "ETALNO"
+            },
+            {
+              "id": "o3",
+              "label": "ETALON"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harflar E-T-A-L-O-N.",
+            "incorrect": "Yana bir bor qarang: Maxrajlar 90. Suratlarni kichikdan kattaga yozing: 23, 48, 49, 56, 58, 89."
+          },
+          "solution": [
+            "Maxrajlar 90. Suratlarni kichikdan kattaga yozing: 23, 48, 49, 56, 58, 89.",
+            "Harflar E-T-A-L-O-N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Sonlarni joylashtiring: a) o‘sish tartibida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "d0b34a63618d3ef1e3b91939cf2c51c4e3d9b9620097ed58a3224428d1127b0f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jadvaldagi kasrlarni kattadan kichikka joylang. $\\frac{9}{48}$ ostidagi teskari E belgisini N deb o‘qing. Qanday so‘z chiqadi?",
+          "figure": "p042-bezmen",
+          "options": [
+            {
+              "id": "o1",
+              "label": "BEMZEN"
+            },
+            {
+              "id": "o2",
+              "label": "BEZNEM"
+            },
+            {
+              "id": "o3",
+              "label": "BEZMEN"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harflar B-E-Z-M-E-N.",
+            "incorrect": "Yana bir bor qarang: Suratlar katta-kichik tartibda: 46, 40, 35, 29, 19, 9."
+          },
+          "solution": [
+            "Suratlar katta-kichik tartibda: 46, 40, 35, 29, 19, 9.",
+            "Harflar B-E-Z-M-E-N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "b) kamayish tartibida"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "d0b34a63618d3ef1e3b91939cf2c51c4e3d9b9620097ed58a3224428d1127b0f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "250 ml suv sig‘adigan stakan $\\frac{17}{50}$ qismigacha to‘ldirildi. Unda necha millilitr suv bor?",
+          "answer": {
+            "type": "number",
+            "value": "85"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\times17=85$ ml.",
+            "incorrect": "Yana bir bor qarang: $250\\div50=5$ ml."
+          },
+          "solution": [
+            "$250\\div50=5$ ml.",
+            "$5\\times17=85$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "unda qancha suv bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "d0b34a63618d3ef1e3b91939cf2c51c4e3d9b9620097ed58a3224428d1127b0f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "3 ta olma va 20 ta gilos 480 g. 3 ta olma va 7 ta gilos 402 g. Bitta gilos necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $78\\div13=6$ g.",
+            "incorrect": "Yana bir bor qarang: $20-7=13$ gilos; ularning massasi $480-402=78$ g."
+          },
+          "solution": [
+            "$20-7=13$ gilos; ularning massasi $480-402=78$ g.",
+            "$78\\div13=6$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Bitta olmaning massasi qanday? Bitta gilosning-chi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "d0b34a63618d3ef1e3b91939cf2c51c4e3d9b9620097ed58a3224428d1127b0f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Diagrammada qaysi o‘yinchoq eng og‘ir?",
+          "figure": "p043-diagramma",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qo‘g‘irchoq"
+            },
+            {
+              "id": "o2",
+              "label": "Koptok"
+            },
+            {
+              "id": "o3",
+              "label": "Yuk mashinasi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U qo‘g‘irchoqqa mos.",
+            "incorrect": "Yana bir bor qarang: Eng baland ustunni toping."
+          },
+          "solution": [
+            "Eng baland ustunni toping.",
+            "U qo‘g‘irchoqqa mos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Qanday o‘yinchoq eng og‘ir?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "ba3cce533361679646b69acb4e2035e6086cc7fe05d53fa22ff9bf596e0cce28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 qop unning jami massasi 100 kg. Birinchi ikki qop 52 kg, uchinchi va to‘rtinchi qoplar 34 kg. Beshinchi qop necha kilogramm?",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100-86=14$ kg.",
+            "incorrect": "Yana bir bor qarang: Birinchi to‘rtta qop $52+34=86$ kg."
+          },
+          "solution": [
+            "Birinchi to‘rtta qop $52+34=86$ kg.",
+            "$100-86=14$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Har bir qopning massasi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "ba3cce533361679646b69acb4e2035e6086cc7fe05d53fa22ff9bf596e0cce28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-13-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "«Maugli» 750 g. Ertaklar kitobi undan 64 g og‘ir. Detektivlar kitobi undan 461 g yengil. Jami necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "1853"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $750+814+289=1\\,853$ g.",
+            "incorrect": "Yana bir bor qarang: Ertaklar: $750+64=814$ g. Detektivlar: $750-461=289$ g."
+          },
+          "solution": [
+            "Ertaklar: $750+64=814$ g. Detektivlar: $750-461=289$ g.",
+            "$750+814+289=1\\,853$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Bu uchta kitobning birgalikdagi massasi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "ba3cce533361679646b69acb4e2035e6086cc7fe05d53fa22ff9bf596e0cce28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            41,
+            42,
+            43
+          ],
+          "page_text_sha256": [
+            "83ab1d70f82bb83499fca9f7db4f3e36bd45c947c120d13e9ade50d4b67284b7",
+            "d0b34a63618d3ef1e3b91939cf2c51c4e3d9b9620097ed58a3224428d1127b0f",
+            "ba3cce533361679646b69acb4e2035e6086cc7fe05d53fa22ff9bf596e0cce28"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-14-r1",
+      "sequence": 14,
+      "title": "Kasrlarni taqqoslash: suratlar teng",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p044-ponchik",
+          "kind": "image",
+          "src": "matematika-4-p3/p044-ponchik.webp",
+          "width": 438,
+          "height": 254
+        },
+        {
+          "id": "p044-pitsa",
+          "kind": "image",
+          "src": "matematika-4-p3/p044-pitsa.webp",
+          "width": 344,
+          "height": 181
+        },
+        {
+          "id": "p044-ulushlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p044-ulushlar.webp",
+          "width": 739,
+          "height": 325
+        },
+        {
+          "id": "p045-donat",
+          "kind": "image",
+          "src": "matematika-4-p3/p045-donat.webp",
+          "width": 690,
+          "height": 153
+        },
+        {
+          "id": "p045-maffin",
+          "kind": "image",
+          "src": "matematika-4-p3/p045-maffin.webp",
+          "width": 700,
+          "height": 152
+        },
+        {
+          "id": "p046-qutilar",
+          "kind": "image",
+          "src": "matematika-4-p3/p046-qutilar.webp",
+          "width": 857,
+          "height": 291
+        },
+        {
+          "id": "p046-uchburchaklar",
+          "kind": "image",
+          "src": "matematika-4-p3/p046-uchburchaklar.webp",
+          "width": 628,
+          "height": 179
+        }
+      ],
+      "cards": [
+        {
+          "title": "Maxrajlarni solishtiring",
+          "body": "Suratlar teng bo‘lsa, maxraji kichik kasr kattaroq bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Bir xil suratli ikkita kasrdan maxraji kichik bo‘lgani katta."
+            }
+          ],
+          "figure": "p044-ponchik",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "7ea9ea5ae03adca9266e51b40cf2f6108638121ea87584040d26f96dbf614b8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kattaroq tilim",
+          "body": "Bir xil pitsalarni teng bo‘ling. Kamroq qismga bo‘lingan pitsaning bitta tilimi kattaroq bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "qaysi holatda har bir bolaga pitsaning"
+            }
+          ],
+          "figure": "p044-pitsa",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "7ea9ea5ae03adca9266e51b40cf2f6108638121ea87584040d26f96dbf614b8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchta ulushni taqqoslaymiz",
+          "problem": "Rasmda $\\frac{3}{9}$ va $\\frac{3}{12}$ berilgan. Qaysi biri katta?",
+          "steps": [
+            "Ikkala surat ham 3.",
+            "9 soni 12 dan kichik, demak $\\frac{3}{9}>\\frac{3}{12}$."
+          ],
+          "answer": "$\\frac{3}{9}$",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Kasrlarni rasmlar bo‘yicha taqqoslang."
+            }
+          ],
+          "figure": "p044-ulushlar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "7ea9ea5ae03adca9266e51b40cf2f6108638121ea87584040d26f96dbf614b8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki perimetr",
+          "problem": "Chizmada ikki uchburchakning perimetri teng. $x$ ni toping.",
+          "steps": [
+            "Har tomoni 13 sm bo‘lgan uchburchakning perimetri $13\\times3=39$ sm.",
+            "$x=39-12-18=9$ sm."
+          ],
+          "answer": "9 sm.",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "tenglama ko‘rinishida yozish mumkin bo‘lgan masala tuzing."
+            }
+          ],
+          "figure": "p046-uchburchaklar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2caa7ec5c26895dcb9570335779bd730fe19d16a47079f2f3e058ce1a51f92cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvaldagi kasrlarni kattadan kichikka joylang. Harflar qanday so‘z beradi?",
+          "figure": "p045-donat",
+          "options": [
+            {
+              "id": "o1",
+              "label": "DONTA"
+            },
+            {
+              "id": "o2",
+              "label": "DNOAT"
+            },
+            {
+              "id": "o3",
+              "label": "DONAT"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maxrajlar 4, 7, 11, 12, 20. Harflar D-O-N-A-T.",
+            "incorrect": "Yana bir bor qarang: Suratlar 3. Eng katta kasrning maxraji eng kichik."
+          },
+          "solution": [
+            "Suratlar 3. Eng katta kasrning maxraji eng kichik.",
+            "Maxrajlar 4, 7, 11, 12, 20. Harflar D-O-N-A-T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "ponchik yana boshqacha qanday atalishini bilib oling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "16387ae2477b8e3d46292e618718d994e27348ff729614d016f0d7e2cfb14c4a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-14-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvaldagi kasrlarni kichikdan kattaga joylang. Harflar qanday so‘z beradi?",
+          "figure": "p045-maffin",
+          "options": [
+            {
+              "id": "o1",
+              "label": "MAFFIN"
+            },
+            {
+              "id": "o2",
+              "label": "MFAFIN"
+            },
+            {
+              "id": "o3",
+              "label": "MAFNIF"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maxrajlar 305, 199, 116, 107, 64, 3. Harflar M-A-F-F-I-N.",
+            "incorrect": "Yana bir bor qarang: Suratlar 10. Eng kichik kasrning maxraji eng katta."
+          },
+          "solution": [
+            "Suratlar 10. Eng kichik kasrning maxraji eng katta.",
+            "Maxrajlar 305, 199, 116, 107, 64, 3. Harflar M-A-F-F-I-N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "keks yana boshqacha qanday atalishini bilib oling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "16387ae2477b8e3d46292e618718d994e27348ff729614d016f0d7e2cfb14c4a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-14-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Birinchi vazaga 9 ta, ikkinchisiga 12 ta konfet qo‘shilgach, konfetlar soni teng bo‘ldi. Ikkinchi vazada dastlab 17 ta bor edi. Birinchi vazada dastlab nechta bor edi?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi vazada avval $29-9=20$ ta bor edi.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi vazada $17+12=29$ ta bo‘ldi."
+          },
+          "solution": [
+            "Ikkinchi vazada $17+12=29$ ta bo‘ldi.",
+            "Birinchi vazada avval $29-9=20$ ta bor edi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "birinchi vazada nechta konfet bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "16387ae2477b8e3d46292e618718d994e27348ff729614d016f0d7e2cfb14c4a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching. $(43\\,524-y)\\div5=1\\,302+2\\,549$.",
+          "answer": {
+            "type": "number",
+            "value": "24269"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=43\\,524-19\\,255=24\\,269$.",
+            "incorrect": "Yana bir bor qarang: $1\\,302+2\\,549=3\\,851$."
+          },
+          "solution": [
+            "$1\\,302+2\\,549=3\\,851$.",
+            "$43\\,524-y=3\\,851\\times5=19\\,255$.",
+            "$y=43\\,524-19\\,255=24\\,269$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "16387ae2477b8e3d46292e618718d994e27348ff729614d016f0d7e2cfb14c4a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-14-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmda yuqoriroq turgan yoyilma qaysi kubga mos keladi?",
+          "figure": "p046-qutilar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chapdagi kubga"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkala kubga"
+            },
+            {
+              "id": "o3",
+              "label": "O‘ngdagi kubga"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ng kubning old o‘ng yuqori burchagida shu uch yuz tutashadi.",
+            "incorrect": "Yana bir bor qarang: Yoyilmada diagonal chiziq ikki bo‘lingan yuzlar tutashadigan burchakka boradi."
+          },
+          "solution": [
+            "Yoyilmada diagonal chiziq ikki bo‘lingan yuzlar tutashadigan burchakka boradi.",
+            "O‘ng kubning old o‘ng yuqori burchagida shu uch yuz tutashadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Qaysi yoyilma qaysi kubga mos keladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2caa7ec5c26895dcb9570335779bd730fe19d16a47079f2f3e058ce1a51f92cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-14-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Vazada 9 ta sariq, 1 ta qizil va 7 ta yashil konfet bor. Ranglariga qaramay konfet olasiz. Uchala rang ham chiqishi aniq bo‘lishi uchun kamida nechta konfet oling?",
+          "answer": {
+            "type": "number",
+            "value": "17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uch rang aniq chiqishi uchun 17 ta olish kerak.",
+            "incorrect": "Yana bir bor qarang: Qizil konfet eng oxirida chiqishi mumkin. Ungacha $9+7=16$ ta olinishi mumkin."
+          },
+          "solution": [
+            "Qizil konfet eng oxirida chiqishi mumkin. Ungacha $9+7=16$ ta olinishi mumkin.",
+            "Uch rang aniq chiqishi uchun 17 ta olish kerak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "uchala rangdagi konfetlar ham chiqishi uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2caa7ec5c26895dcb9570335779bd730fe19d16a47079f2f3e058ce1a51f92cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-14-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\frac{4}{11}$, $\\frac{4}{13}$, $\\frac{4}{7}$, $\\frac{4}{6}$ va $\\frac{4}{2}$ dan eng kichigini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{4}{2}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{4}{11}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{4}{13}$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\frac{4}{7}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng katta maxraj 13.",
+            "incorrect": "Yana bir bor qarang: Suratlar teng. Eng kichik kasr uchun eng katta maxrajni tanlang."
+          },
+          "solution": [
+            "Suratlar teng. Eng kichik kasr uchun eng katta maxrajni tanlang.",
+            "Eng katta maxraj 13."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Kasrlar orasidan eng kichigini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2caa7ec5c26895dcb9570335779bd730fe19d16a47079f2f3e058ce1a51f92cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-14-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "420 ta shokolad va 280 ta karamel 35 ta sovg‘aga teng taqsimlanadi. Har sovg‘ada nechta konfet bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $700\\div35=20$ dona.",
+            "incorrect": "Yana bir bor qarang: Jami $420+280=700$ dona."
+          },
+          "solution": [
+            "Jami $420+280=700$ dona.",
+            "$700\\div35=20$ dona."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Bitta sovg‘ada nechta konfet bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "2caa7ec5c26895dcb9570335779bd730fe19d16a47079f2f3e058ce1a51f92cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            44,
+            45,
+            46
+          ],
+          "page_text_sha256": [
+            "7ea9ea5ae03adca9266e51b40cf2f6108638121ea87584040d26f96dbf614b8b",
+            "16387ae2477b8e3d46292e618718d994e27348ff729614d016f0d7e2cfb14c4a",
+            "2caa7ec5c26895dcb9570335779bd730fe19d16a47079f2f3e058ce1a51f92cc"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
