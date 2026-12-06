@@ -678,6 +678,619 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-02-r1",
+      "sequence": 2,
+      "title": "Ikki xonali sonni bir xonali songa bo‘lish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p008-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p008-1.webp",
+          "width": 426,
+          "height": 273
+        },
+        {
+          "id": "p008-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p008-2.webp",
+          "width": 931,
+          "height": 217
+        },
+        {
+          "id": "p009-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p009-1.webp",
+          "width": 862,
+          "height": 228
+        },
+        {
+          "id": "p009-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p009-2.webp",
+          "width": 890,
+          "height": 232
+        },
+        {
+          "id": "p010-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p010-1.webp",
+          "width": 862,
+          "height": 153
+        },
+        {
+          "id": "p010-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p010-2.webp",
+          "width": 918,
+          "height": 204
+        },
+        {
+          "id": "p010-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p010-3.webp",
+          "width": 184,
+          "height": 187
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bo‘linuvchini qulay sonlarga ajratamiz",
+          "body": "Bo‘linuvchini bo‘lish qulay bo‘lgan sonlar yig‘indisi yoki ayirmasi ko‘rinishiga keltirish mumkin.\n\n$68 : 2 = (60 + 8) : 2 = 30 + 4 = 34$.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Bo‘linuvchini bo‘lish qulay bo‘lgan sonlar yig‘indisi"
+            }
+          ],
+          "figures": [
+            "p008-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "e81058ad7bfe75486119027a5d36195e278ca542f4b1b40716dcf92571598f45"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yig‘indi yoki ayirma",
+          "body": "Bir sonni ikki xil yo‘l bilan ajratsa bo‘ladi:\n\n$168 : 6 = (120 + 48) : 6 = 20 + 8 = 28$;\n\n$168 : 6 = (180 - 12) : 6 = 30 - 2 = 28$.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "168 : 6 = (180 - 12) : 6 = 180 : 6 - 12 : 6"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "e81058ad7bfe75486119027a5d36195e278ca542f4b1b40716dcf92571598f45"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ayirma orqali",
+          "problem": "Hisoblang: $145 : 5$.",
+          "steps": [
+            "$145 = 150 - 5$.",
+            "$(150 - 5) : 5 = 150 : 5 - 5 : 5 = 30 - 1 = 29$."
+          ],
+          "answer": "29",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "d) 145 : 5 = (150 - 5) : 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "e81058ad7bfe75486119027a5d36195e278ca542f4b1b40716dcf92571598f45"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Termometrlar",
+          "problem": "135 ta termometr bir xil qutilarga solindi: I bo‘limga 2 quti, II bo‘limga 3 quti, III bo‘limga 4 quti. Har bir qutida nechta termometr bor?",
+          "steps": [
+            "Jami qutilar: $2 + 3 + 4 = 9$.",
+            "$135 : 9 = (90 + 45) : 9 = 10 + 5 = 15$."
+          ],
+          "answer": "15 ta",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Har bir qutida nechtadan termometr bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "9e3cbd770516f4cd038b1c6879f8353faee385444c8640f87b1c0e0400f28b4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmga qarang: 6 qatorda 42 quti, 3 qatorda 18 quti, 5 qatorda 75 quti. Qaysi qator boshqalaridan ajralib turadi?",
+          "figure": "p008-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "5 qatorda 75 quti: har qatorda 15 ta — ikki xonali son"
+            },
+            {
+              "id": "o2",
+              "label": "6 qatorda 42 quti: har qatorda 7 ta"
+            },
+            {
+              "id": "o3",
+              "label": "3 qatorda 18 quti: har qatorda 6 ta"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasi bir xil"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Faqat uchinchi qatorda bo‘linma ikki xonali.",
+            "incorrect": "Yana bir bor qarang: $42 : 6 = 7$; $18 : 3 = 6$; $75 : 5 = 15$."
+          },
+          "solution": [
+            "$42 : 6 = 7$; $18 : 3 = 6$; $75 : 5 = 15$.",
+            "Faqat uchinchi qatorda bo‘linma ikki xonali."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Qaysi qator boshqalaridan ajralib turibdi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "e81058ad7bfe75486119027a5d36195e278ca542f4b1b40716dcf92571598f45"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yig‘indi ko‘rinishiga keltirib hisoblang: $78 : 3$.",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60 : 3 + 18 : 3 = 20 + 6 = 26$.",
+            "incorrect": "Yana bir bor qarang: $78 = 60 + 18$."
+          },
+          "solution": [
+            "$78 = 60 + 18$.",
+            "$60 : 3 + 18 : 3 = 20 + 6 = 26$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "b) 78 : 3 = (60 + 18) : 3"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "e81058ad7bfe75486119027a5d36195e278ca542f4b1b40716dcf92571598f45"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ayirma ko‘rinishiga keltirib hisoblang: $126 : 7$.",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $140 : 7 - 14 : 7 = 20 - 2 = 18$.",
+            "incorrect": "Yana bir bor qarang: $126 = 140 - 14$."
+          },
+          "solution": [
+            "$126 = 140 - 14$.",
+            "$140 : 7 - 14 : 7 = 20 - 2 = 18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "e) 126 : 7 = (140 - 14) : 7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "e81058ad7bfe75486119027a5d36195e278ca542f4b1b40716dcf92571598f45"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "84 metrlik dokani qirqib, 6 metrlik bintlar tayyorlandi. Bitta dokadan nechta bint chiqadi?",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 + 4 = 14$ ta bint.",
+            "incorrect": "Yana bir bor qarang: $84 : 6 = (60 + 24) : 6$."
+          },
+          "solution": [
+            "$84 : 6 = (60 + 24) : 6$.",
+            "$10 + 4 = 14$ ta bint."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Bitta dokadan nechta bint chiqar ekan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "9e3cbd770516f4cd038b1c6879f8353faee385444c8640f87b1c0e0400f28b4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $749 : y = 7$.",
+          "answer": {
+            "type": "number",
+            "value": "107"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 749 : 7 = (700 + 49) : 7 = 100 + 7 = 107$.",
+            "incorrect": "Yana bir bor qarang: Noma’lum bo‘luvchi $=$ bo‘linuvchi $:$ bo‘linma."
+          },
+          "solution": [
+            "Noma’lum bo‘luvchi $=$ bo‘linuvchi $:$ bo‘linma.",
+            "$y = 749 : 7 = (700 + 49) : 7 = 100 + 7 = 107$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Tenglamalarni yeching. Javobini tekshiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "9e3cbd770516f4cd038b1c6879f8353faee385444c8640f87b1c0e0400f28b4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodalarni hisoblang va natijalarni jadvaldagi sonlar o‘rniga qo‘ying. Dori tayyorlovchi mutaxassis qanday ataladi?",
+          "figure": "p009-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "FARMASEVT"
+            },
+            {
+              "id": "o2",
+              "label": "FERMATSAVT"
+            },
+            {
+              "id": "o3",
+              "label": "FARMATSEVT"
+            },
+            {
+              "id": "o4",
+              "label": "FARMATSERT"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 900 825 427 685 825 790 424 37 456 790 → FARMATSEVT.",
+            "incorrect": "Yana bir bor qarang: F: $5\\,600 : 80 + 830 = 900$; A: $70 \\cdot 9 + 195 = 825$; R: $600 : 2 + 127 = 427$; M: $57 \\cdot 8 + 229 = 685$."
+          },
+          "solution": [
+            "F: $5\\,600 : 80 + 830 = 900$; A: $70 \\cdot 9 + 195 = 825$; R: $600 : 2 + 127 = 427$; M: $57 \\cdot 8 + 229 = 685$.",
+            "T: $8\\,000 : 8 - 210 = 790$; S: $69 \\cdot 8 - 128 = 424$; E: $25 \\cdot 8 - 163 = 37$; V: $1\\,800 : 3 - 144 = 456$.",
+            "900 825 427 685 825 790 424 37 456 790 → FARMATSEVT."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Dori tayyorlovchi mutaxassisni nima deb atash"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "9e3cbd770516f4cd038b1c6879f8353faee385444c8640f87b1c0e0400f28b4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi chap chizma bo‘yicha ifoda tuzib hisoblang: $((147 - 93) + (163 - 139)) : (24 : 8)$.",
+          "figure": "p010-2",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $78 : 3 = (60 + 18) : 3 = 20 + 6 = 26$.",
+            "incorrect": "Yana bir bor qarang: $147 - 93 = 54$; $163 - 139 = 24$; $54 + 24 = 78$."
+          },
+          "solution": [
+            "$147 - 93 = 54$; $163 - 139 = 24$; $54 + 24 = 78$.",
+            "$24 : 8 = 3$.",
+            "$78 : 3 = (60 + 18) : 3 = 20 + 6 = 26$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Har bir chizma uchun ifoda tuzib, uni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "22e81f7092b64c787da4dde6cd290acd8e85d6d6f50c085dd5bb98d5fe798920"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi o‘ng chizma bo‘yicha ifoda tuzib hisoblang: $720 : (38 \\cdot 9 - 47 \\cdot 6)$.",
+          "figure": "p010-2",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $720 : 60 = 12$.",
+            "incorrect": "Yana bir bor qarang: $38 \\cdot 9 = 342$; $47 \\cdot 6 = 282$; $342 - 282 = 60$."
+          },
+          "solution": [
+            "$38 \\cdot 9 = 342$; $47 \\cdot 6 = 282$; $342 - 282 = 60$.",
+            "$720 : 60 = 12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Har bir chizma uchun ifoda tuzib, uni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "22e81f7092b64c787da4dde6cd290acd8e85d6d6f50c085dd5bb98d5fe798920"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Havoni tozalash apparati minut mili 3 bilan 4 o‘rtasida yoki 8 bilan 9 o‘rtasida turganida ishlaydi (rasmga qarang). Apparat bir sutkada necha soat ishlaydi?",
+          "figure": "p010-3",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $240 : 60 = 4$ soat.",
+            "incorrect": "Yana bir bor qarang: Minut mili 3 dan 4 gacha 5 minutda, 8 dan 9 gacha yana 5 minutda o‘tadi: har soatda $5 + 5 = 10$ minut."
+          },
+          "solution": [
+            "Minut mili 3 dan 4 gacha 5 minutda, 8 dan 9 gacha yana 5 minutda o‘tadi: har soatda $5 + 5 = 10$ minut.",
+            "Sutkada: $24 \\cdot 10 = 240$ minut.",
+            "$240 : 60 = 4$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Bu apparat bir sutkada necha soat ishlaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "22e81f7092b64c787da4dde6cd290acd8e85d6d6f50c085dd5bb98d5fe798920"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-02-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bemorga kuniga 4 ta dori ichish buyurildi. Bir idishda 80 ta, ikkinchisida undan 56 ta kam dori bor. Bemor dorilarni necha kun ichadi?",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $104 : 4 = (80 + 24) : 4 = 20 + 6 = 26$ kun.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi idishda: $80 - 56 = 24$ ta."
+          },
+          "solution": [
+            "Ikkinchi idishda: $80 - 56 = 24$ ta.",
+            "Jami: $80 + 24 = 104$ ta.",
+            "$104 : 4 = (80 + 24) : 4 = 20 + 6 = 26$ kun."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Bemor bu dorilarni necha kun ichadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "22e81f7092b64c787da4dde6cd290acd8e85d6d6f50c085dd5bb98d5fe798920"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ],
+          "page_text_sha256": [
+            "e81058ad7bfe75486119027a5d36195e278ca542f4b1b40716dcf92571598f45",
+            "9e3cbd770516f4cd038b1c6879f8353faee385444c8640f87b1c0e0400f28b4c",
+            "22e81f7092b64c787da4dde6cd290acd8e85d6d6f50c085dd5bb98d5fe798920"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
