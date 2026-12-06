@@ -144,4 +144,62 @@ lesson(
             70, "Tenglamalarni tekshirishlar bilan yeching"),
     ],
 )
+# 91-mavzu ------------------------------------------------------------
+lesson(
+    "Aylana yordamida naqsh chizish",
+    figures=B.figs(71, 72),
+    cards=[
+        card("Sirkulsiz aylana",
+             "Aylanani sirkulsiz ham chizish mumkin: ipning bir uchini markazga mahkamlab, ikkinchi uchiga qalam bog‘lanadi. Ip tarang holda qalam markaz atrofida aylantiriladi.\n\n"
+             "Ipning markazdan qalamgacha bo‘lgan uzunligi — aylananing radiusi.",
+             71, "qanday qilib sirkulsiz aylana chizish", figs=[one(71, 1), one(71, 2)]),
+        card("Sirkul bilan gul chizish qoidalari",
+             "1. Sirkul bilan aylana chiziladi.\n"
+             "2. Sirkul holati o‘zgartirilmay, ignasi aylananing istalgan nuqtasiga qo‘yilib, yana aylana chiziladi.\n"
+             "3–7. Har bir yangi aylananing birinchi aylana bilan kesishish nuqtasi keyingi aylana uchun markaz qilib olinadi.\n"
+             "8. Hosil bo‘lgan gul bo‘yaladi.",
+             72, "Har bir yangi aylananing birinchi aylana bilan kesishish", figs=[one(71, 3), one(72, 1)]),
+        card("Aylanalardan naqsh",
+             "Bir xil radiusli aylanalarni bir qatorda, bir-birining markazidan o‘tkazib chizsak, takrorlanuvchi naqsh hosil bo‘ladi.\n\n"
+             "Kesishgan qismlarni turli ranglarga bo‘yab, chiroyli ornament olish mumkin.",
+             72, "Bu naqshni qanday chizishni o‘rganing", figs=[one(72, 2)]),
+    ],
+    examples=[
+        ex("Ip bilan aylana",
+           "Radiusi 3 cm bo‘lgan aylanani sirkulsiz chizish kerak. Ipni qanday tayyorlash kerak?",
+           ["Ipning bir uchini markaz nuqtaga mahkamlaymiz.", "Markazdan qalamgacha ip uzunligi radiusga — 3 cm ga teng bo‘lishi kerak.", "Ipni tarang tutib, qalamni markaz atrofida aylantiramiz."],
+           "Markazdan qalamgacha 3 cm ip", 71, "Shu usullardan biri bilan aylana chizing", fig=one(71, 2)),
+        ex("Gul nechta aylanadan",
+           "Qoidalar bo‘yicha gul chizildi: 1-qadamda bitta aylana, keyingi har bir qadamda bitta yangi aylana. 7-qadamdan keyin nechta aylana bo‘ladi?",
+           ["Har bir qadamda bitta aylana qo‘shiladi.", "1-qadamdan 7-qadamgacha 7 ta qadam — 7 ta aylana: markaziy aylana va uning atrofida 6 ta."],
+           "7 ta aylana", 71, "Sirkul yordamida gulni qanday chizish", fig=one(71, 3)),
+    ],
+    qs=[
+        num("Amallarni bajaring: $935750 - 380 \\cdot (490 : 70) \\cdot 10$.", "909150",
+            ["$490 : 70 = 7$; $380 \\cdot 7 = 2660$; $2660 \\cdot 10 = 26600$.", "$935750 - 26600 = 909150$."],
+            72, "Amallarni bajaring"),
+        num("Amallarni bajaring: $(2748 + 3696) : 6 \\cdot 20 + 178320$.", "199800",
+            ["$2748 + 3696 = 6444$; $6444 : 6 = 1074$; $1074 \\cdot 20 = 21480$.", "$21480 + 178320 = 199800$."],
+            72, "Amallarni bajaring"),
+        num("Gul chizishda markaziy aylana atrofida nechta aylana chiziladi (1-qadamdagi aylanadan tashqari)?", "6",
+            ["Jami 7 ta aylana chiziladi.", "Birinchisidan tashqari: $7 - 1 = 6$ ta."],
+            72, "nuqtasini keyingi aylanalar uchun", fig=one(71, 3)),
+        ch("Sirkul bilan gul chizishda ikkinchi aylanani chizishdan oldin sirkul bilan nima qilinadi?",
+           ["Ochilishi o‘zgartirilmaydi, ignasi birinchi aylana ustiga qo‘yiladi", "Sirkul kengroq ochiladi", "Sirkul torroq ochiladi", "Ignasi birinchi aylananing markazida qoldiriladi"],
+           ["Barcha aylanalar bir xil radiusli bo‘lishi kerak.", "Ignasi aylananing istalgan nuqtasiga qo‘yiladi."],
+           72, "ignasini aylananing istalgan joyiga"),
+        ch("Gul chizishda 3–7-aylanalarning markazi qayerda olinadi?",
+           ["Yangi aylananing birinchi aylana bilan kesishish nuqtasida", "Har doim birinchi aylananing markazida", "Ixtiyoriy joyda, aylanadan tashqarida", "Diametrning o‘rtasida"],
+           ["Qoida: har bir yangi aylananing birinchi aylana bilan kesishish nuqtasi keyingi aylana uchun markaz bo‘ladi."],
+           72, "nuqtasini keyingi aylanalar uchun"),
+        ch("Ip va qalam bilan aylana chizilganda ipning markazdan qalamgacha uzunligi nimaga teng?",
+           ["Radiusga", "Diametrga", "Aylana uzunligiga", "Ikki diametrga"],
+           ["Markazdan aylananing nuqtasigacha masofa — radius."],
+           71, "qanday qilib sirkulsiz aylana chizish", fig=one(71, 2)),
+        ch("Sirkul bilan chizilgan gulda barcha aylanalarning radiusi qanday?",
+           ["Hammasi teng", "Har biri oldingisidan katta", "Har biri oldingisidan kichik", "Ikkitasi teng, qolganlari har xil"],
+           ["Sirkulning holati o‘zgartirilmaydi.", "Demak, barcha aylanalar bir xil radiusli."],
+           72, "o‘zgartirmagan holda, uning"),
+    ],
+)
 finish()
