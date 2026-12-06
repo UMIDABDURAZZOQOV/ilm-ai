@@ -334,4 +334,55 @@ lesson(
             87, "bo‘yalgan joyning yuzini toping.", fig=one(87, 1)),
     ],
 )
+
+# 67-mavzu ------------------------------------------------------------
+lesson(
+    "Yuzni topishning nostandart usullari",
+    figures=B.figs(88, 89, 90),
+    cards=[
+        card("Boshqa o‘lchov birligi",
+             "Yuzni o‘lchash uchun kichik bir xil bo‘laklarni — guruch donalarini yoki katakchalarni — o‘lchov birligi qilib olish mumkin.\n\n"
+             "Avval 1 cm² ga nechta bo‘lak sig‘ishini sanaymiz, so‘ng shaklga sig‘gan bo‘laklar sonini shunga bo‘lamiz.",
+             88, "Afzal yuzni guruch yordamida", figs=[one(88, 1), one(88, 4)]),
+        card("Yarim, uchdan bir, chorak",
+             "Butunni 2 ta teng bo‘lakka bo‘lsak, bitta bo‘lak — yarim; 3 ta teng bo‘lakka bo‘lsak — uchdan bir; 4 ta teng bo‘lakka bo‘lsak — chorak.\n\n"
+             "Masalan, yuzi 12 cm² bo‘lgan to‘rtburchakning yarmi 6 cm², uchdan biri 4 cm², choragi 3 cm².",
+             89, "Bo‘yalgan qismlar nima uchun bunday", figs=[one(89, 1)]),
+    ],
+    examples=[
+        ex("Guruch bilan o‘lchash",
+           "1 cm² ga 8 ta guruch donasi sig‘adi. Oltiburchak ichiga 43 ta guruch donasi sig‘di. Oltiburchakning yuzi taxminan necha cm²?",
+           ["$8 \\cdot 5 = 40$, $8 \\cdot 6 = 48$.", "$43 : 8 = 5$ (qoldiq 3).", "Yuzi 5 cm² dan sal ko‘proq."],
+           "taxminan 5 cm²", 88, "8 ta guruch donasi sig‘ishini"),
+        ex("Asal idishlari",
+           "Asalarichida 12 ta bir litrlik va 23 ta ikki litrlik idishlarda asal bor. Jami necha litr asal bor?",
+           ["Bir litrliklarda: $12 \\cdot 1 = 12$ l.", "Ikki litrliklarda: $23 \\cdot 2 = 46$ l.", "Jami: $12 + 46 = 58$ l."],
+           "58 l", 90, "Asalarichida 12 ta bir litrlik", fig=one(90, 1)),
+    ],
+    qs=[
+        ch("L $49 : 7$, S $56 : 7$, I $54 : 9$, R $45 : 5$, U $40 : 8$, A $24 : 12$, Y $36 : 9$. 2, 8, 2, 7, 2, 9, 6 va 5, 4, 2, 8, 6 kataklarida qanday so‘zlar yashiringan?",
+           ["ASALARI UYASI", "ASALARI YUSAI", "SALARI UYASI", "ASALIRA UYASI"],
+           ["L 7, S 8, I 6, R 9, U 5, A 2, Y 4.", "2-8-2-7-2-9-6: A-S-A-L-A-R-I; 5-4-2-8-6: U-Y-A-S-I."],
+           88, "Yashiringan so‘zlarni toping.", fig=one(88, 2)),
+        ch("Asalarining uyasi qanday shaklda?",
+           ["Oltiburchak", "Kvadrat", "Uchburchak", "Doira"],
+           ["Har bir katakchaning 6 ta tomoni bor.", "Demak, bu oltiburchak."],
+           88, "asalarining uyasi ajoyib shaklda", fig=one(88, 3)),
+        num("Asalari inida 29 ta katakcha bor. Bitta katakchaning yuzi 5 cm² bo‘lsa, inning yuzi necha kvadrat santimetr?", "145",
+            ["Inning yuzi katakchalar yuzlarining yig‘indisiga teng.", "$29 \\cdot 5 = 145$ cm²."],
+            90, "Bitta uyaning yuzi", fig=one(90, 2)),
+        num("Bo‘yi 4 cm, eni 3 cm bo‘lgan to‘rtburchakning yarmi bo‘yaldi. Bo‘yalgan qismning yuzi necha kvadrat santimetr?", "6",
+            ["To‘rtburchak yuzi: $4 \\cdot 3 = 12$ cm².", "Yarmi: $12 : 2 = 6$ cm²."],
+            90, "uchinchisining chorak qismini"),
+        num("Bo‘yi 4 cm, eni 3 cm bo‘lgan to‘rtburchakning uchdan biri bo‘yaldi. Bo‘yalgan qismning yuzi necha kvadrat santimetr?", "4",
+            ["To‘rtburchak yuzi: $4 \\cdot 3 = 12$ cm².", "Uchdan biri: $12 : 3 = 4$ cm²."],
+            90, "uchinchisining chorak qismini"),
+        num("Katta idishdagi asal kichik idishdagidan 3 baravar ko‘p. Kichik idishdagi asal 48 ta ikki litrlik idishga solindi. Katta idishda necha litr asal bor?", "288",
+            ["Kichik idishda: $48 \\cdot 2 = 96$ l.", "Katta idishda: $96 \\cdot 3 = 288$ l."],
+            90, "Katta idishdagi asal kichkina", fig=one(90, 3)),
+        num("Katta idishdagi asal kichik idishdagidan 3 baravar ko‘p, kichik idishda 96 l asal bor. Ikkala idishda jami necha litr asal bor?", "384",
+            ["Katta idishda: $96 \\cdot 3 = 288$ l.", "Jami: $96 + 288 = 384$ l."],
+            90, "Katta idishdagi asal kichkina"),
+    ],
+)
 finish()
