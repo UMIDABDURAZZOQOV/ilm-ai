@@ -141,4 +141,62 @@ lesson(
              "Mirobod arzon: $1\\,081\\,000 - 1\\,062\\,700 = 18\\,300$ so‘m tejaladi."],
             116, "Qaysi bozordan xarid qilishi foydaliroq?", fig=one(116, 2)),
     ])
+# 37-mavzu ------------------------------------------------------------
+lesson(
+    "Narx, miqdor va qiymat",
+    figures=B.figs(117, 118, 119),
+    cards=[
+        card("Narx, miqdor va qiymat",
+             "Qiymat = Narx · Miqdor: $C = a \\cdot n$.\n"
+             "Narx = Qiymat : Miqdor: $a = C : n$.\n"
+             "Miqdor = Qiymat : Narx: $n = C : a$.\n\n"
+             "Masalan, daftar 700 so‘m bo‘lsa, 8 ta daftar: $700 \\cdot 8 = 5\\,600$ so‘m.",
+             117, "Bitta daftarning narxi 700 so‘m.", figs=[one(117, 3), one(117, 2)]),
+        card("Jadval bilan ishlash",
+             "Jadvalning har bir qatorida ikkita kattalik ma’lum bo‘lsa, uchinchisini formuladan topamiz. Masalan, olma 22 800 so‘m/kg, 7 kg: qiymati $22\\,800 \\cdot 7 = 159\\,600$ so‘m.",
+             117, "Jadvalni to‘ldiring.", figs=[one(117, 4), one(117, 1)]),
+    ],
+    examples=[
+        ex("Daftarlar",
+           "Bitta daftar 700 so‘m. 8 ta daftar qancha bo‘ladi?",
+           ["Qiymat = Narx · Miqdor.", "$700 \\cdot 8 = 5\\,600$ so‘m."],
+           "5 600 so‘m", 117, "8 ta daftar qancha bo‘ladi?"),
+        ex("Tenglama",
+           "Yeching: $178\\,300 + (x + 340\\,125) = 551\\,925$.",
+           ["Qavsdagi qo‘shiluvchi: $x + 340\\,125 = 551\\,925 - 178\\,300 = 373\\,625$.", "$x = 373\\,625 - 340\\,125 = 33\\,500$."],
+           "$x = 33\\,500$", 119, "a) 178 300 + (x + 340 125) = 551 925"),
+    ],
+    qs=[
+        num("Jadvalga qarang: qalam 3 000 so‘m/dona, qiymati 60 000 so‘m. Nechta qalam olingan?", "20",
+            ["Miqdor = Qiymat : Narx.", "$60\\,000 : 3\\,000 = 20$ dona."],
+            117, "Jadvalni to‘ldiring.", fig=one(117, 4)),
+        ch("Tasma 5 m, qiymati 45 000 so‘m. Uning narxini qaysi formula bilan topamiz?",
+           ["$a = C : n$, ya’ni $45\\,000 : 5 = 9\\,000$ so‘m/m", "$C = a \\cdot n$, ya’ni $45\\,000 \\cdot 5$", "$n = C : a$, ya’ni $45\\,000 : 9\\,000$", "$a = n : C$"],
+           ["Narx = Qiymat : Miqdor.", "$45\\,000 : 5 = 9\\,000$ so‘m/m."],
+           117, "Narx = Qiymat : Miqdor"),
+        num("Murod 12 000 so‘mlik 8 dona muzqaymoq va 23 000 so‘mlik 3 dona tort olmoqchi. Hamyonida 200 000 so‘m bor. Unda necha so‘m qoladi?", "35000",
+            ["Muzqaymoq: $12\\,000 \\cdot 8 = 96\\,000$; tort: $23\\,000 \\cdot 3 = 69\\,000$.", "Xarid: $96\\,000 + 69\\,000 = 165\\,000$.", "Qoladi: $200\\,000 - 165\\,000 = 35\\,000$ so‘m."],
+            117, "Hamyonida 200 ming so‘m bor."),
+        num("5 kg kartoshka 30 000 so‘m bo‘lsa, 7 kg kartoshka necha so‘m bo‘ladi?", "42000",
+            ["1 kg narxi: $30\\,000 : 5 = 6\\,000$ so‘m.", "7 kg: $6\\,000 \\cdot 7 = 42\\,000$ so‘m."],
+            118, "7 kilogramm kartoshka qancha bo‘ladi?"),
+        num("Bir shisha yog‘ 13 000 so‘m va u bir quti sutdan 4 000 so‘m arzon. 3 shisha yog‘ va 4 quti sut necha so‘m bo‘ladi?", "107000",
+            ["Sut: $13\\,000 + 4\\,000 = 17\\,000$ so‘m.", "$13\\,000 \\cdot 3 + 17\\,000 \\cdot 4 = 39\\,000 + 68\\,000 = 107\\,000$ so‘m."],
+            118, "3 shisha yog‘ va 4 quti sutning"),
+        num("Jadvalga qarang: bo‘g‘irsoq 1 600 so‘mdan 3 dona, somsa 2 300 so‘mdan 6 dona. Jami qiymat necha so‘m?", "18600",
+            ["Bo‘g‘irsoq: $1\\,600 \\cdot 3 = 4\\,800$ so‘m.", "Somsa: $2\\,300 \\cdot 6 = 13\\,800$ so‘m.", "Jami: $4\\,800 + 13\\,800 = 18\\,600$ so‘m."],
+            118, "Jadvalga qarab masala tuzing.", fig=one(118, 1)),
+        num("Tenglamani yeching: $45\\,600 + (720\\,675 - y) = 551\\,925$.", "214350",
+            ["$720\\,675 - y = 551\\,925 - 45\\,600 = 506\\,325$.", "$y = 720\\,675 - 506\\,325 = 214\\,350$."],
+            119, "a) 45 600 + (720 675 - y) = 551 925"),
+        num("Tenglamani yeching: $289\\,410 - (x + 13\\,135) = 76\\,499$.", "199776",
+            ["Ayriluvchi: $x + 13\\,135 = 289\\,410 - 76\\,499 = 212\\,911$.", "$x = 212\\,911 - 13\\,135 = 199\\,776$."],
+            119, "b) 289 410 - (x + 13 135) = 76 499"),
+        num("Jadvalga qarang: chit 27 500 so‘m/m dan 9 m, atlas 48 300 so‘m/m dan 7 m. Hammasi necha so‘m?", "585600",
+            ["Chit: $27\\,500 \\cdot 9 = 247\\,500$ so‘m.", "Atlas: $48\\,300 \\cdot 7 = 338\\,100$ so‘m.", "Jami: $247\\,500 + 338\\,100 = 585\\,600$ so‘m."],
+            119, "Jadval asosida masalani yeching.", fig=one(119, 2)),
+        num("Tenglamani yeching: $423\\,700 - (x - 60\\,498) = 121\\,156$.", "363042",
+            ["Ayriluvchi: $x - 60\\,498 = 423\\,700 - 121\\,156 = 302\\,544$.", "Kamayuvchi: $x = 302\\,544 + 60\\,498 = 363\\,042$."],
+            119, "b) 423 700 - (x - 60 498) = 121 156"),
+    ])
 finish()
