@@ -137,4 +137,65 @@ lesson(
             54, "8 kishilik oila qancha to‘laydi?"),
     ],
 )
+
+# 56-mavzu ------------------------------------------------------------
+lesson(
+    "Uch xonali songa burchakli bo‘lish",
+    figures=B.figs(55, 56, 57),
+    cards=[
+        card("Uch xonali songa bo‘lish",
+             "Uch xonali songa bo‘lish ham ikki xonali songa bo‘lish kabi bajariladi: to‘liqsiz bo‘linuvchini ajratamiz, "
+             "bo‘linmani tanlaymiz, qoldiqni topamiz va keyingi raqamni tushiramiz.\n\n"
+             "Masalan, $774 : 129$: $129 \\cdot 6 = 774$, demak javob 6.",
+             55, "Uch xonali songa bo‘lish ham ikki xonali songa bo‘lish kabi bajariladi."),
+        card("Bir xil javoblar",
+             "$1792 : 7 = 256$, $7936 : 31 = 256$, $31744 : 124 = 256$.\n\n"
+             "Bo‘luvchi bir necha marta ortsa va bo‘linuvchi ham shuncha marta ortsa, bo‘linma o‘zgarmaydi: $124 = 31 \\cdot 4$ va $31744 = 7936 \\cdot 4$.",
+             55, "Hisoblashlarni daftaringizda bajaring. Nimani sezdingiz?", figs=[one(55, 2)]),
+    ],
+    examples=[
+        ex("Ko‘mir vagonlari",
+           "Bitta vagonga 67 tonna toshko‘mir yuklanadi. 1 206 tonna ko‘mirni tashish uchun nechta vagon kerak?",
+           ["$1206 : 67$: 120 — to‘liqsiz bo‘linuvchi, $67 \\cdot 1 = 67$, qoldiq 53.", "536 ni olamiz: $67 \\cdot 8 = 536$.", "Javob: 18 ta vagon."],
+           "18 ta vagon", 56, "1 206 tonna ko‘mirni tashish uchun", fig=one(56, 1)),
+        ex("Shaxta maydoni",
+           "Shaxta uchun uzunligi 700 m, eni undan 150 m qisqa bo‘lgan to‘rtburchak joy ajratilgan. Perimetrini toping.",
+           ["Eni: $700 - 150 = 550$ m.", "Perimetr: $(700 + 550) \\cdot 2 = 2500$ m."],
+           "2500 m", 56, "uzunligi 700 m, eni 150 m", fig=one(56, 5)),
+    ],
+    qs=[
+        ch("Ifodalarni qiymatlari bilan tutashtiring: VOL $12 \\cdot 11$, AS $15 \\cdot 18$, NI $60 \\cdot 42$, GRA $17 \\cdot 24$; qiymatlar: 270 BEST, 408 FIT, 132 FRAM, 2520 KEL. Qaysi foydali qazilma nomi to‘g‘ri hosil bo‘ladi?",
+           ["GRAFIT", "GRAKEL", "ASFRAM", "VOLBEST"],
+           ["$17 \\cdot 24 = 408$ — FIT.", "Demak GRA + FIT = GRAFIT. Qolganlari: VOLFRAM, ASBEST, NIKEL."],
+           55, "Ifodalar va ularning qiymatlarini tutashtiring"),
+        num("$4256 : 152$ ni bajaring.", "28",
+            ["425 — to‘liqsiz bo‘linuvchi: $152 \\cdot 2 = 304$, qoldiq 121.", "1216 ni olamiz: $152 \\cdot 8 = 1216$. Javob: 28."],
+            55, "Hisoblang. 774:129"),
+        num("$25745 : 271$ ni bajaring.", "95",
+            ["2574 — to‘liqsiz bo‘linuvchi: $271 \\cdot 9 = 2439$, qoldiq 135.", "1355 ni olamiz: $271 \\cdot 5 = 1355$. Javob: 95."],
+            55, "Hisoblang. 774:129"),
+        num("Yuk poyezdiga har biriga 60 tonna neft sig‘adigan 3 ta va 50 tonna sig‘adigan 5 ta sisterna ulandi. Jami qancha neft bor (tonnada)?", "430",
+            ["$60 \\cdot 3 = 180$, $50 \\cdot 5 = 250$.", "$180 + 250 = 430$ t."],
+            56, "Yuk poyezdiga har biriga 60 tonna neft", fig=one(56, 2)),
+        num("Shaxtadan bir yilda 3 139 000 tonna ko‘mir qazib olindi. Bir yil 365 kun bo‘lsa, kuniga qancha ko‘mir qazib olinadi (tonnada)?", "8600",
+            ["$3139000 = 3139$ ming. $3139 : 365 = 8$ (qoldiq 219).", "$2190 : 365 = 6$, so‘ng qolgan ikkita 0 ni yozamiz: $8600$.", "Tekshirish: $365 \\cdot 8600 = 3139000$. Kuniga 8600 tonna."],
+            56, "Birinchi shaxtadan bir yilda 3 139 000 tonna"),
+        num("Tomonlari 9 dm, 7 dm, 15 dm va 11 dm bo‘lgan to‘rtburchakning perimetrini toping (dm da).", "42",
+            ["$9 + 7 + 15 + 11 = 42$ dm."],
+            56, "Bu shakllarning perimetrini toping.", fig=one(56, 3)),
+        num("Tomonlari 82 m, 118 m va 107 m bo‘lgan uchburchakning perimetrini toping (m da).", "307",
+            ["$82 + 118 + 107 = 307$ m."],
+            56, "Bu shakllarning perimetrini toping.", fig=one(56, 4)),
+        ch("K $3763 : 53$, O $2310 : 42$, N $8188 : 92$, A $1443 : 39$, L $6441 : 113$, Y $7008 : 219$, T $4998 : 147$, SH $13536 : 752$. Javoblarni 18, 34, 55, 57, 89, 32, 37 kataklariga qo‘ysak, qaysi so‘z chiqadi?",
+           ["SHTOLNYA", "SHTONLYA", "SHOTLNYA", "SHTOLYNA"],
+           ["SH 18, T 34, O 55, L 57, N 89, Y 32, A 37 (K $= 71$ ishlatilmaydi).", "18-34-55-57-89-32-37: SH-T-O-L-N-Y-A."],
+           57, "foydali qazilmalar qazib olinadigan", fig=one(57, 2)),
+        num("$13536 : 752$ ni bajaring.", "18",
+            ["1353 — to‘liqsiz bo‘linuvchi: $752 \\cdot 1 = 752$, qoldiq 601.", "6016 ni olamiz: $752 \\cdot 8 = 6016$. Javob: 18."],
+            57, "Bo‘lishni bajarsangiz"),
+        num("Birinchi kun karyerdan 24 mashina ko‘mir olib chiqildi, ikkinchi kun 4 mashina kam, uchinchi kun birinchi va ikkinchi kunlardagidan birgalikda 2 baravar kam. Uch kunda necha mashina?", "66",
+            ["Ikkinchi kun: $24 - 4 = 20$.", "Uchinchi kun: $(24 + 20) : 2 = 22$.", "Jami: $24 + 20 + 22 = 66$ mashina."],
+            57, "Birinchi kun karyerdan 24 mashina"),
+    ],
+)
 finish()
