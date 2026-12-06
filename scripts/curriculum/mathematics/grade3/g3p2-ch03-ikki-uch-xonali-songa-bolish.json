@@ -1853,6 +1853,623 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-19-r1",
+      "sequence": 19,
+      "title": "Sonlarni bo‘lish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p058-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p058-1.webp",
+          "width": 426,
+          "height": 265
+        },
+        {
+          "id": "p058-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p058-2.webp",
+          "width": 890,
+          "height": 159
+        },
+        {
+          "id": "p058-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p058-3.webp",
+          "width": 890,
+          "height": 157
+        },
+        {
+          "id": "p059-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p059-1.webp",
+          "width": 854,
+          "height": 201
+        },
+        {
+          "id": "p059-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p059-2.webp",
+          "width": 329,
+          "height": 293
+        },
+        {
+          "id": "p060-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p060-1.webp",
+          "width": 626,
+          "height": 168
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bo‘luvchi katta — bo‘linma kichik",
+          "body": "Bir xil sonni turli sonlarga bo‘lsak, bo‘luvchi qancha katta bo‘lsa, bo‘linma shuncha kichik bo‘ladi.\n\n$12798 : 3 > 12798 : 9$, chunki $3 < 9$. Bo‘luvchi 2 marta ortsa, bo‘linma 2 marta kamayadi: $18432 : 48$ — bu $18432 : 24$ ning yarmi.",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Ifodalarni hisoblamay turib, ularni taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "8bfe7fc2ddb6b44bf090db72c557ffdf3dc14a97869b656acd5b62507c2c2dde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuz va bir tomon",
+          "body": "To‘g‘ri to‘rtburchakning yuzi va bir tomoni ma’lum bo‘lsa, ikkinchi tomonini bo‘lish bilan topamiz.\n\n$S = 92000$ m², eni 230 m: uzunligi $92000 : 230 = 400$ m.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "har bir joyning uzunligini aniqlang."
+            }
+          ],
+          "figures": [
+            "p059-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "8862edb3b99ede7b52c6a6bdae70a32d5a25fe7447e6112f96731095a928b8e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Xonaki hayvonlar",
+          "problem": "Mangust $12942 : 719$, lama $12474 : 54$, bo‘g‘ma ilon $10285 : 121$, qo‘tos $8662 : 61$. Xitoy $63 + 79$, Hindiston $111 - 93$, Peru $420 - 189$, Braziliya $42 + 43$. Qaysi hayvon qaysi mamlakatda xonaki?",
+          "steps": [
+            "Mangust 18, lama 231, bo‘g‘ma ilon 85, qo‘tos 142.",
+            "Xitoy 142, Hindiston 18, Peru 231, Braziliya 85.",
+            "Xitoy — qo‘tos, Hindiston — mangust, Peru — lama, Braziliya — bo‘g‘ma ilon."
+          ],
+          "answer": "Xitoy — qo‘tos, Hindiston — mangust, Peru — lama, Braziliya — bo‘g‘ma ilon",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Turli mamlakatlarda qaysi jonivorlar xonaki"
+            }
+          ],
+          "figure": "p058-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "8bfe7fc2ddb6b44bf090db72c557ffdf3dc14a97869b656acd5b62507c2c2dde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Fermer xo‘jaligi",
+          "problem": "215 ta qo‘y bor, echkilar qo‘ylardan 126 ta kam, sigirlar qo‘y va echkilar birgalikda qancha bo‘lsa, shundan 2 baravar kam. Jami nechta jonivor?",
+          "steps": [
+            "Echkilar: $215 - 126 = 89$.",
+            "Sigirlar: $(215 + 89) : 2 = 304 : 2 = 152$.",
+            "Jami: $215 + 89 + 152 = 456$."
+          ],
+          "answer": "456 ta",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Fermer xo‘jaligida 215 ta qo‘y bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "8bfe7fc2ddb6b44bf090db72c557ffdf3dc14a97869b656acd5b62507c2c2dde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-19-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$12474 : 54$ ni bajaring (lama uchun ifoda).",
+          "answer": {
+            "type": "number",
+            "value": "231"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 167: $54 \\cdot 3 = 162$, qoldiq 5; 54: $54 \\cdot 1 = 54$. Javob: 231.",
+            "incorrect": "Yana bir bor qarang: 124 — to‘liqsiz bo‘linuvchi: $54 \\cdot 2 = 108$, qoldiq 16."
+          },
+          "solution": [
+            "124 — to‘liqsiz bo‘linuvchi: $54 \\cdot 2 = 108$, qoldiq 16.",
+            "167: $54 \\cdot 3 = 162$, qoldiq 5; 54: $54 \\cdot 1 = 54$. Javob: 231."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Turli mamlakatlarda qaysi jonivorlar xonaki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "8bfe7fc2ddb6b44bf090db72c557ffdf3dc14a97869b656acd5b62507c2c2dde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Suruvda 196 ta qo‘y bor. Uni 7 guruhga teng bo‘lsak, har birida nechtadan qo‘y bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har birida 28 ta.",
+            "incorrect": "Yana bir bor qarang: $196 : 7$: $19 : 7 = 2$ (q. 5), $56 : 7 = 8$."
+          },
+          "solution": [
+            "$196 : 7$: $19 : 7 = 2$ (q. 5), $56 : 7 = 8$.",
+            "Har birida 28 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Suruvda 196 ta qo‘y bor edi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "8bfe7fc2ddb6b44bf090db72c557ffdf3dc14a97869b656acd5b62507c2c2dde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hisoblamay turib taqqoslang: $11175 : 745$ va $11175 : 447$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$11175 : 745 < 11175 : 447$"
+            },
+            {
+              "id": "o2",
+              "label": "$11175 : 745 > 11175 : 447$"
+            },
+            {
+              "id": "o3",
+              "label": "$11175 : 745 = 11175 : 447$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $745 > 447$ — kattaroq songa bo‘lganda bo‘linma kichikroq.",
+            "incorrect": "Yana bir bor qarang: Bo‘linuvchi bir xil."
+          },
+          "solution": [
+            "Bo‘linuvchi bir xil.",
+            "$745 > 447$ — kattaroq songa bo‘lganda bo‘linma kichikroq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Ifodalarni hisoblamay turib, ularni taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "8bfe7fc2ddb6b44bf090db72c557ffdf3dc14a97869b656acd5b62507c2c2dde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Molxona uchun yuzi 51 000 m², eni 170 m bo‘lgan to‘g‘ri to‘rtburchak joy ajratildi. Uning uzunligi necha metr?",
+          "figure": "p059-1",
+          "answer": {
+            "type": "number",
+            "value": "300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bittadan 0 olib tashlaymiz: $5100 : 17 = 300$ m.",
+            "incorrect": "Yana bir bor qarang: Bittadan 0 olib tashlaymiz: $5100 : 17 = 300$ m."
+          },
+          "solution": [
+            "Bittadan 0 olib tashlaymiz: $5100 : 17 = 300$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Molxona uchun ikkita joy ajratilgan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "8862edb3b99ede7b52c6a6bdae70a32d5a25fe7447e6112f96731095a928b8e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(6 + 5) \\cdot 3$, $(6 + 5) + (6 + 5) + (6 + 5)$, $6 \\cdot 3 + 5 \\cdot 3$, $6 + 5 \\cdot 3$ — qaysi ifoda ortiqcha?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$6 + 5 \\cdot 3$"
+            },
+            {
+              "id": "o2",
+              "label": "$(6 + 5) \\cdot 3$"
+            },
+            {
+              "id": "o3",
+              "label": "$6 \\cdot 3 + 5 \\cdot 3$"
+            },
+            {
+              "id": "o4",
+              "label": "$(6 + 5) + (6 + 5) + (6 + 5)$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + 5 \\cdot 3 = 6 + 15 = 21$ — u ortiqcha.",
+            "incorrect": "Yana bir bor qarang: Uchtasining qiymati 33."
+          },
+          "solution": [
+            "Uchtasining qiymati 33.",
+            "$6 + 5 \\cdot 3 = 6 + 15 = 21$ — u ortiqcha."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Har bir ustundagi ortiqcha ifodani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "8862edb3b99ede7b52c6a6bdae70a32d5a25fe7447e6112f96731095a928b8e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qishda har bir sigirdan 12 l sut olinib, jami 720 l sut olindi. Sigirlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $720 : 12 = 60$ ta sigir.",
+            "incorrect": "Yana bir bor qarang: $720 : 12 = 60$ ta sigir."
+          },
+          "solution": [
+            "$720 : 12 = 60$ ta sigir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Savolga javob berish uchun ifodalar tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "8862edb3b99ede7b52c6a6bdae70a32d5a25fe7447e6112f96731095a928b8e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $x + 334915 = 680324$.",
+          "answer": {
+            "type": "number",
+            "value": "345409"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 345409$. Tekshirish: $345409 + 334915 = 680324$.",
+            "incorrect": "Yana bir bor qarang: $x = 680324 - 334915$."
+          },
+          "solution": [
+            "$x = 680324 - 334915$.",
+            "$x = 345409$. Tekshirish: $345409 + 334915 = 680324$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Tenglamani yechib, javobini tekshirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "49644f5f68d00a29bcebd5fbdf84e6dddf5839ad85cf3cd205b840a3ab7ad2f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sigir bir bog‘ pichanni 1 kunda, ot 2 kunda, qo‘y 3 kunda yeydi. 30 kunda uchalasi birgalikda necha bog‘ pichan yeydi?",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $30 + 15 + 10 = 55$ bog‘.",
+            "incorrect": "Yana bir bor qarang: Sigir: $30 : 1 = 30$; ot: $30 : 2 = 15$; qo‘y: $30 : 3 = 10$."
+          },
+          "solution": [
+            "Sigir: $30 : 1 = 30$; ot: $30 : 2 = 15$; qo‘y: $30 : 3 = 10$.",
+            "Jami: $30 + 15 + 10 = 55$ bog‘."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Sigir bir bog‘ pichanni 1 kunda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "49644f5f68d00a29bcebd5fbdf84e6dddf5839ad85cf3cd205b840a3ab7ad2f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Otlar bir kunda 132 kg pichan yeydi va pichanni 3 kunda tugatadi. Qo‘ylar xuddi shuncha pichanni 9 kunda yeydi. Qo‘ylar bir kunda necha kilogramm pichan yeydi?",
+          "figure": "p060-1",
+          "answer": {
+            "type": "number",
+            "value": "44"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qo‘ylar bir kunda: $396 : 9 = 44$ kg.",
+            "incorrect": "Yana bir bor qarang: Pichan: $132 \\cdot 3 = 396$ kg."
+          },
+          "solution": [
+            "Pichan: $132 \\cdot 3 = 396$ kg.",
+            "Qo‘ylar bir kunda: $396 : 9 = 44$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Otlar bu pichanni 3 kunda, qo‘ylar 9 kunda yeydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "49644f5f68d00a29bcebd5fbdf84e6dddf5839ad85cf3cd205b840a3ab7ad2f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-19-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A $234 + 728$, B $193 + 893$, U $3375 : 9$, N $253 \\cdot 4$, T $1792 : 8$. 224, 962, 1086, 375, 1012 kataklariga harflarni qo‘ysak, qaysi so‘z chiqadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "TUBAN"
+            },
+            {
+              "id": "o2",
+              "label": "BATUN"
+            },
+            {
+              "id": "o3",
+              "label": "TANUB"
+            },
+            {
+              "id": "o4",
+              "label": "TABUN"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 224-962-1086-375-1012: T-A-B-U-N.",
+            "incorrect": "Yana bir bor qarang: T $224$, A $962$, B $1086$, U $375$, N $1012$."
+          },
+          "solution": [
+            "T $224$, A $962$, B $1086$, U $375$, N $1012$.",
+            "224-962-1086-375-1012: T-A-B-U-N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Bu hayvonlar guruhi qanday atalishini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "49644f5f68d00a29bcebd5fbdf84e6dddf5839ad85cf3cd205b840a3ab7ad2f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            58,
+            59,
+            60
+          ],
+          "page_text_sha256": [
+            "8bfe7fc2ddb6b44bf090db72c557ffdf3dc14a97869b656acd5b62507c2c2dde",
+            "8862edb3b99ede7b52c6a6bdae70a32d5a25fe7447e6112f96731095a928b8e3",
+            "49644f5f68d00a29bcebd5fbdf84e6dddf5839ad85cf3cd205b840a3ab7ad2f6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
