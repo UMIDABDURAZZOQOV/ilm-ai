@@ -1,0 +1,1693 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch09",
+    "order": 9,
+    "title": "Kasrlarni qo‘shish va ayirish"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-18-r1",
+      "sequence": 18,
+      "title": "Kasrlarni qo‘shish va ayirish: qandolatchi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p055-tort-bezash",
+          "kind": "image",
+          "src": "matematika-4-p3/p055-tort-bezash.webp",
+          "width": 421,
+          "height": 237
+        },
+        {
+          "id": "p055-tort-ulushlari",
+          "kind": "image",
+          "src": "matematika-4-p3/p055-tort-ulushlari.webp",
+          "width": 253,
+          "height": 251
+        },
+        {
+          "id": "p056-qoshish-nuri",
+          "kind": "image",
+          "src": "matematika-4-p3/p056-qoshish-nuri.webp",
+          "width": 873,
+          "height": 93
+        },
+        {
+          "id": "p056-ayirish-nuri",
+          "kind": "image",
+          "src": "matematika-4-p3/p056-ayirish-nuri.webp",
+          "width": 874,
+          "height": 90
+        }
+      ],
+      "cards": [
+        {
+          "title": "Suratlarni qo‘shing",
+          "body": "Maxrajlar bir xil bo‘lsa, suratlarni qo‘shing. Maxrajni o‘zgartirmang.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Bir xil maxrajli kasrlarni qo‘shish uchun bu kasrlarning suratlarini qo‘shish"
+            }
+          ],
+          "figure": "p055-tort-bezash",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "5fe1b7e3520e85eb69634acbc6c4ae00eb0ce0ca31481995ad6164394ac2bf67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Suratlarni ayiring",
+          "body": "Maxrajlar bir xil bo‘lsa, birinchi suratdan ikkinchisini ayiring. Maxrajni o‘zgartirmang.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Bir xil maxrajli kasrlarni ayirish uchun birinchi kasrning suratidan"
+            }
+          ],
+          "figures": [
+            "p056-qoshish-nuri",
+            "p056-ayirish-nuri"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "5fe1b7e3520e85eb69634acbc6c4ae00eb0ce0ca31481995ad6164394ac2bf67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Olchaning qolgan qismi",
+          "problem": "3 400 g olchaning $\\frac{2}{17}$ qismi tortga, $\\frac{4}{17}$ qismi pishiriqqa ketdi. Necha gramm olcha qoldi?",
+          "steps": [
+            "Qolgan qism $\\frac{17-2-4}{17}=\\frac{11}{17}$.",
+            "Bir ulush $3400\\div17=200$ g. Qolgan olcha $200\\times11=2200$ g."
+          ],
+          "answer": "2 200 g",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Tort pishirish uchun hamma olchaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "d3c3a3f353de445473ae8e4b09ac3489c58f9905247f0ab95709f08dc41bd914"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-18-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qizlar tortning $\\frac38$ qismini, o‘g‘il bolalar $\\frac28$ qismini oldi. Ular jami qanday qismini oldi?",
+          "figure": "p055-tort-ulushlari",
+          "answer": {
+            "type": "number",
+            "value": "5/8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{3+2}{8}=\\frac58$.",
+            "incorrect": "Yana bir bor qarang: Suratlarni qo‘shing va maxrajni saqlang."
+          },
+          "solution": [
+            "Suratlarni qo‘shing va maxrajni saqlang.",
+            "$\\frac{3+2}{8}=\\frac58$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Tortning qanday qismi qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "5fe1b7e3520e85eb69634acbc6c4ae00eb0ce0ca31481995ad6164394ac2bf67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tortning $\\frac58$ qismi olindi. Tortning qanday qismi qoldi?",
+          "figure": "p055-tort-ulushlari",
+          "answer": {
+            "type": "number",
+            "value": "3/8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac88-\\frac58=\\frac38$.",
+            "incorrect": "Yana bir bor qarang: Butun tort $\\frac88$."
+          },
+          "solution": [
+            "Butun tort $\\frac88$.",
+            "$\\frac88-\\frac58=\\frac38$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Tortning qanday qismi qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "5fe1b7e3520e85eb69634acbc6c4ae00eb0ce0ca31481995ad6164394ac2bf67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-18-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sonli nurda $\\frac{2}{12}$ dan boshlab o‘ngga 4 qadam yuring. Qaysi kasrga keldingiz?",
+          "figure": "p056-qoshish-nuri",
+          "answer": {
+            "type": "number",
+            "value": "6/12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{2+4}{12}=\\frac{6}{12}$.",
+            "incorrect": "Yana bir bor qarang: Har qadam $\\frac{1}{12}$ ga teng."
+          },
+          "solution": [
+            "Har qadam $\\frac{1}{12}$ ga teng.",
+            "$\\frac{2+4}{12}=\\frac{6}{12}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Qo‘shishni sonli nur yordamida bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "c2806ae4854542ac5e13a94209bd1e4fca821019332e122af320d6d2c4ad35e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sonli nurda $\\frac78$ dan chapga 1 qadam yuring. Qaysi kasrga keldingiz?",
+          "figure": "p056-ayirish-nuri",
+          "answer": {
+            "type": "number",
+            "value": "6/8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac78-\\frac18=\\frac68$.",
+            "incorrect": "Yana bir bor qarang: Chapga yurganda $\\frac18$ ni ayiring."
+          },
+          "solution": [
+            "Chapga yurganda $\\frac18$ ni ayiring.",
+            "$\\frac78-\\frac18=\\frac68$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Ayirishni sonli nur yordamida bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "c2806ae4854542ac5e13a94209bd1e4fca821019332e122af320d6d2c4ad35e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tortlarning $\\frac{5}{18}$ qismi shokoladli, $\\frac{9}{18}$ qismi mevali. Qolganlari yong‘oqli. Yong‘oqli tortlar qanday qismni tashkil etadi?",
+          "answer": {
+            "type": "number",
+            "value": "4/18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yong‘oqli tortlar $\\frac{18-14}{18}=\\frac4{18}$.",
+            "incorrect": "Yana bir bor qarang: Shokoladli va mevali tortlar $\\frac{5+9}{18}=\\frac{14}{18}$."
+          },
+          "solution": [
+            "Shokoladli va mevali tortlar $\\frac{5+9}{18}=\\frac{14}{18}$.",
+            "Yong‘oqli tortlar $\\frac{18-14}{18}=\\frac4{18}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Tortlarning qanday qismi yong‘oqlar bilan bezatilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "c2806ae4854542ac5e13a94209bd1e4fca821019332e122af320d6d2c4ad35e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tanlovdagi 90 ta tortning $\\frac{9}{18}$ qismi mevali. Mevali tortlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘qqiz ulush $5\\times9=45$ ta.",
+            "incorrect": "Yana bir bor qarang: Bir ulush $90\\div18=5$ ta."
+          },
+          "solution": [
+            "Bir ulush $90\\div18=5$ ta.",
+            "To‘qqiz ulush $5\\times9=45$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "nechtasi mevalar bilan bezatilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "c2806ae4854542ac5e13a94209bd1e4fca821019332e122af320d6d2c4ad35e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x+\\frac3{81}=\\frac{28}{81}$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "25/81"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=\\frac{28-3}{81}=\\frac{25}{81}$.",
+            "incorrect": "Yana bir bor qarang: Noma’lum qo‘shiluvchini topish uchun yig‘indidan ma’lum qo‘shiluvchini ayiring."
+          },
+          "solution": [
+            "Noma’lum qo‘shiluvchini topish uchun yig‘indidan ma’lum qo‘shiluvchini ayiring.",
+            "$x=\\frac{28-3}{81}=\\frac{25}{81}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "d3c3a3f353de445473ae8e4b09ac3489c58f9905247f0ab95709f08dc41bd914"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-18-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\frac19$, $\\frac3{10}$, $\\frac5{11}$, $\\frac7{12}$. Keyingi ikki kasrni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac8{13}$ va $\\frac9{14}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac9{13}$ va $\\frac{11}{14}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac9{12}$ va $\\frac{11}{12}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingi kasrlar $\\frac9{13}$ va $\\frac{11}{14}$.",
+            "incorrect": "Yana bir bor qarang: Surat 2 taga, maxraj 1 taga ortadi."
+          },
+          "solution": [
+            "Surat 2 taga, maxraj 1 taga ortadi.",
+            "Keyingi kasrlar $\\frac9{13}$ va $\\frac{11}{14}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Qonuniyatni aniqlang va navbatdagi ikkita kasrni yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "d3c3a3f353de445473ae8e4b09ac3489c58f9905247f0ab95709f08dc41bd914"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            55,
+            56,
+            57
+          ],
+          "page_text_sha256": [
+            "5fe1b7e3520e85eb69634acbc6c4ae00eb0ce0ca31481995ad6164394ac2bf67",
+            "c2806ae4854542ac5e13a94209bd1e4fca821019332e122af320d6d2c4ad35e4",
+            "d3c3a3f353de445473ae8e4b09ac3489c58f9905247f0ab95709f08dc41bd914"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-19-r1",
+      "sequence": 19,
+      "title": "Kasrlarni qo‘shish va ayirish: oshpaz",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p058-oshpaz",
+          "kind": "image",
+          "src": "matematika-4-p3/p058-oshpaz.webp",
+          "width": 425,
+          "height": 241
+        },
+        {
+          "id": "p058-boyalgan-shakllar",
+          "kind": "image",
+          "src": "matematika-4-p3/p058-boyalgan-shakllar.webp",
+          "width": 538,
+          "height": 238
+        },
+        {
+          "id": "p059-fritur-kaliti",
+          "kind": "image",
+          "src": "matematika-4-p3/p059-fritur-kaliti.webp",
+          "width": 813,
+          "height": 137
+        },
+        {
+          "id": "p059-qayla-kaliti",
+          "kind": "image",
+          "src": "matematika-4-p3/p059-qayla-kaliti.webp",
+          "width": 819,
+          "height": 142
+        },
+        {
+          "id": "p060-toplamlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p060-toplamlar.webp",
+          "width": 320,
+          "height": 198
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bo‘yalgan qismlar",
+          "body": "Avval shakldagi barcha teng bo‘laklarni sanang. Keyin bo‘yalgan bo‘laklarni sanang.",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "shaklning qanday qismi bo‘yalganini toping"
+            }
+          ],
+          "figure": "p058-boyalgan-shakllar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "5e34c0ceb182481b319dd61a5a7888440a786e53df94dac96e015e0e8c99237d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtning bir qismi",
+          "body": "Oshpazga 1 soat 30 daqiqa, ya’ni 90 daqiqa berildi. Vaqtning oltidan bir qismi 15 daqiqa.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Oshpazga uch xil taom tayyorlash uchun 1 h 30 min berildi."
+            }
+          ],
+          "figure": "p058-oshpaz",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "4d5fe6b687009859fba0523ed39115ff0d489a31e525f819d3a48c9b34d78875"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikkinchi taomga piyoz",
+          "problem": "24 kg piyozning $\\frac16$ qismi sho‘rvaga, $\\frac38$ qismi salatga ketdi. Ikkinchi taomlarga necha kilogramm qoldi?",
+          "steps": [
+            "Sho‘rvaga $24\\div6=4$ kg.",
+            "Salatga $24\\div8\\times3=9$ kg.",
+            "$24-4-9=11$ kg qoldi."
+          ],
+          "answer": "11 kg",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Oshxonada tushlik tayyorlash uchun 24 kg piyoz archildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "4d5fe6b687009859fba0523ed39115ff0d489a31e525f819d3a48c9b34d78875"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-19-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi doiraning qanday qismi yashil?",
+          "figure": "p058-boyalgan-shakllar",
+          "answer": {
+            "type": "number",
+            "value": "4/6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ulardan 4 tasi yashil. Kasr $\\frac46$.",
+            "incorrect": "Yana bir bor qarang: Doirada 6 ta teng bo‘lak bor."
+          },
+          "solution": [
+            "Doirada 6 ta teng bo‘lak bor.",
+            "Ulardan 4 tasi yashil. Kasr $\\frac46$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "shaklning qanday qismi bo‘yalganini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "5e34c0ceb182481b319dd61a5a7888440a786e53df94dac96e015e0e8c99237d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi uchburchaklar qatorining qanday qismi binafsha?",
+          "figure": "p058-boyalgan-shakllar",
+          "answer": {
+            "type": "number",
+            "value": "6/11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ulardan 6 tasi binafsha. Kasr $\\frac6{11}$.",
+            "incorrect": "Yana bir bor qarang: Qatorda 11 ta teng uchburchak bor."
+          },
+          "solution": [
+            "Qatorda 11 ta teng uchburchak bor.",
+            "Ulardan 6 tasi binafsha. Kasr $\\frac6{11}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "shaklning qanday qismi bo‘yalganini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "5e34c0ceb182481b319dd61a5a7888440a786e53df94dac96e015e0e8c99237d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Suratlari 42, 47, 63, 51, 124, 108 va 7 bo‘lgan kasrlarning maxraji 150. Eng katta va eng kichik kasrlarning ayirmasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "117/150"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{124-7}{150}=\\frac{117}{150}$.",
+            "incorrect": "Yana bir bor qarang: Eng katta surat 124, eng kichigi 7."
+          },
+          "solution": [
+            "Eng katta surat 124, eng kichigi 7.",
+            "$\\frac{124-7}{150}=\\frac{117}{150}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "eng katta va eng kichik qiymatlar orasidagi ayirmani toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "5e34c0ceb182481b319dd61a5a7888440a786e53df94dac96e015e0e8c99237d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$y+\\frac{41}{215}=\\frac{17}{215}+\\frac{85}{215}$. $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "61/215"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=\\frac{102-41}{215}=\\frac{61}{215}$.",
+            "incorrect": "Yana bir bor qarang: O‘ng tomon $\\frac{17+85}{215}=\\frac{102}{215}$."
+          },
+          "solution": [
+            "O‘ng tomon $\\frac{17+85}{215}=\\frac{102}{215}$.",
+            "$y=\\frac{102-41}{215}=\\frac{61}{215}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "5e34c0ceb182481b319dd61a5a7888440a786e53df94dac96e015e0e8c99237d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Oshpazning 90 daqiqasi bor. Birinchi taomga vaqtning $\\frac16$ qismini, ikkinchisiga $\\frac26$ qismini sarfladi. Uchinchi taomga necha daqiqa qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $90\\div6\\times3=45$ daqiqa.",
+            "incorrect": "Yana bir bor qarang: Qolgan vaqt $\\frac{6-1-2}{6}=\\frac36$."
+          },
+          "solution": [
+            "Qolgan vaqt $\\frac{6-1-2}{6}=\\frac36$.",
+            "$90\\div6\\times3=45$ daqiqa."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Uning uchinchi taomni tayyorlashga qancha vaqti qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "4d5fe6b687009859fba0523ed39115ff0d489a31e525f819d3a48c9b34d78875"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kodni yeching. Avval birinchi qavsni, keyin ikkinchi qavsni hisoblang. Har amal natijasiga mos harfni tanlang. Qaysi so‘z chiqadi?",
+          "figure": "p059-fritur-kaliti",
+          "options": [
+            {
+              "id": "o1",
+              "label": "FITRUR"
+            },
+            {
+              "id": "o2",
+              "label": "FRITYR"
+            },
+            {
+              "id": "o3",
+              "label": "FRITUR"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50\\times352=17600$ → U, $70+17600=17670$ → R. So‘z FRITUR.",
+            "incorrect": "Yana bir bor qarang: $16250\\div130=125$ → F, $125-75=50$ → R."
+          },
+          "solution": [
+            "$16250\\div130=125$ → F, $125-75=50$ → R.",
+            "$28\\times42=1176$ → I, $1176-824=352$ → T.",
+            "$50\\times352=17600$ → U, $70+17600=17670$ → R. So‘z FRITUR."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Ifodalarni hisoblab, pazandalikka oid atamalarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "4d5fe6b687009859fba0523ed39115ff0d489a31e525f819d3a48c9b34d78875"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikkinchi kodni yeching. Har amalning natijasiga mos harfni oling. Qaysi so‘z chiqadi?",
+          "figure": "p059-qayla-kaliti",
+          "options": [
+            {
+              "id": "o1",
+              "label": "QALYA"
+            },
+            {
+              "id": "o2",
+              "label": "AQLAY"
+            },
+            {
+              "id": "o3",
+              "label": "QAYLA"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $57527-1018=56509$ → A. So‘z QAYLA.",
+            "incorrect": "Yana bir bor qarang: $76\\times507=38532$ → Q, $68400\\div450=152$ → A."
+          },
+          "solution": [
+            "$76\\times507=38532$ → Q, $68400\\div450=152$ → A.",
+            "$38532+152=38684$ → Y, $38684\\div38=1018$ → L.",
+            "$57527-1018=56509$ → A. So‘z QAYLA."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Ifodalarni hisoblab, pazandalikka oid atamalarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "4d5fe6b687009859fba0523ed39115ff0d489a31e525f819d3a48c9b34d78875"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A da 9 ga karrali ikki xonali sonlar bor. B da 5 ga karrali ikki xonali sonlar bor. Ikkalasiga ham qaysi sonlar kiradi?",
+          "figure": "p060-toplamlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "45 va 90"
+            },
+            {
+              "id": "o2",
+              "label": "15 va 90"
+            },
+            {
+              "id": "o3",
+              "label": "45 va 95"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 45 va 90 sonlari ham 9 ga, ham 5 ga bo‘linadi.",
+            "incorrect": "Yana bir bor qarang: Ikkala shartni ham tekshiring."
+          },
+          "solution": [
+            "Ikkala shartni ham tekshiring.",
+            "45 va 90 sonlari ham 9 ga, ham 5 ga bo‘linadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "qaysi sonlar yotadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "8b945cef93ebecbfb1a8b4957a100c4ce29f946c5fdd3ac95fd6d2aac05c57bf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ketma-ket kelgan 6 ta juft sonning eng kattasi eng kichigidan ikki marta katta. Eng kichik sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng katta son eng kichigining ikki baravari bo‘lsa, eng kichigi 10. Qator 10, 12, 14, 16, 18, 20.",
+            "incorrect": "Yana bir bor qarang: 6 ta juft son orasida 2 tadan 5 ta qadam bor. Eng kattasi eng kichigidan 10 taga katta."
+          },
+          "solution": [
+            "6 ta juft son orasida 2 tadan 5 ta qadam bor. Eng kattasi eng kichigidan 10 taga katta.",
+            "Eng katta son eng kichigining ikki baravari bo‘lsa, eng kichigi 10. Qator 10, 12, 14, 16, 18, 20."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Shunday 6 ta juft sonni ketma-ket yozingki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "8b945cef93ebecbfb1a8b4957a100c4ce29f946c5fdd3ac95fd6d2aac05c57bf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-19-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "120 kg palovning $\\frac56$ qismi tarqatildi. Bir kosa 200 g bo‘lsa, necha kosa palov qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 20 kg 20 000 g. $20000\\div200=100$ kosa.",
+            "incorrect": "Yana bir bor qarang: Palovning $\\frac16$ qismi, ya’ni $120\\div6=20$ kg qoldi."
+          },
+          "solution": [
+            "Palovning $\\frac16$ qismi, ya’ni $120\\div6=20$ kg qoldi.",
+            "20 kg 20 000 g. $20000\\div200=100$ kosa."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "necha kosa palov qolgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "8b945cef93ebecbfb1a8b4957a100c4ce29f946c5fdd3ac95fd6d2aac05c57bf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            58,
+            59,
+            60
+          ],
+          "page_text_sha256": [
+            "5e34c0ceb182481b319dd61a5a7888440a786e53df94dac96e015e0e8c99237d",
+            "4d5fe6b687009859fba0523ed39115ff0d489a31e525f819d3a48c9b34d78875",
+            "8b945cef93ebecbfb1a8b4957a100c4ce29f946c5fdd3ac95fd6d2aac05c57bf"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-20-r1",
+      "sequence": 20,
+      "title": "Kasrlarni qo‘shish va ayirish: tikuvchi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p061-tikuvchi",
+          "kind": "image",
+          "src": "matematika-4-p3/p061-tikuvchi.webp",
+          "width": 422,
+          "height": 238
+        },
+        {
+          "id": "p061-kiyimlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p061-kiyimlar.webp",
+          "width": 174,
+          "height": 185
+        },
+        {
+          "id": "p061-kasr-zanjirlari",
+          "kind": "image",
+          "src": "matematika-4-p3/p061-kasr-zanjirlari.webp",
+          "width": 876,
+          "height": 230
+        },
+        {
+          "id": "p062-kesmalar",
+          "kind": "image",
+          "src": "matematika-4-p3/p062-kesmalar.webp",
+          "width": 841,
+          "height": 55
+        },
+        {
+          "id": "p062-katakli-shakl",
+          "kind": "image",
+          "src": "matematika-4-p3/p062-katakli-shakl.webp",
+          "width": 348,
+          "height": 244
+        },
+        {
+          "id": "p063-romolcha",
+          "kind": "image",
+          "src": "matematika-4-p3/p063-romolcha.webp",
+          "width": 239,
+          "height": 187
+        },
+        {
+          "id": "p063-qoshish-jadvali-19",
+          "kind": "image",
+          "src": "matematika-4-p3/p063-qoshish-jadvali-19.webp",
+          "width": 392,
+          "height": 335
+        },
+        {
+          "id": "p063-qoshish-jadvali-27",
+          "kind": "image",
+          "src": "matematika-4-p3/p063-qoshish-jadvali-27.webp",
+          "width": 388,
+          "height": 337
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir xil maxraj",
+          "body": "Zanjirning har bir amalida suratlarni qo‘shing yoki ayiring. Maxraj shu holicha qoladi.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "90. Kasrlarni qo‘shish va ayirish"
+            }
+          ],
+          "figures": [
+            "p061-tikuvchi",
+            "p061-kasr-zanjirlari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "8762cf2fa68a5c2c5b8e491164d783118b747c629daf8d171a34ec09d2252438"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Jadvaldagi yig‘indi",
+          "body": "Katakdagi yig‘indini topish uchun shu satr va ustun boshidagi kasrlarni qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Jadvallarni ko‘chirib chizing va ularni to‘ldiring"
+            }
+          ],
+          "figures": [
+            "p063-qoshish-jadvali-19",
+            "p063-qoshish-jadvali-27"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "90b5b7b02a55ed04bc645cfc581c6585ffbdda0023e7393b0af254c8f4e864e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ro‘molchalar",
+          "problem": "Tikuvchi 3 m² matodan tomoni 25 cm bo‘lgan kvadrat ro‘molchalar tikadi. Yuzi bo‘yicha mato nechta ro‘molchaga yetadi?",
+          "steps": [
+            "Bitta ro‘molchaning yuzi $25\\times25=625$ cm².",
+            "3 m² mato 30 000 cm² ga teng.",
+            "$30000\\div625=48$."
+          ],
+          "answer": "48 ta",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Tikuvchi tomoni 25 cm bo‘lgan kvadrat"
+            }
+          ],
+          "figure": "p063-romolcha",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "90b5b7b02a55ed04bc645cfc581c6585ffbdda0023e7393b0af254c8f4e864e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-20-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kiyimlar yonida $\\frac16$, $\\frac29$, $\\frac34$, $\\frac78$ va $\\frac{10}{10}$ berilgan. Ulardan qaysi biri $1$ butunga teng?",
+          "figure": "p061-kiyimlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac78$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{10}{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac34$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{10}{10}=1$.",
+            "incorrect": "Yana bir bor qarang: Butun uzunlik uchun barcha ulushlarni olamiz."
+          },
+          "solution": [
+            "Butun uzunlik uchun barcha ulushlarni olamiz.",
+            "$\\frac{10}{10}=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Bu kiyimlar qanday kasrlar bilan bog‘liq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "8762cf2fa68a5c2c5b8e491164d783118b747c629daf8d171a34ec09d2252438"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Birinchi zanjirni chapdan o‘ngga hisoblang. Oxirgi natijani yozing.",
+          "figure": "p061-kasr-zanjirlari",
+          "answer": {
+            "type": "number",
+            "value": "8/15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Natija $\\frac8{15}$.",
+            "incorrect": "Yana bir bor qarang: Maxraj 15. Suratlarni ketma-ket hisoblang."
+          },
+          "solution": [
+            "Maxraj 15. Suratlarni ketma-ket hisoblang.",
+            "$1+3-2+9-7+8-4=8$.",
+            "Natija $\\frac8{15}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "90. Kasrlarni qo‘shish va ayirish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "8762cf2fa68a5c2c5b8e491164d783118b747c629daf8d171a34ec09d2252438"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikkinchi zanjirni chapdan o‘ngga hisoblang. Oxirgi natijani yozing.",
+          "figure": "p061-kasr-zanjirlari",
+          "answer": {
+            "type": "number",
+            "value": "26/29"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Natija $\\frac{26}{29}$.",
+            "incorrect": "Yana bir bor qarang: Maxraj 29. Suratlarni ketma-ket hisoblang."
+          },
+          "solution": [
+            "Maxraj 29. Suratlarni ketma-ket hisoblang.",
+            "$26-13+4-7+20-5+1=26$.",
+            "Natija $\\frac{26}{29}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "90. Kasrlarni qo‘shish va ayirish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "8762cf2fa68a5c2c5b8e491164d783118b747c629daf8d171a34ec09d2252438"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ko‘ylakning har bir yengiga $\\frac7{20}$ m, yoqasiga $\\frac9{20}$ m tasma kerak. Hammasiga necha metr tasma kerak?",
+          "answer": {
+            "type": "number",
+            "value": "23/20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yoqa uchun ham qo‘shing. $\\frac{14+9}{20}=\\frac{23}{20}$ m.",
+            "incorrect": "Yana bir bor qarang: Ikki yengga $\\frac{7+7}{20}=\\frac{14}{20}$ m."
+          },
+          "solution": [
+            "Ikki yengga $\\frac{7+7}{20}=\\frac{14}{20}$ m.",
+            "Yoqa uchun ham qo‘shing. $\\frac{14+9}{20}=\\frac{23}{20}$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Ko‘ylakning har bir yengi uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "8762cf2fa68a5c2c5b8e491164d783118b747c629daf8d171a34ec09d2252438"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kesmalarni belgilar bo‘yicha solishtiring. $AC$ va $AD$ kesmalari $AB$ dan, $AE$ va $AF$ kesmalari $AD$ dan necha marta uzun?",
+          "figure": "p062-kesmalar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2, 3, 3, 5"
+            },
+            {
+              "id": "o2",
+              "label": "2, 3, 2, 5"
+            },
+            {
+              "id": "o3",
+              "label": "2, 3, 2, 6"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AF$ 15 oraliq. $2\\div1=2$, $3\\div1=3$, $6\\div3=2$, $15\\div3=5$.",
+            "incorrect": "Yana bir bor qarang: $AC$ 2 oraliq, $AB$ 1 oraliq. $AE$ 6 oraliq, $AD$ 3 oraliq."
+          },
+          "solution": [
+            "$AC$ 2 oraliq, $AB$ 1 oraliq. $AE$ 6 oraliq, $AD$ 3 oraliq.",
+            "$AF$ 15 oraliq. $2\\div1=2$, $3\\div1=3$, $6\\div3=2$, $15\\div3=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Bu kesmalar bir-birining qanday ulushini tashkil qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "11562628bcdf83aa8e423df37794e4dcc3fc9c5f3b9121ba9405381e07e5a538"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bo‘sh joylarni to‘ldiring. $AB=\\square\\,AE$, $AC=\\square\\,AF$, $AB=\\square\\,AF$, $AE=\\square\\,AF$.",
+          "figure": "p062-kesmalar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac16$, $\\frac2{15}$, $\\frac1{15}$, $\\frac6{15}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac16$, $\\frac3{15}$, $\\frac1{15}$, $\\frac6{15}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac15$, $\\frac2{15}$, $\\frac1{15}$, $\\frac5{15}$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Javoblar tartib bilan $\\frac16$, $\\frac2{15}$, $\\frac1{15}$ va $\\frac6{15}$.",
+            "incorrect": "Yana bir bor qarang: Oraliqlarni sanang. $AB$ da 1, $AC$ da 2, $AE$ da 6 va $AF$ da 15 oraliq bor."
+          },
+          "solution": [
+            "Oraliqlarni sanang. $AB$ da 1, $AC$ da 2, $AE$ da 6 va $AF$ da 15 oraliq bor.",
+            "Javoblar tartib bilan $\\frac16$, $\\frac2{15}$, $\\frac1{15}$ va $\\frac6{15}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Bu kesmalar bir-birining qanday ulushini tashkil qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "11562628bcdf83aa8e423df37794e4dcc3fc9c5f3b9121ba9405381e07e5a538"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Katak chiziqlari bo‘ylab shu shaklga teng yuzli kvadrat chizish mumkinmi?",
+          "figure": "p062-katakli-shakl",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ha, tomoni 6 katak bo‘ladi."
+            },
+            {
+              "id": "o2",
+              "label": "Yo‘q, yuzi 36 katak emas."
+            },
+            {
+              "id": "o3",
+              "label": "Ha, tomoni 5 katak bo‘ladi."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4+12+20=36$. Shu yuzga ega kvadratning tomoni 6 katak.",
+            "incorrect": "Yana bir bor qarang: Shakl uch qavatdan tuzilgan. Yuzlari 4, 12 va 20 katak."
+          },
+          "solution": [
+            "Shakl uch qavatdan tuzilgan. Yuzlari 4, 12 va 20 katak.",
+            "$4+12+20=36$. Shu yuzga ega kvadratning tomoni 6 katak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Bu to‘g‘ri to‘rtburchak kvadrat bolishi mumkinmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "11562628bcdf83aa8e423df37794e4dcc3fc9c5f3b9121ba9405381e07e5a538"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "19 maxrajli jadvalda bo‘sh sarlavhalarni toping. Avval bo‘sh satr boshini, keyin bo‘sh ustun boshini tanlang.",
+          "figure": "p063-qoshish-jadvali-19",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{11}{19}$ va $\\frac7{19}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac9{19}$ va $\\frac7{19}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac9{19}$ va $\\frac8{19}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ustun boshidagi kasr $\\frac{18}{19}-\\frac{11}{19}=\\frac7{19}$.",
+            "incorrect": "Yana bir bor qarang: Satr boshidagi kasr $\\frac{15}{19}-\\frac6{19}=\\frac9{19}$."
+          },
+          "solution": [
+            "Satr boshidagi kasr $\\frac{15}{19}-\\frac6{19}=\\frac9{19}$.",
+            "Ustun boshidagi kasr $\\frac{18}{19}-\\frac{11}{19}=\\frac7{19}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Jadvallarni ko‘chirib chizing va ularni to‘ldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "90b5b7b02a55ed04bc645cfc581c6585ffbdda0023e7393b0af254c8f4e864e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "27 maxrajli jadvalda bo‘sh sarlavhalarni toping. Avval bo‘sh satr boshini, keyin bo‘sh ustun boshini tanlang.",
+          "figure": "p063-qoshish-jadvali-27",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac7{27}$ va $\\frac{16}{27}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac7{27}$ va $\\frac{13}{27}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac8{27}$ va $\\frac{13}{27}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ustun boshidagi kasr $\\frac{18}{27}-\\frac5{27}=\\frac{13}{27}$.",
+            "incorrect": "Yana bir bor qarang: Satr boshidagi kasr $\\frac{27}{27}-\\frac{20}{27}=\\frac7{27}$."
+          },
+          "solution": [
+            "Satr boshidagi kasr $\\frac{27}{27}-\\frac{20}{27}=\\frac7{27}$.",
+            "Ustun boshidagi kasr $\\frac{18}{27}-\\frac5{27}=\\frac{13}{27}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Jadvallarni ko‘chirib chizing va ularni to‘ldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "90b5b7b02a55ed04bc645cfc581c6585ffbdda0023e7393b0af254c8f4e864e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-20-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ipning $\\frac27$ qismi pardaga, $\\frac37$ qismi choyshabga ishlatildi. Ipning qanday qismi qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "2/7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{7-2-3}{7}=\\frac27$.",
+            "incorrect": "Yana bir bor qarang: Butun ip $\\frac77$."
+          },
+          "solution": [
+            "Butun ip $\\frac77$.",
+            "$\\frac{7-2-3}{7}=\\frac27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ipning qanday qismi qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "90b5b7b02a55ed04bc645cfc581c6585ffbdda0023e7393b0af254c8f4e864e0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            61,
+            62,
+            63
+          ],
+          "page_text_sha256": [
+            "8762cf2fa68a5c2c5b8e491164d783118b747c629daf8d171a34ec09d2252438",
+            "11562628bcdf83aa8e423df37794e4dcc3fc9c5f3b9121ba9405381e07e5a538",
+            "90b5b7b02a55ed04bc645cfc581c6585ffbdda0023e7393b0af254c8f4e864e0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

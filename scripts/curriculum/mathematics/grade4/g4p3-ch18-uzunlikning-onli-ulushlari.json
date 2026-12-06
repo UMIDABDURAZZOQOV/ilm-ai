@@ -1,0 +1,1025 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch18",
+    "order": 18,
+    "title": "Uzunlikning o‘nli ulushlar ko‘rinishida yozilishi"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-36-r1",
+      "sequence": 36,
+      "title": "Uzunlikni o‘nli ulushlarda yozish: sotuvchi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p108-sotuvchi",
+          "kind": "image",
+          "src": "matematika-4-p3/p108-sotuvchi.webp",
+          "width": 434,
+          "height": 254
+        },
+        {
+          "id": "p108-qizil-va-yashil-sochiqlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p108-qizil-va-yashil-sochiqlar.webp",
+          "width": 814,
+          "height": 296
+        },
+        {
+          "id": "p108-kalit-olchovi",
+          "kind": "image",
+          "src": "matematika-4-p3/p108-kalit-olchovi.webp",
+          "width": 332,
+          "height": 185
+        },
+        {
+          "id": "p109-chiziq-nur-kesma",
+          "kind": "image",
+          "src": "matematika-4-p3/p109-chiziq-nur-kesma.webp",
+          "width": 422,
+          "height": 313
+        },
+        {
+          "id": "p110-arshin-kodi",
+          "kind": "image",
+          "src": "matematika-4-p3/p110-arshin-kodi.webp",
+          "width": 819,
+          "height": 132
+        }
+      ],
+      "cards": [
+        {
+          "title": "Millimetr — santimetrning ulushi",
+          "body": "1 cm 10 mm ga teng. 8 mm esa 0,8 cm. Shuning uchun 5 cm 8 mm ni 5,8 cm deb yozish mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "1 mm = 0,1 cm = 0,01 dm = 0,001 m"
+            }
+          ],
+          "figures": [
+            "p108-kalit-olchovi",
+            "p108-sotuvchi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "a40c07f82373a6ea6635267bc9067c274489c879f92a0b4a84c348e3afa0c1d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mayda birliklarni o‘nli kasrda yozing",
+          "body": "1 dm 0,1 m, 1 cm 0,01 m, 1 mm 0,001 m. Metrlarda yozish uchun shu ulushlardan foydalaning.",
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "1 mm = 0,1 cm = 0,01 dm = 0,001 m"
+            }
+          ],
+          "figure": "p109-chiziq-nur-kesma",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "a40c07f82373a6ea6635267bc9067c274489c879f92a0b4a84c348e3afa0c1d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Santimetrga o‘tkazamiz",
+          "problem": "5 dm 2 cm 3 mm ni santimetrda yozing.",
+          "steps": [
+            "5 dm 50 cm ga teng. 3 mm 0,3 cm ga teng.",
+            "$50+2+0{,}3=52{,}3$ cm."
+          ],
+          "answer": "52,3 cm",
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "santimetrlarda: 5 dm 2 cm 3 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "a40c07f82373a6ea6635267bc9067c274489c879f92a0b4a84c348e3afa0c1d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-36-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi qaysi sochiqning yuzi katta?",
+          "figure": "p108-qizil-va-yashil-sochiqlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yashil sochiq"
+            },
+            {
+              "id": "o2",
+              "label": "Qizil sochiq"
+            },
+            {
+              "id": "o3",
+              "label": "Yuzlari teng"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yashil sochiqning yuzi $3{,}3\\times3{,}3=10{,}89$ dm².",
+            "incorrect": "Yana bir bor qarang: Qizil sochiqning yuzi $3{,}4\\times3{,}2=10{,}88$ dm²."
+          },
+          "solution": [
+            "Qizil sochiqning yuzi $3{,}4\\times3{,}2=10{,}88$ dm².",
+            "Yashil sochiqning yuzi $3{,}3\\times3{,}3=10{,}89$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Qaysi sochiq kattaligini ayta olasizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "7fad9c783925e3c26d99daef449af463b1012d6c5ca79c1e7a8024878f8b8215"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1 metrning yuzdan bir ulushi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 metr 100 cm. $100\\div100=1$ cm.",
+            "incorrect": "Yana bir bor qarang: 1 metr 100 cm. $100\\div100=1$ cm."
+          },
+          "solution": [
+            "1 metr 100 cm. $100\\div100=1$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "1 metrning yuzdan bir ulushini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "a40c07f82373a6ea6635267bc9067c274489c879f92a0b4a84c348e3afa0c1d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "7 m 2 dm 5 cm 4 mm ni metrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "7,254"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7+0{,}2+0{,}05+0{,}004=7{,}254$ m.",
+            "incorrect": "Yana bir bor qarang: $2$ dm $=0{,}2$ m, $5$ cm $=0{,}05$ m, $4$ mm $=0{,}004$ m."
+          },
+          "solution": [
+            "$2$ dm $=0{,}2$ m, $5$ cm $=0{,}05$ m, $4$ mm $=0{,}004$ m.",
+            "$7+0{,}2+0{,}05+0{,}004=7{,}254$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "5 m 6 dm 4 cm, 7 m 2 dm 5 cm 4 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "a40c07f82373a6ea6635267bc9067c274489c879f92a0b4a84c348e3afa0c1d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "4 dm 3 cm 2 mm ni detsimetrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "4,32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4+0{,}3+0{,}02=4{,}32$ dm.",
+            "incorrect": "Yana bir bor qarang: 3 cm 0,3 dm, 2 mm 0,02 dm."
+          },
+          "solution": [
+            "3 cm 0,3 dm, 2 mm 0,02 dm.",
+            "$4+0{,}3+0{,}02=4{,}32$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 109,
+              "quote": "15 dm 6 cm, 4 dm 3cm 2 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                109
+              ],
+              "page_text_sha256": [
+                "a40c07f82373a6ea6635267bc9067c274489c879f92a0b4a84c348e3afa0c1d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ifodani amallar tartibida hisoblang. Har natijaga mos harfni oling. Qaysi uzunlik birligi yashiringan?",
+          "figure": "p110-arshin-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ARSHIN"
+            },
+            {
+              "id": "o2",
+              "label": "ARSHNI"
+            },
+            {
+              "id": "o3",
+              "label": "ASHRIN"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\times339=2373$ I, $5103+2373=7476$ N. So‘z ARSHIN.",
+            "incorrect": "Yana bir bor qarang: $23\\times78=1794$ A, $1794-1455=339$ R, $45927\\div9=5103$ SH."
+          },
+          "solution": [
+            "$23\\times78=1794$ A, $1794-1455=339$ R, $45927\\div9=5103$ SH.",
+            "$7\\times339=2373$ I, $5103+2373=7476$ N. So‘z ARSHIN."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Bu yerda qanday uzunlik o‘lchovi yashiringan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "78d308d636c19630ed2a72ee28187ae43370acf3b149407ae675b95a102968e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "900 g shakar 9 000 so‘m, 2 kg shakar 17 500 so‘m. Kamida 9 kg shakar kerak. Qaysi tanlov eng arzon?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4 ta katta va 2 ta kichik qadoq"
+            },
+            {
+              "id": "o2",
+              "label": "5 ta katta qadoq"
+            },
+            {
+              "id": "o3",
+              "label": "10 ta kichik qadoq"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Katta qadoqlar soni 3, 2, 1 yoki 0 bo‘lsa, kamida 4, 6, 8 yoki 10 ta kichik qadoq kerak. Xarajat ortadi.",
+            "incorrect": "Yana bir bor qarang: 5 ta katta qadoq 10 kg va 87 500 so‘m. 4 ta katta va 2 ta kichik 9,8 kg va 88 000 so‘m."
+          },
+          "solution": [
+            "5 ta katta qadoq 10 kg va 87 500 so‘m. 4 ta katta va 2 ta kichik 9,8 kg va 88 000 so‘m.",
+            "Katta qadoqlar soni 3, 2, 1 yoki 0 bo‘lsa, kamida 4, 6, 8 yoki 10 ta kichik qadoq kerak. Xarajat ortadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "9 kg shakar sotib olish uchun qanday qadoqdagisi olinsa, arzonroq tushadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "78d308d636c19630ed2a72ee28187ae43370acf3b149407ae675b95a102968e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sharchalar 5, 10 yoki 15 tadan qadoqlangan. 70 ta sharcha uchun eng kam nechta qadoq kerak?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4\\times15+10=70$. 5 qadoq yetadi.",
+            "incorrect": "Yana bir bor qarang: 4 qadoqqa eng ko‘pi bilan $4\\times15=60$ ta sig‘adi."
+          },
+          "solution": [
+            "4 qadoqqa eng ko‘pi bilan $4\\times15=60$ ta sig‘adi.",
+            "$4\\times15+10=70$. 5 qadoq yetadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Azizaga uyini bezatish uchun 70 ta sharcha zarur."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "78d308d636c19630ed2a72ee28187ae43370acf3b149407ae675b95a102968e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sharchalar 5, 10 yoki 15 tadan qadoqlangan. 130 ta sharcha uchun eng kam nechta qadoq kerak?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8\\times15+10=130$. 9 qadoq yetadi.",
+            "incorrect": "Yana bir bor qarang: 8 qadoqqa eng ko‘pi bilan $8\\times15=120$ ta sig‘adi."
+          },
+          "solution": [
+            "8 qadoqqa eng ko‘pi bilan $8\\times15=120$ ta sig‘adi.",
+            "$8\\times15+10=130$. 9 qadoq yetadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Agar unga 130 ta sharcha kerak bo‘lganda-chi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "78d308d636c19630ed2a72ee28187ae43370acf3b149407ae675b95a102968e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-36-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi smenada 1 484 quti sharbat sotildi. Ikkinchi smenada 230 ta ko‘proq sotildi. Har kuni shu miqdorda sotilsa, 7 kunda jami nechta quti sotiladi?",
+          "answer": {
+            "type": "number",
+            "value": "22386"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3198\\times7=22386$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi smenada $1484+230=1714$ quti. Bir kunda $1484+1714=3198$ quti."
+          },
+          "solution": [
+            "Ikkinchi smenada $1484+230=1714$ quti. Bir kunda $1484+1714=3198$ quti.",
+            "$3198\\times7=22386$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "1484 quti sharbat sotildi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "78d308d636c19630ed2a72ee28187ae43370acf3b149407ae675b95a102968e3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            108,
+            109,
+            110
+          ],
+          "page_text_sha256": [
+            "7fad9c783925e3c26d99daef449af463b1012d6c5ca79c1e7a8024878f8b8215",
+            "a40c07f82373a6ea6635267bc9067c274489c879f92a0b4a84c348e3afa0c1d1",
+            "78d308d636c19630ed2a72ee28187ae43370acf3b149407ae675b95a102968e3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-37-r1",
+      "sequence": 37,
+      "title": "Uzunlikni o‘nli ulushlarda yozish: tadqiqotchi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p111-tadqiqotchi",
+          "kind": "image",
+          "src": "matematika-4-p3/p111-tadqiqotchi.webp",
+          "width": 436,
+          "height": 255
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir xil birliklarni solishtiring",
+          "body": "Kilometrni metrga o‘tkazing. 1 km 1 000 m bo‘lsa, 193 m uning $\\frac{193}{1000}$ qismi.",
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "193 metr 1 kilometrning qanday qismini tashkil qiladi?"
+            }
+          ],
+          "figure": "p111-tadqiqotchi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Oldin birliklarni almashtiring",
+          "body": "Uzunliklarni qo‘shishdan yoki ayirishdan oldin barchasini bir xil birlikda yozing.",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "1 m 34 cm + 42 dm 6 cm - 2 m 1 dm 9 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "46bdaea15a92a38835652d3bc49e743caa5a35f236f7a8a82ddd3eabf2f78f0a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uch uzunlik",
+          "problem": "1 m 34 cm ga 42 dm 6 cm ni qo‘shing. Natijadan 2 m 1 dm 9 cm ni ayiring. Javobni metrda yozing.",
+          "steps": [
+            "Uzunliklar 1,34 m, 4,26 m va 2,19 m.",
+            "$1{,}34+4{,}26-2{,}19=3{,}41$."
+          ],
+          "answer": "3,41 m",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "1 m 34 cm + 42 dm 6 cm - 2 m 1 dm 9 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "46bdaea15a92a38835652d3bc49e743caa5a35f236f7a8a82ddd3eabf2f78f0a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-37-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "28 cm 1 dm ning qanday qismi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{28}{100}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{28}{1000}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{28}{10}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 dm 10 cm. Demak, kasr $\\frac{28}{10}$.",
+            "incorrect": "Yana bir bor qarang: 1 dm 10 cm. Demak, kasr $\\frac{28}{10}$."
+          },
+          "solution": [
+            "1 dm 10 cm. Demak, kasr $\\frac{28}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "28 santimetr 1 detsimetrning qanday qismini tashkil qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "18 soat 1 sutkaning qanday qismi?",
+          "answer": {
+            "type": "number",
+            "value": "3/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sutkada 24 soat bor. $\\frac{18}{24}=\\frac34$.",
+            "incorrect": "Yana bir bor qarang: Sutkada 24 soat bor. $\\frac{18}{24}=\\frac34$."
+          },
+          "solution": [
+            "Sutkada 24 soat bor. $\\frac{18}{24}=\\frac34$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "18 soat 1 sutkaning qanday qismini tashkil qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "100 g 4 kg ning qanday qismi?",
+          "answer": {
+            "type": "number",
+            "value": "1/40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 4 kg 4 000 g. $\\frac{100}{4000}=\\frac1{40}$.",
+            "incorrect": "Yana bir bor qarang: 4 kg 4 000 g. $\\frac{100}{4000}=\\frac1{40}$."
+          },
+          "solution": [
+            "4 kg 4 000 g. $\\frac{100}{4000}=\\frac1{40}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "100 gramm 4 kilogrammning qanday qismini tashkil qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "6 m 2 dm 3 cm 5 mm ni metrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "6,235"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6+0{,}2+0{,}03+0{,}005=6{,}235$.",
+            "incorrect": "Yana bir bor qarang: 2 dm 0,2 m, 3 cm 0,03 m, 5 mm 0,005 m."
+          },
+          "solution": [
+            "2 dm 0,2 m, 3 cm 0,03 m, 5 mm 0,005 m.",
+            "$6+0{,}2+0{,}03+0{,}005=6{,}235$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "6 m 2 dm 3 cm 5 mm, 7 m 4 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "9 dm 4 mm ni detsimetrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "9,04"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9+0{,}04=9{,}04$ dm.",
+            "incorrect": "Yana bir bor qarang: 1 dm 100 mm. 4 mm 0,04 dm."
+          },
+          "solution": [
+            "1 dm 100 mm. 4 mm 0,04 dm.",
+            "$9+0{,}04=9{,}04$ dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "12 dm 7 cm, 9 dm 4 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(15\\frac47-x)+3\\frac27=6\\frac17$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "12 5/7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=15\\frac47-2\\frac67=12\\frac57$.",
+            "incorrect": "Yana bir bor qarang: $15\\frac47-x=6\\frac17-3\\frac27=2\\frac67$."
+          },
+          "solution": [
+            "$15\\frac47-x=6\\frac17-3\\frac27=2\\frac67$.",
+            "$x=15\\frac47-2\\frac67=12\\frac57$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri chiziqda 18 ta nuqta bor. Qo‘shni nuqtalar oralig‘i 10 cm. Ikki chetdagi nuqta orasida necha santimetr bor?",
+          "answer": {
+            "type": "number",
+            "value": "170"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17\\times10=170$ cm.",
+            "incorrect": "Yana bir bor qarang: 18 nuqta orasida $18-1=17$ ta oraliq bor."
+          },
+          "solution": [
+            "18 nuqta orasida $18-1=17$ ta oraliq bor.",
+            "$17\\times10=170$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "To‘g‘ri chiziqda 18 ta nuqta shunday qo‘yilganki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "46bdaea15a92a38835652d3bc49e743caa5a35f236f7a8a82ddd3eabf2f78f0a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "2 dm 6 cm 3 mm va 8 dm 5 cm 6 mm uzunliklarni qo‘shing. Javobni santimetrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "111,9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $26{,}3+85{,}6=111{,}9$ cm.",
+            "incorrect": "Yana bir bor qarang: Birinchi uzunlik 26,3 cm. Ikkinchisi 85,6 cm."
+          },
+          "solution": [
+            "Birinchi uzunlik 26,3 cm. Ikkinchisi 85,6 cm.",
+            "$26{,}3+85{,}6=111{,}9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "2 dm 6 cm 3 mm + 8 dm 5 cm 6 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "46bdaea15a92a38835652d3bc49e743caa5a35f236f7a8a82ddd3eabf2f78f0a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-37-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi velosipedchi 22 km/h tezlikda kuniga 8 soat yurdi. Ikkinchisi 25 km/h tezlikda kuniga 7 soat yurdi. Bir haftada kim necha kilometr ko‘p yurdi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Birinchi velosipedchi 7 km ko‘p yurdi."
+            },
+            {
+              "id": "o2",
+              "label": "Ikkinchi velosipedchi 7 km ko‘p yurdi."
+            },
+            {
+              "id": "o3",
+              "label": "Birinchi velosipedchi 1 km ko‘p yurdi."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 7 kunda farq $(176-175)\\times7=7$ km.",
+            "incorrect": "Yana bir bor qarang: Birinchisi bir kunda $22\\times8=176$ km. Ikkinchisi $25\\times7=175$ km."
+          },
+          "solution": [
+            "Birinchisi bir kunda $22\\times8=176$ km. Ikkinchisi $25\\times7=175$ km.",
+            "7 kunda farq $(176-175)\\times7=7$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "U necha kilometr ko‘p yo‘l yurgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "46bdaea15a92a38835652d3bc49e743caa5a35f236f7a8a82ddd3eabf2f78f0a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            111,
+            112
+          ],
+          "page_text_sha256": [
+            "598abf015ea066f02b5bec991edb6c51c8042feb4d8a4716a43b9ee8b417fea9",
+            "46bdaea15a92a38835652d3bc49e743caa5a35f236f7a8a82ddd3eabf2f78f0a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch19",
+    "order": 19,
+    "title": "Massaning o‘nli ulushlar ko‘rinishida yozilishi"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-38-r1",
+      "sequence": 38,
+      "title": "Massani o‘nli ulushlarda yozish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p113-uy-xojaligi",
+          "kind": "image",
+          "src": "matematika-4-p3/p113-uy-xojaligi.webp",
+          "width": 430,
+          "height": 251
+        },
+        {
+          "id": "p113-mahsulot-massalari",
+          "kind": "image",
+          "src": "matematika-4-p3/p113-mahsulot-massalari.webp",
+          "width": 691,
+          "height": 221
+        },
+        {
+          "id": "p114-issiqxona-rejasi",
+          "kind": "image",
+          "src": "matematika-4-p3/p114-issiqxona-rejasi.webp",
+          "width": 420,
+          "height": 310
+        }
+      ],
+      "cards": [
+        {
+          "title": "Grammdan kilogrammga",
+          "body": "1 kg 1 000 g ga teng. 1 g mingdan bir kilogramm, ya’ni 0,001 kg.",
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "1 t = 1000 kg 1 q = 100 kg 1 kg = 1000 g"
+            }
+          ],
+          "figure": "p113-mahsulot-massalari",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kilogrammdan tonna va sentnerga",
+          "body": "1 kg tonnaning mingdan bir qismi va sentnerning yuzdan bir qismi.",
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "1 t = 1000 kg 1 q = 100 kg 1 kg = 1000 g"
+            }
+          ],
+          "figure": "p113-uy-xojaligi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Piyoz qoplari",
+          "problem": "40 ta qopga 12 kg dan piyoz solindi. Har qopga 15 kg dan solinsa, nechta qop tejaladi?",
+          "steps": [
+            "Jami piyoz $40\\times12=480$ kg.",
+            "Yangi qoplar soni $480\\div15=32$ ta.",
+            "$40-32=8$ ta qop tejaladi."
+          ],
+          "answer": "8 ta qop",
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "nechta qopni tejash mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "08981ac7ead08eb4a94c5f927390f58e87e48e8cb910f2d68a180cf18852dc35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-38-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi mahsulotlarning massasini chapdan o‘ngga so‘z bilan o‘qing.",
+          "figure": "p113-mahsulot-massalari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Besh butun o‘ndan olti, bir butun o‘ndan ikki, to‘rt butun o‘ndan olti"
+            },
+            {
+              "id": "o2",
+              "label": "Olti butun o‘ndan besh, bir butun o‘ndan ikki, to‘rt butun o‘ndan yetti"
+            },
+            {
+              "id": "o3",
+              "label": "Besh butun o‘ndan olti, bir butun o‘ndan ikki, to‘rt butun o‘ndan yetti"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chapdan 5,6 kg, 1,2 kg va 4,7 kg yozilgan.",
+            "incorrect": "Yana bir bor qarang: Verguldan oldingi qism butun kilogrammni, keyingi raqam kilogrammning o‘ndan bir ulushlarini bildiradi."
+          },
+          "solution": [
+            "Verguldan oldingi qism butun kilogrammni, keyingi raqam kilogrammning o‘ndan bir ulushlarini bildiradi.",
+            "Chapdan 5,6 kg, 1,2 kg va 4,7 kg yozilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Har bir mahsulotning massasini o‘qing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "278 g ni kilogrammda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "0,278"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $278$ g $=\\frac{278}{1000}$ kg $=0{,}278$ kg.",
+            "incorrect": "Yana bir bor qarang: $278$ g $=\\frac{278}{1000}$ kg $=0{,}278$ kg."
+          },
+          "solution": [
+            "$278$ g $=\\frac{278}{1000}$ kg $=0{,}278$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "kilogrammlarda: 278 g, 305 g"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "7 sentner 43 kg ni sentnerda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "7,43"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7+0{,}43=7{,}43$ sentner.",
+            "incorrect": "Yana bir bor qarang: 43 kg $\\frac{43}{100}$ sentner."
+          },
+          "solution": [
+            "43 kg $\\frac{43}{100}$ sentner.",
+            "$7+0{,}43=7{,}43$ sentner."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "sentnerlarda: 7 q 43 kg, 2 q 39 kg"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "4 t 259 kg ni tonnada yozing.",
+          "answer": {
+            "type": "number",
+            "value": "4,259"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4+0{,}259=4{,}259$ t.",
+            "incorrect": "Yana bir bor qarang: 259 kg $\\frac{259}{1000}$ tonna."
+          },
+          "solution": [
+            "259 kg $\\frac{259}{1000}$ tonna.",
+            "$4+0{,}259=4{,}259$ t."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "tonnalarda: 553 kg, 4 t 259 kg."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "8,1 sentnerdan 3,5 sentner ayirildi. Qancha sentner qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "4,6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\frac{11}{10}-3\\frac5{10}=4\\frac6{10}=4{,}6$.",
+            "incorrect": "Yana bir bor qarang: $8{,}1=7\\frac{11}{10}$."
+          },
+          "solution": [
+            "$8{,}1=7\\frac{11}{10}$.",
+            "$7\\frac{11}{10}-3\\frac5{10}=4\\frac6{10}=4{,}6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Oddiy kasrga o‘tkazib, hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "245 kg bodringni joylash uchun har biri 25 kg sig‘diradigan olti yashik yetadimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yo‘q, 95 kg joylashmay qoladi."
+            },
+            {
+              "id": "o2",
+              "label": "Ha, hammasi olti yashikka sig‘adi."
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘q, faqat 25 kg joylashmay qoladi."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $245-150=95$ kg bodring ortib qoladi.",
+            "incorrect": "Yana bir bor qarang: Olti yashikka $6\\times25=150$ kg sig‘adi."
+          },
+          "solution": [
+            "Olti yashikka $6\\times25=150$ kg sig‘adi.",
+            "$245-150=95$ kg bodring ortib qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "25 kg bodring sig‘adigan 6 ta yashik yetadimi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "08981ac7ead08eb4a94c5f927390f58e87e48e8cb910f2d68a180cf18852dc35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi issiqxonaning yuzi nechta katakka teng?",
+          "figure": "p114-issiqxona-rejasi",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ng uchburchak $4\\times4\\div2=8$ katak. $32+8+8=48$.",
+            "incorrect": "Yana bir bor qarang: Chap to‘rtburchak $4\\times8=32$ katak. O‘rta to‘rtburchak $2\\times4=8$ katak."
+          },
+          "solution": [
+            "Chap to‘rtburchak $4\\times8=32$ katak. O‘rta to‘rtburchak $2\\times4=8$ katak.",
+            "O‘ng uchburchak $4\\times4\\div2=8$ katak. $32+8+8=48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "Uning yuzini katakchalarda va kvadrat santimetrlarda hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "08981ac7ead08eb4a94c5f927390f58e87e48e8cb910f2d68a180cf18852dc35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Soat 17:13 ni ko‘rsatmoqda. Soat va daqiqaning yig‘indisi yana 30 bo‘ladigan eng yaqin vaqtni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "18:12"
+            },
+            {
+              "id": "o2",
+              "label": "18:13"
+            },
+            {
+              "id": "o3",
+              "label": "19:11"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30-18=12$. Keyingi mos vaqt 18:12.",
+            "incorrect": "Yana bir bor qarang: 17 soatda yig‘indi 30 bo‘lgan payt 17:13 edi. Keyingi soat 18."
+          },
+          "solution": [
+            "17 soatda yig‘indi 30 bo‘lgan payt 17:13 edi. Keyingi soat 18.",
+            "$30-18=12$. Keyingi mos vaqt 18:12."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "Soat va minutlar yig‘indisi yana xuddi shunday"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "08981ac7ead08eb4a94c5f927390f58e87e48e8cb910f2d68a180cf18852dc35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-38-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 t 445 kg ni tonnada yozing.",
+          "answer": {
+            "type": "number",
+            "value": "5,445"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 445 kg 0,445 t. $5+0{,}445=5{,}445$ t.",
+            "incorrect": "Yana bir bor qarang: 445 kg 0,445 t. $5+0{,}445=5{,}445$ t."
+          },
+          "solution": [
+            "445 kg 0,445 t. $5+0{,}445=5{,}445$ t."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "tonnalarda: 124 kg, 5 t 445 kg."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "08981ac7ead08eb4a94c5f927390f58e87e48e8cb910f2d68a180cf18852dc35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            113,
+            114
+          ],
+          "page_text_sha256": [
+            "3b50f03aba8a818ed1edf2b4ea812a4f3c26d176dfda2a97cbf7fa0caa86de3c",
+            "08981ac7ead08eb4a94c5f927390f58e87e48e8cb910f2d68a180cf18852dc35"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

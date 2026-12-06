@@ -1,0 +1,1086 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch15",
+    "order": 15,
+    "title": "Masalalar yechish va yakuniy dars"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-30-r1",
+      "sequence": 30,
+      "title": "Masalalar yechish: haydovchilar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p091-yuk-mashinasi",
+          "kind": "image",
+          "src": "matematika-4-p3/p091-yuk-mashinasi.webp",
+          "width": 432,
+          "height": 248
+        },
+        {
+          "id": "p091-olchov-kataklari",
+          "kind": "image",
+          "src": "matematika-4-p3/p091-olchov-kataklari.webp",
+          "width": 835,
+          "height": 170
+        },
+        {
+          "id": "p091-uchrashuv-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-4-p3/p091-uchrashuv-sonli-nuri.webp",
+          "width": 952,
+          "height": 214
+        },
+        {
+          "id": "p092-gaz-kodi",
+          "kind": "image",
+          "src": "matematika-4-p3/p092-gaz-kodi.webp",
+          "width": 747,
+          "height": 159
+        },
+        {
+          "id": "p092-chamalash-kesmasi",
+          "kind": "image",
+          "src": "matematika-4-p3/p092-chamalash-kesmasi.webp",
+          "width": 711,
+          "height": 30
+        },
+        {
+          "id": "p093-ustma-ust-shakllar",
+          "kind": "image",
+          "src": "matematika-4-p3/p093-ustma-ust-shakllar.webp",
+          "width": 970,
+          "height": 340
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir xil birlikda yozing",
+          "body": "1 cm 10 mm ga teng. Shuning uchun 3 mm 1 cm ning $\\frac3{10}$ qismi.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "3 mm 1 cm ning qanday qismini tashkil qiladi?"
+            }
+          ],
+          "figures": [
+            "p091-yuk-mashinasi",
+            "p091-olchov-kataklari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "99aa4557dfc51d631558532ea78d00365c4ebaf376b7cae7d105a694ebbcfb4b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Masofa va tezlik",
+          "body": "Tezlikni topish uchun masofani vaqtga bo‘ling. 325 km yo‘l 5 soat davom etsa, tezlik 65 km/h.",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Avtomobil 5 soatda 325 km yo‘l bosgan bo‘lsa"
+            }
+          ],
+          "figure": "p092-chamalash-kesmasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "0199fad3fcee9226a5538cc77be44165ac04d48a706c06f450e25b73677d5b91"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mashinalar uchrashuvi",
+          "problem": "Ikki mashina 300 km masofadan bir-biriga qarab yo‘lga chiqdi. Birinchisining tezligi 60 km/h, ikkinchisiniki shuning $\\frac23$ qismi. Necha soatda uchrashadi?",
+          "steps": [
+            "Ikkinchi tezlik $60\\div3\\times2=40$ km/h.",
+            "Masofa har soatda $60+40=100$ km ga qisqaradi.",
+            "$300\\div100=3$ soat."
+          ],
+          "answer": "3 soat",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "avtomobillar orasidagi masofa 300 km"
+            }
+          ],
+          "figure": "p091-uchrashuv-sonli-nuri",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "99aa4557dfc51d631558532ea78d00365c4ebaf376b7cae7d105a694ebbcfb4b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-30-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "2 cm 3 mm 1 dm ning qanday qismini tashkil qiladi?",
+          "answer": {
+            "type": "number",
+            "value": "23/100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kasr $\\frac{23}{100}$.",
+            "incorrect": "Yana bir bor qarang: 2 cm 3 mm = 23 mm. 1 dm = 100 mm."
+          },
+          "solution": [
+            "2 cm 3 mm = 23 mm. 1 dm = 100 mm.",
+            "Kasr $\\frac{23}{100}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "2 cm 3 mm 1 dm ning qanday qismini tashkil qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "99aa4557dfc51d631558532ea78d00365c4ebaf376b7cae7d105a694ebbcfb4b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Chap ustundagi vaqt kataklarini yuqoridan pastga to‘ldiring.",
+          "figure": "p091-olchov-kataklari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "30 daqiqa, 8 soat, 7 soniya"
+            },
+            {
+              "id": "o2",
+              "label": "30 daqiqa, 12 soat, 42 soniya"
+            },
+            {
+              "id": "o3",
+              "label": "30 daqiqa, 8 soat, 42 soniya"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60\\div2=30$ daqiqa. $24\\div3=8$ soat. $60\\div10\\times7=42$ soniya.",
+            "incorrect": "Yana bir bor qarang: $60\\div2=30$ daqiqa. $24\\div3=8$ soat. $60\\div10\\times7=42$ soniya."
+          },
+          "solution": [
+            "$60\\div2=30$ daqiqa. $24\\div3=8$ soat. $60\\div10\\times7=42$ soniya."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Katakchalar o‘rnida qaysi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "99aa4557dfc51d631558532ea78d00365c4ebaf376b7cae7d105a694ebbcfb4b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "O‘ng ustundagi massa kataklarini yuqoridan pastga to‘ldiring.",
+          "figure": "p091-olchov-kataklari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "500 kg, 63 kg, 300 g"
+            },
+            {
+              "id": "o2",
+              "label": "200 kg, 63 kg, 300 g"
+            },
+            {
+              "id": "o3",
+              "label": "200 kg, 630 kg, 30 g"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1000\\div5=200$ kg, $100\\div100\\times63=63$ kg, $1000\\div10\\times3=300$ g.",
+            "incorrect": "Yana bir bor qarang: $1000\\div5=200$ kg, $100\\div100\\times63=63$ kg, $1000\\div10\\times3=300$ g."
+          },
+          "solution": [
+            "$1000\\div5=200$ kg, $100\\div100\\times63=63$ kg, $1000\\div10\\times3=300$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Katakchalar o‘rnida qaysi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "99aa4557dfc51d631558532ea78d00365c4ebaf376b7cae7d105a694ebbcfb4b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Faqat 1 dan katta natijalarni tanlang. Ularni o‘sish tartibida qo‘ying. Harflar qanday tartibda chiqadi?",
+          "figure": "p092-gaz-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "G, A, Z"
+            },
+            {
+              "id": "o2",
+              "label": "A, G, Z"
+            },
+            {
+              "id": "o3",
+              "label": "Z, G, A"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu uch harfdan avtomobil yoqilg‘isi nomi GAZ tuziladi.",
+            "incorrect": "Yana bir bor qarang: N $\\frac23$, O $\\frac5{15}$, R $\\frac4{10}$. Bular 1 dan kichik."
+          },
+          "solution": [
+            "N $\\frac23$, O $\\frac5{15}$, R $\\frac4{10}$. Bular 1 dan kichik.",
+            "Z $1\\frac1{17}$, G $1\\frac15$, A $1\\frac37$. O‘sish tartibi Z, G, A.",
+            "Bu uch harfdan avtomobil yoqilg‘isi nomi GAZ tuziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Faqat qiymati 1 dan katta bolgan ifodalarni tanlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "0199fad3fcee9226a5538cc77be44165ac04d48a706c06f450e25b73677d5b91"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Avtomobil shahardan tashqarida 80 km/h tezlikda yurdi. Shaharda tezligi shuning $\\frac34$ qismiga teng bo‘ldi. Shahardagi tezlik necha km/h?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80\\div4\\times3=60$ km/h.",
+            "incorrect": "Yana bir bor qarang: $80\\div4\\times3=60$ km/h."
+          },
+          "solution": [
+            "$80\\div4\\times3=60$ km/h."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Avtomobil shaharda qanday tezlikda yurgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "0199fad3fcee9226a5538cc77be44165ac04d48a706c06f450e25b73677d5b91"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki mashina qarama-qarshi yo‘nalishda ketdi. Birinchisi 50 km/h, ikkinchisi uning $\\frac45$ qismi tezligida yurdi. Bir soatdan keyin ular orasida necha kilometr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir soatda oradagi masofa $50+40=90$ km.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi tezlik $50\\div5\\times4=40$ km/h."
+          },
+          "solution": [
+            "Ikkinchi tezlik $50\\div5\\times4=40$ km/h.",
+            "Bir soatda oradagi masofa $50+40=90$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Bir soatdan keyin ular orasidagi masofa qanday bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "0199fad3fcee9226a5538cc77be44165ac04d48a706c06f450e25b73677d5b91"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Oq shakllarni chapdan o‘ngga sanang. Qaysi biri burilganda yashil shaklga mos keladi? Bir xil harflar ustma-ust tushishi kerak.",
+          "figure": "p093-ustma-ust-shakllar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Uchinchi oq shakl"
+            },
+            {
+              "id": "o2",
+              "label": "Birinchi oq shakl"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkinchi oq shakl"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchinchi oq shakl burilganda shu tartib saqlanadi va uchlar mos tushadi.",
+            "incorrect": "Yana bir bor qarang: Yashil shaklda $A$, $B$, $C$, $D$, $M$ uchlari bir yo‘nalishda keladi."
+          },
+          "solution": [
+            "Yashil shaklda $A$, $B$, $C$, $D$, $M$ uchlari bir yo‘nalishda keladi.",
+            "Uchinchi oq shakl burilganda shu tartib saqlanadi va uchlar mos tushadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Oq shakllardan qaysi biri yashil shakl bilan to‘liq ustma-ust tushadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "82bea2f2f133d4b4445049d14d7dca11ea44419e0afb546007643cae0dcf0a21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Avtomobil 10 daqiqada 12 km yuradi. Shu tezlikda 648 km yo‘lni necha soatda bosib o‘tadi?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $54\\times10=540$ daqiqa. $540\\div60=9$ soat.",
+            "incorrect": "Yana bir bor qarang: $648\\div12=54$ ta o‘n daqiqalik vaqt kerak."
+          },
+          "solution": [
+            "$648\\div12=54$ ta o‘n daqiqalik vaqt kerak.",
+            "$54\\times10=540$ daqiqa. $540\\div60=9$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "648 kilometr masofani qancha vaqtda bosib o‘tadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "82bea2f2f133d4b4445049d14d7dca11ea44419e0afb546007643cae0dcf0a21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-30-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Haydovchi $1\\frac56$ soat yurdi, $\\frac26$ soat dam oldi, keyin $2\\frac26$ soat yurdi. U 4 soatda yetib keldimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yo‘q, 30 daqiqa kechikdi."
+            },
+            {
+              "id": "o2",
+              "label": "Ha, roppa-rosa 4 soatda yetdi."
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘q, 10 daqiqa kechikdi."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yarim soat 30 daqiqa.",
+            "incorrect": "Yana bir bor qarang: $1\\frac56+\\frac26+2\\frac26=3+\\frac96=4\\frac12$ soat."
+          },
+          "solution": [
+            "$1\\frac56+\\frac26+2\\frac26=3+\\frac96=4\\frac12$ soat.",
+            "Yarim soat 30 daqiqa."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "U manzilga mo‘ljallangan vaqtda yetib bora oldimi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "82bea2f2f133d4b4445049d14d7dca11ea44419e0afb546007643cae0dcf0a21"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            91,
+            92,
+            93
+          ],
+          "page_text_sha256": [
+            "99aa4557dfc51d631558532ea78d00365c4ebaf376b7cae7d105a694ebbcfb4b",
+            "0199fad3fcee9226a5538cc77be44165ac04d48a706c06f450e25b73677d5b91",
+            "82bea2f2f133d4b4445049d14d7dca11ea44419e0afb546007643cae0dcf0a21"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-31-r1",
+      "sequence": 31,
+      "title": "Yakuniy dars: kasrlar bilan amallar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p094-meva-yashiklari",
+          "kind": "image",
+          "src": "matematika-4-p3/p094-meva-yashiklari.webp",
+          "width": 912,
+          "height": 226
+        },
+        {
+          "id": "p094-ikki-dala",
+          "kind": "image",
+          "src": "matematika-4-p3/p094-ikki-dala.webp",
+          "width": 948,
+          "height": 285
+        },
+        {
+          "id": "p095-600-km-uchrashuv",
+          "kind": "image",
+          "src": "matematika-4-p3/p095-600-km-uchrashuv.webp",
+          "width": 950,
+          "height": 221
+        }
+      ],
+      "cards": [
+        {
+          "title": "Avval qavsni hisoblang",
+          "body": "Qavs ichidagi kasrlarni qo‘shing yoki ayiring. Keyin qavsdan tashqaridagi amalni bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Meva solingan har bir yashikning massasini toping."
+            }
+          ],
+          "figure": "p094-meva-yashiklari",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasrni natural songa ko‘paytiring",
+          "body": "$\\frac12$ ni 7 ga ko‘paytirishda faqat surat o‘zgaradi. $\\frac12\\times7=\\frac72=3\\frac12$.",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Ifodalar tuzing va ularni hisoblang."
+            }
+          ],
+          "figure": "p094-ikki-dala",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Loyiha vaqti",
+          "problem": "O‘quvchi 100 daqiqaning $\\frac25$ qismini ma’ruzaga, qolganini maketga ajratdi. Ma’ruzaga 20 daqiqa ortiq, maketga 10 daqiqa kam vaqt ketdi. Qaysi ishga qancha ko‘p vaqt ketdi?",
+          "steps": [
+            "Rejada ma’ruzaga $100\\div5\\times2=40$ daqiqa va maketga $100-40=60$ daqiqa ajratilgan.",
+            "Amalda ma’ruza $40+20=60$ daqiqa, maket $60-10=50$ daqiqa davom etdi.",
+            "$60-50=10$ daqiqa."
+          ],
+          "answer": "Ma’ruzaga 10 daqiqa ko‘p",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Qaysi ishga ko‘proq vaqt ketgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "cc39bb74b5279432fb607cf30d0122526e768ff807669441fbb2c05fc79fb8b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-31-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Chapdagi sariq mevalar yashigining massasini hisoblang.",
+          "figure": "p094-meva-yashiklari",
+          "answer": {
+            "type": "number",
+            "value": "14 3/7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\frac47+6\\frac67=14\\frac37$.",
+            "incorrect": "Yana bir bor qarang: $12\\frac17-4\\frac47=7\\frac47$."
+          },
+          "solution": [
+            "$12\\frac17-4\\frac47=7\\frac47$.",
+            "$7\\frac47+6\\frac67=14\\frac37$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Meva solingan har bir yashikning massasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "O‘rtadagi mevalar yashigining massasini hisoblang.",
+          "figure": "p094-meva-yashiklari",
+          "answer": {
+            "type": "number",
+            "value": "16 4/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $11\\frac15+5\\frac35=16\\frac45$.",
+            "incorrect": "Yana bir bor qarang: $3\\frac25+7\\frac45=11\\frac15$."
+          },
+          "solution": [
+            "$3\\frac25+7\\frac45=11\\frac15$.",
+            "$11\\frac15+5\\frac35=16\\frac45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Meva solingan har bir yashikning massasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "O‘ngdagi yashikning massasini toping.",
+          "figure": "p094-meva-yashiklari",
+          "answer": {
+            "type": "number",
+            "value": "17 1/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17\\frac13$ qoladi.",
+            "incorrect": "Yana bir bor qarang: Ifodada $2\\frac23$ qo‘shiladi va ayiriladi. Shu amallar bir-birini bekor qiladi."
+          },
+          "solution": [
+            "Ifodada $2\\frac23$ qo‘shiladi va ayiriladi. Shu amallar bir-birini bekor qiladi.",
+            "$17\\frac13$ qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Meva solingan har bir yashikning massasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchala meva yashigining jami massasini toping. Yashiklar ostidagi ifodalarni hisoblang.",
+          "figure": "p094-meva-yashiklari",
+          "answer": {
+            "type": "number",
+            "value": "48 59/105"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kasr qismlar $\\frac{45+84+35}{105}=1\\frac{59}{105}$. Jami $48\\frac{59}{105}$.",
+            "incorrect": "Yana bir bor qarang: Yashiklar massasi $14\\frac37$, $16\\frac45$ va $17\\frac13$."
+          },
+          "solution": [
+            "Yashiklar massasi $14\\frac37$, $16\\frac45$ va $17\\frac13$.",
+            "Butun qismlar $14+16+17=47$.",
+            "Kasr qismlar $\\frac{45+84+35}{105}=1\\frac{59}{105}$. Jami $48\\frac{59}{105}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "mevalarning umumiy massasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\frac5{8}\\times100$ ning qiymatini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$62\\frac12$"
+            },
+            {
+              "id": "o2",
+              "label": "$12\\frac12$"
+            },
+            {
+              "id": "o3",
+              "label": "$62\\frac18$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{5\\times100}{8}=\\frac{500}{8}=62\\frac48=62\\frac12$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{5\\times100}{8}=\\frac{500}{8}=62\\frac48=62\\frac12$."
+          },
+          "solution": [
+            "$\\frac{5\\times100}{8}=\\frac{500}{8}=62\\frac48=62\\frac12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Ifodalar tuzing va ularni hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi ikkita dala yuzining farqini kvadrat metrda toping.",
+          "figure": "p094-ikki-dala",
+          "answer": {
+            "type": "number",
+            "value": "1106"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3926-2820=1106$ m².",
+            "incorrect": "Yana bir bor qarang: Birinchi dala $40\\times\\frac{141}{2}=2820$ m²."
+          },
+          "solution": [
+            "Birinchi dala $40\\times\\frac{141}{2}=2820$ m².",
+            "Ikkinchisi $78\\times\\frac{151}{3}=3926$ m².",
+            "$3926-2820=1106$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Bu ikki dalaning yuzini kvadrat metrlarda toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemaga qarang. Mashinalar bir-biriga qarab yurmoqda. Ular necha soatda uchrashadi?",
+          "figure": "p095-600-km-uchrashuv",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yaqinlashish tezligi $80+70=150$ km/h. $600\\div150=4$ soat.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi tezlik $80\\div8\\times7=70$ km/h."
+          },
+          "solution": [
+            "Ikkinchi tezlik $80\\div8\\times7=70$ km/h.",
+            "Yaqinlashish tezligi $80+70=150$ km/h. $600\\div150=4$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Sxema bo‘yicha masala tuzing va uni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "cc39bb74b5279432fb607cf30d0122526e768ff807669441fbb2c05fc79fb8b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(7\\frac59+x)-2\\frac29=6\\frac89$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1 5/9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=9\\frac19-7\\frac59=1\\frac59$.",
+            "incorrect": "Yana bir bor qarang: $7\\frac59+x=6\\frac89+2\\frac29=9\\frac19$."
+          },
+          "solution": [
+            "$7\\frac59+x=6\\frac89+2\\frac29=9\\frac19$.",
+            "$x=9\\frac19-7\\frac59=1\\frac59$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "cc39bb74b5279432fb607cf30d0122526e768ff807669441fbb2c05fc79fb8b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-31-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kitobdagi qaysi tenglik xato?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$4\\frac15=\\frac{21}{5}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{48}{3}=16$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{76}{9}=4\\frac89$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $76=9\\times8+4$. Demak, $\\frac{76}{9}=8\\frac49$.",
+            "incorrect": "Yana bir bor qarang: $76=9\\times8+4$. Demak, $\\frac{76}{9}=8\\frac49$."
+          },
+          "solution": [
+            "$76=9\\times8+4$. Demak, $\\frac{76}{9}=8\\frac49$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Tengliklar to‘g‘rimi? Tekshirib ko‘ring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "cc39bb74b5279432fb607cf30d0122526e768ff807669441fbb2c05fc79fb8b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            94,
+            95
+          ],
+          "page_text_sha256": [
+            "f12356341a6c1983bc58302a40276e214551319a01ad39d370c7ad947136316b",
+            "cc39bb74b5279432fb607cf30d0122526e768ff807669441fbb2c05fc79fb8b3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

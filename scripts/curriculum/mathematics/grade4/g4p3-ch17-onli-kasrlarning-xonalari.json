@@ -1,0 +1,1762 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch17",
+    "order": 17,
+    "title": "O‘nli kasrlarning xonalari"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-33-r1",
+      "sequence": 33,
+      "title": "O‘nli kasrlarning xonalari: o‘ndan birlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p099-biologlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p099-biologlar.webp",
+          "width": 430,
+          "height": 246
+        },
+        {
+          "id": "p099-termometr",
+          "kind": "image",
+          "src": "matematika-4-p3/p099-termometr.webp",
+          "width": 829,
+          "height": 104
+        },
+        {
+          "id": "p100-lamark-kodi",
+          "kind": "image",
+          "src": "matematika-4-p3/p100-lamark-kodi.webp",
+          "width": 914,
+          "height": 128
+        },
+        {
+          "id": "p100-raqam-kataklari",
+          "kind": "image",
+          "src": "matematika-4-p3/p100-raqam-kataklari.webp",
+          "width": 761,
+          "height": 63
+        },
+        {
+          "id": "p101-osimliklar-kodi",
+          "kind": "image",
+          "src": "matematika-4-p3/p101-osimliklar-kodi.webp",
+          "width": 865,
+          "height": 119
+        },
+        {
+          "id": "p101-hayvonlar-kodi",
+          "kind": "image",
+          "src": "matematika-4-p3/p101-hayvonlar-kodi.webp",
+          "width": 865,
+          "height": 129
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘ndan bir ulush",
+          "body": "Maxraji 10 bo‘lgan kasrda verguldan keyin bitta raqam yozing. $\\frac1{10}=0{,}1$.",
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "Maxraji 10 bo‘lgan oddiy kasrni verguldan keyin bitta raqami bo‘lgan"
+            }
+          ],
+          "figure": "p099-biologlar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "96c2cdd34f2e4ecbdce8617faf9da4ec2523f5497a6bb4b57c43a1d81912f734"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Termometrning kichik bo‘linmalari",
+          "body": "Termometrda qo‘shni butun sonlar orasida 10 ta teng oraliq bor. Har oraliq 0,1 daraja.",
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "Har bir gradus nechta teng qismga bo‘lingan?"
+            }
+          ],
+          "figure": "p099-termometr",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "96c2cdd34f2e4ecbdce8617faf9da4ec2523f5497a6bb4b57c43a1d81912f734"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "O‘nli kasrlarni qo‘shish",
+          "problem": "2,4 ga 14,8 ni qo‘shing.",
+          "steps": [
+            "Sonlarni $2\\frac4{10}$ va $14\\frac8{10}$ deb yozing.",
+            "$2\\frac4{10}+14\\frac8{10}=16+\\frac{12}{10}=17\\frac2{10}=17{,}2$."
+          ],
+          "answer": "17,2",
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Namuna bo‘yicha hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2b71cd44b0750371f5f944dd4c0e8e6339457d6b1721981abd34cdfb08b3142f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-33-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi termometr necha darajani ko‘rsatmoqda?",
+          "figure": "p099-termometr",
+          "answer": {
+            "type": "number",
+            "value": "38"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rangli ustun oxiriga qarang. U 38 daraja chizig‘igacha yetgan.",
+            "incorrect": "Yana bir bor qarang: Rangli ustun oxiriga qarang. U 38 daraja chizig‘igacha yetgan."
+          },
+          "solution": [
+            "Rangli ustun oxiriga qarang. U 38 daraja chizig‘igacha yetgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "Rasmdagi termometr qanday haroratni ko‘rsatmoqda?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "96c2cdd34f2e4ecbdce8617faf9da4ec2523f5497a6bb4b57c43a1d81912f734"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda bo‘sh kataklar bor. Chapdan o‘ngga qaysi raqamlarni yozasiz?",
+          "figure": "p100-raqam-kataklari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2, 4, 3, 8"
+            },
+            {
+              "id": "o2",
+              "label": "1, 4, 3, 8"
+            },
+            {
+              "id": "o3",
+              "label": "2, 4, 8, 3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta son 2,1 va 6,4 va 3,8. Har bir kasrning butun qismini verguldan oldin yozing.",
+            "incorrect": "Yana bir bor qarang: Uchta son 2,1 va 6,4 va 3,8. Har bir kasrning butun qismini verguldan oldin yozing."
+          },
+          "solution": [
+            "Uchta son 2,1 va 6,4 va 3,8. Har bir kasrning butun qismini verguldan oldin yozing."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Tushirib qoldirilgan raqamlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2b71cd44b0750371f5f944dd4c0e8e6339457d6b1721981abd34cdfb08b3142f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Maxraji 10 bo‘lgan kasrlarning harflarini jadvalda chapdan o‘ngga o‘qing. Olimning nomi nima?",
+          "figure": "p100-lamark-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "LAMRAK"
+            },
+            {
+              "id": "o2",
+              "label": "LAMARS"
+            },
+            {
+              "id": "o3",
+              "label": "LAMARK"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ularning harflari L, A, M, A, R, K.",
+            "incorrect": "Yana bir bor qarang: $\\frac7{10}$, $\\frac3{10}$, $\\frac5{10}$, $\\frac1{10}$, $\\frac8{10}$ va $\\frac9{10}$ ni oling."
+          },
+          "solution": [
+            "$\\frac7{10}$, $\\frac3{10}$, $\\frac5{10}$, $\\frac1{10}$, $\\frac8{10}$ va $\\frac9{10}$ ni oling.",
+            "Ularning harflari L, A, M, A, R, K."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "olim nomini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2b71cd44b0750371f5f944dd4c0e8e6339457d6b1721981abd34cdfb08b3142f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7,2 va 4,5 ning yig‘indisini toping.",
+          "answer": {
+            "type": "number",
+            "value": "11,7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi 11,7.",
+            "incorrect": "Yana bir bor qarang: Butun qismlar $7+4=11$. O‘ndan birlar $2+5=7$ ta."
+          },
+          "solution": [
+            "Butun qismlar $7+4=11$. O‘ndan birlar $2+5=7$ ta.",
+            "Yig‘indi 11,7."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Namuna bo‘yicha hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2b71cd44b0750371f5f944dd4c0e8e6339457d6b1721981abd34cdfb08b3142f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "8,1 dan 2,5 ni ayiring.",
+          "answer": {
+            "type": "number",
+            "value": "5,6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\frac{11}{10}-2\\frac5{10}=5\\frac6{10}=5{,}6$.",
+            "incorrect": "Yana bir bor qarang: $8\\frac1{10}=7\\frac{11}{10}$."
+          },
+          "solution": [
+            "$8\\frac1{10}=7\\frac{11}{10}$.",
+            "$7\\frac{11}{10}-2\\frac5{10}=5\\frac6{10}=5{,}6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Namuna bo‘yicha hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "2b71cd44b0750371f5f944dd4c0e8e6339457d6b1721981abd34cdfb08b3142f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi koddagi ifodani hisoblang. Ichki qavsdan boshlang. Har natijaga mos harfni yozing. Qaysi so‘z chiqadi?",
+          "figure": "p101-osimliklar-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘SIMLIK"
+            },
+            {
+              "id": "o2",
+              "label": "O‘SIMLIKLAR"
+            },
+            {
+              "id": "o3",
+              "label": "O‘SIMLAR"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30+34=64$ L, $64-18=46$ A, $46+54=100$ R.",
+            "incorrect": "Yana bir bor qarang: $65-18=47$ O‘, $2\\times97=194$ S, $4\\times47=188$ I, $194-188=6$ M."
+          },
+          "solution": [
+            "$65-18=47$ O‘, $2\\times97=194$ S, $4\\times47=188$ I, $194-188=6$ M.",
+            "$52\\div4=13$ L, $13-8=5$ I, $6\\times5=30$ K.",
+            "$30+34=64$ L, $64-18=46$ A, $46+54=100$ R."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "biologiya nimalarni o‘rganishini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "7cb40d03707b1082c09a6d35469e0b7f79110fa9f61df272cee65ffa88ae4723"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikkinchi kodni amallar tartibida yeching. Har natijaga mos harfni oling. Qaysi so‘z chiqadi?",
+          "figure": "p101-hayvonlar-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "HAYVONLAR"
+            },
+            {
+              "id": "o2",
+              "label": "HAYVORLAN"
+            },
+            {
+              "id": "o3",
+              "label": "HAYVON"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4078-133=3945$ A, $3945-905=3040$ R.",
+            "incorrect": "Yana bir bor qarang: $457-398=59$ H, $5\\times59=295$ A, $722-295=427$ Y, $427+16=443$ V."
+          },
+          "solution": [
+            "$457-398=59$ H, $5\\times59=295$ A, $722-295=427$ Y, $427+16=443$ V.",
+            "$443\\times9=3987$ O, $546\\div6=91$ N, $3987+91=4078$ L.",
+            "$4078-133=3945$ A, $3945-905=3040$ R."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "biologiya nimalarni o‘rganishini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "7cb40d03707b1082c09a6d35469e0b7f79110fa9f61df272cee65ffa88ae4723"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Avtobus 20 daqiqa 100 m/min tezlikda, yana 10 daqiqa bundan 10 m/min sekinroq yurdi. Jami necha metr yurdi?",
+          "answer": {
+            "type": "number",
+            "value": "2900"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2000+900=2900$ m.",
+            "incorrect": "Yana bir bor qarang: Avval $20\\times100=2000$ m yurdi."
+          },
+          "solution": [
+            "Avval $20\\times100=2000$ m yurdi.",
+            "Keyin $10\\times(100-10)=900$ m yurdi.",
+            "$2000+900=2900$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Avtobus qancha masofani bosib o‘tgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "7cb40d03707b1082c09a6d35469e0b7f79110fa9f61df272cee65ffa88ae4723"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Lola tug‘ilishidan bir yil oldin ota-onasining yoshi jami 40 edi. Ikki yildan keyin Lola va ota-onasining yoshi jami 90 bo‘ladi. Lola hozir necha yoshda?",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki yildan keyin Lola 16 yoshga kiradi. Hozir 14 yoshda.",
+            "incorrect": "Yana bir bor qarang: Lola tug‘ilganda ota-onasining yig‘indi yoshi 42 edi."
+          },
+          "solution": [
+            "Lola tug‘ilganda ota-onasining yig‘indi yoshi 42 edi.",
+            "Uch kishining yoshi yig‘indisi har yili 3 ga ortadi. $(90-42)\\div3=16$.",
+            "Ikki yildan keyin Lola 16 yoshga kiradi. Hozir 14 yoshda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "hozir Lola necha yoshda?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "7cb40d03707b1082c09a6d35469e0b7f79110fa9f61df272cee65ffa88ae4723"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-33-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$124\\frac9{10}$ ni o‘nli kasr sifatida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "124,9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 124 verguldan oldin, 9 verguldan keyin yoziladi.",
+            "incorrect": "Yana bir bor qarang: 124 verguldan oldin, 9 verguldan keyin yoziladi."
+          },
+          "solution": [
+            "124 verguldan oldin, 9 verguldan keyin yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Sonlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "7cb40d03707b1082c09a6d35469e0b7f79110fa9f61df272cee65ffa88ae4723"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            99,
+            100,
+            101
+          ],
+          "page_text_sha256": [
+            "96c2cdd34f2e4ecbdce8617faf9da4ec2523f5497a6bb4b57c43a1d81912f734",
+            "2b71cd44b0750371f5f944dd4c0e8e6339457d6b1721981abd34cdfb08b3142f",
+            "7cb40d03707b1082c09a6d35469e0b7f79110fa9f61df272cee65ffa88ae4723"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-34-r1",
+      "sequence": 34,
+      "title": "O‘nli kasrlarning xonalari: yuzdan birlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p102-kimyogar",
+          "kind": "image",
+          "src": "matematika-4-p3/p102-kimyogar.webp",
+          "width": 441,
+          "height": 254
+        },
+        {
+          "id": "p102-sut-tarkibi",
+          "kind": "image",
+          "src": "matematika-4-p3/p102-sut-tarkibi.webp",
+          "width": 891,
+          "height": 410
+        },
+        {
+          "id": "p102-yuzdan-birlar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p3/p102-yuzdan-birlar-jadvali.webp",
+          "width": 963,
+          "height": 156
+        },
+        {
+          "id": "p102-ikki-butun-yuzdan-ottiz-tort",
+          "kind": "image",
+          "src": "matematika-4-p3/p102-ikki-butun-yuzdan-ottiz-tort.webp",
+          "width": 797,
+          "height": 160
+        },
+        {
+          "id": "p103-onli-kasr-kartochkalari",
+          "kind": "image",
+          "src": "matematika-4-p3/p103-onli-kasr-kartochkalari.webp",
+          "width": 875,
+          "height": 127
+        },
+        {
+          "id": "p104-tenglama-sxemalari",
+          "kind": "image",
+          "src": "matematika-4-p3/p104-tenglama-sxemalari.webp",
+          "width": 937,
+          "height": 141
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yuzdan birlar xonasi",
+          "body": "O‘ndan bir ulushni yana 10 ta teng qismga bo‘ling. Har bo‘lak yuzdan bir ulushga teng.",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "yuzdan birlar xonasi hosil boladi."
+            }
+          ],
+          "figures": [
+            "p102-kimyogar",
+            "p102-yuzdan-birlar-jadvali"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ca01163f160fbce228158b420ec69ab38d7828409de773d02c13dc20816b8cce"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Verguldan keyin ikki raqam",
+          "body": "Maxraj 100 bo‘lsa, verguldan keyin ikki raqam yozing. $3\\frac4{100}=3{,}04$.",
+          "evidence": [
+            {
+              "pdf_page": 103,
+              "quote": "Maxraji yuz bo‘lgan oddiy kasrni verguldan keyin ikkita raqami bor"
+            }
+          ],
+          "figures": [
+            "p102-ikki-butun-yuzdan-ottiz-tort",
+            "p102-sut-tarkibi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                103
+              ],
+              "page_text_sha256": [
+                "4ddd1036d7cb50dbdf56e3ebd91e1d898fb655bfb88d327f6ca1388e7b066d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Shakarning ulushi",
+          "problem": "200 g choyga 5 g dan ikki qoshiq shakar qo‘shildi. Shakar aralashmaning qanday qismi?",
+          "steps": [
+            "Shakar $2\\times5=10$ g. Aralashma $200+10=210$ g.",
+            "Shakar $\\frac{10}{210}=\\frac1{21}$ qism."
+          ],
+          "answer": "$\\frac1{21}$",
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "Shakar bu eritmaning qanday qismini tashkil qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "9d696ae56af8512646fdfee1499ad49622853514a97b449ef75e32751f409cfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-34-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvaldagi yog‘lar miqdori 3,25 g. Bu kasr qanday o‘qiladi?",
+          "figure": "p102-sut-tarkibi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Uch butun o‘ndan yigirma besh"
+            },
+            {
+              "id": "o2",
+              "label": "Uch butun yuzdan yigirma besh"
+            },
+            {
+              "id": "o3",
+              "label": "Uch butun yuzdan ellik ikki"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Verguldan oldin 3, undan keyin 25 yozilgan. Ikki kasr xonasi yuzdan ulushni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Verguldan oldin 3, undan keyin 25 yozilgan. Ikki kasr xonasi yuzdan ulushni bildiradi."
+          },
+          "solution": [
+            "Verguldan oldin 3, undan keyin 25 yozilgan. Ikki kasr xonasi yuzdan ulushni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Hamma sonlarni ham o‘qiy oldingizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ca01163f160fbce228158b420ec69ab38d7828409de773d02c13dc20816b8cce"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rangli kartochkalardagi 77,06 sonini o‘qing.",
+          "figure": "p103-onli-kasr-kartochkalari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yetmish yetti butun o‘ndan olti"
+            },
+            {
+              "id": "o2",
+              "label": "Yetmish yetti butun yuzdan olti"
+            },
+            {
+              "id": "o3",
+              "label": "Yetmish yetti butun yuzdan oltmish"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun qism 77. Verguldan keyingi 06 yuzdan olti demak.",
+            "incorrect": "Yana bir bor qarang: Butun qism 77. Verguldan keyingi 06 yuzdan olti demak."
+          },
+          "solution": [
+            "Butun qism 77. Verguldan keyingi 06 yuzdan olti demak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 103,
+              "quote": "Ularning butun qismida qanday raqamlar turibdi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                103
+              ],
+              "page_text_sha256": [
+                "4ddd1036d7cb50dbdf56e3ebd91e1d898fb655bfb88d327f6ca1388e7b066d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\frac7{100}$ ni o‘nli kasr ko‘rinishida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "0,07"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun qism 0. Verguldan keyingi ikki raqam 07.",
+            "incorrect": "Yana bir bor qarang: Butun qism 0. Verguldan keyingi ikki raqam 07."
+          },
+          "solution": [
+            "Butun qism 0. Verguldan keyingi ikki raqam 07."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 103,
+              "quote": "Sonlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                103
+              ],
+              "page_text_sha256": [
+                "4ddd1036d7cb50dbdf56e3ebd91e1d898fb655bfb88d327f6ca1388e7b066d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$50\\frac3{100}$ ni o‘nli kasr ko‘rinishida yozing.",
+          "answer": {
+            "type": "number",
+            "value": "50,03"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun qism 50. Yuzdan uch kasr qismi uchun 03 yozing.",
+            "incorrect": "Yana bir bor qarang: Butun qism 50. Yuzdan uch kasr qismi uchun 03 yozing."
+          },
+          "solution": [
+            "Butun qism 50. Yuzdan uch kasr qismi uchun 03 yozing."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 103,
+              "quote": "Sonlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                103
+              ],
+              "page_text_sha256": [
+                "4ddd1036d7cb50dbdf56e3ebd91e1d898fb655bfb88d327f6ca1388e7b066d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "72,04 sonining kasr ko‘rinishini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$72\\frac4{100}$"
+            },
+            {
+              "id": "o2",
+              "label": "$72\\frac4{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$72\\frac{40}{100}$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Verguldan keyingi 04 yuzdan 4 ni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Verguldan keyingi 04 yuzdan 4 ni bildiradi."
+          },
+          "solution": [
+            "Verguldan keyingi 04 yuzdan 4 ni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 103,
+              "quote": "Sonlarni oddiy kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                103
+              ],
+              "page_text_sha256": [
+                "4ddd1036d7cb50dbdf56e3ebd91e1d898fb655bfb88d327f6ca1388e7b066d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chap chizmada $x$ ni toping. $x$ uchta teng oraliqni qamraydi.",
+          "figure": "p104-tenglama-sxemalari",
+          "answer": {
+            "type": "number",
+            "value": "855"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=3\\times285=855$.",
+            "incorrect": "Yana bir bor qarang: 717 ichida 432 va bitta kichik oraliq bor. Kichik oraliq $717-432=285$."
+          },
+          "solution": [
+            "717 ichida 432 va bitta kichik oraliq bor. Kichik oraliq $717-432=285$.",
+            "$x=3\\times285=855$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "Ifodalar tuzing va ularning qiymatlarini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "9d696ae56af8512646fdfee1499ad49622853514a97b449ef75e32751f409cfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘ng chizmada $y$ ni toping.",
+          "figure": "p104-tenglama-sxemalari",
+          "answer": {
+            "type": "number",
+            "value": "158"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=(597-123)\\div3=158$.",
+            "incorrect": "Yana bir bor qarang: Uchta teng oraliq va 123 birgalikda 597."
+          },
+          "solution": [
+            "Uchta teng oraliq va 123 birgalikda 597.",
+            "$y=(597-123)\\div3=158$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "Ifodalar tuzing va ularning qiymatlarini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "9d696ae56af8512646fdfee1499ad49622853514a97b449ef75e32751f409cfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kolbaga 250 ml suv sig‘adi. Bu bir litrning qanday qismi?",
+          "answer": {
+            "type": "number",
+            "value": "1/4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 litr 1 000 ml. $\\frac{250}{1000}=\\frac14$.",
+            "incorrect": "Yana bir bor qarang: 1 litr 1 000 ml. $\\frac{250}{1000}=\\frac14$."
+          },
+          "solution": [
+            "1 litr 1 000 ml. $\\frac{250}{1000}=\\frac14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "Kolbaga 250 millilitr suv sig‘adi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "9d696ae56af8512646fdfee1499ad49622853514a97b449ef75e32751f409cfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-34-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tutun 60 cm ko‘tarildi. Bu 1 metrning qanday qismi?",
+          "answer": {
+            "type": "number",
+            "value": "60/100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 m 100 cm. 60 cm shu 100 cm ning $\\frac{60}{100}$ qismi.",
+            "incorrect": "Yana bir bor qarang: 1 m 100 cm. 60 cm shu 100 cm ning $\\frac{60}{100}$ qismi."
+          },
+          "solution": [
+            "1 m 100 cm. 60 cm shu 100 cm ning $\\frac{60}{100}$ qismi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 104,
+              "quote": "Likopchadan chiqqan tutun 60 cm balandlikka ko‘tarildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                104
+              ],
+              "page_text_sha256": [
+                "9d696ae56af8512646fdfee1499ad49622853514a97b449ef75e32751f409cfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            102,
+            103,
+            104
+          ],
+          "page_text_sha256": [
+            "ca01163f160fbce228158b420ec69ab38d7828409de773d02c13dc20816b8cce",
+            "4ddd1036d7cb50dbdf56e3ebd91e1d898fb655bfb88d327f6ca1388e7b066d40",
+            "9d696ae56af8512646fdfee1499ad49622853514a97b449ef75e32751f409cfb"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-35-r1",
+      "sequence": 35,
+      "title": "O‘nli kasrlarning xonalari: mingdan birlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p105-tibbiyot-laboratoriyasi",
+          "kind": "image",
+          "src": "matematika-4-p3/p105-tibbiyot-laboratoriyasi.webp",
+          "width": 430,
+          "height": 247
+        },
+        {
+          "id": "p105-vitamin-dorisi",
+          "kind": "image",
+          "src": "matematika-4-p3/p105-vitamin-dorisi.webp",
+          "width": 178,
+          "height": 95
+        },
+        {
+          "id": "p105-shifokor",
+          "kind": "image",
+          "src": "matematika-4-p3/p105-shifokor.webp",
+          "width": 122,
+          "height": 284
+        },
+        {
+          "id": "p105-mingdan-birlar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p3/p105-mingdan-birlar-jadvali.webp",
+          "width": 909,
+          "height": 155
+        },
+        {
+          "id": "p105-mingdan-ulushlar-modeli",
+          "kind": "image",
+          "src": "matematika-4-p3/p105-mingdan-ulushlar-modeli.webp",
+          "width": 780,
+          "height": 180
+        },
+        {
+          "id": "p106-dori-qutilari",
+          "kind": "image",
+          "src": "matematika-4-p3/p106-dori-qutilari.webp",
+          "width": 303,
+          "height": 212
+        },
+        {
+          "id": "p107-gran-kodi",
+          "kind": "image",
+          "src": "matematika-4-p3/p107-gran-kodi.webp",
+          "width": 842,
+          "height": 138
+        },
+        {
+          "id": "p107-funt-kodi",
+          "kind": "image",
+          "src": "matematika-4-p3/p107-funt-kodi.webp",
+          "width": 842,
+          "height": 114
+        }
+      ],
+      "cards": [
+        {
+          "title": "Mingdan birlar xonasi",
+          "body": "Yuzdan bir ulushni 10 ta teng qismga bo‘ling. Har bo‘lak mingdan bir ulush.",
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Shunda keyingi xona - mingdan birlar paydo bo‘ladi."
+            }
+          ],
+          "figures": [
+            "p105-tibbiyot-laboratoriyasi",
+            "p105-mingdan-birlar-jadvali",
+            "p105-mingdan-ulushlar-modeli"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "ce1c6d5dee944e2dc1fbbe58f4368a84a07917c2b6aec5efdef8e922155c939c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Verguldan keyin uch raqam",
+          "body": "$7\\frac{23}{1000}=7{,}023$. Mingdan 23 ni yozish uchun verguldan keyin 023 yozing.",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Maxraji 1000 bolgan oddiy kasrni verguldan keyin uchta"
+            }
+          ],
+          "figures": [
+            "p105-shifokor",
+            "p105-vitamin-dorisi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "2ed18caa0af0a3b4dc4498d3bfde795b5b486c321ff7a0054327224451a947ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ombordagi qutilar",
+          "problem": "Omborda 3 567 quti tabletka bor. Suyuq dori qutilari 184 ta ko‘p. Vitamin qutilari tabletkadan 3 marta kam. Jami nechta quti bor?",
+          "steps": [
+            "Suyuq dori $3567+184=3751$ quti.",
+            "Vitaminlar $3567\\div3=1189$ quti.",
+            "$3567+3751+1189=8507$ quti."
+          ],
+          "answer": "8 507 quti",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Omborda jami necha quti dori bor?"
+            }
+          ],
+          "figure": "p106-dori-qutilari",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "2ed18caa0af0a3b4dc4498d3bfde795b5b486c321ff7a0054327224451a947ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-35-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "0,568 sonini qanday o‘qish kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nol butun mingdan besh yuz oltmish sakkiz"
+            },
+            {
+              "id": "o2",
+              "label": "Nol butun yuzdan besh yuz oltmish sakkiz"
+            },
+            {
+              "id": "o3",
+              "label": "Nol butun mingdan besh yuz sakson olti"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Verguldan keyin uch raqam bor. 568 ni mingdan ulush qilib o‘qing.",
+            "incorrect": "Yana bir bor qarang: Verguldan keyin uch raqam bor. 568 ni mingdan ulush qilib o‘qing."
+          },
+          "solution": [
+            "Verguldan keyin uch raqam bor. 568 ni mingdan ulush qilib o‘qing."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Siz bu sonning nomini ayta olasizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "ce1c6d5dee944e2dc1fbbe58f4368a84a07917c2b6aec5efdef8e922155c939c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\frac{68}{1000}$ ni o‘nli kasrga aylantiring.",
+          "answer": {
+            "type": "number",
+            "value": "0,068"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun qism 0. Verguldan keyin 068 yozing.",
+            "incorrect": "Yana bir bor qarang: Butun qism 0. Verguldan keyin 068 yozing."
+          },
+          "solution": [
+            "Butun qism 0. Verguldan keyin 068 yozing."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Sonlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "2ed18caa0af0a3b4dc4498d3bfde795b5b486c321ff7a0054327224451a947ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$43\\frac8{1000}$ ni o‘nli kasrga aylantiring.",
+          "answer": {
+            "type": "number",
+            "value": "43,008"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 43 dan keyin vergul yozing. Mingdan sakkiz 008 bilan yoziladi.",
+            "incorrect": "Yana bir bor qarang: 43 dan keyin vergul yozing. Mingdan sakkiz 008 bilan yoziladi."
+          },
+          "solution": [
+            "43 dan keyin vergul yozing. Mingdan sakkiz 008 bilan yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Sonlarni o‘nli kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "2ed18caa0af0a3b4dc4498d3bfde795b5b486c321ff7a0054327224451a947ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "1,607 ning kasr ko‘rinishini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1\\frac{67}{1000}$"
+            },
+            {
+              "id": "o2",
+              "label": "$1\\frac{670}{1000}$"
+            },
+            {
+              "id": "o3",
+              "label": "$1\\frac{607}{1000}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun qism 1. Mingdan bir ulushlar 607 ta.",
+            "incorrect": "Yana bir bor qarang: Butun qism 1. Mingdan bir ulushlar 607 ta."
+          },
+          "solution": [
+            "Butun qism 1. Mingdan bir ulushlar 607 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Sonlarni oddiy kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "2ed18caa0af0a3b4dc4498d3bfde795b5b486c321ff7a0054327224451a947ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Omborda 3 567 quti tabletka bor. Suyuq dorilar bundan 184 quti ko‘p, vitaminlar esa tabletkadan 3 marta kam. Suyuq dori vitaminlardan nechta quti ko‘p?",
+          "figure": "p106-dori-qutilari",
+          "answer": {
+            "type": "number",
+            "value": "2562"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3751-1189=2562$ quti.",
+            "incorrect": "Yana bir bor qarang: $3567+184=3751$ va $3567\\div3=1189$."
+          },
+          "solution": [
+            "$3567+184=3751$ va $3567\\div3=1189$.",
+            "$3751-1189=2562$ quti."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Qaysi biri ko‘p va qancha ko‘p?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "2ed18caa0af0a3b4dc4498d3bfde795b5b486c321ff7a0054327224451a947ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi kodni yeching. Har amal natijasiga mos harfni oling. Qaysi massa birligi chiqadi?",
+          "figure": "p107-gran-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "GRAN"
+            },
+            {
+              "id": "o2",
+              "label": "GRAT"
+            },
+            {
+              "id": "o3",
+              "label": "GARN"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $316+44782=45098$ A, $45098-25524=19574$ N.",
+            "incorrect": "Yana bir bor qarang: $21488\\div68=316$ G, $36\\times709=25524$ R."
+          },
+          "solution": [
+            "$21488\\div68=316$ G, $36\\times709=25524$ R.",
+            "$316+44782=45098$ A, $45098-25524=19574$ N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Farmatsevtik massa o‘lchovi qanday atalishini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f98580d6297e9eb7cc22fb18fcdd54a8b29396a4f30e1c63fdd13d2d6c64875c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikkinchi kodni yeching. Natijalarga mos harflar qaysi massa birligini bildiradi?",
+          "figure": "p107-funt-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "FUNT"
+            },
+            {
+              "id": "o2",
+              "label": "FUTN"
+            },
+            {
+              "id": "o3",
+              "label": "VUNT"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22750+34188=56938$ N, $56938\\div56938=1$ T.",
+            "incorrect": "Yana bir bor qarang: $325\\times70=22750$ F, $8547\\times4=34188$ U."
+          },
+          "solution": [
+            "$325\\times70=22750$ F, $8547\\times4=34188$ U.",
+            "$22750+34188=56938$ N, $56938\\div56938=1$ T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Farmatsevtik massa o‘lchovi qanday atalishini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f98580d6297e9eb7cc22fb18fcdd54a8b29396a4f30e1c63fdd13d2d6c64875c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kitobdagi masalada 1 gran $\\frac{62}{1000}$ g ga teng. Dori moddasi 6 gran, yordamlashuvchi moddalar undan ikki marta ko‘p. Ikkalasining massasi necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "1,116"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18\\times\\frac{62}{1000}=\\frac{1116}{1000}=1{,}116$ g.",
+            "incorrect": "Yana bir bor qarang: Yordamchi modda $6\\times2=12$ gran. Jami 18 gran."
+          },
+          "solution": [
+            "Yordamchi modda $6\\times2=12$ gran. Jami 18 gran.",
+            "$18\\times\\frac{62}{1000}=\\frac{1116}{1000}=1{,}116$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Bir farmatsevtik gran bitta bug‘doy donasining massasiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f98580d6297e9eb7cc22fb18fcdd54a8b29396a4f30e1c63fdd13d2d6c64875c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "18 shifokorning har bir xorijligi 4 mahalliy shifokor bilan, har bir mahalliysi 5 xorijlik bilan tanishdi. Mahalliy shifokorlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 8 mahalliy shifokor uchun $8\\times5=40$. $10+8=18$.",
+            "incorrect": "Yana bir bor qarang: Tanishuvlarni ikki tomondan sanang. 10 xorijlik uchun $10\\times4=40$."
+          },
+          "solution": [
+            "Tanishuvlarni ikki tomondan sanang. 10 xorijlik uchun $10\\times4=40$.",
+            "8 mahalliy shifokor uchun $8\\times5=40$. $10+8=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "nechta mahalliy shifokor qatnashgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f98580d6297e9eb7cc22fb18fcdd54a8b29396a4f30e1c63fdd13d2d6c64875c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-35-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Chaqiruv 18:38 da keldi. Yo‘lga 15 daqiqa, bemor uyida $\\frac23$ soat, qaytishga yana 15 daqiqa ketdi. Shifokor qachon qaytib keldi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "19:48"
+            },
+            {
+              "id": "o2",
+              "label": "19:28"
+            },
+            {
+              "id": "o3",
+              "label": "20:08"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 18:38 dan 1 soat 10 daqiqa keyin 19:48 bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: $\\frac23$ soat 40 daqiqa. Jami $15+40+15=70$ daqiqa."
+          },
+          "solution": [
+            "$\\frac23$ soat 40 daqiqa. Jami $15+40+15=70$ daqiqa.",
+            "18:38 dan 1 soat 10 daqiqa keyin 19:48 bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "soat 18:38 da chaqiruv kelib tushdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f98580d6297e9eb7cc22fb18fcdd54a8b29396a4f30e1c63fdd13d2d6c64875c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            105,
+            106,
+            107
+          ],
+          "page_text_sha256": [
+            "ce1c6d5dee944e2dc1fbbe58f4368a84a07917c2b6aec5efdef8e922155c939c",
+            "2ed18caa0af0a3b4dc4498d3bfde795b5b486c321ff7a0054327224451a947ae",
+            "f98580d6297e9eb7cc22fb18fcdd54a8b29396a4f30e1c63fdd13d2d6c64875c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
