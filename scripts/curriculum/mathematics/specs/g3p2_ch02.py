@@ -214,4 +214,72 @@ lesson(
             37, "Bo‘lishni burchakli usulda bajaring:"),
     ],
 )
+
+# 51-mavzu ------------------------------------------------------------
+lesson(
+    "Yaxlit sonni yaxlit songa bo‘lish",
+    figures=B.figs(38, 39, 40),
+    cards=[
+        card("Yirikroq xona birliklarida bo‘lish",
+             "Sonlarni yirikroq xona birliklarida yozib bo‘lish qulay.\n\n"
+             "Masalan, $4500 : 900 = 45$ yuzlik $: 9$ yuzlik $= 5$.",
+             38, "Sonlarni yirikroq xonali sonlar shaklida yozib", figs=[one(38, 2)]),
+        card("0 larni olib tashlash qoidasi",
+             "Yaxlit sonni yaxlit songa bo‘lishda har ikkala sonning o‘ng tomonidan bir xil sondagi 0 larni olib tashlaymiz — "
+             "bo‘luvchida nechta 0 bo‘lsa, shuncha. Bo‘linuvchida 0 lar qolsa, ular bo‘linmaga o‘tkaziladi.\n\n"
+             "Masalan, $225000 : 300$: ikkala sondan ikkitadan 0 olib tashlaymiz — $2250 : 3 = 750$.",
+             38, "Bo‘luvchida nechta 0 bo‘lsa, shuncha 0 ni olib tashlash kerak.", figs=[one(38, 4)]),
+        card("Yig‘indini songa bo‘lish",
+             "Bo‘luvchilari bir xil bo‘lsa, avval bo‘linuvchilarni qo‘shib, keyin bir marta bo‘lish mumkin:\n\n"
+             "$4590 : 30 + 4410 : 30 = (4590 + 4410) : 30 = 9000 : 30 = 300$. Shunda bitta amal tejaladi.",
+             40, "Yig‘indini bir songa bo‘lish xossasidan foydalaning."),
+    ],
+    examples=[
+        ex("Usta devori",
+           "Usta bir kvadrat metr g‘isht devor urish uchun 200 000 so‘m oladi. U jami 82 600 000 so‘m olgan bo‘lsa, necha kvadrat metr devor urgan?",
+           ["Ikkala sondan beshtadan 0 olib tashlaymiz: $826 : 2$.", "$826 : 2 = 413$ kvadrat metr."],
+           "413 kvadrat metr", 38, "Usta bir kvadrat metr g‘isht devor urish uchun"),
+        ex("Qum va g‘isht tashish",
+           "Yuk mashinasiga bir martada 8 kubometr qum yoki 5 000 dona g‘isht yuklanadi. 6 600 kubometr qum va 785 000 dona g‘isht uchun necha marta qatnaydi?",
+           ["Qum: $6600 : 8 = 825$ marta.", "G‘isht: $785000 : 5000 = 785 : 5 = 157$ marta.", "Jami: $825 + 157 = 982$ marta."],
+           "982 marta", 39, "Jadvaldan foydalanib, masalani daftarda yeching.", fig=one(39, 2)),
+    ],
+    qs=[
+        num("Kran bir martada 50 qop sement ko‘taradi. 350 qopni necha marta ko‘tarishda ko‘taradi?", "7",
+            ["Ikkala sondan bittadan 0 olib tashlaymiz: $35 : 5 = 7$."],
+            38, "350 qop sementni ko‘tarma kran yordamida ko‘tarishdi."),
+        num("Yuk mashinasi bir kunda 200 litr yoqilg‘i sarflaydi. 80 000 litr yoqilg‘i necha kunga yetadi?", "400",
+            ["Ikkala sondan ikkitadan 0 olib tashlaymiz: $800 : 2 = 400$ kun."],
+            38, "80 000 litr yoqilg‘i necha kunga", fig=one(38, 3)),
+        num("$9440000 : 4000$ ni bajaring.", "2360",
+            ["Uchtadan 0 olib tashlaymiz: $9440 : 4$.", "$9440 : 4 = 2360$."],
+            39, "Bo‘lishni burchakli usulda bajaring."),
+        num("Uyning poydevori to‘g‘ri to‘rtburchak shaklida: bo‘yi 30 m, yuzi 810 m². Enini toping (metrda).", "27",
+            ["Eni $=$ yuz $:$ bo‘y.", "$810 : 30 = 81 : 3 = 27$ m."],
+            39, "Uyning poydevori to‘g‘ri to‘rtburchak", fig=one(39, 1)),
+        ch("E $316 + 184 + 112$, N $447 + 225 + 53$, O $500 - 118 - 182$, R $429 - (129 + 120)$, M $(237 + 112) - 137$, T $(272 + 319) - 119$. 180, 612, 212, 200, 725, 472 kataklariga harflarni qo‘ysak, qaysi so‘z chiqadi?",
+           ["REMONT", "REMTON", "ROMENT", "MERONT"],
+           ["E $612$, N $725$, O $200$, R $180$, M $212$, T $472$.", "180 R, 612 E, 212 M, 200 O, 725 N, 472 T — REMONT."],
+           39, "Ilgari armiyada qarigan otlarni yoshlariga almashtirish"),
+        num("Yig‘indini songa bo‘lish xossasidan foydalanib hisoblang: $6480 : 80 + 1520 : 80$.", "100",
+            ["$(6480 + 1520) : 80$.", "$8000 : 80 = 100$."],
+            40, "Shunda nechta amal tejaladi?"),
+        ch("G $72000 : 9$, E $560000 : 80$, O $42000000 : 7000$, D $36000 : 60$, Z $80000 : 400$, S $160 : 2$, E $200000 : 400$, I $900 : 9$, T $32000 : 8000$. Javoblarni kamayish tartibida yozsak, qurilish joyini o‘rganadigan mutaxassis kasbi chiqadi. Bu qaysi kasb?",
+           ["GEODEZIST", "GEODEZITS", "GEODZEIST", "GOEDEZIST"],
+           ["G $8000$, E $7000$, O $6000$, D $600$, E $500$, Z $200$, I $100$, S $80$, T $4$.",
+            "Kamayish tartibida: GEODEZIST."],
+           40, "Bu mutaxassisning kasbi nima deb ataladi?"),
+        num("4 ta bo‘yoqchi bilan 3 ta g‘isht teruvchiga 74 ta tanga, 3 ta bo‘yoqchi bilan 4 ta g‘isht teruvchiga 66 ta tanga to‘landi. Bitta g‘isht teruvchi bilan bitta bo‘yoqchiga birgalikda nechta tanga to‘langan?", "20",
+            ["Ikkalasini qo‘shsak: 7 ta bo‘yoqchi va 7 ta g‘isht teruvchiga $74 + 66 = 140$ tanga.", "Bir juftga: $140 : 7 = 20$ tanga."],
+            40, "Qirol saroyini qurgan 4 ta bo‘yoqchi"),
+        num("Zanjir bo‘yicha hisoblang: $438 + 722$, keyin $: 20$, $+ 342$, $: 200$, $\\cdot 183$, $+ 234$, $: 300$, $\\cdot 5760$, $- 2531$. Oxirida qaysi son chiqadi?", "8989",
+            ["$1160 : 20 = 58$; $58 + 342 = 400$; $400 : 200 = 2$.",
+             "$2 \\cdot 183 = 366$; $366 + 234 = 600$; $600 : 300 = 2$.",
+             "$2 \\cdot 5760 = 11520$; $11520 - 2531 = 8989$."],
+            40, "Zanjir bo‘yicha hisoblang.", fig=one(40, 1)),
+        num("Bo‘yi 77 m, eni 18 m bo‘lgan xandaqni o‘rab chiqish uchun necha metr to‘rli sim kerak?", "190",
+            ["Perimetr: $(77 + 18) \\cdot 2$.", "$95 \\cdot 2 = 190$ m."],
+            40, "Bu xandaqning atrofini o‘rab chiqish uchun"),
+    ],
+)
 finish()
