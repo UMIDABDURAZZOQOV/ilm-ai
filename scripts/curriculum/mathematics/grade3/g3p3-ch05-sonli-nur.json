@@ -2561,6 +2561,638 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-34-r1",
+      "sequence": 34,
+      "title": "Tenglik va tengsizliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p099-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p099-1.webp",
+          "width": 423,
+          "height": 237
+        },
+        {
+          "id": "p099-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p099-2.webp",
+          "width": 942,
+          "height": 200
+        },
+        {
+          "id": "p100-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p100-1.webp",
+          "width": 276,
+          "height": 220
+        },
+        {
+          "id": "p100-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p100-2.webp",
+          "width": 807,
+          "height": 376
+        },
+        {
+          "id": "p101-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p101-1.webp",
+          "width": 673,
+          "height": 365
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tengsizliklar",
+          "body": "$x < 7$ — “iks yettidan kichik” deb o‘qiladi va $x = 1; 2; 3; 4; 5; 6$ bo‘lganda to‘g‘ri bo‘ladi.\n\n$x \\le 7$ — “iks yettidan kichik yoki teng” deb o‘qiladi va $x = 1; 2; 3; 4; 5; 6; 7$ bo‘lganda to‘g‘ri bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "yettidan kichik yoki teng"
+            }
+          ],
+          "figures": [
+            "p099-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "d55c1392ae2afaba470f3508af2857db072debccc119b5d51cdaebf5f823096e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ifoda, tenglik, tenglama",
+          "body": "Ifoda: $x + 34$, $2 \\cdot 5 \\cdot 10$. Tenglik: $16 - 9 = 7$, $6 \\cdot 5 = 30$. Tengsizlik: $b < 5$.\n\nTenglama — noma’lumi bor tenglik: $17 - n = 9$, $m : 4 = 48$. Noma’lumning qiymati topilsa, tenglama to‘g‘ri tenglikka aylanadi.",
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "ifoda, tenglik, tengsizlik va"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "d55c1392ae2afaba470f3508af2857db072debccc119b5d51cdaebf5f823096e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Zanjir",
+          "problem": "Hisoblang: $235 + 179 + 265$; $(187 + 195) - 95$; $689 - (38 + 189)$; $429 - 154 - 129$; $25 \\cdot 367 \\cdot 4$.",
+          "steps": [
+            "$235 + 265 = 500$, $500 + 179 = 679$; $382 - 95 = 287$.",
+            "$689 - 227 = 462$; $429 - 154 - 129 = 146$.",
+            "$25 \\cdot 4 = 100$, $100 \\cdot 367 = 36700$."
+          ],
+          "answer": "679; 287; 462; 146; 36 700",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Kim bu misollarni birinchi"
+            }
+          ],
+          "figure": "p101-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "57f97b469e1a700c2274c27d0d130ca3deaeafb47d1d6b4d77e4f3c4cf2ab635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki ustun",
+          "problem": "To‘g‘ri tengliklar va to‘g‘ri tengsizliklarni ajrating: $561 + 119 = 680$, $982 - 758 = 222$, $600 - 134 < 450$, $28 \\cdot 29 > 800$, $6188 : 4 = 1547$, $32 \\cdot 87 > 2700$, $50000 : 100 = 500$, $22 \\cdot 22 < 1000$, $1000 - 448 < 500$.",
+          "steps": [
+            "Tekshiramiz: $982 - 758 = 224$, $600 - 134 = 466$, $1000 - 448 = 552$ — bu uchtasi noto‘g‘ri.",
+            "$28 \\cdot 29 = 812$, $32 \\cdot 87 = 2784$, $22 \\cdot 22 = 484$ — tengsizliklar to‘g‘ri."
+          ],
+          "answer": "Tengsizliklar: $28 \\cdot 29 > 800$, $32 \\cdot 87 > 2700$, $22 \\cdot 22 < 1000$; tengliklar: $561 + 119 = 680$, $6188 : 4 = 1547$, $50000 : 100 = 500$",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "barcha to‘g‘ri tengsizliklarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "57f97b469e1a700c2274c27d0d130ca3deaeafb47d1d6b4d77e4f3c4cf2ab635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-34-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "To‘g‘ri tengliklar harflaridan qanday so‘z yasash mumkin?",
+          "figure": "p099-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "QASR"
+            },
+            {
+              "id": "o2",
+              "label": "PARK"
+            },
+            {
+              "id": "o3",
+              "label": "MISR"
+            },
+            {
+              "id": "o4",
+              "label": "KASR"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Noto‘g‘ri: K, P, M, I, K. Harflar A, S, R, Q dan: QASR.",
+            "incorrect": "Yana bir bor qarang: To‘g‘ri: A ($27 \\cdot 9 = 243$), S ($505 + 170 = 675$), R ($270 : 5 = 54$), Q ($920 : 2 = 460$)."
+          },
+          "solution": [
+            "To‘g‘ri: A ($27 \\cdot 9 = 243$), S ($505 + 170 = 675$), R ($270 : 5 = 54$), Q ($920 : 2 = 460$).",
+            "Noto‘g‘ri: K, P, M, I, K. Harflar A, S, R, Q dan: QASR."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "Bu harflardan qanday so‘z yasash mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "d55c1392ae2afaba470f3508af2857db072debccc119b5d51cdaebf5f823096e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $17 - n = 9$. $n$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n = 8$.",
+            "incorrect": "Yana bir bor qarang: $n = 17 - 9$."
+          },
+          "solution": [
+            "$n = 17 - 9$.",
+            "$n = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "tenglama yoki tengsizlik to‘g‘ri bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "d55c1392ae2afaba470f3508af2857db072debccc119b5d51cdaebf5f823096e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $m : 4 = 48$. $m$ = ?",
+          "answer": {
+            "type": "number",
+            "value": "192"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $m = 192$.",
+            "incorrect": "Yana bir bor qarang: $m = 48 \\cdot 4$."
+          },
+          "solution": [
+            "$m = 48 \\cdot 4$.",
+            "$m = 192$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "tenglama yoki tengsizlik to‘g‘ri bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "d55c1392ae2afaba470f3508af2857db072debccc119b5d51cdaebf5f823096e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi tengsizliklar to‘g‘ri: a) $56 \\cdot 5 < 200$; b) $1230 + 1500 > 2000$; d) $6700 - 2300 < 4000$; e) $345 : 5 > 60$?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "b va e"
+            },
+            {
+              "id": "o2",
+              "label": "a va d"
+            },
+            {
+              "id": "o3",
+              "label": "a va b"
+            },
+            {
+              "id": "o4",
+              "label": "d va e"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! d) $4400 < 4000$ — noto‘g‘ri; e) $69 > 60$ — to‘g‘ri.",
+            "incorrect": "Yana bir bor qarang: a) $280 < 200$ — noto‘g‘ri; b) $2730 > 2000$ — to‘g‘ri."
+          },
+          "solution": [
+            "a) $280 < 200$ — noto‘g‘ri; b) $2730 > 2000$ — to‘g‘ri.",
+            "d) $4400 < 4000$ — noto‘g‘ri; e) $69 > 60$ — to‘g‘ri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Tengsizlik ko‘rinishida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "205303431c4a9915da5f0a7cf27bbf1b14c7246e857f6330b60b15109d10335a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Raqs zalining bo‘yi $a = 7$ m, eni $b = 5$ m. $a \\cdot b$ ifoda zalning yuzini bildiradi. Yuzi necha m²?",
+          "figure": "p100-1",
+          "answer": {
+            "type": "number",
+            "value": "35"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 5 = 35$ m² (perimetri $7 \\cdot 2 + 5 \\cdot 2 = 24$ m).",
+            "incorrect": "Yana bir bor qarang: Yuz — bo‘yi va eni ko‘paytmasi."
+          },
+          "solution": [
+            "Yuz — bo‘yi va eni ko‘paytmasi.",
+            "$7 \\cdot 5 = 35$ m² (perimetri $7 \\cdot 2 + 5 \\cdot 2 = 24$ m)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Raqs zali bo‘yi a, eni b"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "205303431c4a9915da5f0a7cf27bbf1b14c7246e857f6330b60b15109d10335a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi raqs 15 min 40 s, ikkinchisi undan 3 min 20 s ko‘p, uchinchisi birinchisidan 2 marta kam davom etdi. Uchala raqs jami qancha davom etgan?",
+          "figure": "p100-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "38 min 20 s"
+            },
+            {
+              "id": "o2",
+              "label": "34 min 40 s"
+            },
+            {
+              "id": "o3",
+              "label": "42 min 30 s"
+            },
+            {
+              "id": "o4",
+              "label": "47 min"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $15$ min $40$ s $+ 19$ min $+ 7$ min $50$ s $= 42$ min $30$ s.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi: $15$ min $40$ s $+ 3$ min $20$ s $= 19$ min."
+          },
+          "solution": [
+            "Ikkinchi: $15$ min $40$ s $+ 3$ min $20$ s $= 19$ min.",
+            "Uchinchi: $940$ s $: 2 = 470$ s $= 7$ min $50$ s.",
+            "Jami: $15$ min $40$ s $+ 19$ min $+ 7$ min $50$ s $= 42$ min $30$ s."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Sxema bo‘yicha masala o‘ylab toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "205303431c4a9915da5f0a7cf27bbf1b14c7246e857f6330b60b15109d10335a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "36 soni qaysi sonlarga qoldiqsiz bo‘linadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1, 2, 3, 4, 6, 8, 12, 24"
+            },
+            {
+              "id": "o2",
+              "label": "1, 3, 6, 9, 18, 36"
+            },
+            {
+              "id": "o3",
+              "label": "1, 2, 3, 4, 6, 9, 12, 18, 36"
+            },
+            {
+              "id": "o4",
+              "label": "2, 4, 6, 8, 12, 36"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘luvchilar: 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+            "incorrect": "Yana bir bor qarang: Juftlab topamiz: $1 \\cdot 36$, $2 \\cdot 18$, $3 \\cdot 12$, $4 \\cdot 9$, $6 \\cdot 6$."
+          },
+          "solution": [
+            "Juftlab topamiz: $1 \\cdot 36$, $2 \\cdot 18$, $3 \\cdot 12$, $4 \\cdot 9$, $6 \\cdot 6$.",
+            "Bo‘luvchilar: 1, 2, 3, 4, 6, 9, 12, 18, 36."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "36 soni qanday sonlarga qoldiqsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "205303431c4a9915da5f0a7cf27bbf1b14c7246e857f6330b60b15109d10335a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tengsizlikning o‘ng tomonini hisoblang: $x < 415 \\cdot 2 : 10 - 3 \\cdot (999 - 826 - 147)$.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $83 - 78 = 5$, ya’ni $x < 5$.",
+            "incorrect": "Yana bir bor qarang: $415 \\cdot 2 = 830$, $830 : 10 = 83$."
+          },
+          "solution": [
+            "$415 \\cdot 2 = 830$, $830 : 10 = 83$.",
+            "$999 - 826 - 147 = 26$, $3 \\cdot 26 = 78$.",
+            "$83 - 78 = 5$, ya’ni $x < 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Tengsizlikning o‘ng tomonini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "57f97b469e1a700c2274c27d0d130ca3deaeafb47d1d6b4d77e4f3c4cf2ab635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qatnashchilarga 10 dan 99 gacha nomerlar berildi. Qizlarga 2, 5 yoki 10 ga bo‘linadigan nomerlar tegdi. Necha qiz qatnashgan?",
+          "answer": {
+            "type": "number",
+            "value": "54"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45 + 18 - 9 = 54$ ta.",
+            "incorrect": "Yana bir bor qarang: 10–99 da juft sonlar: 45 ta; 5 ga bo‘linadiganlar: 18 ta."
+          },
+          "solution": [
+            "10–99 da juft sonlar: 45 ta; 5 ga bo‘linadiganlar: 18 ta.",
+            "10 ga bo‘linadiganlar (9 ta) ikki marta sanaldi.",
+            "$45 + 18 - 9 = 54$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "Tanlovda necha nafar qiz bola"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "57f97b469e1a700c2274c27d0d130ca3deaeafb47d1d6b4d77e4f3c4cf2ab635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-34-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "15 ta ko‘ylakka 51 m to‘r tikildi. Qolgan 6 ta ko‘ylakka necha santimetr to‘r kerak?",
+          "answer": {
+            "type": "number",
+            "value": "2040"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $340 \\cdot 6 = 2040$ cm $= 20$ m 40 cm.",
+            "incorrect": "Yana bir bor qarang: 51 m $= 5100$ cm; bitta ko‘ylakka $5100 : 15 = 340$ cm."
+          },
+          "solution": [
+            "51 m $= 5100$ cm; bitta ko‘ylakka $5100 : 15 = 340$ cm.",
+            "$340 \\cdot 6 = 2040$ cm $= 20$ m 40 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "15 ta ko‘ylakka 51 metr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "57f97b469e1a700c2274c27d0d130ca3deaeafb47d1d6b4d77e4f3c4cf2ab635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            99,
+            100,
+            101
+          ],
+          "page_text_sha256": [
+            "d55c1392ae2afaba470f3508af2857db072debccc119b5d51cdaebf5f823096e",
+            "205303431c4a9915da5f0a7cf27bbf1b14c7246e857f6330b60b15109d10335a",
+            "57f97b469e1a700c2274c27d0d130ca3deaeafb47d1d6b4d77e4f3c4cf2ab635"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
