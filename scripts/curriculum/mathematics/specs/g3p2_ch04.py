@@ -385,4 +385,63 @@ lesson(
             90, "Katta idishdagi asal kichkina"),
     ],
 )
+
+# 68-mavzu ------------------------------------------------------------
+lesson(
+    "Nostandart shakllarning yuzi",
+    figures=B.figs(91, 92, 93),
+    cards=[
+        card("Uchburchak — to‘rtburchakning yarmi",
+             "To‘g‘ri to‘rtburchakni diagonal bo‘yicha kessak, ikkita teng uchburchak hosil bo‘ladi.\n\n"
+             "Shuning uchun bunday uchburchakning yuzi to‘rtburchak yuzining yarmiga teng: $S = a \\cdot b : 2$.",
+             91, "Taxtadan uchburchak tokcha", figs=[one(91, 1), one(91, 3)]),
+        card("Kesib, ko‘chirib qo‘yish",
+             "Nostandart shaklni bo‘laklarga bo‘lib, bo‘laklarini ko‘chirib, to‘g‘ri to‘rtburchak hosil qilish mumkin.\n\n"
+             "Parallelogrammning chetidagi uchburchakni kesib, narigi chetiga qo‘ysak, eni 6 cm, bo‘yi 3 cm bo‘lgan to‘rtburchak chiqadi: $6 \\cdot 3 = 18$ cm².",
+             91, "Bu shakllarning yuzini qanday topish", figs=[one(91, 4)]),
+    ],
+    examples=[
+        ex("Trapetsiya yuzi",
+           "Shaklning o‘rtasi — eni 5 cm, bo‘yi 3 cm bo‘lgan to‘rtburchak, ikki chetida asosi 1 cm, bo‘yi 3 cm bo‘lgan uchburchaklar bor. Shaklning yuzi qancha?",
+           ["O‘rta qism: $5 \\cdot 3 = 15$ cm².", "Ikki uchburchak birga $1 \\cdot 3 = 3$ cm² li to‘rtburchak hosil qiladi.", "Jami: $15 + 3 = 18$ cm²."],
+           "18 cm²", 91, "Bu shakllarning yuzini qanday topish"),
+        ex("Tokcha detallari",
+           "Duradgor 20 cm ga 30 cm taxtani diagonal bo‘yicha kesib ikkita uchburchak tirgak va 60 cm ga 32 cm polka tayyorladi. Har bir detalning yuzi qancha?",
+           ["Taxta: $20 \\cdot 30 = 600$ cm², har bir uchburchak: $600 : 2 = 300$ cm².", "Polka: $60 \\cdot 32 = 1920$ cm²."],
+           "uchburchaklar 300 cm² dan, polka 1920 cm²", 93, "Duradgor tokcha yasash uchun"),
+    ],
+    qs=[
+        ch("Eman $460 + 130 \\cdot 4$, Olcha $800 - 20 \\cdot 12$, Qayin $31 \\cdot 20 - 280$, Yong‘oq $720 : 9 + 170$. Qayin yog‘ochining raqami qaysi?",
+           ["340", "250", "980", "560"],
+           ["Eman 980, Olcha 560, Yong‘oq 250.", "Qayin: $31 \\cdot 20 = 620$, $620 - 280 = 340$."],
+           91, "Rasmdagi qaysi daraxtning", fig=one(91, 2)),
+        num("Tomoni 30 cm bo‘lgan kvadrat taxta diagonal bo‘yicha kesildi. Uchburchak tokchaning yuzi necha kvadrat santimetr?", "450",
+            ["Kvadrat yuzi: $30 \\cdot 30 = 900$ cm².", "Uchburchak — yarmi: $900 : 2 = 450$ cm²."],
+            91, "Taxtadan uchburchak tokcha", fig=one(91, 3)),
+        num("Parallelogrammning asosi 6 cm, balandligi 3 cm. Chetidagi uchburchakni kesib, narigi chetiga qo‘ysak, to‘rtburchak hosil bo‘ladi. Yuzi necha kvadrat santimetr?", "18",
+            ["Hosil bo‘lgan to‘rtburchak: eni 6 cm, bo‘yi 3 cm.", "$6 \\cdot 3 = 18$ cm²."],
+            91, "Bu shakllarning yuzini qanday topish", fig=one(91, 4)),
+        num("Uchburchakning balandligi 6 cm, u asosni 3 cm va 8 cm li bo‘laklarga ajratadi. Uchburchakning yuzi necha kvadrat santimetr?", "33",
+            ["Chap uchburchak — $3 \\cdot 6$ to‘rtburchakning yarmi: $18 : 2 = 9$ cm².", "O‘ng uchburchak — $8 \\cdot 6$ to‘rtburchakning yarmi: $48 : 2 = 24$ cm².", "Jami: $9 + 24 = 33$ cm²."],
+            92, "Bu uchburchakni daftaringizga", fig=one(92, 1)),
+        ch("Qaysi hisob to‘g‘ri bajarilgan?",
+           ["$30 - 12 : 4 = 27$", "$780 - 90 \\cdot 6 = 340$", "$19 \\cdot 10 + 340 : 5 = 268$", "$48 - 24 : 6 = 4$"],
+           ["Avval ko‘paytirish va bo‘lish: $780 - 540 = 240$, $190 + 68 = 258$, $48 - 4 = 44$.", "$30 - 12 : 4 = 30 - 3 = 27$ — to‘g‘ri."],
+           92, "Hisoblashlar to‘g‘ri bajarilganini"),
+        num("80 kg makulatura bitta daraxtni saqlab qoladi. 7 ta o‘quvchi 5 kg dan, yana 3 tasi 9 kg dan makulatura olib keldi. Yana necha kilogramm kerak?", "18",
+            ["$7 \\cdot 5 = 35$ kg, $3 \\cdot 9 = 27$ kg; jami $62$ kg.", "$80 - 62 = 18$ kg."],
+            92, "80 kilogramm makulatura"),
+        num("O‘rmonchi va yordamchi doira bo‘ylab daraxtlarni bir tomonga qarab sanaydi. O‘rmonchining 7-daraxti yordamchi uchun 20-, yordamchining 7-daraxti o‘rmonchi uchun 93-daraxt bo‘ldi. Yalanglikda nechta daraxt bor?", "99",
+            ["Yordamchining sanog‘i o‘rmonchinikidan 13 ta oldinda ($20 - 7 = 13$).", "O‘rmonchining sanog‘i yordamchinikidan 86 ta oldinda ($93 - 7 = 86$).",
+             "Ikki farq birga to‘liq aylanani beradi: $13 + 86 = 99$ ta daraxt."],
+            93, "Bu yalanglikda nechta daraxt"),
+        num("Tokcha uchun 20 cm ga 30 cm taxtadan ikkita uchburchak va 60 cm ga 32 cm polka kerak. Jami necha kvadrat santimetr material kerak?", "2520",
+            ["Ikki uchburchak birga: $20 \\cdot 30 = 600$ cm².", "Polka: $60 \\cdot 32 = 1920$ cm².", "Jami: $600 + 1920 = 2520$ cm²."],
+            93, "Duradgor tokcha yasash uchun", fig=one(93, 1)),
+        ch("A $90 - 9 \\cdot 3$, V $60 - 36 : 6$, I $64 + 39 : 3$, K $75 - 8 \\cdot 2$, L $27 + 5 \\cdot 8$, P $80 - 26 : 13$, T $5 \\cdot 9 + 45$, E $79 - 7 \\cdot 5$. Javoblarni o‘sish tartibida joylashtirsak, qaysi daraxt nomi chiqadi?",
+           ["EVKALIPT", "EVKALITP", "VEKALIPT", "EKVALIPT"],
+           ["E 44, V 54, K 59, A 63, L 67, I 77, P 78, T 90.", "O‘sish tartibida: E-V-K-A-L-I-P-T."],
+           93, "kamalak rangida ekanini", fig=one(93, 2)),
+    ],
+)
 finish()

@@ -3631,6 +3631,603 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-30-r1",
+      "sequence": 30,
+      "title": "Nostandart shakllarning yuzi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p091-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p091-1.webp",
+          "width": 425,
+          "height": 274
+        },
+        {
+          "id": "p091-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p091-2.webp",
+          "width": 890,
+          "height": 265
+        },
+        {
+          "id": "p091-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p091-3.webp",
+          "width": 273,
+          "height": 210
+        },
+        {
+          "id": "p091-4",
+          "kind": "image",
+          "src": "matematika-3-p2/p091-4.webp",
+          "width": 890,
+          "height": 223
+        },
+        {
+          "id": "p092-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p092-1.webp",
+          "width": 412,
+          "height": 251
+        },
+        {
+          "id": "p093-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p093-1.webp",
+          "width": 854,
+          "height": 182
+        },
+        {
+          "id": "p093-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p093-2.webp",
+          "width": 910,
+          "height": 403
+        }
+      ],
+      "cards": [
+        {
+          "title": "Uchburchak — to‘rtburchakning yarmi",
+          "body": "To‘g‘ri to‘rtburchakni diagonal bo‘yicha kessak, ikkita teng uchburchak hosil bo‘ladi.\n\nShuning uchun bunday uchburchakning yuzi to‘rtburchak yuzining yarmiga teng: $S = a \\cdot b : 2$.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Taxtadan uchburchak tokcha"
+            }
+          ],
+          "figures": [
+            "p091-1",
+            "p091-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "47fcfd48d9d6719363caa391f92d6e9145c361328ebc7e6c50fbf146c16dca7d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesib, ko‘chirib qo‘yish",
+          "body": "Nostandart shaklni bo‘laklarga bo‘lib, bo‘laklarini ko‘chirib, to‘g‘ri to‘rtburchak hosil qilish mumkin.\n\nParallelogrammning chetidagi uchburchakni kesib, narigi chetiga qo‘ysak, eni 6 cm, bo‘yi 3 cm bo‘lgan to‘rtburchak chiqadi: $6 \\cdot 3 = 18$ cm².",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Bu shakllarning yuzini qanday topish"
+            }
+          ],
+          "figures": [
+            "p091-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "47fcfd48d9d6719363caa391f92d6e9145c361328ebc7e6c50fbf146c16dca7d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Trapetsiya yuzi",
+          "problem": "Shaklning o‘rtasi — eni 5 cm, bo‘yi 3 cm bo‘lgan to‘rtburchak, ikki chetida asosi 1 cm, bo‘yi 3 cm bo‘lgan uchburchaklar bor. Shaklning yuzi qancha?",
+          "steps": [
+            "O‘rta qism: $5 \\cdot 3 = 15$ cm².",
+            "Ikki uchburchak birga $1 \\cdot 3 = 3$ cm² li to‘rtburchak hosil qiladi.",
+            "Jami: $15 + 3 = 18$ cm²."
+          ],
+          "answer": "18 cm²",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Bu shakllarning yuzini qanday topish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "47fcfd48d9d6719363caa391f92d6e9145c361328ebc7e6c50fbf146c16dca7d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tokcha detallari",
+          "problem": "Duradgor 20 cm ga 30 cm taxtani diagonal bo‘yicha kesib ikkita uchburchak tirgak va 60 cm ga 32 cm polka tayyorladi. Har bir detalning yuzi qancha?",
+          "steps": [
+            "Taxta: $20 \\cdot 30 = 600$ cm², har bir uchburchak: $600 : 2 = 300$ cm².",
+            "Polka: $60 \\cdot 32 = 1920$ cm²."
+          ],
+          "answer": "uchburchaklar 300 cm² dan, polka 1920 cm²",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Duradgor tokcha yasash uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "42a32850a75fae44e2debac1dea5d705a6999a957af5dfa3f87468ab35725955"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-30-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Eman $460 + 130 \\cdot 4$, Olcha $800 - 20 \\cdot 12$, Qayin $31 \\cdot 20 - 280$, Yong‘oq $720 : 9 + 170$. Qayin yog‘ochining raqami qaysi?",
+          "figure": "p091-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "250"
+            },
+            {
+              "id": "o2",
+              "label": "980"
+            },
+            {
+              "id": "o3",
+              "label": "340"
+            },
+            {
+              "id": "o4",
+              "label": "560"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qayin: $31 \\cdot 20 = 620$, $620 - 280 = 340$.",
+            "incorrect": "Yana bir bor qarang: Eman 980, Olcha 560, Yong‘oq 250."
+          },
+          "solution": [
+            "Eman 980, Olcha 560, Yong‘oq 250.",
+            "Qayin: $31 \\cdot 20 = 620$, $620 - 280 = 340$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Rasmdagi qaysi daraxtning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "47fcfd48d9d6719363caa391f92d6e9145c361328ebc7e6c50fbf146c16dca7d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tomoni 30 cm bo‘lgan kvadrat taxta diagonal bo‘yicha kesildi. Uchburchak tokchaning yuzi necha kvadrat santimetr?",
+          "figure": "p091-3",
+          "answer": {
+            "type": "number",
+            "value": "450"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchburchak — yarmi: $900 : 2 = 450$ cm².",
+            "incorrect": "Yana bir bor qarang: Kvadrat yuzi: $30 \\cdot 30 = 900$ cm²."
+          },
+          "solution": [
+            "Kvadrat yuzi: $30 \\cdot 30 = 900$ cm².",
+            "Uchburchak — yarmi: $900 : 2 = 450$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Taxtadan uchburchak tokcha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "47fcfd48d9d6719363caa391f92d6e9145c361328ebc7e6c50fbf146c16dca7d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Parallelogrammning asosi 6 cm, balandligi 3 cm. Chetidagi uchburchakni kesib, narigi chetiga qo‘ysak, to‘rtburchak hosil bo‘ladi. Yuzi necha kvadrat santimetr?",
+          "figure": "p091-4",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 \\cdot 3 = 18$ cm².",
+            "incorrect": "Yana bir bor qarang: Hosil bo‘lgan to‘rtburchak: eni 6 cm, bo‘yi 3 cm."
+          },
+          "solution": [
+            "Hosil bo‘lgan to‘rtburchak: eni 6 cm, bo‘yi 3 cm.",
+            "$6 \\cdot 3 = 18$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Bu shakllarning yuzini qanday topish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "47fcfd48d9d6719363caa391f92d6e9145c361328ebc7e6c50fbf146c16dca7d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchakning balandligi 6 cm, u asosni 3 cm va 8 cm li bo‘laklarga ajratadi. Uchburchakning yuzi necha kvadrat santimetr?",
+          "figure": "p092-1",
+          "answer": {
+            "type": "number",
+            "value": "33"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $9 + 24 = 33$ cm².",
+            "incorrect": "Yana bir bor qarang: Chap uchburchak — $3 \\cdot 6$ to‘rtburchakning yarmi: $18 : 2 = 9$ cm²."
+          },
+          "solution": [
+            "Chap uchburchak — $3 \\cdot 6$ to‘rtburchakning yarmi: $18 : 2 = 9$ cm².",
+            "O‘ng uchburchak — $8 \\cdot 6$ to‘rtburchakning yarmi: $48 : 2 = 24$ cm².",
+            "Jami: $9 + 24 = 33$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Bu uchburchakni daftaringizga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "5b18c515d5f34aa2a95be87c056a9ac79e21d471cad94f143be84abec3c487fb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi hisob to‘g‘ri bajarilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$780 - 90 \\cdot 6 = 340$"
+            },
+            {
+              "id": "o2",
+              "label": "$30 - 12 : 4 = 27$"
+            },
+            {
+              "id": "o3",
+              "label": "$19 \\cdot 10 + 340 : 5 = 268$"
+            },
+            {
+              "id": "o4",
+              "label": "$48 - 24 : 6 = 4$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30 - 12 : 4 = 30 - 3 = 27$ — to‘g‘ri.",
+            "incorrect": "Yana bir bor qarang: Avval ko‘paytirish va bo‘lish: $780 - 540 = 240$, $190 + 68 = 258$, $48 - 4 = 44$."
+          },
+          "solution": [
+            "Avval ko‘paytirish va bo‘lish: $780 - 540 = 240$, $190 + 68 = 258$, $48 - 4 = 44$.",
+            "$30 - 12 : 4 = 30 - 3 = 27$ — to‘g‘ri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Hisoblashlar to‘g‘ri bajarilganini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "5b18c515d5f34aa2a95be87c056a9ac79e21d471cad94f143be84abec3c487fb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "80 kg makulatura bitta daraxtni saqlab qoladi. 7 ta o‘quvchi 5 kg dan, yana 3 tasi 9 kg dan makulatura olib keldi. Yana necha kilogramm kerak?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80 - 62 = 18$ kg.",
+            "incorrect": "Yana bir bor qarang: $7 \\cdot 5 = 35$ kg, $3 \\cdot 9 = 27$ kg; jami $62$ kg."
+          },
+          "solution": [
+            "$7 \\cdot 5 = 35$ kg, $3 \\cdot 9 = 27$ kg; jami $62$ kg.",
+            "$80 - 62 = 18$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "80 kilogramm makulatura"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "5b18c515d5f34aa2a95be87c056a9ac79e21d471cad94f143be84abec3c487fb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘rmonchi va yordamchi doira bo‘ylab daraxtlarni bir tomonga qarab sanaydi. O‘rmonchining 7-daraxti yordamchi uchun 20-, yordamchining 7-daraxti o‘rmonchi uchun 93-daraxt bo‘ldi. Yalanglikda nechta daraxt bor?",
+          "answer": {
+            "type": "number",
+            "value": "99"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki farq birga to‘liq aylanani beradi: $13 + 86 = 99$ ta daraxt.",
+            "incorrect": "Yana bir bor qarang: Yordamchining sanog‘i o‘rmonchinikidan 13 ta oldinda ($20 - 7 = 13$)."
+          },
+          "solution": [
+            "Yordamchining sanog‘i o‘rmonchinikidan 13 ta oldinda ($20 - 7 = 13$).",
+            "O‘rmonchining sanog‘i yordamchinikidan 86 ta oldinda ($93 - 7 = 86$).",
+            "Ikki farq birga to‘liq aylanani beradi: $13 + 86 = 99$ ta daraxt."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Bu yalanglikda nechta daraxt"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "42a32850a75fae44e2debac1dea5d705a6999a957af5dfa3f87468ab35725955"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tokcha uchun 20 cm ga 30 cm taxtadan ikkita uchburchak va 60 cm ga 32 cm polka kerak. Jami necha kvadrat santimetr material kerak?",
+          "figure": "p093-1",
+          "answer": {
+            "type": "number",
+            "value": "2520"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $600 + 1920 = 2520$ cm².",
+            "incorrect": "Yana bir bor qarang: Ikki uchburchak birga: $20 \\cdot 30 = 600$ cm²."
+          },
+          "solution": [
+            "Ikki uchburchak birga: $20 \\cdot 30 = 600$ cm².",
+            "Polka: $60 \\cdot 32 = 1920$ cm².",
+            "Jami: $600 + 1920 = 2520$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Duradgor tokcha yasash uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "42a32850a75fae44e2debac1dea5d705a6999a957af5dfa3f87468ab35725955"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-30-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A $90 - 9 \\cdot 3$, V $60 - 36 : 6$, I $64 + 39 : 3$, K $75 - 8 \\cdot 2$, L $27 + 5 \\cdot 8$, P $80 - 26 : 13$, T $5 \\cdot 9 + 45$, E $79 - 7 \\cdot 5$. Javoblarni o‘sish tartibida joylashtirsak, qaysi daraxt nomi chiqadi?",
+          "figure": "p093-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "EVKALITP"
+            },
+            {
+              "id": "o2",
+              "label": "VEKALIPT"
+            },
+            {
+              "id": "o3",
+              "label": "EKVALIPT"
+            },
+            {
+              "id": "o4",
+              "label": "EVKALIPT"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sish tartibida: E-V-K-A-L-I-P-T.",
+            "incorrect": "Yana bir bor qarang: E 44, V 54, K 59, A 63, L 67, I 77, P 78, T 90."
+          },
+          "solution": [
+            "E 44, V 54, K 59, A 63, L 67, I 77, P 78, T 90.",
+            "O‘sish tartibida: E-V-K-A-L-I-P-T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "kamalak rangida ekanini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "42a32850a75fae44e2debac1dea5d705a6999a957af5dfa3f87468ab35725955"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            91,
+            92,
+            93
+          ],
+          "page_text_sha256": [
+            "47fcfd48d9d6719363caa391f92d6e9145c361328ebc7e6c50fbf146c16dca7d",
+            "5b18c515d5f34aa2a95be87c056a9ac79e21d471cad94f143be84abec3c487fb",
+            "42a32850a75fae44e2debac1dea5d705a6999a957af5dfa3f87468ab35725955"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
