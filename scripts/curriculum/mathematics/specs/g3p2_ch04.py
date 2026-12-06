@@ -138,4 +138,75 @@ lesson(
             78, "5 ish kunida necha kilovatt"),
     ],
 )
+
+# 64-mavzu ------------------------------------------------------------
+lesson(
+    "Muntazam shakllarning perimetri",
+    figures=B.figs(79, 80, 81),
+    cards=[
+        card("Simmetriya",
+             "Simmetriya o‘qi shaklni ikkita bir xil, bir-birining ko‘zgudagi aksi bo‘lgan qismga ajratadi.\n\n"
+             "Tabiatda simmetrik jismlar ko‘p: kapalak, olma, beda bargi, dengiz yulduzi, qor parchasi.",
+             79, "Simmetrik jismlarni toping.", figs=[one(79, 1), one(79, 2)]),
+        card("Muntazam ko‘pburchak",
+             "Barcha tomonlari (va barcha burchaklari) teng bo‘lgan ko‘pburchak muntazam ko‘pburchak deyiladi.\n\n"
+             "Teng tomonli uchburchak, kvadrat va muntazam oltiburchak — muntazam shakllar. Trapetsiyaning tomonlari teng emas.",
+             79, "Muntazam shakllar teng tomonli shakllardir.", figs=[one(79, 3)]),
+        card("Perimetr formulasi",
+             "Muntazam ko‘pburchakning perimetri uning tomoni uzunligining tomonlari soniga ko‘paytmasiga teng: $P = a \\cdot n$.\n\n"
+             "Shundan: $a = P : n$ va $n = P : a$.",
+             80, "Muntazam ko‘pburchakning perimetri", figs=[one(80, 1)]),
+        card("Sim bilan shakl yasash",
+             "Shaklni simdan yasash uchun uning perimetricha sim kerak bo‘ladi.\n\n"
+             "Yetti uchli yulduzning 14 ta tomoni, xochsimon shaklning 12 ta tomoni bor — har bir tomonni qo‘shib chiqamiz.",
+             80, "Bu shakllarni yasash uchun qancha sim", figs=[one(80, 2)]),
+        card("Mashhur binolar",
+             "Pentagon binosi — muntazam beshburchak, tomoni 281 m.\n\n"
+             "Temuriylar tarixi davlat muzeyi — muntazam o‘nburchak, tomoni 18 m.",
+             81, "binolarning perimetrini topishga", figs=[one(81, 1)]),
+    ],
+    examples=[
+        ex("Muntazam beshburchak",
+           "Tomoni 3 cm bo‘lgan muntazam beshburchakning perimetrini toping.",
+           ["Beshburchakning 5 ta teng tomoni bor.", "$P = 3 + 3 + 3 + 3 + 3 = 3 \\cdot 5 = 15$ cm."],
+           "15 cm", 79, "muntazam beshburchakning perimetri"),
+        ex("O‘n sakkiz burchak",
+           "Tomoni 2 dm bo‘lgan muntazam o‘n sakkiz burchakning perimetrini toping.",
+           ["$P = a \\cdot n$.", "$P = 2 \\cdot 18 = 36$ dm."],
+           "36 dm", 81, "Masalalarning savoliga javob berish uchun"),
+    ],
+    qs=[
+        num("Tomoni 3 cm bo‘lgan kvadratning (muntazam to‘rtburchakning) perimetri necha santimetr?", "12",
+            ["To‘rtta bir xil tomon: $3 + 3 + 3 + 3$.", "$3 \\cdot 4 = 12$ cm."],
+            79, "muntazam to‘rtburchakning perimetri"),
+        num("Tomoni 42 cm bo‘lgan muntazam yigirmaburchakning perimetri necha santimetr?", "840",
+            ["$P = a \\cdot n = 42 \\cdot 20$.", "$42 \\cdot 2 = 84$, $84 \\cdot 10 = 840$ cm."],
+            80, "muntazam yigirmaburchakning perimetrini"),
+        num("Perimetri 1320 cm bo‘lgan muntazam oltiburchakning tomoni necha santimetr?", "220",
+            ["$a = P : n = 1320 : 6$.", "$1320 : 6 = 220$ cm."],
+            80, "muntazam oltiburchakning tomoni"),
+        num("Muntazam ko‘pburchakning perimetri 1890 cm, tomoni 9 cm. Uning nechta tomoni bor?", "210",
+            ["$n = P : a = 1890 : 9$.", "$18 : 9 = 2$, $9 : 9 = 1$, $0 : 9 = 0$ — 210 ta tomon."],
+            80, "tomoni 9 cm bo‘lgan"),
+        num("Muntazam ko‘pburchakning perimetri 80 cm, bir tomoni 16 cm. Uning nechta tomoni bor?", "5",
+            ["$n = 80 : 16 = 5$.", "Bu muntazam beshburchak."],
+            81, "Masalalarning savoliga javob berish uchun"),
+        num("Tenglamani yeching: $x + 808 = 33 \\cdot 80$.", "1832",
+            ["$33 \\cdot 80 = 2640$.", "$x = 2640 - 808 = 1832$."],
+            80, "Tenglamalarni yeching."),
+        num("Tenglamani yeching: $(96 - c) \\cdot 4 = 164$.", "55",
+            ["$96 - c = 164 : 4 = 41$.", "$c = 96 - 41 = 55$."],
+            80, "Tenglamalarni yeching."),
+        num("Ko‘rgazmada 18 ta qishki va yana shuncha yozgi manzara bor. Bahorgi manzaralar qishki va yozgi manzaralar birgalikda qancha bo‘lsa, shundan 3 marta kam. Jami nechta fotosurat?", "48",
+            ["Qishki va yozgi: $18 + 18 = 36$.", "Bahorgi: $36 : 3 = 12$.", "Jami: $36 + 12 = 48$."],
+            80, "Fotosuratlar"),
+        num("Uchburchakning kichik tomoni 278 cm, o‘rtacha tomoni 354 cm, perimetri esa o‘rtacha tomondan 3 marta uzun. Uchinchi tomoni necha santimetr?", "430",
+            ["$P = 354 \\cdot 3 = 1062$ cm.", "Uchinchi tomon: $1062 - 278 - 354 = 430$ cm."],
+            81, "uchburchakning uchinchi tomonini toping"),
+        ch("Pentagon — muntazam beshburchak, tomoni 281 m. Temuriylar tarixi davlat muzeyi — muntazam o‘nburchak, tomoni 18 m. Perimetrlarni taqqoslang.",
+           ["Pentagonniki katta: 1405 m > 180 m", "Muzeyniki katta: 180 m > 1405 m", "Teng: 1405 m", "Pentagonniki katta: 1405 m > 280 m"],
+           ["Pentagon: $281 \\cdot 5 = 1405$ m.", "Muzey: $18 \\cdot 10 = 180$ m. $1405 > 180$."],
+           81, "binolarning perimetrini topishga", fig=one(81, 1)),
+    ],
+)
 finish()
