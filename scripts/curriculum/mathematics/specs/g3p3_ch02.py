@@ -435,4 +435,63 @@ lesson(
             43, "Kartonning yuzi qanday?", fig=one(43, 2)),
     ],
 )
+
+# Yakuniy dars ---------------------------------------------------------
+lesson(
+    "Yakuniy dars",
+    figures=B.figs(44, 45),
+    cards=[
+        card("Biz nimani o‘rgandik?",
+             "Massa: 1 t $= 10$ q $= 1000$ kg, 1 kg $= 1000$ g. Yuz: 1 ha $= 100$ a, 1 a $= 100$ m², 1 m² $= 100$ dm² $= 10\\,000$ cm².\n\n"
+             "Hajm: 1 m³ $= 1000$ dm³, 1 dm³ $= 1$ l $= 1000$ cm³, 1 cm³ $= 1$ ml $= 1000$ mm³.",
+             44, "Biz nimani o‘rgandik?"),
+        card("Murakkab shaklning yuzi",
+             "Murakkab shaklni to‘g‘ri to‘rtburchaklarga ajratamiz, har birining yuzini topib qo‘shamiz.\n\n"
+             "Masalan, 75 m ga 28 m li uchastka: $75 \\cdot 28 = 2100$ m² $= 21$ a.",
+             44, "Ushbu ikkita uchastka maydonini", figs=[one(44, 2)]),
+    ],
+    examples=[
+        ex("Yashiklar massasi",
+           "Yashiklar massasi: apelsin 3 t : 60 : 2, olma 17 kg + 9 kg, limon (12 q − 8 q) : 10, olxo‘ri 400 g · 50. Ularni massasining o‘sish tartibida joylashtiring.",
+           ["Apelsin: $3000 : 60 : 2 = 25$ kg; olma: $26$ kg.", "Limon: $400 : 10 = 40$ kg; olxo‘ri: $20000$ g $= 20$ kg."],
+           "Olxo‘ri 20 kg, apelsin 25 kg, olma 26 kg, limon 40 kg", 44, "massalarining o‘sishi tartibida", fig=one(44, 1)),
+        ex("Sxema bo‘yicha masala",
+           "Madinaning lentasi 3 ta teng qismdan, Azizaniki shunday 1 qismdan iborat. Madinaniki 14 m uzun. Har birining lentasi necha metr?",
+           ["Farq 2 qismga teng: $14 : 2 = 7$ m — bir qism.", "Aziza: 7 m; Madina: $7 \\cdot 3 = 21$ m."],
+           "Madina 21 m, Aziza 7 m", 45, "Sxema bo‘yicha masala o‘ylab", fig=one(45, 1)),
+    ],
+    qs=[
+        num("Ikkinchi uchastka L shaklida: yuqori qismi 30 m eni va 20 m bo‘yi, pastki qismi 5 m kengroq va 20 m bo‘yi. Uning yuzi necha ar?", "13",
+            ["Yuqori: $30 \\cdot 20 = 600$ m²; pastki: $35 \\cdot 20 = 700$ m².", "Jami: $1300$ m² $= 13$ a."],
+            44, "Bu yuzlarni arlarda ifodalang.", fig=one(44, 2)),
+        num("Katta kubning har bir qirrasi bo‘ylab 10 tadan 1 cm³ li kubik joylashadi. Katta kubning hajmi necha cm³?", "1000",
+            ["Bir qatlam: $10 \\cdot 10 = 100$ kubik; 10 qatlam: $1000$ kubik.", "Hajmi $1000$ cm³ $= 1$ dm³."],
+            44, "Katta kubning hajmini toping.", fig=one(44, 3)),
+        num("7 m³ necha kub detsimetr bo‘ladi?", "7000",
+            ["1 m³ $= 1000$ dm³.", "$7 \\cdot 1000 = 7000$ dm³."],
+            44, "Bo‘sh joylarni to‘ldirib, daftaringizga ko‘chirib"),
+        num("23 809 va 45 008 sonlari yig‘indisini 2 marta orttiring.", "137634",
+            ["$23809 + 45008 = 68817$.", "$68817 \\cdot 2 = 137634$."],
+            45, "23 809 va 45 008 sonlari"),
+        num("52 304 va 12 608 sonlari ayirmasini 4 marta kamaytiring.", "9924",
+            ["$52304 - 12608 = 39696$.", "$39696 : 4 = 9924$."],
+            45, "52 304 va 12608 sonlari"),
+        ch("87 dm − 4 m 6 dm ni metr va santimetrlarda ifodalang.",
+           ["4 m 10 cm", "4 m 1 cm", "41 m", "8 m 26 cm"],
+           ["4 m 6 dm $= 46$ dm; $87 - 46 = 41$ dm.", "41 dm $= 410$ cm $= 4$ m 10 cm."],
+           45, "metr va santimetrlarda"),
+        num("Kvadrat santimetrlarda ifodalang: 45 dm² 12 cm² + 11 dm² 51 cm².", "5663",
+            ["$4512 + 1151$.", "$= 5663$ cm²."],
+            45, "kvadrat santimetrlarda"),
+        num("Arlarda ifodalang: 70 ha 3 a − 15 ha 58 a.", "5445",
+            ["$7003 - 1558$.", "$= 5445$ a $= 54$ ha 45 a."],
+            45, "e) arlarda: 5 ha 72 a"),
+        num("Kub detsimetrlarda ifodalang: 762 l + 24 l · 6.", "906",
+            ["$24 \\cdot 6 = 144$ l; $762 + 144 = 906$ l.", "1 l $= 1$ dm³, demak $906$ dm³."],
+            45, "f) kub detsimetrlarda"),
+        num("139 302 va 9 sonlari bo‘linmasini 28 294 soniga qo‘shing.", "43772",
+            ["$139302 : 9 = 15478$.", "$15478 + 28294 = 43772$."],
+            45, "139 302 va 9 sonlari"),
+    ],
+)
 finish()
