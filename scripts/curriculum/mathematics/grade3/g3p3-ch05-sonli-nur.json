@@ -3803,6 +3803,682 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-36-r1",
+      "sequence": 36,
+      "title": "Sonli nur yordamida masalalar yechish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p105-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p105-1.webp",
+          "width": 934,
+          "height": 146
+        },
+        {
+          "id": "p105-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p105-2.webp",
+          "width": 426,
+          "height": 101
+        },
+        {
+          "id": "p105-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p105-3.webp",
+          "width": 429,
+          "height": 101
+        },
+        {
+          "id": "p105-4",
+          "kind": "image",
+          "src": "matematika-3-p3/p105-4.webp",
+          "width": 426,
+          "height": 104
+        },
+        {
+          "id": "p105-5",
+          "kind": "image",
+          "src": "matematika-3-p3/p105-5.webp",
+          "width": 429,
+          "height": 104
+        },
+        {
+          "id": "p107-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p107-1.webp",
+          "width": 918,
+          "height": 326
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tenglamani nurda ko‘rish",
+          "body": "Sonli nurda yoy bilan ko‘rsatilgan siljish tenglamaga aylanadi. $x$ dan o‘ngga 29 331 birlik siljib, 183 893 ga kelsak: $x + 29331 = 183893$.\n\nNoma’lum qo‘shiluvchini topish uchun yig‘indidan ma’lum qo‘shiluvchi ayiriladi; noma’lum kamayuvchini topish uchun ayirmaga ayriluvchi qo‘shiladi.",
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Rasmlarga qarab, tenglamalar tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Siljishlarni ifodaga yozish",
+          "body": "Nuqtaning har bir siljishi ifodaga qo‘shiladi: “→” (o‘ngga) — qo‘shish, “←” (chapga) — ayirish. Masalan, $A(7)$ dan 2 o‘ngga va 1 chapga: $7 + 2 - 1 = 8$.",
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Buni sonli ifoda ko‘rinishida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sakrog‘ichda yugurish",
+          "problem": "Umida bir sekundda 2 metr yugurib o‘tadi. U 2, 3 va 5 sekundda necha metr yugurib o‘tadi?",
+          "steps": [
+            "Sonli nurda har sekundda 2 birlik o‘ngga siljiymiz.",
+            "$2 \\cdot 2 = 4$ m, $2 \\cdot 3 = 6$ m, $2 \\cdot 5 = 10$ m."
+          ],
+          "answer": "4 m; 6 m; 10 m",
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Umida 2 sekundda necha metrni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kamayish tartibi",
+          "problem": "Sonlarni kamayib borish tartibida joylashtiring: 308732, 319475, 3058285, 314740, 382004, 300999, 540039.",
+          "steps": [
+            "Yetti xonali 3058285 — eng katta.",
+            "Olti xonalilarni chapdan taqqoslaymiz: 540039, 382004, 319475, 314740, 308732, 300999."
+          ],
+          "answer": "3 058 285; 540 039; 382 004; 319 475; 314 740; 308 732; 300 999",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "kamayib borishi tartibida joylashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4f10a94daf35c76d3ed32fdd7d8b99b6f675f713088e1e418b005f9dded6d67c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ustunlar",
+          "problem": "Hisoblang: $825 + 184 + 175$; $414 + 271 + 186$; $233 + 129 + 367$; $900 - 134 - 266$; $745 - (139 + 145)$.",
+          "steps": [
+            "Qulay juftlar: $825 + 175 = 1000$, $1000 + 184 = 1184$; $414 + 186 = 600$, $600 + 271 = 871$; $233 + 367 = 600$, $600 + 129 = 729$.",
+            "$134 + 266 = 400$, $900 - 400 = 500$; $139 + 145 = 284$, $745 - 284 = 461$."
+          ],
+          "answer": "1184; 871; 729; 500; 461",
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Har bir ustundagi misollarda qanday umumiylikni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f36d52e1bd93e7c8edc8b24e368c16ed5748f5e2dfbd8b70678be6397a417fd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hayvonlar vazni",
+          "problem": "Jirafa tuyadan og‘irroq, tuya yo‘lbarsdan og‘irroq, qoplon esa yo‘lbarsdan yengilroq. Nomlarini vazni ortib borishi tartibida yozing.",
+          "steps": [
+            "To‘g‘ri chiziqda chapdan o‘ngga vazn ortadi: qoplon yo‘lbarsdan chapda, yo‘lbars tuyadan chapda, tuya jirafadan chapda."
+          ],
+          "answer": "qoplon, yo‘lbars, tuya, jirafa",
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "vaznining ortib borishi tartibida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f36d52e1bd93e7c8edc8b24e368c16ed5748f5e2dfbd8b70678be6397a417fd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-36-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Umida har sekundda 2 metr yugurib o‘tadi. U 22 metrni necha sekundda yugurib o‘tadi?",
+          "figure": "p105-1",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22 : 2 = 11$ sekund.",
+            "incorrect": "Yana bir bor qarang: Har sekundda nurda 2 birlik o‘ngga siljiydi."
+          },
+          "solution": [
+            "Har sekundda nurda 2 birlik o‘ngga siljiydi.",
+            "$22 : 2 = 11$ sekund."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "U 22 metrni qancha vaqtda yugurib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmga qarab tenglama tuzing va yeching. $x$ = ?",
+          "figure": "p105-2",
+          "answer": {
+            "type": "number",
+            "value": "154562"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 183893 - 29331 = 154562$.",
+            "incorrect": "Yana bir bor qarang: $x$ dan o‘ngga 29 331 siljib, 183 893 ga keldik: $x + 29331 = 183893$."
+          },
+          "solution": [
+            "$x$ dan o‘ngga 29 331 siljib, 183 893 ga keldik: $x + 29331 = 183893$.",
+            "$x = 183893 - 29331 = 154562$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Rasmlarga qarab, tenglamalar tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmga qarab tenglama tuzing va yeching. $x$ = ?",
+          "figure": "p105-3",
+          "answer": {
+            "type": "number",
+            "value": "80645"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 31125 + 49520 = 80645$.",
+            "incorrect": "Yana bir bor qarang: $x$ dan chapga 49 520 siljib, 31 125 ga keldik: $x - 49520 = 31125$."
+          },
+          "solution": [
+            "$x$ dan chapga 49 520 siljib, 31 125 ga keldik: $x - 49520 = 31125$.",
+            "$x = 31125 + 49520 = 80645$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Rasmlarga qarab, tenglamalar tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmga qarab tenglama tuzing va yeching. $m$ = ?",
+          "figure": "p105-4",
+          "answer": {
+            "type": "number",
+            "value": "132845"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $m = 148038 - 15193 = 132845$.",
+            "incorrect": "Yana bir bor qarang: 15 193 dan o‘ngga $m$ siljib, 148 038 ga keldik: $15193 + m = 148038$."
+          },
+          "solution": [
+            "15 193 dan o‘ngga $m$ siljib, 148 038 ga keldik: $15193 + m = 148038$.",
+            "$m = 148038 - 15193 = 132845$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Tenglamalardan birini tekshirish bilan yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmga qarab tenglama tuzing va yeching. $t$ = ?",
+          "figure": "p105-5",
+          "answer": {
+            "type": "number",
+            "value": "86905"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $t = 546129 - 459224 = 86905$.",
+            "incorrect": "Yana bir bor qarang: 546 129 dan chapga $t$ siljib, 459 224 ga keldik: $546129 - t = 459224$."
+          },
+          "solution": [
+            "546 129 dan chapga $t$ siljib, 459 224 ga keldik: $546129 - t = 459224$.",
+            "$t = 546129 - 459224 = 86905$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "Tenglamalardan birini tekshirish bilan yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(7)$ nuqta shunday siljidi: 2 o‘ngga, 1 chapga, 3 o‘ngga, 3 o‘ngga, 7 chapga, 1 chapga, 3 chapga, 6 o‘ngga, 1 chapga. U qaysi nuqtada to‘xtadi?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $21 - 13 = 8$.",
+            "incorrect": "Yana bir bor qarang: Ifoda: $7 + 2 - 1 + 3 + 3 - 7 - 1 - 3 + 6 - 1$."
+          },
+          "solution": [
+            "Ifoda: $7 + 2 - 1 + 3 + 3 - 7 - 1 - 3 + 6 - 1$.",
+            "$7 + 2 + 3 + 3 + 6 = 21$; $1 + 7 + 1 + 3 + 1 = 13$.",
+            "$21 - 13 = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 105,
+              "quote": "nuqtaning harakatini quyidagi algoritm bo‘yicha chizing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                105
+              ],
+              "page_text_sha256": [
+                "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Umida, Madina, Jasur, Akmal va Aziza o‘rindiqda o‘tiribdi. Umida Madinadan chap tomonda, Azizadan o‘ng tomonda. Akmal Azizaning ham, Umidaning ham, Jasurning ham yonida emas. Jasur bilan Aziza ham yonma-yon emas. Chapdan hisoblaganda tartib qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Aziza, Umida, Madina, Jasur, Akmal"
+            },
+            {
+              "id": "o2",
+              "label": "Aziza, Umida, Jasur, Madina, Akmal"
+            },
+            {
+              "id": "o3",
+              "label": "Akmal, Madina, Jasur, Umida, Aziza"
+            },
+            {
+              "id": "o4",
+              "label": "Aziza, Jasur, Umida, Madina, Akmal"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Akmal Jasurning yonida emas, demak Akmal yonida Madina o‘tiradi. Jasur Aziza yonida emas, demak u Umida bilan Madina orasida.",
+            "incorrect": "Yana bir bor qarang: Tartib: Aziza … Umida … Madina. Akmal Aziza va Umidaning yonida emas, demak u chetda — o‘ng uchida."
+          },
+          "solution": [
+            "Tartib: Aziza … Umida … Madina. Akmal Aziza va Umidaning yonida emas, demak u chetda — o‘ng uchida.",
+            "Akmal Jasurning yonida emas, demak Akmal yonida Madina o‘tiradi. Jasur Aziza yonida emas, demak u Umida bilan Madina orasida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Bu bolalar chapdan hisoblaganda qanday tartibda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4f10a94daf35c76d3ed32fdd7d8b99b6f675f713088e1e418b005f9dded6d67c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Akatsiya chinordan pastroq, majnuntol archadan balandroq, zarang terakdan pastroq, majnuntol akatsiyadan pastroq, zarang chinordan balandroq. Eng baland va eng past daraxt qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "eng baland — zarang, eng past — archa"
+            },
+            {
+              "id": "o2",
+              "label": "eng baland — terak, eng past — archa"
+            },
+            {
+              "id": "o3",
+              "label": "eng baland — terak, eng past — majnuntol"
+            },
+            {
+              "id": "o4",
+              "label": "eng baland — chinor, eng past — akatsiya"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shartlarni bir qatorga terib chiqamiz: archa < majnuntol < akatsiya < chinor < zarang < terak.",
+            "incorrect": "Yana bir bor qarang: Shartlarni bir qatorga terib chiqamiz: archa < majnuntol < akatsiya < chinor < zarang < terak."
+          },
+          "solution": [
+            "Shartlarni bir qatorga terib chiqamiz: archa < majnuntol < akatsiya < chinor < zarang < terak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "eng baland va eng past bo‘yli daraxt qaysi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4f10a94daf35c76d3ed32fdd7d8b99b6f675f713088e1e418b005f9dded6d67c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi o‘ng tomondagi jadvalda qanday son yozilgan? Har bir ustundagi bo‘yalgan kataklar soni — shu xonadagi raqam.",
+          "figure": "p107-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "750 903 955"
+            },
+            {
+              "id": "o2",
+              "label": "750 930 955"
+            },
+            {
+              "id": "o3",
+              "label": "705 903 955"
+            },
+            {
+              "id": "o4",
+              "label": "750 903 595"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birlar: yuzlar 9, o‘nlar 5, birlar 5.",
+            "incorrect": "Yana bir bor qarang: Millionlar: yuzlar 7, o‘nlar 5, birlar 0."
+          },
+          "solution": [
+            "Millionlar: yuzlar 7, o‘nlar 5, birlar 0.",
+            "Minglar: yuzlar 9, o‘nlar 0, birlar 3.",
+            "Birlar: yuzlar 9, o‘nlar 5, birlar 5."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Bu yerda qanday sonlar yozilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f36d52e1bd93e7c8edc8b24e368c16ed5748f5e2dfbd8b70678be6397a417fd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-36-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "8391276540 sonidan 5 ta raqamni o‘chirib, eng katta son, keyin boshqa 5 ta raqamni o‘chirib, eng kichik son hosil qilindi. Bu sonlar ayirmasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "85114"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $97654 - 12540 = 85114$.",
+            "incorrect": "Yana bir bor qarang: Eng katta: birinchi raqam iloji boricha katta — 9; keyin 7, 6, 5, 4: 97654."
+          },
+          "solution": [
+            "Eng katta: birinchi raqam iloji boricha katta — 9; keyin 7, 6, 5, 4: 97654.",
+            "Eng kichik: birinchi raqam iloji boricha kichik (0 emas) — 1; keyin 2, 5, 4, 0: 12540.",
+            "$97654 - 12540 = 85114$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Bu sonlar ayirmasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "f36d52e1bd93e7c8edc8b24e368c16ed5748f5e2dfbd8b70678be6397a417fd6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            105,
+            106,
+            107
+          ],
+          "page_text_sha256": [
+            "8b724a507b5deab734204ebf485e3bdb6cd0acaf67ab3f407212101b3420011f",
+            "4f10a94daf35c76d3ed32fdd7d8b99b6f675f713088e1e418b005f9dded6d67c",
+            "f36d52e1bd93e7c8edc8b24e368c16ed5748f5e2dfbd8b70678be6397a417fd6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
