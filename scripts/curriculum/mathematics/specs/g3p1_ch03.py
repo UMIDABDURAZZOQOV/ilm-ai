@@ -203,4 +203,66 @@ lesson(
             "8 000, 110, 80, 110, 8 000, 310, 9 000, 23, 23, 9 000 → GOLOGRAMMA."],
            83, "Qalbakilashtirishdan qo‘shimcha himoyalash vositasi", fig=one(83, 3)),
     ])
+# 26-mavzu ------------------------------------------------------------
+lesson(
+    "Ikki xonali sonni bir xonali songa ko‘paytirish",
+    figures=B.figs(84, 85, 86),
+    cards=[
+        card("Yig‘indini songa ko‘paytirish",
+             "Ikki xonali sonni xona qo‘shiluvchilariga ajratib, har birini ko‘paytiramiz va natijalarni qo‘shamiz:\n\n"
+             "$87 \\cdot 6 = (80 + 7) \\cdot 6 = 80 \\cdot 6 + 7 \\cdot 6 = 480 + 42 = 522$.",
+             84, "Ikki xonali son bir xonali songa qanday", figs=[one(84, 3), one(84, 1)]),
+        card("Ustun ko‘rinishida ko‘paytirish",
+             "1) Ikki xonali son ostiga bir xonali sonni yozamiz.\n"
+             "2) Birliklarni ko‘paytiramiz: $7 \\cdot 6 = 42$ — 2 ni birliklarga yozamiz, 4 o‘nlikni yodda tutamiz.\n"
+             "3) O‘nliklarni ko‘paytiramiz va yoddagini qo‘shamiz: $8 \\cdot 6 + 4 = 52$ — 2 o‘nlik, 5 yuzlik.\n"
+             "Javob: $87 \\cdot 6 = 522$.",
+             85, "Ikki xonali son ostiga bir xonali sonni yozamiz", figs=[one(85, 1)]),
+    ],
+    examples=[
+        ex("Qulay usul",
+           "Hisoblang: $73 \\cdot 8 + 27 \\cdot 8$.",
+           ["Umumiy ko‘paytuvchi 8: $(73 + 27) \\cdot 8$.", "$100 \\cdot 8 = 800$."],
+           "800", 84, "Qulay usulda hisoblang."),
+        ex("Go‘sht xaridi",
+           "Kilogrami 58 ming so‘mdan 4 kg mol go‘shti va 67 ming so‘mdan 2 kg qo‘y go‘shti olindi. Jami qancha to‘landi?",
+           ["$58 \\cdot 4 = 232$ ming so‘m.", "$67 \\cdot 2 = 134$ ming so‘m.", "Jami: $232 + 134 = 366$ ming so‘m."],
+           "366 ming so‘m", 86, "Hammasi bo‘lib qancha pul to‘landi?"),
+    ],
+    qs=[
+        num("Rasmdagi ikkinchi narx yorlig‘iga qarang: 408 700. Bu sonda nechta to‘liq yuzlik bor?", "4087",
+            ["To‘liq yuzliklar — oxirgi ikki raqamsiz qism.", "$408\\,700 = 4\\,087 \\cdot 100$, demak 4 087 ta yuzlik."],
+            84, "Har bir yorliqda nechta to‘liq", fig=one(84, 2)),
+        num("Rasmdagi namuna bo‘yicha hisoblang: $63 \\cdot 8$.", "504",
+            ["$63 \\cdot 8 = (60 + 3) \\cdot 8 = 60 \\cdot 8 + 3 \\cdot 8$.", "$480 + 24 = 504$."],
+            84, "Namuna bo‘yicha hisoblang.", fig=one(84, 3)),
+        num("Ustun ko‘rinishida bajaring: $8 \\cdot 93$.", "744",
+            ["$93 \\cdot 8$: birliklar $3 \\cdot 8 = 24$ — 4 ni yozamiz, 2 yodda.", "O‘nliklar: $9 \\cdot 8 + 2 = 74$.", "Javob: 744."],
+            85, "Ko‘paytirishni ustun ko‘rinishida bajaring."),
+        num("Rasmga qarang: 3 ta muzqaymoq (har biri 14 ming so‘m), 2 ta burger (har biri 19 ming so‘m) va 5 ta pishiriq (har biri 6 ming so‘m). Hammasi uchun necha ming so‘m to‘lash kerak?", "110",
+            ["Muzqaymoq: $14 \\cdot 3 = 42$.", "Burger: $19 \\cdot 2 = 38$.", "Pishiriq: $6 \\cdot 5 = 30$.", "Jami: $42 + 38 + 30 = 110$ ming so‘m."],
+            85, "Bu yeguliklarni xarid qilish uchun qancha to‘lash kerak?", fig=one(85, 2)),
+        num("Tenglamani yeching: $10 \\cdot (x \\cdot 30) = 20 \\cdot 900$.", "60",
+            ["$20 \\cdot 900 = 18\\,000$, demak $x \\cdot 30 = 18\\,000 : 10 = 1\\,800$.", "$x = 1\\,800 : 30 = 60$."],
+            85, "Tenglamalarni yeching va tekshiring."),
+        num("Tenglamani yeching: $280\\,000 : z = 1\\,600 : 40$.", "7000",
+            ["$1\\,600 : 40 = 40$, demak $280\\,000 : z = 40$.", "Noma’lum bo‘luvchi: $z = 280\\,000 : 40 = 7\\,000$."],
+            85, "Tenglamalarni yeching va tekshiring."),
+        num("Buyumning narxi avval 16 390 so‘mga oshdi, keyin 14 560 so‘mga arzonlashib, 675 890 so‘m bo‘ldi. Dastlab narxi qancha edi?", "674060",
+            ["Oxiridan boshlab teskari amallar: $675\\,890 + 14\\,560 = 690\\,450$.", "$690\\,450 - 16\\,390 = 674\\,060$ so‘m."],
+            86, "Dastlab mahsulotning narxi qancha edi?"),
+        num("Rasmdagi narx yorlig‘i bo‘yi 7 cm, eni 6 cm bo‘lgan to‘g‘ri to‘rtburchak. Uning perimetri necha santimetr?", "26",
+            ["$P = 2 \\cdot (7 + 6) = 2 \\cdot 13 = 26$ cm.", "(Yuzi: $7 \\cdot 6 = 42$ cm².)"],
+            86, "Uning perimetri va yuzini toping.", fig=one(86, 1)),
+        ch("5 ta juma keladigan oylar bir yilda nechta bo‘lishi mumkin?",
+           ["4 yoki 5 ta", "Faqat 4 ta", "Faqat 5 ta", "12 ta"],
+           ["Yilda 52 hafta va 1 yoki 2 kun bor — jumalar 52 yoki 53 ta.", "Har oyda kamida 4 ta juma: $12 \\cdot 4 = 48$.",
+            "Ortiqcha jumalar: $52 - 48 = 4$ yoki $53 - 48 = 5$ — shuncha oyda 5 ta juma bo‘ladi."],
+            86, "5 ta juma keladigan oylar bir yilda"),
+        ch("Rasmdagi ko‘paytirishlarni bajaring va jadvaldagi sonlarni harflar bilan almashtiring. Narx yorlig‘ini kim o‘ylab topgan?",
+           ["VULVORT", "VULTORV", "VOLVURT", "VULVOTR"],
+           ["V: $62 \\cdot 9 = 558$; U: $45 \\cdot 5 = 225$; L: $58 \\cdot 6 = 348$.", "O: $13 \\cdot 7 = 91$; R: $41 \\cdot 4 = 164$; T: $56 \\cdot 3 = 168$.",
+            "558, 225, 348, 558, 91, 164, 168 → VULVORT (Vulvort)."],
+           86, "narx yorlig‘ini osishni o‘ylab topgan odamning", fig=one(86, 2)),
+    ])
 finish()
