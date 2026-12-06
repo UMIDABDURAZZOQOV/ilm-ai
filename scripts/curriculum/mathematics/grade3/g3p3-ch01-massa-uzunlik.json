@@ -1,0 +1,628 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p3",
+  "chapter": {
+    "id": "math-3-p3-ch01",
+    "order": 1,
+    "title": "Massa va uzunlik birliklari"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p3-01-r1",
+      "sequence": 1,
+      "title": "Kilogramm va gramm",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p005-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p005-1.webp",
+          "width": 428,
+          "height": 271
+        },
+        {
+          "id": "p005-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p005-2.webp",
+          "width": 904,
+          "height": 148
+        },
+        {
+          "id": "p005-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p005-3.webp",
+          "width": 876,
+          "height": 292
+        },
+        {
+          "id": "p006-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p006-1.webp",
+          "width": 806,
+          "height": 164
+        },
+        {
+          "id": "p006-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p006-2.webp",
+          "width": 945,
+          "height": 295
+        },
+        {
+          "id": "p007-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p007-1.webp",
+          "width": 904,
+          "height": 210
+        },
+        {
+          "id": "p007-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p007-2.webp",
+          "width": 931,
+          "height": 151
+        }
+      ],
+      "cards": [
+        {
+          "title": "Gramm",
+          "body": "Yengil jismlarning massasini kichikroq birlik — grammlarda o‘lchaymiz.\n\nBir kilogramm ming grammga teng: 1 kg $= 1000$ g.",
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "quote": "Yengil jismlarning massasini"
+            }
+          ],
+          "figures": [
+            "p005-1",
+            "p005-2",
+            "p005-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                5
+              ],
+              "page_text_sha256": [
+                "4efeb7d75b5130a7d127ae32ca8b4b53ae8eac1c29f60b22665fb9be74107e76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Grammga o‘tkazish",
+          "body": "Kilogrammni grammga o‘tkazish uchun uni 1000 ga ko‘paytiramiz va qolgan grammlarni qo‘shamiz: 3 kg 200 g $= 3000 + 200 = 3200$ g.\n\nMassalarni taqqoslash yoki qo‘shish uchun avval ularni bir xil birlikka keltiramiz.",
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "quote": "Grammlarda ifodalang va massalarning"
+            }
+          ],
+          "figures": [
+            "p006-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                5
+              ],
+              "page_text_sha256": [
+                "4efeb7d75b5130a7d127ae32ca8b4b53ae8eac1c29f60b22665fb9be74107e76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Massalar bilan amallar",
+          "problem": "Grammlarga aylantirib hisoblang: (6 kg 87 g + 1 kg 242 g) · 2.",
+          "steps": [
+            "6 kg 87 g $= 6087$ g, 1 kg 242 g $= 1242$ g.",
+            "$6087 + 1242 = 7329$ g.",
+            "$7329 \\cdot 2 = 14658$ g $= 14$ kg 658 g."
+          ],
+          "answer": "14 kg 658 g",
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Grammlarga aylantiring va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xalta yetadimi?",
+          "problem": "Aziza 1 kg 500 g olma, 1 kg 200 g olcha va olcha qancha bo‘lsa shuncha qulupnay oldi. Hammasini 5 kg ga mo‘ljallangan xaltada olib keta oladimi?",
+          "steps": [
+            "Grammlarda: $1500 + 1200 + 1200 = 3900$ g.",
+            "5 kg $= 5000$ g, $3900 < 5000$."
+          ],
+          "answer": "Ha, mevalar 3 kg 900 g, bu 5 kg dan kam",
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "U xarid qilgan barcha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Massalarni o‘sish tartibida joylashtiring: 20 kg, 200 g, 3000 g, 2 kg, 3 kg 200 g.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "200 g, 3000 g, 2 kg, 3 kg 200 g, 20 kg"
+            },
+            {
+              "id": "o2",
+              "label": "2 kg, 200 g, 3000 g, 20 kg, 3 kg 200 g"
+            },
+            {
+              "id": "o3",
+              "label": "200 g, 2 kg, 3000 g, 3 kg 200 g, 20 kg"
+            },
+            {
+              "id": "o4",
+              "label": "200 g, 2 kg, 3 kg 200 g, 3000 g, 20 kg"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sish tartibida: 200, 2000, 3000, 3200, 20 000.",
+            "incorrect": "Yana bir bor qarang: Grammlarda: 20 000, 200, 3000, 2000, 3200."
+          },
+          "solution": [
+            "Grammlarda: 20 000, 200, 3000, 2000, 3200.",
+            "O‘sish tartibida: 200, 2000, 3000, 3200, 20 000."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "quote": "Grammlarda ifodalang va massalarning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                5
+              ],
+              "page_text_sha256": [
+                "4efeb7d75b5130a7d127ae32ca8b4b53ae8eac1c29f60b22665fb9be74107e76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qizlar xaridlarni ko‘tarib kelishdi: 2 kg 960 g, 4 kg 280 g, 3 kg 750 g va 2 kg 460 g. Xaridning umumiy massasi necha gramm?",
+          "figure": "p006-1",
+          "answer": {
+            "type": "number",
+            "value": "13450"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2960 + 4280 = 7240$, $7240 + 3750 = 10990$, $10990 + 2460 = 13450$ g, ya’ni 13 kg 450 g.",
+            "incorrect": "Yana bir bor qarang: Grammlarda: $2960 + 4280 + 3750 + 2460$."
+          },
+          "solution": [
+            "Grammlarda: $2960 + 4280 + 3750 + 2460$.",
+            "$2960 + 4280 = 7240$, $7240 + 3750 = 10990$, $10990 + 2460 = 13450$ g, ya’ni 13 kg 450 g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Xaridning unumiy massasi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "ab6accbdf4605a6f84de3fb4d22e812d30c3a6be84ebed052e889c3f1bbf28d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Grammlarga aylantirib hisoblang: 4 kg 309 g + 2 kg 293 g.",
+          "answer": {
+            "type": "number",
+            "value": "6602"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $= 6602$ g, ya’ni 6 kg 602 g.",
+            "incorrect": "Yana bir bor qarang: $4309 + 2293$."
+          },
+          "solution": [
+            "$4309 + 2293$.",
+            "$= 6602$ g, ya’ni 6 kg 602 g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Grammlarga aylantiring va ularni hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "ab6accbdf4605a6f84de3fb4d22e812d30c3a6be84ebed052e889c3f1bbf28d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Grammlarga aylantirib hisoblang: 3 kg 227 g : 7.",
+          "answer": {
+            "type": "number",
+            "value": "461"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3227 : 7 = 461$ g.",
+            "incorrect": "Yana bir bor qarang: 3 kg 227 g $= 3227$ g."
+          },
+          "solution": [
+            "3 kg 227 g $= 3227$ g.",
+            "$3227 : 7 = 461$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Grammlarga aylantiring va ularni hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "ab6accbdf4605a6f84de3fb4d22e812d30c3a6be84ebed052e889c3f1bbf28d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir xalta shakar 1 kg 980 g, tariq undan 3 marta yengil. Bir xalta un shakar va tariq birgalikda qancha bo‘lsa, shuncha. Un necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "2640"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Un: $1980 + 660 = 2640$ g, ya’ni 2 kg 640 g.",
+            "incorrect": "Yana bir bor qarang: Shakar: 1980 g; tariq: $1980 : 3 = 660$ g."
+          },
+          "solution": [
+            "Shakar: 1980 g; tariq: $1980 : 3 = 660$ g.",
+            "Un: $1980 + 660 = 2640$ g, ya’ni 2 kg 640 g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Bir xalta shakarning massasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "ab6accbdf4605a6f84de3fb4d22e812d30c3a6be84ebed052e889c3f1bbf28d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\square - \\square \\cdot \\square + \\square = 72$. Sxemada: o‘rtadagi ko‘paytma 56, birinchi sondan uni ayirsak 9, unga oxirgi sonni qo‘shsak 72. Birinchi son qaysi?",
+          "figure": "p007-1",
+          "answer": {
+            "type": "number",
+            "value": "65"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirgi son: $72 - 9 = 63$.",
+            "incorrect": "Yana bir bor qarang: $\\square - 56 = 9$, demak birinchi son $9 + 56 = 65$."
+          },
+          "solution": [
+            "$\\square - 56 = 9$, demak birinchi son $9 + 56 = 65$.",
+            "Oxirgi son: $72 - 9 = 63$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Bo‘sh kataklarga tushirib qoldirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(\\square - \\square) \\cdot \\square + \\square = 100$. Sxemada: ayirma 9, ko‘paytma 54, natija 100. Oxirgi qo‘shiluvchi qaysi?",
+          "answer": {
+            "type": "number",
+            "value": "46"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $54 + \\square = 100$, oxirgi son $100 - 54 = 46$.",
+            "incorrect": "Yana bir bor qarang: $9 \\cdot \\square = 54$, ko‘paytuvchi $54 : 9 = 6$."
+          },
+          "solution": [
+            "$9 \\cdot \\square = 54$, ko‘paytuvchi $54 : 9 = 6$.",
+            "$54 + \\square = 100$, oxirgi son $100 - 54 = 46$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Bo‘sh kataklarga tushirib qoldirilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qavslarni qayerga qo‘ysak, $24 + 40 : 8 - 3 \\cdot 9$ ning qiymati 96 bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$24 + 40 : (8 - 3) \\cdot 9$"
+            },
+            {
+              "id": "o2",
+              "label": "$(24 + 40) : 8 - 3 \\cdot 9$"
+            },
+            {
+              "id": "o3",
+              "label": "$(24 + 40 : 8 - 3) \\cdot 9$"
+            },
+            {
+              "id": "o4",
+              "label": "$24 + (40 : 8 - 3) \\cdot 9$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $24 + 72 = 96$.",
+            "incorrect": "Yana bir bor qarang: $8 - 3 = 5$, $40 : 5 = 8$, $8 \\cdot 9 = 72$."
+          },
+          "solution": [
+            "$8 - 3 = 5$, $40 : 5 = 8$, $8 \\cdot 9 = 72$.",
+            "$24 + 72 = 96$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "qiymati 96 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tarozilar muvozanatda: uchburchak + shar = 2 ta shar + kvadrat; uchburchak = 5 ta shar. 5 ta kvadrat nechta sharga teng?",
+          "figure": "p007-2",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 5 ta kvadrat $= 5 \\cdot 4 = 20$ shar.",
+            "incorrect": "Yana bir bor qarang: Birinchi tarozidan: uchburchak = shar + kvadrat."
+          },
+          "solution": [
+            "Birinchi tarozidan: uchburchak = shar + kvadrat.",
+            "$5$ shar $=$ shar $+$ kvadrat, demak kvadrat $= 4$ shar.",
+            "5 ta kvadrat $= 5 \\cdot 4 = 20$ shar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "5 ta kvadratning massasini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-01-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: 5 kg 781 g : (480 − 21 · 17). Javobni grammda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "47"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5781 : 123 = 47$ g.",
+            "incorrect": "Yana bir bor qarang: $21 \\cdot 17 = 357$, $480 - 357 = 123$."
+          },
+          "solution": [
+            "$21 \\cdot 17 = 357$, $480 - 357 = 123$.",
+            "$5781 : 123 = 47$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Grammlarga aylantiring va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ],
+          "page_text_sha256": [
+            "4efeb7d75b5130a7d127ae32ca8b4b53ae8eac1c29f60b22665fb9be74107e76",
+            "ab6accbdf4605a6f84de3fb4d22e812d30c3a6be84ebed052e889c3f1bbf28d3",
+            "cade0796ef643247ad48e7e446a64ce2c8fcbb9653ba7e2b6b57fc12e0534004"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
