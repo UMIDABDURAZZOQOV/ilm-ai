@@ -641,6 +641,592 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-25-r1",
+      "sequence": 25,
+      "title": "To‘g‘ri to‘rtburchakning perimetri",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p076-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p076-1.webp",
+          "width": 418,
+          "height": 270
+        },
+        {
+          "id": "p076-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p076-2.webp",
+          "width": 821,
+          "height": 132
+        },
+        {
+          "id": "p076-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p076-3.webp",
+          "width": 1001,
+          "height": 140
+        },
+        {
+          "id": "p077-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p077-1.webp",
+          "width": 519,
+          "height": 474
+        },
+        {
+          "id": "p077-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p077-2.webp",
+          "width": 465,
+          "height": 370
+        },
+        {
+          "id": "p078-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p078-1.webp",
+          "width": 979,
+          "height": 320
+        }
+      ],
+      "cards": [
+        {
+          "title": "Perimetr",
+          "body": "Shaklning barcha tomonlari uzunliklarining yig‘indisi uning perimetri deyiladi va $P$ harfi bilan belgilanadi.\n\nTo‘g‘ri to‘rtburchakning qarama-qarshi tomonlari teng, shuning uchun $P = (a + b) \\cdot 2 = 2 \\cdot a + 2 \\cdot b$.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "barcha tomonlari uzunliklari yig‘indisini toping"
+            }
+          ],
+          "figures": [
+            "p076-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Noma’lum tomonni topish",
+          "body": "Perimetrni 2 ga bo‘lsak, ikki qo‘shni tomon yig‘indisi chiqadi: $a + b = P : 2$.\n\nMasalan, $P = 60$ cm, bir tomoni 22 cm: $60 : 2 = 30$, $30 - 22 = 8$ cm.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "kattaliklarni toping"
+            }
+          ],
+          "figures": [
+            "p076-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘g‘ri to‘rtburchak perimetri",
+          "problem": "Tomonlari 4 cm va 8 cm bo‘lgan to‘g‘ri to‘rtburchakning perimetrini toping. Uni detsimetr va santimetrlarda ifodalang.",
+          "steps": [
+            "$P = (4 + 8) \\cdot 2$.",
+            "$12 \\cdot 2 = 24$ cm.",
+            "24 cm $= 2$ dm 4 cm."
+          ],
+          "answer": "24 cm = 2 dm 4 cm",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "barcha tomonlari uzunliklari yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tenglama",
+          "problem": "Tenglamani yeching: $40 + x = 600 - 150$.",
+          "steps": [
+            "O‘ng tomonni hisoblaymiz: $600 - 150 = 450$.",
+            "$40 + x = 450$, $x = 450 - 40 = 410$.",
+            "Tekshirish: $40 + 410 = 450$."
+          ],
+          "answer": "$x = 410$",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "6db5e7f711e8ddcc56205c089dd80c75a83e433b7ef56bac330a4713d6ba0caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-25-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tomonlari $a$ va $b$ bo‘lgan to‘g‘ri to‘rtburchak perimetrini qaysi formula to‘g‘ri hisoblaydi?",
+          "figure": "p076-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$P = a + b$"
+            },
+            {
+              "id": "o2",
+              "label": "$P = a \\cdot b$"
+            },
+            {
+              "id": "o3",
+              "label": "$P = a + 2 \\cdot b$"
+            },
+            {
+              "id": "o4",
+              "label": "$P = 2 \\cdot (a + b)$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P = a + b + a + b = 2 \\cdot (a + b)$.",
+            "incorrect": "Yana bir bor qarang: To‘g‘ri to‘rtburchakda ikkita $a$ va ikkita $b$ tomon bor."
+          },
+          "solution": [
+            "To‘g‘ri to‘rtburchakda ikkita $a$ va ikkita $b$ tomon bor.",
+            "$P = a + b + a + b = 2 \\cdot (a + b)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "perimetrini hisoblash uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning tomonlari 20 cm va 8 cm. Uning perimetri necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "56"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P = 28 \\cdot 2 = 56$ cm.",
+            "incorrect": "Yana bir bor qarang: $20 + 8 = 28$ cm."
+          },
+          "solution": [
+            "$20 + 8 = 28$ cm.",
+            "$P = 28 \\cdot 2 = 56$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "kattaliklarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning perimetri 60 cm, bir tomoni 22 cm. Ikkinchi tomoni necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30 - 22 = 8$ cm.",
+            "incorrect": "Yana bir bor qarang: $60 : 2 = 30$ cm — ikki tomon yig‘indisi."
+          },
+          "solution": [
+            "$60 : 2 = 30$ cm — ikki tomon yig‘indisi.",
+            "$30 - 22 = 8$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "kattaliklarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning perimetri 40 cm, bir tomoni 6 cm. Ikkinchi tomoni necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 - 6 = 14$ cm.",
+            "incorrect": "Yana bir bor qarang: $40 : 2 = 20$ cm."
+          },
+          "solution": [
+            "$40 : 2 = 20$ cm.",
+            "$20 - 6 = 14$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "kattaliklarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uy rejasida hammomning o‘lchamlari 3 m va 2 m 20 cm. Hammomning perimetri necha santimetr?",
+          "figure": "p077-1",
+          "answer": {
+            "type": "number",
+            "value": "1040"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P = (300 + 220) \\cdot 2 = 1040$ cm, ya’ni 10 m 40 cm.",
+            "incorrect": "Yana bir bor qarang: 3 m $= 300$ cm, 2 m 20 cm $= 220$ cm."
+          },
+          "solution": [
+            "3 m $= 300$ cm, 2 m 20 cm $= 220$ cm.",
+            "$P = (300 + 220) \\cdot 2 = 1040$ cm, ya’ni 10 m 40 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Har bir xonaning perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "c77d6fa9bf7999de633f50c575f7af4b3fdf76de25f7abd425bc6f2adaa09635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi termometr yozgi issiq havoni ko‘rsatmoqda?",
+          "figure": "p077-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1-termometr"
+            },
+            {
+              "id": "o2",
+              "label": "4-termometr"
+            },
+            {
+              "id": "o3",
+              "label": "2-termometr"
+            },
+            {
+              "id": "o4",
+              "label": "3-termometr"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 4-termometr 40 °C ga yaqin issiqni ko‘rsatadi — bu yoz.",
+            "incorrect": "Yana bir bor qarang: 1- va 2-termometrlar 0 dan past — sovuq, qish."
+          },
+          "solution": [
+            "1- va 2-termometrlar 0 dan past — sovuq, qish.",
+            "4-termometr 40 °C ga yaqin issiqni ko‘rsatadi — bu yoz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Tashqaridagi havo haroratini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "c77d6fa9bf7999de633f50c575f7af4b3fdf76de25f7abd425bc6f2adaa09635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir shisha sutning massasi 800 g, yarim shisha sut bilan esa 450 g. Bo‘sh shishaning massasi necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘sh shisha: $800 - 700 = 100$ g.",
+            "incorrect": "Yana bir bor qarang: Yarim shisha sut: $800 - 450 = 350$ g."
+          },
+          "solution": [
+            "Yarim shisha sut: $800 - 450 = 350$ g.",
+            "Butun shisha sut: $350 \\cdot 2 = 700$ g.",
+            "Bo‘sh shisha: $800 - 700 = 100$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Bo‘sh shishaning massasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "6db5e7f711e8ddcc56205c089dd80c75a83e433b7ef56bac330a4713d6ba0caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A $503 + 11 \\cdot 2$, V $217 \\cdot 4 - 422 \\cdot 2$, E $102 : 6 + 570$, I $432 : 9 + 117$, Y $800 - 23 \\cdot 6$, L $1890 : 10 + 175$, N $471 : 3 - 98$, T $(650 - 86) : 4$, S $(771 + 389) : 8$. 24, 587, 59, 141, 165, 364, 525, 141, 145, 165, 662, 525 kataklariga harflarni qo‘ysak, xonani shamollatish nima deb ataladi?",
+          "figure": "p078-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "VENTILYATSIA"
+            },
+            {
+              "id": "o2",
+              "label": "VENTALITSIYA"
+            },
+            {
+              "id": "o3",
+              "label": "VENTILATSIYA"
+            },
+            {
+              "id": "o4",
+              "label": "VENTILATSAYI"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 24-587-59-141-165-364-525-141-145-165-662-525: V-E-N-T-I-L-A-T-S-I-Y-A.",
+            "incorrect": "Yana bir bor qarang: V 24, E 587, N 59, T 141, I 165, L 364, A 525, S 145, Y 662."
+          },
+          "solution": [
+            "V 24, E 587, N 59, T 141, I 165, L 364, A 525, S 145, Y 662.",
+            "24-587-59-141-165-364-525-141-145-165-662-525: V-E-N-T-I-L-A-T-S-I-Y-A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "nima deb atalishini topish uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "6db5e7f711e8ddcc56205c089dd80c75a83e433b7ef56bac330a4713d6ba0caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-25-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Konditsioner 1 soatda 1 kilovatt energiya sarflaydi. U har kuni soat 9:00 dan 18:00 gacha ishlasa, 5 ish kunida necha kilovatt sarflaydi?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir kunda 9 kilovatt, 5 kunda $9 \\cdot 5 = 45$ kilovatt.",
+            "incorrect": "Yana bir bor qarang: 9:00 dan 18:00 gacha $18 - 9 = 9$ soat."
+          },
+          "solution": [
+            "9:00 dan 18:00 gacha $18 - 9 = 9$ soat.",
+            "Bir kunda 9 kilovatt, 5 kunda $9 \\cdot 5 = 45$ kilovatt."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "5 ish kunida necha kilovatt"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "6db5e7f711e8ddcc56205c089dd80c75a83e433b7ef56bac330a4713d6ba0caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            76,
+            77,
+            78
+          ],
+          "page_text_sha256": [
+            "4e07134166f07f984deb69472445b2ba2eb88a99cdcd774b1bd3b62517d388ae",
+            "c77d6fa9bf7999de633f50c575f7af4b3fdf76de25f7abd425bc6f2adaa09635",
+            "6db5e7f711e8ddcc56205c089dd80c75a83e433b7ef56bac330a4713d6ba0caf"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }

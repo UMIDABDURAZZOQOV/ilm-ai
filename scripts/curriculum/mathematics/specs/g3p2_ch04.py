@@ -79,4 +79,63 @@ lesson(
             75, "Amallar tartibiga rioya"),
     ],
 )
+
+# 63-mavzu ------------------------------------------------------------
+lesson(
+    "To‘g‘ri to‘rtburchakning perimetri",
+    figures=B.figs(76, 77, 78),
+    cards=[
+        card("Perimetr",
+             "Shaklning barcha tomonlari uzunliklarining yig‘indisi uning perimetri deyiladi va $P$ harfi bilan belgilanadi.\n\n"
+             "To‘g‘ri to‘rtburchakning qarama-qarshi tomonlari teng, shuning uchun $P = (a + b) \\cdot 2 = 2 \\cdot a + 2 \\cdot b$.",
+             76, "barcha tomonlari uzunliklari yig‘indisini toping", figs=[one(76, 1)]),
+        card("Noma’lum tomonni topish",
+             "Perimetrni 2 ga bo‘lsak, ikki qo‘shni tomon yig‘indisi chiqadi: $a + b = P : 2$.\n\n"
+             "Masalan, $P = 60$ cm, bir tomoni 22 cm: $60 : 2 = 30$, $30 - 22 = 8$ cm.",
+             76, "kattaliklarni toping", figs=[one(76, 3)]),
+    ],
+    examples=[
+        ex("To‘g‘ri to‘rtburchak perimetri",
+           "Tomonlari 4 cm va 8 cm bo‘lgan to‘g‘ri to‘rtburchakning perimetrini toping. Uni detsimetr va santimetrlarda ifodalang.",
+           ["$P = (4 + 8) \\cdot 2$.", "$12 \\cdot 2 = 24$ cm.", "24 cm $= 2$ dm 4 cm."],
+           "24 cm = 2 dm 4 cm", 76, "barcha tomonlari uzunliklari yig‘indisini toping"),
+        ex("Tenglama",
+           "Tenglamani yeching: $40 + x = 600 - 150$.",
+           ["O‘ng tomonni hisoblaymiz: $600 - 150 = 450$.", "$40 + x = 450$, $x = 450 - 40 = 410$.", "Tekshirish: $40 + 410 = 450$."],
+           "$x = 410$", 78, "Tenglamalarni yeching."),
+    ],
+    qs=[
+        ch("Tomonlari $a$ va $b$ bo‘lgan to‘g‘ri to‘rtburchak perimetrini qaysi formula to‘g‘ri hisoblaydi?",
+           ["$P = 2 \\cdot (a + b)$", "$P = a + b$", "$P = a \\cdot b$", "$P = a + 2 \\cdot b$"],
+           ["To‘g‘ri to‘rtburchakda ikkita $a$ va ikkita $b$ tomon bor.", "$P = a + b + a + b = 2 \\cdot (a + b)$."],
+           76, "perimetrini hisoblash uchun", fig=one(76, 2)),
+        num("To‘g‘ri to‘rtburchakning tomonlari 20 cm va 8 cm. Uning perimetri necha santimetr?", "56",
+            ["$20 + 8 = 28$ cm.", "$P = 28 \\cdot 2 = 56$ cm."],
+            76, "kattaliklarni toping"),
+        num("To‘g‘ri to‘rtburchakning perimetri 60 cm, bir tomoni 22 cm. Ikkinchi tomoni necha santimetr?", "8",
+            ["$60 : 2 = 30$ cm — ikki tomon yig‘indisi.", "$30 - 22 = 8$ cm."],
+            76, "kattaliklarni toping"),
+        num("To‘g‘ri to‘rtburchakning perimetri 40 cm, bir tomoni 6 cm. Ikkinchi tomoni necha santimetr?", "14",
+            ["$40 : 2 = 20$ cm.", "$20 - 6 = 14$ cm."],
+            76, "kattaliklarni toping"),
+        num("Uy rejasida hammomning o‘lchamlari 3 m va 2 m 20 cm. Hammomning perimetri necha santimetr?", "1040",
+            ["3 m $= 300$ cm, 2 m 20 cm $= 220$ cm.", "$P = (300 + 220) \\cdot 2 = 1040$ cm, ya’ni 10 m 40 cm."],
+            77, "Har bir xonaning perimetrini toping.", fig=one(77, 1)),
+        ch("Qaysi termometr yozgi issiq havoni ko‘rsatmoqda?",
+           ["4-termometr", "1-termometr", "2-termometr", "3-termometr"],
+           ["1- va 2-termometrlar 0 dan past — sovuq, qish.", "4-termometr 40 °C ga yaqin issiqni ko‘rsatadi — bu yoz."],
+           77, "Tashqaridagi havo haroratini aniqlang.", fig=one(77, 2)),
+        num("Bir shisha sutning massasi 800 g, yarim shisha sut bilan esa 450 g. Bo‘sh shishaning massasi necha gramm?", "100",
+            ["Yarim shisha sut: $800 - 450 = 350$ g.", "Butun shisha sut: $350 \\cdot 2 = 700$ g.", "Bo‘sh shisha: $800 - 700 = 100$ g."],
+            78, "Bo‘sh shishaning massasini toping"),
+        ch("A $503 + 11 \\cdot 2$, V $217 \\cdot 4 - 422 \\cdot 2$, E $102 : 6 + 570$, I $432 : 9 + 117$, Y $800 - 23 \\cdot 6$, L $1890 : 10 + 175$, N $471 : 3 - 98$, T $(650 - 86) : 4$, S $(771 + 389) : 8$. "
+           "24, 587, 59, 141, 165, 364, 525, 141, 145, 165, 662, 525 kataklariga harflarni qo‘ysak, xonani shamollatish nima deb ataladi?",
+           ["VENTILATSIYA", "VENTILYATSIA", "VENTALITSIYA", "VENTILATSAYI"],
+           ["V 24, E 587, N 59, T 141, I 165, L 364, A 525, S 145, Y 662.", "24-587-59-141-165-364-525-141-145-165-662-525: V-E-N-T-I-L-A-T-S-I-Y-A."],
+           78, "nima deb atalishini topish uchun", fig=one(78, 1)),
+        num("Konditsioner 1 soatda 1 kilovatt energiya sarflaydi. U har kuni soat 9:00 dan 18:00 gacha ishlasa, 5 ish kunida necha kilovatt sarflaydi?", "45",
+            ["9:00 dan 18:00 gacha $18 - 9 = 9$ soat.", "Bir kunda 9 kilovatt, 5 kunda $9 \\cdot 5 = 45$ kilovatt."],
+            78, "5 ish kunida necha kilovatt"),
+    ],
+)
 finish()
