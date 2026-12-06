@@ -468,4 +468,73 @@ lesson(
             ["Millionlar: $4\\,000\\,000$; minglar: $4\\,000$; birlar: $1 + 2 + 3 + 4 = 10$.", "Yig‘indi: $4\\,004\\,010$.", "Uning yozuvida 4 ta nol bor."],
             95, "Quyidagi sonlar yozuvida nechta nol bo‘ladi"),
     ])
+# 30-mavzu ------------------------------------------------------------
+lesson(
+    "Ikki xonali sonni ikki xonali songa ko‘paytirish",
+    figures=B.figs(96, 97, 98),
+    cards=[
+        card("Yig‘indiga ajratib ko‘paytirish",
+             "Ikkinchi ko‘paytuvchini o‘nliklar va birliklarga ajratamiz:\n\n"
+             "$32 \\cdot 12 = 32 \\cdot (10 + 2) = 32 \\cdot 10 + 32 \\cdot 2 = 320 + 64 = 384$.",
+             96, "Namunaga qarab ko‘paytirishni bajaring.", figs=[one(96, 3)]),
+        card("Ustun ko‘rinishida ko‘paytirish",
+             "1) Birinchi sonni ikkinchi sonning birliklariga ko‘paytiramiz.\n"
+             "2) Birinchi sonni ikkinchi sonning o‘nliklar soniga ko‘paytiramiz — natijani o‘nliklar ostiga yozamiz (oxiridagi nol yozilmaydi).\n"
+             "3) Olingan natijalarni qo‘shamiz.\n\n"
+             "$47 \\cdot 23$: $47 \\cdot 3 = 141$, $47 \\cdot 2 = 94$ (o‘nliklar), $141 + 940 = 1\\,081$.",
+             97, "birinchi sonni ikkinchi sonning birliklariga alohida", figs=[one(97, 1)]),
+        card("Daromad va xarajat",
+             "Oilaga keladigan pul — daromad (ish haqi, nafaqa, stipendiya, pensiya). Sarflanadigan pul — xarajat (transport, xaridlar, qarzlar, kommunal xizmatlar).\n"
+             "Daromaddan xarajat ayrilsa, qolgan pul topiladi.",
+             97, "Oilaning daromadini ko‘p xonali sonlar ko‘rinishida", figs=[one(96, 1)]),
+    ],
+    examples=[
+        ex("Namuna bo‘yicha",
+           "Hisoblang: $42 \\cdot 32$.",
+           ["$42 \\cdot 32 = 42 \\cdot (30 + 2) = 42 \\cdot 30 + 42 \\cdot 2$.", "$1\\,260 + 84 = 1\\,344$."],
+           "$1\\,344$", 96, "Namunaga qarab ko‘paytirishni bajaring."),
+        ex("Ustun ko‘rinishida",
+           "Hisoblang: $59 \\cdot 68$.",
+           ["$59 \\cdot 8 = 472$.", "$59 \\cdot 6 = 354$ — o‘nliklar ostiga: $3\\,540$.", "$472 + 3\\,540 = 4\\,012$."],
+           "$4\\,012$", 97, "Amallarning bajarilishini tushuntiring."),
+    ],
+    qs=[
+        ch("Rasmdagi ifodalarni hisoblang. Yashil ramkadagi so‘zlarda (ish haqi 405, nafaqa 180, stipendiya 160) qanday umumiylik bor?",
+           ["Hammasi oilaning daromadi", "Hammasi oilaning xarajati", "Hammasi qarzlar", "Hammasi xaridlar"],
+           ["Yashil: $72 \\cdot 5 + 15 \\cdot 3 = 405$, $720 - 6 \\cdot 90 = 180$, $300 - 2 \\cdot 7 \\cdot 10 = 160$ — kelib tushadigan pul, ya’ni daromad.",
+            "Qizil: $16 \\cdot 3 + 14 \\cdot 2 = 76$, $820 - 9 \\cdot 9 - 10 = 729$, $640 : 8 - 7 \\cdot 3 = 59$ — transport, qarzlar, xaridlar — xarajatlar."],
+           96, "Ifodalarni hisoblang va ularning qiymatini toping.", fig=one(96, 2)),
+        ch("Qaysi juftlikni hisoblamasdan taqqoslab bo‘lmaydi?",
+           ["$728 + 425$ va $4 \\cdot 301$", "$979 \\cdot 13$ va $979 \\cdot 17$", "$823 \\cdot 45$ va $823 \\cdot 22$", "$342 : 4$ va $342 \\cdot 4$"],
+           ["Bir xil sonni kattaroq songa ko‘paytirsak, ko‘paytma katta: $979 \\cdot 13 < 979 \\cdot 17$, $823 \\cdot 45 > 823 \\cdot 22$.",
+            "Bo‘lsak kichrayadi, ko‘paytirsak kattalashadi: $342 : 4 < 342 \\cdot 4$.",
+            "$728 + 425 = 1\\,153$ va $4 \\cdot 301 = 1\\,204$ — buni faqat hisoblab bilamiz: $1\\,153 < 1\\,204$."],
+           96, "Qaysi ifodalar juftini hisoblamasdan taqqoslab"),
+        num("Namuna bo‘yicha hisoblang: $86 \\cdot 24$.", "2064",
+            ["$86 \\cdot 24 = 86 \\cdot 20 + 86 \\cdot 4$.", "$1\\,720 + 344 = 2\\,064$."],
+            96, "Namunaga qarab ko‘paytirishni bajaring."),
+        num("Ustun ko‘rinishida hisoblang: $91 \\cdot 86$.", "7826",
+            ["$91 \\cdot 6 = 546$.", "$91 \\cdot 8 = 728$ — o‘nliklar ostiga: $7\\,280$.", "$546 + 7\\,280 = 7\\,826$."],
+            97, "Misollarni yeching. Amallarning bajarilishini"),
+        num("Jadvaldagi oilaning bir oylik daromadlarini qo‘shing. Jami necha so‘m?", "13860000",
+            ["$7\\,700\\,000 + 4\\,150\\,000 = 11\\,850\\,000$.", "$840\\,000 + 450\\,000 + 720\\,000 = 2\\,010\\,000$.", "Jami: $13\\,860\\,000$ so‘m."],
+            97, "Oylik daromadining yig‘indisini aniqlang.", fig=one(97, 2)),
+        num("Jadvaldagi oilaning bir oylik xarajatlarini qo‘shing. Jami necha so‘m?", "8220000",
+            ["$3\\,900\\,000 + 2\\,600\\,000 = 6\\,500\\,000$.", "$920\\,000 + 400\\,000 + 400\\,000 = 1\\,720\\,000$.", "Jami: $8\\,220\\,000$ so‘m."],
+            98, "Oilaning bir oylik xarajatlarini hisoblang.", fig=one(98, 1)),
+        ch("Oilaning oylik daromadi 13 860 000 so‘m, xarajati 8 220 000 so‘m. Bu oila televizor uchun oyiga 450 000 so‘m ajrata oladimi?",
+           ["Ha, oyiga 5 640 000 so‘m qoladi", "Yo‘q, pul yetmaydi", "Faqat 100 000 so‘m qoladi", "Daromad va xarajat teng"],
+           ["Qolgan pul: $13\\,860\\,000 - 8\\,220\\,000 = 5\\,640\\,000$ so‘m.", "$5\\,640\\,000 > 450\\,000$ — ajrata oladi."],
+           98, "televizor sotib olish uchun oyiga 450 000"),
+        num("Xonaning uzunligi 17 m, kengligi undan 2 m kam. Xonaning yuzi necha kvadrat metr?", "255",
+            ["Kenglik: $17 - 2 = 15$ m.", "Yuz: $17 \\cdot 15 = 255$ m²."],
+            98, "uning yuzi qancha bo‘ladi?"),
+        num("Ikkita bola va uchta katta odam uchun kino chiptasi 160 ming so‘m. Kattalar chiptasi bolalarnikidan ikki marta qimmat. Ikkita katta odam va uchta bola uchun necha ming so‘m to‘lash kerak?", "140",
+            ["Bitta katta chipta = 2 ta bola chiptasi. 3 katta = 6 bola chiptasi.", "$2 + 6 = 8$ ta bola chiptasi 160 ming: bittasi $160 : 8 = 20$ ming, kattalarniki 40 ming.",
+             "$2 \\cdot 40 + 3 \\cdot 20 = 80 + 60 = 140$ ming so‘m."],
+            98, "Ikkita katta odam va uchta bola uchun chiptaga"),
+        num("Planshet 316 dollar. Yil davomida bo‘lib to‘lansa, oyiga 31 dollardan to‘lanadi. Birdaniga to‘langanda necha dollar tejab qolinadi?", "56",
+            ["Muddatli to‘lov: $31 \\cdot 12 = 372$ dollar.", "Tejaladi: $372 - 316 = 56$ dollar."],
+            98, "Birdaniga to‘langanda qancha pulni tejab qolish"),
+    ])
 finish()
