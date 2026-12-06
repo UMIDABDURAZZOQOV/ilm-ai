@@ -2533,6 +2533,596 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p2-28-r1",
+      "sequence": 28,
+      "title": "Yuzning xossalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p085-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p085-1.webp",
+          "width": 417,
+          "height": 262
+        },
+        {
+          "id": "p085-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p085-2.webp",
+          "width": 851,
+          "height": 287
+        },
+        {
+          "id": "p085-3",
+          "kind": "image",
+          "src": "matematika-3-p2/p085-3.webp",
+          "width": 376,
+          "height": 396
+        },
+        {
+          "id": "p086-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p086-1.webp",
+          "width": 660,
+          "height": 248
+        },
+        {
+          "id": "p086-2",
+          "kind": "image",
+          "src": "matematika-3-p2/p086-2.webp",
+          "width": 843,
+          "height": 181
+        },
+        {
+          "id": "p087-1",
+          "kind": "image",
+          "src": "matematika-3-p2/p087-1.webp",
+          "width": 307,
+          "height": 204
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yuz birliklari",
+          "body": "1 dm² $= 10 \\cdot 10 = 100$ cm², 1 m² $= 10 \\cdot 10 = 100$ dm².\n\nShuning uchun 1 m² $= 100 \\cdot 100 = 10000$ cm².",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "bir kvadrat metrda"
+            }
+          ],
+          "figures": [
+            "p085-1",
+            "p085-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "b8c61f3daeb76482ea87e0c2f0fcf7704b2871f3fe89b066d34044d48445d24b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzning xossasi",
+          "body": "To‘rtburchakning yuzi uning bo‘laklari yuzlarining yig‘indisiga teng.\n\nBo‘yalgan va oq kataklar sonini qo‘shsak, butun to‘rtburchakdagi kataklar soni chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "To‘rtburchakning yuzi uning bo‘laklari"
+            }
+          ],
+          "figures": [
+            "p086-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bo‘yalgan uchburchak",
+          "problem": "To‘g‘ri to‘rtburchakning tomonlari 16 m va 8 m. Diagonal uni ikkita teng uchburchakka bo‘ladi. Bo‘yalgan uchburchakning yuzi qancha?",
+          "steps": [
+            "To‘rtburchak yuzi: $16 \\cdot 8 = 128$ m².",
+            "Ikkita teng bo‘lak: $128 : 2 = 64$ m²."
+          ],
+          "answer": "64 m²",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Bo‘yalgan bo‘laklarning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bug‘doydan un",
+          "problem": "Bir poyada 18 ta boshoq, har boshoqda 3 tadan don. 1 m² da 300 poya. Dala 200 m². 900 ta don 1 kg, un dondan 2 baravar kam chiqadi. Necha kilogramm un olinadi?",
+          "steps": [
+            "Bir poyada: $18 \\cdot 3 = 54$ don; 1 m² da: $54 \\cdot 300 = 16200$ don.",
+            "Dalada: $16200 \\cdot 200 = 3240000$ don; massasi $3240000 : 900 = 3600$ kg.",
+            "Un: $3600 : 2 = 1800$ kg."
+          ],
+          "answer": "1800 kg",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Bitta bug‘doy poyasida 18 ta boshoq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "ff9af1c1998b9e004b9de5a9f4cf6f44e932e3758bf7ab0b5054c0cdc4ceba49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p2-28-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bo‘lishni bajaring: G‘ $100 : 5$, A $77 : 7$, L $81 : 9$, «–» $45 : 9$, R $39 : 13$, I $28 : 2$, Z $360 : 6$, Q $350 : 5$, «-» $64 : 8$, O‘ $21 : 3$, M $48 : 4$, «!» $120 : 4$. 20, 11, 9, 9, 11, 5 va 3, 14, 60, 70, 8, 3, 7, 60, 14, 12, 14, 60, 30 kataklaridan qanday ibora chiqadi?",
+          "figure": "p085-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "G‘ALLA – RO‘ZIQ-RIZIMIZ!"
+            },
+            {
+              "id": "o2",
+              "label": "G‘ALLA – RIZQ-RO‘ZIMIZ!"
+            },
+            {
+              "id": "o3",
+              "label": "ALLA – RIZQ-RO‘ZIMIZ!"
+            },
+            {
+              "id": "o4",
+              "label": "G‘ALLA – RIZQ-ZO‘RIMIZ!"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 20-11-9-9-11-5: G‘ALLA –; 3-14-60-70-8-3-7-60-14-12-14-60-30: RIZQ-RO‘ZIMIZ!",
+            "incorrect": "Yana bir bor qarang: G‘ 20, A 11, L 9, «–» 5, R 3, I 14, Z 60, Q 70, «-» 8, O‘ 7, M 12, «!» 30."
+          },
+          "solution": [
+            "G‘ 20, A 11, L 9, «–» 5, R 3, I 14, Z 60, Q 70, «-» 8, O‘ 7, M 12, «!» 30.",
+            "20-11-9-9-11-5: G‘ALLA –; 3-14-60-70-8-3-7-60-14-12-14-60-30: RIZQ-RO‘ZIMIZ!"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Hosil bo‘lgan iborani o‘qing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "b8c61f3daeb76482ea87e0c2f0fcf7704b2871f3fe89b066d34044d48445d24b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir kvadrat metrda necha kvadrat detsimetr bor?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 m² $= 10 \\cdot 10 = 100$ dm².",
+            "incorrect": "Yana bir bor qarang: 1 m $= 10$ dm."
+          },
+          "solution": [
+            "1 m $= 10$ dm.",
+            "1 m² $= 10 \\cdot 10 = 100$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "bir kvadrat metrda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "b8c61f3daeb76482ea87e0c2f0fcf7704b2871f3fe89b066d34044d48445d24b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "5 600 m² necha kvadrat detsimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "560000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5600 \\cdot 100 = 560000$ dm².",
+            "incorrect": "Yana bir bor qarang: 1 m² $= 100$ dm²."
+          },
+          "solution": [
+            "1 m² $= 100$ dm².",
+            "$5600 \\cdot 100 = 560000$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Bo‘sh katakchalarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "800 dm² necha kvadrat santimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "80000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $800 \\cdot 100 = 80000$ cm².",
+            "incorrect": "Yana bir bor qarang: 1 dm² $= 100$ cm²."
+          },
+          "solution": [
+            "1 dm² $= 100$ cm².",
+            "$800 \\cdot 100 = 80000$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Bo‘sh katakchalarni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chap rasmdagi katakli to‘rtburchak $11 \\cdot 8$ katakdan iborat, ulardan 33 tasi bo‘yalgan. Oq kataklar nechta?",
+          "figure": "p086-1",
+          "answer": {
+            "type": "number",
+            "value": "55"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oq kataklar: $88 - 33 = 55$ ta. Tekshirish: $33 + 55 = 88$.",
+            "incorrect": "Yana bir bor qarang: Butun to‘rtburchak: $11 \\cdot 8 = 88$ katak."
+          },
+          "solution": [
+            "Butun to‘rtburchak: $11 \\cdot 8 = 88$ katak.",
+            "Oq kataklar: $88 - 33 = 55$ ta. Tekshirish: $33 + 55 = 88$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Har bir rasmdan katakli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning tomonlari 36 m va 24 m. Undan eni 26 m bo‘lgan oq qism ajratilgan, qolgani bo‘yalgan. Bo‘yalgan qismning yuzi necha kvadrat metr?",
+          "figure": "p086-2",
+          "answer": {
+            "type": "number",
+            "value": "240"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzi: $10 \\cdot 24 = 240$ m².",
+            "incorrect": "Yana bir bor qarang: Bo‘yalgan qismning eni: $36 - 26 = 10$ m."
+          },
+          "solution": [
+            "Bo‘yalgan qismning eni: $36 - 26 = 10$ m.",
+            "Yuzi: $10 \\cdot 24 = 240$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Bo‘yalgan bo‘laklarning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomoni 12 m bo‘lgan kvadrat 4 ta teng kvadratchaga bo‘lingan, ulardan 2 tasi bo‘yalgan. Bo‘yalgan qismning yuzi necha kvadrat metr?",
+          "answer": {
+            "type": "number",
+            "value": "72"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yarmi bo‘yalgan: $144 : 2 = 72$ m².",
+            "incorrect": "Yana bir bor qarang: Kvadrat yuzi: $12 \\cdot 12 = 144$ m²."
+          },
+          "solution": [
+            "Kvadrat yuzi: $12 \\cdot 12 = 144$ m².",
+            "Yarmi bo‘yalgan: $144 : 2 = 72$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Bo‘yalgan bo‘laklarning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Piyolada 30 ta bug‘doy va javdar donasi bor. Istalgan 12 ta donda kamida bitta javdar, istalgan 20 ta donda kamida bitta bug‘doy bor. Nechta bug‘doy donasi bor?",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $11 + 19 = 30$: bug‘doy 11 ta, javdar 19 ta.",
+            "incorrect": "Yana bir bor qarang: 12 ta donda albatta javdar bor — demak bug‘doy 11 tadan ko‘p emas."
+          },
+          "solution": [
+            "12 ta donda albatta javdar bor — demak bug‘doy 11 tadan ko‘p emas.",
+            "20 ta donda albatta bug‘doy bor — javdar 19 tadan ko‘p emas.",
+            "$11 + 19 = 30$: bug‘doy 11 ta, javdar 19 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Piyolada 30 ta don bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "ff9af1c1998b9e004b9de5a9f4cf6f44e932e3758bf7ab0b5054c0cdc4ceba49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning oq qismi yuzi 65 000 m², eni 130 m. Uning yonidagi bo‘yalgan qismning eni 80 m, bo‘yi xuddi shunday. Bo‘yalgan qism yuzi necha kvadrat metr?",
+          "answer": {
+            "type": "number",
+            "value": "40000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘yalgan qism: $80 \\cdot 500 = 40000$ m².",
+            "incorrect": "Yana bir bor qarang: Bo‘yi: $65000 : 130 = 500$ m."
+          },
+          "solution": [
+            "Bo‘yi: $65000 : 130 = 500$ m.",
+            "Bo‘yalgan qism: $80 \\cdot 500 = 40000$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "bo‘yalgan joyning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "ff9af1c1998b9e004b9de5a9f4cf6f44e932e3758bf7ab0b5054c0cdc4ceba49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p2-28-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning tomonlari 240 m va 140 m. Diagonal bilan ajratilgan bo‘yalgan uchburchakning yuzi necha kvadrat metr?",
+          "figure": "p087-1",
+          "answer": {
+            "type": "number",
+            "value": "16800"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchburchak — yarmi: $33600 : 2 = 16800$ m².",
+            "incorrect": "Yana bir bor qarang: To‘rtburchak yuzi: $240 \\cdot 140 = 33600$ m²."
+          },
+          "solution": [
+            "To‘rtburchak yuzi: $240 \\cdot 140 = 33600$ m².",
+            "Uchburchak — yarmi: $33600 : 2 = 16800$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "bo‘yalgan joyning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p2",
+              "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+              "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "ff9af1c1998b9e004b9de5a9f4cf6f44e932e3758bf7ab0b5054c0cdc4ceba49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p2",
+          "file_name": "matematika-3-sinf-2-qism-infoedu.pdf",
+          "sha256": "a991c7f241d7c1946f48fa8c5473eb8618204ba3983cacf5866455e6a809dd9d",
+          "pdf_pages": [
+            85,
+            86,
+            87
+          ],
+          "page_text_sha256": [
+            "b8c61f3daeb76482ea87e0c2f0fcf7704b2871f3fe89b066d34044d48445d24b",
+            "46e539dfdea884487a2b925e060cb9955f4b9b0c9e64b6288ae7cdcdab82b597",
+            "ff9af1c1998b9e004b9de5a9f4cf6f44e932e3758bf7ab0b5054c0cdc4ceba49"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }

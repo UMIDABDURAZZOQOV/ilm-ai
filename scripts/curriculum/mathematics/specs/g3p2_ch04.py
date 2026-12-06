@@ -272,4 +272,66 @@ lesson(
             84, "Dala hovli devorining uzunligini toping.", fig=one(84, 2)),
     ],
 )
+
+# 66-mavzu ------------------------------------------------------------
+lesson(
+    "Yuzning xossalari",
+    figures=B.figs(85, 86, 87),
+    cards=[
+        card("Yuz birliklari",
+             "1 dm² $= 10 \\cdot 10 = 100$ cm², 1 m² $= 10 \\cdot 10 = 100$ dm².\n\n"
+             "Shuning uchun 1 m² $= 100 \\cdot 100 = 10000$ cm².",
+             85, "bir kvadrat metrda", figs=[one(85, 1), one(85, 3)]),
+        card("Yuzning xossasi",
+             "To‘rtburchakning yuzi uning bo‘laklari yuzlarining yig‘indisiga teng.\n\n"
+             "Bo‘yalgan va oq kataklar sonini qo‘shsak, butun to‘rtburchakdagi kataklar soni chiqadi.",
+             86, "To‘rtburchakning yuzi uning bo‘laklari", figs=[one(86, 1)]),
+    ],
+    examples=[
+        ex("Bo‘yalgan uchburchak",
+           "To‘g‘ri to‘rtburchakning tomonlari 16 m va 8 m. Diagonal uni ikkita teng uchburchakka bo‘ladi. Bo‘yalgan uchburchakning yuzi qancha?",
+           ["To‘rtburchak yuzi: $16 \\cdot 8 = 128$ m².", "Ikkita teng bo‘lak: $128 : 2 = 64$ m²."],
+           "64 m²", 86, "Bo‘yalgan bo‘laklarning yuzini toping."),
+        ex("Bug‘doydan un",
+           "Bir poyada 18 ta boshoq, har boshoqda 3 tadan don. 1 m² da 300 poya. Dala 200 m². 900 ta don 1 kg, un dondan 2 baravar kam chiqadi. Necha kilogramm un olinadi?",
+           ["Bir poyada: $18 \\cdot 3 = 54$ don; 1 m² da: $54 \\cdot 300 = 16200$ don.", "Dalada: $16200 \\cdot 200 = 3240000$ don; massasi $3240000 : 900 = 3600$ kg.",
+            "Un: $3600 : 2 = 1800$ kg."],
+           "1800 kg", 87, "Bitta bug‘doy poyasida 18 ta boshoq"),
+    ],
+    qs=[
+        ch("Bo‘lishni bajaring: G‘ $100 : 5$, A $77 : 7$, L $81 : 9$, «–» $45 : 9$, R $39 : 13$, I $28 : 2$, Z $360 : 6$, Q $350 : 5$, «-» $64 : 8$, O‘ $21 : 3$, M $48 : 4$, «!» $120 : 4$. "
+           "20, 11, 9, 9, 11, 5 va 3, 14, 60, 70, 8, 3, 7, 60, 14, 12, 14, 60, 30 kataklaridan qanday ibora chiqadi?",
+           ["G‘ALLA – RIZQ-RO‘ZIMIZ!", "G‘ALLA – RO‘ZIQ-RIZIMIZ!", "ALLA – RIZQ-RO‘ZIMIZ!", "G‘ALLA – RIZQ-ZO‘RIMIZ!"],
+           ["G‘ 20, A 11, L 9, «–» 5, R 3, I 14, Z 60, Q 70, «-» 8, O‘ 7, M 12, «!» 30.", "20-11-9-9-11-5: G‘ALLA –; 3-14-60-70-8-3-7-60-14-12-14-60-30: RIZQ-RO‘ZIMIZ!"],
+           85, "Hosil bo‘lgan iborani o‘qing", fig=one(85, 2)),
+        num("Bir kvadrat metrda necha kvadrat detsimetr bor?", "100",
+            ["1 m $= 10$ dm.", "1 m² $= 10 \\cdot 10 = 100$ dm²."],
+            85, "bir kvadrat metrda"),
+        num("5 600 m² necha kvadrat detsimetr bo‘ladi?", "560000",
+            ["1 m² $= 100$ dm².", "$5600 \\cdot 100 = 560000$ dm²."],
+            86, "Bo‘sh katakchalarni to‘ldiring."),
+        num("800 dm² necha kvadrat santimetr bo‘ladi?", "80000",
+            ["1 dm² $= 100$ cm².", "$800 \\cdot 100 = 80000$ cm²."],
+            86, "Bo‘sh katakchalarni to‘ldiring."),
+        num("Chap rasmdagi katakli to‘rtburchak $11 \\cdot 8$ katakdan iborat, ulardan 33 tasi bo‘yalgan. Oq kataklar nechta?", "55",
+            ["Butun to‘rtburchak: $11 \\cdot 8 = 88$ katak.", "Oq kataklar: $88 - 33 = 55$ ta. Tekshirish: $33 + 55 = 88$."],
+            86, "Har bir rasmdan katakli", fig=one(86, 1)),
+        num("To‘g‘ri to‘rtburchakning tomonlari 36 m va 24 m. Undan eni 26 m bo‘lgan oq qism ajratilgan, qolgani bo‘yalgan. Bo‘yalgan qismning yuzi necha kvadrat metr?", "240",
+            ["Bo‘yalgan qismning eni: $36 - 26 = 10$ m.", "Yuzi: $10 \\cdot 24 = 240$ m²."],
+            86, "Bo‘yalgan bo‘laklarning yuzini toping.", fig=one(86, 2)),
+        num("Tomoni 12 m bo‘lgan kvadrat 4 ta teng kvadratchaga bo‘lingan, ulardan 2 tasi bo‘yalgan. Bo‘yalgan qismning yuzi necha kvadrat metr?", "72",
+            ["Kvadrat yuzi: $12 \\cdot 12 = 144$ m².", "Yarmi bo‘yalgan: $144 : 2 = 72$ m²."],
+            86, "Bo‘yalgan bo‘laklarning yuzini toping."),
+        num("Piyolada 30 ta bug‘doy va javdar donasi bor. Istalgan 12 ta donda kamida bitta javdar, istalgan 20 ta donda kamida bitta bug‘doy bor. Nechta bug‘doy donasi bor?", "11",
+            ["12 ta donda albatta javdar bor — demak bug‘doy 11 tadan ko‘p emas.", "20 ta donda albatta bug‘doy bor — javdar 19 tadan ko‘p emas.",
+             "$11 + 19 = 30$: bug‘doy 11 ta, javdar 19 ta."],
+            87, "Piyolada 30 ta don bor"),
+        num("To‘g‘ri to‘rtburchakning oq qismi yuzi 65 000 m², eni 130 m. Uning yonidagi bo‘yalgan qismning eni 80 m, bo‘yi xuddi shunday. Bo‘yalgan qism yuzi necha kvadrat metr?", "40000",
+            ["Bo‘yi: $65000 : 130 = 500$ m.", "Bo‘yalgan qism: $80 \\cdot 500 = 40000$ m²."],
+            87, "bo‘yalgan joyning yuzini toping."),
+        num("To‘g‘ri to‘rtburchakning tomonlari 240 m va 140 m. Diagonal bilan ajratilgan bo‘yalgan uchburchakning yuzi necha kvadrat metr?", "16800",
+            ["To‘rtburchak yuzi: $240 \\cdot 140 = 33600$ m².", "Uchburchak — yarmi: $33600 : 2 = 16800$ m²."],
+            87, "bo‘yalgan joyning yuzini toping.", fig=one(87, 1)),
+    ],
+)
 finish()
