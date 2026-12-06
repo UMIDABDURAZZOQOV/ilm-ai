@@ -73,4 +73,68 @@ lesson(
             51, "Avtomat kir yuvish mashinasi suvni qo‘lda yuvishga", fig=one(51, 2)),
     ],
 )
+
+# 55-mavzu ------------------------------------------------------------
+lesson(
+    "Ikki xonali songa burchakli bo‘lish",
+    figures=B.figs(52, 53, 54),
+    cards=[
+        card("Burchakli bo‘lish algoritmi",
+             "1) Bo‘linuvchidan bo‘luvchiga bo‘linadigan eng kichik raqamlar guruhini — to‘liqsiz bo‘linuvchini ajratamiz.\n\n"
+             "2) Bo‘linmani tanlab, bo‘luvchi ostiga yozamiz. 3) Qoldiqni topamiz.\n\n"
+             "4) Bo‘linuvchining yana bitta raqamini pastga tushiramiz. 5) Yangi bo‘linmani tanlaymiz.\n\n"
+             "6) 4–5-amallarni raqamlar qolmaguncha takrorlaymiz.",
+             52, "Burchakli bo‘lish algoritmi"),
+        card("Misol: $1862 : 38$",
+             "186 — to‘liqsiz bo‘linuvchi. $38 \\cdot 4 = 152$, qoldiq $186 - 152 = 34$.\n\n"
+             "2 ni tushiramiz: 342. $38 \\cdot 9 = 342$, qoldiq 0. Javob: $1862 : 38 = 49$.",
+             52, "Bo‘linuvchining yana bitta raqamini pastga olib tushamiz.", figs=[one(52, 2)]),
+    ],
+    examples=[
+        ex("Oilaning gaz sarfi",
+           "To‘rt kishilik oila bir yilda 132 kubometr gaz ishlatadi. Har oyda bir xil sarflasa, bir oyda qancha gaz sarflaydi?",
+           ["Bir yilda 12 oy: $132 : 12$.", "Tanlaymiz: $12 \\cdot 11 = 132$.", "Bir oyda 11 kubometr."],
+           "11 kubometr", 52, "bir oyda qancha gaz sarflaydi?"),
+        ex("METAN",
+           "$12890 - 2 \\cdot (4569 - 2110) - 880 : 16$ ni amallar tartibida hisoblang.",
+           ["Qavs: $4569 - 2110 = 2459$ (M).", "$2 \\cdot 2459 = 4918$ (E); $880 : 16 = 55$ (T).",
+            "$12890 - 4918 = 7972$ (A); $7972 - 55 = 7917$ (N). Asosiy gaz — METAN."],
+           "7917 (METAN)", 53, "Amallar tartibiga rioya qilib, masalani yeching."),
+    ],
+    qs=[
+        num("$1314 : 18$ ni burchakli usulda bajaring.", "73",
+            ["131 — to‘liqsiz bo‘linuvchi: $18 \\cdot 7 = 126$, qoldiq 5.", "54 ni olamiz: $18 \\cdot 3 = 54$. Javob: $73$."],
+            53, "Bo‘lishni daftarda bajaring.", fig=one(53, 1)),
+        num("$1024 : 64$ ni burchakli usulda bajaring.", "16",
+            ["102 — to‘liqsiz bo‘linuvchi: $64 \\cdot 1 = 64$, qoldiq 38.", "384 ni olamiz: $64 \\cdot 6 = 384$. Javob: $16$."],
+            53, "Bo‘lishni daftarda bajaring."),
+        num("Tenglamani yeching: $x \\cdot 35 = 823 + 17$.", "24",
+            ["$x \\cdot 35 = 840$.", "$x = 840 : 35 = 24$. Tekshirish: $24 \\cdot 35 = 840$."],
+            53, "Tenglamalarni yechib, javobini tekshirib"),
+        num("Tenglamani yeching: $4355 : y = 143 - 76$.", "65",
+            ["$4355 : y = 67$.", "$y = 4355 : 67 = 65$. Tekshirish: $67 \\cdot 65 = 4355$."],
+            53, "Tenglamalarni yechib, javobini tekshirib"),
+        ch("$x + 2093 : 23 + 255 : 17$ ifodani soddalashtiring.",
+           ["$x + 106$", "$x + 91$", "$x + 15$", "$x + 2348$"],
+           ["$2093 : 23 = 91$, $255 : 17 = 15$.", "$91 + 15 = 106$, demak $x + 106$."],
+           53, "Ifodalarni soddalashtiring."),
+        num("Yozda 23 kubometr, kuzda yozdagidan 2 marta ko‘p gaz sarflandi. Bahorda kuzdagidan 3 kubometr kam, qishda yoz va kuzda birgalikda qancha bo‘lsa, shuncha sarflandi. Yil davomida jami qancha gaz sarflangan?", "181",
+            ["Kuz: $23 \\cdot 2 = 46$; bahor: $46 - 3 = 43$.", "Qish: $23 + 46 = 69$.", "Jami: $23 + 46 + 43 + 69 = 181$ kubometr."],
+            53, "Masalaga ilova qilingan qisqacha shartdan", fig=one(53, 2)),
+        ch("Hisoblamay turib solishtiring: $833 : 7$ va $833 : 17$.",
+           ["$833 : 7 > 833 : 17$", "$833 : 7 < 833 : 17$", "$833 : 7 = 833 : 17$", "Solishtirib bo‘lmaydi"],
+           ["Bir xil sonni kichikroq songa bo‘lsak, bo‘linma kattaroq chiqadi.", "$7 < 17$, demak $833 : 7 > 833 : 17$."],
+           54, "Hisoblamay turib solishtirib ko‘ring."),
+        ch("Hisoblamay turib solishtiring: $721 + 319$ va $719 + 321$.",
+           ["$=$", "$>$", "$<$", "Solishtirib bo‘lmaydi"],
+           ["Birinchi qo‘shiluvchi 2 ga kamaydi, ikkinchisi 2 ga oshdi.", "Yig‘indi o‘zgarmaydi: ikkalasi ham 1040."],
+           54, "Hisoblamay turib solishtirib ko‘ring."),
+        num("$1311 : 23$ ni bajaring.", "57",
+            ["131 — to‘liqsiz bo‘linuvchi: $23 \\cdot 5 = 115$, qoldiq 16.", "161 ni olamiz: $23 \\cdot 7 = 161$. Javob: $57$."],
+            54, "Ikki xonali javoblarni kamayib borish tartibida"),
+        num("Gaz hisoblagich o‘rnatilmagan uyda har bir kishiga 13 200 so‘mdan to‘lanadi. 8 kishilik oila qancha to‘laydi?", "105600",
+            ["$13200 \\cdot 8 = 105600$ so‘m."],
+            54, "8 kishilik oila qancha to‘laydi?"),
+    ],
+)
 finish()
