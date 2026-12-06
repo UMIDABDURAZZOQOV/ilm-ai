@@ -150,4 +150,68 @@ lesson(
             34, "Bo‘lishni bajaring."),
     ],
 )
+
+# 50-mavzu ------------------------------------------------------------
+lesson(
+    "0 bilan tugagan sonlarni bo‘lish",
+    figures=B.figs(35, 36, 37),
+    cards=[
+        card("Ikki usul",
+             "$125000 : 5$ ni ikki usulda bajarish mumkin.\n\n"
+             "I usul: burchakli bo‘lishni oxirgi raqamgacha davom ettiramiz.\n\n"
+             "II usul: $125000 = 125$ ming. $125$ ming $: 5 = 25$ ming. Javob ikkalasida ham $25000$.",
+             35, "Burchakli bo‘lishni ko‘rib chiqing.", figs=[one(35, 2)]),
+        card("0 bilan tugagan bo‘linuvchi",
+             "Bo‘linuvchi 0 bilan tugasa, xonalarida 0 dan boshqa raqamlar qolgunicha va qoldiq 0 bo‘lmaguncha bo‘lamiz. "
+             "Shundan keyin qolgan 0 larni bo‘linmaga o‘tkazib qo‘yamiz.\n\n"
+             "Masalan, $13800 : 6$: $138 : 6 = 23$, oxiridagi ikkita 0 ni yozamiz — $2300$.",
+             36, "Shundan keyin qolgan 0 larni bo‘linmaga o‘tkazib qo‘yamiz.", figs=[one(36, 1)]),
+    ],
+    examples=[
+        ex("Mukofot",
+           "Kompaniya eng yaxshi ishlagan 6 nafar ishchiga 8 220 000 so‘m ajratdi va teng bo‘ldi. Har bir ishchi necha so‘m oldi?",
+           ["$8220000 = 822$ o‘n ming.", "$822 : 6 = 137$.", "Oxiridagi 4 ta 0 ni yozamiz: $1370000$ so‘m."],
+           "1 370 000 so‘m", 36, "Kompaniya eng yaxshi ishlagan 6 nafar ishchiga"),
+        ex("Kvartal daromadi",
+           "Firma yanvarda 135 mln so‘m, fevralda yanvardagidan 5 baravar kam, martda fevraldagidan 3 baravar ko‘p daromad oldi. Kvartalda jami qancha?",
+           ["Fevral: $135 : 5 = 27$ mln.", "Mart: $27 \\cdot 3 = 81$ mln.", "Jami: $135 + 27 + 81 = 243$ mln so‘m."],
+           "243 mln so‘m", 37, "Firma yanvar oyida 135"),
+    ],
+    qs=[
+        ch("Hisoblang: A $6 \\cdot 7$, E $5 \\cdot 5$, T $6 \\cdot 6$, B $8 \\cdot 9$, L $4 \\cdot 10$, U $7 \\cdot 9$, G $8 \\cdot 6$, R $3 \\cdot 4$, X $11 \\cdot 5$. Javoblarni kamayish tartibida yozsak, qaysi kasb chiqadi?",
+           ["BUXGALTER", "BUXGATLER", "BXUGALTER", "BUGXALTER"],
+           ["B $72$, U $63$, X $55$, G $48$, A $42$, L $40$, T $36$, E $25$, R $12$.",
+            "Kamayish tartibida: 72, 63, 55, 48, 42, 40, 36, 25, 12 — BUXGALTER."],
+           35, "Javoblarni kamayish tartibida yozib chiqing."),
+        num("$54$ mln $: 6$ ni hisoblang (javobni son bilan yozing).", "9000000",
+            ["$54 : 6 = 9$.", "$54$ mln $: 6 = 9$ mln $= 9000000$."],
+            35, "Yaxlit sonlarni bo‘lish qoidasini eslang."),
+        num("$456000 : 6$ ni qulay usulda bajaring.", "76000",
+            ["$456$ ming $: 6 = 76$ ming.", "$456000 : 6 = 76000$."],
+            36, "Bo‘lishni qulay usul bilan bajaring."),
+        num("Besh kishilik brigada har bir soat uchun 178 000 so‘m oladi. Ish kuni 8 soat bo‘lsa, har bir quruvchi kun oxirida necha so‘m oladi?", "284800",
+            ["Brigada bir kunda: $178000 \\cdot 8 = 1424000$ so‘m.", "Har biriga: $1424000 : 5 = 284800$ so‘m."],
+            36, "Besh kishilik qurilish brigadasi"),
+        num("Anora 8 ta bog‘ichni 20 000 so‘mdan, 12 ta xatcho‘pni 13 000 so‘mdan sotdi. Sotuvdan jami necha so‘m tushdi?", "316000",
+            ["Bog‘ichlar: $8 \\cdot 20000 = 160000$.", "Xatcho‘plar: $12 \\cdot 13000 = 156000$.", "Jami: $160000 + 156000 = 316000$ so‘m."],
+            36, "Anora har bir bog‘ichni 20 000 so‘mdan"),
+        ch("$(9 + 1) \\cdot 10$ va $8 \\cdot 10 + 2 \\cdot 10$ ni solishtiring.",
+           ["$=$", "$>$", "$<$", "Solishtirib bo‘lmaydi"],
+           ["$(9 + 1) \\cdot 10 = 100$.", "$8 \\cdot 10 + 2 \\cdot 10 = 80 + 20 = 100$. Ular teng."],
+           36, "Solishtiring."),
+        ch("$870320$ sonini xonalik sonlar yig‘indisi shaklida yozing.",
+           ["$800000 + 70000 + 300 + 20$", "$800000 + 70000 + 3000 + 20$", "$87000 + 300 + 20$", "$800000 + 7000 + 300 + 20$"],
+           ["8 yuz minglik, 7 o‘n minglik, 0 minglik, 3 yuzlik, 2 o‘nlik, 0 birlik.", "$870320 = 800000 + 70000 + 300 + 20$."],
+           37, "Sonlarni xonalik sonlar yig‘indisi shaklida yozing."),
+        num("Tenglamani yeching: $b - 20 - 600 - 8000 = 300000$.", "308620",
+            ["$b = 300000 + 8000 + 600 + 20$.", "$b = 308620$."],
+            37, "Tenglamalarni yeching. Ularning ildizlarini o‘qing."),
+        num("Buxgalteriya daftarida 68-betdan keyingi bir necha varaq yo‘q, keyingi varaqlar 93-betdan boshlangan. Necha varaq yo‘qolgan?", "12",
+            ["Yo‘qolgan betlar: 69 dan 92 gacha, $92 - 69 + 1 = 24$ bet.", "Har varaqda 2 bet: $24 : 2 = 12$ varaq."],
+            37, "Buxgalteriya daftarining bir necha varag‘i yo‘qoldi."),
+        num("$648000000 : 8$ ni burchakli usulda bajaring.", "81000000",
+            ["$64 : 8 = 8$; $8 : 8 = 1$.", "Qolgan oltita 0 ni bo‘linmaga yozamiz: $81000000$."],
+            37, "Bo‘lishni burchakli usulda bajaring:"),
+    ],
+)
 finish()
