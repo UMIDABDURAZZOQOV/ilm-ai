@@ -1,2 +1,3 @@
 - 2026-12-07: grades 1–3 people retrofit — detached 42 decorative people crops (cards/examples, plus 3 questions whose text already carries the data); kept banknotes, coins, signs, pictograms, body-unit measures and pictures questions depend on.
 - 2026-12-07: grades 1–4 mascot retrofit (auto) — 129 crops with a guide mascot between two panels re-cut without it (new -b.webp names); lessons bumped to r2.
+- 2026-12-07: grades 1–4 mascot retrofit (Codex, reviewed by Claude before/after) — 69 crops painted/cropped mascot-free (-b.webp); 4 decorative scenes with no maths detached. Kept for owner: 1-p4/p047-4 (children standing on shapes), 3-p3/p006-1 (girls carrying weighed bags).
