@@ -1,0 +1,1031 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch11",
+    "order": 11,
+    "title": "Burchaklarni taqqoslash va gradus"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-20-r1",
+      "sequence": 20,
+      "title": "Burchaklarni taqqoslash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p061-nihol",
+          "kind": "image",
+          "src": "matematika-4-p4/p061-nihol.webp",
+          "width": 436,
+          "height": 249
+        },
+        {
+          "id": "p061-soat-ulushlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p061-soat-ulushlari.webp",
+          "width": 934,
+          "height": 325
+        },
+        {
+          "id": "p061-barg-burchaklari",
+          "kind": "image",
+          "src": "matematika-4-p4/p061-barg-burchaklari.webp",
+          "width": 365,
+          "height": 254
+        },
+        {
+          "id": "p061-ikki-sektor",
+          "kind": "image",
+          "src": "matematika-4-p4/p061-ikki-sektor.webp",
+          "width": 188,
+          "height": 255
+        },
+        {
+          "id": "p062-burchaklarni-ustma-ust-qoyish",
+          "kind": "image",
+          "src": "matematika-4-p4/p062-burchaklarni-ustma-ust-qoyish.webp",
+          "width": 248,
+          "height": 377
+        },
+        {
+          "id": "p062-burchak-harflari",
+          "kind": "image",
+          "src": "matematika-4-p4/p062-burchak-harflari.webp",
+          "width": 774,
+          "height": 202
+        },
+        {
+          "id": "p062-zarang-barglari",
+          "kind": "image",
+          "src": "matematika-4-p4/p062-zarang-barglari.webp",
+          "width": 205,
+          "height": 183
+        },
+        {
+          "id": "p062-katakdagi-nuqtalar-va-barg",
+          "kind": "image",
+          "src": "matematika-4-p4/p062-katakdagi-nuqtalar-va-barg.webp",
+          "width": 426,
+          "height": 438
+        },
+        {
+          "id": "p063-pavlovniya-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p063-pavlovniya-kodi.webp",
+          "width": 939,
+          "height": 287
+        }
+      ],
+      "cards": [
+        {
+          "title": "Burchaklarni ustma-ust qo‘yish",
+          "body": "Burchaklarning uchlarini va bir tomonini ustma-ust qo‘ying. Ikkinchi tomonlari ham ustma-ust tushsa, burchaklar teng.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "ustma-ust tushsa, bu burchaklar teng bo‘ladi."
+            }
+          ],
+          "figures": [
+            "p062-burchaklarni-ustma-ust-qoyish",
+            "p061-ikki-sektor"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "a356b8ac957f4f15a33501d26124a275fbad51c59154eeb4b2b7381a846a99ab"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kichik burchak",
+          "body": "Bir burchakning ikkinchi tomoni boshqasining ichida qolsa, ichkaridagi burchak kichik bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "ichiga tushib qolgan burchak kichik bo‘ladi."
+            }
+          ],
+          "figures": [
+            "p061-barg-burchaklari",
+            "p061-nihol",
+            "p062-katakdagi-nuqtalar-va-barg",
+            "p062-zarang-barglari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "a356b8ac957f4f15a33501d26124a275fbad51c59154eeb4b2b7381a846a99ab"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bog‘dagi daraxtlar",
+          "problem": "Olma daraxtlari olchadan 3 marta, nok daraxtlari olchadan 4 marta ko‘p. Jami 80, 81 yoki 78 ta daraxt bor. Qaysi son to‘g‘ri?",
+          "steps": [
+            "Olcha 1 ulush, olma 3 ulush va nok 4 ulush. Jami $1+3+4=8$ ulush.",
+            "Faqat 80 soni 8 ga qoldiqsiz bo‘linadi. $80\\div8=10$.",
+            "10 ta olcha, 30 ta olma va 40 ta nok bor."
+          ],
+          "answer": "80 ta",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Bog‘dagi olma daraxtlari olcha daraxtlaridan 3 marta ko‘p"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "379a8e59c1056daed97a799e74486c877dd696acc82a193b67cce3d02e50f995"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-20-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yuqori qatordagi chapdan uchinchi soat nechta minutni ko‘rsatgan?",
+          "figure": "p061-soat-ulushlari",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘yalgan qism 12 dan 3 gacha. Har oraliq 5 minut, jami 15 minut.",
+            "incorrect": "Yana bir bor qarang: Bo‘yalgan qism 12 dan 3 gacha. Har oraliq 5 minut, jami 15 minut."
+          },
+          "solution": [
+            "Bo‘yalgan qism 12 dan 3 gacha. Har oraliq 5 minut, jami 15 minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Ular soatning qanday ulushini ko‘rsatyapti?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "2a38835be1eafcc60e760128c4901d2f18f2afda202d4f87e5bdaadfc3afe079"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yuqori qatordagi chapdan to‘rtinchi soatda bir soatning qanday qismi bo‘yalgan? Kasrni yozing.",
+          "figure": "p061-soat-ulushlari",
+          "answer": {
+            "type": "number",
+            "value": "1/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{20}{60}=\\frac13$.",
+            "incorrect": "Yana bir bor qarang: Bo‘yalgan qism 20 minut."
+          },
+          "solution": [
+            "Bo‘yalgan qism 20 minut.",
+            "$\\frac{20}{60}=\\frac13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Ular soatning qanday ulushini ko‘rsatyapti?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "2a38835be1eafcc60e760128c4901d2f18f2afda202d4f87e5bdaadfc3afe079"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-20-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda qaysi bargning uchidagi burchak kengroq?",
+          "figure": "p061-barg-burchaklari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chapdagi bargniki"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkalasi teng"
+            },
+            {
+              "id": "o3",
+              "label": "O‘ngdagi bargniki"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ngdagi bargning uchida qora chiziqlar oralig‘i kengroq.",
+            "incorrect": "Yana bir bor qarang: O‘ngdagi bargning uchida qora chiziqlar oralig‘i kengroq."
+          },
+          "solution": [
+            "O‘ngdagi bargning uchida qora chiziqlar oralig‘i kengroq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Qaysi bargning uchidagi burchak kengroq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "2a38835be1eafcc60e760128c4901d2f18f2afda202d4f87e5bdaadfc3afe079"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-20-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Burchaklar harflarini kichigidan kattasiga qarab yozing. Qaysi so‘z chiqadi?",
+          "figure": "p062-burchak-harflari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "MALPE"
+            },
+            {
+              "id": "o2",
+              "label": "MAPLE"
+            },
+            {
+              "id": "o3",
+              "label": "AMPLE"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichigi M. Keyin A, P, L va E keladi.",
+            "incorrect": "Yana bir bor qarang: Eng kichigi M. Keyin A, P, L va E keladi."
+          },
+          "solution": [
+            "Eng kichigi M. Keyin A, P, L va E keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "Harflarni burchaklar kattaliklarining o‘sishi tartibida joylashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "a356b8ac957f4f15a33501d26124a275fbad51c59154eeb4b2b7381a846a99ab"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-20-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 338 soniga 8 va 45 sonlari ko‘paytmasini qo‘shing.",
+          "answer": {
+            "type": "number",
+            "value": "5698"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5338+360=5698$.",
+            "incorrect": "Yana bir bor qarang: $8\\times45=360$."
+          },
+          "solution": [
+            "$8\\times45=360$.",
+            "$5338+360=5698$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "5338 soni bilan 8 va 45 sonlari ko‘paytmasining yig‘indisi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "379a8e59c1056daed97a799e74486c877dd696acc82a193b67cce3d02e50f995"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-20-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir qatorda 27 ta daraxt bor. Archa chap chetda, qarag‘ay o‘rtada. Ularning orasida nechta daraxt bor?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chap tomondagi 13 daraxtdan archani ayiring. $13-1=12$.",
+            "incorrect": "Yana bir bor qarang: Qarag‘ayning har ikki tomonida $(27-1)\\div2=13$ ta daraxt bor."
+          },
+          "solution": [
+            "Qarag‘ayning har ikki tomonida $(27-1)\\div2=13$ ta daraxt bor.",
+            "Chap tomondagi 13 daraxtdan archani ayiring. $13-1=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Archa bilan qarag‘ay orasida nechta daraxt bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "379a8e59c1056daed97a799e74486c877dd696acc82a193b67cce3d02e50f995"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-20-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ifodalarni hisoblang. Jadvaldagi sonlar tartibida harflarni o‘qing. Qaysi daraxt nomi chiqadi?",
+          "figure": "p063-pavlovniya-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "PAVLINOVYA"
+            },
+            {
+              "id": "o2",
+              "label": "PAVLOVNIYA"
+            },
+            {
+              "id": "o3",
+              "label": "PAVLOVINYA"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 8 508 P, 1 285 A, 9 110 V, 2 L, 920 O, 9 110 V, 4 378 N, 8 000 I, 2 035 Y, 1 285 A.",
+            "incorrect": "Yana bir bor qarang: 8 508 P, 1 285 A, 9 110 V, 2 L, 920 O, 9 110 V, 4 378 N, 8 000 I, 2 035 Y, 1 285 A."
+          },
+          "solution": [
+            "8 508 P, 1 285 A, 9 110 V, 2 L, 920 O, 9 110 V, 4 378 N, 8 000 I, 2 035 Y, 1 285 A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Eng tez o‘sadigan daraxtlardan birining nomini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "379a8e59c1056daed97a799e74486c877dd696acc82a193b67cce3d02e50f995"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            61,
+            62,
+            63
+          ],
+          "page_text_sha256": [
+            "2a38835be1eafcc60e760128c4901d2f18f2afda202d4f87e5bdaadfc3afe079",
+            "a356b8ac957f4f15a33501d26124a275fbad51c59154eeb4b2b7381a846a99ab",
+            "379a8e59c1056daed97a799e74486c877dd696acc82a193b67cce3d02e50f995"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-21-r1",
+      "sequence": 21,
+      "title": "Burchakning gradus o‘lchovi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p064-globus-va-kitoblar",
+          "kind": "image",
+          "src": "matematika-4-p4/p064-globus-va-kitoblar.webp",
+          "width": 437,
+          "height": 248
+        },
+        {
+          "id": "p064-kesma-birligi",
+          "kind": "image",
+          "src": "matematika-4-p4/p064-kesma-birligi.webp",
+          "width": 922,
+          "height": 82
+        },
+        {
+          "id": "p064-uch-xil-olchov",
+          "kind": "image",
+          "src": "matematika-4-p4/p064-uch-xil-olchov.webp",
+          "width": 741,
+          "height": 184
+        },
+        {
+          "id": "p064-tort-burchak-turi",
+          "kind": "image",
+          "src": "matematika-4-p4/p064-tort-burchak-turi.webp",
+          "width": 900,
+          "height": 169
+        },
+        {
+          "id": "p064-yoyiq-burchak",
+          "kind": "image",
+          "src": "matematika-4-p4/p064-yoyiq-burchak.webp",
+          "width": 226,
+          "height": 78
+        },
+        {
+          "id": "p065-teng-burchak-ulushlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p065-teng-burchak-ulushlari.webp",
+          "width": 363,
+          "height": 378
+        },
+        {
+          "id": "p065-togri-va-yoyiq-burchak",
+          "kind": "image",
+          "src": "matematika-4-p4/p065-togri-va-yoyiq-burchak.webp",
+          "width": 489,
+          "height": 208
+        },
+        {
+          "id": "p065-mesopotamiya-taqvimi",
+          "kind": "image",
+          "src": "matematika-4-p4/p065-mesopotamiya-taqvimi.webp",
+          "width": 352,
+          "height": 354
+        },
+        {
+          "id": "p066-vavilon-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p066-vavilon-kodi.webp",
+          "width": 791,
+          "height": 120
+        },
+        {
+          "id": "p066-kesishuvchi-chiziqlar",
+          "kind": "image",
+          "src": "matematika-4-p4/p066-kesishuvchi-chiziqlar.webp",
+          "width": 254,
+          "height": 238
+        }
+      ],
+      "cards": [
+        {
+          "title": "Gradus",
+          "body": "Burchakni gradusda o‘lchaymiz. To‘g‘ri burchak $90^\\circ$ ga teng.",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "To‘g‘ri burchak 90° ni tashkil etadi."
+            }
+          ],
+          "figures": [
+            "p065-teng-burchak-ulushlari",
+            "p065-togri-va-yoyiq-burchak",
+            "p064-globus-va-kitoblar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "3c998a204beeebabe094361dee02bd7004c06677a584c5011fa0d050fa4b3803"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yoyiq burchak",
+          "body": "Tomonlari bir to‘g‘ri chiziq hosil qilsa, burchak yoyiq bo‘ladi. U $180^\\circ$ ga teng.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Tomonlari to‘g‘ri chiziq hosil qiladigan burchak yoyiq burchak deb ataladi."
+            }
+          ],
+          "figure": "p064-yoyiq-burchak",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "3f6b8ec0ffe507f58549468b4267f4c07d42e6eef499e7168b67b609cc761ded"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir oyga mos burchak",
+          "problem": "Doira $360^\\circ$. Uni 12 oy uchun teng bo‘lsak, bir oyga necha gradus to‘g‘ri keladi?",
+          "steps": [
+            "$360\\div12=30$."
+          ],
+          "answer": "$30^\\circ$",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "1 oy necha gradusni tashkil etadi?"
+            }
+          ],
+          "figure": "p065-mesopotamiya-taqvimi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "3c998a204beeebabe094361dee02bd7004c06677a584c5011fa0d050fa4b3803"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-21-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Chizmada $a$ kesmasiga $e$ kesmasidan nechta sig‘adi?",
+          "figure": "p064-kesma-birligi",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $e$ bir bo‘lakka teng. $a$ da 12 ta bir xil bo‘lak bor.",
+            "incorrect": "Yana bir bor qarang: $e$ bir bo‘lakka teng. $a$ da 12 ta bir xil bo‘lak bor."
+          },
+          "solution": [
+            "$e$ bir bo‘lakka teng. $a$ da 12 ta bir xil bo‘lak bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Rasmdagi a kesmada nechta e kesma borligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "3f6b8ec0ffe507f58549468b4267f4c07d42e6eef499e7168b67b609cc761ded"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-21-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Shaklni $b$ o‘lchovi bilan o‘lchang. Nechta uchburchak bor?",
+          "figure": "p064-uch-xil-olchov",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har birida 2 tadan uchburchak. $2\\times8\\times2=32$.",
+            "incorrect": "Yana bir bor qarang: Ikki qatorda 8 tadan to‘g‘ri to‘rtburchak bor."
+          },
+          "solution": [
+            "Ikki qatorda 8 tadan to‘g‘ri to‘rtburchak bor.",
+            "Har birida 2 tadan uchburchak. $2\\times8\\times2=32$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Bu shaklda nechta a, b va с o‘lchovlar borligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "3f6b8ec0ffe507f58549468b4267f4c07d42e6eef499e7168b67b609cc761ded"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-21-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "A, B, C va D burchaklardan qaysi biri o‘tkir?",
+          "figure": "p064-tort-burchak-turi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "A"
+            },
+            {
+              "id": "o2",
+              "label": "D"
+            },
+            {
+              "id": "o3",
+              "label": "B"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! B burchak $90^\\circ$ dan kichik.",
+            "incorrect": "Yana bir bor qarang: B burchak $90^\\circ$ dan kichik."
+          },
+          "solution": [
+            "B burchak $90^\\circ$ dan kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "qaysi biri o‘tkir, qaysi biri o‘tmas?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "3f6b8ec0ffe507f58549468b4267f4c07d42e6eef499e7168b67b609cc761ded"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-21-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Soatning sekund mili bir minutda necha gradusga buriladi?",
+          "answer": {
+            "type": "number",
+            "value": "360"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir minutda sekund mili butun doira chizadi. To‘liq aylanish $360^\\circ$.",
+            "incorrect": "Yana bir bor qarang: Bir minutda sekund mili butun doira chizadi. To‘liq aylanish $360^\\circ$."
+          },
+          "solution": [
+            "Bir minutda sekund mili butun doira chizadi. To‘liq aylanish $360^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Soatning sekund mili bir minutda necha gradusga buriladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "3c998a204beeebabe094361dee02bd7004c06677a584c5011fa0d050fa4b3803"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-21-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Har bir amal natijasiga mos harfni o‘qing. Avval qavs ichini, keyin qavsdan tashqarini hisoblang. Qanday shahar nomi chiqadi?",
+          "figure": "p066-vavilon-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "VAVILON"
+            },
+            {
+              "id": "o2",
+              "label": "VAVILNO"
+            },
+            {
+              "id": "o3",
+              "label": "VAVLEON"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingi natijalar 17 500 I, 70 L, 112 O, 182 N.",
+            "incorrect": "Yana bir bor qarang: Qavs ichida 22 750 V, 22 500 A, 250 V."
+          },
+          "solution": [
+            "Qavs ichida 22 750 V, 22 500 A, 250 V.",
+            "Keyingi natijalar 17 500 I, 70 L, 112 O, 182 N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Qadimgi Mesopotamiya davlati poytaxtining nomini bilib oling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "c61e2134e2152c2ac629f81813f4c3de95776dbaca302c21a540887cc9c3a62e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-21-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki qishloq orasida 75 km bor. Ikki yo‘lovchi bir-biriga qarab soatiga 7 km va 8 km yuradi. 2 soatdan keyin ular orasida necha kilometr qoladi?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 soatdan so‘ng $75-2\\times15=45$ km qoladi.",
+            "incorrect": "Yana bir bor qarang: Ular bir soatda $7+8=15$ km yaqinlashadi."
+          },
+          "solution": [
+            "Ular bir soatda $7+8=15$ km yaqinlashadi.",
+            "2 soatdan so‘ng $75-2\\times15=45$ km qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Ular tushgacha 2 soat yurishdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "c61e2134e2152c2ac629f81813f4c3de95776dbaca302c21a540887cc9c3a62e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-21-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yo‘lovchilar orasida 45 km qoldi. Ular har soatda 15 km yaqinlashadi. Uchrashishlariga yana necha soat bor?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45\\div15=3$ soat.",
+            "incorrect": "Yana bir bor qarang: $45\\div15=3$ soat."
+          },
+          "solution": [
+            "$45\\div15=3$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Bunga qancha vaqt ketadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "c61e2134e2152c2ac629f81813f4c3de95776dbaca302c21a540887cc9c3a62e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-21-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Chizmada $\\angle MAD$ qaysi turga kiradi?",
+          "figure": "p066-kesishuvchi-chiziqlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘tkir burchak"
+            },
+            {
+              "id": "o2",
+              "label": "To‘g‘ri burchak"
+            },
+            {
+              "id": "o3",
+              "label": "O‘tmas burchak"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle MAD$ $90^\\circ$ dan kichik.",
+            "incorrect": "Yana bir bor qarang: $\\angle MAD$ $90^\\circ$ dan kichik."
+          },
+          "solution": [
+            "$\\angle MAD$ $90^\\circ$ dan kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Har bir burchak turini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "c61e2134e2152c2ac629f81813f4c3de95776dbaca302c21a540887cc9c3a62e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            64,
+            65,
+            66
+          ],
+          "page_text_sha256": [
+            "3f6b8ec0ffe507f58549468b4267f4c07d42e6eef499e7168b67b609cc761ded",
+            "3c998a204beeebabe094361dee02bd7004c06677a584c5011fa0d050fa4b3803",
+            "c61e2134e2152c2ac629f81813f4c3de95776dbaca302c21a540887cc9c3a62e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

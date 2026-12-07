@@ -1,0 +1,1146 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch08",
+    "order": 8,
+    "title": "Doira va silindr"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-14-r1",
+      "sequence": 14,
+      "title": "Doira va silindr",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p044-suv-quvurlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p044-suv-quvurlari.webp",
+          "width": 426,
+          "height": 283
+        },
+        {
+          "id": "p044-quvurdan-oqayotgan-suv",
+          "kind": "image",
+          "src": "matematika-4-p4/p044-quvurdan-oqayotgan-suv.webp",
+          "width": 211,
+          "height": 159
+        },
+        {
+          "id": "p044-quvur-shakllari",
+          "kind": "image",
+          "src": "matematika-4-p4/p044-quvur-shakllari.webp",
+          "width": 321,
+          "height": 179
+        },
+        {
+          "id": "p044-ipdagi-togri-tortburchak",
+          "kind": "image",
+          "src": "matematika-4-p4/p044-ipdagi-togri-tortburchak.webp",
+          "width": 95,
+          "height": 363
+        },
+        {
+          "id": "p045-silindr",
+          "kind": "image",
+          "src": "matematika-4-p4/p045-silindr.webp",
+          "width": 133,
+          "height": 147
+        },
+        {
+          "id": "p045-silindrga-oxshash-buyumlar",
+          "kind": "image",
+          "src": "matematika-4-p4/p045-silindrga-oxshash-buyumlar.webp",
+          "width": 906,
+          "height": 181
+        },
+        {
+          "id": "p045-silindrning-katakli-asosi",
+          "kind": "image",
+          "src": "matematika-4-p4/p045-silindrning-katakli-asosi.webp",
+          "width": 172,
+          "height": 177
+        },
+        {
+          "id": "p045-ayirmalar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p045-ayirmalar-jadvali.webp",
+          "width": 932,
+          "height": 252
+        },
+        {
+          "id": "p046-uch-hovuzga-quvurlar",
+          "kind": "image",
+          "src": "matematika-4-p4/p046-uch-hovuzga-quvurlar.webp",
+          "width": 430,
+          "height": 247
+        },
+        {
+          "id": "p046-kilindros-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p046-kilindros-kodi.webp",
+          "width": 645,
+          "height": 106
+        },
+        {
+          "id": "p046-ikki-quvur-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p046-ikki-quvur-jadvali.webp",
+          "width": 810,
+          "height": 130
+        }
+      ],
+      "cards": [
+        {
+          "title": "Silindr qanday hosil bo‘ladi?",
+          "body": "To‘g‘ri to‘rtburchakni bir tomoni atrofida aylantirsangiz, silindr hosil bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "aylanishidan hosil bo‘lgan geometrik shakl silindr deb ataladi."
+            }
+          ],
+          "figures": [
+            "p044-ipdagi-togri-tortburchak",
+            "p045-silindr",
+            "p044-suv-quvurlari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "5eb8afc50f704966def6c1c4e4f4126b3ebe0a8709683e787c3ea0c779334f37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Silindr asosi",
+          "body": "Silindrni asosi bilan qog‘ozga qo‘ying. Asos atrofiga chizilgan chiziq aylana bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "silindr asosining atrofi bo‘ylab qalam bilan"
+            }
+          ],
+          "figures": [
+            "p045-silindrga-oxshash-buyumlar",
+            "p045-silindrning-katakli-asosi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "5eb8afc50f704966def6c1c4e4f4126b3ebe0a8709683e787c3ea0c779334f37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Hovuzni to‘ldirish",
+          "problem": "Quvur 4 soatda 288 litr suv beradi. Shu tezlikda 18 m³ li hovuz necha soatda to‘ladi?",
+          "steps": [
+            "Bir soatda $288\\div4=72$ litr oqadi.",
+            "$18$ m³ = 18 000 litr. $18000\\div72=250$ soat."
+          ],
+          "answer": "250 soat",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "4 soatda quvurdan 288 I suv oqib tushadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "5eb8afc50f704966def6c1c4e4f4126b3ebe0a8709683e787c3ea0c779334f37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi qaysi quvur silindrga o‘xshaydi?",
+          "figure": "p044-quvur-shakllari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chap chetdagi"
+            },
+            {
+              "id": "o2",
+              "label": "Chapdan ikkinchisi"
+            },
+            {
+              "id": "o3",
+              "label": "O‘ng chetdagi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ng chetdagi quvurning kesimi dumaloq.",
+            "incorrect": "Yana bir bor qarang: O‘ng chetdagi quvurning kesimi dumaloq."
+          },
+          "solution": [
+            "O‘ng chetdagi quvurning kesimi dumaloq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Bu quvurlardan qaysi biri silindrga o‘xshaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "d3e34ce296e3f0480c74fb5b4e9f78d40783d761d13bc88aa57f1d13cbdd4766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Quvurdan 7 minutda 42 litr suv oqadi. 20 minutda necha litr oqadi?",
+          "figure": "p044-quvurdan-oqayotgan-suv",
+          "answer": {
+            "type": "number",
+            "value": "120"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6\\times20=120$ litr.",
+            "incorrect": "Yana bir bor qarang: Bir minutda $42\\div7=6$ litr."
+          },
+          "solution": [
+            "Bir minutda $42\\div7=6$ litr.",
+            "$6\\times20=120$ litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Quvurdan 7 minutda 42 litr suv oqib tushadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "d3e34ce296e3f0480c74fb5b4e9f78d40783d761d13bc88aa57f1d13cbdd4766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "O‘ng ustunning pastki ayirmasini hisoblang.",
+          "figure": "p045-ayirmalar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "529339"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma $529337+2=529339$ bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Boshlang‘ich ayirma 529 337. Kamayuvchi 1 taga ortgan, ayiriluvchi 1 taga kamaygan."
+          },
+          "solution": [
+            "Boshlang‘ich ayirma 529 337. Kamayuvchi 1 taga ortgan, ayiriluvchi 1 taga kamaygan.",
+            "Ayirma $529337+2=529339$ bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "529337 ekanini bilgan holda, quyidagilarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "5eb8afc50f704966def6c1c4e4f4126b3ebe0a8709683e787c3ea0c779334f37"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hovuzga 420 litr suv quyildi. So‘ng 760 litr olindi. 1 190 litr suv qoldi. Dastlab necha litr suv bor edi?",
+          "answer": {
+            "type": "number",
+            "value": "1530"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘ng $1950-420=1530$ litr.",
+            "incorrect": "Yana bir bor qarang: Ortga qarab hisoblang. Avval $1190+760=1950$ litr."
+          },
+          "solution": [
+            "Ortga qarab hisoblang. Avval $1190+760=1950$ litr.",
+            "So‘ng $1950-420=1530$ litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Dastlab hovuzda qancha suv bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "56bc1611832c44c8a7fd643162d632e4c44f2fd330222f542d58f7afb3427d2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ingichka tarmoqdan suvning $\\frac{1}{3}$ qismi, yo‘g‘on tarmoqdan $\\frac{2}{3}$ qismi oqadi. Jami 2 700 litr suvdan A hovuziga necha litr tushadi?",
+          "figure": "p046-uch-hovuzga-quvurlar",
+          "answer": {
+            "type": "number",
+            "value": "300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! A ga shuning uchdan biri, $900\\div3=300$ litr tushadi.",
+            "incorrect": "Yana bir bor qarang: Chapdagi tarmoqqa $2700\\div3=900$ litr keladi."
+          },
+          "solution": [
+            "Chapdagi tarmoqqa $2700\\div3=900$ litr keladi.",
+            "A ga shuning uchdan biri, $900\\div3=300$ litr tushadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Uchala hovuzga jami 2700 I suv kelgan bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "56bc1611832c44c8a7fd643162d632e4c44f2fd330222f542d58f7afb3427d2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ingichka tarmoqdan suvning $\\frac{1}{3}$ qismi, yo‘g‘on tarmoqdan $\\frac{2}{3}$ qismi oqadi. 2 700 litr suvdan B hovuziga necha litr tushadi?",
+          "figure": "p046-uch-hovuzga-quvurlar",
+          "answer": {
+            "type": "number",
+            "value": "1200"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ng tarmoqdan $1800\\div3=600$ litr keladi. Jami 1 200 litr.",
+            "incorrect": "Yana bir bor qarang: Chap tarmoqdan $900\\div3\\times2=600$ litr keladi."
+          },
+          "solution": [
+            "Chap tarmoqdan $900\\div3\\times2=600$ litr keladi.",
+            "O‘ng tarmoqdan $1800\\div3=600$ litr keladi. Jami 1 200 litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Uchala hovuzga jami 2700 I suv kelgan bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "56bc1611832c44c8a7fd643162d632e4c44f2fd330222f542d58f7afb3427d2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Har bir amal natijasiga mos harfni jadvaldan oling. Qanday so‘z chiqadi?",
+          "figure": "p046-kilindros-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "QO‘L"
+            },
+            {
+              "id": "o2",
+              "label": "O‘Q"
+            },
+            {
+              "id": "o3",
+              "label": "EL"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $375011+4946130=5321141$. Bu Q.",
+            "incorrect": "Yana bir bor qarang: $5234\\times945=4946130$. Bu O‘."
+          },
+          "solution": [
+            "$5234\\times945=4946130$. Bu O‘.",
+            "$375011+4946130=5321141$. Bu Q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "qadimgi yunon tilidagi “kilindros” so‘zidan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "56bc1611832c44c8a7fd643162d632e4c44f2fd330222f542d58f7afb3427d2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "I quvur soatiga 100 litr suv beradi. II quvur soatiga undan 10 litr ko‘proq suv beradi. Jadvalning II quvur qatoriga 5 soatlik miqdorni yozing. Necha litr?",
+          "figure": "p046-ikki-quvur-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "550"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $110\\times5=550$ litr.",
+            "incorrect": "Yana bir bor qarang: II quvur bir soatda $100+10=110$ litr suv beradi."
+          },
+          "solution": [
+            "II quvur bir soatda $100+10=110$ litr suv beradi.",
+            "$110\\times5=550$ litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "5 soatdan keyin hovuzga qancha suv oqib tushadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "56bc1611832c44c8a7fd643162d632e4c44f2fd330222f542d58f7afb3427d2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-14-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir soatda I quvurdan 100 litr, II quvurdan 110 litr suv oqadi. Ikkalasi 5 soatda jami necha litr suv beradi?",
+          "answer": {
+            "type": "number",
+            "value": "1050"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $210\\times5=1050$ litr.",
+            "incorrect": "Yana bir bor qarang: Bir soatda $100+110=210$ litr."
+          },
+          "solution": [
+            "Bir soatda $100+110=210$ litr.",
+            "$210\\times5=1050$ litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "5 soatdan keyin hovuzga qancha suv oqib tushadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "56bc1611832c44c8a7fd643162d632e4c44f2fd330222f542d58f7afb3427d2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            44,
+            45,
+            46
+          ],
+          "page_text_sha256": [
+            "d3e34ce296e3f0480c74fb5b4e9f78d40783d761d13bc88aa57f1d13cbdd4766",
+            "5eb8afc50f704966def6c1c4e4f4126b3ebe0a8709683e787c3ea0c779334f37",
+            "56bc1611832c44c8a7fd643162d632e4c44f2fd330222f542d58f7afb3427d2f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-15-r1",
+      "sequence": 15,
+      "title": "Silindr va uning yoyilmasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p047-memor-maketi",
+          "kind": "image",
+          "src": "matematika-4-p4/p047-memor-maketi.webp",
+          "width": 434,
+          "height": 287
+        },
+        {
+          "id": "p047-sayyohlar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p047-sayyohlar-jadvali.webp",
+          "width": 898,
+          "height": 275
+        },
+        {
+          "id": "p048-silindr-yoyilmasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p048-silindr-yoyilmasi.webp",
+          "width": 712,
+          "height": 231
+        },
+        {
+          "id": "p048-ovozlar-sxemasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p048-ovozlar-sxemasi.webp",
+          "width": 824,
+          "height": 284
+        },
+        {
+          "id": "p049-besh-soat",
+          "kind": "image",
+          "src": "matematika-4-p4/p049-besh-soat.webp",
+          "width": 891,
+          "height": 165
+        },
+        {
+          "id": "p049-rotonda",
+          "kind": "image",
+          "src": "matematika-4-p4/p049-rotonda.webp",
+          "width": 307,
+          "height": 258
+        },
+        {
+          "id": "p049-rotonda-avvalgi-amallar",
+          "kind": "image",
+          "src": "matematika-4-p4/p049-rotonda-avvalgi-amallar.webp",
+          "width": 517,
+          "height": 138
+        },
+        {
+          "id": "p049-rotonda-sonlar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p049-rotonda-sonlar-jadvali.webp",
+          "width": 896,
+          "height": 69
+        },
+        {
+          "id": "p049-registon",
+          "kind": "image",
+          "src": "matematika-4-p4/p049-registon.webp",
+          "width": 361,
+          "height": 232
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yoyilmaning qismlari",
+          "body": "Silindr yoyilmasida ikkita bir xil doira va bitta to‘g‘ri to‘rtburchak bor. Doiralar asoslar bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Silindrning yoyilmasi yon sirt - to‘g‘ri to‘rtburchak va ikki asos - bir xil doiradan iborat."
+            }
+          ],
+          "figures": [
+            "p048-silindr-yoyilmasi",
+            "p047-memor-maketi",
+            "p049-rotonda",
+            "p049-rotonda-avvalgi-amallar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b44d59b70cda949261cd986da534d5d21b8a0141d1dfd0697fa6a5320bb03057"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ip bilan o‘lchash",
+          "body": "Ipni aylana ustiga yotqizing. Ortib qolganini kesing. Ip uzunligi aylana uzunligiga teng bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ipni aylana chizig‘i ustiga ustma-ust joylashtirib chiqib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b44d59b70cda949261cd986da534d5d21b8a0141d1dfd0697fa6a5320bb03057"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yon sirt yuzi",
+          "problem": "Silindr yon sirtining yoyilmasi 18 cm uzunlikdagi to‘g‘ri to‘rtburchak. Perimetri 60 cm. Yon sirtning yuzi qancha?",
+          "steps": [
+            "Ikki qo‘shni tomonning yig‘indisi $60\\div2=30$ cm.",
+            "Eni $30-18=12$ cm. Yuzi $18\\times12=216$ cm²."
+          ],
+          "answer": "216 cm²",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Bu to‘g‘ri to‘rtburchakning bo‘yi 18 cm, perimetri 60 cm."
+            }
+          ],
+          "figure": "p048-silindr-yoyilmasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b44d59b70cda949261cd986da534d5d21b8a0141d1dfd0697fa6a5320bb03057"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-15-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "7-sentabr kuni Piza minorasiga necha nafar sayyoh kelgan?",
+          "figure": "p047-sayyohlar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "295"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Minora qatoridan 7.09 ustunini toping. Unda 295 yozilgan.",
+            "incorrect": "Yana bir bor qarang: Minora qatoridan 7.09 ustunini toping. Unda 295 yozilgan."
+          },
+          "solution": [
+            "Minora qatoridan 7.09 ustunini toping. Unda 295 yozilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "7-sentabr kuni Piza minorasiga necha nafar sayyoh kelgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "0ec18db202d9ca864772227fe1a357456b97dd3ad22e9200569d0f16491c521b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Avgustning ikki kunida Kolizeyga jami necha nafar sayyoh kelgan?",
+          "figure": "p047-sayyohlar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "29730"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16510+13220=29730$.",
+            "incorrect": "Yana bir bor qarang: $16510+13220=29730$."
+          },
+          "solution": [
+            "$16510+13220=29730$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Avgustning ikki kunida Kolizeyga necha nafar sayyoh kelgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "0ec18db202d9ca864772227fe1a357456b97dd3ad22e9200569d0f16491c521b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvaldagi to‘rt kunda Piza minorasiga kuniga o‘rtacha nechta sayyoh kelgan? Qoldiqni tashlab yuboring.",
+          "figure": "p047-sayyohlar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "311"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 247 ni 4 ga bo‘lganda 311 chiqadi va 3 ortadi.",
+            "incorrect": "Yana bir bor qarang: $320+315+317+295=1247$."
+          },
+          "solution": [
+            "$320+315+317+295=1247$.",
+            "1 247 ni 4 ga bo‘lganda 311 chiqadi va 3 ortadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Qoldiqni tashlab yuborish mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "0ec18db202d9ca864772227fe1a357456b97dd3ad22e9200569d0f16491c521b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qog‘oz o‘rami, ochiq stakan va plastilin modelidan qaysi biri to‘liq silindrga mos keladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ochiq stakan"
+            },
+            {
+              "id": "o2",
+              "label": "Plastilin modeli"
+            },
+            {
+              "id": "o3",
+              "label": "Qog‘oz o‘rami"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Plastilin modelida ikkita doira asos ham, yon sirt ham bor.",
+            "incorrect": "Yana bir bor qarang: Plastilin modelida ikkita doira asos ham, yon sirt ham bor."
+          },
+          "solution": [
+            "Plastilin modelida ikkita doira asos ham, yon sirt ham bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Aziza esa silindrni plastilindan yasadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "0ec18db202d9ca864772227fe1a357456b97dd3ad22e9200569d0f16491c521b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemadagi uchta taomga jami nechta ovoz berilgan?",
+          "figure": "p048-ovozlar-sxemasi",
+          "answer": {
+            "type": "number",
+            "value": "13523"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $2389+7167+3967=13523$ ta.",
+            "incorrect": "Yana bir bor qarang: Spagetti 2 389 ta. Pitsa $2389\\times3=7167$ ta."
+          },
+          "solution": [
+            "Spagetti 2 389 ta. Pitsa $2389\\times3=7167$ ta.",
+            "Muzqaymoq $2389+1578=3967$ ta.",
+            "Jami $2389+7167+3967=13523$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Masalani sxema bo‘yicha yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b44d59b70cda949261cd986da534d5d21b8a0141d1dfd0697fa6a5320bb03057"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Chap chetdagi soat nechani ko‘rsatmoqda?",
+          "figure": "p049-besh-soat",
+          "options": [
+            {
+              "id": "o1",
+              "label": "03:00"
+            },
+            {
+              "id": "o2",
+              "label": "12:15"
+            },
+            {
+              "id": "o3",
+              "label": "12:30"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uzun mil 3 da. Bu 15 minut. Kalta mil 12 dan sal o‘tgan.",
+            "incorrect": "Yana bir bor qarang: Uzun mil 3 da. Bu 15 minut. Kalta mil 12 dan sal o‘tgan."
+          },
+          "solution": [
+            "Uzun mil 3 da. Bu 15 minut. Kalta mil 12 dan sal o‘tgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Bu soatlar qaysi vaqtni ko‘rsatmoqda?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "5c73b0fe289c8d9019f000d1b06b377ae21fc85db726ca96c491e3ec72bf78b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "1 dan keyin 30 ta nol yozilgan sondan 27 ni ayiring. Natijadagi raqamlar yig‘indisi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "262"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28\\times9+7+3=262$.",
+            "incorrect": "Yana bir bor qarang: Natija 28 ta 9 dan va oxirida 73 dan iborat."
+          },
+          "solution": [
+            "Natija 28 ta 9 dan va oxirida 73 dan iborat.",
+            "$28\\times9+7+3=262$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "100 ... 0 (30 ta nol) sonidan 27 soni ayirildi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "5c73b0fe289c8d9019f000d1b06b377ae21fc85db726ca96c491e3ec72bf78b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$623+347$ (A), $700-187$ (O), $903-335$ (D), $78\\times9$ (R), $2784\\div3$ (N), $832\\div4$ (T). Jadval bo‘yicha qanday so‘z chiqadi?",
+          "figure": "p049-rotonda-sonlar-jadvali",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ROTONDA"
+            },
+            {
+              "id": "o2",
+              "label": "ROTODNA"
+            },
+            {
+              "id": "o3",
+              "label": "ROTONAD"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 702 R, 513 O, 208 T, 513 O, 928 N, 568 D, 970 A.",
+            "incorrect": "Yana bir bor qarang: 702 R, 513 O, 208 T, 513 O, 928 N, 568 D, 970 A."
+          },
+          "solution": [
+            "702 R, 513 O, 208 T, 513 O, 928 N, 568 D, 970 A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "gumbaz ishlangan me‘moriy inshoot qanday ataladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "5c73b0fe289c8d9019f000d1b06b377ae21fc85db726ca96c491e3ec72bf78b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-15-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sayyohlar Ulug‘bek madrasasida 105 minut bo‘ldilar. Sherdorda 15 minut ko‘proq, Tillakorida Sherdordan 20 minut ko‘proq bo‘ldilar. Jami necha minut?",
+          "figure": "p049-registon",
+          "answer": {
+            "type": "number",
+            "value": "365"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $105+120+140=365$ minut.",
+            "incorrect": "Yana bir bor qarang: Sherdorda $105+15=120$ minut. Tillakorida $120+20=140$ minut."
+          },
+          "solution": [
+            "Sherdorda $105+15=120$ minut. Tillakorida $120+20=140$ minut.",
+            "$105+120+140=365$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Sayyohlar Registon maydonida qancha vaqt bo‘lishgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "5c73b0fe289c8d9019f000d1b06b377ae21fc85db726ca96c491e3ec72bf78b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            47,
+            48,
+            49
+          ],
+          "page_text_sha256": [
+            "0ec18db202d9ca864772227fe1a357456b97dd3ad22e9200569d0f16491c521b",
+            "b44d59b70cda949261cd986da534d5d21b8a0141d1dfd0697fa6a5320bb03057",
+            "5c73b0fe289c8d9019f000d1b06b377ae21fc85db726ca96c491e3ec72bf78b7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
