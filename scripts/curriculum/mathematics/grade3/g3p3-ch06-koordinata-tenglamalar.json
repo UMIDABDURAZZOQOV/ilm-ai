@@ -1135,6 +1135,631 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-41-r1",
+      "sequence": 41,
+      "title": "O‘qli simmetriya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p118-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p118-1.webp",
+          "width": 973,
+          "height": 207
+        },
+        {
+          "id": "p118-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p118-2.webp",
+          "width": 245,
+          "height": 234
+        },
+        {
+          "id": "p119-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p119-1.webp",
+          "width": 895,
+          "height": 178
+        },
+        {
+          "id": "p119-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p119-2.webp",
+          "width": 828,
+          "height": 229
+        },
+        {
+          "id": "p120-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p120-1.webp",
+          "width": 921,
+          "height": 312
+        },
+        {
+          "id": "p120-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p120-2.webp",
+          "width": 940,
+          "height": 223
+        }
+      ],
+      "cards": [
+        {
+          "title": "Simmetrik shakl",
+          "body": "Shaklning yarmi biror o‘qqa nisbatan uning ikkinchi yarmi bilan to‘liq ustma-ust tushsa, bunday shakl simmetrik shakl deb ataladi.\n\nBu o‘q esa simmetriya o‘qi deb ataladi. Masalan, barg o‘rtasidagi tomir — simmetriya o‘qi.",
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "simmetriya o‘qi deb ataladi"
+            }
+          ],
+          "figures": [
+            "p118-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "a55e587805e4f55d87b3ab63c07b7f669a6c72cb58e98c1b5a91e77f0cc8b4e1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tabiatdagi simmetriya",
+          "body": "Kapalak, ko‘za, meduza, qor parchasi — simmetrik shakllar: har birini bir o‘q bo‘ylab buklasak, yarmlari ustma-ust tushadi.\n\nChapdan o‘ngga ham, o‘ngdan chapga ham bir xil o‘qiladigan son ham “simmetrik” son deyiladi: 16761, 252, 1771.",
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "shakllarni simmetrik deyish mumkin"
+            }
+          ],
+          "figures": [
+            "p118-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "a55e587805e4f55d87b3ab63c07b7f669a6c72cb58e98c1b5a91e77f0cc8b4e1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Vitraj shishalari",
+          "problem": "Vitraj uchun 256 bo‘lak qizil, 126 bo‘lak yashil, yashildan 3 marta ko‘p ko‘k va yashildan 6 marta ko‘p oq shisha tayyorlandi. Jami nechta bo‘lak?",
+          "steps": [
+            "Ko‘k: $126 \\cdot 3 = 378$; oq: $126 \\cdot 6 = 756$.",
+            "Jami: $256 + 126 + 378 + 756 = 1516$."
+          ],
+          "answer": "1516 bo‘lak",
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "Vitraj uchun jami necha bo‘lak shisha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Simmetrik misollar",
+          "problem": "Hisoblang: $380 \\cdot 830$; $308 \\cdot 803$; $538880 : 40$; $925 \\cdot 63 + 63 \\cdot 925$.",
+          "steps": [
+            "$380 \\cdot 830 = 315400$; $308 \\cdot 803 = 247324$.",
+            "$538880 : 40 = 13472$; $925 \\cdot 63 = 58275$, $58275 + 58275 = 116550$."
+          ],
+          "answer": "315 400; 247 324; 13 472; 116 550",
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "Bu misollarning qaysilarini simmetrik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-41-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi kvadratning nechta simmetriya o‘qi bor?",
+          "figure": "p119-1",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yana ikkitasi — diagonallar. Jami 4 ta.",
+            "incorrect": "Yana bir bor qarang: Ikkita o‘q qarama-qarshi tomonlar o‘rtalaridan o‘tadi."
+          },
+          "solution": [
+            "Ikkita o‘q qarama-qarshi tomonlar o‘rtalaridan o‘tadi.",
+            "Yana ikkitasi — diagonallar. Jami 4 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "nechtadan simmetriya o‘qi bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi muntazam oltiburchakning nechta simmetriya o‘qi bor?",
+          "figure": "p119-1",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 3 ta o‘q qarama-qarshi tomonlar o‘rtalaridan o‘tadi. Jami 6 ta.",
+            "incorrect": "Yana bir bor qarang: 3 ta o‘q qarama-qarshi uchlardan o‘tadi."
+          },
+          "solution": [
+            "3 ta o‘q qarama-qarshi uchlardan o‘tadi.",
+            "3 ta o‘q qarama-qarshi tomonlar o‘rtalaridan o‘tadi. Jami 6 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "nechtadan simmetriya o‘qi bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Doiraning nechta simmetriya o‘qi bor?",
+          "figure": "p119-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1 ta"
+            },
+            {
+              "id": "o2",
+              "label": "cheksiz ko‘p"
+            },
+            {
+              "id": "o3",
+              "label": "2 ta"
+            },
+            {
+              "id": "o4",
+              "label": "4 ta"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bunday chiziqlar cheksiz ko‘p.",
+            "incorrect": "Yana bir bor qarang: Markazdan o‘tgan har qanday to‘g‘ri chiziq doirani ikkita teng yarimga bo‘ladi."
+          },
+          "solution": [
+            "Markazdan o‘tgan har qanday to‘g‘ri chiziq doirani ikkita teng yarimga bo‘ladi.",
+            "Bunday chiziqlar cheksiz ko‘p."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "nechtadan simmetriya o‘qi bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $575757 : 57$.",
+          "answer": {
+            "type": "number",
+            "value": "10101"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Natija 10101 — chapdan ham, o‘ngdan ham bir xil o‘qiladi.",
+            "incorrect": "Yana bir bor qarang: $57 \\cdot 10101 = 575757$."
+          },
+          "solution": [
+            "$57 \\cdot 10101 = 575757$.",
+            "Natija 10101 — chapdan ham, o‘ngdan ham bir xil o‘qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "Bu misollarning qaysilarini simmetrik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang: $437900 - 252819 : 9$.",
+          "answer": {
+            "type": "number",
+            "value": "409809"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $437900 - 28091 = 409809$.",
+            "incorrect": "Yana bir bor qarang: Avval bo‘lish: $252819 : 9 = 28091$."
+          },
+          "solution": [
+            "Avval bo‘lish: $252819 : 9 = 28091$.",
+            "$437900 - 28091 = 409809$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "Bu misollarning qaysilarini simmetrik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi a) shaklning bo‘yalgan qismi yuzi necha cm²?",
+          "figure": "p119-2",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Diagonal uni ikkita teng uchburchakka bo‘ladi: $54 : 2 = 27$ cm².",
+            "incorrect": "Yana bir bor qarang: To‘g‘ri to‘rtburchak: $9 \\cdot 6 = 54$ cm²."
+          },
+          "solution": [
+            "To‘g‘ri to‘rtburchak: $9 \\cdot 6 = 54$ cm².",
+            "Diagonal uni ikkita teng uchburchakka bo‘ladi: $54 : 2 = 27$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "Shaklning bo‘yalgan qismi yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi b) shaklning bo‘yalgan qismi yuzi necha cm²?",
+          "figure": "p119-2",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkitasi bo‘yalgan: $36 : 2 = 18$ cm².",
+            "incorrect": "Yana bir bor qarang: Kvadrat: $6 \\cdot 6 = 36$ cm², u 4 ta teng kvadratchaga bo‘lingan."
+          },
+          "solution": [
+            "Kvadrat: $6 \\cdot 6 = 36$ cm², u 4 ta teng kvadratchaga bo‘lingan.",
+            "Ikkitasi bo‘yalgan: $36 : 2 = 18$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "Shaklning bo‘yalgan qismi yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadval bo‘yicha: 1 ta stol 1 630 000 so‘m, 4 ta stul bilan birga hammasi 3 090 000 so‘m. Bitta stul necha so‘m?",
+          "figure": "p120-1",
+          "answer": {
+            "type": "number",
+            "value": "365000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta stul: $1460000 : 4 = 365000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: 4 ta stul: $3090000 - 1630000 = 1460000$ so‘m."
+          },
+          "solution": [
+            "4 ta stul: $3090000 - 1630000 = 1460000$ so‘m.",
+            "Bitta stul: $1460000 : 4 = 365000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Masala tuzing va uni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "b1f932742e0b85a4f3719c83d0a3ad2bdddda43387dce348cec03e61d4324db4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "2023 sonini ikkita simmetrik (chapdan ham, o‘ngdan ham bir xil o‘qiladigan) sonlar yig‘indisi shaklida yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1771 + 252$"
+            },
+            {
+              "id": "o2",
+              "label": "$2002 + 21$"
+            },
+            {
+              "id": "o3",
+              "label": "$1991 + 32$"
+            },
+            {
+              "id": "o4",
+              "label": "$1001 + 1022$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1771 + 252 = 2023$, ikkalasi ham simmetrik.",
+            "incorrect": "Yana bir bor qarang: 21, 32, 1022 — simmetrik emas."
+          },
+          "solution": [
+            "21, 32, 1022 — simmetrik emas.",
+            "$1771 + 252 = 2023$, ikkalasi ham simmetrik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "ikki simmetrik sonlar yig‘indisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "b1f932742e0b85a4f3719c83d0a3ad2bdddda43387dce348cec03e61d4324db4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-41-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang va javoblar qatoridan so‘z tuzing. Chapdan o‘ngga ham, o‘ngdan chapga ham bir xil o‘qiladigan so‘zlar, jumlalar va sonlar nima deb ataladi?",
+          "figure": "p120-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "PALINDROM"
+            },
+            {
+              "id": "o2",
+              "label": "PANDORIL"
+            },
+            {
+              "id": "o3",
+              "label": "LIMPADRON"
+            },
+            {
+              "id": "o4",
+              "label": "PALIDRON"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qator: 76, 374, 712, 1188, 228, 1736, 30, 27, 151 → PALINDROM.",
+            "incorrect": "Yana bir bor qarang: P $= 76$, A $= 374$, L $= 712$, I $= 1188$, N $= 228$."
+          },
+          "solution": [
+            "P $= 76$, A $= 374$, L $= 712$, I $= 1188$, N $= 228$.",
+            "D $= 1736$, R $= 30$, O $= 27$, M $= 151$.",
+            "Qator: 76, 374, 712, 1188, 228, 1736, 30, 27, 151 → PALINDROM."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "o‘qiladigan so‘zlar, jumlalar va sonlar nima deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "b1f932742e0b85a4f3719c83d0a3ad2bdddda43387dce348cec03e61d4324db4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            118,
+            119,
+            120
+          ],
+          "page_text_sha256": [
+            "a55e587805e4f55d87b3ab63c07b7f669a6c72cb58e98c1b5a91e77f0cc8b4e1",
+            "0675b76b91aacdc3104562ed7492e8280dfac2ea3d4ab43fdd685f9a56c9ac1f",
+            "b1f932742e0b85a4f3719c83d0a3ad2bdddda43387dce348cec03e61d4324db4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
