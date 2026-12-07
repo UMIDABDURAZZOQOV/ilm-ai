@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-6-p2-16-r1",
+      "key": "math-6-p2-16-r2",
       "sequence": 16,
       "title": "Konus, silindr, prizma va piramida",
       "xp_reward": 20,
@@ -473,13 +473,138 @@
           ],
           "lengths": [],
           "angles": []
+        },
+        {
+          "id": "p077-rasm-uy",
+          "kind": "image",
+          "src": "matematika-6-p2/p077-rasm-uy.webp",
+          "width": 477,
+          "height": 597
+        },
+        {
+          "id": "p077-rasm-piramidalar",
+          "kind": "image",
+          "src": "matematika-6-p2/p077-rasm-piramidalar.webp",
+          "width": 836,
+          "height": 573
+        },
+        {
+          "id": "p078-kub-shaffof",
+          "kind": "image",
+          "src": "matematika-6-p2/p078-kub-shaffof.webp",
+          "width": 373,
+          "height": 370
+        },
+        {
+          "id": "p078-yogoch-quti",
+          "kind": "image",
+          "src": "matematika-6-p2/p078-yogoch-quti.webp",
+          "width": 373,
+          "height": 374
+        },
+        {
+          "id": "p078-sovga-qutisi",
+          "kind": "image",
+          "src": "matematika-6-p2/p078-sovga-qutisi.webp",
+          "width": 288,
+          "height": 325
+        },
+        {
+          "id": "p078-kuboidlar-shaffof",
+          "kind": "image",
+          "src": "matematika-6-p2/p078-kuboidlar-shaffof.webp",
+          "width": 435,
+          "height": 426
+        },
+        {
+          "id": "p078-gisht",
+          "kind": "image",
+          "src": "matematika-6-p2/p078-gisht.webp",
+          "width": 435,
+          "height": 245
+        },
+        {
+          "id": "p078-tish-pastasi-qutisi",
+          "kind": "image",
+          "src": "matematika-6-p2/p078-tish-pastasi-qutisi.webp",
+          "width": 413,
+          "height": 233
+        },
+        {
+          "id": "p079-konus",
+          "kind": "image",
+          "src": "matematika-6-p2/p079-konus.webp",
+          "width": 520,
+          "height": 374
+        },
+        {
+          "id": "p079-muzqaymoq-qalpoq",
+          "kind": "image",
+          "src": "matematika-6-p2/p079-muzqaymoq-qalpoq.webp",
+          "width": 710,
+          "height": 374
+        },
+        {
+          "id": "p079-silindr",
+          "kind": "image",
+          "src": "matematika-6-p2/p079-silindr.webp",
+          "width": 563,
+          "height": 288
+        },
+        {
+          "id": "p079-konserva-qahva-idishi",
+          "kind": "image",
+          "src": "matematika-6-p2/p079-konserva-qahva-idishi.webp",
+          "width": 646,
+          "height": 362
+        },
+        {
+          "id": "p080-prizma-uchburchak",
+          "kind": "image",
+          "src": "matematika-6-p2/p080-prizma-uchburchak.webp",
+          "width": 490,
+          "height": 331
+        },
+        {
+          "id": "p080-prizmalar",
+          "kind": "image",
+          "src": "matematika-6-p2/p080-prizmalar.webp",
+          "width": 1196,
+          "height": 270
+        },
+        {
+          "id": "p080-piramidalar-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p080-piramidalar-jadval.webp",
+          "width": 1495,
+          "height": 435
+        },
+        {
+          "id": "p080-kub-kuboid",
+          "kind": "image",
+          "src": "matematika-6-p2/p080-kub-kuboid.webp",
+          "width": 759,
+          "height": 270
+        },
+        {
+          "id": "p081-namuna-shokolad-piramida",
+          "kind": "image",
+          "src": "matematika-6-p2/p081-namuna-shokolad-piramida.webp",
+          "width": 896,
+          "height": 212
+        },
+        {
+          "id": "p081-fazoviy-jismlar-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p081-fazoviy-jismlar-jadval.webp",
+          "width": 1578,
+          "height": 920
         }
       ],
       "cards": [
         {
           "title": "Konus",
           "body": "Konusning asosi doira. Egri yon sirt asos chetidan bitta uchga tutashadi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 79,
@@ -499,12 +624,23 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p077-rasm-uy",
+            "p077-rasm-piramidalar",
+            "p078-kub-shaffof",
+            "p078-yogoch-quti",
+            "p078-sovga-qutisi",
+            "p078-gisht",
+            "p078-tish-pastasi-qutisi",
+            "p079-konus",
+            "p079-muzqaymoq-qalpoq"
           ]
         },
         {
           "title": "Silindr",
           "body": "Silindrning ikkita teng doira shaklidagi asosi bor. Ularni egri yon sirt bog‘laydi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 79,
@@ -524,12 +660,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p079-silindr",
+            "p079-konserva-qahva-idishi"
           ]
         },
         {
           "title": "Prizma",
           "body": "Prizmaning ikkita asosi shakli va o‘lchami bo‘yicha teng ko‘pburchaklardir. Ko‘rsatilgan prizmaning asoslari uchburchak.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 80,
@@ -549,12 +689,17 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p080-prizma-uchburchak",
+            "p080-prizmalar",
+            "p080-kub-kuboid"
           ]
         },
         {
           "title": "Piramida",
           "body": "Piramidaning bitta ko‘pburchak asosi bor. Yon yoqlari uchburchaklar bo‘lib, ularning bitta umumiy uchi bor.",
-          "figure": "f4",
           "evidence": [
             {
               "pdf_page": 80,
@@ -574,6 +719,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f4",
+            "p080-piramidalar-jadval"
           ]
         }
       ],
@@ -591,7 +740,6 @@
               "quote": "Prizmaning ikki asosi teng ko‘pburchaklardan iborat."
             }
           ],
-          "figure": "f3",
           "source_refs": [
             {
               "book_id": "math-uz-g6-p2",
@@ -605,6 +753,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p081-namuna-shokolad-piramida"
           ]
         },
         {
@@ -639,11 +791,10 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-16-r1:q1",
+          "key": "math-6-p2-16-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Rasmdagi jismning bitta doira shaklidagi asosi va bitta uchi bor. Jism qanday nomlanadi?",
-          "figure": "f1",
           "options": [
             {
               "id": "o1",
@@ -689,10 +840,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p081-fazoviy-jismlar-jadval"
           ]
         },
         {
-          "key": "math-6-p2-16-r1:q2",
+          "key": "math-6-p2-16-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Rasmdagi silindrning nechta yassi asosi bor?",
@@ -731,7 +886,7 @@
           ]
         },
         {
-          "key": "math-6-p2-16-r1:q3",
+          "key": "math-6-p2-16-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Konusning nechta doira shaklidagi asosi bor?",
@@ -770,7 +925,7 @@
           ]
         },
         {
-          "key": "math-6-p2-16-r1:q4",
+          "key": "math-6-p2-16-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uchburchak asosli to‘g‘ri prizmaning nechta to‘g‘ri to‘rtburchak shaklidagi yon yog‘i bor?",
@@ -809,7 +964,7 @@
           ]
         },
         {
-          "key": "math-6-p2-16-r1:q5",
+          "key": "math-6-p2-16-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Asosi uchburchak bo‘lgan piramidaning jami nechta yog‘i bor?",
@@ -847,7 +1002,7 @@
           ]
         },
         {
-          "key": "math-6-p2-16-r1:q6",
+          "key": "math-6-p2-16-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Piramidaning asosi trapetsiya. Uning nechta uchburchak yon yog‘i bor?",
@@ -885,7 +1040,7 @@
           ]
         },
         {
-          "key": "math-6-p2-16-r1:q7",
+          "key": "math-6-p2-16-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kuboidning ikki yog‘i kvadrat, qolgan yoqlari kvadrat bo‘lmagan to‘g‘ri to‘rtburchak. Qolgan yoqlari nechta?",
@@ -920,7 +1075,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p078-kuboidlar-shaffof"
         }
       ],
       "source_refs": [
@@ -945,7 +1101,7 @@
       ]
     },
     {
-      "key": "math-6-p2-17-r1",
+      "key": "math-6-p2-17-r2",
       "sequence": 17,
       "title": "Uch o‘lchamli panjarada fazoviy jismlarni chizish",
       "xp_reward": 20,
@@ -1120,13 +1276,89 @@
               0
             ]
           ]
+        },
+        {
+          "id": "p082-kub-panjarada",
+          "kind": "image",
+          "src": "matematika-6-p2/p082-kub-panjarada.webp",
+          "width": 1211,
+          "height": 527
+        },
+        {
+          "id": "p082-kuboid-panjarada",
+          "kind": "image",
+          "src": "matematika-6-p2/p082-kuboid-panjarada.webp",
+          "width": 1297,
+          "height": 374
+        },
+        {
+          "id": "p082-prizma-panjarada",
+          "kind": "image",
+          "src": "matematika-6-p2/p082-prizma-panjarada.webp",
+          "width": 1168,
+          "height": 413
+        },
+        {
+          "id": "p083-piramida-panjarada",
+          "kind": "image",
+          "src": "matematika-6-p2/p083-piramida-panjarada.webp",
+          "width": 1172,
+          "height": 515
+        },
+        {
+          "id": "p083-silindr-panjarada",
+          "kind": "image",
+          "src": "matematika-6-p2/p083-silindr-panjarada.webp",
+          "width": 1172,
+          "height": 520
+        },
+        {
+          "id": "p083-konus-panjarada",
+          "kind": "image",
+          "src": "matematika-6-p2/p083-konus-panjarada.webp",
+          "width": 1172,
+          "height": 520
+        },
+        {
+          "id": "p084-namuna-pishloq-luvr",
+          "kind": "image",
+          "src": "matematika-6-p2/p084-namuna-pishloq-luvr.webp",
+          "width": 1276,
+          "height": 844
+        },
+        {
+          "id": "p084-hindular-chodiri",
+          "kind": "image",
+          "src": "matematika-6-p2/p084-hindular-chodiri.webp",
+          "width": 331,
+          "height": 349
+        },
+        {
+          "id": "p085-kuboid-chizma-yakunlash",
+          "kind": "image",
+          "src": "matematika-6-p2/p085-kuboid-chizma-yakunlash.webp",
+          "width": 1235,
+          "height": 496
+        },
+        {
+          "id": "p085-piramida-chizma-yakunlash",
+          "kind": "image",
+          "src": "matematika-6-p2/p085-piramida-chizma-yakunlash.webp",
+          "width": 1171,
+          "height": 520
+        },
+        {
+          "id": "p085-silindr-chizma-yakunlash",
+          "kind": "image",
+          "src": "matematika-6-p2/p085-silindr-chizma-yakunlash.webp",
+          "width": 1235,
+          "height": 499
         }
       ],
       "cards": [
         {
           "title": "Qirra yo‘nalishlari",
           "body": "Kub yoki kuboid chizish uchun qirralarni uch yo‘nalishda belgilang: bo‘yiga, eniga va yuqoriga. Bir yo‘nalishdagi parallel qirralar uzunligi teng.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 82,
@@ -1146,12 +1378,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p082-kub-panjarada"
           ]
         },
         {
           "title": "Birliklarni sanash",
           "body": "Panjarada bitta qirraning uzunligi uning boshidan oxirigacha nechta birlik borligi bilan belgilanadi. Vertikal qirra kuboid balandligini ko‘rsatadi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 82,
@@ -1171,12 +1406,22 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p082-prizma-panjarada",
+            "p083-silindr-panjarada",
+            "p083-konus-panjarada",
+            "p084-namuna-pishloq-luvr",
+            "p084-hindular-chodiri",
+            "p085-kuboid-chizma-yakunlash",
+            "p085-piramida-chizma-yakunlash",
+            "p085-silindr-chizma-yakunlash"
           ]
         },
         {
           "title": "Kvadrat asos",
           "body": "Kvadrat asosli piramidani chizishda kvadratning to‘rt uchini tepadagi bitta uch bilan tutashtiring.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 83,
@@ -1196,6 +1441,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p083-piramida-panjarada"
           ]
         }
       ],
@@ -1242,7 +1491,6 @@
               "quote": "Har bir fazoviy jismni uch o‘lchamli panjarada chizing."
             }
           ],
-          "figure": "f2",
           "source_refs": [
             {
               "book_id": "math-uz-g6-p2",
@@ -1256,12 +1504,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p082-kuboid-panjarada"
           ]
         }
       ],
       "assessments": [
         {
-          "key": "math-6-p2-17-r1:q1",
+          "key": "math-6-p2-17-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Rasmdagi kuboidning vertikal qirrasida necha birlik bor?",
@@ -1300,7 +1552,7 @@
           ]
         },
         {
-          "key": "math-6-p2-17-r1:q2",
+          "key": "math-6-p2-17-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Rasmdagi kuboidning oldingi pastki qirrasi chapdan o‘ngga necha birlik?",
@@ -1339,7 +1591,7 @@
           ]
         },
         {
-          "key": "math-6-p2-17-r1:q3",
+          "key": "math-6-p2-17-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Rasmdagi kuboidning eng uzun qirrasida necha birlik bor?",
@@ -1378,7 +1630,7 @@
           ]
         },
         {
-          "key": "math-6-p2-17-r1:q4",
+          "key": "math-6-p2-17-r2:q4",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Kubning bir qirrasi 2 birlik. Kub chizmasida unga parallel qirralar necha birlikdan bo‘ladi?",
@@ -1430,7 +1682,7 @@
           ]
         },
         {
-          "key": "math-6-p2-17-r1:q5",
+          "key": "math-6-p2-17-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kvadrat asosli piramidaning asosi chizildi. Chizmani tugatish uchun asosning nechta uchini piramidaning tepa uchi bilan tutashtirish kerak?",
@@ -1469,7 +1721,7 @@
           ]
         },
         {
-          "key": "math-6-p2-17-r1:q6",
+          "key": "math-6-p2-17-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kuboidning bo‘yi 2 birlik, eni 1 birlik. Asosini chizish uchun shu uzunliklarni to‘rt tomon bo‘ylab takrorlang. Asos chizig‘ining jami uzunligi necha birlik?",
@@ -1507,7 +1759,7 @@
           ]
         },
         {
-          "key": "math-6-p2-17-r1:q7",
+          "key": "math-6-p2-17-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘yi 4 birlik, eni va balandligi 1 birlik bo‘lgan kuboid chizilmoqda. Bo‘yiga parallel to‘rtta qirraning jami uzunligi necha birlik?",
@@ -1565,7 +1817,7 @@
       ]
     },
     {
-      "key": "math-6-p2-18-r1",
+      "key": "math-6-p2-18-r2",
       "sequence": 18,
       "title": "Fazoviy jismlarning yoyilmasi",
       "xp_reward": 20,
@@ -1840,13 +2092,159 @@
           "segments": [],
           "lengths": [],
           "angles": []
+        },
+        {
+          "id": "p086-kub-yoyilmasi-buklash",
+          "kind": "image",
+          "src": "matematika-6-p2/p086-kub-yoyilmasi-buklash.webp",
+          "width": 1205,
+          "height": 444
+        },
+        {
+          "id": "p086-kub-yoyilmalari-a-b",
+          "kind": "image",
+          "src": "matematika-6-p2/p086-kub-yoyilmalari-a-b.webp",
+          "width": 1172,
+          "height": 328
+        },
+        {
+          "id": "p087-kuboid-yoyilmasi-a",
+          "kind": "image",
+          "src": "matematika-6-p2/p087-kuboid-yoyilmasi-a.webp",
+          "width": 1211,
+          "height": 441
+        },
+        {
+          "id": "p087-kuboid-yoyilmasi-b",
+          "kind": "image",
+          "src": "matematika-6-p2/p087-kuboid-yoyilmasi-b.webp",
+          "width": 1296,
+          "height": 285
+        },
+        {
+          "id": "p088-kuboid-yoyilma-a-b-c",
+          "kind": "image",
+          "src": "matematika-6-p2/p088-kuboid-yoyilma-a-b-c.webp",
+          "width": 1254,
+          "height": 738
+        },
+        {
+          "id": "p088-kuboid-yoyilma-olchamlar",
+          "kind": "image",
+          "src": "matematika-6-p2/p088-kuboid-yoyilma-olchamlar.webp",
+          "width": 939,
+          "height": 786
+        },
+        {
+          "id": "p089-prizma-yoyilmasi-a",
+          "kind": "image",
+          "src": "matematika-6-p2/p089-prizma-yoyilmasi-a.webp",
+          "width": 1345,
+          "height": 349
+        },
+        {
+          "id": "p089-prizma-yoyilmasi-b",
+          "kind": "image",
+          "src": "matematika-6-p2/p089-prizma-yoyilmasi-b.webp",
+          "width": 1345,
+          "height": 352
+        },
+        {
+          "id": "p089-piramida-yoyilmasi-a",
+          "kind": "image",
+          "src": "matematika-6-p2/p089-piramida-yoyilmasi-a.webp",
+          "width": 1340,
+          "height": 545
+        },
+        {
+          "id": "p089-piramida-yoyilmasi-b",
+          "kind": "image",
+          "src": "matematika-6-p2/p089-piramida-yoyilmasi-b.webp",
+          "width": 1275,
+          "height": 591
+        },
+        {
+          "id": "p090-piramida-yoyilmasi-uchburchak",
+          "kind": "image",
+          "src": "matematika-6-p2/p090-piramida-yoyilmasi-uchburchak.webp",
+          "width": 1242,
+          "height": 371
+        },
+        {
+          "id": "p091-kub-yoyilmalari-a-l",
+          "kind": "image",
+          "src": "matematika-6-p2/p091-kub-yoyilmalari-a-l.webp",
+          "width": 1296,
+          "height": 1752
+        },
+        {
+          "id": "p092-kuboid-yoyilmalari-e-h",
+          "kind": "image",
+          "src": "matematika-6-p2/p092-kuboid-yoyilmalari-e-h.webp",
+          "width": 1499,
+          "height": 499
+        },
+        {
+          "id": "p092-prizma-yoyilmalari-p-s",
+          "kind": "image",
+          "src": "matematika-6-p2/p092-prizma-yoyilmalari-p-s.webp",
+          "width": 1477,
+          "height": 634
+        },
+        {
+          "id": "p092-piramida-yoyilmalari-w-z",
+          "kind": "image",
+          "src": "matematika-6-p2/p092-piramida-yoyilmalari-w-z.webp",
+          "width": 1395,
+          "height": 585
+        },
+        {
+          "id": "p093-yoyilma-a",
+          "kind": "image",
+          "src": "matematika-6-p2/p093-yoyilma-a.webp",
+          "width": 477,
+          "height": 413
+        },
+        {
+          "id": "p093-yoyilma-b",
+          "kind": "image",
+          "src": "matematika-6-p2/p093-yoyilma-b.webp",
+          "width": 352,
+          "height": 413
+        },
+        {
+          "id": "p093-yoyilma-c",
+          "kind": "image",
+          "src": "matematika-6-p2/p093-yoyilma-c.webp",
+          "width": 435,
+          "height": 358
+        },
+        {
+          "id": "p093-yoyilma-d",
+          "kind": "image",
+          "src": "matematika-6-p2/p093-yoyilma-d.webp",
+          "width": 527,
+          "height": 413
+        },
+        {
+          "id": "p093-yoyilma-e",
+          "kind": "image",
+          "src": "matematika-6-p2/p093-yoyilma-e.webp",
+          "width": 267,
+          "height": 331
+        },
+        {
+          "id": "p093-yoyilma-f",
+          "kind": "image",
+          "src": "matematika-6-p2/p093-yoyilma-f.webp",
+          "width": 371,
+          "height": 266
         }
       ],
       "cards": [
         {
           "title": "Yoyilmani buklash",
           "body": "Yoyilma fazoviy jism yoqlarining tekislikdagi joylashuvidir. Buklaganda har bir yoq o‘z joyiga tushishi kerak.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 86,
@@ -1866,6 +2264,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p086-kub-yoyilmasi-buklash",
+            "p086-kub-yoyilmalari-a-b",
+            "p087-kuboid-yoyilmasi-a",
+            "p087-kuboid-yoyilmasi-b"
           ]
         },
         {
@@ -1890,6 +2295,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p088-kuboid-yoyilma-olchamlar",
+            "p091-kub-yoyilmalari-a-l",
+            "p092-kuboid-yoyilmalari-e-h"
           ]
         },
         {
@@ -1914,12 +2324,22 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p089-prizma-yoyilmasi-a",
+            "p089-prizma-yoyilmasi-b",
+            "p092-prizma-yoyilmalari-p-s",
+            "p093-yoyilma-a",
+            "p093-yoyilma-b",
+            "p093-yoyilma-c",
+            "p093-yoyilma-d",
+            "p093-yoyilma-e",
+            "p093-yoyilma-f"
           ]
         },
         {
           "title": "Piramidaning yoyilmasi",
           "body": "Kvadrat asosli piramidaning yoyilmasida bitta kvadrat va to‘rtta uchburchak bor. Uchburchaklar buklanganda bitta umumiy uchga tutashadi.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 89,
@@ -1939,6 +2359,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p089-piramida-yoyilmasi-a",
+            "p089-piramida-yoyilmasi-b",
+            "p090-piramida-yoyilmasi-uchburchak",
+            "p092-piramida-yoyilmalari-w-z"
           ]
         }
       ],
@@ -2003,7 +2430,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-18-r1:q1",
+          "key": "math-6-p2-18-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Rasmda kubning yoyilmasi ko‘rsatilgan. O‘rta qatordagi kvadratlar yon yoqlarga buklanadi. Yuqori va pastki yoqlar uchun necha kvadrat kerak?",
@@ -2042,7 +2469,7 @@
           ]
         },
         {
-          "key": "math-6-p2-18-r1:q2",
+          "key": "math-6-p2-18-r2:q2",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Rasmdagi yoyilmada bitta kvadrat va uning chetlariga tutashgan to‘rtta uchburchak bor. Yoyilmadan qaysi jism hosil bo‘ladi?",
@@ -2095,7 +2522,7 @@
           ]
         },
         {
-          "key": "math-6-p2-18-r1:q3",
+          "key": "math-6-p2-18-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uchburchak asosli to‘g‘ri prizma yoyilmasidagi ikkita uchburchak yoniga nechta to‘g‘ri to‘rtburchak qo‘shiladi?",
@@ -2133,7 +2560,7 @@
           ]
         },
         {
-          "key": "math-6-p2-18-r1:q4",
+          "key": "math-6-p2-18-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "40 cm, 15 cm va 30 cm o‘lchamli kuboid yoyilmasidagi to‘g‘ri to‘rtburchakning bir tomoni 40 cm. Boshqa tomoni 15 cm emas. Ikkinchi tomoni necha santimetr?",
@@ -2169,10 +2596,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p088-kuboid-yoyilma-a-b-c"
         },
         {
-          "key": "math-6-p2-18-r1:q5",
+          "key": "math-6-p2-18-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kub yoyilmasida oltita teng kvadrat bor. To‘rtta kvadrat yon yoqlar bo‘lib buklanganda, har biriga o‘rta qatordan nechta kvadrat to‘g‘ri keladi?",
@@ -2212,7 +2640,7 @@
           ]
         },
         {
-          "key": "math-6-p2-18-r1:q6",
+          "key": "math-6-p2-18-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Piramidaning yoyilmasida bitta uchburchak asos va yana uchta uchburchak bor. Yoyilmada jami nechta uchburchak bor?",
@@ -2250,7 +2678,7 @@
           ]
         },
         {
-          "key": "math-6-p2-18-r1:q7",
+          "key": "math-6-p2-18-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Rasmdagi yoyilma buklanganda kub hosil bo‘lmaydi. O‘rta qatorning ustidagi ikkita kvadrat bir-birini qoplaydi. Qatorning ostida nechta kvadrat yetishmaydi?",
@@ -2317,7 +2745,7 @@
       ]
     },
     {
-      "key": "math-6-p2-19-r1",
+      "key": "math-6-p2-19-r2",
       "sequence": 19,
       "title": "O‘ylab ko‘ring. Muammoli topshiriq",
       "xp_reward": 20,
@@ -2502,13 +2930,19 @@
           ],
           "lengths": [],
           "angles": []
+        },
+        {
+          "id": "p094-jismlar-yoq-uch-qirra-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p094-jismlar-yoq-uch-qirra-jadval.webp",
+          "width": 1526,
+          "height": 1190
         }
       ],
       "cards": [
         {
           "title": "Yoq, uch va qirra",
           "body": "Yoq jismning yassi qismi. Ikki yoq qirra bo‘ylab tutashadi. Qirralarning tutashgan nuqtasi uch deyiladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 94,
@@ -2528,6 +2962,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p094-jismlar-yoq-uch-qirra-jadval"
           ]
         },
         {
@@ -2641,7 +3079,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-19-r1:q1",
+          "key": "math-6-p2-19-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Rasmdagi kubning nechta uchi bor? Ko‘rinmay qolgan uchlarni ham hisoblang.",
@@ -2680,7 +3118,7 @@
           ]
         },
         {
-          "key": "math-6-p2-19-r1:q2",
+          "key": "math-6-p2-19-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Rasmdagi uchburchak asosli prizmaning ikkita uchburchak asosi bor. Ikki asosdagi uchlarni tutashtiruvchi qirralarni ham qo‘shib, jami qirralar sonini toping.",
@@ -2719,7 +3157,7 @@
           ]
         },
         {
-          "key": "math-6-p2-19-r1:q3",
+          "key": "math-6-p2-19-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Rasmdagi uchburchak asosli prizmaning jami nechta uchi bor?",
@@ -2758,7 +3196,7 @@
           ]
         },
         {
-          "key": "math-6-p2-19-r1:q4",
+          "key": "math-6-p2-19-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kvadrat asosli piramidaning asosi va yon yoqlarini qo‘shib sanang. Piramidaning jami nechta yog‘i bor?",
@@ -2797,7 +3235,7 @@
           ]
         },
         {
-          "key": "math-6-p2-19-r1:q5",
+          "key": "math-6-p2-19-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Rasmdagi kvadrat asosli piramidaning jami nechta qirrasi bor?",
@@ -2836,7 +3274,7 @@
           ]
         },
         {
-          "key": "math-6-p2-19-r1:q6",
+          "key": "math-6-p2-19-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uchburchak asosli prizmaning 5 ta yog‘i, 6 ta uchi va 9 ta qirrasi bor. $Y + U - Q$ nimaga teng?",
@@ -2874,7 +3312,7 @@
           ]
         },
         {
-          "key": "math-6-p2-19-r1:q7",
+          "key": "math-6-p2-19-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Kub uchun $Y + U - Q = 6 + 8 - 12$. Kvadrat asosli piramida uchun $Y + U - Q = 5 + 5 - 8$. Bu ikki natija haqida qaysi fikr to‘g‘ri?",
@@ -2942,7 +3380,7 @@
       ]
     },
     {
-      "key": "math-6-p2-20-r1",
+      "key": "math-6-p2-20-r2",
       "sequence": 20,
       "title": "II takrorlash",
       "xp_reward": 20,
@@ -3118,6 +3556,90 @@
           "segments": [],
           "lengths": [],
           "angles": []
+        },
+        {
+          "id": "p095-transport-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p095-transport-doiraviy.webp",
+          "width": 499,
+          "height": 487
+        },
+        {
+          "id": "p095-somsalar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p095-somsalar-doiraviy.webp",
+          "width": 487,
+          "height": 487
+        },
+        {
+          "id": "p095-kinoteatr-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p095-kinoteatr-doiraviy.webp",
+          "width": 487,
+          "height": 487
+        },
+        {
+          "id": "p096-konsert-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p096-konsert-doiraviy.webp",
+          "width": 502,
+          "height": 529
+        },
+        {
+          "id": "p096-teledasturlar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p096-teledasturlar-doiraviy.webp",
+          "width": 517,
+          "height": 518
+        },
+        {
+          "id": "p096-kub-yoyilmalari-a-d",
+          "kind": "image",
+          "src": "matematika-6-p2/p096-kub-yoyilmalari-a-d.webp",
+          "width": 918,
+          "height": 722
+        },
+        {
+          "id": "p097-kuboid-yoyilmalari-w-z",
+          "kind": "image",
+          "src": "matematika-6-p2/p097-kuboid-yoyilmalari-w-z.webp",
+          "width": 1067,
+          "height": 823
+        },
+        {
+          "id": "p097-yoyilma-qaysi-jism",
+          "kind": "image",
+          "src": "matematika-6-p2/p097-yoyilma-qaysi-jism.webp",
+          "width": 664,
+          "height": 407
+        },
+        {
+          "id": "p097-jismlar-a-d",
+          "kind": "image",
+          "src": "matematika-6-p2/p097-jismlar-a-d.webp",
+          "width": 835,
+          "height": 591
+        },
+        {
+          "id": "p098-piramida",
+          "kind": "image",
+          "src": "matematika-6-p2/p098-piramida.webp",
+          "width": 370,
+          "height": 266
+        },
+        {
+          "id": "p098-piramida-yoyilmalari-p-s",
+          "kind": "image",
+          "src": "matematika-6-p2/p098-piramida-yoyilmalari-p-s.webp",
+          "width": 1193,
+          "height": 823
+        },
+        {
+          "id": "p098-kuboid-tugallanmagan-yoyilma",
+          "kind": "image",
+          "src": "matematika-6-p2/p098-kuboid-tugallanmagan-yoyilma.webp",
+          "width": 1073,
+          "height": 664
         }
       ],
       "cards": [
@@ -3143,7 +3665,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p095-somsalar-doiraviy"
         },
         {
           "title": "Diagrammadan songa",
@@ -3167,12 +3690,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p096-teledasturlar-doiraviy"
         },
         {
           "title": "Kubning yoyilmasi",
           "body": "Oltita kvadrat buklanganda kubning oltita yog‘ini qoplashi kerak. To‘rtta yon yoqni, ustki va pastki yoqlarni aniqlang.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 96,
@@ -3192,6 +3715,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p096-kub-yoyilmalari-a-d",
+            "p097-kuboid-yoyilmalari-w-z",
+            "p097-jismlar-a-d"
           ]
         },
         {
@@ -3216,6 +3745,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p098-piramida",
+            "p098-piramida-yoyilmalari-p-s"
           ]
         }
       ],
@@ -3275,12 +3808,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p095-transport-doiraviy"
         }
       ],
       "assessments": [
         {
-          "key": "math-6-p2-20-r1:q1",
+          "key": "math-6-p2-20-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Konsertdagi 400 kishining 30 foizi katta yoshli ayollar. Necha nafar katta yoshli ayol kelgan?",
@@ -3314,10 +3848,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p096-konsert-doiraviy"
         },
         {
-          "key": "math-6-p2-20-r1:q2",
+          "key": "math-6-p2-20-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "400 tomoshabinning 30 foizi katta yoshli ayollar, 50 foizi bolalar, qolganlari katta yoshli erkaklar. Necha nafar katta yoshli erkak bor?",
@@ -3356,7 +3891,7 @@
           ]
         },
         {
-          "key": "math-6-p2-20-r1:q3",
+          "key": "math-6-p2-20-r2:q3",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Konsertga kelganlarning 50 foizi bolalar, 30 foizi katta yoshli ayollar, qolganlari katta yoshli erkaklar. Bolalar sonining katta yoshli erkaklar soniga eng sodda nisbati qaysi?",
@@ -3407,7 +3942,7 @@
           ]
         },
         {
-          "key": "math-6-p2-20-r1:q4",
+          "key": "math-6-p2-20-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kinoteatrda tomoshabinlarning yarmini 19 nafar qiz va 38 nafar katta yoshli ayol tashkil etadi. Jami nechta tomoshabin bor?",
@@ -3443,10 +3978,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p095-kinoteatr-doiraviy"
         },
         {
-          "key": "math-6-p2-20-r1:q5",
+          "key": "math-6-p2-20-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ko‘rsatilgan kub yoyilmasining o‘rta qatorida nechta kvadrat bor?",
@@ -3485,11 +4021,10 @@
           ]
         },
         {
-          "key": "math-6-p2-20-r1:q6",
+          "key": "math-6-p2-20-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Rasmdagi yoyilma buklanganda qaysi jism hosil bo‘ladi?",
-          "figure": "f2",
           "options": [
             {
               "id": "o1",
@@ -3535,10 +4070,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p097-yoyilma-qaysi-jism"
           ]
         },
         {
-          "key": "math-6-p2-20-r1:q7",
+          "key": "math-6-p2-20-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tugallanmagan kuboid yoyilmasida to‘rtta yon yoq va bitta asos bor. Uni tugatish uchun nechta yoq qo‘shish kerak?",
@@ -3573,10 +4112,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p098-kuboid-tugallanmagan-yoyilma"
         },
         {
-          "key": "math-6-p2-20-r1:q8",
+          "key": "math-6-p2-20-r2:q8",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kuboid yoyilmasida 4 cm va 3 cm tomonli asos bor. Unga qarama-qarshi asos yetishmaydi. Yetishmagan asosning qisqa tomoni necha santimetr?",
@@ -3637,7 +4177,7 @@
       ]
     },
     {
-      "key": "math-6-p2-21-r1",
+      "key": "math-6-p2-21-r2",
       "sequence": 21,
       "title": "Umumiy takrorlash",
       "xp_reward": 20,
@@ -3744,6 +4284,244 @@
           "segments": [],
           "lengths": [],
           "angles": []
+        },
+        {
+          "id": "p100-teng-kuchli-kasrlar",
+          "kind": "image",
+          "src": "matematika-6-p2/p100-teng-kuchli-kasrlar.webp",
+          "width": 933,
+          "height": 625
+        },
+        {
+          "id": "p102-tasma-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p102-tasma-chizma.webp",
+          "width": 744,
+          "height": 254
+        },
+        {
+          "id": "p106-qqs-telefon-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p106-qqs-telefon-chizma.webp",
+          "width": 1024,
+          "height": 218
+        },
+        {
+          "id": "p107-kvadrat-tortburchak",
+          "kind": "image",
+          "src": "matematika-6-p2/p107-kvadrat-tortburchak.webp",
+          "width": 1067,
+          "height": 188
+        },
+        {
+          "id": "p107-murakkab-shakl-1",
+          "kind": "image",
+          "src": "matematika-6-p2/p107-murakkab-shakl-1.webp",
+          "width": 457,
+          "height": 288
+        },
+        {
+          "id": "p107-murakkab-shakl-2",
+          "kind": "image",
+          "src": "matematika-6-p2/p107-murakkab-shakl-2.webp",
+          "width": 414,
+          "height": 297
+        },
+        {
+          "id": "p108-kvadratlar-a-b",
+          "kind": "image",
+          "src": "matematika-6-p2/p108-kvadratlar-a-b.webp",
+          "width": 404,
+          "height": 309
+        },
+        {
+          "id": "p108-murakkab-shakl-2-usul",
+          "kind": "image",
+          "src": "matematika-6-p2/p108-murakkab-shakl-2-usul.webp",
+          "width": 541,
+          "height": 631
+        },
+        {
+          "id": "p108-uchburchaklar-panjarada",
+          "kind": "image",
+          "src": "matematika-6-p2/p108-uchburchaklar-panjarada.webp",
+          "width": 1214,
+          "height": 591
+        },
+        {
+          "id": "p109-uchburchak-def",
+          "kind": "image",
+          "src": "matematika-6-p2/p109-uchburchak-def.webp",
+          "width": 448,
+          "height": 322
+        },
+        {
+          "id": "p109-doira-7cm",
+          "kind": "image",
+          "src": "matematika-6-p2/p109-doira-7cm.webp",
+          "width": 215,
+          "height": 224
+        },
+        {
+          "id": "p109-kub-2cm",
+          "kind": "image",
+          "src": "matematika-6-p2/p109-kub-2cm.webp",
+          "width": 267,
+          "height": 203
+        },
+        {
+          "id": "p109-kuboid-8m",
+          "kind": "image",
+          "src": "matematika-6-p2/p109-kuboid-8m.webp",
+          "width": 450,
+          "height": 267
+        },
+        {
+          "id": "p110-kuboid-32cm",
+          "kind": "image",
+          "src": "matematika-6-p2/p110-kuboid-32cm.webp",
+          "width": 541,
+          "height": 328
+        },
+        {
+          "id": "p110-kub-256",
+          "kind": "image",
+          "src": "matematika-6-p2/p110-kub-256.webp",
+          "width": 367,
+          "height": 371
+        },
+        {
+          "id": "p110-quti-343",
+          "kind": "image",
+          "src": "matematika-6-p2/p110-quti-343.webp",
+          "width": 373,
+          "height": 373
+        },
+        {
+          "id": "p111-vaqt-chizig-1",
+          "kind": "image",
+          "src": "matematika-6-p2/p111-vaqt-chizig-1.webp",
+          "width": 792,
+          "height": 203
+        },
+        {
+          "id": "p111-vaqt-chizig-2",
+          "kind": "image",
+          "src": "matematika-6-p2/p111-vaqt-chizig-2.webp",
+          "width": 792,
+          "height": 266
+        },
+        {
+          "id": "p111-vaqt-chizig-3",
+          "kind": "image",
+          "src": "matematika-6-p2/p111-vaqt-chizig-3.webp",
+          "width": 792,
+          "height": 264
+        },
+        {
+          "id": "p112-transportir",
+          "kind": "image",
+          "src": "matematika-6-p2/p112-transportir.webp",
+          "width": 554,
+          "height": 331
+        },
+        {
+          "id": "p112-togri-chiziq-burchaklar",
+          "kind": "image",
+          "src": "matematika-6-p2/p112-togri-chiziq-burchaklar.webp",
+          "width": 499,
+          "height": 246
+        },
+        {
+          "id": "p112-vertikal-burchaklar",
+          "kind": "image",
+          "src": "matematika-6-p2/p112-vertikal-burchaklar.webp",
+          "width": 468,
+          "height": 246
+        },
+        {
+          "id": "p112-nuqta-atrofidagi-burchaklar",
+          "kind": "image",
+          "src": "matematika-6-p2/p112-nuqta-atrofidagi-burchaklar.webp",
+          "width": 447,
+          "height": 248
+        },
+        {
+          "id": "p112-uchburchak-efg",
+          "kind": "image",
+          "src": "matematika-6-p2/p112-uchburchak-efg.webp",
+          "width": 367,
+          "height": 395
+        },
+        {
+          "id": "p113-uchburchak-turlari",
+          "kind": "image",
+          "src": "matematika-6-p2/p113-uchburchak-turlari.webp",
+          "width": 1373,
+          "height": 426
+        },
+        {
+          "id": "p113-tortburchaklar-burchaklari",
+          "kind": "image",
+          "src": "matematika-6-p2/p113-tortburchaklar-burchaklari.webp",
+          "width": 1360,
+          "height": 331
+        },
+        {
+          "id": "p114-simmetriya-shakllar",
+          "kind": "image",
+          "src": "matematika-6-p2/p114-simmetriya-shakllar.webp",
+          "width": 1067,
+          "height": 246
+        },
+        {
+          "id": "p114-simmetriya-naqsh",
+          "kind": "image",
+          "src": "matematika-6-p2/p114-simmetriya-naqsh.webp",
+          "width": 896,
+          "height": 359
+        },
+        {
+          "id": "p114-fazoviy-jismlar",
+          "kind": "image",
+          "src": "matematika-6-p2/p114-fazoviy-jismlar.webp",
+          "width": 1253,
+          "height": 310
+        },
+        {
+          "id": "p114-yoyilmalar",
+          "kind": "image",
+          "src": "matematika-6-p2/p114-yoyilmalar.webp",
+          "width": 1253,
+          "height": 374
+        },
+        {
+          "id": "p115-ustunli-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p115-ustunli-diagramma.webp",
+          "width": 857,
+          "height": 753
+        },
+        {
+          "id": "p115-chiziqli-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p115-chiziqli-diagramma.webp",
+          "width": 869,
+          "height": 857
+        },
+        {
+          "id": "p115-doiraviy-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p115-doiraviy-diagramma.webp",
+          "width": 405,
+          "height": 398
+        },
+        {
+          "id": "p116-test-ballari-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p116-test-ballari-jadval.webp",
+          "width": 474,
+          "height": 380
         }
       ],
       "cards": [
@@ -3769,6 +4547,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p100-teng-kuchli-kasrlar",
+            "p102-tasma-chizma"
           ]
         },
         {
@@ -3817,6 +4599,36 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p106-qqs-telefon-chizma",
+            "p107-kvadrat-tortburchak",
+            "p107-murakkab-shakl-1",
+            "p107-murakkab-shakl-2",
+            "p108-kvadratlar-a-b",
+            "p108-murakkab-shakl-2-usul",
+            "p108-uchburchaklar-panjarada",
+            "p109-uchburchak-def",
+            "p109-doira-7cm",
+            "p109-kub-2cm",
+            "p109-kuboid-8m",
+            "p110-kuboid-32cm",
+            "p110-kub-256",
+            "p110-quti-343",
+            "p111-vaqt-chizig-1",
+            "p111-vaqt-chizig-2",
+            "p111-vaqt-chizig-3",
+            "p112-transportir",
+            "p112-togri-chiziq-burchaklar",
+            "p112-vertikal-burchaklar",
+            "p112-nuqta-atrofidagi-burchaklar",
+            "p112-uchburchak-efg",
+            "p113-uchburchak-turlari",
+            "p113-tortburchaklar-burchaklari",
+            "p114-simmetriya-shakllar",
+            "p114-simmetriya-naqsh",
+            "p114-fazoviy-jismlar",
+            "p114-yoyilmalar"
           ]
         },
         {
@@ -3841,6 +4653,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p115-ustunli-diagramma",
+            "p115-chiziqli-diagramma",
+            "p115-doiraviy-diagramma",
+            "p116-test-ballari-jadval"
           ]
         }
       ],
@@ -3904,7 +4722,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-21-r1:q1",
+          "key": "math-6-p2-21-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Hisoblang. $\\frac{1}{2} - \\frac{2}{5}$",
@@ -3954,7 +4772,7 @@
           ]
         },
         {
-          "key": "math-6-p2-21-r1:q2",
+          "key": "math-6-p2-21-r2:q2",
           "phase": "guided",
           "kind": "expression",
           "prompt": "Ifodani soddalashtiring. $8h + 4 + 2h - 1$",
@@ -3996,7 +4814,7 @@
           ]
         },
         {
-          "key": "math-6-p2-21-r1:q3",
+          "key": "math-6-p2-21-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tenglamani yeching. $p + 4p = 50$ Javobga $p$ ning qiymatini kiriting.",
@@ -4034,7 +4852,7 @@
           ]
         },
         {
-          "key": "math-6-p2-21-r1:q4",
+          "key": "math-6-p2-21-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "40 nafar o‘quvchining 45 foizi o‘g‘il bola. Sinfda necha nafar o‘g‘il bola bor?",
@@ -4071,7 +4889,7 @@
           ]
         },
         {
-          "key": "math-6-p2-21-r1:q5",
+          "key": "math-6-p2-21-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "15 cm ga 10 cm o‘lchamli to‘g‘ri to‘rtburchakdan 8 cm ga 5 cm o‘lchamli burchak qismi kesib olindi. Qolgan shaklning yuzi necha kvadrat santimetr?",
@@ -4110,7 +4928,7 @@
           ]
         },
         {
-          "key": "math-6-p2-21-r1:q6",
+          "key": "math-6-p2-21-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uchburchakning ikkita ichki burchagi $120^\\circ$ va $35^\\circ$. Uchinchi burchak necha daraja?",
@@ -4147,7 +4965,7 @@
           ]
         },
         {
-          "key": "math-6-p2-21-r1:q7",
+          "key": "math-6-p2-21-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Rasmdagi oltita teng kvadrat buklanganda qanday jism hosil bo‘ladi?",
@@ -4200,7 +5018,7 @@
           ]
         },
         {
-          "key": "math-6-p2-21-r1:q8",
+          "key": "math-6-p2-21-r2:q8",
           "phase": "independent",
           "kind": "number",
           "prompt": "O‘quvchi to‘rtta testdan 83, 76, 78 va 80 ball oldi. Uning o‘rtacha bali qancha?",

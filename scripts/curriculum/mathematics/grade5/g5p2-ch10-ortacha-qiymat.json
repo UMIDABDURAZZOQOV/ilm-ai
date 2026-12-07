@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-5-p2-20-r1",
+      "key": "math-5-p2-20-r2",
       "sequence": 20,
       "title": "O‘rtacha qiymat tushunchasi",
       "xp_reward": 20,
@@ -34,13 +34,61 @@
             }
           ],
           "y_label": "Shirinliklar soni"
+        },
+        {
+          "id": "p083-likopchalardagi-shirinliklar",
+          "kind": "image",
+          "src": "matematika-5-p2/p083-likopchalardagi-shirinliklar.webp",
+          "width": 1357,
+          "height": 869
+        },
+        {
+          "id": "p084-likopchalardagi-kublar",
+          "kind": "image",
+          "src": "matematika-5-p2/p084-likopchalardagi-kublar.webp",
+          "width": 1303,
+          "height": 233
+        },
+        {
+          "id": "p084-likopchalardagi-sharlar",
+          "kind": "image",
+          "src": "matematika-5-p2/p084-likopchalardagi-sharlar.webp",
+          "width": 921,
+          "height": 554
+        },
+        {
+          "id": "p085-test-ballari-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p2/p085-test-ballari-jadvali.webp",
+          "width": 499,
+          "height": 315
+        },
+        {
+          "id": "p085-suv-hajmi-diagrammasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p085-suv-hajmi-diagrammasi.webp",
+          "width": 856,
+          "height": 740
+        },
+        {
+          "id": "p085-apelsinlar",
+          "kind": "image",
+          "src": "matematika-5-p2/p085-apelsinlar.webp",
+          "width": 878,
+          "height": 252
+        },
+        {
+          "id": "p086-polat-jamgarmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p086-polat-jamgarmasi.webp",
+          "width": 1089,
+          "height": 532
         }
       ],
       "cards": [
         {
           "title": "Teng taqsimlash",
           "body": "Turli miqdorlarni birlashtirib, teng taqsimlasangiz, har bir guruhga o‘rtacha qiymat to‘g‘ri keladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 83,
@@ -60,6 +108,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p084-likopchalardagi-kublar",
+            "p085-apelsinlar"
           ]
         },
         {
@@ -84,6 +137,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p084-likopchalardagi-sharlar",
+            "p086-polat-jamgarmasi"
           ]
         },
         {
@@ -108,7 +165,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p085-suv-hajmi-diagrammasi"
         }
       ],
       "examples": [
@@ -126,7 +184,6 @@
               "quote": "5 soni 2, 7 va 6 sonlarining o‘rtacha qiymatidir."
             }
           ],
-          "figure": "f1",
           "source_refs": [
             {
               "book_id": "math-uz-g5-p2",
@@ -140,6 +197,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p083-likopchalardagi-shirinliklar"
           ]
         },
         {
@@ -169,12 +230,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p085-test-ballari-jadvali"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p2-20-r1:q1",
+          "key": "math-5-p2-20-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "12, 18, 25 va 45 sonlarining o‘rtachasini toping.",
@@ -224,7 +286,7 @@
           ]
         },
         {
-          "key": "math-5-p2-20-r1:q2",
+          "key": "math-5-p2-20-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "100, 85, 90 va 112 sonlarining o‘rtachasini toping.",
@@ -261,7 +323,7 @@
           ]
         },
         {
-          "key": "math-5-p2-20-r1:q3",
+          "key": "math-5-p2-20-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "1,5; 2,3; 4,9; 8,5 va 0,8 sonlarining o‘rtachasini toping.",
@@ -298,7 +360,7 @@
           ]
         },
         {
-          "key": "math-5-p2-20-r1:q4",
+          "key": "math-5-p2-20-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "3,8; 4,6; 9,2; 5,4 va 10,5 sonlarining o‘rtachasini toping.",
@@ -335,7 +397,7 @@
           ]
         },
         {
-          "key": "math-5-p2-20-r1:q5",
+          "key": "math-5-p2-20-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "13,2 kg, 7,1 kg, 4,36 kg va 10,12 kg ning o‘rtachasi necha kilogramm?",
@@ -372,7 +434,7 @@
           ]
         },
         {
-          "key": "math-5-p2-20-r1:q6",
+          "key": "math-5-p2-20-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "1000 m, 580 m, 600 m, 350 m va 815 m ning o‘rtachasi necha metr?",
@@ -409,7 +471,7 @@
           ]
         },
         {
-          "key": "math-5-p2-20-r1:q7",
+          "key": "math-5-p2-20-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kamola 7 kunda 45 850 so‘m sarfladi. Bir kunda o‘rtacha necha so‘m sarfladi?",
@@ -468,7 +530,7 @@
       ]
     },
     {
-      "key": "math-5-p2-21-r1",
+      "key": "math-5-p2-21-r2",
       "sequence": 21,
       "title": "Miqdorlarning o‘rtacha va jami qiymati hamda soni",
       "xp_reward": 20,
@@ -499,6 +561,97 @@
             ]
           ],
           "caption": "To‘rt bolaning o‘rtacha bali 48"
+        },
+        {
+          "id": "p087-tasmalar-uzunligi",
+          "kind": "image",
+          "src": "matematika-5-p2/p087-tasmalar-uzunligi.webp",
+          "width": 1119,
+          "height": 374
+        },
+        {
+          "id": "p088-bolalar-natijalari",
+          "kind": "image",
+          "src": "matematika-5-p2/p088-bolalar-natijalari.webp",
+          "width": 1040,
+          "height": 612
+        },
+        {
+          "id": "p089-shifoxona-grafigi",
+          "kind": "image",
+          "src": "matematika-5-p2/p089-shifoxona-grafigi.webp",
+          "width": 1132,
+          "height": 640
+        },
+        {
+          "id": "p089-test-natijalari-varagi",
+          "kind": "image",
+          "src": "matematika-5-p2/p089-test-natijalari-varagi.webp",
+          "width": 463,
+          "height": 349
+        },
+        {
+          "id": "p090-mablag-va-idishlar",
+          "kind": "image",
+          "src": "matematika-5-p2/p090-mablag-va-idishlar.webp",
+          "width": 817,
+          "height": 453
+        },
+        {
+          "id": "p090-tushirilgan-sonlar",
+          "kind": "image",
+          "src": "matematika-5-p2/p090-tushirilgan-sonlar.webp",
+          "width": 1318,
+          "height": 233
+        },
+        {
+          "id": "p091-jamila-natijasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p091-jamila-natijasi.webp",
+          "width": 475,
+          "height": 383
+        },
+        {
+          "id": "p091-sitora-natijasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p091-sitora-natijasi.webp",
+          "width": 475,
+          "height": 383
+        },
+        {
+          "id": "p091-jamgarma-diagrammasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p091-jamgarma-diagrammasi.webp",
+          "width": 1018,
+          "height": 486
+        },
+        {
+          "id": "p091-test-natijalari-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p2/p091-test-natijalari-jadvali.webp",
+          "width": 810,
+          "height": 300
+        },
+        {
+          "id": "p092-polat-xayriya-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p2/p092-polat-xayriya-jadvali.webp",
+          "width": 1190,
+          "height": 163
+        },
+        {
+          "id": "p092-nonlar-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p2/p092-nonlar-jadvali.webp",
+          "width": 841,
+          "height": 361
+        },
+        {
+          "id": "p092-xarid-cheki",
+          "kind": "image",
+          "src": "matematika-5-p2/p092-xarid-cheki.webp",
+          "width": 551,
+          "height": 310
         }
       ],
       "cards": [
@@ -524,6 +677,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p089-shifoxona-grafigi",
+            "p091-jamgarma-diagrammasi",
+            "p091-test-natijalari-jadvali"
           ]
         },
         {
@@ -548,12 +706,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p090-mablag-va-idishlar",
+            "p092-xarid-cheki"
           ]
         },
         {
           "title": "Bitta qiymat yetishmasa",
           "body": "O‘rtacha va son yordamida jamini toping. Ma’lum qiymatlarni jamidan ayiring.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 88,
@@ -573,6 +734,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p089-test-natijalari-varagi",
+            "p090-tushirilgan-sonlar"
           ]
         }
       ],
@@ -603,7 +769,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p087-tasmalar-uzunligi"
         },
         {
           "title": "Yetishmagan ball",
@@ -619,7 +786,6 @@
               "quote": "Jamilaning balli = 192 – 56 – 44 – 52 = 40 ball"
             }
           ],
-          "figure": "f1",
           "source_refs": [
             {
               "book_id": "math-uz-g5-p2",
@@ -633,12 +799,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p088-bolalar-natijalari"
           ]
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p2-21-r1:q1",
+          "key": "math-5-p2-21-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "3 ta sonning o‘rtachasi 28. Ularning yig‘indisi nechaga teng?",
@@ -688,7 +858,7 @@
           ]
         },
         {
-          "key": "math-5-p2-21-r1:q2",
+          "key": "math-5-p2-21-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "5 ta sonning o‘rtachasi 66. Ularning yig‘indisi nechaga teng?",
@@ -725,7 +895,7 @@
           ]
         },
         {
-          "key": "math-5-p2-21-r1:q3",
+          "key": "math-5-p2-21-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Mahsulotlar o‘rtacha 20 000 so‘mdan. Jami narx 200 000 so‘m. Nechta mahsulot bor?",
@@ -762,7 +932,7 @@
           ]
         },
         {
-          "key": "math-5-p2-21-r1:q4",
+          "key": "math-5-p2-21-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jamila 3 ta imtihondan o‘rtacha 74 ball oldi. Ingliz tili 68, matematika 79 ball. Fizika necha ball?",
@@ -796,10 +966,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p091-jamila-natijasi"
         },
         {
-          "key": "math-5-p2-21-r1:q5",
+          "key": "math-5-p2-21-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sitora 3 ta imtihondan o‘rtacha 77 ball oldi. Ingliz tili 66, fizika 75 ball. Matematika necha ball?",
@@ -833,10 +1004,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p091-sitora-natijasi"
         },
         {
-          "key": "math-5-p2-21-r1:q6",
+          "key": "math-5-p2-21-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Po‘lat 5 kun davomida kuniga o‘rtacha 24 000 so‘m yig‘di. Dastlabki to‘rt kunda 34 000, 18 000, 40 000 va 10 000 so‘m yig‘di. Juma kuni necha so‘m yig‘di?",
@@ -870,10 +1042,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p092-polat-xayriya-jadvali"
         },
         {
-          "key": "math-5-p2-21-r1:q7",
+          "key": "math-5-p2-21-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘rt kunda kuniga o‘rtacha 610 ta non sotildi. Dushanbada 600, seshanbada 680, payshanbada 540 ta sotildi. Chorshanbada nechta non sotildi?",
@@ -907,7 +1080,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p092-nonlar-jadvali"
         }
       ],
       "source_refs": [
@@ -934,7 +1108,7 @@
       ]
     },
     {
-      "key": "math-5-p2-22-r1",
+      "key": "math-5-p2-22-r2",
       "sequence": 22,
       "title": "O‘ylab ko‘ring. Muammoli topshiriq",
       "xp_reward": 20,
@@ -965,6 +1139,13 @@
             ]
           ],
           "caption": "Natijalar varag‘i"
+        },
+        {
+          "id": "p093-natijalar-varagi",
+          "kind": "image",
+          "src": "matematika-5-p2/p093-natijalar-varagi.webp",
+          "width": 637,
+          "height": 475
         }
       ],
       "cards": [
@@ -995,7 +1176,6 @@
         {
           "title": "Ko‘rinib turgan raqamlardan foydalaning",
           "body": "Matematika 8 bilan boshlansa, 80 dan 89 gacha bo‘ladi. Fizika 9 bilan boshlansa, 90 dan 99 gacha bo‘ladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 93,
@@ -1015,6 +1195,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p093-natijalar-varagi"
           ]
         },
         {
@@ -1106,7 +1290,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p2-22-r1:q1",
+          "key": "math-5-p2-22-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "To‘rtta imtihonning o‘rtachasi 83 ball. Ingliz tilidan 76, ona tilidan 79 ball olingan. Matematika bali 80–89, fizika bali 90–99 oralig‘ida. Matematika va fizika ballari jami nechaga teng?",
@@ -1153,10 +1337,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p093-natijalar-varagi"
         },
         {
-          "key": "math-5-p2-22-r1:q2",
+          "key": "math-5-p2-22-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "To‘rtta imtihonning o‘rtachasi 83 ball. Ingliz tilidan 76, ona tilidan 79 ball olingan. Matematika bali 80–89, fizika bali 90–99 oralig‘ida. Matematika 82 ball bo‘lsa, fizika necha ball?",
@@ -1191,10 +1376,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p093-natijalar-varagi"
         },
         {
-          "key": "math-5-p2-22-r1:q3",
+          "key": "math-5-p2-22-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘rtta imtihonning o‘rtachasi 83 ball. Ingliz tilidan 76, ona tilidan 79 ball olingan. Matematika bali 80–89, fizika bali 90–99 oralig‘ida. Fizika 94 ball bo‘lsa, matematika necha ball?",
@@ -1229,10 +1415,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p093-natijalar-varagi"
         },
         {
-          "key": "math-5-p2-22-r1:q4",
+          "key": "math-5-p2-22-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘rtta imtihonning o‘rtachasi 82 ball. Ingliz tili 76, ona tili 79 ball. Matematika 80–89, fizika 90–99 oralig‘ida. Ikki noma’lum ballning eng kichik farqi nechaga teng?",
@@ -1272,7 +1459,7 @@
           ]
         },
         {
-          "key": "math-5-p2-22-r1:q5",
+          "key": "math-5-p2-22-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘rtta imtihonning o‘rtachasi 82 ball. Ingliz tili 76, ona tili 79 ball. Matematika 80–89, fizika 90–99 oralig‘ida. Ikki noma’lum ballning eng katta farqi nechaga teng?",
@@ -1312,7 +1499,7 @@
           ]
         },
         {
-          "key": "math-5-p2-22-r1:q6",
+          "key": "math-5-p2-22-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘rtta imtihonning o‘rtachasi 84 ball. Ingliz tili 76, ona tili 79 ball. Matematika 80–89, fizika 90–99 oralig‘ida. Ikki noma’lum ballning eng kichik farqi nechaga teng?",
@@ -1352,7 +1539,7 @@
           ]
         },
         {
-          "key": "math-5-p2-22-r1:q7",
+          "key": "math-5-p2-22-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘rtta imtihonning o‘rtachasi 84 ball. Ingliz tili 76, ona tili 79 ball. Matematika 80–89, fizika 90–99 oralig‘ida. Ikki noma’lum ballning eng katta farqi nechaga teng?",

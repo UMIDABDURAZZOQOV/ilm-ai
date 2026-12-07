@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-5-p1-04-r1",
+      "key": "math-5-p1-04-r2",
       "sequence": 4,
       "title": "Sonni 10, 100 va 1000 ga ko‘paytirish",
       "xp_reward": 20,
@@ -46,13 +46,103 @@
             ]
           ],
           "caption": "32 ni 10 ga ko‘paytirish"
+        },
+        {
+          "id": "p019-ikki-karra-yuz",
+          "kind": "image",
+          "src": "matematika-5-p1/p019-ikki-karra-yuz.webp",
+          "width": 623,
+          "height": 303
+        },
+        {
+          "id": "p019-on-karra-yuz",
+          "kind": "image",
+          "src": "matematika-5-p1/p019-on-karra-yuz.webp",
+          "width": 623,
+          "height": 241
+        },
+        {
+          "id": "p019-yigirma-tort-karra-yuz",
+          "kind": "image",
+          "src": "matematika-5-p1/p019-yigirma-tort-karra-yuz.webp",
+          "width": 557,
+          "height": 405
+        },
+        {
+          "id": "p020-413-karra-yuz",
+          "kind": "image",
+          "src": "matematika-5-p1/p020-413-karra-yuz.webp",
+          "width": 725,
+          "height": 406
+        },
+        {
+          "id": "p020-uch-karra-ming",
+          "kind": "image",
+          "src": "matematika-5-p1/p020-uch-karra-ming.webp",
+          "width": 886,
+          "height": 380
+        },
+        {
+          "id": "p020-on-karra-ming",
+          "kind": "image",
+          "src": "matematika-5-p1/p020-on-karra-ming.webp",
+          "width": 886,
+          "height": 229
+        },
+        {
+          "id": "p021-32-karra-ming",
+          "kind": "image",
+          "src": "matematika-5-p1/p021-32-karra-ming.webp",
+          "width": 542,
+          "height": 332
+        },
+        {
+          "id": "p021-21-karra-on",
+          "kind": "image",
+          "src": "matematika-5-p1/p021-21-karra-on.webp",
+          "width": 541,
+          "height": 170
+        },
+        {
+          "id": "p022-paxtakor-stadioni",
+          "kind": "image",
+          "src": "matematika-5-p1/p022-paxtakor-stadioni.webp",
+          "width": 572,
+          "height": 414
+        },
+        {
+          "id": "p018-2-ni-10-ga-kopaytirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p018-2-ni-10-ga-kopaytirish.webp",
+          "width": 441,
+          "height": 328
+        },
+        {
+          "id": "p018-10-ni-10-ga-kopaytirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p018-10-ni-10-ga-kopaytirish.webp",
+          "width": 444,
+          "height": 248
+        },
+        {
+          "id": "p018-32-ni-10-ga-kopaytirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p018-32-ni-10-ga-kopaytirish.webp",
+          "width": 642,
+          "height": 420
+        },
+        {
+          "id": "p018-124-ni-10-ga-kopaytirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p018-124-ni-10-ga-kopaytirish.webp",
+          "width": 881,
+          "height": 521
         }
       ],
       "cards": [
         {
           "title": "10 ga ko‘paytirish",
           "body": "Natural sonni 10 ga ko‘paytirganda, sonning o‘ng tomoniga bitta nol yozing.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 19,
@@ -72,6 +162,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p021-21-karra-on",
+            "p018-2-ni-10-ga-kopaytirish",
+            "p018-10-ni-10-ga-kopaytirish",
+            "p018-32-ni-10-ga-kopaytirish",
+            "p018-124-ni-10-ga-kopaytirish"
           ]
         },
         {
@@ -96,6 +194,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p019-ikki-karra-yuz",
+            "p019-on-karra-yuz",
+            "p019-yigirma-tort-karra-yuz"
           ]
         },
         {
@@ -120,6 +223,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p020-uch-karra-ming",
+            "p020-on-karra-ming",
+            "p021-32-karra-ming",
+            "p022-paxtakor-stadioni"
           ]
         }
       ],
@@ -151,7 +260,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p020-413-karra-yuz"
         },
         {
           "title": "Yuzga ko‘paytirish",
@@ -184,7 +294,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-04-r1:q1",
+          "key": "math-5-p1-04-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $53 \\times 10$",
@@ -221,7 +331,7 @@
           ]
         },
         {
-          "key": "math-5-p1-04-r1:q2",
+          "key": "math-5-p1-04-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $17 \\times 100$",
@@ -258,7 +368,7 @@
           ]
         },
         {
-          "key": "math-5-p1-04-r1:q3",
+          "key": "math-5-p1-04-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $100 \\times 805$",
@@ -295,7 +405,7 @@
           ]
         },
         {
-          "key": "math-5-p1-04-r1:q4",
+          "key": "math-5-p1-04-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $1000 \\times 463$",
@@ -332,7 +442,7 @@
           ]
         },
         {
-          "key": "math-5-p1-04-r1:q5",
+          "key": "math-5-p1-04-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $59 \\times \\square = 59\\,000$",
@@ -369,7 +479,7 @@
           ]
         },
         {
-          "key": "math-5-p1-04-r1:q6",
+          "key": "math-5-p1-04-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Hisoblang. $296 \\times 10$",
@@ -419,7 +529,7 @@
           ]
         },
         {
-          "key": "math-5-p1-04-r1:q7",
+          "key": "math-5-p1-04-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $1000 \\times 4008$",
@@ -478,11 +588,54 @@
       ]
     },
     {
-      "key": "math-5-p1-05-r1",
+      "key": "math-5-p1-05-r2",
       "sequence": 5,
       "title": "Sonni o‘nlik, yuzlik va mingliklarga ko‘paytirish",
       "xp_reward": 20,
-      "figures": [],
+      "figures": [
+        {
+          "id": "p023-43-karra-yigirma",
+          "kind": "image",
+          "src": "matematika-5-p1/p023-43-karra-yigirma.webp",
+          "width": 302,
+          "height": 65
+        },
+        {
+          "id": "p023-134-karra-oltmish",
+          "kind": "image",
+          "src": "matematika-5-p1/p023-134-karra-oltmish.webp",
+          "width": 369,
+          "height": 56
+        },
+        {
+          "id": "p023-68-karra-400-chamasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p023-68-karra-400-chamasi.webp",
+          "width": 275,
+          "height": 167
+        },
+        {
+          "id": "p023-314-karra-600-chamasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p023-314-karra-600-chamasi.webp",
+          "width": 295,
+          "height": 167
+        },
+        {
+          "id": "p024-3000-karra-53-chamasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p024-3000-karra-53-chamasi.webp",
+          "width": 300,
+          "height": 166
+        },
+        {
+          "id": "p024-kopaytirish-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p1/p024-kopaytirish-jadvali.webp",
+          "width": 1310,
+          "height": 363
+        }
+      ],
       "cards": [
         {
           "title": "O‘nlikka ko‘paytirish",
@@ -506,6 +659,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p023-43-karra-yigirma",
+            "p023-134-karra-oltmish"
           ]
         },
         {
@@ -554,7 +711,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p024-kopaytirish-jadvali"
         },
         {
           "title": "Natijani chamalang",
@@ -578,6 +736,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p023-68-karra-400-chamasi",
+            "p023-314-karra-600-chamasi"
           ]
         }
       ],
@@ -609,7 +771,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p024-3000-karra-53-chamasi"
         },
         {
           "title": "Ellikka ko‘paytirish",
@@ -644,7 +807,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-05-r1:q1",
+          "key": "math-5-p1-05-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $13 \\times 30$",
@@ -682,7 +845,7 @@
           ]
         },
         {
-          "key": "math-5-p1-05-r1:q2",
+          "key": "math-5-p1-05-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $23 \\times 200$",
@@ -720,7 +883,7 @@
           ]
         },
         {
-          "key": "math-5-p1-05-r1:q3",
+          "key": "math-5-p1-05-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $300 \\times 64$",
@@ -758,7 +921,7 @@
           ]
         },
         {
-          "key": "math-5-p1-05-r1:q4",
+          "key": "math-5-p1-05-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $308 \\times 800$",
@@ -796,7 +959,7 @@
           ]
         },
         {
-          "key": "math-5-p1-05-r1:q5",
+          "key": "math-5-p1-05-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $6000 \\times 14$",
@@ -834,7 +997,7 @@
           ]
         },
         {
-          "key": "math-5-p1-05-r1:q6",
+          "key": "math-5-p1-05-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Hisoblang. $72 \\times 40$",
@@ -885,7 +1048,7 @@
           ]
         },
         {
-          "key": "math-5-p1-05-r1:q7",
+          "key": "math-5-p1-05-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $227 \\times 600$",
@@ -941,7 +1104,7 @@
       ]
     },
     {
-      "key": "math-5-p1-06-r1",
+      "key": "math-5-p1-06-r2",
       "sequence": 6,
       "title": "Sonni 10, 100 va 1000 ga bo‘lish",
       "xp_reward": 20,
@@ -976,13 +1139,89 @@
             ]
           ],
           "caption": "320 ni 10 ga bo‘lish"
+        },
+        {
+          "id": "p026-200-ni-yuzga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p026-200-ni-yuzga-bolish.webp",
+          "width": 623,
+          "height": 304
+        },
+        {
+          "id": "p026-4100-ni-yuzga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p026-4100-ni-yuzga-bolish.webp",
+          "width": 541,
+          "height": 405
+        },
+        {
+          "id": "p027-15000-ni-yuzga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p027-15000-ni-yuzga-bolish.webp",
+          "width": 541,
+          "height": 485
+        },
+        {
+          "id": "p027-245300-ni-yuzga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p027-245300-ni-yuzga-bolish.webp",
+          "width": 899,
+          "height": 485
+        },
+        {
+          "id": "p028-3000-ni-mingga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p028-3000-ni-mingga-bolish.webp",
+          "width": 888,
+          "height": 381
+        },
+        {
+          "id": "p028-26000-ni-mingga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p028-26000-ni-mingga-bolish.webp",
+          "width": 711,
+          "height": 329
+        },
+        {
+          "id": "p029-410-ni-onga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p029-410-ni-onga-bolish.webp",
+          "width": 541,
+          "height": 321
+        },
+        {
+          "id": "p025-30-ni-10-ga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p025-30-ni-10-ga-bolish.webp",
+          "width": 460,
+          "height": 407
+        },
+        {
+          "id": "p025-100-ni-10-ga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p025-100-ni-10-ga-bolish.webp",
+          "width": 456,
+          "height": 410
+        },
+        {
+          "id": "p025-320-ni-10-ga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p025-320-ni-10-ga-bolish.webp",
+          "width": 655,
+          "height": 484
+        },
+        {
+          "id": "p025-2340-ni-10-ga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p025-2340-ni-10-ga-bolish.webp",
+          "width": 881,
+          "height": 490
         }
       ],
       "cards": [
         {
           "title": "10 ga bo‘lish",
           "body": "Son nol bilan tugasa, uni 10 ga bo‘lish uchun oxirgi bitta nolni olib tashlang.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 26,
@@ -1002,6 +1241,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p029-410-ni-onga-bolish",
+            "p025-30-ni-10-ga-bolish",
+            "p025-100-ni-10-ga-bolish",
+            "p025-320-ni-10-ga-bolish",
+            "p025-2340-ni-10-ga-bolish"
           ]
         },
         {
@@ -1026,6 +1273,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p026-200-ni-yuzga-bolish",
+            "p026-4100-ni-yuzga-bolish",
+            "p027-245300-ni-yuzga-bolish"
           ]
         },
         {
@@ -1050,6 +1302,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p028-3000-ni-mingga-bolish",
+            "p028-26000-ni-mingga-bolish"
           ]
         }
       ],
@@ -1081,7 +1337,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p027-15000-ni-yuzga-bolish"
         },
         {
           "title": "Yuzga bo‘lish",
@@ -1114,7 +1371,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-06-r1:q1",
+          "key": "math-5-p1-06-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $1930 \\div 10$",
@@ -1151,7 +1408,7 @@
           ]
         },
         {
-          "key": "math-5-p1-06-r1:q2",
+          "key": "math-5-p1-06-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $5600 \\div 100$",
@@ -1188,7 +1445,7 @@
           ]
         },
         {
-          "key": "math-5-p1-06-r1:q3",
+          "key": "math-5-p1-06-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $70\\,000 \\div 1000$",
@@ -1225,7 +1482,7 @@
           ]
         },
         {
-          "key": "math-5-p1-06-r1:q4",
+          "key": "math-5-p1-06-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $\\square \\div 10 = 50$",
@@ -1262,7 +1519,7 @@
           ]
         },
         {
-          "key": "math-5-p1-06-r1:q5",
+          "key": "math-5-p1-06-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $8000 \\div \\square = 8$",
@@ -1299,7 +1556,7 @@
           ]
         },
         {
-          "key": "math-5-p1-06-r1:q6",
+          "key": "math-5-p1-06-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Hisoblang. $238\\,000 \\div 1000$",
@@ -1349,7 +1606,7 @@
           ]
         },
         {
-          "key": "math-5-p1-06-r1:q7",
+          "key": "math-5-p1-06-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $\\square \\div 10 = 930$",
@@ -1408,11 +1665,54 @@
       ]
     },
     {
-      "key": "math-5-p1-07-r1",
+      "key": "math-5-p1-07-r2",
       "sequence": 7,
       "title": "Sonni o‘nlik, yuzlik va mingliklarga bo‘lish",
       "xp_reward": 20,
-      "figures": [],
+      "figures": [
+        {
+          "id": "p030-60-ni-yigirmaga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p030-60-ni-yigirmaga-bolish.webp",
+          "width": 251,
+          "height": 63
+        },
+        {
+          "id": "p030-540-ni-oltmishga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p030-540-ni-oltmishga-bolish.webp",
+          "width": 285,
+          "height": 63
+        },
+        {
+          "id": "p030-2080-ni-saksonga-bolish-chamasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p030-2080-ni-saksonga-bolish-chamasi.webp",
+          "width": 212,
+          "height": 148
+        },
+        {
+          "id": "p031-4800-ni-600-ga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p031-4800-ni-600-ga-bolish.webp",
+          "width": 301,
+          "height": 58
+        },
+        {
+          "id": "p031-39000-ni-3000-ga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p031-39000-ni-3000-ga-bolish.webp",
+          "width": 352,
+          "height": 64
+        },
+        {
+          "id": "p032-bolish-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p1/p032-bolish-jadvali.webp",
+          "width": 1334,
+          "height": 348
+        }
+      ],
       "cards": [
         {
           "title": "O‘nlikka bo‘lish",
@@ -1436,6 +1736,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p030-60-ni-yigirmaga-bolish",
+            "p030-540-ni-oltmishga-bolish"
           ]
         },
         {
@@ -1460,7 +1764,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p031-4800-ni-600-ga-bolish"
         },
         {
           "title": "Minglikka bo‘lish",
@@ -1484,6 +1789,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p031-39000-ni-3000-ga-bolish",
+            "p032-bolish-jadvali"
           ]
         }
       ],
@@ -1516,7 +1825,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p030-2080-ni-saksonga-bolish-chamasi"
         },
         {
           "title": "To‘qsonga bo‘lish",
@@ -1551,7 +1861,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-07-r1:q1",
+          "key": "math-5-p1-07-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $280 \\div 40$",
@@ -1589,7 +1899,7 @@
           ]
         },
         {
-          "key": "math-5-p1-07-r1:q2",
+          "key": "math-5-p1-07-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $4200 \\div 700$",
@@ -1627,7 +1937,7 @@
           ]
         },
         {
-          "key": "math-5-p1-07-r1:q3",
+          "key": "math-5-p1-07-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $56\\,000 \\div 800$",
@@ -1665,7 +1975,7 @@
           ]
         },
         {
-          "key": "math-5-p1-07-r1:q4",
+          "key": "math-5-p1-07-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $44\\,000 \\div 2000$",
@@ -1703,7 +2013,7 @@
           ]
         },
         {
-          "key": "math-5-p1-07-r1:q5",
+          "key": "math-5-p1-07-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $4\\,080\\,000 \\div 8000$",
@@ -1741,7 +2051,7 @@
           ]
         },
         {
-          "key": "math-5-p1-07-r1:q6",
+          "key": "math-5-p1-07-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Hisoblang. $690\\,000 \\div 6000$",
@@ -1792,7 +2102,7 @@
           ]
         },
         {
-          "key": "math-5-p1-07-r1:q7",
+          "key": "math-5-p1-07-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $495\\,000 \\div 9000$",
@@ -1850,11 +2160,89 @@
       ]
     },
     {
-      "key": "math-5-p1-08-r1",
+      "key": "math-5-p1-08-r2",
       "sequence": 8,
       "title": "Qavssiz ifodalarda amallarni bajarish tartibi",
       "xp_reward": 20,
-      "figures": [],
+      "figures": [
+        {
+          "id": "p033-10-ta-stul",
+          "kind": "image",
+          "src": "matematika-5-p1/p033-10-ta-stul.webp",
+          "width": 704,
+          "height": 386
+        },
+        {
+          "id": "p033-6-ta-stul-qoldi",
+          "kind": "image",
+          "src": "matematika-5-p1/p033-6-ta-stul-qoldi.webp",
+          "width": 704,
+          "height": 264
+        },
+        {
+          "id": "p033-8-ta-stul-boldi",
+          "kind": "image",
+          "src": "matematika-5-p1/p033-8-ta-stul-boldi.webp",
+          "width": 710,
+          "height": 484
+        },
+        {
+          "id": "p035-12-ta-pishiriq",
+          "kind": "image",
+          "src": "matematika-5-p1/p035-12-ta-pishiriq.webp",
+          "width": 466,
+          "height": 175
+        },
+        {
+          "id": "p035-uchta-xaltacha",
+          "kind": "image",
+          "src": "matematika-5-p1/p035-uchta-xaltacha.webp",
+          "width": 841,
+          "height": 380
+        },
+        {
+          "id": "p035-ikki-xaltacha-berildi",
+          "kind": "image",
+          "src": "matematika-5-p1/p035-ikki-xaltacha-berildi.webp",
+          "width": 637,
+          "height": 453
+        },
+        {
+          "id": "p037-ikki-xalta-nok",
+          "kind": "image",
+          "src": "matematika-5-p1/p037-ikki-xalta-nok.webp",
+          "width": 401,
+          "height": 272
+        },
+        {
+          "id": "p037-uch-xalta-nok",
+          "kind": "image",
+          "src": "matematika-5-p1/p037-uch-xalta-nok.webp",
+          "width": 584,
+          "height": 273
+        },
+        {
+          "id": "p037-savatda-qolgan-nok",
+          "kind": "image",
+          "src": "matematika-5-p1/p037-savatda-qolgan-nok.webp",
+          "width": 417,
+          "height": 454
+        },
+        {
+          "id": "p039-amallar-tartibi-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p1/p039-amallar-tartibi-jadvali.webp",
+          "width": 1437,
+          "height": 810
+        },
+        {
+          "id": "p039-misol-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p1/p039-misol-jadvali.webp",
+          "width": 924,
+          "height": 230
+        }
+      ],
       "cards": [
         {
           "title": "Qo‘shish va ayirish",
@@ -1878,6 +2266,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p033-10-ta-stul",
+            "p033-6-ta-stul-qoldi",
+            "p033-8-ta-stul-boldi"
           ]
         },
         {
@@ -1902,6 +2295,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p035-12-ta-pishiriq",
+            "p035-uchta-xaltacha",
+            "p035-ikki-xaltacha-berildi"
           ]
         },
         {
@@ -1926,6 +2324,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p037-ikki-xalta-nok",
+            "p037-uch-xalta-nok",
+            "p037-savatda-qolgan-nok",
+            "p039-amallar-tartibi-jadvali",
+            "p039-misol-jadvali"
           ]
         }
       ],
@@ -1992,7 +2397,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-08-r1:q1",
+          "key": "math-5-p1-08-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $30 - 14 + 4$",
@@ -2030,7 +2435,7 @@
           ]
         },
         {
-          "key": "math-5-p1-08-r1:q2",
+          "key": "math-5-p1-08-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $60 \\div 3 \\div 4$",
@@ -2068,7 +2473,7 @@
           ]
         },
         {
-          "key": "math-5-p1-08-r1:q3",
+          "key": "math-5-p1-08-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $8 + 4 \\times 3 \\div 2$",
@@ -2107,7 +2512,7 @@
           ]
         },
         {
-          "key": "math-5-p1-08-r1:q4",
+          "key": "math-5-p1-08-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $28 - 6 \\times 2 + 14$",
@@ -2146,7 +2551,7 @@
           ]
         },
         {
-          "key": "math-5-p1-08-r1:q5",
+          "key": "math-5-p1-08-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $39 \\div 3 - 2 \\times 5 + 1$",
@@ -2185,7 +2590,7 @@
           ]
         },
         {
-          "key": "math-5-p1-08-r1:q6",
+          "key": "math-5-p1-08-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Ifodada qaysi amal birinchi bajariladi? $56 \\div 7 + 6 \\times 8$",
@@ -2235,7 +2640,7 @@
           ]
         },
         {
-          "key": "math-5-p1-08-r1:q7",
+          "key": "math-5-p1-08-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $25 - 6 \\times 4 + 1$",
@@ -2297,11 +2702,26 @@
       ]
     },
     {
-      "key": "math-5-p1-09-r1",
+      "key": "math-5-p1-09-r2",
       "sequence": 9,
       "title": "Qavsli ifodalarda amallarni bajarish tartibi",
       "xp_reward": 20,
-      "figures": [],
+      "figures": [
+        {
+          "id": "p041-mevali-likopchalar",
+          "kind": "image",
+          "src": "matematika-5-p1/p041-mevali-likopchalar.webp",
+          "width": 597,
+          "height": 555
+        },
+        {
+          "id": "p042-kalkulyatorda-qavs-tugmalari",
+          "kind": "image",
+          "src": "matematika-5-p1/p042-kalkulyatorda-qavs-tugmalari.webp",
+          "width": 519,
+          "height": 61
+        }
+      ],
       "cards": [
         {
           "title": "Qavs ichidan boshlang",
@@ -2325,7 +2745,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p041-mevali-likopchalar"
         },
         {
           "title": "Qavsdan keyingi amallar",
@@ -2349,7 +2770,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p042-kalkulyatorda-qavs-tugmalari"
         },
         {
           "title": "Bir nechta qavs",
@@ -2438,7 +2860,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-09-r1:q1",
+          "key": "math-5-p1-09-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $(38 - 6) \\times 2$",
@@ -2476,7 +2898,7 @@
           ]
         },
         {
-          "key": "math-5-p1-09-r1:q2",
+          "key": "math-5-p1-09-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Hisoblang. $56 \\div (4 \\times 2)$",
@@ -2514,7 +2936,7 @@
           ]
         },
         {
-          "key": "math-5-p1-09-r1:q3",
+          "key": "math-5-p1-09-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $(8 \\times 8) - (20 \\times 3)$",
@@ -2553,7 +2975,7 @@
           ]
         },
         {
-          "key": "math-5-p1-09-r1:q4",
+          "key": "math-5-p1-09-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $(9970 + 830) \\div 30$",
@@ -2591,7 +3013,7 @@
           ]
         },
         {
-          "key": "math-5-p1-09-r1:q5",
+          "key": "math-5-p1-09-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $108 + (93 - 57) \\times 8$",
@@ -2630,7 +3052,7 @@
           ]
         },
         {
-          "key": "math-5-p1-09-r1:q6",
+          "key": "math-5-p1-09-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Hisoblang. $70 - (12 + 43)$",
@@ -2681,7 +3103,7 @@
           ]
         },
         {
-          "key": "math-5-p1-09-r1:q7",
+          "key": "math-5-p1-09-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Hisoblang. $280 \\div 70 \\times (15 + 45)$",
@@ -2737,7 +3159,7 @@
       ]
     },
     {
-      "key": "math-5-p1-10-r1",
+      "key": "math-5-p1-10-r2",
       "sequence": 10,
       "title": "Matnli masalalar",
       "xp_reward": 20,
@@ -2760,6 +3182,62 @@
             ]
           ],
           "caption": "Ko‘ngilochar bog‘ chiptalari"
+        },
+        {
+          "id": "p043-daftar-qutilari-sxemasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p043-daftar-qutilari-sxemasi.webp",
+          "width": 717,
+          "height": 212
+        },
+        {
+          "id": "p043-televizor-tolovlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p043-televizor-tolovlari.webp",
+          "width": 670,
+          "height": 139
+        },
+        {
+          "id": "p044-tugma-qopchalari",
+          "kind": "image",
+          "src": "matematika-5-p1/p044-tugma-qopchalari.webp",
+          "width": 509,
+          "height": 196
+        },
+        {
+          "id": "p044-yoshlar-farqi",
+          "kind": "image",
+          "src": "matematika-5-p1/p044-yoshlar-farqi.webp",
+          "width": 832,
+          "height": 205
+        },
+        {
+          "id": "p045-pulni-taqsimlash-sxemasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p045-pulni-taqsimlash-sxemasi.webp",
+          "width": 845,
+          "height": 529
+        },
+        {
+          "id": "p046-chiptalar-narxi",
+          "kind": "image",
+          "src": "matematika-5-p1/p046-chiptalar-narxi.webp",
+          "width": 528,
+          "height": 201
+        },
+        {
+          "id": "p046-akmal-va-sardor-puli",
+          "kind": "image",
+          "src": "matematika-5-p1/p046-akmal-va-sardor-puli.webp",
+          "width": 1065,
+          "height": 285
+        },
+        {
+          "id": "p047-tennischilar-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p1/p047-tennischilar-jadvali.webp",
+          "width": 1080,
+          "height": 799
         }
       ],
       "cards": [
@@ -2785,7 +3263,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p043-daftar-qutilari-sxemasi"
         },
         {
           "title": "Qolganini teng taqsimlang",
@@ -2809,6 +3288,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p044-tugma-qopchalari",
+            "p045-pulni-taqsimlash-sxemasi"
           ]
         },
         {
@@ -2833,6 +3316,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p044-yoshlar-farqi",
+            "p046-akmal-va-sardor-puli",
+            "p047-tennischilar-jadvali"
           ]
         }
       ],
@@ -2864,7 +3352,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p043-televizor-tolovlari"
         },
         {
           "title": "Dalaning eni",
@@ -2900,7 +3389,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-10-r1:q1",
+          "key": "math-5-p1-10-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "28 o‘quvchi 4 oy davomida har oy 50 000 so‘mdan to‘ladi. Kurs uchun jami necha so‘m yig‘ildi?",
@@ -2938,7 +3427,7 @@
           ]
         },
         {
-          "key": "math-5-p1-10-r1:q2",
+          "key": "math-5-p1-10-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ishchi dushanbadan jumagacha kuniga 72 000 so‘m va shanba kuni 85 000 so‘m oldi. Jami necha so‘m oldi?",
@@ -2976,11 +3465,10 @@
           ]
         },
         {
-          "key": "math-5-p1-10-r1:q3",
+          "key": "math-5-p1-10-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "87 nafar katta yoshli va 96 nafar bola jadvaldagi chiptalardan oldi. Jami necha so‘m to‘lashdi?",
-          "figure": "f1",
           "answer": {
             "type": "number",
             "value": "3423000"
@@ -3013,10 +3501,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p046-chiptalar-narxi"
           ]
         },
         {
-          "key": "math-5-p1-10-r1:q4",
+          "key": "math-5-p1-10-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Konditsionerlar 6 948 000 so‘m turadi. Jamshid amaki 2 508 000 so‘mni oldindan to‘ladi. Qolganini 24 oy davomida teng to‘lasa, oyiga necha so‘m to‘laydi?",
@@ -3054,7 +3546,7 @@
           ]
         },
         {
-          "key": "math-5-p1-10-r1:q5",
+          "key": "math-5-p1-10-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "9 ta daftar va 17 ta qalam uchun 205 400 so‘m to‘landi. Bitta qalam 6550 so‘m tursa, bitta daftar necha so‘m turadi?",
@@ -3093,7 +3585,7 @@
           ]
         },
         {
-          "key": "math-5-p1-10-r1:q6",
+          "key": "math-5-p1-10-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "308 ta non savatlarga 12 tadan solindi. Nechta savat to‘ldi?",
@@ -3144,7 +3636,7 @@
           ]
         },
         {
-          "key": "math-5-p1-10-r1:q7",
+          "key": "math-5-p1-10-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "308 ta non savatlarga 12 tadan solindi. To‘la savatlar 23 000 so‘mdan, qolgan nonlar donasi 3000 so‘mdan sotildi. Jami necha so‘m tushdi?",
@@ -3204,7 +3696,7 @@
       ]
     },
     {
-      "key": "math-5-p1-11-r1",
+      "key": "math-5-p1-11-r2",
       "sequence": 11,
       "title": "O‘ylab ko‘ring. Muammoli topshiriq",
       "xp_reward": 20,
@@ -3227,13 +3719,26 @@
             ]
           ],
           "caption": "Har qadamda 1 qo‘shiladi"
+        },
+        {
+          "id": "p048-tortta-ketma-ket-son",
+          "kind": "image",
+          "src": "matematika-5-p1/p048-tortta-ketma-ket-son.webp",
+          "width": 643,
+          "height": 186
+        },
+        {
+          "id": "p048-noma-lum-ketma-ket-sonlar",
+          "kind": "image",
+          "src": "matematika-5-p1/p048-noma-lum-ketma-ket-sonlar.webp",
+          "width": 645,
+          "height": 184
         }
       ],
       "cards": [
         {
           "title": "Ketma-ket to‘rtta son",
           "body": "Har bir keyingi sonni topish uchun oldingisiga 1 ni qo‘shing.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 48,
@@ -3253,6 +3758,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p048-tortta-ketma-ket-son"
           ]
         },
         {
@@ -3334,7 +3843,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p048-noma-lum-ketma-ket-sonlar"
         },
         {
           "title": "Javobni tekshirish",
@@ -3368,7 +3878,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-11-r1:q1",
+          "key": "math-5-p1-11-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 250. Birinchi sonni toping.",
@@ -3404,10 +3914,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p048-noma-lum-ketma-ket-sonlar"
         },
         {
-          "key": "math-5-p1-11-r1:q2",
+          "key": "math-5-p1-11-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 250. Uchinchi sonni toping.",
@@ -3443,10 +3954,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p048-noma-lum-ketma-ket-sonlar"
         },
         {
-          "key": "math-5-p1-11-r1:q3",
+          "key": "math-5-p1-11-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 46. Ikkinchi sonni toping.",
@@ -3486,7 +3998,7 @@
           ]
         },
         {
-          "key": "math-5-p1-11-r1:q4",
+          "key": "math-5-p1-11-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 102. To‘rtinchi sonni toping.",
@@ -3526,7 +4038,7 @@
           ]
         },
         {
-          "key": "math-5-p1-11-r1:q5",
+          "key": "math-5-p1-11-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 166. Birinchi sonni toping.",
@@ -3566,7 +4078,7 @@
           ]
         },
         {
-          "key": "math-5-p1-11-r1:q6",
+          "key": "math-5-p1-11-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 78. Birinchi son qaysi?",
@@ -3618,7 +4130,7 @@
           ]
         },
         {
-          "key": "math-5-p1-11-r1:q7",
+          "key": "math-5-p1-11-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ketma-ket to‘rtta sonning yig‘indisi 134. Uchinchi sonni toping.",

@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-5-p2-13-r1",
+      "key": "math-5-p2-13-r2",
       "sequence": 13,
       "title": "Foiz tushunchasi",
       "xp_reward": 20,
@@ -23,13 +23,75 @@
           "parts": 4,
           "shaded": 1,
           "caption": "Yuz katakdan 25 tasi butunning choragini bildiradi"
+        },
+        {
+          "id": "p056-25-katak-boyalgan",
+          "kind": "image",
+          "src": "matematika-5-p2/p056-25-katak-boyalgan.webp",
+          "width": 536,
+          "height": 538
+        },
+        {
+          "id": "p056-40-katak-boyalgan",
+          "kind": "image",
+          "src": "matematika-5-p2/p056-40-katak-boyalgan.webp",
+          "width": 536,
+          "height": 541
+        },
+        {
+          "id": "p056-maxrajni-100-ga-keltirish",
+          "kind": "image",
+          "src": "matematika-5-p2/p056-maxrajni-100-ga-keltirish.webp",
+          "width": 606,
+          "height": 282
+        },
+        {
+          "id": "p057-35-foiz-boyalgan",
+          "kind": "image",
+          "src": "matematika-5-p2/p057-35-foiz-boyalgan.webp",
+          "width": 536,
+          "height": 538
+        },
+        {
+          "id": "p057-12-foiz-boyalgan",
+          "kind": "image",
+          "src": "matematika-5-p2/p057-12-foiz-boyalgan.webp",
+          "width": 536,
+          "height": 545
+        },
+        {
+          "id": "p058-rangli-kataklar",
+          "kind": "image",
+          "src": "matematika-5-p2/p058-rangli-kataklar.webp",
+          "width": 539,
+          "height": 536
+        },
+        {
+          "id": "p059-kundalik-foizlar",
+          "kind": "image",
+          "src": "matematika-5-p2/p059-kundalik-foizlar.webp",
+          "width": 1459,
+          "height": 399
+        },
+        {
+          "id": "p059-a-shakl",
+          "kind": "image",
+          "src": "matematika-5-p2/p059-a-shakl.webp",
+          "width": 340,
+          "height": 334
+        },
+        {
+          "id": "p059-b-shakl",
+          "kind": "image",
+          "src": "matematika-5-p2/p059-b-shakl.webp",
+          "width": 343,
+          "height": 334
         }
       ],
       "cards": [
         {
           "title": "Eslang. Yuzdan bir ulush",
           "body": "100 ta teng katakdan 25 tasi bo‘yalgan bo‘lsa, bo‘yalgan qism $\\frac{25}{100} = 0{,}25$ ga teng.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 56,
@@ -49,6 +111,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p056-25-katak-boyalgan",
+            "p056-40-katak-boyalgan",
+            "p056-maxrajni-100-ga-keltirish"
           ]
         },
         {
@@ -73,6 +141,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p057-35-foiz-boyalgan",
+            "p058-rangli-kataklar",
+            "p059-kundalik-foizlar"
           ]
         },
         {
@@ -97,6 +170,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p057-12-foiz-boyalgan",
+            "p059-a-shakl",
+            "p059-b-shakl"
           ]
         }
       ],
@@ -161,7 +239,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p2-13-r1:q1",
+          "key": "math-5-p2-13-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "$\\frac{2}{100}$ necha foiz? Faqat sonni yozing.",
@@ -211,7 +289,7 @@
           ]
         },
         {
-          "key": "math-5-p2-13-r1:q2",
+          "key": "math-5-p2-13-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$\\frac{42}{100}$ necha foiz? Faqat sonni yozing.",
@@ -248,7 +326,7 @@
           ]
         },
         {
-          "key": "math-5-p2-13-r1:q3",
+          "key": "math-5-p2-13-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\frac{100}{100}$ necha foiz? Faqat sonni yozing.",
@@ -285,7 +363,7 @@
           ]
         },
         {
-          "key": "math-5-p2-13-r1:q4",
+          "key": "math-5-p2-13-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "0,43 necha foiz? Faqat sonni yozing.",
@@ -322,7 +400,7 @@
           ]
         },
         {
-          "key": "math-5-p2-13-r1:q5",
+          "key": "math-5-p2-13-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "0,04 necha foiz? Faqat sonni yozing.",
@@ -359,7 +437,7 @@
           ]
         },
         {
-          "key": "math-5-p2-13-r1:q6",
+          "key": "math-5-p2-13-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jamila 100 000 so‘mdan 15 000 so‘m sarfladi. Pulining necha foizini sarfladi? Faqat sonni yozing.",
@@ -396,7 +474,7 @@
           ]
         },
         {
-          "key": "math-5-p2-13-r1:q7",
+          "key": "math-5-p2-13-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jamila 100 000 so‘mdan 15 000 so‘m sarfladi. Pulining necha foizi qoldi? Faqat sonni yozing.",
@@ -456,7 +534,7 @@
       ]
     },
     {
-      "key": "math-5-p2-14-r1",
+      "key": "math-5-p2-14-r2",
       "sequence": 14,
       "title": "Oddiy kasr, o‘nli kasr va foizlar orasidagi munosabatlar",
       "xp_reward": 20,
@@ -468,13 +546,68 @@
           "parts": 5,
           "shaded": 3,
           "caption": "Bo‘yalgan ulush yuzdan oltmishga teng"
+        },
+        {
+          "id": "p060-3-5-ni-foizga-aylantirish",
+          "kind": "image",
+          "src": "matematika-5-p2/p060-3-5-ni-foizga-aylantirish.webp",
+          "width": 1187,
+          "height": 536
+        },
+        {
+          "id": "p061-16-200-ni-8-100-ga",
+          "kind": "image",
+          "src": "matematika-5-p2/p061-16-200-ni-8-100-ga.webp",
+          "width": 1153,
+          "height": 538
+        },
+        {
+          "id": "p063-100-va-200-katakli-tor",
+          "kind": "image",
+          "src": "matematika-5-p2/p063-100-va-200-katakli-tor.webp",
+          "width": 1376,
+          "height": 484
+        },
+        {
+          "id": "p063-shahar-manzarasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p063-shahar-manzarasi.webp",
+          "width": 679,
+          "height": 431
+        },
+        {
+          "id": "p064-foiz-tasmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p064-foiz-tasmasi.webp",
+          "width": 1242,
+          "height": 215
+        },
+        {
+          "id": "p064-foiz-va-onli-kasr-oqi",
+          "kind": "image",
+          "src": "matematika-5-p2/p064-foiz-va-onli-kasr-oqi.webp",
+          "width": 1279,
+          "height": 243
+        },
+        {
+          "id": "p064-olchov-tasmasi-20-foiz",
+          "kind": "image",
+          "src": "matematika-5-p2/p064-olchov-tasmasi-20-foiz.webp",
+          "width": 1296,
+          "height": 270
+        },
+        {
+          "id": "p064-olchov-tasmasi-86-foiz",
+          "kind": "image",
+          "src": "matematika-5-p2/p064-olchov-tasmasi-86-foiz.webp",
+          "width": 1296,
+          "height": 263
         }
       ],
       "cards": [
         {
           "title": "Oddiy kasrdan foizga",
           "body": "Kasrni maxraji 100 bo‘lgan teng kuchli kasrga aylantiring. Hosil bo‘lgan surat foiz miqdorini bildiradi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 60,
@@ -494,6 +627,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p060-3-5-ni-foizga-aylantirish",
+            "p061-16-200-ni-8-100-ga",
+            "p063-100-va-200-katakli-tor"
           ]
         },
         {
@@ -518,6 +657,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p063-shahar-manzarasi",
+            "p064-foiz-tasmasi"
           ]
         },
         {
@@ -542,6 +685,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p064-olchov-tasmasi-20-foiz",
+            "p064-olchov-tasmasi-86-foiz"
           ]
         },
         {
@@ -566,7 +713,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p064-foiz-va-onli-kasr-oqi"
         }
       ],
       "examples": [
@@ -632,7 +780,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p2-14-r1:q1",
+          "key": "math-5-p2-14-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "$\\frac{13}{20}$ necha foiz? Faqat sonni yozing.",
@@ -682,7 +830,7 @@
           ]
         },
         {
-          "key": "math-5-p2-14-r1:q2",
+          "key": "math-5-p2-14-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$\\frac{9}{25}$ necha foiz? Faqat sonni yozing.",
@@ -719,7 +867,7 @@
           ]
         },
         {
-          "key": "math-5-p2-14-r1:q3",
+          "key": "math-5-p2-14-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\frac{32}{200}$ necha foiz? Faqat sonni yozing.",
@@ -756,7 +904,7 @@
           ]
         },
         {
-          "key": "math-5-p2-14-r1:q4",
+          "key": "math-5-p2-14-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "0,26 necha foiz? Faqat sonni yozing.",
@@ -793,7 +941,7 @@
           ]
         },
         {
-          "key": "math-5-p2-14-r1:q5",
+          "key": "math-5-p2-14-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "$40\\%$ ni qisqarmas oddiy kasr bilan yozing.",
@@ -830,7 +978,7 @@
           ]
         },
         {
-          "key": "math-5-p2-14-r1:q6",
+          "key": "math-5-p2-14-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "$14\\%$ ni qisqarmas oddiy kasr bilan yozing.",
@@ -867,7 +1015,7 @@
           ]
         },
         {
-          "key": "math-5-p2-14-r1:q7",
+          "key": "math-5-p2-14-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "$5\\%$ ni o‘nli kasr bilan yozing.",
@@ -924,7 +1072,7 @@
       ]
     },
     {
-      "key": "math-5-p2-15-r1",
+      "key": "math-5-p2-15-r2",
       "sequence": 15,
       "title": "Miqdorning foizi",
       "xp_reward": 20,
@@ -936,13 +1084,26 @@
           "parts": 20,
           "shaded": 11,
           "caption": "O‘quvchilarning 55 foizi qizlar"
+        },
+        {
+          "id": "p066-600-oquvchi-chizmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p066-600-oquvchi-chizmasi.webp",
+          "width": 780,
+          "height": 312
+        },
+        {
+          "id": "p067-6-40-boyalgan",
+          "kind": "image",
+          "src": "matematika-5-p2/p067-6-40-boyalgan.webp",
+          "width": 590,
+          "height": 251
         }
       ],
       "cards": [
         {
           "title": "Foizni kasrga aylantiring",
           "body": "Berilgan miqdorning 55 foizini topish uchun miqdorni $\\frac{55}{100}$ ga ko‘paytiring.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 66,
@@ -962,6 +1123,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p066-600-oquvchi-chizmasi"
           ]
         },
         {
@@ -1010,7 +1175,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p067-6-40-boyalgan"
         }
       ],
       "examples": [
@@ -1075,7 +1241,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p2-15-r1:q1",
+          "key": "math-5-p2-15-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "150 ning 30 foizini toping.",
@@ -1125,7 +1291,7 @@
           ]
         },
         {
-          "key": "math-5-p2-15-r1:q2",
+          "key": "math-5-p2-15-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "300 ning 55 foizini toping.",
@@ -1162,7 +1328,7 @@
           ]
         },
         {
-          "key": "math-5-p2-15-r1:q3",
+          "key": "math-5-p2-15-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "480 g ning 90 foizi necha gramm?",
@@ -1199,7 +1365,7 @@
           ]
         },
         {
-          "key": "math-5-p2-15-r1:q4",
+          "key": "math-5-p2-15-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "750 ml ning 82 foizi necha millilitr?",
@@ -1236,7 +1402,7 @@
           ]
         },
         {
-          "key": "math-5-p2-15-r1:q5",
+          "key": "math-5-p2-15-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "20 metrning necha foizi 9 metr? Faqat sonni yozing.",
@@ -1273,7 +1439,7 @@
           ]
         },
         {
-          "key": "math-5-p2-15-r1:q6",
+          "key": "math-5-p2-15-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "200 ta tugmaning 56 tasi dumaloq. Necha foizi dumaloq? Faqat sonni yozing.",
@@ -1310,7 +1476,7 @@
           ]
         },
         {
-          "key": "math-5-p2-15-r1:q7",
+          "key": "math-5-p2-15-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Testda eng ko‘pi 120 ball. Po‘lat uning 60 foizini to‘pladi. U necha ball to‘plagan?",
@@ -1367,7 +1533,7 @@
       ]
     },
     {
-      "key": "math-5-p2-16-r1",
+      "key": "math-5-p2-16-r2",
       "sequence": 16,
       "title": "Matnli masalalar",
       "xp_reward": 20,
@@ -1410,13 +1576,40 @@
             ]
           ],
           "caption": "To‘rtta sinf"
+        },
+        {
+          "id": "p069-750000-som-chizmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p069-750000-som-chizmasi.webp",
+          "width": 933,
+          "height": 328
+        },
+        {
+          "id": "p070-hayvonlar-chizmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p070-hayvonlar-chizmasi.webp",
+          "width": 1080,
+          "height": 450
+        },
+        {
+          "id": "p070-sinflar-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p2/p070-sinflar-jadvali.webp",
+          "width": 1138,
+          "height": 364
+        },
+        {
+          "id": "p071-kutubxona-javoni",
+          "kind": "image",
+          "src": "matematika-5-p2/p071-kutubxona-javoni.webp",
+          "width": 1186,
+          "height": 273
         }
       ],
       "cards": [
         {
           "title": "Qolgan ulush",
           "body": "Sarflangan foizni 100 foizdan ayiring. Qolgan miqdorni hisoblash uchun shu foizni dastlabki pulga qo‘llang.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 69,
@@ -1436,6 +1629,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p069-750000-som-chizmasi"
           ]
         },
         {
@@ -1460,12 +1657,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p070-hayvonlar-chizmasi"
         },
         {
           "title": "Avval noma’lum qismni toping",
           "body": "Ma’lum qismlarni jamidan ayiring. So‘ng topilgan qismning jamiga nisbatini foizda ifodalang.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 70,
@@ -1485,6 +1682,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p070-sinflar-jadvali",
+            "p071-kutubxona-javoni"
           ]
         }
       ],
@@ -1551,7 +1753,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p2-16-r1:q1",
+          "key": "math-5-p2-16-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "360 tomoshabinning 45 foizi erkak, 30 foizi ayol. Qolganlari bolalar. Bolalar necha foiz? Faqat sonni yozing.",
@@ -1601,7 +1803,7 @@
           ]
         },
         {
-          "key": "math-5-p2-16-r1:q2",
+          "key": "math-5-p2-16-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "360 tomoshabinning 45 foizi erkak, 30 foizi ayol. Katta yoshdagilar necha nafar?",
@@ -1639,7 +1841,7 @@
           ]
         },
         {
-          "key": "math-5-p2-16-r1:q3",
+          "key": "math-5-p2-16-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "1 500 000 so‘m maoshdan 210 000 so‘m yo‘lkiraga ketadi. Bu maoshning necha foizi? Faqat sonni yozing.",
@@ -1676,7 +1878,7 @@
           ]
         },
         {
-          "key": "math-5-p2-16-r1:q4",
+          "key": "math-5-p2-16-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "1 500 000 so‘m maoshdan 210 000 so‘m yo‘lkiraga, 450 000 so‘m ovqatga sarflandi. Qolgani jamg‘arildi. Maoshning necha foizi jamg‘arildi? Faqat sonni yozing.",
@@ -1714,7 +1916,7 @@
           ]
         },
         {
-          "key": "math-5-p2-16-r1:q5",
+          "key": "math-5-p2-16-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "4000 chiptadan 800 tasi chiptaxonada, $\\frac{11}{20}$ qismi onlayn sotildi. Necha foizi sotilmadi? Faqat sonni yozing.",
@@ -1753,7 +1955,7 @@
           ]
         },
         {
-          "key": "math-5-p2-16-r1:q6",
+          "key": "math-5-p2-16-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "420 o‘quvchining 55 foizi o‘g‘il bola, qolgani qiz. O‘g‘il bolalar nechta ko‘p?",
@@ -1791,7 +1993,7 @@
           ]
         },
         {
-          "key": "math-5-p2-16-r1:q7",
+          "key": "math-5-p2-16-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "1250 o‘quvchidan 750 nafari qiz. Qolgan o‘g‘il bolalar necha foizni tashkil etadi? Faqat sonni yozing.",
@@ -1849,7 +2051,7 @@
       ]
     },
     {
-      "key": "math-5-p2-17-r1",
+      "key": "math-5-p2-17-r2",
       "sequence": 17,
       "title": "QQS (qo‘shilgan qiymat solig‘i), chegirma va omonat foizi",
       "xp_reward": 20,
@@ -1876,6 +2078,97 @@
             ]
           ],
           "caption": "Darslikdagi A bank tarifi"
+        },
+        {
+          "id": "p055-mobil-aloqa-tariflari",
+          "kind": "image",
+          "src": "matematika-5-p2/p055-mobil-aloqa-tariflari.webp",
+          "width": 670,
+          "height": 848
+        },
+        {
+          "id": "p073-sumka-narxi",
+          "kind": "image",
+          "src": "matematika-5-p2/p073-sumka-narxi.webp",
+          "width": 670,
+          "height": 502
+        },
+        {
+          "id": "p073-xarid-cheki",
+          "kind": "image",
+          "src": "matematika-5-p2/p073-xarid-cheki.webp",
+          "width": 603,
+          "height": 627
+        },
+        {
+          "id": "p074-futbolka-chegirmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p074-futbolka-chegirmasi.webp",
+          "width": 670,
+          "height": 321
+        },
+        {
+          "id": "p074-a-va-b-bank-foizlari",
+          "kind": "image",
+          "src": "matematika-5-p2/p074-a-va-b-bank-foizlari.webp",
+          "width": 1407,
+          "height": 334
+        },
+        {
+          "id": "p075-a-va-b-bank-jadvallari",
+          "kind": "image",
+          "src": "matematika-5-p2/p075-a-va-b-bank-jadvallari.webp",
+          "width": 1281,
+          "height": 355
+        },
+        {
+          "id": "p075-supermarket-chegirmalari",
+          "kind": "image",
+          "src": "matematika-5-p2/p075-supermarket-chegirmalari.webp",
+          "width": 1354,
+          "height": 651
+        },
+        {
+          "id": "p076-televizor-narxi",
+          "kind": "image",
+          "src": "matematika-5-p2/p076-televizor-narxi.webp",
+          "width": 618,
+          "height": 252
+        },
+        {
+          "id": "p076-mototsikl-narxi",
+          "kind": "image",
+          "src": "matematika-5-p2/p076-mototsikl-narxi.webp",
+          "width": 587,
+          "height": 252
+        },
+        {
+          "id": "p076-planshet-chegirmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p076-planshet-chegirmasi.webp",
+          "width": 645,
+          "height": 215
+        },
+        {
+          "id": "p076-soat-chegirmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p076-soat-chegirmasi.webp",
+          "width": 502,
+          "height": 230
+        },
+        {
+          "id": "p076-krossovka-chegirmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p076-krossovka-chegirmasi.webp",
+          "width": 533,
+          "height": 243
+        },
+        {
+          "id": "p076-a-bank-omonat-foizlari",
+          "kind": "image",
+          "src": "matematika-5-p2/p076-a-bank-omonat-foizlari.webp",
+          "width": 1382,
+          "height": 230
         }
       ],
       "cards": [
@@ -1901,6 +2194,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p073-xarid-cheki",
+            "p076-mototsikl-narxi"
           ]
         },
         {
@@ -1925,12 +2222,17 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p055-mobil-aloqa-tariflari",
+            "p074-futbolka-chegirmasi",
+            "p075-supermarket-chegirmalari",
+            "p076-krossovka-chegirmasi"
           ]
         },
         {
           "title": "Omonat foizini tanlang",
           "body": "Jadvaldan omonat miqdoriga mos bir yillik foizni toping. Omonatning shu foizi yillik qo‘shimcha mablag‘ bo‘ladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 76,
@@ -1950,6 +2252,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p074-a-va-b-bank-foizlari",
+            "p075-a-va-b-bank-jadvallari"
           ]
         }
       ],
@@ -2014,7 +2321,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p2-17-r1:q1",
+          "key": "math-5-p2-17-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "QQSsiz narx 1 500 000 so‘m. 12 foiz QQS necha so‘m?",
@@ -2061,10 +2368,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p076-televizor-narxi"
         },
         {
-          "key": "math-5-p2-17-r1:q2",
+          "key": "math-5-p2-17-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "455 000 so‘mlik buyumga 30 foiz chegirma berildi. Chegirma necha so‘m?",
@@ -2098,10 +2406,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p076-soat-chegirmasi"
         },
         {
-          "key": "math-5-p2-17-r1:q3",
+          "key": "math-5-p2-17-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "5 500 000 so‘mga 15 foiz chegirma berildi. Chegirma necha so‘m?",
@@ -2135,14 +2444,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p076-planshet-chegirmasi"
         },
         {
-          "key": "math-5-p2-17-r1:q4",
+          "key": "math-5-p2-17-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jadval bo‘yicha 15 000 dollarlik omonatga bir yilda necha dollar qo‘shiladi?",
-          "figure": "f1",
           "answer": {
             "type": "number",
             "value": "150"
@@ -2173,14 +2482,17 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p076-a-bank-omonat-foizlari"
           ]
         },
         {
-          "key": "math-5-p2-17-r1:q5",
+          "key": "math-5-p2-17-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jadval bo‘yicha 8000 dollarlik omonatga bir yilda necha dollar qo‘shiladi?",
-          "figure": "f1",
           "answer": {
             "type": "number",
             "value": "40"
@@ -2211,10 +2523,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p076-a-bank-omonat-foizlari"
           ]
         },
         {
-          "key": "math-5-p2-17-r1:q6",
+          "key": "math-5-p2-17-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "450 000 so‘mlik sumkaga 12 foiz QQS qo‘shiladi. Jami narx necha so‘m?",
@@ -2249,10 +2565,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p073-sumka-narxi"
         },
         {
-          "key": "math-5-p2-17-r1:q7",
+          "key": "math-5-p2-17-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "12 000 dollar bir yilga 1 foizli omonatga qo‘yildi. Necha dollar qo‘shiladi?",
@@ -2309,7 +2626,7 @@
       ]
     },
     {
-      "key": "math-5-p2-18-r1",
+      "key": "math-5-p2-18-r2",
       "sequence": 18,
       "title": "Matnli masalalar",
       "xp_reward": 20,
@@ -2321,6 +2638,48 @@
           "parts": 10,
           "shaded": 3,
           "caption": "Asl narxdan uchta o‘ndan bir ulush chegiriladi"
+        },
+        {
+          "id": "p077-kir-yuvish-mashinasi-chizmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p077-kir-yuvish-mashinasi-chizmasi.webp",
+          "width": 1028,
+          "height": 346
+        },
+        {
+          "id": "p078-televizor-chegirma-chizmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p078-televizor-chegirma-chizmasi.webp",
+          "width": 1174,
+          "height": 364
+        },
+        {
+          "id": "p079-muzlatkich-chegirma-chizmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p079-muzlatkich-chegirma-chizmasi.webp",
+          "width": 1113,
+          "height": 331
+        },
+        {
+          "id": "p080-restoran-tushlik-chegirmasi",
+          "kind": "image",
+          "src": "matematika-5-p2/p080-restoran-tushlik-chegirmasi.webp",
+          "width": 422,
+          "height": 462
+        },
+        {
+          "id": "p081-a-dokon-telefon",
+          "kind": "image",
+          "src": "matematika-5-p2/p081-a-dokon-telefon.webp",
+          "width": 303,
+          "height": 420
+        },
+        {
+          "id": "p081-b-dokon-telefon",
+          "kind": "image",
+          "src": "matematika-5-p2/p081-b-dokon-telefon.webp",
+          "width": 304,
+          "height": 420
         }
       ],
       "cards": [
@@ -2346,12 +2705,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p077-kir-yuvish-mashinasi-chizmasi"
         },
         {
           "title": "Chegirmadan keyingi foiz",
           "body": "30 foiz chegirmadan keyin narxning 70 foizi qoladi. Shu ulushni asl narxdan hisoblang.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 78,
@@ -2371,6 +2730,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p078-televizor-chegirma-chizmasi",
+            "p079-muzlatkich-chegirma-chizmasi"
           ]
         },
         {
@@ -2461,7 +2825,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p2-18-r1:q1",
+          "key": "math-5-p2-18-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "1 650 000 so‘mlik videokameraga 20 foiz chegirma berildi. Yangi narxi necha so‘m?",
@@ -2511,7 +2875,7 @@
           ]
         },
         {
-          "key": "math-5-p2-18-r1:q2",
+          "key": "math-5-p2-18-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "300 000 so‘mlik ko‘ylakka 12 foiz QQS qo‘shildi. Jami necha so‘m?",
@@ -2549,7 +2913,7 @@
           ]
         },
         {
-          "key": "math-5-p2-18-r1:q3",
+          "key": "math-5-p2-18-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "2986 dollar bir yilga 1,5 foizli omonatga qo‘yildi. Yil oxirida necha dollar bo‘ladi?",
@@ -2587,7 +2951,7 @@
           ]
         },
         {
-          "key": "math-5-p2-18-r1:q4",
+          "key": "math-5-p2-18-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "7000 dollar yillik 4 foiz foyda keltiradi. Bir yillik foyda necha dollar?",
@@ -2624,7 +2988,7 @@
           ]
         },
         {
-          "key": "math-5-p2-18-r1:q5",
+          "key": "math-5-p2-18-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tushlik 25 000 so‘m. Dushanbadan jumagacha 10 foiz chegirma bor. Juma va yakshanba tushliklari uchun jami necha so‘m to‘lanadi?",
@@ -2659,10 +3023,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p080-restoran-tushlik-chegirmasi"
         },
         {
-          "key": "math-5-p2-18-r1:q6",
+          "key": "math-5-p2-18-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "A do‘konda telefon 6 800 000 so‘m va chegirma 12 foiz. Yangi narx necha so‘m?",
@@ -2696,10 +3061,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p081-a-dokon-telefon"
         },
         {
-          "key": "math-5-p2-18-r1:q7",
+          "key": "math-5-p2-18-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "B do‘konda telefon 8 000 000 so‘m va chegirma 25 foiz. Yangi narx necha so‘m?",
@@ -2733,7 +3099,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p081-b-dokon-telefon"
         }
       ],
       "source_refs": [
