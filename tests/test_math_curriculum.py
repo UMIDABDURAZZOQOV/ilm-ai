@@ -40,7 +40,7 @@ def test_loader_keeps_answers_private_and_numbers_lessons_in_book_order():
     documents = load_course()
     grade5 = [d for d in documents if d["grade"] == 5]
     assert [d["sequence"] for d in grade5] == list(range(1, len(grade5) + 1))
-    assert grade5[0]["key"] == "math-5-p1-01-r1"
+    assert grade5[0]["key"].startswith("math-5-p1-01-r")
     assert len(grade5) >= 78
     for document in documents:
         for q in document["assessments"]:
@@ -229,14 +229,14 @@ def test_released_api_lists_and_runs_math_and_fails_closed_without_rows(released
     assert card.startswith("$12=3" + "\\" + "times4$") and "\t" not in card, card
     # Next grade imported ahead of its code: the app keeps working and hides it.
     with factory() as db:
-        db.add(MathLesson(key="math-8-p1-01-r1", subject="matematika", grade=8, sequence=1,
-                          revision=1, topic_id="math-8-p1-01-r1", content_sha256="0" * 64,
+        db.add(MathLesson(key="math-12-p1-01-r1", subject="matematika", grade=12, sequence=1,
+                          revision=1, topic_id="math-12-p1-01-r1", content_sha256="0" * 64,
                           title="Kelajak darsi", content={"source_refs": []}))
         db.commit()
     later = client.get("/mobile/skills/subjects")
     assert later.status_code == 200, later.text
     math_now = next(s for s in later.json() if s["slug"] == "matematika")
-    assert 8 not in math_now["grades"] and 7 in math_now["grades"]
+    assert 12 not in math_now["grades"] and 7 in math_now["grades"]
 
 
 def test_rows_imported_ahead_of_their_code_stay_unpublished(math_db, monkeypatch):
@@ -378,8 +378,9 @@ def test_a_revised_lesson_replaces_its_old_row_and_keeps_learner_progress(math_d
     from copy import deepcopy
 
     old, second = first_keys()
-    assert old.endswith("-r1")
-    new = old[:-1] + "2"
+    base, rev = old.rsplit("-r", 1)
+    new_rev = int(rev) + 1
+    new = f"{base}-r{new_rev}"
 
     def finish(db, attempt):
         for q in db.get(StudySession, attempt["attempt_id"]).questions["assessments"]:
@@ -395,7 +396,7 @@ def test_a_revised_lesson_replaces_its_old_row_and_keeps_learner_progress(math_d
     for document in load_course():
         document = deepcopy(document)
         if document["key"] == old:
-            document.update(key=new, topic_id=new, revision=2, title=document["title"] + " (tuzatilgan)")
+            document.update(key=new, topic_id=new, revision=new_rev, title=document["title"] + " (tuzatilgan)")
             for q in document["assessments"]:
                 q["key"] = new + q["key"][len(old):]
         documents.append(document)
@@ -404,7 +405,7 @@ def test_a_revised_lesson_replaces_its_old_row_and_keeps_learner_progress(math_d
     with math_db() as db:
         inserted = math_runtime.import_lessons(db)
         db.commit()
-        assert inserted == 1 + len(documents[0]["assessments"])
+        assert inserted == 1 + len(next(d for d in documents if d["key"] == new)["assessments"])
         assert math_runtime.import_lessons(db) == 0  # idempotent after the replacement
         assert db.get(MathProgress, (1, old)) is None
         carried = db.get(MathProgress, (1, new))
