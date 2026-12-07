@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p3",
+  "chapter": {
+    "id": "math-3-p3-ch06",
+    "order": 6,
+    "title": "Koordinata burchagi, simmetriya va tenglamalar"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p3-39-r1",
+      "sequence": 39,
+      "title": "Koordinata burchagi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p113-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p113-1.webp",
+          "width": 979,
+          "height": 157
+        },
+        {
+          "id": "p113-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p113-2.webp",
+          "width": 790,
+          "height": 520
+        },
+        {
+          "id": "p114-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p114-1.webp",
+          "width": 734,
+          "height": 415
+        },
+        {
+          "id": "p115-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p115-1.webp",
+          "width": 329,
+          "height": 212
+        }
+      ],
+      "cards": [
+        {
+          "title": "Koordinata burchagi",
+          "body": "Obyektning tekislikdagi joyini aniq bilish uchun ikkita koordinata nuridan iborat koordinata burchagi chiziladi: biri gorizontal ($OX$), ikkinchisi vertikal ($OY$).",
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "ikkita koordinata nuridan iborat koordinata"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "a2adae784658837f775178787020649d77d2895bb132218af0485a9725e42948"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nuqtaning koordinatalari",
+          "body": "Obyektning joyi ikkita son bilan yoziladi: oldin gorizontal $OX$ o‘qi bo‘yicha qadamlar soni, keyin vertikal $OY$ o‘qi bo‘yicha qadamlar soni. Masalan, $(4; 3)$ — o‘ngga 4 qadam, yuqoriga 3 qadam.\n\nBu sonlar juftligi nuqtaning koordinata burchagidagi koordinatalari deb ataladi.",
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "nuqtaning koordinata burchagidagi koordinatalari deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "a2adae784658837f775178787020649d77d2895bb132218af0485a9725e42948"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Xaritadagi obyektlar",
+          "problem": "Xaritadagi $B$, $C$, $D$, $E$ obyektlarining koordinatalarini toping.",
+          "steps": [
+            "Har bir nuqtadan pastga — $OX$ o‘qiga, chapga — $OY$ o‘qiga qaraymiz.",
+            "$B(2; 1)$, $C(2; 5)$, $D(4; 3)$, $E(8; 2)$."
+          ],
+          "answer": "$B(2; 1)$, $C(2; 5)$, $D(4; 3)$, $E(8; 2)$",
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Xaritadagi har bir obyektning o‘rnini aniqlang"
+            }
+          ],
+          "figure": "p113-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "e32a7ffa62abe7247b94eae51b6f916f83cf4c1936d5b9c8a2e4cb81b16527f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘g‘ri to‘rtburchak uchlari",
+          "problem": "Chizmadagi $ABCD$ to‘g‘ri to‘rtburchak uchlarining koordinatalarini toping.",
+          "steps": [
+            "$A$ va $B$ 4-gorizontalda, $D$ va $C$ 1-gorizontalda yotadi.",
+            "$A$ va $D$ 1-vertikalda, $B$ va $C$ 6-vertikalda."
+          ],
+          "answer": "$A(1; 4)$, $B(6; 4)$, $C(6; 1)$, $D(1; 1)$",
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "uchlari koordinatalarini toping"
+            }
+          ],
+          "figure": "p115-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "24586d92cadf545be3315f6746381f289b2b7fad4ca552f10f1fb9821fbbf520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-39-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi burchaklardan qaysi biri to‘g‘ri burchak?",
+          "figure": "p113-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$A$"
+            },
+            {
+              "id": "o2",
+              "label": "$B$"
+            },
+            {
+              "id": "o3",
+              "label": "$C$"
+            },
+            {
+              "id": "o4",
+              "label": "$E$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $C$ burchakning tomonlari vertikal va gorizontal — u to‘g‘ri burchak.",
+            "incorrect": "Yana bir bor qarang: $B$ va $D$ — o‘tkir burchaklar, $A$ va $E$ — o‘tmas burchaklar."
+          },
+          "solution": [
+            "$B$ va $D$ — o‘tkir burchaklar, $A$ va $E$ — o‘tmas burchaklar.",
+            "$C$ burchakning tomonlari vertikal va gorizontal — u to‘g‘ri burchak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Burchak o‘lchagich yordamida o‘tkir, o‘tmas va to‘g‘ri burchaklarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "e32a7ffa62abe7247b94eae51b6f916f83cf4c1936d5b9c8a2e4cb81b16527f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Xaritadagi $M$ obyektining koordinatalari qanday?",
+          "figure": "p113-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(10; 5)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(5; 10)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(10; 6)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(9; 5)$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chapga qarasak, $OY$ o‘qida 5. Oldin gorizontal son yoziladi: $(10; 5)$.",
+            "incorrect": "Yana bir bor qarang: $M$ dan pastga tushsak, $OX$ o‘qida 10 ni ko‘ramiz."
+          },
+          "solution": [
+            "$M$ dan pastga tushsak, $OX$ o‘qida 10 ni ko‘ramiz.",
+            "Chapga qarasak, $OY$ o‘qida 5. Oldin gorizontal son yoziladi: $(10; 5)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Xaritadagi har bir obyektning o‘rnini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "e32a7ffa62abe7247b94eae51b6f916f83cf4c1936d5b9c8a2e4cb81b16527f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Xaritadagi $K$ obyektiga yetish uchun gorizontal va vertikal yo‘nalishda necha qadam yurish kerak?",
+          "figure": "p113-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gorizontal 12, vertikal 3"
+            },
+            {
+              "id": "o2",
+              "label": "gorizontal 3, vertikal 12"
+            },
+            {
+              "id": "o3",
+              "label": "gorizontal 12, vertikal 4"
+            },
+            {
+              "id": "o4",
+              "label": "gorizontal 11, vertikal 3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, $K(12; 3)$.",
+            "incorrect": "Yana bir bor qarang: $K$ nuqta $OX$ o‘qida 12 ning, $OY$ o‘qida 3 ning ro‘parasida."
+          },
+          "solution": [
+            "$K$ nuqta $OX$ o‘qida 12 ning, $OY$ o‘qida 3 ning ro‘parasida.",
+            "Demak, $K(12; 3)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Xaritadagi har bir obyektning o‘rnini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "e32a7ffa62abe7247b94eae51b6f916f83cf4c1936d5b9c8a2e4cb81b16527f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Chizmadagi qaysi nuqtaning koordinatalari $(6; 3)$?",
+          "figure": "p114-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$D$"
+            },
+            {
+              "id": "o2",
+              "label": "$F$"
+            },
+            {
+              "id": "o3",
+              "label": "$E$"
+            },
+            {
+              "id": "o4",
+              "label": "$C$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu — $E$ nuqta.",
+            "incorrect": "Yana bir bor qarang: $OX$ o‘qida 6, $OY$ o‘qida 3 ga mos nuqtani qidiramiz."
+          },
+          "solution": [
+            "$OX$ o‘qida 6, $OY$ o‘qida 3 ga mos nuqtani qidiramiz.",
+            "Bu — $E$ nuqta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "nuqtalarning koordinatalarini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "a2adae784658837f775178787020649d77d2895bb132218af0485a9725e42948"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Chizmadagi $F$ nuqtaning koordinatalari qanday?",
+          "figure": "p114-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(4; 8)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(8; 3)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(8; 4)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(7; 4)$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oldin gorizontal son: $F(8; 4)$.",
+            "incorrect": "Yana bir bor qarang: $F$ dan pastga — 8, chapga — 4."
+          },
+          "solution": [
+            "$F$ dan pastga — 8, chapga — 4.",
+            "Oldin gorizontal son: $F(8; 4)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "nuqtalarning koordinatalarini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "a2adae784658837f775178787020649d77d2895bb132218af0485a9725e42948"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki sonning ko‘paytmasi 360 ga teng. Ulardan biri 90 bo‘lsa, bu ikki sonning ayirmasi nimaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "86"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma: $90 - 4 = 86$.",
+            "incorrect": "Yana bir bor qarang: Tenglama: $90 \\cdot x = 360$, $x = 360 : 90 = 4$."
+          },
+          "solution": [
+            "Tenglama: $90 \\cdot x = 360$, $x = 360 : 90 = 4$.",
+            "Tekshirish: $90 \\cdot 4 = 360$.",
+            "Ayirma: $90 - 4 = 86$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Ikki sonning ko‘paytmasi 360 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "24586d92cadf545be3315f6746381f289b2b7fad4ca552f10f1fb9821fbbf520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki sonning bo‘linmasi 600 ga teng. Ulardan biri (bo‘luvchi) 30 bo‘lsa, bu ikki sonning yig‘indisi nimaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "18030"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi: $18000 + 30 = 18030$.",
+            "incorrect": "Yana bir bor qarang: Tenglama: $x : 30 = 600$, $x = 600 \\cdot 30 = 18000$."
+          },
+          "solution": [
+            "Tenglama: $x : 30 = 600$, $x = 600 \\cdot 30 = 18000$.",
+            "Tekshirish: $18000 : 30 = 600$.",
+            "Yig‘indi: $18000 + 30 = 18030$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Ikki sonning bo‘linmasi 600 ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "24586d92cadf545be3315f6746381f289b2b7fad4ca552f10f1fb9821fbbf520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yuzi 12 cm², perimetri 26 cm bo‘lgan to‘g‘ri to‘rtburchakning tomonlari qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "3 cm va 4 cm"
+            },
+            {
+              "id": "o2",
+              "label": "2 cm va 6 cm"
+            },
+            {
+              "id": "o3",
+              "label": "2 cm va 11 cm"
+            },
+            {
+              "id": "o4",
+              "label": "1 cm va 12 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘paytmasi 12, yig‘indisi 13 bo‘lgan sonlar: 1 va 12.",
+            "incorrect": "Yana bir bor qarang: Yarim perimetr: $26 : 2 = 13$ cm — bo‘yi va eni yig‘indisi."
+          },
+          "solution": [
+            "Yarim perimetr: $26 : 2 = 13$ cm — bo‘yi va eni yig‘indisi.",
+            "Ko‘paytmasi 12, yig‘indisi 13 bo‘lgan sonlar: 1 va 12."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "perimetri esa 26 cm bo‘lgan to‘g‘ri to‘rtburchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "24586d92cadf545be3315f6746381f289b2b7fad4ca552f10f1fb9821fbbf520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Xaritada $x$ ta shahar va 48 ta qishloq, jami 60 ta aholi punkti belgilangan. Xaritada nechta shahar belgilangan?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 60 - 48 = 12$.",
+            "incorrect": "Yana bir bor qarang: Tenglama: $x + 48 = 60$."
+          },
+          "solution": [
+            "Tenglama: $x + 48 = 60$.",
+            "$x = 60 - 48 = 12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Xaritada nechta shahar belgilangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "24586d92cadf545be3315f6746381f289b2b7fad4ca552f10f1fb9821fbbf520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-39-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi $ABCD$ to‘g‘ri to‘rtburchakning yuzi necha birlik kvadrat?",
+          "figure": "p115-1",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzi: $5 \\cdot 3 = 15$ birlik kvadrat.",
+            "incorrect": "Yana bir bor qarang: Bo‘yi: $A(1; 4)$ dan $B(6; 4)$ gacha $6 - 1 = 5$ birlik."
+          },
+          "solution": [
+            "Bo‘yi: $A(1; 4)$ dan $B(6; 4)$ gacha $6 - 1 = 5$ birlik.",
+            "Eni: $B(6; 4)$ dan $C(6; 1)$ gacha $4 - 1 = 3$ birlik.",
+            "Yuzi: $5 \\cdot 3 = 15$ birlik kvadrat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "to‘rtburchakning yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "24586d92cadf545be3315f6746381f289b2b7fad4ca552f10f1fb9821fbbf520"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            113,
+            114,
+            115
+          ],
+          "page_text_sha256": [
+            "e32a7ffa62abe7247b94eae51b6f916f83cf4c1936d5b9c8a2e4cb81b16527f7",
+            "a2adae784658837f775178787020649d77d2895bb132218af0485a9725e42948",
+            "24586d92cadf545be3315f6746381f289b2b7fad4ca552f10f1fb9821fbbf520"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
