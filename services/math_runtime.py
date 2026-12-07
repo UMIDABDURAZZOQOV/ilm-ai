@@ -16,7 +16,7 @@ from sqlalchemy import inspect, update
 from sqlalchemy.exc import IntegrityError
 
 from services import math_answers
-from services.math_curriculum import SUBJECT, fingerprint, load_course, public_book, repair_tex
+from services.math_curriculum import KEY, SUBJECT, fingerprint, load_course, public_book, repair_tex
 from services.math_models import MathAnswer, MathAssessment, MathBase, MathLesson, MathProgress
 from services.models import StudyEvent, StudySession, User
 from services.study import aware, iso_utc, record_activity, utcnow
@@ -281,9 +281,11 @@ def complete(db, uid, sid):
     score = sum(a.response["is_correct"] for a in responses)
     total = len(responses)
     passed = score * 100 >= total * 60
-    progress = db.get(MathProgress, (uid, row.scope))
+    # An attempt started before its lesson was revised counts for the revision.
+    lesson_key = current_key(row.scope)
+    progress = db.get(MathProgress, (uid, lesson_key))
     if progress is None:
-        progress = MathProgress(user_id=uid, lesson_key=row.scope, attempts=0, best_score_pct=0, xp_earned=0)
+        progress = MathProgress(user_id=uid, lesson_key=lesson_key, attempts=0, best_score_pct=0, xp_earned=0)
         db.add(progress)
     first_pass = passed and progress.completed_at is None
     now = utcnow()
@@ -315,19 +317,82 @@ def complete(db, uid, sid):
     return result
 
 
+def lesson_base(key):
+    """math-5-p1-35-r2 -> (math-5-p1-35, 2); None for anything else."""
+    match = KEY.fullmatch(key)
+    return (key[: key.rindex("-r")], int(match[4])) if match else None
+
+
+def superseded_by(keys, expected):
+    """Old revision key -> the expected key with the same base and a higher revision."""
+    newest = {}
+    for key in expected:
+        base, revision = lesson_base(key)
+        if revision > newest.get(base, ("", 0))[1]:
+            newest[base] = (key, revision)
+    out = {}
+    for key in keys:
+        parsed = lesson_base(key)
+        if parsed and parsed[0] in newest and newest[parsed[0]][1] > parsed[1]:
+            out[key] = newest[parsed[0]][0]
+    return out
+
+
+def current_key(key):
+    """The published key a lesson key now stands for (itself, or its newer revision)."""
+    published = published_keys()
+    return key if key in published else superseded_by([key], published).get(key, key)
+
+
+def carry_progress(db, old, new):
+    """Move every learner's progress on an old revision to its replacement."""
+    for row in db.query(MathProgress).filter_by(lesson_key=old).all():
+        target = db.get(MathProgress, (row.user_id, new))
+        if target is None:
+            db.add(MathProgress(user_id=row.user_id, lesson_key=new, completed_at=row.completed_at,
+                                best_score_pct=row.best_score_pct, attempts=row.attempts,
+                                xp_earned=row.xp_earned))
+        else:
+            done = [d for d in (target.completed_at, row.completed_at) if d is not None]
+            target.completed_at = min(done) if done else None
+            target.best_score_pct = max(target.best_score_pct, row.best_score_pct)
+            target.attempts += row.attempts
+            target.xp_earned += row.xp_earned
+        db.delete(row)
+        db.flush()
+
+
 def import_lessons(db):
     """Insert missing Matematika rows; existing rows must match exactly.
 
-    Caller owns the transaction. Never touches progress, answers or any other
-    subject's tables. Returns the number of lesson and question rows inserted.
+    A reviewed revision (…-r2) replaces its older row (…-r1): the old row is
+    kept for past attempts and answers but moved off its sequence number, and
+    every learner's progress on it moves to the new key, so nobody loses a
+    completed lesson. Caller owns the transaction. Never touches answers or any
+    other subject's tables. Returns the number of lesson and question rows inserted.
     """
     if not set(MathBase.metadata.tables) <= set(inspect(db.get_bind()).get_table_names()):
         raise ValueError("math_schema_migration_required")
     lessons_expected, questions_expected = expected_rows()
+    existing_lessons = {row.key: row for row in db.query(MathLesson).all()}
+    retired = superseded_by(set(existing_lessons) - set(lessons_expected), lessons_expected)
+    if set(existing_lessons) - set(lessons_expected) - set(retired):
+        raise ValueError("math_unknown_content_requires_review")
+    for key in retired:
+        row = existing_lessons[key]
+        if row.sequence > 0:
+            # Frees (subject, grade, sequence) for the new revision.
+            row.sequence = -(row.revision * 100000 + row.sequence)
+    db.flush()
     inserted = 0
     for model, expected in ((MathLesson, lessons_expected), (MathAssessment, questions_expected)):
         existing = {row.key: row for row in db.query(model).all()}
-        if set(existing) - set(expected):
+        unknown = set(existing) - set(expected)
+        if model is MathAssessment:
+            unknown = {k for k in unknown if existing[k].lesson_key not in retired}
+        else:
+            unknown -= set(retired)
+        if unknown:
             raise ValueError("math_unknown_content_requires_review")
         for key, fields in expected.items():
             row = existing.get(key)
@@ -337,6 +402,8 @@ def import_lessons(db):
             elif any(getattr(row, name) != value for name, value in fields.items()):
                 raise ValueError("math_existing_content_requires_review")
         db.flush()
+    for old, new in retired.items():
+        carry_progress(db, old, new)
     return inserted
 
 

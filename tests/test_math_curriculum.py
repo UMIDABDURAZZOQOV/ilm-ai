@@ -371,3 +371,64 @@ def test_math_tutor_may_state_numbers_only_from_evidence_or_true_equalities():
     # Other subjects keep the strict rule: a true equality adds nothing there.
     biology = dict(math, subject="biologiya")
     assert not numbers(reply) <= supported_numbers(numbers, reply, facts, biology)
+
+
+def test_a_revised_lesson_replaces_its_old_row_and_keeps_learner_progress(math_db, monkeypatch):
+    """r2 of a published lesson: old row retired, progress and stale attempts carried over."""
+    from copy import deepcopy
+
+    old, second = first_keys()
+    assert old.endswith("-r1")
+    new = old[:-1] + "2"
+
+    def finish(db, attempt):
+        for q in db.get(StudySession, attempt["attempt_id"]).questions["assessments"]:
+            math_runtime.submit(db, 1, attempt["attempt_id"], q["key"], correct_answer(q))
+        return math_runtime.complete(db, 1, attempt["attempt_id"])
+
+    with math_db() as db:
+        assert finish(db, math_runtime.start(db, 1, old, str(uuid4())))["xp_awarded"] == 20
+        stale = math_runtime.start(db, 1, old, str(uuid4()))  # open when the revision lands
+        xp_before = db.get(User, 1).xp_total
+
+    documents = []
+    for document in load_course():
+        document = deepcopy(document)
+        if document["key"] == old:
+            document.update(key=new, topic_id=new, revision=2, title=document["title"] + " (tuzatilgan)")
+            for q in document["assessments"]:
+                q["key"] = new + q["key"][len(old):]
+        documents.append(document)
+    monkeypatch.setattr(math_runtime, "load_course", lambda: tuple(documents))
+
+    with math_db() as db:
+        inserted = math_runtime.import_lessons(db)
+        db.commit()
+        assert inserted == 1 + len(documents[0]["assessments"])
+        assert math_runtime.import_lessons(db) == 0  # idempotent after the replacement
+        assert db.get(MathProgress, (1, old)) is None
+        carried = db.get(MathProgress, (1, new))
+        assert carried.completed_at is not None and carried.attempts == 1 and carried.xp_earned == 20
+        assert db.get(MathLesson, old).sequence < 0 and db.get(MathLesson, new).sequence == 1
+        states = {item["key"]: item["state"] for item in math_runtime.catalog(db, 1, 5)["lessons"]}
+        assert states[new] == "completed" and states[second] == "available" and old not in states
+        with pytest.raises(HTTPException) as gone:
+            math_runtime.start(db, 1, old, str(uuid4()))
+        assert gone.value.status_code == 404
+        # The attempt opened on r1 still finishes and counts for r2, with no second XP.
+        result = finish(db, stale)
+        assert result["passed"] and result["xp_awarded"] == 0
+        assert db.get(MathProgress, (1, new)).attempts == 2
+        assert db.get(MathProgress, (1, old)) is None
+        assert db.get(User, 1).xp_total == xp_before
+
+
+def test_import_still_refuses_rows_no_revision_explains(math_db):
+    with math_db() as db:
+        db.add(MathLesson(key="math-5-p9-99-r1", subject="matematika", grade=5, sequence=999,
+                          revision=1, topic_id="math-5-p9-99-r1", content_sha256="0" * 64,
+                          title="Begona", content={"source_refs": []}))
+        db.flush()
+        with pytest.raises(ValueError, match="math_unknown_content_requires_review"):
+            math_runtime.import_lessons(db)
+        db.rollback()
