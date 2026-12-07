@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-5-p1-24-r1",
+      "key": "math-5-p1-24-r2",
       "sequence": 24,
       "title": "Uchburchakning asosi va balandligi",
       "xp_reward": 20,
@@ -178,13 +178,68 @@
               "label": "$90^\\circ$"
             }
           ]
+        },
+        {
+          "id": "p094-perpendikulyar-tortburchak-tomonlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p094-perpendikulyar-tortburchak-tomonlari.webp",
+          "width": 626,
+          "height": 308
+        },
+        {
+          "id": "p094-perpendikulyar-kvadrat-tomonlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p094-perpendikulyar-kvadrat-tomonlari.webp",
+          "width": 307,
+          "height": 299
+        },
+        {
+          "id": "p095-tik-uchburchak-balandligi",
+          "kind": "image",
+          "src": "matematika-5-p1/p095-tik-uchburchak-balandligi.webp",
+          "width": 444,
+          "height": 372
+        },
+        {
+          "id": "p095-otkir-uchburchak-balandligi",
+          "kind": "image",
+          "src": "matematika-5-p1/p095-otkir-uchburchak-balandligi.webp",
+          "width": 443,
+          "height": 374
+        },
+        {
+          "id": "p095-asos-davomidagi-balandlik",
+          "kind": "image",
+          "src": "matematika-5-p1/p095-asos-davomidagi-balandlik.webp",
+          "width": 443,
+          "height": 372
+        },
+        {
+          "id": "p096-eg-asos-va-fh-balandlik",
+          "kind": "image",
+          "src": "matematika-5-p1/p096-eg-asos-va-fh-balandlik.webp",
+          "width": 517,
+          "height": 452
+        },
+        {
+          "id": "p096-ef-asos-va-gj-balandlik",
+          "kind": "image",
+          "src": "matematika-5-p1/p096-ef-asos-va-gj-balandlik.webp",
+          "width": 509,
+          "height": 430
+        },
+        {
+          "id": "p096-fg-asos-va-ek-balandlik",
+          "kind": "image",
+          "src": "matematika-5-p1/p096-fg-asos-va-ek-balandlik.webp",
+          "width": 513,
+          "height": 438
         }
       ],
       "cards": [
         {
           "title": "Eslang. Perpendikulyar tomonlar",
           "body": "To‘g‘ri to‘rtburchakning yonma-yon tomonlari to‘g‘ri burchak hosil qiladi. Bunday tomonlar perpendikulyar deyiladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 94,
@@ -204,12 +259,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p094-perpendikulyar-tortburchak-tomonlari",
+            "p094-perpendikulyar-kvadrat-tomonlari"
           ]
         },
         {
           "title": "Balandlik asosga tik",
           "body": "Balandlik asos bilan to‘g‘ri burchak hosil qiladi. Rasmda $AC$ kesma $BC$ asosga perpendikulyar.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 95,
@@ -229,12 +288,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p095-tik-uchburchak-balandligi",
+            "p095-otkir-uchburchak-balandligi"
           ]
         },
         {
           "title": "Asosni tanlang",
           "body": "Uchburchakning istalgan tomonini asos qilib olish mumkin. O‘tkir burchakli uchburchakda asos qarshisidagi uchdan asosga perpendikulyar kesma tushiring.",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 96,
@@ -254,6 +317,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p096-ef-asos-va-gj-balandlik",
+            "p096-fg-asos-va-ek-balandlik"
           ]
         }
       ],
@@ -266,7 +334,6 @@
             "$F$ dan asosga tik tushirilgan $FH$ kesma balandlik bo‘ladi."
           ],
           "answer": "$FH$",
-          "figure": "f3",
           "evidence": [
             {
               "pdf_page": 96,
@@ -286,6 +353,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f3",
+            "p096-eg-asos-va-fh-balandlik"
           ]
         },
         {
@@ -315,12 +386,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p095-asos-davomidagi-balandlik"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-24-r1:q1",
+          "key": "math-5-p1-24-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Uchburchakning nechta tomoni bor?",
@@ -357,7 +429,7 @@
           ]
         },
         {
-          "key": "math-5-p1-24-r1:q2",
+          "key": "math-5-p1-24-r2:q2",
           "phase": "guided",
           "kind": "choice",
           "prompt": "$BC$ asosga mos balandlik qaysi kesma?",
@@ -408,7 +480,7 @@
           ]
         },
         {
-          "key": "math-5-p1-24-r1:q3",
+          "key": "math-5-p1-24-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "$ABC$ uchburchakda nechta burchak bor?",
@@ -446,7 +518,7 @@
           ]
         },
         {
-          "key": "math-5-p1-24-r1:q4",
+          "key": "math-5-p1-24-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Balandlik bilan asos orasidagi burchak necha daraja?",
@@ -484,7 +556,7 @@
           ]
         },
         {
-          "key": "math-5-p1-24-r1:q5",
+          "key": "math-5-p1-24-r2:q5",
           "phase": "independent",
           "kind": "choice",
           "prompt": "$EF$ asosga mos balandlik qaysi kesma?",
@@ -535,7 +607,7 @@
           ]
         },
         {
-          "key": "math-5-p1-24-r1:q6",
+          "key": "math-5-p1-24-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘g‘ri to‘rtburchakda $AB$ va $BC$ o‘zaro perpendikulyar. Ular orasidagi burchak necha daraja?",
@@ -572,7 +644,7 @@
           ]
         },
         {
-          "key": "math-5-p1-24-r1:q7",
+          "key": "math-5-p1-24-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kvadratning bitta diagonali kvadratni nechta uchburchakka ajratadi?",
@@ -629,7 +701,7 @@
       ]
     },
     {
-      "key": "math-5-p1-25-r1",
+      "key": "math-5-p1-25-r2",
       "sequence": 25,
       "title": "Uchburchakning yuzini topish",
       "xp_reward": 20,
@@ -728,13 +800,82 @@
               "label": "$90^\\circ$"
             }
           ]
+        },
+        {
+          "id": "p100-uchburchaklarga-mos-tortburchaklar",
+          "kind": "image",
+          "src": "matematika-5-p1/p100-uchburchaklarga-mos-tortburchaklar.webp",
+          "width": 1348,
+          "height": 638
+        },
+        {
+          "id": "p100-tortburchakning-diagonali",
+          "kind": "image",
+          "src": "matematika-5-p1/p100-tortburchakning-diagonali.webp",
+          "width": 623,
+          "height": 416
+        },
+        {
+          "id": "p101-acd-uchburchakni-joylashtirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p101-acd-uchburchakni-joylashtirish.webp",
+          "width": 1234,
+          "height": 425
+        },
+        {
+          "id": "p101-str-uchburchakni-joylashtirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p101-str-uchburchakni-joylashtirish.webp",
+          "width": 957,
+          "height": 414
+        },
+        {
+          "id": "p102-egk-uchburchakni-joylashtirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p102-egk-uchburchakni-joylashtirish.webp",
+          "width": 956,
+          "height": 426
+        },
+        {
+          "id": "p102-uchta-uchburchakning-asoslari",
+          "kind": "image",
+          "src": "matematika-5-p1/p102-uchta-uchburchakning-asoslari.webp",
+          "width": 1288,
+          "height": 506
+        },
+        {
+          "id": "p104-abc-uchburchak-yuzi",
+          "kind": "image",
+          "src": "matematika-5-p1/p104-abc-uchburchak-yuzi.webp",
+          "width": 323,
+          "height": 250
+        },
+        {
+          "id": "p104-def-uchburchak-yuzi",
+          "kind": "image",
+          "src": "matematika-5-p1/p104-def-uchburchak-yuzi.webp",
+          "width": 456,
+          "height": 335
+        },
+        {
+          "id": "p104-jkl-uchburchak-yuzi",
+          "kind": "image",
+          "src": "matematika-5-p1/p104-jkl-uchburchak-yuzi.webp",
+          "width": 497,
+          "height": 458
+        },
+        {
+          "id": "p104-pqr-uchburchak-yuzi",
+          "kind": "image",
+          "src": "matematika-5-p1/p104-pqr-uchburchak-yuzi.webp",
+          "width": 425,
+          "height": 390
         }
       ],
       "cards": [
         {
           "title": "To‘g‘ri to‘rtburchakning yarmi",
           "body": "Uchburchak yuzini mos to‘g‘ri to‘rtburchak yuzini ikkiga bo‘lib toping.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 102,
@@ -754,6 +895,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p101-acd-uchburchakni-joylashtirish",
+            "p101-str-uchburchakni-joylashtirish"
           ]
         },
         {
@@ -778,6 +924,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p104-abc-uchburchak-yuzi",
+            "p104-def-uchburchak-yuzi",
+            "p104-jkl-uchburchak-yuzi",
+            "p104-pqr-uchburchak-yuzi"
           ]
         },
         {
@@ -802,6 +954,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p100-uchburchaklarga-mos-tortburchaklar",
+            "p102-uchta-uchburchakning-asoslari"
           ]
         }
       ],
@@ -814,7 +970,6 @@
             "$24 \\div 2 = 12$ kvadrat santimetr — uchburchakning yuzi."
           ],
           "answer": "12 kvadrat santimetr",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 100,
@@ -834,6 +989,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p100-tortburchakning-diagonali"
           ]
         },
         {
@@ -863,12 +1022,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p102-egk-uchburchakni-joylashtirish"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-25-r1:q1",
+          "key": "math-5-p1-25-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "$ABC$ uchburchakning asosi 4 cm, balandligi 3 cm. Yuzi necha kvadrat santimetr?",
@@ -907,7 +1067,7 @@
           ]
         },
         {
-          "key": "math-5-p1-25-r1:q2",
+          "key": "math-5-p1-25-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$DEF$ uchburchakning asosi 10 cm, balandligi 6 cm. Yuzi necha kvadrat santimetr?",
@@ -945,7 +1105,7 @@
           ]
         },
         {
-          "key": "math-5-p1-25-r1:q3",
+          "key": "math-5-p1-25-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "$JKL$ uchburchakning asosi 7 cm, unga mos balandligi 16 cm. Yuzi necha kvadrat santimetr?",
@@ -983,7 +1143,7 @@
           ]
         },
         {
-          "key": "math-5-p1-25-r1:q4",
+          "key": "math-5-p1-25-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "$PQR$ uchburchakning asosi 24 cm, balandligi 10 cm. Yuzi necha kvadrat santimetr?",
@@ -1021,7 +1181,7 @@
           ]
         },
         {
-          "key": "math-5-p1-25-r1:q5",
+          "key": "math-5-p1-25-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "$STR$ uchburchakning yuzi tomoni 4 cm bo‘lgan kvadrat yuzining yarmiga teng. Uchburchak yuzi necha kvadrat santimetr?",
@@ -1059,7 +1219,7 @@
           ]
         },
         {
-          "key": "math-5-p1-25-r1:q6",
+          "key": "math-5-p1-25-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Asosi 24 cm va balandligi 10 cm bo‘lgan uchburchak yuzini qaysi ifoda beradi?",
@@ -1109,7 +1269,7 @@
           ]
         },
         {
-          "key": "math-5-p1-25-r1:q7",
+          "key": "math-5-p1-25-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uchburchakning asosi 12 cm, mos balandligi 5 cm. Yuzi necha kvadrat santimetr?",
@@ -1170,7 +1330,7 @@
       ]
     },
     {
-      "key": "math-5-p1-26-r1",
+      "key": "math-5-p1-26-r2",
       "sequence": 26,
       "title": "To‘g‘ri to‘rtburchak va uchburchaklardan tuzilgan murakkab shakllarning yuzi",
       "xp_reward": 20,
@@ -1240,13 +1400,75 @@
             }
           ],
           "angles": []
+        },
+        {
+          "id": "p107-kvadrat-va-uchburchak",
+          "kind": "image",
+          "src": "matematika-5-p1/p107-kvadrat-va-uchburchak.webp",
+          "width": 604,
+          "height": 411
+        },
+        {
+          "id": "p107-tortburchakdan-uchburchakni-ayirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p107-tortburchakdan-uchburchakni-ayirish.webp",
+          "width": 585,
+          "height": 401
+        },
+        {
+          "id": "p108-kmn-uchburchak-asosi",
+          "kind": "image",
+          "src": "matematika-5-p1/p108-kmn-uchburchak-asosi.webp",
+          "width": 392,
+          "height": 398
+        },
+        {
+          "id": "p108-murakkab-shakl-uch-qism",
+          "kind": "image",
+          "src": "matematika-5-p1/p108-murakkab-shakl-uch-qism.webp",
+          "width": 1331,
+          "height": 401
+        },
+        {
+          "id": "p108-murakkab-shakl-tort-qism",
+          "kind": "image",
+          "src": "matematika-5-p1/p108-murakkab-shakl-tort-qism.webp",
+          "width": 345,
+          "height": 247
+        },
+        {
+          "id": "p109-uchburchak-tortburchak-kvadrat",
+          "kind": "image",
+          "src": "matematika-5-p1/p109-uchburchak-tortburchak-kvadrat.webp",
+          "width": 516,
+          "height": 442
+        },
+        {
+          "id": "p109-pushti-murakkab-shakl",
+          "kind": "image",
+          "src": "matematika-5-p1/p109-pushti-murakkab-shakl.webp",
+          "width": 431,
+          "height": 324
+        },
+        {
+          "id": "p109-kok-murakkab-shakl",
+          "kind": "image",
+          "src": "matematika-5-p1/p109-kok-murakkab-shakl.webp",
+          "width": 539,
+          "height": 340
+        },
+        {
+          "id": "p109-yashil-murakkab-shakl",
+          "kind": "image",
+          "src": "matematika-5-p1/p109-yashil-murakkab-shakl.webp",
+          "width": 494,
+          "height": 377
         }
       ],
       "cards": [
         {
           "title": "Qismlarga ajratib qo‘shing",
           "body": "Murakkab shaklni kvadrat, to‘g‘ri to‘rtburchak yoki uchburchaklarga ajrating. Qismlarining yuzlarini hisoblab qo‘shing.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 107,
@@ -1266,6 +1488,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p108-murakkab-shakl-tort-qism",
+            "p109-uchburchak-tortburchak-kvadrat"
           ]
         },
         {
@@ -1290,6 +1517,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p107-tortburchakdan-uchburchakni-ayirish",
+            "p109-pushti-murakkab-shakl",
+            "p109-kok-murakkab-shakl"
           ]
         },
         {
@@ -1314,6 +1546,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p108-kmn-uchburchak-asosi",
+            "p109-yashil-murakkab-shakl"
           ]
         }
       ],
@@ -1328,7 +1564,6 @@
             "$36 + 12 = 48$ kvadrat santimetr."
           ],
           "answer": "48 kvadrat santimetr",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 107,
@@ -1348,6 +1583,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p107-kvadrat-va-uchburchak"
           ]
         },
         {
@@ -1378,12 +1617,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p108-murakkab-shakl-uch-qism"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-26-r1:q1",
+          "key": "math-5-p1-26-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "$PQRS$ to‘g‘ri to‘rtburchakning o‘lchamlari 10 cm va 6 cm. Yuzi necha kvadrat santimetr?",
@@ -1421,7 +1661,7 @@
           ]
         },
         {
-          "key": "math-5-p1-26-r1:q2",
+          "key": "math-5-p1-26-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$TQR$ uchburchakning katetlari 4 cm va 6 cm. Yuzi necha kvadrat santimetr?",
@@ -1459,7 +1699,7 @@
           ]
         },
         {
-          "key": "math-5-p1-26-r1:q3",
+          "key": "math-5-p1-26-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "12 cm ga 8 cm li to‘g‘ri to‘rtburchakdan asosi 12 cm, balandligi 8 cm bo‘lgan uchburchak olib tashlandi. Qolgan yuz necha kvadrat santimetr?",
@@ -1498,7 +1738,7 @@
           ]
         },
         {
-          "key": "math-5-p1-26-r1:q4",
+          "key": "math-5-p1-26-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘g‘ri to‘rtburchak tomonining uzunligi 16 cm. Uning 7 cm li bo‘lagidan keyingi qismi uchburchakning asosi. Balandligi 18 cm bo‘lsa, yuzi necha kvadrat santimetr?",
@@ -1536,7 +1776,7 @@
           ]
         },
         {
-          "key": "math-5-p1-26-r1:q5",
+          "key": "math-5-p1-26-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Shakl asosi 5 m va balandligi 4 m bo‘lgan uchburchakdan, o‘lchamlari 6 m va 5 m bo‘lgan to‘g‘ri to‘rtburchakdan va tomoni 6 m bo‘lgan kvadratdan tuzilgan. Qismlar ustma-ust tushmaydi. Yuzi necha kvadrat metr?",
@@ -1576,7 +1816,7 @@
           ]
         },
         {
-          "key": "math-5-p1-26-r1:q6",
+          "key": "math-5-p1-26-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Butun to‘g‘ri to‘rtburchak yuzi 60 kvadrat santimetr. 12 kvadrat santimetrli uchburchak kesib olindi. Qolgan shakl yuzi qaysi?",
@@ -1626,7 +1866,7 @@
           ]
         },
         {
-          "key": "math-5-p1-26-r1:q7",
+          "key": "math-5-p1-26-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Shakl tomoni 6 m bo‘lgan kvadrat, o‘lchamlari 6 m va 4 m bo‘lgan to‘g‘ri to‘rtburchak hamda asosi 4 m, balandligi 3 m bo‘lgan uchburchakdan iborat. Qismlar ustma-ust tushmaydi. Jami yuzi necha kvadrat metr?",
@@ -1687,7 +1927,7 @@
       ]
     },
     {
-      "key": "math-5-p1-27-r1",
+      "key": "math-5-p1-27-r2",
       "sequence": 27,
       "title": "O‘ylab ko‘ring. Muammoli topshiriq",
       "xp_reward": 20,
@@ -1733,6 +1973,13 @@
           ],
           "lengths": [],
           "angles": []
+        },
+        {
+          "id": "p112-ustma-ust-kvadratlar",
+          "kind": "image",
+          "src": "matematika-5-p1/p112-ustma-ust-kvadratlar.webp",
+          "width": 1292,
+          "height": 521
         }
       ],
       "cards": [
@@ -1758,7 +2005,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p112-ustma-ust-kvadratlar"
         },
         {
           "title": "Kvadratni to‘rtta teng uchburchakka bo‘ling",
@@ -1874,7 +2122,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-27-r1:q1",
+          "key": "math-5-p1-27-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Tomoni 6 cm bo‘lgan kvadrat to‘rtta teng uchburchakka bo‘lindi. Bitta uchburchakning yuzi necha kvadrat santimetr?",
@@ -1913,7 +2161,7 @@
           ]
         },
         {
-          "key": "math-5-p1-27-r1:q2",
+          "key": "math-5-p1-27-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Tomoni 10 cm bo‘lgan kvadrat to‘rtta teng uchburchakka bo‘lindi. Bitta uchburchakning yuzi necha kvadrat santimetr?",
@@ -1952,7 +2200,7 @@
           ]
         },
         {
-          "key": "math-5-p1-27-r1:q3",
+          "key": "math-5-p1-27-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Katta kvadratning tomoni 10 cm, kichik kvadratniki 4 cm. Kichik kvadratning yarmi katta kvadrat bilan yopilgan. Hosil bo‘lgan shaklning yuzi necha kvadrat santimetr?",
@@ -1992,7 +2240,7 @@
           ]
         },
         {
-          "key": "math-5-p1-27-r1:q4",
+          "key": "math-5-p1-27-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Katta kvadratning tomoni 12 cm, kichik kvadratniki 6 cm. Kichik kvadratning yarmi katta kvadrat bilan yopilgan. Hosil bo‘lgan shaklning yuzi necha kvadrat santimetr?",
@@ -2032,7 +2280,7 @@
           ]
         },
         {
-          "key": "math-5-p1-27-r1:q5",
+          "key": "math-5-p1-27-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Katta kvadratning tomoni 14 cm, kichik kvadratniki 8 cm. Kichik kvadratning yarmi katta kvadrat bilan yopilgan. Hosil bo‘lgan shaklning yuzi necha kvadrat santimetr?",
@@ -2072,7 +2320,7 @@
           ]
         },
         {
-          "key": "math-5-p1-27-r1:q6",
+          "key": "math-5-p1-27-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Katta kvadratning tomoni 9 cm, kichik kvadratniki 4 cm. Kichik kvadratning yarmi katta kvadrat bilan yopildi. Hosil bo‘lgan shaklning yuzi necha kvadrat santimetr?",
@@ -2125,7 +2373,7 @@
           ]
         },
         {
-          "key": "math-5-p1-27-r1:q7",
+          "key": "math-5-p1-27-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tomoni 12 cm bo‘lgan kvadrat ikkala diagonali bo‘ylab teng uchburchaklarga ajratildi. Har birining yuzi necha kvadrat santimetr?",
