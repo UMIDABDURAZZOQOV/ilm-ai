@@ -77,4 +77,54 @@ lesson(
             115, "to‘rtburchakning yuzini toping", fig=one(115, 1)),
     ],
 )
+
+# 106-mavzu -----------------------------------------------------------
+lesson(
+    "Koordinata burchagida nuqtalar yasash",
+    figures=B.figs(116),
+    cards=[
+        card("Nuqtani yasash",
+             "$(x; y)$ nuqtani yasash uchun sanoq boshidan $OX$ o‘qi bo‘ylab $x$ qadam o‘ngga, keyin $y$ qadam yuqoriga yuramiz.\n\n"
+             "Nuqtalarni berilgan tartibda ketma-ket tutashtirsak, siniq chiziq — rasm hosil bo‘ladi.",
+             116, "nuqtalarni ketma-ket tutashtiring"),
+        card("O‘qlardagi nuqtalar",
+             "$(0; 0)$, $(3; 0)$, $(4; 0)$, $(7; 0)$ — ikkinchi koordinatasi 0: bu nuqtalar $OX$ o‘qida yotadi.\n\n"
+             "$(0; 0)$, $(0; 2)$, $(0; 3)$, $(0; 6)$ — birinchi koordinatasi 0: bu nuqtalar $OY$ o‘qida yotadi. $(0; 0)$ — sanoq boshi.",
+             116, "nuqtalarda qanday umumiylik bor"),
+    ],
+    examples=[
+        ex("Radist vaqti",
+           "1350 sekundni minut va sekundlarda yozing.",
+           ["1 min = 60 s. $1350 : 60 = 22$ (qoldiq 30).", "$1350$ s $= 22$ min $30$ s."],
+           "22 min 30 s", 117, "Bu vaqtni minut va sekundlarda yozing"),
+    ],
+    qs=[
+        ch("Harflarni $(3; 1)$, $(1; 1)$, $(1; 3)$, $(5; 2)$, $(10; 2)$, $(6; 5)$, $(9; 4)$ tartibida yig‘ing. Qanday so‘z hosil bo‘ldi?",
+           ["PLAYING", "PLAYGIN", "PAYLING", "PLEYING"],
+           ["$(3; 1)$ — P, $(1; 1)$ — L, $(1; 3)$ — A, $(5; 2)$ — Y.", "$(10; 2)$ — I, $(6; 5)$ — N, $(9; 4)$ — G."],
+           116, "Harflarni ko‘rsatilgan tartibda yig‘ing", fig=one(116, 1)),
+        ch("Chizmada $(6; 5)$ nuqtada qaysi harf turibdi?",
+           ["N", "E", "C", "G"],
+           ["$OX$ bo‘yicha 6 qadam o‘ngga, $OY$ bo‘yicha 5 qadam yuqoriga.", "U yerda N harfi."],
+           116, "Harflarni ko‘rsatilgan tartibda yig‘ing", fig=one(116, 1)),
+        ch("Nuqtalarni ketma-ket tutashtiring: $(3;2) \\to (1;4) \\to (3;6) \\to (8;4) \\to (9;6) \\to (9;2) \\to (8;4) \\to (3;2) \\to (4;4) \\to (3;6)$. Nima hosil bo‘ladi?",
+           ["baliq", "uy", "kema", "qush"],
+           ["$(3;2)$, $(1;4)$, $(3;6)$, $(8;4)$ — romb ko‘rinishidagi tana.", "$(8;4)$, $(9;6)$, $(9;2)$ — uchburchak dum. Bu — baliq."],
+           116, "nuqtalarni ketma-ket tutashtiring"),
+        ch("$(0;0)$, $(3;0)$, $(4;0)$, $(7;0)$ nuqtalar qayerda joylashgan?",
+           ["$OX$ o‘qida", "$OY$ o‘qida", "koordinata burchagining ichida", "bitta nuqtada"],
+           ["Hammasining ikkinchi koordinatasi 0 — yuqoriga qadam yo‘q.", "Demak, ular gorizontal $OX$ o‘qida yotadi."],
+           116, "nuqtalarda qanday umumiylik bor"),
+        ch("$(0;0)$, $(0;2)$, $(0;3)$, $(0;6)$ nuqtalar qayerda joylashgan?",
+           ["$OY$ o‘qida", "$OX$ o‘qida", "koordinata burchagining ichida", "bitta nuqtada"],
+           ["Hammasining birinchi koordinatasi 0 — o‘ngga qadam yo‘q.", "Demak, ular vertikal $OY$ o‘qida yotadi."],
+           116, "nuqtalarda qanday umumiylik bor"),
+        num("Radist 5 min 40 s ichida 340 ta harfli matnni shifrladi. 5 min 40 s necha sekund?", "340",
+            ["$5$ min $= 5 \\cdot 60 = 300$ s.", "$300 + 40 = 340$ s."],
+            117, "Radist 5 min 40 s ichida 340 ta harfli"),
+        num("Radist 5 min 40 s ichida 340 ta harfli matnni shifrlab uzatdi. U 1350 ta harfli matnni necha sekundda shifrlay oladi?", "1350",
+            ["5 min 40 s $= 340$ s — demak, har sekundda $340 : 340 = 1$ ta harf.", "1350 ta harfga $1350$ s kerak ($= 22$ min $30$ s)."],
+            117, "U 1350 ta harfli matnni qancha vaqtda"),
+    ],
+)
 finish()
