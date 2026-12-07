@@ -981,13 +981,6 @@
       "xp_reward": 20,
       "figures": [
         {
-          "id": "p073-kubok",
-          "kind": "image",
-          "src": "matematika-4-p1/p073-kubok.webp",
-          "width": 175,
-          "height": 246
-        },
-        {
           "id": "p073-ballar",
           "kind": "image",
           "src": "matematika-4-p1/p073-ballar.webp",
@@ -1040,10 +1033,7 @@
               "verification": "pdf_text_quote_checked"
             }
           ],
-          "figures": [
-            "p073-kubok",
-            "p073-ballar"
-          ]
+          "figure": "p073-ballar"
         },
         {
           "title": "Bir xil birlik",
@@ -2426,18 +2416,11 @@
       ]
     },
     {
-      "key": "math-4-p1-27-r1",
+      "key": "math-4-p1-27-r2",
       "sequence": 27,
       "title": "Amaliy topshiriqlar",
       "xp_reward": 20,
       "figures": [
-        {
-          "id": "p082-avtobus",
-          "kind": "image",
-          "src": "matematika-4-p1/p082-avtobus.webp",
-          "width": 443,
-          "height": 296
-        },
         {
           "id": "p082-tejash-kodi",
           "kind": "image",
@@ -2484,11 +2467,6 @@
               "quote": "Aziza hafta davomida xarajatlar jadvalini yuritdi"
             }
           ],
-          "figures": [
-            "p082-avtobus",
-            "p082-tejash-kodi",
-            "p082-xarajat-jadvali"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g4-p1",
@@ -2502,6 +2480,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p082-tejash-kodi",
+            "p082-xarajat-jadvali"
           ]
         },
         {
@@ -2567,7 +2549,7 @@
       ],
       "assessments": [
         {
-          "key": "math-4-p1-27-r1:q1",
+          "key": "math-4-p1-27-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Hisoblab, kataklardagi kodni o‘qing. «Iqtisod»ga mos so‘zni toping.",
@@ -2618,7 +2600,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q2",
+          "key": "math-4-p1-27-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Aziza hafta davomida yo‘lkiraga jami necha so‘m sarfladi?",
@@ -2656,7 +2638,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q3",
+          "key": "math-4-p1-27-r2:q3",
           "phase": "guided",
           "kind": "number",
           "prompt": "Azizada hafta boshida 70 000 so‘m bor edi. Jadvalga ko‘ra, hafta oxirida necha so‘m qoldi?",
@@ -2695,7 +2677,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q4",
+          "key": "math-4-p1-27-r2:q4",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Rasmdagi o‘rash qog‘ozi qutining hamma tomonini yopadimi?",
@@ -2747,7 +2729,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q5",
+          "key": "math-4-p1-27-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sxemada $x=45\\,672$ bo‘lsa, $y$ ni toping.",
@@ -2786,7 +2768,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q6",
+          "key": "math-4-p1-27-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sxemada $x=37\\,604$ bo‘lsa, $y$ ni toping.",
@@ -2825,7 +2807,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q7",
+          "key": "math-4-p1-27-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sxemada $x=92\\,594$ bo‘lsa, $y$ nechaga teng?",
@@ -2864,7 +2846,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q8",
+          "key": "math-4-p1-27-r2:q8",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sxemada $x=61\\,099$ bo‘lsa, $y$ nechaga teng?",
@@ -2903,7 +2885,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q9",
+          "key": "math-4-p1-27-r2:q9",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chap tarozida uchta olma bor. Bitta olmaning o‘rtacha massasi necha gramm?",
@@ -2942,7 +2924,7 @@
           ]
         },
         {
-          "key": "math-4-p1-27-r1:q10",
+          "key": "math-4-p1-27-r2:q10",
           "phase": "independent",
           "kind": "number",
           "prompt": "E’londa: ikki ko‘ylak uchun uch ko‘ylak narxini to‘lang, uchinchisi sovg‘a. Bitta ko‘ylak 355 000 so‘m. Uch ko‘ylak olganda necha so‘m tejaladi?",
