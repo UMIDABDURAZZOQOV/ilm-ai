@@ -1,0 +1,1484 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p4",
+  "chapter": {
+    "id": "math-3-p4-ch01",
+    "order": 1,
+    "title": "Perimetr, yuz va hajm"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p4-01-r1",
+      "sequence": 1,
+      "title": "Muntazam shakllarning perimetri",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p005-gulzorli-bog",
+          "kind": "image",
+          "src": "matematika-3-p4/p005-gulzorli-bog.webp",
+          "width": 436,
+          "height": 288
+        },
+        {
+          "id": "p005-tort-gulpushti",
+          "kind": "image",
+          "src": "matematika-3-p4/p005-tort-gulpushti.webp",
+          "width": 853,
+          "height": 166
+        },
+        {
+          "id": "p005-oltiburchak-perimetri",
+          "kind": "image",
+          "src": "matematika-3-p4/p005-oltiburchak-perimetri.webp",
+          "width": 158,
+          "height": 216
+        },
+        {
+          "id": "p006-teng-tomonli-kvadrat",
+          "kind": "image",
+          "src": "matematika-3-p4/p006-teng-tomonli-kvadrat.webp",
+          "width": 220,
+          "height": 215
+        },
+        {
+          "id": "p006-perimetrni-topish-shakllari",
+          "kind": "image",
+          "src": "matematika-3-p4/p006-perimetrni-topish-shakllari.webp",
+          "width": 845,
+          "height": 142
+        },
+        {
+          "id": "p006-yogoch-fotoramka",
+          "kind": "image",
+          "src": "matematika-3-p4/p006-yogoch-fotoramka.webp",
+          "width": 218,
+          "height": 223
+        },
+        {
+          "id": "p007-sayilgoh-arklari",
+          "kind": "image",
+          "src": "matematika-3-p4/p007-sayilgoh-arklari.webp",
+          "width": 323,
+          "height": 250
+        },
+        {
+          "id": "p007-ifodalar-sxemalari",
+          "kind": "image",
+          "src": "matematika-3-p4/p007-ifodalar-sxemalari.webp",
+          "width": 855,
+          "height": 198
+        },
+        {
+          "id": "p007-maysazor-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p007-maysazor-kodi.webp",
+          "width": 897,
+          "height": 129
+        },
+        {
+          "id": "p007-xiyobon-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p007-xiyobon-kodi.webp",
+          "width": 825,
+          "height": 133
+        }
+      ],
+      "cards": [
+        {
+          "title": "Hamma tomonlarni qo‘shing",
+          "body": "Ko‘pburchakning hamma tomonlari uzunligini qo‘shsangiz, perimetri chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "quote": "Ko‘pburchakning perimetri uning barcha tomonlari uzunliklari yig‘indisiga teng."
+            }
+          ],
+          "figures": [
+            "p005-tort-gulpushti",
+            "p005-oltiburchak-perimetri",
+            "p005-gulzorli-bog"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                5
+              ],
+              "page_text_sha256": [
+                "f0ab5ccc5e0ee9b892b8fe634b90153c9233f1a4afacf3d9e84450e325a01101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadrat perimetri",
+          "body": "Kvadratning to‘rtta tomoni bir xil. Bir tomoni $a$ bo‘lsa, perimetri $4\\times a$.",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Kvadrat perimetri formulasi:"
+            }
+          ],
+          "figure": "p006-teng-tomonli-kvadrat",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "a7275490e9baec78a0e8233908bef1a606e70b3e6e510b5484d44701a338c776"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki ramka",
+          "problem": "Katta ramkaning tomoni 35 cm. Kichigining tomoni 80 mm qisqa. Ikkala kvadrat ramka uchun qancha reyka kerak?",
+          "steps": [
+            "80 mm = 8 cm. Kichik tomon $35-8=27$ cm.",
+            "Perimetrlarni qo‘shing. $35\\times4+27\\times4=248$ cm."
+          ],
+          "answer": "248 cm",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Katta ramkaning tomoni 35cm, kichik ramkaning tomoni"
+            }
+          ],
+          "figure": "p006-yogoch-fotoramka",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "a7275490e9baec78a0e8233908bef1a606e70b3e6e510b5484d44701a338c776"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Oltita teng tomoni bor gulpushtini tanlang.",
+          "figure": "p005-tort-gulpushti",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chapdan uchinchi"
+            },
+            {
+              "id": "o2",
+              "label": "Chapdan ikkinchi"
+            },
+            {
+              "id": "o3",
+              "label": "O‘ng chetdagi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchinchi gulpushti oltiburchak.",
+            "incorrect": "Yana bir bor qarang: Uchinchi gulpushti oltiburchak."
+          },
+          "solution": [
+            "Uchinchi gulpushti oltiburchak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "quote": "Qanday gulpushti muntazam ko‘pburchak shakliga ega?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                5
+              ],
+              "page_text_sha256": [
+                "f0ab5ccc5e0ee9b892b8fe634b90153c9233f1a4afacf3d9e84450e325a01101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-01-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Muntazam sakkizburchakning har bir tomoni 45 cm. Perimetri necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "360"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45\\times8=360$ cm.",
+            "incorrect": "Yana bir bor qarang: $45\\times8=360$ cm."
+          },
+          "solution": [
+            "$45\\times8=360$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 5,
+              "quote": "Gulpushti muntazam sakkizburchak shakliga ega."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                5
+              ],
+              "page_text_sha256": [
+                "f0ab5ccc5e0ee9b892b8fe634b90153c9233f1a4afacf3d9e84450e325a01101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-01-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kvadratning perimetri 688 cm. Bir tomoni necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "172"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $688\\div4=172$ cm.",
+            "incorrect": "Yana bir bor qarang: $688\\div4=172$ cm."
+          },
+          "solution": [
+            "$688\\div4=172$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "kvadratning perimetri 688 cm bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "a7275490e9baec78a0e8233908bef1a606e70b3e6e510b5484d44701a338c776"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yashil uchburchakning perimetri qaysi ifoda?",
+          "figure": "p006-perimetrni-topish-shakllari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$a+b+c$"
+            },
+            {
+              "id": "o2",
+              "label": "$a\\times b$"
+            },
+            {
+              "id": "o3",
+              "label": "$a+a+a$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta tomonni qo‘shing. $a+b+c$.",
+            "incorrect": "Yana bir bor qarang: Uchta tomonni qo‘shing. $a+b+c$."
+          },
+          "solution": [
+            "Uchta tomonni qo‘shing. $a+b+c$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Kvadrat perimetri formulasi:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "a7275490e9baec78a0e8233908bef1a606e70b3e6e510b5484d44701a338c776"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-01-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir arkda 5 ta to‘sin bor. Har biri 1 m 40 cm. 5 ta arkka necha metr to‘sin ketadi?",
+          "figure": "p007-sayilgoh-arklari",
+          "answer": {
+            "type": "number",
+            "value": "35"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\times5=35$ m.",
+            "incorrect": "Yana bir bor qarang: Bitta arkka $140\\times5=700$ cm, ya’ni 7 m ketadi."
+          },
+          "solution": [
+            "Bitta arkka $140\\times5=700$ cm, ya’ni 7 m ketadi.",
+            "$7\\times5=35$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Har bir ark bir xil uzunlikdagi beshta to‘sindan iborat."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "db70281a31e011855b3c4a1bec58290dabcd25199a0adfd66643a00a7ead2e1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-01-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chapdagi sxemaning eng pastki katagiga qaysi son yoziladi?",
+          "figure": "p007-ifodalar-sxemalari",
+          "answer": {
+            "type": "number",
+            "value": "139"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(2282-336)\\div14=139$.",
+            "incorrect": "Yana bir bor qarang: $326\\times7=2282$, $432-96=336$."
+          },
+          "solution": [
+            "$326\\times7=2282$, $432-96=336$.",
+            "$(2282-336)\\div14=139$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Sxemalar bo‘yicha ifodalar tuzing va ularning qiymatlarini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "db70281a31e011855b3c4a1bec58290dabcd25199a0adfd66643a00a7ead2e1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-01-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Amallar natijalariga mos harflarni toping. Qavs ichidan boshlang. Qaysi so‘z chiqadi?",
+          "figure": "p007-maysazor-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "MAYSAZRO"
+            },
+            {
+              "id": "o2",
+              "label": "MAYSAZOR"
+            },
+            {
+              "id": "o3",
+              "label": "MASYAZOR"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘ng 120 514 A, 134 278 Z, 529 939 O, 5 800 R.",
+            "incorrect": "Yana bir bor qarang: Qavsdan 81 333 M. Keyingi hisoblarda 50 800 A, 487 998 Y, 69 714 S."
+          },
+          "solution": [
+            "Qavsdan 81 333 M. Keyingi hisoblarda 50 800 A, 487 998 Y, 69 714 S.",
+            "So‘ng 120 514 A, 134 278 Z, 529 939 O, 5 800 R."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Bu yerda qanday so‘z yashiringan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "db70281a31e011855b3c4a1bec58290dabcd25199a0adfd66643a00a7ead2e1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-01-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Amallarni bajaring. Kalitdagi H harfini X deb o‘qing. Qaysi so‘z chiqadi?",
+          "figure": "p007-xiyobon-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "XIYONOB"
+            },
+            {
+              "id": "o2",
+              "label": "XIYOBON"
+            },
+            {
+              "id": "o3",
+              "label": "XIYOBNO"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 407 X, 630 I, 4 221 Y, 603 O, 27 B, 1 409 O, 441 N.",
+            "incorrect": "Yana bir bor qarang: 1 407 X, 630 I, 4 221 Y, 603 O, 27 B, 1 409 O, 441 N."
+          },
+          "solution": [
+            "1 407 X, 630 I, 4 221 Y, 603 O, 27 B, 1 409 O, 441 N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Shaharliklar dam oladigan joy qanday ataladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "db70281a31e011855b3c4a1bec58290dabcd25199a0adfd66643a00a7ead2e1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ],
+          "page_text_sha256": [
+            "f0ab5ccc5e0ee9b892b8fe634b90153c9233f1a4afacf3d9e84450e325a01101",
+            "a7275490e9baec78a0e8233908bef1a606e70b3e6e510b5484d44701a338c776",
+            "db70281a31e011855b3c4a1bec58290dabcd25199a0adfd66643a00a7ead2e1f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-02-r1",
+      "sequence": 2,
+      "title": "To‘g‘ri to‘rtburchak va kvadratning yuzi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p008-qurilish-maydoni",
+          "kind": "image",
+          "src": "matematika-3-p4/p008-qurilish-maydoni.webp",
+          "width": 441,
+          "height": 294
+        },
+        {
+          "id": "p008-uchta-katakli-rasm",
+          "kind": "image",
+          "src": "matematika-3-p4/p008-uchta-katakli-rasm.webp",
+          "width": 866,
+          "height": 209
+        },
+        {
+          "id": "p008-yuzini-topish-shakllari",
+          "kind": "image",
+          "src": "matematika-3-p4/p008-yuzini-topish-shakllari.webp",
+          "width": 834,
+          "height": 156
+        },
+        {
+          "id": "p008-kvadrat-va-tortburchak-yuzi",
+          "kind": "image",
+          "src": "matematika-3-p4/p008-kvadrat-va-tortburchak-yuzi.webp",
+          "width": 737,
+          "height": 260
+        },
+        {
+          "id": "p009-ikkita-boyalgan-maydon",
+          "kind": "image",
+          "src": "matematika-3-p4/p009-ikkita-boyalgan-maydon.webp",
+          "width": 774,
+          "height": 197
+        },
+        {
+          "id": "p009-uchburchak-yuzi-formulasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p009-uchburchak-yuzi-formulasi.webp",
+          "width": 516,
+          "height": 191
+        },
+        {
+          "id": "p009-besh-va-on-ikki-katet",
+          "kind": "image",
+          "src": "matematika-3-p4/p009-besh-va-on-ikki-katet.webp",
+          "width": 395,
+          "height": 176
+        },
+        {
+          "id": "p009-xonadon-yuzi-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p009-xonadon-yuzi-jadvali.webp",
+          "width": 832,
+          "height": 223
+        },
+        {
+          "id": "p010-qum-sement-shagal",
+          "kind": "image",
+          "src": "matematika-3-p4/p010-qum-sement-shagal.webp",
+          "width": 937,
+          "height": 195
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bo‘yi va eni",
+          "body": "To‘g‘ri to‘rtburchak yuzini topish uchun bo‘yini eniga ko‘paytiring. Kvadratning bo‘yi va eni teng.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "Kvadrat yuzining formulasi To‘g‘ri to‘rtburchak yuzining formulasi"
+            }
+          ],
+          "figures": [
+            "p008-kvadrat-va-tortburchak-yuzi",
+            "p008-yuzini-topish-shakllari",
+            "p008-uchta-katakli-rasm"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "25846c4657519011221b47e0c31fc4c8d326d47d309bfd157dcc69f4e4f26579"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yarim yuza",
+          "body": "To‘g‘ri burchakli uchburchak mos to‘g‘ri to‘rtburchakning yarmini egallaydi.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "To‘g‘ri burchakli uchburchakning yuzi mos to‘g‘ri to‘rtburchak yuzining yarmiga teng."
+            }
+          ],
+          "figures": [
+            "p009-uchburchak-yuzi-formulasi",
+            "p008-qurilish-maydoni"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "0a1be3765aad7fdb76e59532fcc9906eb5ee3e3611f6714163807c2d76e6564e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchburchakning yuzi",
+          "problem": "To‘g‘ri burchakli uchburchakning tik tomoni 5 cm, yotiq tomoni 12 cm. Yuzi qancha?",
+          "steps": [
+            "Mos to‘g‘ri to‘rtburchak yuzi $5\\times12=60$ cm².",
+            "Uchburchak yuzi $60\\div2=30$ cm²."
+          ],
+          "answer": "30 cm²",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Uning perimetri va yuzini toping."
+            }
+          ],
+          "figure": "p009-besh-va-on-ikki-katet",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "0a1be3765aad7fdb76e59532fcc9906eb5ee3e3611f6714163807c2d76e6564e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-02-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Chap shaklning sariq qismi necha kvadrat metr?",
+          "figure": "p009-ikkita-boyalgan-maydon",
+          "answer": {
+            "type": "number",
+            "value": "8100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtta teng qismdan bittasi bo‘yalgan. $32400\\div4=8100$.",
+            "incorrect": "Yana bir bor qarang: Kvadrat yuzi $180\\times180=32400$ m²."
+          },
+          "solution": [
+            "Kvadrat yuzi $180\\times180=32400$ m².",
+            "To‘rtta teng qismdan bittasi bo‘yalgan. $32400\\div4=8100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Bo‘yalgan maydonning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "0a1be3765aad7fdb76e59532fcc9906eb5ee3e3611f6714163807c2d76e6564e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-02-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "O‘ng shaklning yashil qismi necha kvadrat metr?",
+          "figure": "p009-ikkita-boyalgan-maydon",
+          "answer": {
+            "type": "number",
+            "value": "40000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $320\\times250\\div2=40000$ m².",
+            "incorrect": "Yana bir bor qarang: $320\\times250\\div2=40000$ m²."
+          },
+          "solution": [
+            "$320\\times250\\div2=40000$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Bo‘yalgan maydonning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "0a1be3765aad7fdb76e59532fcc9906eb5ee3e3611f6714163807c2d76e6564e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-02-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Xonadon jadvalidagi yotoqxonaning yuzi necha kvadrat metr?",
+          "figure": "p009-xonadon-yuzi-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mehmonxona 24 m² va u yotoqxonadan 6 m² katta. $24-6=18$.",
+            "incorrect": "Yana bir bor qarang: Mehmonxona 24 m² va u yotoqxonadan 6 m² katta. $24-6=18$."
+          },
+          "solution": [
+            "Mehmonxona 24 m² va u yotoqxonadan 6 m² katta. $24-6=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "butun xonadonning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "0a1be3765aad7fdb76e59532fcc9906eb5ee3e3611f6714163807c2d76e6564e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-02-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvaldagi barcha xonalarning yuzi jami necha kvadrat metr?",
+          "figure": "p009-xonadon-yuzi-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "73"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $24+18+12+4+7+8=73$ m².",
+            "incorrect": "Yana bir bor qarang: Oshxona $24\\div2=12$, koridor $12\\div3=4$, balkon $4\\times2=8$ m²."
+          },
+          "solution": [
+            "Oshxona $24\\div2=12$, koridor $12\\div3=4$, balkon $4\\times2=8$ m².",
+            "$24+18+12+4+7+8=73$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "butun xonadonning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "0a1be3765aad7fdb76e59532fcc9906eb5ee3e3611f6714163807c2d76e6564e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-02-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bino 60 m uzun. Eni 100 dm qisqa. Bino atrofiga har 10 metrda bittadan chiroq o‘rnatiladi. Nechta chiroq kerak?",
+          "answer": {
+            "type": "number",
+            "value": "22"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perimetr $2\\times(60+50)=220$ m. $220\\div10=22$.",
+            "incorrect": "Yana bir bor qarang: 100 dm = 10 m. Eni $60-10=50$ m."
+          },
+          "solution": [
+            "100 dm = 10 m. Eni $60-10=50$ m.",
+            "Perimetr $2\\times(60+50)=220$ m. $220\\div10=22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "har 10 metrda chiroqlar o‘rnatiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "ba1cec9cad328fc1adba352f57d80c70e18e0529e8b22571e948e44c051014c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-02-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Beton uchun 10 qism sement, 28 qism qum va 48 qism shag‘al kerak. 280 kg qum ishlatilsa, necha kilogramm beton chiqadi?",
+          "figure": "p010-qum-sement-shagal",
+          "answer": {
+            "type": "number",
+            "value": "860"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10+28+48=86$ qism. $86\\times10=860$ kg.",
+            "incorrect": "Yana bir bor qarang: Har bir qism $280\\div28=10$ kg."
+          },
+          "solution": [
+            "Har bir qism $280\\div28=10$ kg.",
+            "$10+28+48=86$ qism. $86\\times10=860$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "280 kg qumdan qancha beton tayyorlanadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "ba1cec9cad328fc1adba352f57d80c70e18e0529e8b22571e948e44c051014c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-02-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "2 qop sement 3 qop qumga teng. 4 qop qum 3 qop gipsga teng. Eng og‘ir va eng yengil qoplarni shu tartibda tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Sement, qum"
+            },
+            {
+              "id": "o2",
+              "label": "Gips, qum"
+            },
+            {
+              "id": "o3",
+              "label": "Sement, gips"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\frac12>1\\frac13>1$.",
+            "incorrect": "Yana bir bor qarang: Bir qop sement $1\\frac12$ qop qumga teng. Bir qop gips $1\\frac13$ qop qumga teng."
+          },
+          "solution": [
+            "Bir qop sement $1\\frac12$ qop qumga teng. Bir qop gips $1\\frac13$ qop qumga teng.",
+            "$1\\frac12>1\\frac13>1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Qanday qop eng og‘ir va qanday qop eng yengil?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "ba1cec9cad328fc1adba352f57d80c70e18e0529e8b22571e948e44c051014c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ],
+          "page_text_sha256": [
+            "25846c4657519011221b47e0c31fc4c8d326d47d309bfd157dcc69f4e4f26579",
+            "0a1be3765aad7fdb76e59532fcc9906eb5ee3e3611f6714163807c2d76e6564e",
+            "ba1cec9cad328fc1adba352f57d80c70e18e0529e8b22571e948e44c051014c9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-03-r1",
+      "sequence": 3,
+      "title": "Kuboidning hajmi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p011-suvdagi-aysberg",
+          "kind": "image",
+          "src": "matematika-3-p4/p011-suvdagi-aysberg.webp",
+          "width": 435,
+          "height": 288
+        },
+        {
+          "id": "p011-kubik-materiallari-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p011-kubik-materiallari-kodi.webp",
+          "width": 889,
+          "height": 403
+        },
+        {
+          "id": "p011-olti-hajmli-shakl",
+          "kind": "image",
+          "src": "matematika-3-p4/p011-olti-hajmli-shakl.webp",
+          "width": 901,
+          "height": 152
+        },
+        {
+          "id": "p012-kubning-birlik-kublari",
+          "kind": "image",
+          "src": "matematika-3-p4/p012-kubning-birlik-kublari.webp",
+          "width": 198,
+          "height": 189
+        },
+        {
+          "id": "p012-kuboidning-ikki-formulasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p012-kuboidning-ikki-formulasi.webp",
+          "width": 647,
+          "height": 203
+        },
+        {
+          "id": "p012-akvarium-baliqlari",
+          "kind": "image",
+          "src": "matematika-3-p4/p012-akvarium-baliqlari.webp",
+          "width": 229,
+          "height": 181
+        },
+        {
+          "id": "p013-aysberg-tenglamasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p013-aysberg-tenglamasi.webp",
+          "width": 284,
+          "height": 329
+        },
+        {
+          "id": "p013-olchamlari-berilgan-kuboid",
+          "kind": "image",
+          "src": "matematika-3-p4/p013-olchamlari-berilgan-kuboid.webp",
+          "width": 361,
+          "height": 176
+        },
+        {
+          "id": "p013-uchta-suv-idishi",
+          "kind": "image",
+          "src": "matematika-3-p4/p013-uchta-suv-idishi.webp",
+          "width": 516,
+          "height": 240
+        }
+      ],
+      "cards": [
+        {
+          "title": "Hajm va birlik kublar",
+          "body": "Hajmni birlik kublar bilan o‘lchash mumkin. Bir qatlamga nechta kub sig‘ishini toping. So‘ng qatlamlar soniga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "shaklning ichiga necha birlik o‘lchovlar, masalan, kublar joylashishini ko‘rsatadi."
+            }
+          ],
+          "figures": [
+            "p012-kubning-birlik-kublari",
+            "p011-olti-hajmli-shakl"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d0b8c3c5cf05f1507c608b0e6d1931bf5025de6b24114e49b872447b4f75225c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kuboid hajmi",
+          "body": "Bo‘yi, eni va balandligini bir xil birlikda yozing. Uchala o‘lchamni ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "V= a ■b ■с V= S ■ h"
+            }
+          ],
+          "figures": [
+            "p012-kuboidning-ikki-formulasi",
+            "p011-suvdagi-aysberg"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d0b8c3c5cf05f1507c608b0e6d1931bf5025de6b24114e49b872447b4f75225c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Akvarium hajmi",
+          "problem": "Akvarium 80 cm uzun, 5 dm keng va 700 mm baland. Necha litr suv sig‘adi?",
+          "steps": [
+            "5 dm = 50 cm. 700 mm = 70 cm.",
+            "$80\\times50\\times70=280000$ cm³. Bu 280 litr."
+          ],
+          "answer": "280 litr",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Akvariumning bo‘yi 80 cm, eni 5 dm, balandligi esa 700 mm."
+            }
+          ],
+          "figure": "p012-akvarium-baliqlari",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d0b8c3c5cf05f1507c608b0e6d1931bf5025de6b24114e49b872447b4f75225c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-03-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Uchta kodni oching. Kubiklar chapdan o‘ngga nimalardan yasalgan?",
+          "figure": "p011-kubik-materiallari-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Po‘kak, daraxt, temir"
+            },
+            {
+              "id": "o2",
+              "label": "Daraxt, po‘kak, temir"
+            },
+            {
+              "id": "o3",
+              "label": "Temir, daraxt, po‘kak"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ngda 70 T, 22 E, 10 M, 7 I, 61 R.",
+            "incorrect": "Yana bir bor qarang: Chapda 6 P, 2 O‘, 60 K, 20 A, 60 K."
+          },
+          "solution": [
+            "Chapda 6 P, 2 O‘, 60 K, 20 A, 60 K.",
+            "O‘rtada 100 D, 20 A, 61 R, 20 A, 56 X, 70 T.",
+            "O‘ngda 70 T, 22 E, 10 M, 7 I, 61 R."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Bu kubiklar qanday materiallardan yasalganini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "fe12c0d27ba53a15952e3c6921c0f8e06864df46c26ddd1a819305a7090718c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-03-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Katta kubning eng pastki qatlamiga nechta kichik kub sig‘adi?",
+          "figure": "p012-kubning-birlik-kublari",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qatlamda 3 ta qator va har qatorda 3 ta kub bor. $3\\times3=9$.",
+            "incorrect": "Yana bir bor qarang: Qatlamda 3 ta qator va har qatorda 3 ta kub bor. $3\\times3=9$."
+          },
+          "solution": [
+            "Qatlamda 3 ta qator va har qatorda 3 ta kub bor. $3\\times3=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Katta kubning pastki qatoriga nechta oq kub joylashtirilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d0b8c3c5cf05f1507c608b0e6d1931bf5025de6b24114e49b872447b4f75225c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-03-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Katta kubning ichiga hammasi bo‘lib nechta birlik kub sig‘adi?",
+          "figure": "p012-kubning-birlik-kublari",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 9 tadan 3 qatlam bor. $9\\times3=27$.",
+            "incorrect": "Yana bir bor qarang: 9 tadan 3 qatlam bor. $9\\times3=27$."
+          },
+          "solution": [
+            "9 tadan 3 qatlam bor. $9\\times3=27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Katta kubning ichiga jami nechta kub sig‘adi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d0b8c3c5cf05f1507c608b0e6d1931bf5025de6b24114e49b872447b4f75225c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-03-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Akvariumga 280 litr suv sig‘adi. Har bir baliqqa 7 litr suv kerak. Eng ko‘pi bilan nechta baliq sig‘adi?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $280\\div7=40$.",
+            "incorrect": "Yana bir bor qarang: $280\\div7=40$."
+          },
+          "solution": [
+            "$280\\div7=40$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Bu akvariumga eng ko‘pi bilan nechta baliqni joylashtirish mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d0b8c3c5cf05f1507c608b0e6d1931bf5025de6b24114e49b872447b4f75225c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-03-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Diagrammaga qarang. Aysbergning suvdan chiqib turgan qismi necha santimetr?",
+          "figure": "p013-aysberg-tenglamasi",
+          "answer": {
+            "type": "number",
+            "value": "499"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=(1525-28)\\div3=499$ cm.",
+            "incorrect": "Yana bir bor qarang: $3x+28=1525$."
+          },
+          "solution": [
+            "$3x+28=1525$.",
+            "$x=(1525-28)\\div3=499$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "aysbergning ko‘rinadigan qismi balandligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "d017596c32c153faa4973e99d29d14c4e683f83aa79fb28c3c5dec834660b166"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-03-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi kuboidning hajmi necha kub santimetr?",
+          "figure": "p013-olchamlari-berilgan-kuboid",
+          "answer": {
+            "type": "number",
+            "value": "6000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $25\\times16\\times15=6000$ cm³.",
+            "incorrect": "Yana bir bor qarang: $25\\times16\\times15=6000$ cm³."
+          },
+          "solution": [
+            "$25\\times16\\times15=6000$ cm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "burchakli parallelepipedning hajmini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "d017596c32c153faa4973e99d29d14c4e683f83aa79fb28c3c5dec834660b166"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-03-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchta idishdagi suvning jami hajmi necha millilitr?",
+          "figure": "p013-uchta-suv-idishi",
+          "answer": {
+            "type": "number",
+            "value": "1531"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $865+173+493=1531$ ml.",
+            "incorrect": "Yana bir bor qarang: O‘rtada $865\\div5=173$ ml. O‘ngda $173+320=493$ ml."
+          },
+          "solution": [
+            "O‘rtada $865\\div5=173$ ml. O‘ngda $173+320=493$ ml.",
+            "Jami $865+173+493=1531$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Ushbu idishlardagi suvning umumiy hajmini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "d017596c32c153faa4973e99d29d14c4e683f83aa79fb28c3c5dec834660b166"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ],
+          "page_text_sha256": [
+            "fe12c0d27ba53a15952e3c6921c0f8e06864df46c26ddd1a819305a7090718c0",
+            "d0b8c3c5cf05f1507c608b0e6d1931bf5025de6b24114e49b872447b4f75225c",
+            "d017596c32c153faa4973e99d29d14c4e683f83aa79fb28c3c5dec834660b166"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

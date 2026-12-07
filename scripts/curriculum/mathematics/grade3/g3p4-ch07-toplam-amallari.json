@@ -1,0 +1,1836 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p4",
+  "chapter": {
+    "id": "math-3-p4-ch07",
+    "order": 7,
+    "title": "Qismto‘plam, kesishma va birlashma"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p4-23-r1",
+      "sequence": 23,
+      "title": "Qismto‘plam",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p070-ikki-qismtoplam",
+          "kind": "image",
+          "src": "matematika-3-p4/p070-ikki-qismtoplam.webp",
+          "width": 848,
+          "height": 188
+        },
+        {
+          "id": "p071-qismtoplamlar-juftligi",
+          "kind": "image",
+          "src": "matematika-3-p4/p071-qismtoplamlar-juftligi.webp",
+          "width": 919,
+          "height": 368
+        },
+        {
+          "id": "p071-sinf-oquvchilari-diagrammasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p071-sinf-oquvchilari-diagrammasi.webp",
+          "width": 277,
+          "height": 282
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kichik guruh",
+          "body": "Kichik guruhning hamma elementi katta guruhda bo‘lsa, u qismto‘plam bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "to‘plamning qismto‘plami deb ataladi."
+            }
+          ],
+          "figure": "p070-ikki-qismtoplam",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "3d80091100ce601c1b0c9610bc2bf31ef47a59c9ccef452ea9c094604e1e4d9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ichki chegara",
+          "body": "Ichki shakl qismto‘plamni ko‘rsatadi. Undagi sonlar tashqi to‘plamga ham kiradi.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "to‘plamni o‘z ichiga oladi"
+            }
+          ],
+          "figure": "p070-ikki-qismtoplam",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "3d80091100ce601c1b0c9610bc2bf31ef47a59c9ccef452ea9c094604e1e4d9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sinfdagi yulduzchalar",
+          "problem": "Diagrammada 16 o‘g‘il va 15 qiz bor. O‘g‘illar 3 tadan, qizlar 4 tadan yulduzcha oldi. Jami nechta?",
+          "steps": [
+            "O‘g‘illar $16\\times3=48$ ta oldi.",
+            "Qizlar $15\\times4=60$ ta oldi. Jami $48+60=108$."
+          ],
+          "answer": "108 ta",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Sinfimiz o‘quvchilari jami nechta yulduzcha olishdi?"
+            }
+          ],
+          "figure": "p071-sinf-oquvchilari-diagrammasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "10abba283f4527a7840981dbaa21750285b3dc8d525b234ca5bdd4a8aecbec0a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-23-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir qatorda 6 nafar bola turibdi. Ulardan 3 nafari qiz. O‘g‘il bolalar qismto‘plamida nechta bola bor?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6-3=3$. Qolgan 3 nafari o‘g‘il bola.",
+            "incorrect": "Yana bir bor qarang: $6-3=3$. Qolgan 3 nafari o‘g‘il bola."
+          },
+          "solution": [
+            "$6-3=3$. Qolgan 3 nafari o‘g‘il bola."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Barcha qizlar to‘plamini sanab o‘ting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "3d80091100ce601c1b0c9610bc2bf31ef47a59c9ccef452ea9c094604e1e4d9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-23-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Chapdagi ichki C to‘plamida qaysi sonlar bor?",
+          "figure": "p070-ikki-qismtoplam",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10, 20, 30"
+            },
+            {
+              "id": "o2",
+              "label": "5, 15, 25"
+            },
+            {
+              "id": "o3",
+              "label": "20, 25, 30"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! C chegarasi ichida 10, 20 va 30 bor.",
+            "incorrect": "Yana bir bor qarang: C chegarasi ichida 10, 20 va 30 bor."
+          },
+          "solution": [
+            "C chegarasi ichida 10, 20 va 30 bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Qaysi to‘plam boshqasining qismto‘plami bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "3d80091100ce601c1b0c9610bc2bf31ef47a59c9ccef452ea9c094604e1e4d9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-23-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "O‘ngdagi D qismto‘plamiga nechta son kirgan?",
+          "figure": "p070-ikki-qismtoplam",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 100, 200, 300 va 400 ichki chegarada.",
+            "incorrect": "Yana bir bor qarang: 100, 200, 300 va 400 ichki chegarada."
+          },
+          "solution": [
+            "100, 200, 300 va 400 ichki chegarada."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Qaysi to‘plam boshqasining qismto‘plami bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "3d80091100ce601c1b0c9610bc2bf31ef47a59c9ccef452ea9c094604e1e4d9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-23-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "2, 4, 8 va 16 sonlari qaysi to‘plamga kiradi?",
+          "figure": "p071-qismtoplamlar-juftligi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "9 ga karrali sonlar"
+            },
+            {
+              "id": "o2",
+              "label": "32 ning bo‘luvchilari"
+            },
+            {
+              "id": "o3",
+              "label": "Uch xonali yaxlit sonlar"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 32 soni 2, 4, 8 va 16 ning har biriga qoldiqsiz bo‘linadi.",
+            "incorrect": "Yana bir bor qarang: 32 soni 2, 4, 8 va 16 ning har biriga qoldiqsiz bo‘linadi."
+          },
+          "solution": [
+            "32 soni 2, 4, 8 va 16 ning har biriga qoldiqsiz bo‘linadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "har bir qismto‘plam uchun o‘ng tomonda uning o‘z to‘plamini tanlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "10abba283f4527a7840981dbaa21750285b3dc8d525b234ca5bdd4a8aecbec0a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-23-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomonlari butun santimetrda bo‘lgan to‘g‘ri to‘rtburchakning perimetri 8 cm. Eng katta yuzi necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\times3=3$, $2\\times2=4$.",
+            "incorrect": "Yana bir bor qarang: Qo‘shni tomonlar yig‘indisi 4 cm. Ular 1 va 3 yoki 2 va 2."
+          },
+          "solution": [
+            "Qo‘shni tomonlar yig‘indisi 4 cm. Ular 1 va 3 yoki 2 va 2.",
+            "$1\\times3=3$, $2\\times2=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Qaysi to‘g‘ri to‘rtburchakning yuzi eng katta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "0edd0cfae34c5b09e3574a65352438a361545695ec155599463375373c49eec3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-23-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sinfda 1 nafardan ko‘p, 50 nafardan kam o‘quvchi bor. Ular 1, 2, 3 va hokazo uzunlikdagi qatorlarga ham, kvadratga ham to‘liq joylashadi. Nechta o‘quvchi bor?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shulardan faqat $36=6\\times6$ kvadrat bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Bir necha qatorning yig‘indilari 3, 6, 10, 15, 21, 28, 36 va 45."
+          },
+          "solution": [
+            "Bir necha qatorning yig‘indilari 3, 6, 10, 15, 21, 28, 36 va 45.",
+            "Shulardan faqat $36=6\\times6$ kvadrat bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "sinfda necha nafar o‘quvchi bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "0edd0cfae34c5b09e3574a65352438a361545695ec155599463375373c49eec3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-23-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "15 dan 49 gacha nechta yaxlit o‘nlik bor?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 20, 30 va 40. Jami 3 ta.",
+            "incorrect": "Yana bir bor qarang: 20, 30 va 40. Jami 3 ta."
+          },
+          "solution": [
+            "20, 30 va 40. Jami 3 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "yaxlit sonlar qismto‘plamini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "0edd0cfae34c5b09e3574a65352438a361545695ec155599463375373c49eec3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            70,
+            71,
+            72
+          ],
+          "page_text_sha256": [
+            "3d80091100ce601c1b0c9610bc2bf31ef47a59c9ccef452ea9c094604e1e4d9f",
+            "10abba283f4527a7840981dbaa21750285b3dc8d525b234ca5bdd4a8aecbec0a",
+            "0edd0cfae34c5b09e3574a65352438a361545695ec155599463375373c49eec3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-24-r1",
+      "sequence": 24,
+      "title": "To‘plamlar kesishmasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p073-jamoaviy-oyin",
+          "kind": "image",
+          "src": "matematika-3-p4/p073-jamoaviy-oyin.webp",
+          "width": 438,
+          "height": 253
+        },
+        {
+          "id": "p073-ikki-rang-kesishmasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p073-ikki-rang-kesishmasi.webp",
+          "width": 388,
+          "height": 195
+        },
+        {
+          "id": "p073-yashil-shakllar-kesishmasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p073-yashil-shakllar-kesishmasi.webp",
+          "width": 463,
+          "height": 194
+        },
+        {
+          "id": "p074-uch-kesishma-chizmasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p074-uch-kesishma-chizmasi.webp",
+          "width": 941,
+          "height": 293
+        },
+        {
+          "id": "p074-ikki-ifoda-toplami",
+          "kind": "image",
+          "src": "matematika-3-p4/p074-ikki-ifoda-toplami.webp",
+          "width": 930,
+          "height": 276
+        },
+        {
+          "id": "p074-besh-sport-topi",
+          "kind": "image",
+          "src": "matematika-3-p4/p074-besh-sport-topi.webp",
+          "width": 958,
+          "height": 210
+        },
+        {
+          "id": "p075-sakson-tort-kmh-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p075-sakson-tort-kmh-jadvali.webp",
+          "width": 942,
+          "height": 115
+        }
+      ],
+      "cards": [
+        {
+          "title": "Umumiy qism",
+          "body": "Ikkala to‘plamga tegishli elementlar kesishmada turadi. Kesishma ∩ belgisi bilan yoziladi.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "To‘plamlarning umumiy qismi to‘plamlar kesishmasi deb ataladi."
+            }
+          ],
+          "figures": [
+            "p073-ikki-rang-kesishmasi",
+            "p073-yashil-shakllar-kesishmasi",
+            "p073-jamoaviy-oyin"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "4ea1471e364621feb637618da2f5410c4f238d646ead2409b66c7fdd3056083b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘sh kesishma",
+          "body": "To‘plamlarda umumiy element bo‘lmasa, kesishma bo‘sh bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "ularning kesishmasi bo‘sh to‘plam boladi."
+            }
+          ],
+          "figure": "p074-uch-kesishma-chizmasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "699aa06ba31d6057ea17ad4600acf20739df5afe55205fc414a1d118e07fbaff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tomoshabinlar farqi",
+          "problem": "Basketbolga 2 894 kishi keldi. Futbolga bundan 7 856 kishi ko‘p, voleybolga esa 1 708 kishi kam keldi. Futbolga voleyboldan nechta ko‘p kishi keldi?",
+          "steps": [
+            "Futbolga $2894+7856=10750$ kishi.",
+            "Voleybolga $2894-1708=1186$ kishi. Farq $10750-1186=9564$."
+          ],
+          "answer": "9 564 kishi",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "Futbol musobaqasiga voleybol musobaqasiga qaraganda qancha ko‘p tomoshabin yig‘ilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "9a55e8aca04e78c2b44c8d013df1bb1d1e9d4cb17d20bc6f7dabd7d91d9e4c40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-24-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Aziza qizil, Madina sariq bo‘r ishlatdi. Ikki rang ustma-ust tushgan joyda qanday rang hosil bo‘ldi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qizil"
+            },
+            {
+              "id": "o2",
+              "label": "Sariq"
+            },
+            {
+              "id": "o3",
+              "label": "Zarg‘aldoq"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qizil va sariq bo‘r ustma-ust tushgan qism zarg‘aldoq bo‘ldi.",
+            "incorrect": "Yana bir bor qarang: Qizil va sariq bo‘r ustma-ust tushgan qism zarg‘aldoq bo‘ldi."
+          },
+          "solution": [
+            "Qizil va sariq bo‘r ustma-ust tushgan qism zarg‘aldoq bo‘ldi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Rasmlarning umumiy sohasida qanday rang hosil bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "4ea1471e364621feb637618da2f5410c4f238d646ead2409b66c7fdd3056083b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-24-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Basketbol, golf, kyorling, yakkalik tennis, futbol va xokkey orasida ham jamoada, ham to‘p bilan o‘ynaladigan o‘yinlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Basketbol va futbol ikkala shartga ham mos.",
+            "incorrect": "Yana bir bor qarang: Basketbol va futbol ikkala shartga ham mos."
+          },
+          "solution": [
+            "Basketbol va futbol ikkala shartga ham mos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "basketbol, golf, kyorling, yakkalik tennis, futbol, xokkey."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "4ea1471e364621feb637618da2f5410c4f238d646ead2409b66c7fdd3056083b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-24-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi yaxlit ikki xonali sonlar 6 ga ham qoldiqsiz bo‘linadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "20, 40, 60"
+            },
+            {
+              "id": "o2",
+              "label": "12, 18, 24"
+            },
+            {
+              "id": "o3",
+              "label": "30, 60, 90"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 30, 60 va 90 ham 10 ga, ham 6 ga bo‘linadi.",
+            "incorrect": "Yana bir bor qarang: 30, 60 va 90 ham 10 ga, ham 6 ga bo‘linadi."
+          },
+          "solution": [
+            "30, 60 va 90 ham 10 ga, ham 6 ga bo‘linadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Ularning kesishmasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "4ea1471e364621feb637618da2f5410c4f238d646ead2409b66c7fdd3056083b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-24-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikki to‘plamdagi ifodalarni hisoblang. Ikkalasida ham uchraydigan sonlar qaysilar?",
+          "figure": "p074-ikki-ifoda-toplami",
+          "options": [
+            {
+              "id": "o1",
+              "label": "265 va 272"
+            },
+            {
+              "id": "o2",
+              "label": "56 va 375"
+            },
+            {
+              "id": "o3",
+              "label": "489 va 482"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! B ning qiymatlari 375, 482, 272, 56 va 2 720.",
+            "incorrect": "Yana bir bor qarang: A ning qiymatlari 375, 489, 265, 56 va 1 800."
+          },
+          "solution": [
+            "A ning qiymatlari 375, 489, 265, 56 va 1 800.",
+            "B ning qiymatlari 375, 482, 272, 56 va 2 720."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Ushbu ifodalarning qiymatlaridan A va В to‘plamlarni tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "699aa06ba31d6057ea17ad4600acf20739df5afe55205fc414a1d118e07fbaff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-24-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "To‘plar ostidagi aralash harflarni tartibga keltiring. Chapdan o‘ngga qaysi sport nomlari chiqadi?",
+          "figure": "p074-besh-sport-topi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Voleybol, tennis, bouling, basketbol, futbol"
+            },
+            {
+              "id": "o2",
+              "label": "Basketbol, bouling, tennis, voleybol, futbol"
+            },
+            {
+              "id": "o3",
+              "label": "Voleybol, bouling, tennis, basketbol, futbol"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! KASBOLTEB — BASKETBOL, ULOTBF — FUTBOL.",
+            "incorrect": "Yana bir bor qarang: YOVLEBLO — VOLEYBOL, NGIBULO — BOULING, NISTEN — TENNIS."
+          },
+          "solution": [
+            "YOVLEBLO — VOLEYBOL, NGIBULO — BOULING, NISTEN — TENNIS.",
+            "KASBOLTEB — BASKETBOL, ULOTBF — FUTBOL."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "YOVLEBLO 260 <...< 280 NGIBULO"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "699aa06ba31d6057ea17ad4600acf20739df5afe55205fc414a1d118e07fbaff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-24-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvaldagi tezlik va vaqtga qarang. Masofa necha kilometr?",
+          "figure": "p075-sakson-tort-kmh-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "420"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $84\\times5=420$ km.",
+            "incorrect": "Yana bir bor qarang: $84\\times5=420$ km."
+          },
+          "solution": [
+            "$84\\times5=420$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "Masalani jadval yordamida yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "9a55e8aca04e78c2b44c8d013df1bb1d1e9d4cb17d20bc6f7dabd7d91d9e4c40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-24-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "12 ta quyi sinfdan 7 nafardan, ikki baravar ko‘p yuqori sinfdan 5 nafardan o‘quvchi keldi. Jami nechta?",
+          "answer": {
+            "type": "number",
+            "value": "204"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12\\times7+24\\times5=84+120=204$.",
+            "incorrect": "Yana bir bor qarang: $12\\times7+24\\times5=84+120=204$."
+          },
+          "solution": [
+            "$12\\times7+24\\times5=84+120=204$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "bu musobaqalarda necha nafar o‘quvchi ishtirok etgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "9a55e8aca04e78c2b44c8d013df1bb1d1e9d4cb17d20bc6f7dabd7d91d9e4c40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-24-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "A to‘plamda 12, 15, 23, 24, 28, 44, 48, 52, 58, 60, 62 bor. B da 1, 3, 4, 12, 15, 20, 24, 40, 48, 60, 75 bor. Umumiy sonlarni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "12, 15, 20, 48, 60"
+            },
+            {
+              "id": "o2",
+              "label": "12, 15, 24, 48, 60"
+            },
+            {
+              "id": "o3",
+              "label": "12, 15, 23, 24, 60"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Faqat ikkala ro‘yxatda ham uchragan sonlarni oling.",
+            "incorrect": "Yana bir bor qarang: Faqat ikkala ro‘yxatda ham uchragan sonlarni oling."
+          },
+          "solution": [
+            "Faqat ikkala ro‘yxatda ham uchragan sonlarni oling."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "С = A n В to‘plamni yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "9a55e8aca04e78c2b44c8d013df1bb1d1e9d4cb17d20bc6f7dabd7d91d9e4c40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            73,
+            74,
+            75
+          ],
+          "page_text_sha256": [
+            "4ea1471e364621feb637618da2f5410c4f238d646ead2409b66c7fdd3056083b",
+            "699aa06ba31d6057ea17ad4600acf20739df5afe55205fc414a1d118e07fbaff",
+            "9a55e8aca04e78c2b44c8d013df1bb1d1e9d4cb17d20bc6f7dabd7d91d9e4c40"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-25-r1",
+      "sequence": 25,
+      "title": "To‘plamlar birlashmasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p076-musobaqa-starti",
+          "kind": "image",
+          "src": "matematika-3-p4/p076-musobaqa-starti.webp",
+          "width": 448,
+          "height": 256
+        },
+        {
+          "id": "p076-shakllar-birlashmasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p076-shakllar-birlashmasi.webp",
+          "width": 465,
+          "height": 198
+        },
+        {
+          "id": "p077-uch-birlashma-diagrammasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p077-uch-birlashma-diagrammasi.webp",
+          "width": 874,
+          "height": 249
+        },
+        {
+          "id": "p078-tengliklardagi-kataklar",
+          "kind": "image",
+          "src": "matematika-3-p4/p078-tengliklardagi-kataklar.webp",
+          "width": 849,
+          "height": 126
+        },
+        {
+          "id": "p078-bronza-kumush-oltin",
+          "kind": "image",
+          "src": "matematika-3-p4/p078-bronza-kumush-oltin.webp",
+          "width": 851,
+          "height": 363
+        },
+        {
+          "id": "p078-sovrin-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p078-sovrin-kodi.webp",
+          "width": 803,
+          "height": 127
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ikkala to‘plamni birlashtiring",
+          "body": "Ikkala to‘plamdagi barcha elementlarni oling. Umumiy elementni bir marta yozing.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "to‘plamlar birlashmasini hosil qiladi."
+            }
+          ],
+          "figures": [
+            "p076-shakllar-birlashmasi",
+            "p077-uch-birlashma-diagrammasi",
+            "p076-musobaqa-starti"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "2b5a6a7d01ff1e622e8afac43bfc4b54bc78be07a8b6cd93c2f82cd118100f7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Umumiy qatnashchilar",
+          "body": "Har ikki tanlovdagi odamlarni qo‘shing. Ikkalasiga qatnashganlarni bir marta ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "8 kishi bir vaqtda ikkita musobaqada ishtirok etishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c605053d7903e72adca122163e82678034184e481410257d8f7240d3febd626"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki tanlov",
+          "problem": "Musiqa tanlovida 10, kitobxonlikda 17 kishi bor. Ularning 8 nafari ikkala tanlovda. Zalda jami necha kishi?",
+          "steps": [
+            "$10+17=27$ deb qo‘shilganda, 8 kishi ikki marta sanaladi.",
+            "$27-8=19$."
+          ],
+          "answer": "19 kishi",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "majlislar zalida necha kishi yig‘ilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c605053d7903e72adca122163e82678034184e481410257d8f7240d3febd626"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-25-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Faqat birinchi to‘plamda 1 qiz, ikkala to‘plamda 2 qiz, faqat ikkinchi to‘plamda 3 qiz bor. Jami nechta qiz bor?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har qizni bir marta sanang: $1+2+3=6$.",
+            "incorrect": "Yana bir bor qarang: Har qizni bir marta sanang: $1+2+3=6$."
+          },
+          "solution": [
+            "Har qizni bir marta sanang: $1+2+3=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Rasmda nechta qiz tasvirlangan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "2b5a6a7d01ff1e622e8afac43bfc4b54bc78be07a8b6cd93c2f82cd118100f7f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-25-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "A da 2, 4, 6, 8, 10, 12 bor. B da 3, 6, 9, 12, 15 bor. Birlashmada nechta son bor?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy sonlar 6 va 12. $6+5-2=9$.",
+            "incorrect": "Yana bir bor qarang: Umumiy sonlar 6 va 12. $6+5-2=9$."
+          },
+          "solution": [
+            "Umumiy sonlar 6 va 12. $6+5-2=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "ularning birlashmasi va kesishmasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c605053d7903e72adca122163e82678034184e481410257d8f7240d3febd626"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-25-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yuqori chap tenglikdagi bo‘sh katakka qaysi son tushadi?",
+          "figure": "p078-tengliklardagi-kataklar",
+          "answer": {
+            "type": "number",
+            "value": "37"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $25+37=37+25$.",
+            "incorrect": "Yana bir bor qarang: $25+37=37+25$."
+          },
+          "solution": [
+            "$25+37=37+25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "katakchalar o‘rnida qanday sonlar bo‘lishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "7c67e3ed7d960656b871e41acfac6d9cc318338bfd25bff1395cea99c5f936f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-25-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemaga qarang. Jami nechta medal olingan?",
+          "figure": "p078-bronza-kumush-oltin",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12+24+9=45$.",
+            "incorrect": "Yana bir bor qarang: 12 ta kumush, $12\\times2=24$ ta bronza. $36\\div4=9$ ta oltin."
+          },
+          "solution": [
+            "12 ta kumush, $12\\times2=24$ ta bronza. $36\\div4=9$ ta oltin.",
+            "$12+24+9=45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Ishtirokchilar xalqaro musobaqada ushbu medallarni qo‘lga kiritishdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "7c67e3ed7d960656b871e41acfac6d9cc318338bfd25bff1395cea99c5f936f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-25-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "A da 5 ta, B da 7 ta, umumiy qismda 3 ta element bor. Birlashmada nechta element bor?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5+7-3=9$.",
+            "incorrect": "Yana bir bor qarang: $5+7-3=9$."
+          },
+          "solution": [
+            "$5+7-3=9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "to‘plam nechta elementni o‘z ichiga oladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "7c67e3ed7d960656b871e41acfac6d9cc318338bfd25bff1395cea99c5f936f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-25-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Avval ikkala qavs ichini hisoblang. Natijalarga mos harflardan qaysi so‘z chiqadi?",
+          "figure": "p078-sovrin-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "SORVIN"
+            },
+            {
+              "id": "o2",
+              "label": "SOVRIN"
+            },
+            {
+              "id": "o3",
+              "label": "SOVNIR"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 418 S, 50 O, 3 344 V, 20 R, 3 324 I, 3 152 N.",
+            "incorrect": "Yana bir bor qarang: 418 S, 50 O, 3 344 V, 20 R, 3 324 I, 3 152 N."
+          },
+          "solution": [
+            "418 S, 50 O, 3 344 V, 20 R, 3 324 I, 3 152 N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Bu yerda qanday so‘z yashiringan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "7c67e3ed7d960656b871e41acfac6d9cc318338bfd25bff1395cea99c5f936f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-25-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kubik masalasini 18 kishi, robot masalasini 16 kishi yechdi. 8 kishi ikkalasini yechdi. Har qatnashchi kamida bittasini yechgan. Jami nechta qatnashchi?",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18+16-8=26$.",
+            "incorrect": "Yana bir bor qarang: $18+16-8=26$."
+          },
+          "solution": [
+            "$18+16-8=26$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Tanlovda necha nafar ishtirokchi qatnashgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "7c67e3ed7d960656b871e41acfac6d9cc318338bfd25bff1395cea99c5f936f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            76,
+            77,
+            78
+          ],
+          "page_text_sha256": [
+            "2b5a6a7d01ff1e622e8afac43bfc4b54bc78be07a8b6cd93c2f82cd118100f7f",
+            "4c605053d7903e72adca122163e82678034184e481410257d8f7240d3febd626",
+            "7c67e3ed7d960656b871e41acfac6d9cc318338bfd25bff1395cea99c5f936f9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-26-r1",
+      "sequence": 26,
+      "title": "Kesishma va birlashmaga doir masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p079-tishlar",
+          "kind": "image",
+          "src": "matematika-3-p4/p079-tishlar.webp",
+          "width": 423,
+          "height": 255
+        },
+        {
+          "id": "p079-mevalar-va-shirinliklar-toplami",
+          "kind": "image",
+          "src": "matematika-3-p4/p079-mevalar-va-shirinliklar-toplami.webp",
+          "width": 809,
+          "height": 267
+        },
+        {
+          "id": "p079-ikki-va-uch-toplam-chizmalari",
+          "kind": "image",
+          "src": "matematika-3-p4/p079-ikki-va-uch-toplam-chizmalari.webp",
+          "width": 880,
+          "height": 254
+        },
+        {
+          "id": "p080-ichma-ich-son-toplamlari",
+          "kind": "image",
+          "src": "matematika-3-p4/p080-ichma-ich-son-toplamlari.webp",
+          "width": 486,
+          "height": 190
+        },
+        {
+          "id": "p080-tish-chotkasi-va-pasta",
+          "kind": "image",
+          "src": "matematika-3-p4/p080-tish-chotkasi-va-pasta.webp",
+          "width": 238,
+          "height": 183
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ichma-ich to‘plamlar",
+          "body": "Bir to‘plam ikkinchisining ichida bo‘lsa, kesishma ichkaridagi to‘plamdir. Birlashma tashqaridagi katta to‘plamdir.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "birlashmasi esa A to‘plamning o‘zi bo‘ladi."
+            }
+          ],
+          "figures": [
+            "p080-ichma-ich-son-toplamlari",
+            "p079-ikki-va-uch-toplam-chizmalari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "079db10af391e10ac9e7ab43c27cbdb3f239d5687dd42a317f947877520fedf9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ustma-ust kelgan joy",
+          "body": "Diagrammada ikkala chegara ichida bo‘lgan narsalarni toping. Ular kesishmaga tegishli.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "A n 6 to‘plamning elementlari-chi?"
+            }
+          ],
+          "figure": "p079-mevalar-va-shirinliklar-toplami",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "8d704186cbf98c44f63793b3da02695bdd8bfe710a3c017dce5184cf7b3bd356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tyubik necha kunga yetadi?",
+          "problem": "Masalada bir kishi har safar 2 g, kuniga ikki marta pasta ishlatadi. Tyubikda 120 g. Necha kunga yetadi?",
+          "steps": [
+            "Bir kunda $2\\times2=4$ g.",
+            "$120\\div4=30$ kun."
+          ],
+          "answer": "30 kun",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Bir tyubik tish pastasi bitta odamga necha kunga yetadi?"
+            }
+          ],
+          "figure": "p080-tish-chotkasi-va-pasta",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "079db10af391e10ac9e7ab43c27cbdb3f239d5687dd42a317f947877520fedf9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-26-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Diagrammaning ikkala chegarasi ichida nechta meva bor?",
+          "figure": "p079-mevalar-va-shirinliklar-toplami",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkala chegara ichida nok, banan, uzum va yana ikkita meva bor. Jami 5 ta.",
+            "incorrect": "Yana bir bor qarang: Ikkala chegara ichida nok, banan, uzum va yana ikkita meva bor. Jami 5 ta."
+          },
+          "solution": [
+            "Ikkala chegara ichida nok, banan, uzum va yana ikkita meva bor. Jami 5 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "A n 6 to‘plamning elementlari-chi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "8d704186cbf98c44f63793b3da02695bdd8bfe710a3c017dce5184cf7b3bd356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-26-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "A da 12, 23, 34, 45, 56, 67, 78 bor. B da 10, 12, 24, 78, 96 bor. Ikkalasiga ham qaysi sonlar kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "12 va 24"
+            },
+            {
+              "id": "o2",
+              "label": "12 va 78"
+            },
+            {
+              "id": "o3",
+              "label": "23 va 34"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 12 va 78 ikki ro‘yxatda ham bor.",
+            "incorrect": "Yana bir bor qarang: 12 va 78 ikki ro‘yxatda ham bor."
+          },
+          "solution": [
+            "12 va 78 ikki ro‘yxatda ham bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Bu to‘plamlar kesishmasi С = A n В ni yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "8d704186cbf98c44f63793b3da02695bdd8bfe710a3c017dce5184cf7b3bd356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-26-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Shu to‘plamlarning birida 7 ta, ikkinchisida 5 ta son, kesishmada esa 2 ta son bor. Birlashmada nechta son bor?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7+5-2=10$.",
+            "incorrect": "Yana bir bor qarang: $7+5-2=10$."
+          },
+          "solution": [
+            "$7+5-2=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Bu to‘plamlar birlashmasi D = А и В ni yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "8d704186cbf98c44f63793b3da02695bdd8bfe710a3c017dce5184cf7b3bd356"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-26-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "42 minut necha sekund?",
+          "answer": {
+            "type": "number",
+            "value": "2520"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $42\\times60=2520$ sekund.",
+            "incorrect": "Yana bir bor qarang: $42\\times60=2520$ sekund."
+          },
+          "solution": [
+            "$42\\times60=2520$ sekund."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "7 minutda, 42 minutda, 2 soatda necha sekund borligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "00ff968d8eb6c1cd6ecf50ac8da0564c890b791ce9e0fbb0dd8b6cb2100cb9b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-26-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Masalada kishi tishlarini kuniga ikki marta 3 minutdan yuvadi. 365 kunda necha minut ketadi?",
+          "figure": "p079-tishlar",
+          "answer": {
+            "type": "number",
+            "value": "2190"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir kunda $2\\times3=6$ minut. $365\\times6=2190$.",
+            "incorrect": "Yana bir bor qarang: Bir kunda $2\\times3=6$ minut. $365\\times6=2190$."
+          },
+          "solution": [
+            "Bir kunda $2\\times3=6$ minut. $365\\times6=2190$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Bir kishi bir yil (365 kun)da"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "00ff968d8eb6c1cd6ecf50ac8da0564c890b791ce9e0fbb0dd8b6cb2100cb9b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-26-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "2, 3 va 4 raqamlari bilan, raqamlarni takrorlamay, nechta uch xonali son yozish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 234, 243, 324, 342, 423 va 432. Jami 6 ta.",
+            "incorrect": "Yana bir bor qarang: 234, 243, 324, 342, 423 va 432. Jami 6 ta."
+          },
+          "solution": [
+            "234, 243, 324, 342, 423 va 432. Jami 6 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "2, 3, 4 raqamlaridan tashkil topgan uch xonali sonlar to‘plamini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "00ff968d8eb6c1cd6ecf50ac8da0564c890b791ce9e0fbb0dd8b6cb2100cb9b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-26-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "32 o‘quvchidan 20 nafari pastani, 16 nafari kukunni yoqtiradi. Bu qanday bo‘lishi mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ikkala guruhning hech biri kesishmaydi"
+            },
+            {
+              "id": "o2",
+              "label": "Hamma 32 o‘quvchi kukunni yoqtiradi"
+            },
+            {
+              "id": "o3",
+              "label": "Ayrim o‘quvchilar ikkalasini yoqtiradi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki guruhda bir xil o‘quvchi sanalishi mumkin. Shuning uchun yig‘indi 32 dan oshadi.",
+            "incorrect": "Yana bir bor qarang: Ikki guruhda bir xil o‘quvchi sanalishi mumkin. Shuning uchun yig‘indi 32 dan oshadi."
+          },
+          "solution": [
+            "Ikki guruhda bir xil o‘quvchi sanalishi mumkin. Shuning uchun yig‘indi 32 dan oshadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Sinfda 32 kishi bor. Bu qanday bo‘lishi mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "00ff968d8eb6c1cd6ecf50ac8da0564c890b791ce9e0fbb0dd8b6cb2100cb9b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            79,
+            80,
+            81
+          ],
+          "page_text_sha256": [
+            "8d704186cbf98c44f63793b3da02695bdd8bfe710a3c017dce5184cf7b3bd356",
+            "079db10af391e10ac9e7ab43c27cbdb3f239d5687dd42a317f947877520fedf9",
+            "00ff968d8eb6c1cd6ecf50ac8da0564c890b791ce9e0fbb0dd8b6cb2100cb9b9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
