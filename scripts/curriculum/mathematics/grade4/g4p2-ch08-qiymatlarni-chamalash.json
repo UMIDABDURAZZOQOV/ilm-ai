@@ -11,18 +11,11 @@
   },
   "lessons": [
     {
-      "key": "math-4-p2-26-r1",
+      "key": "math-4-p2-26-r2",
       "sequence": 26,
       "title": "Qiymatlarni chamalash: yig‘indi",
       "xp_reward": 20,
       "figures": [
-        {
-          "id": "p079-nihol",
-          "kind": "image",
-          "src": "matematika-4-p2/p079-nihol.webp",
-          "width": 423,
-          "height": 283
-        },
         {
           "id": "p079-suv",
           "kind": "image",
@@ -36,20 +29,6 @@
           "src": "matematika-4-p2/p079-fikrlar.webp",
           "width": 930,
           "height": 294
-        },
-        {
-          "id": "p081-qollar",
-          "kind": "image",
-          "src": "matematika-4-p2/p081-qollar.webp",
-          "width": 285,
-          "height": 213
-        },
-        {
-          "id": "p081-tish",
-          "kind": "image",
-          "src": "matematika-4-p2/p081-tish.webp",
-          "width": 194,
-          "height": 215
         },
         {
           "id": "p081-ranglar",
@@ -76,10 +55,6 @@
               "quote": "Ularning yig‘indisi izlanayotgan yig‘indining quyi chegarasi bo‘ladi."
             }
           ],
-          "figures": [
-            "p079-nihol",
-            "p079-fikrlar"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g4-p2",
@@ -93,7 +68,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p079-fikrlar"
         },
         {
           "title": "Yuqori chegara",
@@ -127,10 +103,6 @@
               "pdf_page": 81,
               "quote": "Tish yuvishga o‘rtacha 3 minut ketadi."
             }
-          ],
-          "figures": [
-            "p081-qollar",
-            "p081-tish"
           ],
           "source_refs": [
             {
@@ -211,7 +183,7 @@
       ],
       "assessments": [
         {
-          "key": "math-4-p2-26-r1:q1",
+          "key": "math-4-p2-26-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Jadvalda 4 ga bo‘linadigan sonlarni chapdan o‘ngga toping. Ularning harflari qaysi so‘zni hosil qiladi?",
@@ -263,7 +235,7 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q2",
+          "key": "math-4-p2-26-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$315\\le t\\le317$ tengsizlikni qanoatlantiradigan nechta butun son bor?",
@@ -301,7 +273,7 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q3",
+          "key": "math-4-p2-26-r2:q3",
           "phase": "guided",
           "kind": "number",
           "prompt": "$784+519$ ni chamalang. Quyi chegara uchun 700 va 500 ni qo‘shing. Quyi chegara nechaga teng?",
@@ -339,7 +311,7 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q4",
+          "key": "math-4-p2-26-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "$632+947$ ni chamalang. Yuqori chegara uchun 700 va 1 000 ni qo‘shing. Yuqori chegara nechaga teng?",
@@ -377,7 +349,7 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q5",
+          "key": "math-4-p2-26-r2:q5",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Hisoblamay taqqoslang. $381+154$ va $54+381$. Birinchi yig‘indi ikkinchisidan qanday farq qiladi?",
@@ -428,11 +400,10 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q6",
+          "key": "math-4-p2-26-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jo‘mrak sal ochiq bo‘lsa, bir minutda 600 ml suv oqadi. Tish yuvish 3 minut davom etsa, necha millilitr suv oqadi?",
-          "figure": "p081-tish",
           "answer": {
             "type": "number",
             "value": "1800"
@@ -467,7 +438,7 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q7",
+          "key": "math-4-p2-26-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Rasmdagi bo‘sh joyga qaysi shakl mos keladi? Har bir qator va ustunda ranglar takrorlanmasin.",
@@ -523,7 +494,7 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q8",
+          "key": "math-4-p2-26-r2:q8",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Hisoblang: $369\\times304+961\\,620\\div(1\\,357-840)+1\\,178$. Avval qavs ichini hisoblang, keyin ko‘paytirish va bo‘lishni bajaring. Qo‘shishni chapdan o‘ngga bajaring. Jadvaldan har natijaga mos harfni toping.",
@@ -576,7 +547,7 @@
           ]
         },
         {
-          "key": "math-4-p2-26-r1:q9",
+          "key": "math-4-p2-26-r2:q9",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sirdaryo 2 112 km. Norin undan 1 305 km qisqa. Norin necha kilometr?",

@@ -2641,7 +2641,7 @@
       ]
     },
     {
-      "key": "math-9-p2-04-r1",
+      "key": "math-9-p2-04-r2",
       "sequence": 4,
       "title": "Fazoviy jismlarda planimetriya masalalari",
       "xp_reward": 20,
@@ -2864,13 +2864,6 @@
           "height": 214
         },
         {
-          "id": "p023-9",
-          "kind": "image",
-          "src": "geometriya-9/p023-9.webp",
-          "width": 314,
-          "height": 266
-        },
-        {
           "id": "p023-10",
           "kind": "image",
           "src": "geometriya-9/p023-10.webp",
@@ -3033,6 +3026,20 @@
               "quote": "Qutiga necha paket meva sharbati sig‘adi"
             }
           ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p2",
+              "file_name": "geometriya-9-sinf-infoedu.pdf",
+              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "1c1d0d825d75b47c638281401086e48a1827afb76435db6d30ab9ea205a6ab4d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
           "figures": [
             "p021-1",
             "p021-2",
@@ -3054,22 +3061,7 @@
             "p023-6",
             "p023-7",
             "p023-8",
-            "p023-9",
             "p023-10"
-          ],
-          "source_refs": [
-            {
-              "book_id": "math-uz-g9-p2",
-              "file_name": "geometriya-9-sinf-infoedu.pdf",
-              "sha256": "9092aebb97c007581764a265a0a6c12ea8749e7f381f2371e305f679280541d9",
-              "pdf_pages": [
-                21
-              ],
-              "page_text_sha256": [
-                "1c1d0d825d75b47c638281401086e48a1827afb76435db6d30ab9ea205a6ab4d"
-              ],
-              "verification": "pdf_text_quote_checked"
-            }
           ]
         },
         {
@@ -3197,7 +3189,7 @@
       ],
       "assessments": [
         {
-          "key": "math-9-p2-04-r1:q1",
+          "key": "math-9-p2-04-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "To‘g‘ri burchakli parallelepipedning o‘lchamlari $3$, $4$ va $12$ cm. Diagonalini toping.",
@@ -3236,7 +3228,7 @@
           ]
         },
         {
-          "key": "math-9-p2-04-r1:q2",
+          "key": "math-9-p2-04-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Shar markazidan uning sirtidagi $4$ ta nuqtagacha masofalar yig‘indisi $24$ cm. Shar diametrini toping.",
@@ -3275,7 +3267,7 @@
           ]
         },
         {
-          "key": "math-9-p2-04-r1:q3",
+          "key": "math-9-p2-04-r2:q3",
           "phase": "guided",
           "kind": "number",
           "prompt": "Parallelepipedning asosi perimetri $16$ cm bo‘lgan kvadrat, yon yog‘ining perimetri $20$ cm. Hajmini toping ($\\text{cm}^3$).",
@@ -3313,7 +3305,7 @@
           ]
         },
         {
-          "key": "math-9-p2-04-r1:q4",
+          "key": "math-9-p2-04-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Balandligi $30$ cm bo‘lgan mis konus eritilib, asosi teng silindr yasaldi. Silindr balandligini toping.",
@@ -3352,7 +3344,7 @@
           ]
         },
         {
-          "key": "math-9-p2-04-r1:q5",
+          "key": "math-9-p2-04-r2:q5",
           "phase": "independent",
           "kind": "choice",
           "prompt": "To‘g‘ri piramidaning balandligi $40$ m, asosi tomoni $50$ m li kvadrat. Yon qirrasi taxminan:",
@@ -3407,7 +3399,7 @@
           ]
         },
         {
-          "key": "math-9-p2-04-r1:q6",
+          "key": "math-9-p2-04-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "$3{,}5\\times5{,}4\\times2{,}5$ m garaj karkasi $6$ metrlik quvurlardan kesiladi. Eng tejamli variantda nechta quvur kerak?",
@@ -3463,7 +3455,7 @@
           ]
         },
         {
-          "key": "math-9-p2-04-r1:q7",
+          "key": "math-9-p2-04-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Ikki akvarium: $40\\times30$ cm asosli va $50$ cm balandlikli; $50\\times30$ cm asosli va $40$ cm balandlikli. Ikkalasiga ham chetidan $10$ cm past suv quyildi. Qaysida suv ko‘p?",
@@ -3514,7 +3506,7 @@
           ]
         },
         {
-          "key": "math-9-p2-04-r1:q8",
+          "key": "math-9-p2-04-r2:q8",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Silindr shaklidagi idish balandligi $12$ cm, kengligi $8$ cm; naycha tepa markazidagi teshikdan tubining chetigacha yetadi va $2$ cm tashqarida ko‘rinadi. Naycha uzunligi taxminan:",

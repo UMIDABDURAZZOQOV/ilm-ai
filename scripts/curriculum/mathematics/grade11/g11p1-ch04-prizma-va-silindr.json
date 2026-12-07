@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-11-p1-20-r1",
+      "key": "math-11-p1-20-r2",
       "sequence": 20,
       "title": "Ko‘pyoqli burchaklar va ko‘pyoqlar",
       "xp_reward": 20,
@@ -106,13 +106,6 @@
           "src": "geometriya-11-p1/p149-muntazam-kopyoqlar.webp",
           "width": 892,
           "height": 159
-        },
-        {
-          "id": "p150-platon",
-          "kind": "image",
-          "src": "geometriya-11-p1/p150-platon.webp",
-          "width": 226,
-          "height": 307
         },
         {
           "id": "p152-kopyoq-mashqlari",
@@ -223,12 +216,6 @@
         {
           "title": "Eyler teoremasi",
           "body": "Qavariq ko‘pyoqda yoqlar soni $Y$, uchlar soni $U$ va qirralar soni $Q$ bo‘lsa, $Y+U-Q=2$.",
-          "figures": [
-            "p149-muntazam-kopyoqlar",
-            "p150-platon",
-            "p152-kopyoq-mashqlari",
-            "p152-eyler-mashqi"
-          ],
           "evidence": [
             {
               "pdf_page": 149,
@@ -248,6 +235,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p149-muntazam-kopyoqlar",
+            "p152-kopyoq-mashqlari",
+            "p152-eyler-mashqi"
           ]
         }
       ],
@@ -313,7 +305,7 @@
       ],
       "assessments": [
         {
-          "key": "math-11-p1-20-r1:q1",
+          "key": "math-11-p1-20-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ikki tekislik orasidagi burchak $47^\\circ$. Hosil bo‘lgan o‘tmas ikkiyoqli burchak necha gradus?",
@@ -351,7 +343,7 @@
           ]
         },
         {
-          "key": "math-11-p1-20-r1:q2",
+          "key": "math-11-p1-20-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$A$ nuqta $60^\\circ$ li ikkiyoqli burchak bissektorida. Qirradan 10 cm uzoqda bo‘lsa, har bir yoqqacha masofa necha santimetr?",
@@ -389,7 +381,7 @@
           ]
         },
         {
-          "key": "math-11-p1-20-r1:q3",
+          "key": "math-11-p1-20-r2:q3",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Tekis burchaklari $76^\\circ$, $34^\\circ$ va $110^\\circ$ bo‘lgan uchyoqli burchak mavjudmi?",
@@ -440,7 +432,7 @@
           ]
         },
         {
-          "key": "math-11-p1-20-r1:q4",
+          "key": "math-11-p1-20-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Qavariq ko‘pyoqning 14 ta uchi va 21 ta qirrasi bor. Yoqlar sonini toping.",
@@ -478,7 +470,7 @@
           ]
         },
         {
-          "key": "math-11-p1-20-r1:q5",
+          "key": "math-11-p1-20-r2:q5",
           "phase": "independent",
           "kind": "choice",
           "prompt": "8 ta uchli va 12 ta qirrali muntazam ko‘pyoq qaysi?",
@@ -529,7 +521,7 @@
           ]
         },
         {
-          "key": "math-11-p1-20-r1:q6",
+          "key": "math-11-p1-20-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "6 ta uchli va 12 ta qirrali qavariq ko‘pyoqning yoqlari sonini toping.",

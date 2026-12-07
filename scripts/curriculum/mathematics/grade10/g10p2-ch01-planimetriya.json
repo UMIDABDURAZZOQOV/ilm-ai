@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-10-p2-01-r1",
+      "key": "math-10-p2-01-r2",
       "sequence": 1,
       "title": "Geometriyaning mantiqiy tuzilishi",
       "xp_reward": 20,
@@ -70,20 +70,6 @@
           "height": 876
         },
         {
-          "id": "p010-yevklid",
-          "kind": "image",
-          "src": "geometriya-10/p010-yevklid.webp",
-          "width": 549,
-          "height": 787
-        },
-        {
-          "id": "p011-umar-xayyom",
-          "kind": "image",
-          "src": "geometriya-10/p011-umar-xayyom.webp",
-          "width": 554,
-          "height": 762
-        },
-        {
           "id": "p011-parallel-chiziqlar",
           "kind": "image",
           "src": "geometriya-10/p011-parallel-chiziqlar.webp",
@@ -96,13 +82,6 @@
           "src": "geometriya-10/p011-xayyom-tortburchagi.webp",
           "width": 618,
           "height": 433
-        },
-        {
-          "id": "p012-lobachevskiy",
-          "kind": "image",
-          "src": "geometriya-10/p012-lobachevskiy.webp",
-          "width": 548,
-          "height": 815
         }
       ],
       "cards": [
@@ -183,10 +162,7 @@
               "verification": "pdf_text_quote_checked"
             }
           ],
-          "figures": [
-            "f1",
-            "p010-yevklid"
-          ]
+          "figure": "f1"
         },
         {
           "title": "Parallellik aksiomasi",
@@ -212,10 +188,8 @@
             }
           ],
           "figures": [
-            "p011-umar-xayyom",
             "p011-parallel-chiziqlar",
-            "p011-xayyom-tortburchagi",
-            "p012-lobachevskiy"
+            "p011-xayyom-tortburchagi"
           ]
         }
       ],
@@ -282,7 +256,7 @@
       ],
       "assessments": [
         {
-          "key": "math-10-p2-01-r1:q1",
+          "key": "math-10-p2-01-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ikki turli nuqta orqali nechta to‘g‘ri chiziq o‘tkazish mumkin?",
@@ -319,7 +293,7 @@
           ]
         },
         {
-          "key": "math-10-p2-01-r1:q2",
+          "key": "math-10-p2-01-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Bir to‘g‘ri chiziqda uchta turli nuqta olindi. Ulardan nechtasi qolgan ikkitasining orasida yotadi?",
@@ -356,7 +330,7 @@
           ]
         },
         {
-          "key": "math-10-p2-01-r1:q3",
+          "key": "math-10-p2-01-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bitta to‘g‘ri chiziq tekislikni nechta yarimtekislikka ajratadi?",
@@ -393,7 +367,7 @@
           ]
         },
         {
-          "key": "math-10-p2-01-r1:q4",
+          "key": "math-10-p2-01-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "$B$ nuqta $A$ bilan $C$ orasida. $AC=19$, $AB=8$ bo‘lsa, $BC$ ni toping.",
@@ -432,7 +406,7 @@
           ]
         },
         {
-          "key": "math-10-p2-01-r1:q5",
+          "key": "math-10-p2-01-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Qo‘shni burchaklardan biri $74^\\circ$. Ikkinchisi necha gradus?",
@@ -471,7 +445,7 @@
           ]
         },
         {
-          "key": "math-10-p2-01-r1:q6",
+          "key": "math-10-p2-01-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tekislikda chiziqdan tashqaridagi nuqta orqali berilgan chiziqqa nechta parallel to‘g‘ri chiziq o‘tkaziladi?",
@@ -508,7 +482,7 @@
           ]
         },
         {
-          "key": "math-10-p2-01-r1:q7",
+          "key": "math-10-p2-01-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Qaysi qatorda planimetriyaning faqat boshlang‘ich shakllari sanalgan?",
@@ -562,7 +536,7 @@
           ]
         },
         {
-          "key": "math-10-p2-01-r1:q8",
+          "key": "math-10-p2-01-r2:q8",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Qaysi tasdiq planimetriyaning aksiomasi?",
@@ -1405,7 +1379,7 @@
       ]
     },
     {
-      "key": "math-10-p2-03-r1",
+      "key": "math-10-p2-03-r2",
       "sequence": 3,
       "title": "Bobni takrorlashga doir amaliy mashqlar",
       "xp_reward": 20,
@@ -1575,39 +1549,11 @@
           "height": 420
         },
         {
-          "id": "p029-elektron-darslik",
-          "kind": "image",
-          "src": "geometriya-10/p029-elektron-darslik.webp",
-          "width": 915,
-          "height": 514
-        },
-        {
-          "id": "p029-video-dars",
-          "kind": "image",
-          "src": "geometriya-10/p029-video-dars.webp",
-          "width": 465,
-          "height": 459
-        },
-        {
           "id": "p029-taqdimot",
           "kind": "image",
           "src": "geometriya-10/p029-taqdimot.webp",
           "width": 459,
           "height": 565
-        },
-        {
-          "id": "p030-testlar",
-          "kind": "image",
-          "src": "geometriya-10/p030-testlar.webp",
-          "width": 465,
-          "height": 357
-        },
-        {
-          "id": "p030-topshiriqlar",
-          "kind": "image",
-          "src": "geometriya-10/p030-topshiriqlar.webp",
-          "width": 487,
-          "height": 468
         },
         {
           "id": "p030-qoshimcha-materiallar",
@@ -1730,11 +1676,7 @@
             "p028-daraxt-va-soya",
             "p028-minora",
             "p029-elektron-shakllar",
-            "p029-elektron-darslik",
-            "p029-video-dars",
             "p029-taqdimot",
-            "p030-testlar",
-            "p030-topshiriqlar",
             "p030-qoshimcha-materiallar"
           ]
         }
@@ -1803,7 +1745,7 @@
       ],
       "assessments": [
         {
-          "key": "math-10-p2-03-r1:q1",
+          "key": "math-10-p2-03-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Tomoni $20$ bo‘lgan kvadratga ichki chizilgan aylananing radiusini toping.",
@@ -1841,7 +1783,7 @@
           ]
         },
         {
-          "key": "math-10-p2-03-r1:q2",
+          "key": "math-10-p2-03-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Trapetsiyaning o‘rta chizig‘i $10$ cm, asoslaridan biri ikkinchisidan $8$ cm uzun. Kichik asos necha santimetr?",
@@ -1879,7 +1821,7 @@
           ]
         },
         {
-          "key": "math-10-p2-03-r1:q3",
+          "key": "math-10-p2-03-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Rombning diagonallari $10$ m va $36$ m. Yuzi necha kvadrat metr?",
@@ -1917,7 +1859,7 @@
           ]
         },
         {
-          "key": "math-10-p2-03-r1:q4",
+          "key": "math-10-p2-03-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Rombning diagonallari $24$ cm va $18$ cm. Perimetri necha santimetr?",
@@ -1955,7 +1897,7 @@
           ]
         },
         {
-          "key": "math-10-p2-03-r1:q5",
+          "key": "math-10-p2-03-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aylana radiusi $15$ cm, markazidan vatargacha masofa $12$ cm. Vatar necha santimetr?",
@@ -1993,7 +1935,7 @@
           ]
         },
         {
-          "key": "math-10-p2-03-r1:q6",
+          "key": "math-10-p2-03-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ikki vatar aylanada kesishadi. Birinchisi teng ikkiga, ikkinchisi $5$ cm va $20$ cm li qismlarga bo‘lingan. Birinchi vatar necha santimetr?",
@@ -2031,7 +1973,7 @@
           ]
         },
         {
-          "key": "math-10-p2-03-r1:q7",
+          "key": "math-10-p2-03-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Doira yuzi $9\\pi$ cm². Aylana uzunligini toping.",

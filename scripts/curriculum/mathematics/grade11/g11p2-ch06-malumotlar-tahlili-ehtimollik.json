@@ -1315,18 +1315,11 @@
       ]
     },
     {
-      "key": "math-11-p2-07-r1",
+      "key": "math-11-p2-07-r2",
       "sequence": 7,
       "title": "O‘rta qiymat, moda va mediana. Chetlanish, standart chetlanish",
       "xp_reward": 20,
       "figures": [
-        {
-          "id": "p048-basketbol",
-          "kind": "image",
-          "src": "algebra-11-p2/p048-basketbol.webp",
-          "width": 556,
-          "height": 487
-        },
         {
           "id": "p053-yugurish",
           "kind": "image",
@@ -1339,10 +1332,6 @@
         {
           "title": "O‘rta qiymat",
           "body": "Qatordagi barcha qiymatlarni qo‘shib, natijani qiymatlar soniga bo‘ling. Chastota berilgan bo‘lsa, har bir qiymatni uning chastotasiga ko‘paytirib qo‘shing.",
-          "figures": [
-            "p048-basketbol",
-            "p053-yugurish"
-          ],
           "evidence": [
             {
               "pdf_page": 45,
@@ -1362,7 +1351,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p053-yugurish"
         },
         {
           "title": "Moda va mediana",
@@ -1477,7 +1467,7 @@
       ],
       "assessments": [
         {
-          "key": "math-11-p2-07-r1:q1",
+          "key": "math-11-p2-07-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Olim yegan olmalar soni 2, 3, 1, 1, 0, 0, 4, 3, 0, 1, 2, 3, 2, 1, 4. Qatorning modasini toping.",
@@ -1528,7 +1518,7 @@
           ]
         },
         {
-          "key": "math-11-p2-07-r1:q2",
+          "key": "math-11-p2-07-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "2, 3, 1, 1, 0, 0, 4, 3, 0, 1, 2, 3, 2, 1, 4 qatorning medianasini toping.",
@@ -1566,7 +1556,7 @@
           ]
         },
         {
-          "key": "math-11-p2-07-r1:q3",
+          "key": "math-11-p2-07-r2:q3",
           "phase": "guided",
           "kind": "number",
           "prompt": "Jamoa to‘rtta o‘yinda 43, 55, 41 va 37 ochko oldi. Bir o‘yinda o‘rtacha necha ochko olgan?",
@@ -1604,7 +1594,7 @@
           ]
         },
         {
-          "key": "math-11-p2-07-r1:q4",
+          "key": "math-11-p2-07-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jamoa birinchi to‘rt o‘yinda 43, 55, 41 va 37, beshinchi o‘yinda 25 ochko oldi. Beshta o‘yinda o‘rtacha nechta ochko olgan?",
@@ -1642,7 +1632,7 @@
           ]
         },
         {
-          "key": "math-11-p2-07-r1:q5",
+          "key": "math-11-p2-07-r2:q5",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Test ballari 0–9, 10–19, 20–29, 30–39, 40–49 oraliqlarida. Chastotalar 2, 5, 7, 27, 9. Oraliq o‘rtalari orqali o‘rtacha ballni baholang.",
@@ -1693,7 +1683,7 @@
           ]
         },
         {
-          "key": "math-11-p2-07-r1:q6",
+          "key": "math-11-p2-07-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Oiladagi bolalar soni 1, 2, 3, 4, 5 va 6. Chastotalar mos ravishda 5, 28, 15, 8, 2, 1. Medianani toping.",
@@ -1731,7 +1721,7 @@
           ]
         },
         {
-          "key": "math-11-p2-07-r1:q7",
+          "key": "math-11-p2-07-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Oilalardagi bolalar soni 0, 1, 2, 3, 4, 5, 6, 7. Mos chastotalar 14, 18, 13, 5, 3, 2, 2, 1. O‘rta qiymatni toping.",

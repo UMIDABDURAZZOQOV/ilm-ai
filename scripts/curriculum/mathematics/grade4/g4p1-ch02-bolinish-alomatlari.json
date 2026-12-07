@@ -11,18 +11,11 @@
   },
   "lessons": [
     {
-      "key": "math-4-p1-12-r1",
+      "key": "math-4-p1-12-r2",
       "sequence": 12,
       "title": "Bo‘luvchilar va karralilar",
       "xp_reward": 20,
       "figures": [
-        {
-          "id": "p038-oyin",
-          "kind": "image",
-          "src": "matematika-4-p1/p038-oyin.webp",
-          "width": 435,
-          "height": 291
-        },
         {
           "id": "p038-dam-olish",
           "kind": "image",
@@ -69,10 +62,6 @@
               "quote": "birinchi son ikkinchisining karralisi"
             }
           ],
-          "figures": [
-            "p038-oyin",
-            "p038-dam-olish"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g4-p1",
@@ -86,7 +75,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p038-dam-olish"
         },
         {
           "title": "Bo‘luvchi",
@@ -153,7 +143,7 @@
       ],
       "assessments": [
         {
-          "key": "math-4-p1-12-r1:q1",
+          "key": "math-4-p1-12-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Ifodalarni hisoblang. O‘quvchilar qaysi joyni eng ko‘p tanlagan?",
@@ -209,7 +199,7 @@
           ]
         },
         {
-          "key": "math-4-p1-12-r1:q2",
+          "key": "math-4-p1-12-r2:q2",
           "phase": "guided",
           "kind": "choice",
           "prompt": "12 sonining barcha bo‘luvchilarini toping.",
@@ -259,7 +249,7 @@
           ]
         },
         {
-          "key": "math-4-p1-12-r1:q3",
+          "key": "math-4-p1-12-r2:q3",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Yuqoridagi ifodaning amallari ustidagi harflarni bajarish tartibida o‘qing. Qaysi so‘z chiqadi?",
@@ -311,7 +301,7 @@
           ]
         },
         {
-          "key": "math-4-p1-12-r1:q4",
+          "key": "math-4-p1-12-r2:q4",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Pastdagi ifodaning amallari ustidagi harflarni tartib bilan o‘qing. Qaysi so‘z chiqadi?",
@@ -363,7 +353,7 @@
           ]
         },
         {
-          "key": "math-4-p1-12-r1:q5",
+          "key": "math-4-p1-12-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chorvoqqa ikki yil oldin 2 697 340 kishi keldi. O‘tgan yili 238 450 kishi ko‘proq keldi. Bu bahorda o‘tgan yilgining yarmi keldi. Bu bahorda necha kishi kelgan?",
@@ -402,7 +392,7 @@
           ]
         },
         {
-          "key": "math-4-p1-12-r1:q6",
+          "key": "math-4-p1-12-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chapdagi sxemaning oxirgi katagini to‘ldiring.",
@@ -441,7 +431,7 @@
           ]
         },
         {
-          "key": "math-4-p1-12-r1:q7",
+          "key": "math-4-p1-12-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jadvalga qarang. Sentabrda jami nechta sayyoh chodir yoki kottejda yashagan?",
@@ -480,7 +470,7 @@
           ]
         },
         {
-          "key": "math-4-p1-12-r1:q8",
+          "key": "math-4-p1-12-r2:q8",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uch baliqchi 18 ta baliq tutdi. Sho‘rvaga birinchi 1 ta, ikkinchi 3 ta, uchinchi 5 ta baliq berdi. Ularda teng miqdorda baliq qoldi. Uchinchi baliqchi nechta baliq tutgan?",
@@ -1443,7 +1433,7 @@
       ]
     },
     {
-      "key": "math-4-p1-15-r1",
+      "key": "math-4-p1-15-r2",
       "sequence": 15,
       "title": "2 ga bo‘linish alomati",
       "xp_reward": 20,
@@ -1461,13 +1451,6 @@
           "src": "matematika-4-p1/p047-choqqi-zanjiri.webp",
           "width": 899,
           "height": 234
-        },
-        {
-          "id": "p048-alpinist",
-          "kind": "image",
-          "src": "matematika-4-p1/p048-alpinist.webp",
-          "width": 280,
-          "height": 254
         },
         {
           "id": "p048-juft-ildizlar",
@@ -1537,12 +1520,6 @@
               "quote": "Qaysi tenglama juft ildizga ega"
             }
           ],
-          "figures": [
-            "p048-alpinist",
-            "p048-juft-ildizlar",
-            "p049-kubiklar",
-            "p049-osimlik-kodi"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g4-p1",
@@ -1556,6 +1533,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p048-juft-ildizlar",
+            "p049-kubiklar",
+            "p049-osimlik-kodi"
           ]
         }
       ],
@@ -1574,7 +1556,6 @@
               "quote": "O‘ramda necha metr arqon qoladi"
             }
           ],
-          "figure": "p048-alpinist",
           "source_refs": [
             {
               "book_id": "math-uz-g4-p1",
@@ -1593,7 +1574,7 @@
       ],
       "assessments": [
         {
-          "key": "math-4-p1-15-r1:q1",
+          "key": "math-4-p1-15-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ko‘k zanjirni 62 dan boshlang. Uchburchakka qanday son yoziladi?",
@@ -1632,7 +1613,7 @@
           ]
         },
         {
-          "key": "math-4-p1-15-r1:q2",
+          "key": "math-4-p1-15-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Qizil zanjirni 14 dan boshlang. Uchburchakka qanday son yoziladi?",
@@ -1671,7 +1652,7 @@
           ]
         },
         {
-          "key": "math-4-p1-15-r1:q3",
+          "key": "math-4-p1-15-r2:q3",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Qaysi son 2 ga ham, 5 ga ham qoldiqsiz bo‘linadi?",
@@ -1721,7 +1702,7 @@
           ]
         },
         {
-          "key": "math-4-p1-15-r1:q4",
+          "key": "math-4-p1-15-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chap sxemadagi beshta teng bo‘lakning har biri $x$. $x$ ni toping.",
@@ -1760,7 +1741,7 @@
           ]
         },
         {
-          "key": "math-4-p1-15-r1:q5",
+          "key": "math-4-p1-15-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Adelunga Katta Chimyondan necha metr baland?",
@@ -1798,7 +1779,7 @@
           ]
         },
         {
-          "key": "math-4-p1-15-r1:q6",
+          "key": "math-4-p1-15-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Yuqori ifodani amallar tartibida hisoblang. Natijalarni harflarga almashtiring. Qaysi nom hosil bo‘ladi?",
@@ -1850,7 +1831,7 @@
           ]
         },
         {
-          "key": "math-4-p1-15-r1:q7",
+          "key": "math-4-p1-15-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Pastki ifodadan qaysi o‘simlik nomi chiqadi?",
@@ -3990,18 +3971,11 @@
       ]
     },
     {
-      "key": "math-4-p1-20-r1",
+      "key": "math-4-p1-20-r2",
       "sequence": 20,
       "title": "Masalalar yechish. Xalq raqslari",
       "xp_reward": 20,
       "figures": [
-        {
-          "id": "p062-xalq-raqsi",
-          "kind": "image",
-          "src": "matematika-4-p1/p062-xalq-raqsi.webp",
-          "width": 414,
-          "height": 294
-        },
         {
           "id": "p062-lazgi-jadvali",
           "kind": "image",
@@ -4048,11 +4022,6 @@
               "quote": "Tegishli harflardan qanday so‘zlar hosil bo‘ldi"
             }
           ],
-          "figures": [
-            "p062-xalq-raqsi",
-            "p062-lazgi-jadvali",
-            "p064-raqs-kodi"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g4-p1",
@@ -4066,6 +4035,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p062-lazgi-jadvali",
+            "p064-raqs-kodi"
           ]
         },
         {
@@ -4132,7 +4105,7 @@
       ],
       "assessments": [
         {
-          "key": "math-4-p1-20-r1:q1",
+          "key": "math-4-p1-20-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "3 ga karrali sonlarni kattadan kichikka tartiblang. Qaysi so‘z chiqadi?",
@@ -4184,7 +4157,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q2",
+          "key": "math-4-p1-20-r2:q2",
           "phase": "guided",
           "kind": "choice",
           "prompt": "4 ga bo‘linadigan sonlarni kichikdan kattaga tartiblang. Qaysi so‘z chiqadi?",
@@ -4236,7 +4209,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q3",
+          "key": "math-4-p1-20-r2:q3",
           "phase": "guided",
           "kind": "number",
           "prompt": "$600\\,000-780\\times(300-y)=486\\,120$. $y$ ni toping.",
@@ -4275,7 +4248,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q4",
+          "key": "math-4-p1-20-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chizmada nechta to‘g‘ri burchakli uchburchak bor?",
@@ -4314,7 +4287,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q5",
+          "key": "math-4-p1-20-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "O‘tgan yili 3 528 nafar O‘zbekiston aholisi keldi. Bu yil tomoshabinlar jami 417 nafarga, sayyohlar 527 nafarga ko‘paydi. Bu yil O‘zbekiston aholisi necha nafar kelgan?",
@@ -4353,7 +4326,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q6",
+          "key": "math-4-p1-20-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chap yuqoridagi ustunli qo‘shishni to‘ldiring. Yig‘indini yozing.",
@@ -4393,7 +4366,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q7",
+          "key": "math-4-p1-20-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "O‘ngdagi ustunli bo‘lishni to‘ldiring. Bo‘linma nechaga teng?",
@@ -4433,7 +4406,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q8",
+          "key": "math-4-p1-20-r2:q8",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Yuqori ifodaning oraliq va oxirgi natijalariga mos harflarni tartib bilan o‘qing. Qaysi raqs nomi chiqadi?",
@@ -4485,7 +4458,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q9",
+          "key": "math-4-p1-20-r2:q9",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Pastdagi ifodani tartib bilan hisoblang. Qaysi raqs nomi chiqadi?",
@@ -4537,7 +4510,7 @@
           ]
         },
         {
-          "key": "math-4-p1-20-r1:q10",
+          "key": "math-4-p1-20-r2:q10",
           "phase": "independent",
           "kind": "number",
           "prompt": "Teng yonli uchburchak perimetri 18 cm. Asosi 8 cm bo‘lsa, teng tomonlaridan har biri necha santimetr?",
