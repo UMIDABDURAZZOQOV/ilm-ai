@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-9-p1-16-r1",
+      "key": "math-9-p1-16-r2",
       "sequence": 16,
       "title": "Ikkinchi darajali tenglama qatnashgan eng sodda sistemalar",
       "xp_reward": 20,
@@ -86,6 +86,13 @@
               "label": "$(-2;5)$"
             }
           ]
+        },
+        {
+          "id": "p068-oraliqlar-bob-ochilishi",
+          "kind": "image",
+          "src": "algebra-9/p068-oraliqlar-bob-ochilishi.webp",
+          "width": 479,
+          "height": 170
         }
       ],
       "cards": [
@@ -98,7 +105,6 @@
               "quote": "Uchburchakning katetlari x va y santimetrga teng bo‘lsin"
             }
           ],
-          "figure": "f1",
           "source_refs": [
             {
               "book_id": "math-uz-g9-p1",
@@ -112,6 +118,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p068-oraliqlar-bob-ochilishi"
           ]
         },
         {
@@ -289,7 +299,7 @@
       ],
       "assessments": [
         {
-          "key": "math-9-p1-16-r1:q1",
+          "key": "math-9-p1-16-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Sistemani yeching: $\\begin{cases}x+y=5,\\\\ xy=6.\\end{cases}$",
@@ -344,7 +354,7 @@
           ]
         },
         {
-          "key": "math-9-p1-16-r1:q2",
+          "key": "math-9-p1-16-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ikki sonning yig‘indisi $18$ ga, ko‘paytmasi esa $65$ ga teng. Shu sonlarning kattasini toping.",
@@ -382,7 +392,7 @@
           ]
         },
         {
-          "key": "math-9-p1-16-r1:q3",
+          "key": "math-9-p1-16-r2:q3",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ikki sonning o‘rta arifmetigi $20$ ga, o‘rta geometrigi esa $12$ ga teng. Shu sonlarning kichigini toping.",
@@ -420,7 +430,7 @@
           ]
         },
         {
-          "key": "math-9-p1-16-r1:q4",
+          "key": "math-9-p1-16-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sistemani yeching va $y$ ni yozing: $\\begin{cases}2x-y=3,\\\\ 2y+x=14.\\end{cases}$",
@@ -459,7 +469,7 @@
           ]
         },
         {
-          "key": "math-9-p1-16-r1:q5",
+          "key": "math-9-p1-16-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\begin{cases}y=x+6,\\\\ x^2-4y=-3\\end{cases}$ sistemaning $x>0$ bo‘lgan yechimida $y$ nechaga teng?",
@@ -497,7 +507,7 @@
           ]
         },
         {
-          "key": "math-9-p1-16-r1:q6",
+          "key": "math-9-p1-16-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Sistemani yeching: $\\begin{cases}x-y=7,\\\\ x^2-y^2=14.\\end{cases}$",
@@ -552,7 +562,7 @@
           ]
         },
         {
-          "key": "math-9-p1-16-r1:q7",
+          "key": "math-9-p1-16-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\begin{cases}x^2+y^2=17,\\\\ xy=4\\end{cases}$ sistemada $x+y$ ning musbat qiymatini toping.",
@@ -590,7 +600,7 @@
           ]
         },
         {
-          "key": "math-9-p1-16-r1:q8",
+          "key": "math-9-p1-16-r2:q8",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘g‘ri to‘rtburchak shaklidagi maydon perimetri $1$ km bo‘lgan devor bilan o‘ralgan, yuzi $6$ ga. Maydonning bo‘yini toping (metrda).",

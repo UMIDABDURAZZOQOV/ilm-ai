@@ -959,11 +959,54 @@
       ]
     },
     {
-      "key": "math-10-p1-15-r1",
+      "key": "math-10-p1-15-r2",
       "sequence": 15,
       "title": "Ratsional tengsizliklar",
       "xp_reward": 20,
-      "figures": [],
+      "figures": [
+        {
+          "id": "p079-uch-ildiz-ishoralari",
+          "kind": "image",
+          "src": "algebra-10/p079-uch-ildiz-ishoralari.webp",
+          "width": 732,
+          "height": 117
+        },
+        {
+          "id": "p079-musbat-oraliqlar",
+          "kind": "image",
+          "src": "algebra-10/p079-musbat-oraliqlar.webp",
+          "width": 701,
+          "height": 118
+        },
+        {
+          "id": "p080-juft-daraja-ishoralari",
+          "kind": "image",
+          "src": "algebra-10/p080-juft-daraja-ishoralari.webp",
+          "width": 681,
+          "height": 112
+        },
+        {
+          "id": "p080-ishoralar-yechimi",
+          "kind": "image",
+          "src": "algebra-10/p080-ishoralar-yechimi.webp",
+          "width": 681,
+          "height": 94
+        },
+        {
+          "id": "p080-kasr-ishoralari",
+          "kind": "image",
+          "src": "algebra-10/p080-kasr-ishoralari.webp",
+          "width": 814,
+          "height": 117
+        },
+        {
+          "id": "p081-kasr-tengsizlik-yechimi",
+          "kind": "image",
+          "src": "algebra-10/p081-kasr-tengsizlik-yechimi.webp",
+          "width": 818,
+          "height": 131
+        }
+      ],
       "cards": [
         {
           "title": "Tengsizlik belgisi",
@@ -1011,6 +1054,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p080-juft-daraja-ishoralari",
+            "p080-ishoralar-yechimi"
           ]
         },
         {
@@ -1035,7 +1082,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p081-kasr-tengsizlik-yechimi"
         }
       ],
       "examples": [
@@ -1067,6 +1115,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p079-uch-ildiz-ishoralari",
+            "p079-musbat-oraliqlar"
           ]
         },
         {
@@ -1097,12 +1149,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p080-kasr-ishoralari"
         }
       ],
       "assessments": [
         {
-          "key": "math-10-p1-15-r1:q1",
+          "key": "math-10-p1-15-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "$(x-1)(x+1)(x-2)>0$ ning $[-1;2]$ kesmadagi butun yechimlari nechta?",
@@ -1140,7 +1193,7 @@
           ]
         },
         {
-          "key": "math-10-p1-15-r1:q2",
+          "key": "math-10-p1-15-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$\\frac4x-x<0$ ning $[-2;2]$ kesmadagi butun yechimlari nechta?",
@@ -1178,7 +1231,7 @@
           ]
         },
         {
-          "key": "math-10-p1-15-r1:q3",
+          "key": "math-10-p1-15-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\frac{2x-7}{6}+\\frac{7x-2}{3}<3-\\frac{1-x}{2}$ ning eng katta butun yechimini toping.",
@@ -1217,7 +1270,7 @@
           ]
         },
         {
-          "key": "math-10-p1-15-r1:q4",
+          "key": "math-10-p1-15-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\frac{x-4}{2x+6}\\le0$ ning barcha butun yechimlari yig‘indisini toping.",
@@ -1255,7 +1308,7 @@
           ]
         },
         {
-          "key": "math-10-p1-15-r1:q5",
+          "key": "math-10-p1-15-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\frac1x<1$ ning $(-3;3)$ dagi butun yechimlari nechta?",
@@ -1293,7 +1346,7 @@
           ]
         },
         {
-          "key": "math-10-p1-15-r1:q6",
+          "key": "math-10-p1-15-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "$\\frac{(x+4)^2-8x-25}{(x-6)^2}\\ge0$ ning $[-5;6]$ kesmada nechta butun yechimi bor?",
@@ -1332,7 +1385,7 @@
           ]
         },
         {
-          "key": "math-10-p1-15-r1:q7",
+          "key": "math-10-p1-15-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "$\\frac{2x-1}{3x+4}\\le5$ ning yechimlar to‘plamini tanlang.",
