@@ -17,13 +17,6 @@
       "xp_reward": 20,
       "figures": [
         {
-          "id": "p023-1",
-          "kind": "image",
-          "src": "matematika-3-p3/p023-1.webp",
-          "width": 428,
-          "height": 245
-        },
-        {
           "id": "p023-2",
           "kind": "image",
           "src": "matematika-3-p3/p023-2.webp",
@@ -76,10 +69,6 @@
               "quote": "Shaklning yuzi - bu uning ichki"
             }
           ],
-          "figures": [
-            "p023-1",
-            "p023-2"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g3-p3",
@@ -93,7 +82,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p023-2"
         },
         {
           "title": "Yuz birliklarining bog‘lanishi",
@@ -659,18 +649,11 @@
       ]
     },
     {
-      "key": "math-3-p3-08-r1",
+      "key": "math-3-p3-08-r2",
       "sequence": 8,
       "title": "Ar va gektar",
       "xp_reward": 20,
       "figures": [
-        {
-          "id": "p026-1",
-          "kind": "image",
-          "src": "matematika-3-p3/p026-1.webp",
-          "width": 428,
-          "height": 270
-        },
         {
           "id": "p026-2",
           "kind": "image",
@@ -717,10 +700,6 @@
               "quote": "Katta maydonlar arlar va gektarlarda"
             }
           ],
-          "figures": [
-            "p026-1",
-            "p026-2"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g3-p3",
@@ -734,7 +713,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p026-2"
         },
         {
           "title": "Hosildorlik",
@@ -828,7 +808,7 @@
       ],
       "assessments": [
         {
-          "key": "math-3-p3-08-r1:q1",
+          "key": "math-3-p3-08-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "3 ha 5 a necha kvadrat metr bo‘ladi?",
@@ -866,7 +846,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q2",
+          "key": "math-3-p3-08-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "4500 m² necha ar bo‘ladi?",
@@ -904,7 +884,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q3",
+          "key": "math-3-p3-08-r2:q3",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Taqqoslang: 310 a va 3 ha.",
@@ -959,7 +939,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q4",
+          "key": "math-3-p3-08-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Loviya 7 ha 19 a ga ekildi. Makkajo‘xori loviyadan 3 ha 5 a ko‘p, bug‘doy makkajo‘xoridan 4 marta kam. Dehqon yerining umumiy yuzi necha ar?",
@@ -998,7 +978,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q5",
+          "key": "math-3-p3-08-r2:q5",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Rasmdagi qaysi ko‘pburchaklarda to‘g‘ri burchak bor?",
@@ -1054,7 +1034,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q6",
+          "key": "math-3-p3-08-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "12 ta millionlik 400 ta minglik 830 ta birlikdan iborat sonni yozing.",
@@ -1092,7 +1072,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q7",
+          "key": "math-3-p3-08-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Javdardan 252 451 kg hosil olindi. Necha to‘liq sentner hosil yig‘ib olindi?",
@@ -1131,7 +1111,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q8",
+          "key": "math-3-p3-08-r2:q8",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Bir uyum pichanni ot bir oyda, echki ikki oyda, qo‘y uch oyda, quyon olti oyda yeydi. Hammasi birgalikda qancha vaqtda yeydi?",
@@ -1186,7 +1166,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q9",
+          "key": "math-3-p3-08-r2:q9",
           "phase": "independent",
           "kind": "number",
           "prompt": "Arlarda hisoblang: 45 ha 12 a + 81 ha 38 a − 16 ha 87 a.",
@@ -1224,7 +1204,7 @@
           ]
         },
         {
-          "key": "math-3-p3-08-r1:q10",
+          "key": "math-3-p3-08-r2:q10",
           "phase": "independent",
           "kind": "number",
           "prompt": "Maydon 87 ha. Birinchi kun 23 ha 16 a, ikkinchi kun undan 1 ha 45 a ko‘p shudgor qilindi. Uchinchi kunga necha ar qoldi?",

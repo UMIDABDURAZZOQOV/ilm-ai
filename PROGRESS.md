@@ -1,0 +1,1 @@
+- 2026-12-07: grades 1–3 people retrofit — detached 42 decorative people crops (cards/examples, plus 3 questions whose text already carries the data); kept banknotes, coins, signs, pictograms, body-unit measures and pictures questions depend on.
