@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-6-p2-01-r1",
+      "key": "math-6-p2-01-r2",
       "sequence": 1,
       "title": "Tezlik",
       "xp_reward": 20,
@@ -30,6 +30,90 @@
             ]
           ],
           "caption": "Avtomobilning harakati"
+        },
+        {
+          "id": "p005-rasm-gepard-kiyik",
+          "kind": "image",
+          "src": "matematika-6-p2/p005-rasm-gepard-kiyik.webp",
+          "width": 997,
+          "height": 224
+        },
+        {
+          "id": "p005-toshbaqalar-poygasi",
+          "kind": "image",
+          "src": "matematika-6-p2/p005-toshbaqalar-poygasi.webp",
+          "width": 1186,
+          "height": 643
+        },
+        {
+          "id": "p006-printer",
+          "kind": "image",
+          "src": "matematika-6-p2/p006-printer.webp",
+          "width": 541,
+          "height": 413
+        },
+        {
+          "id": "p007-kuboid-idish",
+          "kind": "image",
+          "src": "matematika-6-p2/p007-kuboid-idish.webp",
+          "width": 487,
+          "height": 337
+        },
+        {
+          "id": "p008-avtomobil-70km",
+          "kind": "image",
+          "src": "matematika-6-p2/p008-avtomobil-70km.webp",
+          "width": 1058,
+          "height": 319
+        },
+        {
+          "id": "p008-spidometr-70",
+          "kind": "image",
+          "src": "matematika-6-p2/p008-spidometr-70.webp",
+          "width": 358,
+          "height": 352
+        },
+        {
+          "id": "p008-yuk-mashinasi-50km",
+          "kind": "image",
+          "src": "matematika-6-p2/p008-yuk-mashinasi-50km.webp",
+          "width": 1088,
+          "height": 337
+        },
+        {
+          "id": "p008-spidometr-50",
+          "kind": "image",
+          "src": "matematika-6-p2/p008-spidometr-50.webp",
+          "width": 358,
+          "height": 414
+        },
+        {
+          "id": "p009-top-dumalashi",
+          "kind": "image",
+          "src": "matematika-6-p2/p009-top-dumalashi.webp",
+          "width": 472,
+          "height": 214
+        },
+        {
+          "id": "p009-tanga-dumalashi",
+          "kind": "image",
+          "src": "matematika-6-p2/p009-tanga-dumalashi.webp",
+          "width": 490,
+          "height": 221
+        },
+        {
+          "id": "p010-gepard-foto",
+          "kind": "image",
+          "src": "matematika-6-p2/p010-gepard-foto.webp",
+          "width": 597,
+          "height": 303
+        },
+        {
+          "id": "p010-poyezd-foto",
+          "kind": "image",
+          "src": "matematika-6-p2/p010-poyezd-foto.webp",
+          "width": 557,
+          "height": 303
         }
       ],
       "cards": [
@@ -55,12 +139,17 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p005-rasm-gepard-kiyik",
+            "p005-toshbaqalar-poygasi",
+            "p006-printer",
+            "p007-kuboid-idish"
           ]
         },
         {
           "title": "Tezlik nimani bildiradi?",
           "body": "Tezlik bir sekund, bir minut yoki bir soatda bosib o‘tilgan masofani bildiradi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 8,
@@ -80,6 +169,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p008-avtomobil-70km",
+            "p008-spidometr-70"
           ]
         },
         {
@@ -104,6 +198,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p009-top-dumalashi",
+            "p009-tanga-dumalashi",
+            "p010-gepard-foto",
+            "p010-poyezd-foto"
           ]
         }
       ],
@@ -121,7 +221,6 @@
               "quote": "Avtomobil har soatda 70 km yo‘l bosadi."
             }
           ],
-          "figure": "f1",
           "source_refs": [
             {
               "book_id": "math-uz-g6-p2",
@@ -135,6 +234,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p008-yuk-mashinasi-50km",
+            "p008-spidometr-50"
           ]
         },
         {
@@ -168,7 +272,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-01-r1:q1",
+          "key": "math-6-p2-01-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Mashina bir soatda 90 km bosib o‘tdi. Qaysi tezlik mos keladi?",
@@ -218,7 +322,7 @@
           ]
         },
         {
-          "key": "math-6-p2-01-r1:q2",
+          "key": "math-6-p2-01-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Suzuvchi bir minutda 100 m suzdi. Tezligi necha metr taqsim minut?",
@@ -255,7 +359,7 @@
           ]
         },
         {
-          "key": "math-6-p2-01-r1:q3",
+          "key": "math-6-p2-01-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jonivor har sekundda 10 m yuguradi. Tezligini metr taqsim sekundda yozing.",
@@ -292,7 +396,7 @@
           ]
         },
         {
-          "key": "math-6-p2-01-r1:q4",
+          "key": "math-6-p2-01-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jasur bir sekundda 5 m yuguradi. Tezligini metr taqsim sekundda yozing.",
@@ -329,7 +433,7 @@
           ]
         },
         {
-          "key": "math-6-p2-01-r1:q5",
+          "key": "math-6-p2-01-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sevara bir minutda 50 m yuradi. Tezligini metr taqsim minutda yozing.",
@@ -366,7 +470,7 @@
           ]
         },
         {
-          "key": "math-6-p2-01-r1:q6",
+          "key": "math-6-p2-01-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘p bir sekundda 3 m dumalaydi. Tezligini metr taqsim sekundda yozing.",
@@ -403,7 +507,7 @@
           ]
         },
         {
-          "key": "math-6-p2-01-r1:q7",
+          "key": "math-6-p2-01-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Mashina bir soatda 85 km yuradi. Tezligini kilometr taqsim soatda yozing.",
@@ -462,7 +566,7 @@
       ]
     },
     {
-      "key": "math-6-p2-02-r1",
+      "key": "math-6-p2-02-r2",
       "sequence": 2,
       "title": "Tezlik, bosib o‘tilgan masofa va vaqtni topish",
       "xp_reward": 20,
@@ -489,6 +593,41 @@
             ]
           ],
           "caption": "Masofa, vaqt va tezlik"
+        },
+        {
+          "id": "p012-son-oqi-65km",
+          "kind": "image",
+          "src": "matematika-6-p2/p012-son-oqi-65km.webp",
+          "width": 969,
+          "height": 230
+        },
+        {
+          "id": "p013-avtobus-140km-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p013-avtobus-140km-chizma.webp",
+          "width": 960,
+          "height": 303
+        },
+        {
+          "id": "p014-yuguruvchi-foto",
+          "kind": "image",
+          "src": "matematika-6-p2/p014-yuguruvchi-foto.webp",
+          "width": 618,
+          "height": 428
+        },
+        {
+          "id": "p014-masofa-tezlik-vaqt-uchburchak",
+          "kind": "image",
+          "src": "matematika-6-p2/p014-masofa-tezlik-vaqt-uchburchak.webp",
+          "width": 563,
+          "height": 188
+        },
+        {
+          "id": "p015-samolyotlar-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p015-samolyotlar-jadval.webp",
+          "width": 1413,
+          "height": 435
         }
       ],
       "cards": [
@@ -514,12 +653,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p014-yuguruvchi-foto"
         },
         {
           "title": "Masofani toping",
           "body": "Tezlikni vaqtga ko‘paytiring. Tezlikdagi vaqt birligi bilan berilgan vaqt birligi bir xil bo‘lsin.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 12,
@@ -539,6 +678,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p012-son-oqi-65km"
           ]
         },
         {
@@ -563,6 +706,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p013-avtobus-140km-chizma",
+            "p014-masofa-tezlik-vaqt-uchburchak",
+            "p015-samolyotlar-jadval"
           ]
         }
       ],
@@ -626,7 +774,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-02-r1:q1",
+          "key": "math-6-p2-02-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Yuk mashinasi 55 km/h tezlikda 4 soat yurdi. Masofani topish uchun qaysi amal kerak?",
@@ -676,7 +824,7 @@
           ]
         },
         {
-          "key": "math-6-p2-02-r1:q2",
+          "key": "math-6-p2-02-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "O‘yinchoq poyezd 12 m ni 6 sekundda bosib o‘tdi. Tezligi necha metr taqsim sekund?",
@@ -713,7 +861,7 @@
           ]
         },
         {
-          "key": "math-6-p2-02-r1:q3",
+          "key": "math-6-p2-02-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Mansur 800 m ni 40 minutda suzdi. Tezligi necha metr taqsim minut?",
@@ -750,7 +898,7 @@
           ]
         },
         {
-          "key": "math-6-p2-02-r1:q4",
+          "key": "math-6-p2-02-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Shahlo 3 minutda 840 m yo‘l yurdi. Tezligi necha metr taqsim minut?",
@@ -787,7 +935,7 @@
           ]
         },
         {
-          "key": "math-6-p2-02-r1:q5",
+          "key": "math-6-p2-02-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Burgut 50 km/h tezlikda 75 km uchdi. Bu necha soat?",
@@ -824,7 +972,7 @@
           ]
         },
         {
-          "key": "math-6-p2-02-r1:q6",
+          "key": "math-6-p2-02-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Samolyot 650 km/h tezlikda ikki yarim soat uchdi. Necha kilometr uchdi?",
@@ -861,7 +1009,7 @@
           ]
         },
         {
-          "key": "math-6-p2-02-r1:q7",
+          "key": "math-6-p2-02-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jasur 7 m/s tezlikda 126 m yugurdi. U necha sekund yugurdi?",
@@ -920,7 +1068,7 @@
       ]
     },
     {
-      "key": "math-6-p2-03-r1",
+      "key": "math-6-p2-03-r2",
       "sequence": 3,
       "title": "Ikki xil tezlikdagi harakatga doir matnli masalalar",
       "xp_reward": 20,
@@ -946,13 +1094,33 @@
             ]
           ],
           "caption": "Yo‘lning ikki qismi"
+        },
+        {
+          "id": "p016-f-n-shaharlar-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p016-f-n-shaharlar-chizma.webp",
+          "width": 1110,
+          "height": 429
+        },
+        {
+          "id": "p017-uy-kutubxona-teatr-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p017-uy-kutubxona-teatr-chizma.webp",
+          "width": 1101,
+          "height": 304
+        },
+        {
+          "id": "p017-a-b-shahar-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p017-a-b-shahar-chizma.webp",
+          "width": 1101,
+          "height": 349
         }
       ],
       "cards": [
         {
           "title": "Qolgan ulushdan butun yo‘l",
           "body": "Yo‘lning dastlabki yettidan uch qismi bosib o‘tilgan bo‘lsa, qolgan ulush yettidan to‘rt bo‘ladi. Qolgan masofa yordamida bitta ulushni toping.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 16,
@@ -972,6 +1140,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p016-f-n-shaharlar-chizma"
           ]
         },
         {
@@ -996,7 +1168,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p017-uy-kutubxona-teatr-chizma"
         },
         {
           "title": "Vaqtlarni qo‘shing",
@@ -1020,7 +1193,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p017-a-b-shahar-chizma"
         }
       ],
       "examples": [
@@ -1088,7 +1262,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-03-r1:q1",
+          "key": "math-6-p2-03-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Samolyot 900 km/h tezlikda 8 soat, so‘ng 850 km/h tezlikda 5 soat uchdi. Jami necha kilometr uchdi?",
@@ -1140,7 +1314,7 @@
           ]
         },
         {
-          "key": "math-6-p2-03-r1:q2",
+          "key": "math-6-p2-03-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Sportchi 14 km ni 10 km/h, keyingi 28 km ni 7 km/h tezlikda bosib o‘tdi. Jami necha soat sarfladi?",
@@ -1179,7 +1353,7 @@
           ]
         },
         {
-          "key": "math-6-p2-03-r1:q3",
+          "key": "math-6-p2-03-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yo‘lning to‘qqizdan to‘rt qismi bosib o‘tildi, qolgan qismi 150 km. Butun yo‘l necha kilometr?",
@@ -1217,7 +1391,7 @@
           ]
         },
         {
-          "key": "math-6-p2-03-r1:q4",
+          "key": "math-6-p2-03-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sayohatchi yo‘lning to‘qqizdan to‘rt qismini 2 soatda yurdi. Qolgan besh ulush 150 km. Birinchi qismdagi tezlik necha kilometr taqsim soat?",
@@ -1255,7 +1429,7 @@
           ]
         },
         {
-          "key": "math-6-p2-03-r1:q5",
+          "key": "math-6-p2-03-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Diyor yo‘lning uchdan ikki qismini 75 km/h tezlikda yurdi. Qolgan 180 km ni 3 soatda yurdi. Jami necha soat?",
@@ -1294,7 +1468,7 @@
           ]
         },
         {
-          "key": "math-6-p2-03-r1:q6",
+          "key": "math-6-p2-03-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Mohira velosipedda 15 km/h tezlikda 40 minut yurdi. Xuddi shu masofani 12 km/h tezlikda qaytdi. Qaytish necha minut davom etdi?",
@@ -1332,7 +1506,7 @@
           ]
         },
         {
-          "key": "math-6-p2-03-r1:q7",
+          "key": "math-6-p2-03-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jamshid yo‘lning sakkizdan besh qismini 90 km/h tezlikda yarim soatda yurdi. Qolganini 54 km/h tezlikda yurdi. Ikkinchi qism necha minut davom etdi?",
@@ -1391,7 +1565,7 @@
       ]
     },
     {
-      "key": "math-6-p2-04-r1",
+      "key": "math-6-p2-04-r2",
       "sequence": 4,
       "title": "O‘rtacha tezlik",
       "xp_reward": 20,
@@ -1422,13 +1596,47 @@
             ]
           ],
           "caption": "Sardorning yugurishi"
+        },
+        {
+          "id": "p019-a-b-nuqta-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p019-a-b-nuqta-chizma.webp",
+          "width": 1046,
+          "height": 303
+        },
+        {
+          "id": "p019-x-y-shahar-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p019-x-y-shahar-chizma.webp",
+          "width": 1046,
+          "height": 316
+        },
+        {
+          "id": "p020-a-b-c-shahar-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p020-a-b-c-shahar-chizma.webp",
+          "width": 1086,
+          "height": 310
+        },
+        {
+          "id": "p021-poyezd-a-b-c-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p021-poyezd-a-b-c-chizma.webp",
+          "width": 1046,
+          "height": 297
+        },
+        {
+          "id": "p022-sharif-aka-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p022-sharif-aka-chizma.webp",
+          "width": 1263,
+          "height": 429
         }
       ],
       "cards": [
         {
           "title": "Butun yo‘lni hisoblang",
           "body": "O‘rtacha tezlikni topish uchun barcha masofalarni qo‘shing va jami vaqtga bo‘ling.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 19,
@@ -1448,6 +1656,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p019-a-b-nuqta-chizma"
           ]
         },
         {
@@ -1472,7 +1684,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p019-x-y-shahar-chizma"
         },
         {
           "title": "O‘rtacha tezlikdan jami vaqtga",
@@ -1496,7 +1709,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p022-sharif-aka-chizma"
         }
       ],
       "examples": [
@@ -1564,7 +1778,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-04-r1:q1",
+          "key": "math-6-p2-04-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Sardor 60 km ni 1 soatda, 135 km ni 3 soatda bosdi. O‘rtacha tezligini topish uchun qaysi ifoda kerak?",
@@ -1611,10 +1825,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p020-a-b-c-shahar-chizma"
         },
         {
-          "key": "math-6-p2-04-r1:q2",
+          "key": "math-6-p2-04-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Davron 40 km ni yarim soatda, 120 km ni bir yarim soatda bosdi. O‘rtacha tezligi necha kilometr taqsim soat?",
@@ -1653,7 +1868,7 @@
           ]
         },
         {
-          "key": "math-6-p2-04-r1:q3",
+          "key": "math-6-p2-04-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ikki shahar orasi 12 km. Abdusamad borib qaytdi. Butun safar o‘rtacha tezligi 8 km/h. Necha soat sarfladi?",
@@ -1691,7 +1906,7 @@
           ]
         },
         {
-          "key": "math-6-p2-04-r1:q4",
+          "key": "math-6-p2-04-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bobur 80 km/h tezlikda 2 soat yurdi. So‘ng 181 km yurdi. Jami vaqt 5,5 soat. O‘rtacha tezlik necha kilometr taqsim soat?",
@@ -1729,7 +1944,7 @@
           ]
         },
         {
-          "key": "math-6-p2-04-r1:q5",
+          "key": "math-6-p2-04-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Komil 435 km yurdi. Birinchi qismiga 2,25 soat sarfladi. Qolgan 300 km ni 80 km/h tezlikda yurdi. O‘rtacha tezligi necha kilometr taqsim soat?",
@@ -1768,7 +1983,7 @@
           ]
         },
         {
-          "key": "math-6-p2-04-r1:q6",
+          "key": "math-6-p2-04-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Shirin yo‘lning beshdan uch qismini 3,5 soatda yurdi. Qolganini 20 km/h tezlikda 1,5 soatda yurdi. O‘rtacha tezligi necha kilometr taqsim soat?",
@@ -1808,7 +2023,7 @@
           ]
         },
         {
-          "key": "math-6-p2-04-r1:q7",
+          "key": "math-6-p2-04-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Poyezd 240 km ni 4 soatda bosib, yana 680 km yurdi. Butun yo‘lning o‘rtacha tezligi 80 km/h. Ikkinchi qism necha soat davom etdi?",
@@ -1844,7 +2059,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p021-poyezd-a-b-c-chizma"
         }
       ],
       "source_refs": [
@@ -1869,7 +2085,7 @@
       ]
     },
     {
-      "key": "math-6-p2-05-r1",
+      "key": "math-6-p2-05-r2",
       "sequence": 5,
       "title": "Ikkita jism harakatiga doir matnli masalalar",
       "xp_reward": 20,
@@ -1892,6 +2108,55 @@
             ]
           ],
           "caption": "Boshlang‘ich oraliq 56 km"
+        },
+        {
+          "id": "p024-malika-lola-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p024-malika-lola-chizma.webp",
+          "width": 991,
+          "height": 322
+        },
+        {
+          "id": "p025-farhod-ravshan-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p025-farhod-ravshan-chizma.webp",
+          "width": 1034,
+          "height": 444
+        },
+        {
+          "id": "p026-erkin-abror-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p026-erkin-abror-chizma.webp",
+          "width": 1141,
+          "height": 533
+        },
+        {
+          "id": "p027-rashid-salim-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p027-rashid-salim-chizma.webp",
+          "width": 1321,
+          "height": 389
+        },
+        {
+          "id": "p027-mansur-hamid-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p027-mansur-hamid-chizma.webp",
+          "width": 1101,
+          "height": 405
+        },
+        {
+          "id": "p028-otabek-kumush-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p028-otabek-kumush-chizma.webp",
+          "width": 1128,
+          "height": 402
+        },
+        {
+          "id": "p028-kamol-doniyor-chizma",
+          "kind": "image",
+          "src": "matematika-6-p2/p028-kamol-doniyor-chizma.webp",
+          "width": 1046,
+          "height": 416
         }
       ],
       "cards": [
@@ -1917,12 +2182,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p024-malika-lola-chizma"
         },
         {
           "title": "Uchrashish vaqti",
           "body": "Bir-biriga qarab harakatlanishsa, boshlang‘ich masofani tezliklari yig‘indisiga bo‘ling.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 25,
@@ -1942,6 +2207,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p025-farhod-ravshan-chizma"
           ]
         },
         {
@@ -1966,6 +2235,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p026-erkin-abror-chizma",
+            "p027-rashid-salim-chizma",
+            "p028-kamol-doniyor-chizma"
           ]
         }
       ],
@@ -2028,12 +2302,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p027-mansur-hamid-chizma"
         }
       ],
       "assessments": [
         {
-          "key": "math-6-p2-05-r1:q1",
+          "key": "math-6-p2-05-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Bir joydan qarama-qarshi tomonga 20 km/h va 18 km/h tezliklarda ketishdi. Ikki soatdan keyingi oraliq necha kilometr?",
@@ -2080,10 +2355,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p028-otabek-kumush-chizma"
         },
         {
-          "key": "math-6-p2-05-r1:q2",
+          "key": "math-6-p2-05-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ali va Vali bir nuqtadan qarama-qarshi yo‘nalishda chiqdi. 4 soatda oraliq 416 km. Ali 68 km/h tezlikda yurgan. Valining tezligi necha kilometr taqsim soat?",
@@ -2121,7 +2397,7 @@
           ]
         },
         {
-          "key": "math-6-p2-05-r1:q3",
+          "key": "math-6-p2-05-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Orasi 360 km bo‘lgan shaharlardan ikki mashina 50 km/h va 70 km/h tezlikda bir-biriga qarab chiqdi. 70 km/h tezlikdagi mashina uchrashguncha necha kilometr yuradi?",
@@ -2159,7 +2435,7 @@
           ]
         },
         {
-          "key": "math-6-p2-05-r1:q4",
+          "key": "math-6-p2-05-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Jamol soat 11:30 da 50 km/h tezlikda yo‘lga chiqdi. Bobur o‘sha joydan soat 13:00 da chiqib, 2 soatda quvib yetdi. Boburning tezligi necha kilometr taqsim soat?",
@@ -2198,7 +2474,7 @@
           ]
         },
         {
-          "key": "math-6-p2-05-r1:q5",
+          "key": "math-6-p2-05-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Behzod 30 km ni 10 km/h tezlikda yugurdi. Javlon yarim soat keyin chiqib, yarim soat oldin yetdi. Javlonning tezligi necha kilometr taqsim soat?",
@@ -2237,7 +2513,7 @@
           ]
         },
         {
-          "key": "math-6-p2-05-r1:q6",
+          "key": "math-6-p2-05-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "1080 m yo‘lning oltidan besh qismini Jasur 30 minutda yurdi. Tezligi necha metr taqsim minut?",
@@ -2275,7 +2551,7 @@
           ]
         },
         {
-          "key": "math-6-p2-05-r1:q7",
+          "key": "math-6-p2-05-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Orasi 60 km bo‘lgan ikki shahardan velosipedchilar 12 km/h va 15 km/h tezliklarda bir-biriga qarab chiqdi. 20 minutdan so‘ng oraliq necha kilometr?",
