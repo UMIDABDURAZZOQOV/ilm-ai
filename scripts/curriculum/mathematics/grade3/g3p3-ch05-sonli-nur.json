@@ -5096,6 +5096,598 @@
           "verification": "pdf_text_quote_checked"
         }
       ]
+    },
+    {
+      "key": "math-3-p3-38-r1",
+      "sequence": 38,
+      "title": "Tengsizliklarni sonli nur yordamida yechish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p110-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p110-1.webp",
+          "width": 923,
+          "height": 179
+        },
+        {
+          "id": "p110-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p110-2.webp",
+          "width": 840,
+          "height": 332
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tengsizlik yechimlari nurda",
+          "body": "Tengsizlikning barcha yechimlarini ko‘rish uchun ular sonli nurda belgilab chiqiladi.\n\n$x < 8$ — $x$ soni 8 dan kichik: 8 ning o‘zi yechim emas. $y \\ge 8$ — $y$ soni 8 ga teng yoki undan katta: 8, 9, 10 va hokazo.",
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Tengsizlikning barcha yechimlarini ko‘rish uchun"
+            }
+          ],
+          "figures": [
+            "p110-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "7efda479439222cee513a3a11224433a216da6f33224bf0ed52c7e37c8bbd91d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Murakkab tengsizlik",
+          "body": "Agar tengsizlikning o‘ng tomonida ifoda tursa, avval amallar tartibida uning qiymati hisoblanadi.\n\nKeyin oddiy tengsizlik hosil bo‘ladi va uning yechimlari sonli nurda belgilanadi.",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Tengsizliklarning o‘ng tomonini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6003986b166d51f119d080fe6be856973dc4468744bd5f83e73f53fc5616b074"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Koshey yoshi",
+          "problem": "Yalmog‘iz kampir 1680 yoshda, O‘lmas Koshey esa undan 1360 yosh katta. Koshey necha yoshda?",
+          "steps": [
+            "“Katta” — qo‘shish: $1680 + 1360$.",
+            "$1680 + 1360 = 3040$."
+          ],
+          "answer": "3040 yoshda",
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "Koshey necha yoshda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "0cdaa34cd31221bcec3b05e5396b05412e5197920431ae25a4e31876007bd104"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nurda belgilash",
+          "problem": "$y > 4$ tengsizlikning yechimlarini sonli nurda ko‘rsating.",
+          "steps": [
+            "4 ning o‘zi yechim emas — u bo‘yalmaydi.",
+            "4 dan o‘ngdagi barcha sonlar yechim: 5, 6, 7, 8 va hokazo."
+          ],
+          "answer": "5, 6, 7, 8, …",
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "Tengsizliklarning yechimlarini sonli nurda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "0cdaa34cd31221bcec3b05e5396b05412e5197920431ae25a4e31876007bd104"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-38-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi sonli nurda eng chapdagi obyektning koordinatasi nechaga teng?",
+          "figure": "p110-1",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nuqta 6 dan keyingi birinchi bo‘linmada: $6 + 3 = 9$.",
+            "incorrect": "Yana bir bor qarang: Belgilar 6 dan 6 ga yozilgan, ular orasida yana bitta bo‘linma bor — har bo‘linma 3."
+          },
+          "solution": [
+            "Belgilar 6 dan 6 ga yozilgan, ular orasida yana bitta bo‘linma bor — har bo‘linma 3.",
+            "Nuqta 6 dan keyingi birinchi bo‘linmada: $6 + 3 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Sonli nurda tasvirlangan obyektlarning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "7efda479439222cee513a3a11224433a216da6f33224bf0ed52c7e37c8bbd91d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi sonli nurda eng o‘ngdagi obyektning koordinatasi nechaga teng?",
+          "figure": "p110-1",
+          "answer": {
+            "type": "number",
+            "value": "63"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nuqta 60 va 66 ning o‘rtasida: $60 + 3 = 63$.",
+            "incorrect": "Yana bir bor qarang: Har bo‘linma 3 ga teng."
+          },
+          "solution": [
+            "Har bo‘linma 3 ga teng.",
+            "Nuqta 60 va 66 ning o‘rtasida: $60 + 3 = 63$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "Sonli nurda tasvirlangan obyektlarning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "7efda479439222cee513a3a11224433a216da6f33224bf0ed52c7e37c8bbd91d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi son $y \\ge 8$ tengsizlikning yechimi bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "7"
+            },
+            {
+              "id": "o2",
+              "label": "5"
+            },
+            {
+              "id": "o3",
+              "label": "8"
+            },
+            {
+              "id": "o4",
+              "label": "0"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 8 ning o‘zi ham yechim; 7, 5, 0 — 8 dan kichik.",
+            "incorrect": "Yana bir bor qarang: $y \\ge 8$ — $y$ soni 8 ga teng yoki undan katta."
+          },
+          "solution": [
+            "$y \\ge 8$ — $y$ soni 8 ga teng yoki undan katta.",
+            "8 ning o‘zi ham yechim; 7, 5, 0 — 8 dan kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 110,
+              "quote": "soni 8 ga teng yoki undan katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                110
+              ],
+              "page_text_sha256": [
+                "7efda479439222cee513a3a11224433a216da6f33224bf0ed52c7e37c8bbd91d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi son $x < 5$ tengsizlikning yechimi emas?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4"
+            },
+            {
+              "id": "o2",
+              "label": "3"
+            },
+            {
+              "id": "o3",
+              "label": "5"
+            },
+            {
+              "id": "o4",
+              "label": "2"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 5 ning o‘zi 5 dan kichik emas, shuning uchun u yechim emas.",
+            "incorrect": "Yana bir bor qarang: $x < 5$ — 5 dan kichik sonlar."
+          },
+          "solution": [
+            "$x < 5$ — 5 dan kichik sonlar.",
+            "5 ning o‘zi 5 dan kichik emas, shuning uchun u yechim emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "Tengsizliklarning yechimlarini sonli nurda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "0cdaa34cd31221bcec3b05e5396b05412e5197920431ae25a4e31876007bd104"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bir soatda Madina 6 bet, Akmal esa Madinadan kamroq bet o‘qidi. Akmal o‘qigan betlar sonini $a$ desak, javob qaysi tengsizlik bilan yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$a > 6$"
+            },
+            {
+              "id": "o2",
+              "label": "$a < 6$"
+            },
+            {
+              "id": "o3",
+              "label": "$a \\ge 6$"
+            },
+            {
+              "id": "o4",
+              "label": "$a = 6$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a < 6$: masalan, 1, 2, 3, 4 yoki 5 bet.",
+            "incorrect": "Yana bir bor qarang: “Kamroq” — kichik belgisi."
+          },
+          "solution": [
+            "“Kamroq” — kichik belgisi.",
+            "$a < 6$: masalan, 1, 2, 3, 4 yoki 5 bet."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "Javobni tengsizlik shaklida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "0cdaa34cd31221bcec3b05e5396b05412e5197920431ae25a4e31876007bd104"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bobur bir oyda 5 ta kitob o‘qiydi. Hozir u 10 yoshda bo‘lsa, 18 yoshga kirguncha nechta kitobni o‘qib tugatadi?",
+          "answer": {
+            "type": "number",
+            "value": "480"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\cdot 96 = 480$ ta kitob.",
+            "incorrect": "Yana bir bor qarang: $18 - 10 = 8$ yil $= 8 \\cdot 12 = 96$ oy."
+          },
+          "solution": [
+            "$18 - 10 = 8$ yil $= 8 \\cdot 12 = 96$ oy.",
+            "$5 \\cdot 96 = 480$ ta kitob."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "18 yoshga kirguncha nechta kitobni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "0cdaa34cd31221bcec3b05e5396b05412e5197920431ae25a4e31876007bd104"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Pinokkioning bo‘yi 1 m 4 dm, burni dastlab 9 cm. Har safar yolg‘on gapirganida burni ikki marta uzayadi. Burni bo‘yidan katta bo‘lgach, u yolg‘on gapirmay qo‘ydi. Pinokkio necha marta yolg‘on gapirgan?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 4-yolg‘ondan keyin $144 > 140$ — demak, 4 marta.",
+            "incorrect": "Yana bir bor qarang: Bo‘yi: 1 m 4 dm $= 140$ cm."
+          },
+          "solution": [
+            "Bo‘yi: 1 m 4 dm $= 140$ cm.",
+            "Burni: 9 → 18 → 36 → 72 → 144 cm.",
+            "4-yolg‘ondan keyin $144 > 140$ — demak, 4 marta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Pinokkio necha marta yolg‘on gapirgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6003986b166d51f119d080fe6be856973dc4468744bd5f83e73f53fc5616b074"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tengsizlikning o‘ng tomonini hisoblang: $x < 326714 - 250 \\cdot 300 - 251709$.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, $x < 5$.",
+            "incorrect": "Yana bir bor qarang: $250 \\cdot 300 = 75000$."
+          },
+          "solution": [
+            "$250 \\cdot 300 = 75000$.",
+            "$326714 - 75000 = 251714$, $251714 - 251709 = 5$.",
+            "Demak, $x < 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Tengsizliklarning o‘ng tomonini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6003986b166d51f119d080fe6be856973dc4468744bd5f83e73f53fc5616b074"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tengsizlikning o‘ng tomonini hisoblang: $y \\le (38056 + 5808) : 4 - (907 + 189) \\cdot 10$.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10966 - 10960 = 6$, ya’ni $y \\le 6$.",
+            "incorrect": "Yana bir bor qarang: $38056 + 5808 = 43864$, $43864 : 4 = 10966$."
+          },
+          "solution": [
+            "$38056 + 5808 = 43864$, $43864 : 4 = 10966$.",
+            "$907 + 189 = 1096$, $1096 \\cdot 10 = 10960$.",
+            "$10966 - 10960 = 6$, ya’ni $y \\le 6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Tengsizliklarning o‘ng tomonini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6003986b166d51f119d080fe6be856973dc4468744bd5f83e73f53fc5616b074"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-38-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi kecha ilonning 9 ta boshi bor edi, ikkinchi kechadagisiniki ikki marta ko‘p, uchinchisiniki esa oldingi ikkitasinikicha. Bahodir yigit jami nechta boshni kesib tashlagan?",
+          "answer": {
+            "type": "number",
+            "value": "54"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $9 + 18 + 27 = 54$ ta.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi: $9 \\cdot 2 = 18$ ta."
+          },
+          "solution": [
+            "Ikkinchi: $9 \\cdot 2 = 18$ ta.",
+            "Uchinchi: $9 + 18 = 27$ ta.",
+            "Jami: $9 + 18 + 27 = 54$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "jami nechta boshini kesib tashlagan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "6003986b166d51f119d080fe6be856973dc4468744bd5f83e73f53fc5616b074"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            110,
+            111,
+            112
+          ],
+          "page_text_sha256": [
+            "7efda479439222cee513a3a11224433a216da6f33224bf0ed52c7e37c8bbd91d",
+            "0cdaa34cd31221bcec3b05e5396b05412e5197920431ae25a4e31876007bd104",
+            "6003986b166d51f119d080fe6be856973dc4468744bd5f83e73f53fc5616b074"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
     }
   ]
 }
