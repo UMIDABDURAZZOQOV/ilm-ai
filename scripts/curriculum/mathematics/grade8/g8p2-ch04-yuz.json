@@ -17,13 +17,6 @@
       "xp_reward": 20,
       "figures": [
         {
-          "id": "p101-maydonlar",
-          "kind": "image",
-          "src": "geometriya-8/p101-maydonlar.webp",
-          "width": 298,
-          "height": 196
-        },
-        {
           "id": "p101-vodiy",
           "kind": "image",
           "src": "geometriya-8/p101-vodiy.webp",
@@ -125,11 +118,6 @@
               "quote": "Teng shakllar teng yuzlarga ega"
             }
           ],
-          "figures": [
-            "p101-maydonlar",
-            "p101-qavariq-kopburchak",
-            "p101-uch-yuza"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g8-p2",
@@ -143,6 +131,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p101-qavariq-kopburchak",
+            "p101-uch-yuza"
           ]
         },
         {
@@ -2702,7 +2694,7 @@
       ]
     },
     {
-      "key": "math-8-p2-40-r1",
+      "key": "math-8-p2-40-r2",
       "sequence": 40,
       "title": "Amaliy mashq va tatbiq",
       "xp_reward": 20,
@@ -2712,13 +2704,6 @@
           "kind": "image",
           "src": "geometriya-8/p123-tangram.webp",
           "width": 451,
-          "height": 386
-        },
-        {
-          "id": "p123-kafel",
-          "kind": "image",
-          "src": "geometriya-8/p123-kafel.webp",
-          "width": 425,
           "height": 386
         },
         {
@@ -2791,10 +2776,6 @@
               "quote": "Bir dona kafelning yuzini topamiz"
             }
           ],
-          "figures": [
-            "p123-tangram",
-            "p123-kafel"
-          ],
           "source_refs": [
             {
               "book_id": "math-uz-g8-p2",
@@ -2808,7 +2789,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p123-tangram"
         },
         {
           "title": "Pik formulasi",
@@ -2903,7 +2885,7 @@
       ],
       "assessments": [
         {
-          "key": "math-8-p2-40-r1:q1",
+          "key": "math-8-p2-40-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Perimetri $72$ cm, tomonlari musbat butun santimetr bo‘lgan to‘g‘ri to‘rtburchakning eng kichik yuzi qancha?",
@@ -2940,7 +2922,7 @@
           ]
         },
         {
-          "key": "math-8-p2-40-r1:q2",
+          "key": "math-8-p2-40-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Perimetri $72$ cm bo‘lgan to‘rtburchakning eng katta yuzi necha kvadrat santimetr?",
@@ -2977,7 +2959,7 @@
           ]
         },
         {
-          "key": "math-8-p2-40-r1:q3",
+          "key": "math-8-p2-40-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tomoni $4$ m kvadrat yo‘lakka tomoni $20$ cm bo‘lgan kvadrat kafeldan nechta kerak?",
@@ -3014,7 +2996,7 @@
           ]
         },
         {
-          "key": "math-8-p2-40-r1:q4",
+          "key": "math-8-p2-40-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Katakli qog‘ozdagi shakl chegarasida $40$ ta, ichida $37$ ta panjara nuqtasi bor. Yuza qancha?",
@@ -3051,7 +3033,7 @@
           ]
         },
         {
-          "key": "math-8-p2-40-r1:q5",
+          "key": "math-8-p2-40-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chegarada $39$ ta, ichkarida $17$ ta panjara nuqtasi bor. Yuza qancha?",
@@ -3088,7 +3070,7 @@
           ]
         },
         {
-          "key": "math-8-p2-40-r1:q6",
+          "key": "math-8-p2-40-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bir birlikli kataklarda chegarada $30$ ta, ichkarida $42$ ta tugun bor. Pik formulasi bo‘yicha yuza qancha?",
@@ -3126,7 +3108,7 @@
           ]
         },
         {
-          "key": "math-8-p2-40-r1:q7",
+          "key": "math-8-p2-40-r2:q7",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Perimetri $4$ ga karrali to‘g‘ri to‘rtburchaklardan qaysi biri eng katta yuzli?",
