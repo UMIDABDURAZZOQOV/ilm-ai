@@ -343,6 +343,16 @@ def create_router(prefix, db_dependency):
         return runtime.submit(db, uid, sid, parsed.assessment_key, parsed.answer.model_dump(exclude_none=True))
 
 
+    @router.post('/v2/{subject}/attempts/{sid}/review')
+    def review(subject: str, sid: str, db: DB, uid: UID, data: dict = Body(...)):
+        """Missed-question review round; grades without recording (Matematika)."""
+        runtime = beta.adapter(db, subject)[0]
+        if not hasattr(runtime, 'review'):
+            raise HTTPException(404, 'review_not_available')
+        parsed = validated(subject, 'Submission', data)
+        return runtime.review(db, uid, sid, parsed.assessment_key, parsed.answer.model_dump(exclude_none=True))
+
+
     @router.post('/v2/{subject}/attempts/{sid}/complete')
     def complete(subject: str, sid: str, db: DB, uid: UID, data: dict = Body(...)):
         runtime = beta.adapter(db, subject)[0]

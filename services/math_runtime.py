@@ -267,6 +267,40 @@ def submit(db, uid, sid, key, answer):
     return result
 
 
+def review(db, uid, sid, key, answer):
+    """Re-check a question the learner missed, for the end-of-lesson review round.
+
+    Nothing is recorded: the first answer stays the graded one, so the score,
+    progress and XP are unchanged. Only a question answered wrongly can be
+    reviewed, after its correct answer was already shown.
+    """
+    row = get_session(db, uid, sid)
+    old = db.get(MathAnswer, (sid, key))
+    if old is None:
+        raise HTTPException(409, "answer_before_review")
+    if old.response.get("is_correct"):
+        raise HTTPException(409, "review_only_missed_questions")
+    q = next(q for q in row.questions["assessments"] if q["key"] == key)
+    spec = q["grading_spec"]
+    code = grade(spec, answer)
+    if code in FORMAT_ERRORS:
+        raise HTTPException(422, {"code": code, "feedback": FORMAT_ERRORS[code]})
+    return repair_tex({
+        "assessment_version": 2,
+        "assessment_key": key,
+        "review": True,
+        "is_correct": code == "correct",
+        "code": code,
+        "feedback": spec["feedback"]["correct" if code == "correct" else "incorrect"],
+        "correct_answer": (
+            {o["id"]: o["label"] for o in q["public"]["options"]}[spec["expected_choice"]]
+            if spec["kind"] == "choice" else display_answer(spec["answer"])
+        ),
+        "solution": deepcopy(spec["solution"]),
+        "source_refs": q["source_refs"],
+    })
+
+
 def complete(db, uid, sid):
     row = get_session(db, uid, sid, lock=True)
     if row.response is not None:

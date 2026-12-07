@@ -433,3 +433,40 @@ def test_import_still_refuses_rows_no_revision_explains(math_db):
         with pytest.raises(ValueError, match="math_unknown_content_requires_review"):
             math_runtime.import_lessons(db)
         db.rollback()
+
+
+def test_a_missed_question_can_be_reviewed_without_changing_the_result(math_db):
+    """The end-of-lesson review round re-checks a missed question; nothing is recorded."""
+    key = first_keys(count=1)[0]
+    with math_db() as db:
+        attempt = math_runtime.start(db, 1, key, str(uuid4()))
+        questions = db.get(StudySession, attempt["attempt_id"]).questions["assessments"]
+        first, rest = questions[0], questions[1:]
+        with pytest.raises(HTTPException) as early:
+            math_runtime.review(db, 1, attempt["attempt_id"], first["key"], correct_answer(first))
+        assert early.value.status_code == 409
+        wrong = ({"choice_id": next(i for i in first["grading_spec"]["choice_ids"]
+                                    if i != first["grading_spec"]["expected_choice"])}
+                 if first["grading_spec"]["kind"] == "choice" else {"value": "987654321"})
+        assert math_runtime.submit(db, 1, attempt["attempt_id"], first["key"], wrong)["is_correct"] is False
+        for q in rest:
+            math_runtime.submit(db, 1, attempt["attempt_id"], q["key"], correct_answer(q))
+        again = math_runtime.review(db, 1, attempt["attempt_id"], first["key"], wrong)
+        fixed = math_runtime.review(db, 1, attempt["attempt_id"], first["key"], correct_answer(first))
+        assert again["is_correct"] is False and fixed["is_correct"] is True and fixed["review"] is True
+        assert "grading_spec" not in fixed and fixed["correct_answer"]
+        # The app validates review replies with the answer shape: sources included.
+        first_reply = db.get(MathAnswer, (attempt["attempt_id"], first["key"])).response
+        assert fixed["source_refs"] == first_reply["source_refs"]
+        assert fixed["correct_answer"] == first_reply["correct_answer"]
+        # A question answered correctly the first time is not a review question.
+        with pytest.raises(HTTPException) as solved:
+            math_runtime.review(db, 1, attempt["attempt_id"], rest[0]["key"], correct_answer(rest[0]))
+        assert solved.value.status_code == 409
+        recorded = db.get(MathAnswer, (attempt["attempt_id"], first["key"])).response
+        assert recorded["is_correct"] is False
+        result = math_runtime.complete(db, 1, attempt["attempt_id"])
+        assert result["score"] == len(questions) - 1
+        # Review still works after completion and leaves the result alone.
+        assert math_runtime.review(db, 1, attempt["attempt_id"], first["key"], correct_answer(first))["is_correct"]
+        assert math_runtime.complete(db, 1, attempt["attempt_id"]) == result
