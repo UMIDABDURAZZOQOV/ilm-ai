@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-6-p2-13-r1",
+      "key": "math-6-p2-13-r2",
       "sequence": 13,
       "title": "Doiraviy diagrammada ma’lumotlarni taqdim etish",
       "xp_reward": 20,
@@ -38,6 +38,97 @@
             ]
           ],
           "caption": "Maktab futbolkalari"
+        },
+        {
+          "id": "p055-doska-jadval-ustunli-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p055-doska-jadval-ustunli-diagramma.webp",
+          "width": 1474,
+          "height": 627
+        },
+        {
+          "id": "p056-poyabzal-daromad-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p056-poyabzal-daromad-jadval.webp",
+          "width": 1370,
+          "height": 973
+        },
+        {
+          "id": "p057-somsalar-ustunli-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p057-somsalar-ustunli-diagramma.webp",
+          "width": 1205,
+          "height": 624
+        },
+        {
+          "id": "p057-dokonlar-chiziqli-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p057-dokonlar-chiziqli-diagramma.webp",
+          "width": 1205,
+          "height": 710
+        },
+        {
+          "id": "p058-futbolkalar-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p058-futbolkalar-jadval.webp",
+          "width": 1162,
+          "height": 193
+        },
+        {
+          "id": "p058-futbolkalar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p058-futbolkalar-doiraviy.webp",
+          "width": 477,
+          "height": 486
+        },
+        {
+          "id": "p058-tortlar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p058-tortlar-doiraviy.webp",
+          "width": 477,
+          "height": 475
+        },
+        {
+          "id": "p059-kamola-puli-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p059-kamola-puli-doiraviy.webp",
+          "width": 645,
+          "height": 477
+        },
+        {
+          "id": "p059-konsert-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p059-konsert-jadval.webp",
+          "width": 1507,
+          "height": 566
+        },
+        {
+          "id": "p059-konsert-uch-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p059-konsert-uch-diagramma.webp",
+          "width": 1171,
+          "height": 392
+        },
+        {
+          "id": "p060-mevalar-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p060-mevalar-jadval.webp",
+          "width": 1437,
+          "height": 191
+        },
+        {
+          "id": "p060-mevalar-a-b-c-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p060-mevalar-a-b-c-diagramma.webp",
+          "width": 1331,
+          "height": 468
+        },
+        {
+          "id": "p060-tugmalar-x-y-z-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p060-tugmalar-x-y-z-diagramma.webp",
+          "width": 1331,
+          "height": 456
         }
       ],
       "cards": [
@@ -63,12 +154,18 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p055-doska-jadval-ustunli-diagramma",
+            "p056-poyabzal-daromad-jadval",
+            "p057-somsalar-ustunli-diagramma",
+            "p057-dokonlar-chiziqli-diagramma",
+            "p058-futbolkalar-doiraviy"
           ]
         },
         {
           "title": "Bo‘laklar kattaligi",
           "body": "Bir xil miqdordagi toifalar doirada teng bo‘lak oladi. Miqdori ko‘proq toifaning bo‘lagi kattaroq bo‘ladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 58,
@@ -88,6 +185,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p058-tortlar-doiraviy",
+            "p060-tugmalar-x-y-z-diagramma"
           ]
         },
         {
@@ -112,6 +214,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p059-kamola-puli-doiraviy",
+            "p059-konsert-jadval",
+            "p059-konsert-uch-diagramma",
+            "p060-mevalar-a-b-c-diagramma"
           ]
         }
       ],
@@ -177,11 +285,10 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-13-r1:q1",
+          "key": "math-6-p2-13-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Jadvaldagi futbolkalar sonini doiraviy diagrammada ko‘rsatsak, qaysi ikki bo‘lak teng bo‘ladi?",
-          "figure": "f1",
           "options": [
             {
               "id": "o1",
@@ -226,10 +333,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p058-futbolkalar-jadval"
           ]
         },
         {
-          "key": "math-6-p2-13-r1:q2",
+          "key": "math-6-p2-13-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Olmani 10 nafar, bananni 8 nafar, apelsinni 14 nafar, nokni 8 nafar o‘quvchi tanladi. Jami nechta o‘quvchi qatnashgan?",
@@ -264,10 +375,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p060-mevalar-jadval"
         },
         {
-          "key": "math-6-p2-13-r1:q3",
+          "key": "math-6-p2-13-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "40 nafar o‘quvchidan 14 nafari apelsinni tanladi. Doiraviy diagrammada apelsin bo‘lagi doiraning necha foizini egallaydi? Javobni foizda kiriting.",
@@ -305,7 +417,7 @@
           ]
         },
         {
-          "key": "math-6-p2-13-r1:q4",
+          "key": "math-6-p2-13-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "40 nafar o‘quvchidan 8 nafari bananni tanladi. Banan bo‘lagi doiraning necha foizini egallaydi? Javobni foizda kiriting.",
@@ -343,7 +455,7 @@
           ]
         },
         {
-          "key": "math-6-p2-13-r1:q5",
+          "key": "math-6-p2-13-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tugmalarning $\\frac{1}{3}$ qismi qizil, $\\frac{1}{6}$ qismi yashil, qolgani oq. Oq tugmalar doiraning necha foizini egallaydi? Javobni foizda kiriting.",
@@ -382,7 +494,7 @@
           ]
         },
         {
-          "key": "math-6-p2-13-r1:q6",
+          "key": "math-6-p2-13-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Konsertda jami 160 tomoshabin bor. 40 nafari o‘g‘il bola. Diagrammada o‘g‘il bolalar bo‘lagi doiraning necha foizini egallaydi? Javobni foizda kiriting.",
@@ -421,7 +533,7 @@
           ]
         },
         {
-          "key": "math-6-p2-13-r1:q7",
+          "key": "math-6-p2-13-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Konsertda 160 tomoshabinning 60 nafari qiz. Doiradagi qizlar bo‘lagi necha foiz? Javobni foizda kiriting.",
@@ -480,7 +592,7 @@
       ]
     },
     {
-      "key": "math-6-p2-14-r1",
+      "key": "math-6-p2-14-r2",
       "sequence": 14,
       "title": "Doiraviy diagrammalardagi ma’lumotlarni o‘qish va talqin qilish",
       "xp_reward": 20,
@@ -492,13 +604,194 @@
           "parts": 4,
           "shaded": 1,
           "caption": "Fantastik filmni tanlaganlar ulushi"
+        },
+        {
+          "id": "p061-transport-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p061-transport-doiraviy.webp",
+          "width": 502,
+          "height": 490
+        },
+        {
+          "id": "p062-filmlar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p062-filmlar-doiraviy.webp",
+          "width": 570,
+          "height": 541
+        },
+        {
+          "id": "p063-saida-puli-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p063-saida-puli-doiraviy.webp",
+          "width": 490,
+          "height": 481
+        },
+        {
+          "id": "p063-maktabga-borish-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p063-maktabga-borish-doiraviy.webp",
+          "width": 490,
+          "height": 478
+        },
+        {
+          "id": "p064-kaboblar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p064-kaboblar-doiraviy.webp",
+          "width": 487,
+          "height": 484
+        },
+        {
+          "id": "p065-mahmud-vaqti-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p065-mahmud-vaqti-doiraviy.webp",
+          "width": 686,
+          "height": 490
+        },
+        {
+          "id": "p066-elektron-jadval-namuna",
+          "kind": "image",
+          "src": "matematika-6-p2/p066-elektron-jadval-namuna.webp",
+          "width": 1297,
+          "height": 719
+        },
+        {
+          "id": "p067-havo-harorati-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p067-havo-harorati-jadval.webp",
+          "width": 1052,
+          "height": 609
+        },
+        {
+          "id": "p067-havo-harorati-diagrammalar",
+          "kind": "image",
+          "src": "matematika-6-p2/p067-havo-harorati-diagrammalar.webp",
+          "width": 1437,
+          "height": 750
+        },
+        {
+          "id": "p068-koylaklar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p068-koylaklar-doiraviy.webp",
+          "width": 990,
+          "height": 551
+        },
+        {
+          "id": "p068-koylaklar-ustunli-a-d",
+          "kind": "image",
+          "src": "matematika-6-p2/p068-koylaklar-ustunli-a-d.webp",
+          "width": 1507,
+          "height": 1198
+        },
+        {
+          "id": "p069-oziq-ovqat-isrofi",
+          "kind": "image",
+          "src": "matematika-6-p2/p069-oziq-ovqat-isrofi.webp",
+          "width": 1370,
+          "height": 1085
+        },
+        {
+          "id": "p070-ferma-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p070-ferma-doiraviy.webp",
+          "width": 572,
+          "height": 575
+        },
+        {
+          "id": "p070-ichimliklar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p070-ichimliklar-doiraviy.webp",
+          "width": 582,
+          "height": 575
+        },
+        {
+          "id": "p070-oyinlar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p070-oyinlar-doiraviy.webp",
+          "width": 572,
+          "height": 584
+        },
+        {
+          "id": "p070-maosh-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p070-maosh-doiraviy.webp",
+          "width": 582,
+          "height": 584
+        },
+        {
+          "id": "p071-kinoteatr-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p071-kinoteatr-doiraviy.webp",
+          "width": 487,
+          "height": 469
+        },
+        {
+          "id": "p071-tugmalar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p071-tugmalar-doiraviy.webp",
+          "width": 487,
+          "height": 477
+        },
+        {
+          "id": "p072-aziza-puli-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p072-aziza-puli-doiraviy.webp",
+          "width": 624,
+          "height": 486
+        },
+        {
+          "id": "p072-xiyobon-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p072-xiyobon-doiraviy.webp",
+          "width": 487,
+          "height": 489
+        },
+        {
+          "id": "p073-chapaqay-jadval",
+          "kind": "image",
+          "src": "matematika-6-p2/p073-chapaqay-jadval.webp",
+          "width": 1361,
+          "height": 558
+        },
+        {
+          "id": "p073-chapaqay-a-b-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p073-chapaqay-a-b-diagramma.webp",
+          "width": 1098,
+          "height": 526
+        },
+        {
+          "id": "p074-bog-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p074-bog-doiraviy.webp",
+          "width": 499,
+          "height": 468
+        },
+        {
+          "id": "p074-bog-a-b-diagramma",
+          "kind": "image",
+          "src": "matematika-6-p2/p074-bog-a-b-diagramma.webp",
+          "width": 1171,
+          "height": 582
+        },
+        {
+          "id": "p075-muzqaymoq-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p075-muzqaymoq-doiraviy.webp",
+          "width": 569,
+          "height": 560
+        },
+        {
+          "id": "p075-taomlar-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p075-taomlar-doiraviy.webp",
+          "width": 569,
+          "height": 505
         }
       ],
       "cards": [
         {
           "title": "Diagrammadagi ulush",
           "body": "Bo‘lakning ulushini jami songa ko‘paytirib, shu toifadagi odamlar sonini toping.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 62,
@@ -518,6 +811,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p061-transport-doiraviy"
           ]
         },
         {
@@ -542,6 +839,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p064-kaboblar-doiraviy",
+            "p065-mahmud-vaqti-doiraviy"
           ]
         },
         {
@@ -566,6 +867,27 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p066-elektron-jadval-namuna",
+            "p067-havo-harorati-jadval",
+            "p067-havo-harorati-diagrammalar",
+            "p068-koylaklar-doiraviy",
+            "p068-koylaklar-ustunli-a-d",
+            "p069-oziq-ovqat-isrofi",
+            "p070-ferma-doiraviy",
+            "p070-ichimliklar-doiraviy",
+            "p070-oyinlar-doiraviy",
+            "p070-maosh-doiraviy",
+            "p071-kinoteatr-doiraviy",
+            "p071-tugmalar-doiraviy",
+            "p072-xiyobon-doiraviy",
+            "p073-chapaqay-jadval",
+            "p073-chapaqay-a-b-diagramma",
+            "p074-bog-doiraviy",
+            "p074-bog-a-b-diagramma",
+            "p075-muzqaymoq-doiraviy",
+            "p075-taomlar-doiraviy"
           ]
         }
       ],
@@ -625,12 +947,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p072-aziza-puli-doiraviy"
         }
       ],
       "assessments": [
         {
-          "key": "math-6-p2-14-r1:q1",
+          "key": "math-6-p2-14-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "80 nafar o‘quvchi sevimli film turini tanladi. Tarixiy filmni tanlaganlar ulushi $\\frac{1}{8}$. Bu necha nafar?",
@@ -665,10 +988,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p062-filmlar-doiraviy"
         },
         {
-          "key": "math-6-p2-14-r1:q2",
+          "key": "math-6-p2-14-r2:q2",
           "phase": "guided",
           "kind": "choice",
           "prompt": "80 nafar o‘quvchi sevimli film turini tanladi. Tarixiy film ulushi $\\frac{1}{8}$, fantastik va sarguzasht filmlarning har biri $\\frac{1}{4}$. Qolganlar komediyani tanladi. Eng ommabop film turi qaysi?",
@@ -719,7 +1043,7 @@
           ]
         },
         {
-          "key": "math-6-p2-14-r1:q3",
+          "key": "math-6-p2-14-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "80 nafar o‘quvchi sevimli film turini tanladi. Komediya ulushi $\\frac{3}{8}$, sarguzasht ulushi $\\frac{1}{4}$. Komediyani tanlaganlar necha nafar ko‘p?",
@@ -757,7 +1081,7 @@
           ]
         },
         {
-          "key": "math-6-p2-14-r1:q4",
+          "key": "math-6-p2-14-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Saida 240 000 so‘mning yarmini ertak kitoblariga, $\\frac{1}{6}$ qismini yegulikka, qolganini o‘quv qurollariga sarfladi. O‘quv qurollari uchun necha so‘m to‘ladi?",
@@ -793,10 +1117,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p063-saida-puli-doiraviy"
         },
         {
-          "key": "math-6-p2-14-r1:q5",
+          "key": "math-6-p2-14-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "400 nafar o‘quvchining 40 foizi maktabga piyoda boradi. Necha nafari piyoda boradi?",
@@ -830,10 +1155,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p063-maktabga-borish-doiraviy"
         },
         {
-          "key": "math-6-p2-14-r1:q6",
+          "key": "math-6-p2-14-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "O‘quvchilarning 40 foizi piyoda, 20 foizi avtobusda, 25 foizi metroda, qolganlari taksida boradi. Taksida boradiganlar necha foiz? Javobni foizda kiriting.",
@@ -870,7 +1196,7 @@
           ]
         },
         {
-          "key": "math-6-p2-14-r1:q7",
+          "key": "math-6-p2-14-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Maktabga 40 foiz o‘quvchi piyoda va 20 foiz o‘quvchi avtobusda boradi. Piyoda boruvchilar soni avtobusda boruvchilar sonidan necha marta ko‘p?",
@@ -925,7 +1251,7 @@
       ]
     },
     {
-      "key": "math-6-p2-15-r1",
+      "key": "math-6-p2-15-r2",
       "sequence": 15,
       "title": "O‘ylab ko‘ring. Muammoli topshiriq",
       "xp_reward": 20,
@@ -956,13 +1282,19 @@
             ]
           ],
           "caption": "Maryamning xarajatlari"
+        },
+        {
+          "id": "p076-maryam-puli-doiraviy",
+          "kind": "image",
+          "src": "matematika-6-p2/p076-maryam-puli-doiraviy.webp",
+          "width": 570,
+          "height": 563
         }
       ],
       "cards": [
         {
           "title": "Teng bo‘laklarda hisoblash",
           "body": "Ulashish jadvalidagi kasrlarni 12 maxrajiga keltirsangiz, har bir toifaga nechta teng bo‘lak tegishini ko‘rasiz.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 76,
@@ -982,6 +1314,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p076-maryam-puli-doiraviy"
           ]
         },
         {
@@ -1096,7 +1432,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p2-15-r1:q1",
+          "key": "math-6-p2-15-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Maryam yegulikka 64 000 so‘m sarfladi. Jadvalda uning jami pulidan har bir sarfga ajratilgan ulushlar berilgan. 12 teng bo‘lakdan nechtasi kiyim-kechakka to‘g‘ri keladi?",
@@ -1135,7 +1471,7 @@
           ]
         },
         {
-          "key": "math-6-p2-15-r1:q2",
+          "key": "math-6-p2-15-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Maryam yegulikka 64 000 so‘m sarfladi. Jadvalda uning jami pulidan har bir sarfga ajratilgan ulushlar berilgan. Maryamning jami puli qancha edi? Javobni so‘mda kiriting.",
@@ -1174,7 +1510,7 @@
           ]
         },
         {
-          "key": "math-6-p2-15-r1:q3",
+          "key": "math-6-p2-15-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Maryam yegulikka 64 000 so‘m sarfladi. Jadvalda uning jami pulidan har bir sarfga ajratilgan ulushlar berilgan. Kiyim-kechakka necha so‘m sarflangan?",
@@ -1213,7 +1549,7 @@
           ]
         },
         {
-          "key": "math-6-p2-15-r1:q4",
+          "key": "math-6-p2-15-r2:q4",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Maryam yegulikka 64 000 so‘m sarfladi. Jadvalda uning jami pulidan har bir sarfga ajratilgan ulushlar berilgan. Kitoblar va yegulikka ketgan jami pulni kiyim-kechakka ketgan pul bilan taqqoslang.",
@@ -1265,7 +1601,7 @@
           ]
         },
         {
-          "key": "math-6-p2-15-r1:q5",
+          "key": "math-6-p2-15-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Maryam pulini jadvaldagi ulushlarda sarfladi. Yegulikka 48 000 so‘m ketgan bo‘lsa, kitoblarga necha so‘m ketgan?",
@@ -1305,7 +1641,7 @@
           ]
         },
         {
-          "key": "math-6-p2-15-r1:q6",
+          "key": "math-6-p2-15-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Maryam pulini jadvaldagi ulushlarda sarfladi. Yegulikka 56 000 so‘m ketgan bo‘lsa, transportga necha so‘m ketgan?",
@@ -1344,7 +1680,7 @@
           ]
         },
         {
-          "key": "math-6-p2-15-r1:q7",
+          "key": "math-6-p2-15-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Maryam pulini jadvaldagi ulushlarda sarfladi. Yegulikka 72 000 so‘m ketgan bo‘lsa, kiyim-kechakka necha so‘m ketgan?",

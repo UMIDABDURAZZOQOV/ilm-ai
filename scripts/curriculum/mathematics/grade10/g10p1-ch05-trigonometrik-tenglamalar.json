@@ -1,0 +1,1562 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p1",
+  "chapter": {
+    "id": "math-10-p1-ch05",
+    "order": 5,
+    "title": "Trigonometrik tenglamalar va tengsizliklar"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p1-31-r1",
+      "sequence": 31,
+      "title": "Trigonometrik tenglamalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p152-trigonometrik-formulalar",
+          "kind": "image",
+          "src": "algebra-10/p152-trigonometrik-formulalar.webp",
+          "width": 1400,
+          "height": 802
+        },
+        {
+          "id": "p153-sinus-birlik-aylana",
+          "kind": "image",
+          "src": "algebra-10/p153-sinus-birlik-aylana.webp",
+          "width": 510,
+          "height": 579
+        },
+        {
+          "id": "p153-sinus-davri",
+          "kind": "image",
+          "src": "algebra-10/p153-sinus-davri.webp",
+          "width": 523,
+          "height": 566
+        },
+        {
+          "id": "p154-kosinus-birlik-aylana",
+          "kind": "image",
+          "src": "algebra-10/p154-kosinus-birlik-aylana.webp",
+          "width": 492,
+          "height": 510
+        },
+        {
+          "id": "p155-kosinus-davri",
+          "kind": "image",
+          "src": "algebra-10/p155-kosinus-davri.webp",
+          "width": 669,
+          "height": 575
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sinus tenglamasi",
+          "body": "$|a|\\le1$ bo‘lsa, $\\sin x=a$ ning ildizlari $x=(-1)^n\\arcsin a+\\pi n$, $n\\inℤ$. $|a|>1$ bo‘lsa, ildiz yo‘q.",
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "eng sodda trigonometrik tenglamalarni"
+            }
+          ],
+          "figures": [
+            "p152-trigonometrik-formulalar",
+            "p153-sinus-birlik-aylana",
+            "p153-sinus-davri"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "198e716812457b43c97bf068dbad614a1398ca49067b1ed047cb25704c190e29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kosinus tenglamasi",
+          "body": "$|a|\\le1$ bo‘lsa, $\\cos x=a$ ning ildizlari $x=\\pm\\arccos a+2\\pi n$, $n\\inℤ$. $|a|>1$ bo‘lsa, ildiz yo‘q.",
+          "evidence": [
+            {
+              "pdf_page": 154,
+              "quote": "tenglama ildizga ega bo‘lmaydi"
+            }
+          ],
+          "figures": [
+            "p154-kosinus-birlik-aylana"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                154
+              ],
+              "page_text_sha256": [
+                "13a30ad4058cefa1dcc5fa6b3c53479dd8f4c6728d5571f9a2a6d5f97897fe1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tangens va kotangens",
+          "body": "$\\operatorname{tg}x=a$ uchun $x=\\operatorname{arctg}a+\\pi n$. $\\operatorname{ctg}x=a$ uchun $x=\\operatorname{arcctg}a+\\pi n$. Har ikkala formulada $n\\inℤ$.",
+          "evidence": [
+            {
+              "pdf_page": 155,
+              "quote": "tenglamaning ildizi bo‘ladi"
+            }
+          ],
+          "figures": [
+            "p155-kosinus-davri"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                155
+              ],
+              "page_text_sha256": [
+                "e0e1749c64a478f411b61857624d255fd3bb3c7a007fc18c5bb016b433edf7fb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sinusning ikki ildizi",
+          "problem": "$\\sin x=\\frac12$ tenglamani yeching.",
+          "answer": "$x=(-1)^n\\frac{\\pi}{6}+\\pi n,\\ n\\inℤ$",
+          "steps": [
+            "Birlik aylanada ordinatasi $1/2$ bo‘lgan ikki nuqta bor.",
+            "Bir aylanishdagi burchaklar $\\pi/6$ va $5\\pi/6$.",
+            "Har biriga $2\\pi$ ning butun karralarini qo‘shing."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "198e716812457b43c97bf068dbad614a1398ca49067b1ed047cb25704c190e29"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kosinusning ikki ildizi",
+          "problem": "$\\cos x=\\frac{\\sqrt2}{2}$ tenglamani yeching.",
+          "answer": "$x=\\pm\\frac{\\pi}{4}+2\\pi n,\\ n\\inℤ$",
+          "steps": [
+            "Birlik aylanada abssissasi $\\sqrt2/2$ bo‘lgan nuqtalar $\\pi/4$ va $-\\pi/4$ burchaklarga mos keladi.",
+            "Kosinusning davri $2\\pi$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 154,
+              "quote": "tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                154
+              ],
+              "page_text_sha256": [
+                "13a30ad4058cefa1dcc5fa6b3c53479dd8f4c6728d5571f9a2a6d5f97897fe1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-31-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$2\\sin 4x=\\sqrt5$ tenglamaning nechta haqiqiy yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sinus $1$ dan katta bo‘la olmaydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sqrt5/2>1$.",
+            "Sinus $1$ dan katta bo‘la olmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "a47a0b49b49d9d8716f1c17a4de48a689b173151582b39e500363ea544eef192"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-31-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$\\sin 2x=1$ tenglamaning umumiy yechimini tanlang. $n\\inℤ$.",
+          "options": [
+            {
+              "label": "$x=\\frac{\\pi}{4}+\\pi n$",
+              "id": "o1"
+            },
+            {
+              "label": "$x=\\frac{\\pi}{2}+\\pi n$",
+              "id": "o2"
+            },
+            {
+              "label": "$x=\\frac{\\pi}{4}+2\\pi n$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har ikki tomonni $2$ ga bo‘ling.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2x=\\pi/2+2\\pi n$.",
+            "Har ikki tomonni $2$ ga bo‘ling."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "a47a0b49b49d9d8716f1c17a4de48a689b173151582b39e500363ea544eef192"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-31-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\cos3x=1{,}2$ tenglamaning nechta haqiqiy yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1{,}2>1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kosinusning eng katta qiymati $1$.",
+            "$1{,}2>1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "a47a0b49b49d9d8716f1c17a4de48a689b173151582b39e500363ea544eef192"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-31-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$[0;2\\pi)$ da $\\sin 2x=1$ nechta yechimga ega?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Berilgan oraliqqa $n=0,1$ mos keladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=\\pi/4+\\pi n$.",
+            "Berilgan oraliqqa $n=0,1$ mos keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "a47a0b49b49d9d8716f1c17a4de48a689b173151582b39e500363ea544eef192"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-31-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$[0;2\\pi)$ da $\\cos 8x=0$ nechta yechimga ega?",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har davrda kosinusning ikkita noli bor.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$8x\\in[0;16\\pi)$, ya’ni to‘liq sakkiz davr.",
+            "Har davrda kosinusning ikkita noli bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "a47a0b49b49d9d8716f1c17a4de48a689b173151582b39e500363ea544eef192"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-31-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\operatorname{tg}9x=\\operatorname{tg}45^\\circ$ tenglamaning eng kichik musbat yechimi necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichik musbat qiymat $45^\\circ/9=5^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$9x=45^\\circ+180^\\circ n$.",
+            "Eng kichik musbat qiymat $45^\\circ/9=5^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "90832ffaf29b3f717b62fc5e8b28f10a5e2dbebb7dc3331f817aea46e4768329"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-31-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\operatorname{ctg}4x=\\sin0^\\circ$ tenglamaning $[0;\\pi)$ da nechta yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4x=\\pi/2+\\pi n$. $n=0,1,2,3$ to‘rtta yechim beradi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sin0^\\circ=0$.",
+            "$4x=\\pi/2+\\pi n$. $n=0,1,2,3$ to‘rtta yechim beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 157,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                157
+              ],
+              "page_text_sha256": [
+                "90832ffaf29b3f717b62fc5e8b28f10a5e2dbebb7dc3331f817aea46e4768329"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            153,
+            154,
+            155,
+            156,
+            157
+          ],
+          "page_text_sha256": [
+            "198e716812457b43c97bf068dbad614a1398ca49067b1ed047cb25704c190e29",
+            "13a30ad4058cefa1dcc5fa6b3c53479dd8f4c6728d5571f9a2a6d5f97897fe1f",
+            "e0e1749c64a478f411b61857624d255fd3bb3c7a007fc18c5bb016b433edf7fb",
+            "a47a0b49b49d9d8716f1c17a4de48a689b173151582b39e500363ea544eef192",
+            "90832ffaf29b3f717b62fc5e8b28f10a5e2dbebb7dc3331f817aea46e4768329"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-32-r1",
+      "sequence": 32,
+      "title": "Ba’zi trigonometrik tenglamalarni yechish usullari",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Almashtirish",
+          "body": "Tenglamani sinus yoki kosinusga keltiring. Masalan, $\\sin x=t$ deb, avval oddiy kvadrat tenglamani yeching, keyin $t$ ning har bir mumkin bo‘lgan qiymatidan $x$ ni toping.",
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "belgilash kiritib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "b7f792e275381428023dd4f0bb390a93ff63f8d22622d77a62bbd3cb9a25c78d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nol ko‘paytma",
+          "body": "Ko‘paytma nol bo‘lsa, kamida bir ko‘paytuvchi nolga teng. Har topilgan ildizda qolgan ko‘paytuvchilar ham aniqlanganini tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "ikkinchi ko‘paytuvchi ma‘noga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "b7f792e275381428023dd4f0bb390a93ff63f8d22622d77a62bbd3cb9a25c78d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘lishdan oldin tekshiring",
+          "body": "Tenglamani $\\cos x$ ga bo‘lishdan oldin $\\cos x=0$ bo‘lgan qiymatlarni alohida tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "ildiz yo‘qolishi mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "b7f792e275381428023dd4f0bb390a93ff63f8d22622d77a62bbd3cb9a25c78d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sinusga keltirish",
+          "problem": "$2\\cos^2x-5\\sin x+1=0$ ni yeching.",
+          "answer": "$x=(-1)^n\\frac{\\pi}{6}+\\pi n,\\ n\\inℤ$",
+          "steps": [
+            "$\\cos^2x=1-\\sin^2x$. $t=\\sin x$ desak, $2t^2+5t-3=0$.",
+            "$t=-3$ yoki $t=1/2$. $-3$ sinus qiymati bo‘la olmaydi.",
+            "$\\sin x=1/2$ dan umumiy yechim hosil bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "b7f792e275381428023dd4f0bb390a93ff63f8d22622d77a62bbd3cb9a25c78d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tangensga keltirish",
+          "problem": "$3\\cos x-2\\sin x=0$ ni yeching.",
+          "answer": "$x=\\operatorname{arctg}\\frac32+\\pi n,\\ n\\inℤ$",
+          "steps": [
+            "$\\cos x=0$ bo‘lsa, $\\sin x=\\pm1$ va tenglama bajarilmaydi.",
+            "$\\cos x$ ga bo‘lsak, $3-2\\operatorname{tg}x=0$.",
+            "$\\operatorname{tg}x=3/2$ tenglamaga tangensning davrini qo‘llang."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 158,
+              "quote": "Tenglamani yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                158
+              ],
+              "page_text_sha256": [
+                "b7f792e275381428023dd4f0bb390a93ff63f8d22622d77a62bbd3cb9a25c78d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-32-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\sin^2x+2\\sin x-3=0$ tenglamada sinusning qaysi qiymati ildiz beradi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-3$ ni chiqarib tashlang. $\\sin x=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$t^2+2t-3=(t-1)(t+3)$.",
+            "$-3$ ni chiqarib tashlang. $\\sin x=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "32e46bd47acc82f3ab48806db2a11f6cf1b4e33272d3b5168113713c66222da0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-32-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$2\\sin^2x+\\sin x-1=0$ tenglamani yechishda $t=\\sin x$ deb olindi. $t$ ning qaysi ikkita qiymati mos?",
+          "options": [
+            {
+              "label": "$1$ va $-\\frac12$",
+              "id": "o1"
+            },
+            {
+              "label": "$-1$ va $\\frac12$",
+              "id": "o2"
+            },
+            {
+              "label": "$-2$ va $\\frac12$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkala ildiz ham $[-1;1]$ da.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2t^2+t-1=(2t-1)(t+1)$.",
+            "Ikkala ildiz ham $[-1;1]$ da."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "32e46bd47acc82f3ab48806db2a11f6cf1b4e33272d3b5168113713c66222da0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-32-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2\\cos^2x-5\\cos x+2=0$ tenglamada kosinusning mumkin bo‘lgan qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2$ kosinus qiymati emas. $t=1/2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2t^2-5t+2=(2t-1)(t-2)$.",
+            "$2$ kosinus qiymati emas. $t=1/2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "32e46bd47acc82f3ab48806db2a11f6cf1b4e33272d3b5168113713c66222da0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-32-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\cos^2x-\\cos x-2=0$ tenglamada kosinusning mumkin bo‘lgan qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2$ mumkin emas. $t=-1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$t^2-t-2=(t-2)(t+1)$.",
+            "$2$ mumkin emas. $t=-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "32e46bd47acc82f3ab48806db2a11f6cf1b4e33272d3b5168113713c66222da0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-32-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$[0;2\\pi)$ da $2\\sin^2x+\\sin x-1=0$ tenglamaning nechta yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $3$ ta.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sin x=1/2$ ikkita, $\\sin x=-1$ bitta yechim beradi.",
+            "Jami $3$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "32e46bd47acc82f3ab48806db2a11f6cf1b4e33272d3b5168113713c66222da0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-32-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$[0;2\\pi)$ da $2\\cos^2x-5\\cos x+2=0$ tenglamaning nechta yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir davrda $x=\\pi/3$ va $x=5\\pi/3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Faqat $\\cos x=1/2$ mumkin.",
+            "Bir davrda $x=\\pi/3$ va $x=5\\pi/3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 159,
+              "quote": "Tenglamalarni yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                159
+              ],
+              "page_text_sha256": [
+                "32e46bd47acc82f3ab48806db2a11f6cf1b4e33272d3b5168113713c66222da0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-32-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sin x=\\frac12$ tenglamaning $[0;2\\pi)$ da nechta yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir aylanishda $\\sin x=1/2$ ikki joyda: $\\pi/6$ va $5\\pi/6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir aylanishda $\\sin x=1/2$ ikki joyda: $\\pi/6$ va $5\\pi/6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 160,
+              "quote": "tenglama nechta yechimga ega"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                160
+              ],
+              "page_text_sha256": [
+                "1383c070fba58fe3f42f5c7537ab13be2579b17c74f2b8a93351efdcd3b41ba2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            158,
+            159,
+            160
+          ],
+          "page_text_sha256": [
+            "b7f792e275381428023dd4f0bb390a93ff63f8d22622d77a62bbd3cb9a25c78d",
+            "32e46bd47acc82f3ab48806db2a11f6cf1b4e33272d3b5168113713c66222da0",
+            "1383c070fba58fe3f42f5c7537ab13be2579b17c74f2b8a93351efdcd3b41ba2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p1-33-r1",
+      "sequence": 33,
+      "title": "Trigonometrik tengsizliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -1.5707963267948966,
+            1.5707963267948966
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "tan(x)",
+              "label": "$y=\\operatorname{tg}x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            0,
+            3.141592653589793
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "cos(x)/sin(x)",
+              "label": "$y=\\operatorname{ctg}x$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1.5707963267948966,
+              "y": 0,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "p161-sinus-chegaraviy-hollar",
+          "kind": "image",
+          "src": "algebra-10/p161-sinus-chegaraviy-hollar.webp",
+          "width": 1400,
+          "height": 343
+        },
+        {
+          "id": "p162-sinus-manfiy-chegara",
+          "kind": "image",
+          "src": "algebra-10/p162-sinus-manfiy-chegara.webp",
+          "width": 707,
+          "height": 531
+        },
+        {
+          "id": "p162-sinus-musbat-chegara",
+          "kind": "image",
+          "src": "algebra-10/p162-sinus-musbat-chegara.webp",
+          "width": 706,
+          "height": 531
+        },
+        {
+          "id": "p162-kosinus-chegaraviy-hollar",
+          "kind": "image",
+          "src": "algebra-10/p162-kosinus-chegaraviy-hollar.webp",
+          "width": 1393,
+          "height": 248
+        },
+        {
+          "id": "p163-kosinus-manfiy-chegara",
+          "kind": "image",
+          "src": "algebra-10/p163-kosinus-manfiy-chegara.webp",
+          "width": 706,
+          "height": 553
+        },
+        {
+          "id": "p163-kosinus-musbat-chegara",
+          "kind": "image",
+          "src": "algebra-10/p163-kosinus-musbat-chegara.webp",
+          "width": 707,
+          "height": 553
+        },
+        {
+          "id": "p163-tangens-tengsizligi",
+          "kind": "image",
+          "src": "algebra-10/p163-tangens-tengsizligi.webp",
+          "width": 612,
+          "height": 798
+        },
+        {
+          "id": "p164-kotangens-tengsizligi",
+          "kind": "image",
+          "src": "algebra-10/p164-kotangens-tengsizligi.webp",
+          "width": 556,
+          "height": 793
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sinus va birlik aylana",
+          "body": "$\\sin x$ birlik aylana nuqtasining ordinatasi. $\\sin x<a$ uchun $y=a$ dan pastdagi yoylarni tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 161,
+              "quote": "burchaklar orasidagi"
+            }
+          ],
+          "figures": [
+            "p161-sinus-chegaraviy-hollar",
+            "p162-kosinus-chegaraviy-hollar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                161
+              ],
+              "page_text_sha256": [
+                "86d6de67f9fb546835855444cf84ff8b8bc70325e3c6990e9d36bce0eba3e30c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kosinus va birlik aylana",
+          "body": "$\\cos x$ birlik aylana nuqtasining abssissasi. $\\cos x<a$ uchun $x=a$ dan chapdagi yoylarni tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 161,
+              "quote": "o‘qi kosinuslar o‘qi deb atalishini"
+            }
+          ],
+          "figures": [
+            "p162-sinus-manfiy-chegara"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                161
+              ],
+              "page_text_sha256": [
+                "86d6de67f9fb546835855444cf84ff8b8bc70325e3c6990e9d36bce0eba3e30c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tangens tengsizligi",
+          "body": "Tangens $(-\\pi/2;\\pi/2)$ da o‘sadi. Bir tarmoqdagi yechimni topib, uni $\\pi$ ning butun karralariga ko‘chiring.",
+          "evidence": [
+            {
+              "pdf_page": 163,
+              "quote": "funksiya davriy ekanligidan"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p162-sinus-musbat-chegara",
+            "p163-kosinus-manfiy-chegara",
+            "p163-kosinus-musbat-chegara",
+            "p163-tangens-tengsizligi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                163
+              ],
+              "page_text_sha256": [
+                "e27cbe7522a2cdd271d7aef94652e021513bd2abae7434e429e85a138012687d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kotangens tengsizligi",
+          "body": "Kotangens $(0;\\pi)$ da kamayadi. $\\operatorname{ctg}x<a$ bo‘lsa, shu tarmoqda $x>\\operatorname{arcctg}a$ bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 164,
+              "quote": "foydalanish maqsadga muvofiq"
+            }
+          ],
+          "figures": [
+            "f2",
+            "p164-kotangens-tengsizligi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                164
+              ],
+              "page_text_sha256": [
+                "70e444155078041f207ecefb2670b0762d02b7ce4a6982da8eae529c83e79492"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kosinus tengsizligi",
+          "problem": "$\\cos x<\\frac12$ ni yeching.",
+          "answer": "$x\\in(\\pi/3+2\\pi n;5\\pi/3+2\\pi n),\\ n\\inℤ$",
+          "steps": [
+            "Birinchi davrda chegara burchaklari $\\pi/3$ va $5\\pi/3$.",
+            "Ular orasida abssissa $1/2$ dan kichik.",
+            "Qat’iy tengsizlikda uchlarni olmang va davrlarni qo‘shing."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadrat tengsizlikka keltirish",
+          "problem": "$2\\sin^2x-5\\sin x+3\\ge0$ ni yeching.",
+          "answer": "Barcha haqiqiy $x$",
+          "steps": [
+            "$t=\\sin x$ uchun $-1\\le t\\le1$.",
+            "$2t^2-5t+3=(t-1)(2t-3)$.",
+            "Bu oraliqda ikkala ko‘paytuvchi noldan katta emas. Ko‘paytma manfiy bo‘lmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p1-33-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\sin x>1$ tengsizlikni qanoatlantiruvchi nechta haqiqiy son bor?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yechim yo‘q.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Sinus $1$ dan katta bo‘lmaydi.",
+            "Yechim yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-33-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$\\cos x\\le-1$ tengsizlik yechimini tanlang. $n\\inℤ$.",
+          "options": [
+            {
+              "label": "$x=2\\pi n$",
+              "id": "o1"
+            },
+            {
+              "label": "$x=\\pi+2\\pi n$",
+              "id": "o2"
+            },
+            {
+              "label": "$x=\\pi/2+\\pi n$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U $-1$ ga $\\pi+2\\pi n$ da teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kosinus $-1$ dan kichik bo‘lmaydi.",
+            "U $-1$ ga $\\pi+2\\pi n$ da teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-33-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\cos x>2$ tengsizlikning nechta haqiqiy yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1<2$, yechim yo‘q.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kosinusning maksimumi $1$.",
+            "$1<2$, yechim yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-33-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sin x\\le-1$ tengsizlikning $[0;2\\pi)$ da nechta yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sinus bu oraliqda faqat $3\\pi/2$ da $-1$ ga teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Sinus bu oraliqda faqat $3\\pi/2$ da $-1$ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-33-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\cos 3x\\le0$ tengsizlikni $x=0,\\,\\pi/3,\\,2\\pi/3$ qiymatlaridan nechtasi qanoatlantiradi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kosinus qiymatlari $1,-1,1$. Faqat bittasi $0$ dan katta emas.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Argumentlar $0,\\pi,2\\pi$.",
+            "Kosinus qiymatlari $1,-1,1$. Faqat bittasi $0$ dan katta emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-33-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\operatorname{tg}^2x-4\\operatorname{tg}x+3<0$ uchun tangens qiymati qaysi oraliqda?",
+          "options": [
+            {
+              "label": "$(1;3)$",
+              "id": "o1"
+            },
+            {
+              "label": "$(-\\infty;1)\\cup(3;+\\infty)$",
+              "id": "o2"
+            },
+            {
+              "label": "$[1;3]$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘paytuvchilar faqat $1<t<3$ da qarama-qarshi ishorali.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$t=\\operatorname{tg}x$ desak, $(t-1)(t-3)<0$.",
+            "Ko‘paytuvchilar faqat $1<t<3$ da qarama-qarshi ishorali."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p1-33-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\sin 2x\\ge0$ tengsizlikni $0\\le x<2\\pi$ da qanoatlantiradigan oraliqlar uzunliklari yig‘indisi $k\\pi$. $k$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har biri $\\pi/2$. Jami $\\pi$, demak $k=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yechim oraliqlari $[0;\\pi/2]$ va $[\\pi;3\\pi/2]$.",
+            "Har biri $\\pi/2$. Jami $\\pi$, demak $k=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 165,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p1",
+              "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+              "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+              "pdf_pages": [
+                165
+              ],
+              "page_text_sha256": [
+                "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p1",
+          "file_name": "algebra-va-analiz-asoslari-10-sinf-infoedu.pdf",
+          "sha256": "16178da705b7122b11499123edf27289cba0361df2d9e10588b494d169601588",
+          "pdf_pages": [
+            161,
+            163,
+            164,
+            165
+          ],
+          "page_text_sha256": [
+            "86d6de67f9fb546835855444cf84ff8b8bc70325e3c6990e9d36bce0eba3e30c",
+            "e27cbe7522a2cdd271d7aef94652e021513bd2abae7434e429e85a138012687d",
+            "70e444155078041f207ecefb2670b0762d02b7ce4a6982da8eae529c83e79492",
+            "3256e3fbb1367200ab6bce44b0db5c219f65b62efd782bf54fac22925b40f8f9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

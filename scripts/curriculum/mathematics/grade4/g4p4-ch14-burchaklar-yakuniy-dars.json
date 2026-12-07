@@ -1,0 +1,931 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch14",
+    "order": 14,
+    "title": "Burchaklarga doir masalalar va yakuniy dars"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-27-r2",
+      "sequence": 27,
+      "title": "Burchaklarga doir masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p081-sayohat-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-4-p4/p081-sayohat-sonli-nuri.webp",
+          "width": 923,
+          "height": 210
+        },
+        {
+          "id": "p081-uchta-uchburchak",
+          "kind": "image",
+          "src": "matematika-4-p4/p081-uchta-uchburchak.webp",
+          "width": 954,
+          "height": 260
+        },
+        {
+          "id": "p082-katakli-uchburchak-va-tortburchak",
+          "kind": "image",
+          "src": "matematika-4-p4/p082-katakli-uchburchak-va-tortburchak.webp",
+          "width": 473,
+          "height": 246
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sonli nurdagi joy",
+          "body": "Buyum ostidagi qora nuqtaga qarang. Uning sonli nurdagi o‘rni buyumning koordinatasi bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Sonli nurda tasvirlangan obyektlarning koordinatalarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p081-sayohat-sonli-nuri"
+        },
+        {
+          "title": "To‘g‘ri burchak",
+          "body": "Bir tomon tik, ikkinchisi yotiq bo‘lsa, ular orasida $90^\\circ$ li to‘g‘ri burchak hosil bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Uchburchakdagi С burchak - to‘g‘ri burchak."
+            }
+          ],
+          "figures": [
+            "p081-uchta-uchburchak",
+            "p082-katakli-uchburchak-va-tortburchak"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "86d72aa25550caf960432fb8f90f6893474001a5d8b1f620c6abfe28d53ab9a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ta’til rejasi",
+          "problem": "Ta’til 17-iyulda boshlanadi va 21 kun davom etadi. 4 kun ta’mirga, 3 kun qarindoshlar bilan, 10 kun dala hovlida o‘tadi. Qarindoshlarni yo‘qlash dala hovlisidan oldin. Eng kech qachon borish mumkin?",
+          "steps": [
+            "Ta’tilning so‘nggi kuni 6-avgust.",
+            "Dala hovlisida 10 kun qolish uchun 28-iyulda yo‘lga chiqish kerak.",
+            "Qarindoshlarni 25, 26 va 27-iyulda yo‘qlash mumkin. Ta’mirni bungacha tugatish mumkin."
+          ],
+          "answer": "25-iyul",
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "eng kech sanani ayting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "86d72aa25550caf960432fb8f90f6893474001a5d8b1f620c6abfe28d53ab9a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-27-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sonli nurda chodirning koordinatasi nima?",
+          "figure": "p081-sayohat-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chodir ostidagi nuqta 14 ga to‘g‘ri keladi.",
+            "incorrect": "Yana bir bor qarang: Chodir ostidagi nuqta 14 ga to‘g‘ri keladi."
+          },
+          "solution": [
+            "Chodir ostidagi nuqta 14 ga to‘g‘ri keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Sonli nurda tasvirlangan obyektlarning koordinatalarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-27-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sonli nurda mashinaning koordinatasi nima?",
+          "figure": "p081-sayohat-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "63/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $28+\\frac72=31\\frac12$.",
+            "incorrect": "Yana bir bor qarang: Nuqta 28 va 35 ning o‘rtasida."
+          },
+          "solution": [
+            "Nuqta 28 va 35 ning o‘rtasida.",
+            "$28+\\frac72=31\\frac12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Sonli nurda tasvirlangan obyektlarning koordinatalarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-27-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sonli nurda gulxanning koordinatasi nima?",
+          "figure": "p081-sayohat-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "147/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $70+\\frac72=73\\frac12$.",
+            "incorrect": "Yana bir bor qarang: Nuqta 70 va 77 ning o‘rtasida."
+          },
+          "solution": [
+            "Nuqta 70 va 77 ning o‘rtasida.",
+            "$70+\\frac72=73\\frac12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Sonli nurda tasvirlangan obyektlarning koordinatalarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-27-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "O‘rta uchburchakning qaysi uchida to‘g‘ri burchak bor?",
+          "figure": "p081-uchta-uchburchak",
+          "options": [
+            {
+              "id": "o1",
+              "label": "R"
+            },
+            {
+              "id": "o2",
+              "label": "S"
+            },
+            {
+              "id": "o3",
+              "label": "P"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! R uchida tik va yotiq tomonlar tutashadi.",
+            "incorrect": "Yana bir bor qarang: R uchida tik va yotiq tomonlar tutashadi."
+          },
+          "solution": [
+            "R uchida tik va yotiq tomonlar tutashadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Ushbu uchburchaklardagi barcha burchaklarning gradus o‘lchovlarini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-27-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yoyiq burchakning $\\frac56$ qismi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "150"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180\\div6\\times5=150$.",
+            "incorrect": "Yana bir bor qarang: $180\\div6\\times5=150$."
+          },
+          "solution": [
+            "$180\\div6\\times5=150$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Gradus o‘lchovi quyidagicha bo‘lgan burchaklarni yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-27-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakning $\\frac15$ qismi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $90\\div5=18$.",
+            "incorrect": "Yana bir bor qarang: $90\\div5=18$."
+          },
+          "solution": [
+            "$90\\div5=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Gradus o‘lchovi quyidagicha bo‘lgan burchaklarni yasang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-27-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$1<y<8$ tengsizlikka mos butun sonlarni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1, 2, 3, 4, 5, 6, 7"
+            },
+            {
+              "id": "o2",
+              "label": "2, 3, 4, 5, 6, 7"
+            },
+            {
+              "id": "o3",
+              "label": "2, 3, 4, 5, 6, 7, 8"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 va 8 chegaralari yechimga kirmaydi.",
+            "incorrect": "Yana bir bor qarang: 1 va 8 chegaralari yechimga kirmaydi."
+          },
+          "solution": [
+            "1 va 8 chegaralari yechimga kirmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Tengsizliklarning yechimini sonli nurda ko‘rsating."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "86d72aa25550caf960432fb8f90f6893474001a5d8b1f620c6abfe28d53ab9a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-27-r2:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi poyezd 05:45 da keldi. Poyezdlar har 2 soat 40 minutda keladi. Keyingisi qachon keladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "07:25"
+            },
+            {
+              "id": "o2",
+              "label": "08:45"
+            },
+            {
+              "id": "o3",
+              "label": "08:25"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 05:45 ga 2 soat qo‘shilsa, 07:45 bo‘ladi. Yana 40 minut qo‘shilsa, 08:25 bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: 05:45 ga 2 soat qo‘shilsa, 07:45 bo‘ladi. Yana 40 minut qo‘shilsa, 08:25 bo‘ladi."
+          },
+          "solution": [
+            "05:45 ga 2 soat qo‘shilsa, 07:45 bo‘ladi. Yana 40 minut qo‘shilsa, 08:25 bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Keyingi poyezd soat nechada keladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "86d72aa25550caf960432fb8f90f6893474001a5d8b1f620c6abfe28d53ab9a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            81,
+            82
+          ],
+          "page_text_sha256": [
+            "e22f6e0289c26547ce2c3601e03972226a9ab21904e3ec88067ae05055dfadcd",
+            "86d72aa25550caf960432fb8f90f6893474001a5d8b1f620c6abfe28d53ab9a1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-28-r1",
+      "sequence": 28,
+      "title": "Yakuniy dars: burchak va kattaliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p083-nature-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p083-nature-kodi.webp",
+          "width": 961,
+          "height": 204
+        },
+        {
+          "id": "p083-katakli-togri-burchakli-uchburchak",
+          "kind": "image",
+          "src": "matematika-4-p4/p083-katakli-togri-burchakli-uchburchak.webp",
+          "width": 428,
+          "height": 250
+        },
+        {
+          "id": "p084-oltita-taqqoslash",
+          "kind": "image",
+          "src": "matematika-4-p4/p084-oltita-taqqoslash.webp",
+          "width": 755,
+          "height": 133
+        },
+        {
+          "id": "p084-hovli-rejasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p084-hovli-rejasi.webp",
+          "width": 964,
+          "height": 707
+        }
+      ],
+      "cards": [
+        {
+          "title": "Uchburchak burchaklari",
+          "body": "Uchburchakning uchta ichki burchagi yig‘indisi $180^\\circ$.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "uchburchakning barcha burchaklari yig‘indisi har doim 180° ga teng bo‘ladi."
+            }
+          ],
+          "figure": "p083-katakli-togri-burchakli-uchburchak",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "2cf9ebb6a0d80436a933aa4e0580c5b46de92c8f4ae5d9ac03b025589341fb69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Reja masshtabi",
+          "body": "Hovli rejasidagi 1 cm haqiqiy hovlida 1 metrga mos keladi.",
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "Chizmadagi bir santimetr real hayotdagi bir metrga to‘g‘ri keladi"
+            }
+          ],
+          "figure": "p084-hovli-rejasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "2303d0b030b644687a7272ff68e08a8a614c00c372d5bcad079a885e5e91ff3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kilometr va metr",
+          "problem": "20 km 700 m ni 20 700 m bilan taqqoslang.",
+          "steps": [
+            "20 km = 20 000 m.",
+            "$20000+700=20700$ m. Ikkala uzunlik teng."
+          ],
+          "answer": "Teng",
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "20 km 700 m □ 20700 m"
+            }
+          ],
+          "figure": "p084-oltita-taqqoslash",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "2303d0b030b644687a7272ff68e08a8a614c00c372d5bcad079a885e5e91ff3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-28-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Burchak harflarini kichigidan kattasiga qarab yozing. Qanday so‘z chiqadi?",
+          "figure": "p083-nature-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "NATURE"
+            },
+            {
+              "id": "o2",
+              "label": "NAUTRE"
+            },
+            {
+              "id": "o3",
+              "label": "NATUER"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! N eng kichik, keyin A keladi. T to‘g‘ri burchak. U va R o‘tmas, R kattaroq. E yoyiq burchak.",
+            "incorrect": "Yana bir bor qarang: N eng kichik, keyin A keladi. T to‘g‘ri burchak. U va R o‘tmas, R kattaroq. E yoyiq burchak."
+          },
+          "solution": [
+            "N eng kichik, keyin A keladi. T to‘g‘ri burchak. U va R o‘tmas, R kattaroq. E yoyiq burchak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "burchaklar gradus o‘lchovlarining o‘sishi tartibida joylashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "2cf9ebb6a0d80436a933aa4e0580c5b46de92c8f4ae5d9ac03b025589341fb69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-28-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Katakli chizmadagi uchburchakda nechta to‘g‘ri burchak bor?",
+          "figure": "p083-katakli-togri-burchakli-uchburchak",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chap pastki uchda tik va yotiq tomonlar kesishadi. U yerda bitta to‘g‘ri burchak hosil bo‘lgan.",
+            "incorrect": "Yana bir bor qarang: Chap pastki uchda tik va yotiq tomonlar kesishadi. U yerda bitta to‘g‘ri burchak hosil bo‘lgan."
+          },
+          "solution": [
+            "Chap pastki uchda tik va yotiq tomonlar kesishadi. U yerda bitta to‘g‘ri burchak hosil bo‘lgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Uchburchakdagi barcha burchaklarning gradus o‘lchovlarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "2cf9ebb6a0d80436a933aa4e0580c5b46de92c8f4ae5d9ac03b025589341fb69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-28-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchburchakning uchta ichki burchagi yig‘indisi necha gradus?",
+          "figure": "p083-katakli-togri-burchakli-uchburchak",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ularni yonma-yon qo‘ysangiz, bitta yoyiq burchak hosil qiladi. Yig‘indi $180^\\circ$.",
+            "incorrect": "Yana bir bor qarang: Ularni yonma-yon qo‘ysangiz, bitta yoyiq burchak hosil qiladi. Yig‘indi $180^\\circ$."
+          },
+          "solution": [
+            "Ularni yonma-yon qo‘ysangiz, bitta yoyiq burchak hosil qiladi. Yig‘indi $180^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Ularning yig‘indisini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "2cf9ebb6a0d80436a933aa4e0580c5b46de92c8f4ae5d9ac03b025589341fb69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-28-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$70^\\circ$ li burchakning turi qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "To‘g‘ri"
+            },
+            {
+              "id": "o2",
+              "label": "O‘tmas"
+            },
+            {
+              "id": "o3",
+              "label": "O‘tkir"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $70^\\circ$ $90^\\circ$ dan kichik.",
+            "incorrect": "Yana bir bor qarang: $70^\\circ$ $90^\\circ$ dan kichik."
+          },
+          "solution": [
+            "$70^\\circ$ $90^\\circ$ dan kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Daftaringizda 70° li burchak yasang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "2cf9ebb6a0d80436a933aa4e0580c5b46de92c8f4ae5d9ac03b025589341fb69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-28-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "6 tonna 9 sentner necha kilogramm?",
+          "figure": "p084-oltita-taqqoslash",
+          "answer": {
+            "type": "number",
+            "value": "6900"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 6 tonna = 6 000 kg. 9 sentner = 900 kg. $6000+900=6900$.",
+            "incorrect": "Yana bir bor qarang: 6 tonna = 6 000 kg. 9 sentner = 900 kg. $6000+900=6900$."
+          },
+          "solution": [
+            "6 tonna = 6 000 kg. 9 sentner = 900 kg. $6000+900=6900$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "6700 kg □ 63 t 6000 kg □ 60 q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "2303d0b030b644687a7272ff68e08a8a614c00c372d5bcad079a885e5e91ff3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-28-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "6 000 kg va 60 sentner orasiga qaysi belgini qo‘yasiz?",
+          "figure": "p084-oltita-taqqoslash",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$<$"
+            },
+            {
+              "id": "o2",
+              "label": "$=$"
+            },
+            {
+              "id": "o3",
+              "label": "$>$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60\\times100=6000$ kg. Massalar teng.",
+            "incorrect": "Yana bir bor qarang: $60\\times100=6000$ kg. Massalar teng."
+          },
+          "solution": [
+            "$60\\times100=6000$ kg. Massalar teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "6700 kg □ 63 t 6000 kg □ 60 q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "2303d0b030b644687a7272ff68e08a8a614c00c372d5bcad079a885e5e91ff3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-28-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "100 dm necha metr?",
+          "figure": "p084-oltita-taqqoslash",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100\\div10=10$ m.",
+            "incorrect": "Yana bir bor qarang: $100\\div10=10$ m."
+          },
+          "solution": [
+            "$100\\div10=10$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "20 km 700 m □ 20700 m 1000 m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "2303d0b030b644687a7272ff68e08a8a614c00c372d5bcad079a885e5e91ff3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            83,
+            84
+          ],
+          "page_text_sha256": [
+            "2cf9ebb6a0d80436a933aa4e0580c5b46de92c8f4ae5d9ac03b025589341fb69",
+            "2303d0b030b644687a7272ff68e08a8a614c00c372d5bcad079a885e5e91ff3e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

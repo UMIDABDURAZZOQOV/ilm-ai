@@ -1,0 +1,3640 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p1",
+  "chapter": {
+    "id": "math-3-p1-ch03",
+    "order": 3,
+    "title": "Masalalar, narx-qiymat va vaqt"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p1-36-r2",
+      "sequence": 36,
+      "title": "Masalalar yechish: ishlab chiqarish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p111-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p111-2.webp",
+          "width": 873,
+          "height": 151
+        },
+        {
+          "id": "p112-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p112-1.webp",
+          "width": 959,
+          "height": 268
+        },
+        {
+          "id": "p112-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p112-2.webp",
+          "width": 192,
+          "height": 276
+        },
+        {
+          "id": "p112-3",
+          "kind": "image",
+          "src": "matematika-3-p1/p112-3.webp",
+          "width": 493,
+          "height": 376
+        },
+        {
+          "id": "p113-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p113-1.webp",
+          "width": 867,
+          "height": 281
+        },
+        {
+          "id": "p113-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p113-2.webp",
+          "width": 251,
+          "height": 221
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masalani yechish tartibi",
+          "body": "1) Nima ma’lum va nimani topish kerakligini aniqlaymiz.\n2) Ifoda yoki tenglama tuzamiz.\n3) Amallar tartibida hisoblaymiz va javobni tekshiramiz.\n\nMasalan: 8 dona g‘isht uchun 32 kg loy kerak — bitta g‘ishtga $32 : 8 = 4$ kg.",
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "8 dona g‘isht ishlab chiqarish uchun 32 kg loy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "1f6e02579243bf8cd0f7d8283192ab8e42d2ce8cdb185b823c51b46c0074c692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p112-2"
+        },
+        {
+          "title": "Son nuridagi tenglamalar",
+          "body": "Chizmada noma’lum son va unga qo‘shilgan (yoki ayrilgan) son ko‘rsatiladi. Masalan, $n + 45\\,860 = 510\\,390$ bo‘lsa, noma’lum qo‘shiluvchi: $n = 510\\,390 - 45\\,860$.",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Chizma asosida tenglamalar yozing"
+            }
+          ],
+          "figures": [
+            "p112-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "3838c46fda33402a635d090b09b4e5a80e0a629a186c62fdd43824c4fd13d9d5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "O‘ylangan son",
+          "problem": "Elbek bir sonni o‘yladi, unga 13 600 ni qo‘shib, 70 va 8 300 ning ko‘paytmasiga teng son oldi. U qanday sonni o‘ylagan?",
+          "steps": [
+            "Tenglama: $x + 13\\,600 = 70 \\cdot 8\\,300 = 581\\,000$.",
+            "$x = 581\\,000 - 13\\,600 = 567\\,400$.",
+            "Tekshiruv: $567\\,400 + 13\\,600 = 581\\,000$."
+          ],
+          "answer": "$567\\,400$",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Elbek qanday sonni o‘ylagan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "3838c46fda33402a635d090b09b4e5a80e0a629a186c62fdd43824c4fd13d9d5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Amallar tartibi",
+          "problem": "Hisoblang: $(5\\,000 - 87 \\cdot 39) \\cdot (90 \\cdot 205 - 12\\,730) + 6\\,300 : 90$.",
+          "steps": [
+            "$87 \\cdot 39 = 3\\,393$; $5\\,000 - 3\\,393 = 1\\,607$.",
+            "$90 \\cdot 205 = 18\\,450$; $18\\,450 - 12\\,730 = 5\\,720$.",
+            "$1\\,607 \\cdot 5\\,720 = 9\\,192\\,040$; $6\\,300 : 90 = 70$.",
+            "$9\\,192\\,040 + 70 = 9\\,192\\,110$."
+          ],
+          "answer": "$9\\,192\\,110$",
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "(5 000 - 87 ■ 39) (90 ■ 205 - 12 730)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "3838c46fda33402a635d090b09b4e5a80e0a629a186c62fdd43824c4fd13d9d5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-36-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi taqqoslash to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "6 m < 59 dm"
+            },
+            {
+              "id": "o2",
+              "label": "73 cm < 7 cm 3 mm"
+            },
+            {
+              "id": "o3",
+              "label": "4 dm < 404 mm"
+            },
+            {
+              "id": "o4",
+              "label": "$78\\,000 : 6\\,000 > 78\\,000 \\cdot 3\\,000$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $78\\,000 : 6\\,000 = 13$, $78\\,000 \\cdot 3\\,000$ esa juda katta — qolganlari noto‘g‘ri.",
+            "incorrect": "Yana bir bor qarang: 4 dm $= 400$ mm, $400 < 404$ — to‘g‘ri."
+          },
+          "solution": [
+            "4 dm $= 400$ mm, $400 < 404$ — to‘g‘ri.",
+            "6 m $= 60$ dm $> 59$ dm; 73 cm $= 730$ mm $> 73$ mm.",
+            "$78\\,000 : 6\\,000 = 13$, $78\\,000 \\cdot 3\\,000$ esa juda katta — qolganlari noto‘g‘ri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "6 m 59 dm 73 cm 7 cm 3 mm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "1f6e02579243bf8cd0f7d8283192ab8e42d2ce8cdb185b823c51b46c0074c692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmga qarang: kartoshka 1 kg — 6 300 so‘m, yog‘ 1 l — 16 500 so‘m. Hamid 7 kg kartoshka va 3 shisha (litrlik) yog‘ oldi. U jami necha so‘m sarfladi?",
+          "figure": "p111-2",
+          "answer": {
+            "type": "number",
+            "value": "93600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $44\\,100 + 49\\,500 = 93\\,600$ so‘m. (100 000 dan $6\\,400$ so‘m qoladi.)",
+            "incorrect": "Yana bir bor qarang: Kartoshka: $6\\,300 \\cdot 7 = 44\\,100$ so‘m."
+          },
+          "solution": [
+            "Kartoshka: $6\\,300 \\cdot 7 = 44\\,100$ so‘m.",
+            "Yog‘: $16\\,500 \\cdot 3 = 49\\,500$ so‘m.",
+            "Jami: $44\\,100 + 49\\,500 = 93\\,600$ so‘m. (100 000 dan $6\\,400$ so‘m qoladi.)"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "U barcha xarid uchun qancha pul sarflaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "1f6e02579243bf8cd0f7d8283192ab8e42d2ce8cdb185b823c51b46c0074c692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "8 dona g‘isht uchun 32 kg loy kerak. 14 250 dona g‘isht uchun necha kilogramm loy kerak?",
+          "answer": {
+            "type": "number",
+            "value": "57000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $14\\,250 \\cdot 4 = 57\\,000$ kg.",
+            "incorrect": "Yana bir bor qarang: Bitta g‘isht: $32 : 8 = 4$ kg."
+          },
+          "solution": [
+            "Bitta g‘isht: $32 : 8 = 4$ kg.",
+            "$14\\,250 \\cdot 4 = 57\\,000$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "14 250 dona g‘isht ishlab chiqarish uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "1f6e02579243bf8cd0f7d8283192ab8e42d2ce8cdb185b823c51b46c0074c692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang va santimetrda yozing: 3 m 6 dm − 2 m 7 dm + 14 dm + 5 m + 32 cm.",
+          "answer": {
+            "type": "number",
+            "value": "762"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $90 + 140 = 230$; $230 + 500 = 730$; $730 + 32 = 762$ cm.",
+            "incorrect": "Yana bir bor qarang: Santimetrda: $360 - 270 + 140 + 500 + 32$."
+          },
+          "solution": [
+            "Santimetrda: $360 - 270 + 140 + 500 + 32$.",
+            "$90 + 140 = 230$; $230 + 500 = 730$; $730 + 32 = 762$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 111,
+              "quote": "b) 3 m 6 dm - 2 m 7 dm + 14 dm + 5 m + 32 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                111
+              ],
+              "page_text_sha256": [
+                "1f6e02579243bf8cd0f7d8283192ab8e42d2ce8cdb185b823c51b46c0074c692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi a) chizmaga qarang: $n + 45\\,860 = 510\\,390$. $n$ ni toping.",
+          "figure": "p112-1",
+          "answer": {
+            "type": "number",
+            "value": "464530"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $n = 510\\,390 - 45\\,860 = 464\\,530$.",
+            "incorrect": "Yana bir bor qarang: Noma’lum qo‘shiluvchi = yig‘indi − ma’lum qo‘shiluvchi."
+          },
+          "solution": [
+            "Noma’lum qo‘shiluvchi = yig‘indi − ma’lum qo‘shiluvchi.",
+            "$n = 510\\,390 - 45\\,860 = 464\\,530$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Chizma asosida tenglamalar yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "3838c46fda33402a635d090b09b4e5a80e0a629a186c62fdd43824c4fd13d9d5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mohigul 200 000 dan o‘ylagan sonini ayirib, 156 va 708 ning ko‘paytmasiga teng natija oldi. U qanday sonni o‘ylagan?",
+          "answer": {
+            "type": "number",
+            "value": "89552"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $200\\,000 - y = 110\\,448$, demak $y = 200\\,000 - 110\\,448 = 89\\,552$.",
+            "incorrect": "Yana bir bor qarang: $156 \\cdot 708 = 110\\,448$."
+          },
+          "solution": [
+            "$156 \\cdot 708 = 110\\,448$.",
+            "$200\\,000 - y = 110\\,448$, demak $y = 200\\,000 - 110\\,448 = 89\\,552$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Mohigul 200 000 dan o‘ylagan sonini ayirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "3838c46fda33402a635d090b09b4e5a80e0a629a186c62fdd43824c4fd13d9d5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvaldagi retsept bo‘yicha xamirning massasi necha kilogramm bo‘ladi?",
+          "figure": "p112-3",
+          "answer": {
+            "type": "number",
+            "value": "459"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $241 + 218 = 459$ kg.",
+            "incorrect": "Yana bir bor qarang: $100 + 1 + 80 + 60 = 241$."
+          },
+          "solution": [
+            "$100 + 1 + 80 + 60 = 241$.",
+            "$23 + 120 + 25 + 50 = 218$.",
+            "$241 + 218 = 459$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 112,
+              "quote": "Xamirning massasi necha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                112
+              ],
+              "page_text_sha256": [
+                "3838c46fda33402a635d090b09b4e5a80e0a629a186c62fdd43824c4fd13d9d5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ikkala ifodani amallar tartibida hisoblang va natijalarga mos harflarni yozing. Qaysi so‘zlar yashirilgan?",
+          "figure": "p113-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "KIRIM va CHIQIN"
+            },
+            {
+              "id": "o2",
+              "label": "MIRIK va CHIQIM"
+            },
+            {
+              "id": "o3",
+              "label": "KIRIT va MOQICH"
+            },
+            {
+              "id": "o4",
+              "label": "KIRIM va CHIQIM"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! KIRIM — keladigan pul, CHIQIM — sarflanadigan pul.",
+            "incorrect": "Yana bir bor qarang: a) $63\\,000 : 70 = 900$ (K), $45 \\cdot 3\\,546 = 159\\,570$ (I), $900 + 159\\,570 = 160\\,470$ (R), $760\\,102 - 160\\,470 = 599\\,632$ (I), $599\\,632 + 65\\,879 = 665\\,511$ (M)."
+          },
+          "solution": [
+            "a) $63\\,000 : 70 = 900$ (K), $45 \\cdot 3\\,546 = 159\\,570$ (I), $900 + 159\\,570 = 160\\,470$ (R), $760\\,102 - 160\\,470 = 599\\,632$ (I), $599\\,632 + 65\\,879 = 665\\,511$ (M).",
+            "b) $5\\,600 : 70 = 80$ (CH), $80 \\cdot 27 = 2\\,160$ (I), $46\\,923 - 2\\,160 = 44\\,763$ (Q), $6 \\cdot 44\\,763 = 268\\,578$ (I), $268\\,578 + 28\\,158 = 296\\,736$ (M).",
+            "KIRIM — keladigan pul, CHIQIM — sarflanadigan pul."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Ushbu ifodalarda qanday so‘zlar yashirilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "aeca17c90a116eaf134b203bfdcf96a50a81e3a44a23415d4be637d005f13478"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi katta uchburchak kichik uchburchaklardan tuzilgan. Bo‘yalgan eng kichik uchburchakning massasi 1 kg bo‘lsa (hamma joyi bir xil qalinlikda), butun uchburchakning massasi necha kilogramm?",
+          "figure": "p113-2",
+          "answer": {
+            "type": "number",
+            "value": "64"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun uchburchak 4 ta shunday qismdan: $16 \\cdot 4 = 64$ kg.",
+            "incorrect": "Yana bir bor qarang: Eng tepadagi uchburchak 4 ta eng kichik uchburchakdan iborat: 4 kg."
+          },
+          "solution": [
+            "Eng tepadagi uchburchak 4 ta eng kichik uchburchakdan iborat: 4 kg.",
+            "Uning kattaroq qismi shunday 4 ta uchburchakdan: $4 \\cdot 4 = 16$ kg.",
+            "Butun uchburchak 4 ta shunday qismdan: $16 \\cdot 4 = 64$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "butun uchburchakning massasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "aeca17c90a116eaf134b203bfdcf96a50a81e3a44a23415d4be637d005f13478"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-36-r2:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Non zavodi soatiga 800 paket teshikkulcha chiqaradi, ish kuni 8 soat. Aprel oyida (30 kun) har kuni ishlab, necha paket teshikkulcha pishirgan?",
+          "answer": {
+            "type": "number",
+            "value": "192000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Aprelda 30 kun: $6\\,400 \\cdot 30 = 192\\,000$ paket.",
+            "incorrect": "Yana bir bor qarang: Bir kunda: $800 \\cdot 8 = 6\\,400$ paket."
+          },
+          "solution": [
+            "Bir kunda: $800 \\cdot 8 = 6\\,400$ paket.",
+            "Aprelda 30 kun: $6\\,400 \\cdot 30 = 192\\,000$ paket."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 113,
+              "quote": "Aprel oyida novvoyxona har kuni ishlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                113
+              ],
+              "page_text_sha256": [
+                "aeca17c90a116eaf134b203bfdcf96a50a81e3a44a23415d4be637d005f13478"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            111,
+            112,
+            113
+          ],
+          "page_text_sha256": [
+            "1f6e02579243bf8cd0f7d8283192ab8e42d2ce8cdb185b823c51b46c0074c692",
+            "3838c46fda33402a635d090b09b4e5a80e0a629a186c62fdd43824c4fd13d9d5",
+            "aeca17c90a116eaf134b203bfdcf96a50a81e3a44a23415d4be637d005f13478"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p1-37-r2",
+      "sequence": 37,
+      "title": "Masalalar yechish: daromad, xarajat va foyda",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p114-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p114-2.webp",
+          "width": 846,
+          "height": 479
+        },
+        {
+          "id": "p114-3",
+          "kind": "image",
+          "src": "matematika-3-p1/p114-3.webp",
+          "width": 901,
+          "height": 285
+        },
+        {
+          "id": "p115-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p115-1.webp",
+          "width": 782,
+          "height": 254
+        },
+        {
+          "id": "p115-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p115-2.webp",
+          "width": 932,
+          "height": 176
+        },
+        {
+          "id": "p116-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p116-1.webp",
+          "width": 237,
+          "height": 159
+        },
+        {
+          "id": "p116-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p116-2.webp",
+          "width": 929,
+          "height": 134
+        }
+      ],
+      "cards": [
+        {
+          "title": "Daromad, xarajat va foyda",
+          "body": "Daromad — mahsulotni sotishdan olingan pul.\nXarajat — tovar ishlab chiqarishga sarflangan mablag‘.\nFoyda — daromad va xarajat o‘rtasidagi farq:\n\nFoyda = Daromad − Xarajat.",
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Foyda = Daromad - Xarajat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "13888d97376fc37dc6235f6545c1ff686702d3ee6b3643cfa31db311a069f045"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadrat metr va kvadrat detsimetr",
+          "body": "$1$ m² $= 100$ dm². Masalan, $45$ m² $13$ dm² $= 4\\,500 + 13 = 4\\,513$ dm².\nYuzlarni qo‘shish va ayirishdan oldin ularni bir xil birlikka o‘tkazamiz.",
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Javoblarni kvadrat detsimetrlarda ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yuzlar bilan amallar",
+          "problem": "Hisoblang va kvadrat detsimetrda yozing: 49 m² 25 dm² − 26 m² 63 dm² + 17 m² 24 dm².",
+          "steps": [
+            "$4\\,925 - 2\\,663 = 2\\,262$ dm².",
+            "$2\\,262 + 1\\,724 = 3\\,986$ dm²."
+          ],
+          "answer": "3 986 dm²",
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "b) 49 m2 25 dm2 - 26 m2 63 dm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yuzlar bilan amallar",
+          "problem": "Hisoblang va kvadrat detsimetrda yozing: 19 m² 22 dm² + 46 m² 39 dm² − 18 m² 73 dm².",
+          "steps": [
+            "$1\\,922 + 4\\,639 = 6\\,561$ dm².",
+            "$6\\,561 - 1\\,873 = 4\\,688$ dm²."
+          ],
+          "answer": "4 688 dm²",
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "a) 19 m2 22 dm2 + 46 m2 39 dm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "13888d97376fc37dc6235f6545c1ff686702d3ee6b3643cfa31db311a069f045"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-37-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Diagrammaga qarang. Qaysi oyda Ominaning xarajatlari ko‘proq bo‘lgan?",
+          "figure": "p114-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Fevralda"
+            },
+            {
+              "id": "o2",
+              "label": "Yanvarda"
+            },
+            {
+              "id": "o3",
+              "label": "Teng"
+            },
+            {
+              "id": "o4",
+              "label": "Aniqlab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak fevralda xarajat ko‘p.",
+            "incorrect": "Yana bir bor qarang: Sport va ekskursiya xarajatlari ikkala oyda bir xil."
+          },
+          "solution": [
+            "Sport va ekskursiya xarajatlari ikkala oyda bir xil.",
+            "Fevralda o‘quv qurollari, transport va ovqatlanishga ko‘proq sarflangan (ko‘k ustunlar uzunroq).",
+            "Demak fevralda xarajat ko‘p."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 114,
+              "quote": "qaysi oyda Ominaning xarajatlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                114
+              ],
+              "page_text_sha256": [
+                "2a035c0c4ef15331652c19cc00aa6a9e38e721848bdd133194ac1283d5d78643"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang va kvadrat detsimetrda yozing: 45 m² 13 dm² + 37 m² 92 dm² − 23 m² 65 dm².",
+          "answer": {
+            "type": "number",
+            "value": "5940"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8\\,305 - 2\\,365 = 5\\,940$ dm².",
+            "incorrect": "Yana bir bor qarang: $4\\,513 + 3\\,792 = 8\\,305$ dm²."
+          },
+          "solution": [
+            "$4\\,513 + 3\\,792 = 8\\,305$ dm².",
+            "$8\\,305 - 2\\,365 = 5\\,940$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "a) 45 m2 13 dm2 + 37 m2 92 dm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Hisoblang va kvadrat detsimetrda yozing: 61 m² 92 dm² + 14 m² 92 dm² · 7.",
+          "answer": {
+            "type": "number",
+            "value": "16636"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6\\,192 + 10\\,444 = 16\\,636$ dm².",
+            "incorrect": "Yana bir bor qarang: Avval ko‘paytirish: $1\\,492 \\cdot 7 = 10\\,444$ dm²."
+          },
+          "solution": [
+            "Avval ko‘paytirish: $1\\,492 \\cdot 7 = 10\\,444$ dm².",
+            "$6\\,192 + 10\\,444 = 16\\,636$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "d) 61 m2 92 dm2 + 14 m2 92 dm2 ■ 7"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi mato bo‘laklaridan qaysi birining yuzi eng katta? (Birinchisi tomoni 28 cm bo‘lgan kvadrat.)",
+          "figure": "p115-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "21 cm × 37 cm bo‘lak"
+            },
+            {
+              "id": "o2",
+              "label": "32 cm × 24 cm bo‘lak"
+            },
+            {
+              "id": "o3",
+              "label": "Tomoni 28 cm bo‘lgan kvadrat"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasi teng"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kattasi — kvadrat.",
+            "incorrect": "Yana bir bor qarang: $28 \\cdot 28 = 784$ cm²."
+          },
+          "solution": [
+            "$28 \\cdot 28 = 784$ cm².",
+            "$21 \\cdot 37 = 777$ cm²; $32 \\cdot 24 = 768$ cm².",
+            "Eng kattasi — kvadrat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Qaysi mato bo‘lagining yuzi kattaroq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: $2\\,175 : 75$ va $2\\,175 : 29$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$2\\,175 : 75 > 2\\,175 : 29$"
+            },
+            {
+              "id": "o2",
+              "label": "$2\\,175 : 75 = 2\\,175 : 29$"
+            },
+            {
+              "id": "o3",
+              "label": "$2\\,175 : 75 < 2\\,175 : 29$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $75 > 29$, demak $2\\,175 : 75 < 2\\,175 : 29$ ($29 < 75$).",
+            "incorrect": "Yana bir bor qarang: Bir xil sonni kattaroq songa bo‘lsak, bo‘linma kichikroq bo‘ladi."
+          },
+          "solution": [
+            "Bir xil sonni kattaroq songa bo‘lsak, bo‘linma kichikroq bo‘ladi.",
+            "$75 > 29$, demak $2\\,175 : 75 < 2\\,175 : 29$ ($29 < 75$)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "h) 2 175 : 75 □ 2 175 : 29"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bitta darparda uchun 25 m shoyi, 13 m tafta va 7 m bog‘ich kerak. Jadvalga qarang: qaysi tumandagi do‘kondan xarid qilish arzonroq?",
+          "figure": "p115-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yashnobod"
+            },
+            {
+              "id": "o2",
+              "label": "Chilonzor"
+            },
+            {
+              "id": "o3",
+              "label": "Yunusobod"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasida teng"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yashnobod: $1\\,825\\,000 + 429\\,000 + 147\\,000 = 2\\,401\\,000$ — eng arzon.",
+            "incorrect": "Yana bir bor qarang: Chilonzor: $25 \\cdot 76\\,000 + 13 \\cdot 36\\,000 + 7 \\cdot 15\\,000 = 2\\,473\\,000$."
+          },
+          "solution": [
+            "Chilonzor: $25 \\cdot 76\\,000 + 13 \\cdot 36\\,000 + 7 \\cdot 15\\,000 = 2\\,473\\,000$.",
+            "Yunusobod: $1\\,800\\,000 + 442\\,000 + 196\\,000 = 2\\,438\\,000$.",
+            "Yashnobod: $1\\,825\\,000 + 429\\,000 + 147\\,000 = 2\\,401\\,000$ — eng arzon."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 115,
+              "quote": "Qaysi do‘kondan xarid qilish yaxshiroq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                115
+              ],
+              "page_text_sha256": [
+                "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Anora har bir taqinchoqqa 120 000 so‘m sarflaydi va uni 200 000 so‘mdan sotadi. 12 ta taqinchoq sotsa, necha so‘m foyda ko‘radi?",
+          "figure": "p116-1",
+          "answer": {
+            "type": "number",
+            "value": "960000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 12 tasidan: $80\\,000 \\cdot 12 = 960\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Bittasidan foyda: $200\\,000 - 120\\,000 = 80\\,000$ so‘m."
+          },
+          "solution": [
+            "Bittasidan foyda: $200\\,000 - 120\\,000 = 80\\,000$ so‘m.",
+            "12 tasidan: $80\\,000 \\cdot 12 = 960\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Agar u 12 ta taqinchoq sotsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "13888d97376fc37dc6235f6545c1ff686702d3ee6b3643cfa31db311a069f045"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Har bir turda Farida opasidan 3 ta fishka yutib oladi yoki 4 ta yutqazadi. Opasidan 22 ta fishkani kamida nechta turda yutib olishi mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kami: $10 + 2 = 12$ tur.",
+            "incorrect": "Yana bir bor qarang: $a$ ta yutuq va $b$ ta yutqiziq bo‘lsa: $3a - 4b = 22$."
+          },
+          "solution": [
+            "$a$ ta yutuq va $b$ ta yutqiziq bo‘lsa: $3a - 4b = 22$.",
+            "$b = 0$: $3a = 22$ — bo‘lmaydi; $b = 1$: $3a = 26$ — bo‘lmaydi; $b = 2$: $3a = 30$, $a = 10$.",
+            "Eng kami: $10 + 2 = 12$ tur."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "kamida nechta turda yutib olishi mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "13888d97376fc37dc6235f6545c1ff686702d3ee6b3643cfa31db311a069f045"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Hisoblang va kvadrat detsimetrda yozing: (31 m² 75 dm² + 24 m² 46 dm²) · 4.",
+          "answer": {
+            "type": "number",
+            "value": "22484"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\,621 \\cdot 4 = 22\\,484$ dm².",
+            "incorrect": "Yana bir bor qarang: Qavs: $3\\,175 + 2\\,446 = 5\\,621$ dm²."
+          },
+          "solution": [
+            "Qavs: $3\\,175 + 2\\,446 = 5\\,621$ dm².",
+            "$5\\,621 \\cdot 4 = 22\\,484$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "b) (31 m2 75 dm2 + 24 m2 46 dm2) • 4"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "13888d97376fc37dc6235f6545c1ff686702d3ee6b3643cfa31db311a069f045"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-37-r2:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 kg yeryong‘oq, 5 kg mayiz va 3 kg yong‘oq olish kerak. Jadvalga qarang: arzonroq bozordan olinsa, qimmatrog‘iga nisbatan necha so‘m tejaladi?",
+          "figure": "p116-2",
+          "answer": {
+            "type": "number",
+            "value": "18300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mirobod arzon: $1\\,081\\,000 - 1\\,062\\,700 = 18\\,300$ so‘m tejaladi.",
+            "incorrect": "Yana bir bor qarang: Oloy: $7 \\cdot 42\\,500 + 5 \\cdot 77\\,500 + 3 \\cdot 132\\,000 = 1\\,081\\,000$ so‘m."
+          },
+          "solution": [
+            "Oloy: $7 \\cdot 42\\,500 + 5 \\cdot 77\\,500 + 3 \\cdot 132\\,000 = 1\\,081\\,000$ so‘m.",
+            "Mirobod: $7 \\cdot 41\\,300 + 5 \\cdot 74\\,500 + 3 \\cdot 133\\,700 = 1\\,062\\,700$ so‘m.",
+            "Mirobod arzon: $1\\,081\\,000 - 1\\,062\\,700 = 18\\,300$ so‘m tejaladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 116,
+              "quote": "Qaysi bozordan xarid qilishi foydaliroq?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                116
+              ],
+              "page_text_sha256": [
+                "13888d97376fc37dc6235f6545c1ff686702d3ee6b3643cfa31db311a069f045"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            114,
+            115,
+            116
+          ],
+          "page_text_sha256": [
+            "2a035c0c4ef15331652c19cc00aa6a9e38e721848bdd133194ac1283d5d78643",
+            "589a4ee040763a424f389f9e7b92efdce5bc44c7416f2b1b605151c0bcab59f6",
+            "13888d97376fc37dc6235f6545c1ff686702d3ee6b3643cfa31db311a069f045"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p1-38-r2",
+      "sequence": 38,
+      "title": "Narx, miqdor va qiymat",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p117-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p117-2.webp",
+          "width": 864,
+          "height": 109
+        },
+        {
+          "id": "p117-3",
+          "kind": "image",
+          "src": "matematika-3-p1/p117-3.webp",
+          "width": 354,
+          "height": 221
+        },
+        {
+          "id": "p117-4",
+          "kind": "image",
+          "src": "matematika-3-p1/p117-4.webp",
+          "width": 851,
+          "height": 190
+        },
+        {
+          "id": "p118-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p118-1.webp",
+          "width": 912,
+          "height": 164
+        },
+        {
+          "id": "p118-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p118-2.webp",
+          "width": 906,
+          "height": 340
+        },
+        {
+          "id": "p119-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p119-1.webp",
+          "width": 895,
+          "height": 318
+        },
+        {
+          "id": "p119-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p119-2.webp",
+          "width": 892,
+          "height": 162
+        }
+      ],
+      "cards": [
+        {
+          "title": "Narx, miqdor va qiymat",
+          "body": "Qiymat = Narx · Miqdor: $C = a \\cdot n$.\nNarx = Qiymat : Miqdor: $a = C : n$.\nMiqdor = Qiymat : Narx: $n = C : a$.\n\nMasalan, daftar 700 so‘m bo‘lsa, 8 ta daftar: $700 \\cdot 8 = 5\\,600$ so‘m.",
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Bitta daftarning narxi 700 so‘m."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "1b4087ec79a355ce867ca116d2f412aeb4f4ccb34657ee5eba6a112054b23c9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p117-3",
+            "p117-2",
+            "p118-2"
+          ]
+        },
+        {
+          "title": "Jadval bilan ishlash",
+          "body": "Jadvalning har bir qatorida ikkita kattalik ma’lum bo‘lsa, uchinchisini formuladan topamiz. Masalan, olma 22 800 so‘m/kg, 7 kg: qiymati $22\\,800 \\cdot 7 = 159\\,600$ so‘m.",
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Jadvalni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "1b4087ec79a355ce867ca116d2f412aeb4f4ccb34657ee5eba6a112054b23c9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p117-4"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Daftarlar",
+          "problem": "Bitta daftar 700 so‘m. 8 ta daftar qancha bo‘ladi?",
+          "steps": [
+            "Qiymat = Narx · Miqdor.",
+            "$700 \\cdot 8 = 5\\,600$ so‘m."
+          ],
+          "answer": "5 600 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "8 ta daftar qancha bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "1b4087ec79a355ce867ca116d2f412aeb4f4ccb34657ee5eba6a112054b23c9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tenglama",
+          "problem": "Yeching: $178\\,300 + (x + 340\\,125) = 551\\,925$.",
+          "steps": [
+            "Qavsdagi qo‘shiluvchi: $x + 340\\,125 = 551\\,925 - 178\\,300 = 373\\,625$.",
+            "$x = 373\\,625 - 340\\,125 = 33\\,500$."
+          ],
+          "answer": "$x = 33\\,500$",
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "a) 178 300 + (x + 340 125) = 551 925"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "fa29c528dd1f0b3e834273a012633b5284276915eebb7e1eac3ffd68a2663988"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-38-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalga qarang: qalam 3 000 so‘m/dona, qiymati 60 000 so‘m. Nechta qalam olingan?",
+          "figure": "p117-4",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60\\,000 : 3\\,000 = 20$ dona.",
+            "incorrect": "Yana bir bor qarang: Miqdor = Qiymat : Narx."
+          },
+          "solution": [
+            "Miqdor = Qiymat : Narx.",
+            "$60\\,000 : 3\\,000 = 20$ dona."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Jadvalni to‘ldiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "1b4087ec79a355ce867ca116d2f412aeb4f4ccb34657ee5eba6a112054b23c9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tasma 5 m, qiymati 45 000 so‘m. Uning narxini qaysi formula bilan topamiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$C = a \\cdot n$, ya’ni $45\\,000 \\cdot 5$"
+            },
+            {
+              "id": "o2",
+              "label": "$n = C : a$, ya’ni $45\\,000 : 9\\,000$"
+            },
+            {
+              "id": "o3",
+              "label": "$a = C : n$, ya’ni $45\\,000 : 5 = 9\\,000$ so‘m/m"
+            },
+            {
+              "id": "o4",
+              "label": "$a = n : C$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45\\,000 : 5 = 9\\,000$ so‘m/m.",
+            "incorrect": "Yana bir bor qarang: Narx = Qiymat : Miqdor."
+          },
+          "solution": [
+            "Narx = Qiymat : Miqdor.",
+            "$45\\,000 : 5 = 9\\,000$ so‘m/m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Narx = Qiymat : Miqdor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "1b4087ec79a355ce867ca116d2f412aeb4f4ccb34657ee5eba6a112054b23c9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Murod 12 000 so‘mlik 8 dona muzqaymoq va 23 000 so‘mlik 3 dona tort olmoqchi. Hamyonida 200 000 so‘m bor. Unda necha so‘m qoladi?",
+          "answer": {
+            "type": "number",
+            "value": "35000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qoladi: $200\\,000 - 165\\,000 = 35\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Muzqaymoq: $12\\,000 \\cdot 8 = 96\\,000$; tort: $23\\,000 \\cdot 3 = 69\\,000$."
+          },
+          "solution": [
+            "Muzqaymoq: $12\\,000 \\cdot 8 = 96\\,000$; tort: $23\\,000 \\cdot 3 = 69\\,000$.",
+            "Xarid: $96\\,000 + 69\\,000 = 165\\,000$.",
+            "Qoladi: $200\\,000 - 165\\,000 = 35\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 117,
+              "quote": "Hamyonida 200 ming so‘m bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                117
+              ],
+              "page_text_sha256": [
+                "1b4087ec79a355ce867ca116d2f412aeb4f4ccb34657ee5eba6a112054b23c9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "5 kg kartoshka 30 000 so‘m bo‘lsa, 7 kg kartoshka necha so‘m bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "42000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 7 kg: $6\\,000 \\cdot 7 = 42\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: 1 kg narxi: $30\\,000 : 5 = 6\\,000$ so‘m."
+          },
+          "solution": [
+            "1 kg narxi: $30\\,000 : 5 = 6\\,000$ so‘m.",
+            "7 kg: $6\\,000 \\cdot 7 = 42\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "7 kilogramm kartoshka qancha bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "4cd4cb7479e0d269ebd2cc55f3d7b0e41c2cbba715629976e84c87eb712ef20f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir shisha yog‘ 13 000 so‘m va u bir quti sutdan 4 000 so‘m arzon. 3 shisha yog‘ va 4 quti sut necha so‘m bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "107000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13\\,000 \\cdot 3 + 17\\,000 \\cdot 4 = 39\\,000 + 68\\,000 = 107\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Sut: $13\\,000 + 4\\,000 = 17\\,000$ so‘m."
+          },
+          "solution": [
+            "Sut: $13\\,000 + 4\\,000 = 17\\,000$ so‘m.",
+            "$13\\,000 \\cdot 3 + 17\\,000 \\cdot 4 = 39\\,000 + 68\\,000 = 107\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "3 shisha yog‘ va 4 quti sutning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "4cd4cb7479e0d269ebd2cc55f3d7b0e41c2cbba715629976e84c87eb712ef20f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalga qarang: bo‘g‘irsoq 1 600 so‘mdan 3 dona, somsa 2 300 so‘mdan 6 dona. Jami qiymat necha so‘m?",
+          "figure": "p118-1",
+          "answer": {
+            "type": "number",
+            "value": "18600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $4\\,800 + 13\\,800 = 18\\,600$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Bo‘g‘irsoq: $1\\,600 \\cdot 3 = 4\\,800$ so‘m."
+          },
+          "solution": [
+            "Bo‘g‘irsoq: $1\\,600 \\cdot 3 = 4\\,800$ so‘m.",
+            "Somsa: $2\\,300 \\cdot 6 = 13\\,800$ so‘m.",
+            "Jami: $4\\,800 + 13\\,800 = 18\\,600$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 118,
+              "quote": "Jadvalga qarab masala tuzing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                118
+              ],
+              "page_text_sha256": [
+                "4cd4cb7479e0d269ebd2cc55f3d7b0e41c2cbba715629976e84c87eb712ef20f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $45\\,600 + (720\\,675 - y) = 551\\,925$.",
+          "answer": {
+            "type": "number",
+            "value": "214350"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 720\\,675 - 506\\,325 = 214\\,350$.",
+            "incorrect": "Yana bir bor qarang: $720\\,675 - y = 551\\,925 - 45\\,600 = 506\\,325$."
+          },
+          "solution": [
+            "$720\\,675 - y = 551\\,925 - 45\\,600 = 506\\,325$.",
+            "$y = 720\\,675 - 506\\,325 = 214\\,350$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "a) 45 600 + (720 675 - y) = 551 925"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "fa29c528dd1f0b3e834273a012633b5284276915eebb7e1eac3ffd68a2663988"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $289\\,410 - (x + 13\\,135) = 76\\,499$.",
+          "answer": {
+            "type": "number",
+            "value": "199776"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 212\\,911 - 13\\,135 = 199\\,776$.",
+            "incorrect": "Yana bir bor qarang: Ayriluvchi: $x + 13\\,135 = 289\\,410 - 76\\,499 = 212\\,911$."
+          },
+          "solution": [
+            "Ayriluvchi: $x + 13\\,135 = 289\\,410 - 76\\,499 = 212\\,911$.",
+            "$x = 212\\,911 - 13\\,135 = 199\\,776$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "b) 289 410 - (x + 13 135) = 76 499"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "fa29c528dd1f0b3e834273a012633b5284276915eebb7e1eac3ffd68a2663988"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalga qarang: chit 27 500 so‘m/m dan 9 m, atlas 48 300 so‘m/m dan 7 m. Hammasi necha so‘m?",
+          "figure": "p119-2",
+          "answer": {
+            "type": "number",
+            "value": "585600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $247\\,500 + 338\\,100 = 585\\,600$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Chit: $27\\,500 \\cdot 9 = 247\\,500$ so‘m."
+          },
+          "solution": [
+            "Chit: $27\\,500 \\cdot 9 = 247\\,500$ so‘m.",
+            "Atlas: $48\\,300 \\cdot 7 = 338\\,100$ so‘m.",
+            "Jami: $247\\,500 + 338\\,100 = 585\\,600$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "Jadval asosida masalani yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "fa29c528dd1f0b3e834273a012633b5284276915eebb7e1eac3ffd68a2663988"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-38-r2:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $423\\,700 - (x - 60\\,498) = 121\\,156$.",
+          "answer": {
+            "type": "number",
+            "value": "363042"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kamayuvchi: $x = 302\\,544 + 60\\,498 = 363\\,042$.",
+            "incorrect": "Yana bir bor qarang: Ayriluvchi: $x - 60\\,498 = 423\\,700 - 121\\,156 = 302\\,544$."
+          },
+          "solution": [
+            "Ayriluvchi: $x - 60\\,498 = 423\\,700 - 121\\,156 = 302\\,544$.",
+            "Kamayuvchi: $x = 302\\,544 + 60\\,498 = 363\\,042$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 119,
+              "quote": "b) 423 700 - (x - 60 498) = 121 156"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                119
+              ],
+              "page_text_sha256": [
+                "fa29c528dd1f0b3e834273a012633b5284276915eebb7e1eac3ffd68a2663988"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            117,
+            118,
+            119
+          ],
+          "page_text_sha256": [
+            "1b4087ec79a355ce867ca116d2f412aeb4f4ccb34657ee5eba6a112054b23c9f",
+            "4cd4cb7479e0d269ebd2cc55f3d7b0e41c2cbba715629976e84c87eb712ef20f",
+            "fa29c528dd1f0b3e834273a012633b5284276915eebb7e1eac3ffd68a2663988"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p1-39-r1",
+      "sequence": 39,
+      "title": "Masalalar yechish: daromad va xarajat",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p120-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p120-1.webp",
+          "width": 426,
+          "height": 279
+        },
+        {
+          "id": "p120-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p120-2.webp",
+          "width": 896,
+          "height": 212
+        },
+        {
+          "id": "p121-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p121-1.webp",
+          "width": 906,
+          "height": 279
+        },
+        {
+          "id": "p122-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p122-1.webp",
+          "width": 853,
+          "height": 135
+        }
+      ],
+      "cards": [
+        {
+          "title": "Foyda va zarar",
+          "body": "Ishlab topilgan pul (daromad) sarflangan puldan (xarajatdan) ko‘p bo‘lsa — foyda, kam bo‘lsa — zarar bo‘ladi.\n\nFoyda $=$ daromad $-$ xarajat; zarar $=$ xarajat $-$ daromad.\n\nSentabr: $350\\,000 - 280\\,000 = 70\\,000$ so‘m foyda. Oktabr: $400\\,000 - 380\\,000 = 20\\,000$ so‘m zarar.",
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "U foyda va zararlarni qanday hisoblaganini"
+            }
+          ],
+          "figures": [
+            "p120-2",
+            "p120-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "4881da20b94b63a908cbe0d84461a296a720ac91223f17f29336663dabadc5c1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtni minutlarda ifodalash",
+          "body": "1 soat $= 60$ minut. Soat va minutni minutga aylantirish uchun soatlar sonini 60 ga ko‘paytirib, minutlarni qo‘shamiz:\n\n$7$ h $35$ min $= 7 \\cdot 60 + 35 = 420 + 35 = 455$ min.",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "7 h 35 min 455 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "58abf76836b5d29b5a8af53198939088fc70f74d61e1983292fe7b6158000217"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kartoshka savdosi",
+          "problem": "Farhod kartoshkaning kilogramini 5 000 so‘mdan olib, 7 000 so‘mdan sotdi. 50 kg kartoshkadan qancha foyda oladi?",
+          "steps": [
+            "Bir kilogrammdan foyda: $7\\,000 - 5\\,000 = 2\\,000$ so‘m.",
+            "50 kg dan: $2\\,000 \\cdot 50 = 100\\,000$ so‘m."
+          ],
+          "answer": "100 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Agar u 50 kg kartoshka olib sotsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "4881da20b94b63a908cbe0d84461a296a720ac91223f17f29336663dabadc5c1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tugmalar narxi",
+          "problem": "Bitta tugma 2 300 so‘m. $n$ dona tugma necha so‘m? $n = 60$ bo‘lsa-chi?",
+          "steps": [
+            "$n$ dona tugma: $2\\,300 \\cdot n$ so‘m.",
+            "$n = 60$: $2\\,300 \\cdot 60 = 138\\,000$ so‘m."
+          ],
+          "answer": "138 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "bo‘lsa, tugmalar narxini hisoblang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "58abf76836b5d29b5a8af53198939088fc70f74d61e1983292fe7b6158000217"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-39-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Farhod kartoshkaning kilogramini 5 000 so‘mdan olib, 7 000 so‘mdan sotdi. U 50 kg kartoshka sotdi, lekin yo‘lkiraga 20 000 so‘m va bozordagi joy ijarasiga 40 000 so‘m sarfladi. Uning sof foydasi necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "40000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sof foyda: $100\\,000 - 60\\,000 = 40\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: 50 kg dan foyda: $(7\\,000 - 5\\,000) \\cdot 50 = 100\\,000$ so‘m."
+          },
+          "solution": [
+            "50 kg dan foyda: $(7\\,000 - 5\\,000) \\cdot 50 = 100\\,000$ so‘m.",
+            "Qo‘shimcha xarajat: $20\\,000 + 40\\,000 = 60\\,000$ so‘m.",
+            "Sof foyda: $100\\,000 - 60\\,000 = 40\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "bozordagi joyning ijarasiga 40 000 so‘m sarflasa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "4881da20b94b63a908cbe0d84461a296a720ac91223f17f29336663dabadc5c1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Do‘kon sentabrda 4 678 000 so‘m foyda ko‘rdi. Keyingi ikki oyning har birida foyda ikki barobar ko‘paydi. Kuzning uch oyida jami necha so‘m foyda bo‘ldi?",
+          "answer": {
+            "type": "number",
+            "value": "32746000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $4\\,678\\,000 + 9\\,356\\,000 + 18\\,712\\,000 = 32\\,746\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Oktabr: $4\\,678\\,000 \\cdot 2 = 9\\,356\\,000$."
+          },
+          "solution": [
+            "Oktabr: $4\\,678\\,000 \\cdot 2 = 9\\,356\\,000$.",
+            "Noyabr: $9\\,356\\,000 \\cdot 2 = 18\\,712\\,000$.",
+            "Jami: $4\\,678\\,000 + 9\\,356\\,000 + 18\\,712\\,000 = 32\\,746\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Kuzning uch oyida do‘konga qancha foyda bo‘ldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "4881da20b94b63a908cbe0d84461a296a720ac91223f17f29336663dabadc5c1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Aziza 3 oyda 18 ta bosh kiyim to‘qidi. Shu tezlikda ishlasa, $t = 30$ ta bosh kiyimni necha oyda to‘qiydi?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ifoda: $t : (18 : 3)$; $t = 30$ da $30 : 6 = 5$ oy.",
+            "incorrect": "Yana bir bor qarang: Bir oyda: $18 : 3 = 6$ ta."
+          },
+          "solution": [
+            "Bir oyda: $18 : 3 = 6$ ta.",
+            "Ifoda: $t : (18 : 3)$; $t = 30$ da $30 : 6 = 5$ oy."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "Aziza 3 oyda 18 ta bosh kiyim to‘qidi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "a9510ba5ce872e57e2f58503a760398e54667ca362eeac6702ccf82d1c6b8082"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ahmad har bir niqobga 800 so‘m sarflab, ularni 600 so‘mdan sotdi. $n = 70$ ta niqobni sotishdan necha so‘m zarar ko‘rdi?",
+          "answer": {
+            "type": "number",
+            "value": "14000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ifoda: $(800 - 600) \\cdot n$; $n = 70$ da $200 \\cdot 70 = 14\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Bitta niqobdan zarar: $800 - 600 = 200$ so‘m."
+          },
+          "solution": [
+            "Bitta niqobdan zarar: $800 - 600 = 200$ so‘m.",
+            "Ifoda: $(800 - 600) \\cdot n$; $n = 70$ da $200 \\cdot 70 = 14\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "U л ta niqobni sotishdan qancha zarar ko‘rdi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "58abf76836b5d29b5a8af53198939088fc70f74d61e1983292fe7b6158000217"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Muslima tasma uchun $p = 5\\,000$ so‘m ajratdi va metri 600 so‘mdan 3 metr qizil tasma oldi. Unda necha so‘m qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "3200"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $600 \\cdot 3 = 1\\,800$; $5\\,000 - 1\\,800 = 3\\,200$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Ifoda: $p - 600 \\cdot 3$."
+          },
+          "solution": [
+            "Ifoda: $p - 600 \\cdot 3$.",
+            "$600 \\cdot 3 = 1\\,800$; $5\\,000 - 1\\,800 = 3\\,200$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "U bir metri 600 so‘mdan 3 metr qizil tasma sotib oldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "58abf76836b5d29b5a8af53198939088fc70f74d61e1983292fe7b6158000217"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Soatlarga qarang: 1-smena 7:30 da boshlanib 15:00 da tugaydi, 2-smena 15:30 da boshlanadi. Smenalar o‘rtasidagi tanaffus necha minut?",
+          "figure": "p121-1",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15:30 - 15:00 = 30$ minut.",
+            "incorrect": "Yana bir bor qarang: 1-smena oxiri — soat 3:00 (kunduzi 15:00), 2-smena boshi — 3:30 (15:30)."
+          },
+          "solution": [
+            "1-smena oxiri — soat 3:00 (kunduzi 15:00), 2-smena boshi — 3:30 (15:30).",
+            "$15:30 - 15:00 = 30$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "Smenalar o‘rtasidagi oraliq vaqt qancha davom etadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "58abf76836b5d29b5a8af53198939088fc70f74d61e1983292fe7b6158000217"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi taqqoslash to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$6$ h $32$ min $< 272$ min"
+            },
+            {
+              "id": "o2",
+              "label": "$7$ h $35$ min $> 455$ min"
+            },
+            {
+              "id": "o3",
+              "label": "$8$ h $10$ min $< 500$ min"
+            },
+            {
+              "id": "o4",
+              "label": "$12$ h $02$ min $< 722$ min"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6$ h $32$ min $= 392 > 272$; $7$ h $35$ min $= 455$; $12$ h $02$ min $= 722$ — qolganlari noto‘g‘ri.",
+            "incorrect": "Yana bir bor qarang: $8 \\cdot 60 + 10 = 490 < 500$ — to‘g‘ri."
+          },
+          "solution": [
+            "$8 \\cdot 60 + 10 = 490 < 500$ — to‘g‘ri.",
+            "$6$ h $32$ min $= 392 > 272$; $7$ h $35$ min $= 455$; $12$ h $02$ min $= 722$ — qolganlari noto‘g‘ri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "8 h 10 min 500 min 12 h 02 min 722 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "58abf76836b5d29b5a8af53198939088fc70f74d61e1983292fe7b6158000217"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bahrom soat 5:00 da ishga ketadi. Do‘kon 14:00 da yopiladi, Bahrom yana bir soat qolib hisob-kitob qiladi. Bahromning ish kuni necha soat davom etadi?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 5:00 dan 15:00 gacha: $15 - 5 = 10$ soat.",
+            "incorrect": "Yana bir bor qarang: Ish 14:00 + 1 soat = 15:00 da tugaydi."
+          },
+          "solution": [
+            "Ish 14:00 + 1 soat = 15:00 da tugaydi.",
+            "5:00 dan 15:00 gacha: $15 - 5 = 10$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "Bahromning ish kuni qancha vaqt davom etadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "a9510ba5ce872e57e2f58503a760398e54667ca362eeac6702ccf82d1c6b8082"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ifoda tuzing va hisoblang: 177 va 205 sonlari yig‘indisini 7 ga ko‘paytiring.",
+          "answer": {
+            "type": "number",
+            "value": "2674"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $382 \\cdot 7 = 2\\,674$.",
+            "incorrect": "Yana bir bor qarang: $(177 + 205) \\cdot 7$."
+          },
+          "solution": [
+            "$(177 + 205) \\cdot 7$.",
+            "$382 \\cdot 7 = 2\\,674$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "177 va 205 sonlari yig‘indisini 7 ga ko‘paytiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "a9510ba5ce872e57e2f58503a760398e54667ca362eeac6702ccf82d1c6b8082"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-39-r1:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodani to‘g‘ri tartibda hisoblang va natijalarga mos harflarni yozing. Korxonada foyda va zararni hisoblash bilan kim shug‘ullanadi?",
+          "figure": "p122-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "HISOBCHI"
+            },
+            {
+              "id": "o2",
+              "label": "LISOBCHI"
+            },
+            {
+              "id": "o3",
+              "label": "HISOPCHI"
+            },
+            {
+              "id": "o4",
+              "label": "HISOBCHE"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! H I S O B Ch I → HISOBCHI.",
+            "incorrect": "Yana bir bor qarang: $640 : 8 = 80$ (H), $1\\,200 : 40 = 30$ (I), $80 + 30 = 110$ (S)."
+          },
+          "solution": [
+            "$640 : 8 = 80$ (H), $1\\,200 : 40 = 30$ (I), $80 + 30 = 110$ (S).",
+            "$650 - 249 = 401$ (O), $110 \\cdot 12 = 1\\,320$ (B), $2 \\cdot 401 = 802$ (Ch), $1\\,320 + 802 = 2\\,122$ (I).",
+            "H I S O B Ch I → HISOBCHI."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "Korxonada foyda va zararni hisoblash bilan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "a9510ba5ce872e57e2f58503a760398e54667ca362eeac6702ccf82d1c6b8082"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            120,
+            121,
+            122
+          ],
+          "page_text_sha256": [
+            "4881da20b94b63a908cbe0d84461a296a720ac91223f17f29336663dabadc5c1",
+            "58abf76836b5d29b5a8af53198939088fc70f74d61e1983292fe7b6158000217",
+            "a9510ba5ce872e57e2f58503a760398e54667ca362eeac6702ccf82d1c6b8082"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p1-40-r2",
+      "sequence": 40,
+      "title": "Soatlar, minutlar, sekundlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p124-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p124-1.webp",
+          "width": 954,
+          "height": 157
+        },
+        {
+          "id": "p124-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p124-2.webp",
+          "width": 317,
+          "height": 296
+        },
+        {
+          "id": "p125-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p125-1.webp",
+          "width": 570,
+          "height": 315
+        }
+      ],
+      "cards": [
+        {
+          "title": "Vaqt birliklari",
+          "body": "Vaqt soat, minut va sekundlarda o‘lchanadi.\n\n$1$ h $= 60$ min; $1$ min $= 60$ s. Bir sutkada 24 soat bor.",
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Bir soatda 60 minut va bir minutda 60 sekund bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p124-2"
+        },
+        {
+          "title": "Birlikdan birlikka o‘tish",
+          "body": "Katta birlikdan kichigiga o‘tishda ko‘paytiramiz: $6$ h $= 6 \\cdot 60 = 360$ min.\n\nKichik birlikdan kattasiga o‘tishda bo‘lamiz: $300$ s $= 300 : 60 = 5$ min.",
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Necha minut bor: 6 soatda 10 soatda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtni qo‘shish va ayirish",
+          "body": "Soatni soatga, minutni minutga qo‘shamiz. 60 minut to‘lsa, 1 soatga aylantiramiz; minut yetmasa, 1 soatni 60 minutga maydalaymiz.\n\n$14$ h $56$ min $+ 2$ h $47$ min $= 16$ h $103$ min $= 17$ h $43$ min.",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "b) 14 h 56 min + 2 h 47 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ayirish",
+          "problem": "Hisoblang: $5$ h $13$ min $- 2$ h $46$ min.",
+          "steps": [
+            "13 minutdan 46 minut ayrilmaydi: 1 soatni maydalaymiz — $4$ h $73$ min.",
+            "$73 - 46 = 27$ min, $4 - 2 = 2$ h.",
+            "Javob: $2$ h $27$ min."
+          ],
+          "answer": "2 h 27 min",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "a) 5 h 13 min - 2 h 46 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sekundlarni qo‘shish",
+          "problem": "Hisoblang: $7$ min $25$ s $+ 3$ min $45$ s.",
+          "steps": [
+            "$25 + 45 = 70$ s $= 1$ min $10$ s.",
+            "$7 + 3 + 1 = 11$ min.",
+            "Javob: $11$ min $10$ s."
+          ],
+          "answer": "11 min 10 s",
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "d) 7 min 25 s + 3 min 45 s"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-40-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Madina maktabga 8:00 da keladi va 15:00 da uyiga ketadi. Uning o‘qish vaqti necha minut?",
+          "answer": {
+            "type": "number",
+            "value": "420"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Minutlarda: $7 \\cdot 60 = 420$ min.",
+            "incorrect": "Yana bir bor qarang: Soatlarda: $15 - 8 = 7$ soat."
+          },
+          "solution": [
+            "Soatlarda: $15 - 8 = 7$ soat.",
+            "Minutlarda: $7 \\cdot 60 = 420$ min."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Madina maktabga 8:00 da keladi va 15:00 da uyiga ketadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1 haftada necha minut bor?",
+          "answer": {
+            "type": "number",
+            "value": "10080"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $168 \\cdot 60 = 10\\,080$ min.",
+            "incorrect": "Yana bir bor qarang: 1 hafta $= 7$ kun, 1 kun $= 24$ soat: $7 \\cdot 24 = 168$ soat."
+          },
+          "solution": [
+            "1 hafta $= 7$ kun, 1 kun $= 24$ soat: $7 \\cdot 24 = 168$ soat.",
+            "$168 \\cdot 60 = 10\\,080$ min."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "300 sekundda 1 haftada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "67 minutda necha sekund bor?",
+          "answer": {
+            "type": "number",
+            "value": "4020"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $67 \\cdot 60 = 4\\,020$ s.",
+            "incorrect": "Yana bir bor qarang: 1 min $= 60$ s."
+          },
+          "solution": [
+            "1 min $= 60$ s.",
+            "$67 \\cdot 60 = 4\\,020$ s."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "10 minutda 1 soatda 67 minutda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi biri uzoqroq davom etadi: bir sutkami yoki 86 500 sekundmi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bir sutka"
+            },
+            {
+              "id": "o2",
+              "label": "86 500 sekund"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasi teng"
+            },
+            {
+              "id": "o4",
+              "label": "Aniqlab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $86\\,500 > 86\\,400$ — demak 86 500 sekund uzoqroq.",
+            "incorrect": "Yana bir bor qarang: Bir sutka: $24 \\cdot 60 \\cdot 60 = 86\\,400$ s."
+          },
+          "solution": [
+            "Bir sutka: $24 \\cdot 60 \\cdot 60 = 86\\,400$ s.",
+            "$86\\,500 > 86\\,400$ — demak 86 500 sekund uzoqroq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "Qaysi biri uzoqroq davom etadi: bir sutkami yoki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘qituvchiga ish vaqtining bir minuti uchun 290 so‘m to‘lanadi. U bu oyda kuniga 8 soatdan 25 kun ishladi. Oylik maoshi necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "3480000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maosh: $290 \\cdot 12\\,000 = 3\\,480\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Bir kunda: $8 \\cdot 60 = 480$ min; oyda: $480 \\cdot 25 = 12\\,000$ min."
+          },
+          "solution": [
+            "Bir kunda: $8 \\cdot 60 = 480$ min; oyda: $480 \\cdot 25 = 12\\,000$ min.",
+            "Maosh: $290 \\cdot 12\\,000 = 3\\,480\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "Agar o‘qituvchi bu oyda kuniga 8 soatdan 25 kun ishlagan bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$322\\,578 + 789\\,456 = 1\\,112\\,034$ ekanini bilgan holda toping: $322\\,578 + 789\\,458$.",
+          "answer": {
+            "type": "number",
+            "value": "1112036"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi ham 2 taga ortadi: $1\\,112\\,034 + 2 = 1\\,112\\,036$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi qo‘shiluvchi 2 taga ortdi: $789\\,458 = 789\\,456 + 2$."
+          },
+          "solution": [
+            "Ikkinchi qo‘shiluvchi 2 taga ortdi: $789\\,458 = 789\\,456 + 2$.",
+            "Yig‘indi ham 2 taga ortadi: $1\\,112\\,034 + 2 = 1\\,112\\,036$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "ekanligini bilgan holda quyidagilarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi chiptalarga qarang. Qaysi film uzoqroq davom etadi?",
+          "figure": "p124-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "17:30 da boshlanib 18:50 da tugaydigan film"
+            },
+            {
+              "id": "o2",
+              "label": "19:20 da boshlanib 21:10 da tugaydigan film"
+            },
+            {
+              "id": "o3",
+              "label": "11:50 da boshlanib 12:20 da tugaydigan film"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasi teng"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng uzoq — birinchi film.",
+            "incorrect": "Yana bir bor qarang: 1-film: 19:20 dan 21:10 gacha — 1 soat 50 min (110 min)."
+          },
+          "solution": [
+            "1-film: 19:20 dan 21:10 gacha — 1 soat 50 min (110 min).",
+            "2-film: 1 soat 20 min (80 min); 3-film: 30 min.",
+            "Eng uzoq — birinchi film."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "Qaysi film uzoqroq davom etishini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomonlari 4 cm 6 mm, 5 cm 7 mm va 6 cm 3 mm bo‘lgan uchburchakning perimetri necha millimetr?",
+          "answer": {
+            "type": "number",
+            "value": "166"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $46 + 57 + 63 = 166$ mm (16 cm 6 mm).",
+            "incorrect": "Yana bir bor qarang: Millimetrlarda: 46 mm, 57 mm, 63 mm."
+          },
+          "solution": [
+            "Millimetrlarda: 46 mm, 57 mm, 63 mm.",
+            "$46 + 57 + 63 = 166$ mm (16 cm 6 mm)."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "uchburchakning perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi soatlarga qarang: poyezd 2:45 da chiqib, 6:55 da yetib keldi. Poyezd necha minut yo‘l yurdi?",
+          "figure": "p125-1",
+          "answer": {
+            "type": "number",
+            "value": "250"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $240 + 10 = 250$ min.",
+            "incorrect": "Yana bir bor qarang: 2:45 dan 6:45 gacha — 4 soat $= 240$ min."
+          },
+          "solution": [
+            "2:45 dan 6:45 gacha — 4 soat $= 240$ min.",
+            "6:45 dan 6:55 gacha — yana 10 min.",
+            "$240 + 10 = 250$ min."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "Poyezd necha minut yo‘l yurdi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-40-r2:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Amal tartibini belgilang va hisoblang: $345 \\cdot (865 - 864) : 1 + (565 - 547) \\cdot 0 - 9 \\cdot (765 - 760)$.",
+          "answer": {
+            "type": "number",
+            "value": "300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $345 + 0 - 45 = 300$.",
+            "incorrect": "Yana bir bor qarang: Qavslar: $865 - 864 = 1$, $565 - 547 = 18$, $765 - 760 = 5$."
+          },
+          "solution": [
+            "Qavslar: $865 - 864 = 1$, $565 - 547 = 18$, $765 - 760 = 5$.",
+            "$345 \\cdot 1 : 1 = 345$; $18 \\cdot 0 = 0$; $9 \\cdot 5 = 45$.",
+            "$345 + 0 - 45 = 300$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "Amal tartibini belgilang va hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            123,
+            124,
+            125
+          ],
+          "page_text_sha256": [
+            "63d00777f8993ae976078445504c87e2adb89c5526e7594f9adeb5569b70dca3",
+            "94d50fb62721f9c4c35aa140ff9ec87fd8a8afeac57d9bc07c60321540b861dc",
+            "68550c9650b0b362023545f9ecc8f90a9d1a37f748be3acde3a9363a35114473"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p1-41-r2",
+      "sequence": 41,
+      "title": "Mavzu bo‘yicha yakuniy dars: Ko‘paytirish, narx va vaqt",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p126-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p126-1.webp",
+          "width": 793,
+          "height": 353
+        },
+        {
+          "id": "p127-1",
+          "kind": "image",
+          "src": "matematika-3-p1/p127-1.webp",
+          "width": 912,
+          "height": 306
+        },
+        {
+          "id": "p127-2",
+          "kind": "image",
+          "src": "matematika-3-p1/p127-2.webp",
+          "width": 868,
+          "height": 237
+        }
+      ],
+      "cards": [
+        {
+          "title": "Nimalarni o‘rgandik",
+          "body": "• Yaxlit va katta sonlarni ko‘paytirishni.\n• Narx, miqdor va qiymat bir-biriga qanday bog‘liqligini: qiymat $=$ narx $\\cdot$ miqdor.\n• Xaridlarning narxini aniqlashni.\n• Soatlar, minutlar va sekundlar bilan ishlashni.",
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "Biz katta sonlarni ko‘paytirishni o‘rgandik."
+            }
+          ],
+          "figures": [
+            "p126-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xarid qiymati",
+          "body": "Har bir mahsulot uchun narxni miqdorga ko‘paytiramiz, keyin hammasini qo‘shamiz.\n\nSuvoq materiali: $28\\,000 \\cdot 23 = 644\\,000$ so‘m.",
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "Biz xaridlarning narxini aniqlashni o‘rgandik."
+            }
+          ],
+          "figures": [
+            "p127-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qulay usul",
+          "problem": "Hisoblang: $60\\,400 \\cdot 5\\,000$.",
+          "steps": [
+            "Nollarni xayolan olib tashlaymiz: $604 \\cdot 5 = 3\\,020$.",
+            "Nollar: $2 + 3 = 5$ ta.",
+            "$302\\,000\\,000$."
+          ],
+          "answer": "302 000 000",
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "Ko‘paytirishni qulay usulda bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtni qo‘shish",
+          "problem": "Hisoblang: $8$ h $46$ min $+ 3$ h $59$ min.",
+          "steps": [
+            "$46 + 59 = 105$ min $= 1$ h $45$ min.",
+            "$8 + 3 + 1 = 12$ h.",
+            "Javob: $12$ h $45$ min."
+          ],
+          "answer": "12 h 45 min",
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "8 h 46 min + 3 h 59 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p127-2"
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p1-41-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi birinchi to‘plamda 73 ta 1 000 so‘mlik kupyura bor. To‘plamda necha so‘m bor?",
+          "figure": "p126-1",
+          "answer": {
+            "type": "number",
+            "value": "73000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\,000 \\cdot 73 = 73\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: $1\\,000 \\cdot 73 = 73\\,000$ so‘m."
+          },
+          "solution": [
+            "$1\\,000 \\cdot 73 = 73\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "To‘plamlarda qanchadan pul borligini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi uchinchi to‘plamda 60 ta 50 000 so‘mlik kupyura bor. To‘plamda necha so‘m bor?",
+          "figure": "p126-1",
+          "answer": {
+            "type": "number",
+            "value": "3000000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\,000\\,000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: $50\\,000 \\cdot 60$: $5 \\cdot 6 = 30$, nollar: $4 + 1 = 5$ ta."
+          },
+          "solution": [
+            "$50\\,000 \\cdot 60$: $5 \\cdot 6 = 30$, nollar: $4 + 1 = 5$ ta.",
+            "$3\\,000\\,000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "To‘plamlarda qanchadan pul borligini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ko‘paytirishni bajaring: $24\\,567 \\cdot 75$.",
+          "answer": {
+            "type": "number",
+            "value": "1842525"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $122\\,835 + 1\\,719\\,690 = 1\\,842\\,525$.",
+            "incorrect": "Yana bir bor qarang: $24\\,567 \\cdot 5 = 122\\,835$."
+          },
+          "solution": [
+            "$24\\,567 \\cdot 5 = 122\\,835$.",
+            "$24\\,567 \\cdot 70 = 1\\,719\\,690$.",
+            "$122\\,835 + 1\\,719\\,690 = 1\\,842\\,525$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "Ko‘paytirishni qulay usulda bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ko‘paytirishni bajaring: $28 \\cdot 74\\,800$.",
+          "answer": {
+            "type": "number",
+            "value": "2094400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkita nolni qo‘shamiz: $2\\,094\\,400$.",
+            "incorrect": "Yana bir bor qarang: O‘rin almashtiramiz: $748 \\cdot 28 = 20\\,944$."
+          },
+          "solution": [
+            "O‘rin almashtiramiz: $748 \\cdot 28 = 20\\,944$.",
+            "Ikkita nolni qo‘shamiz: $2\\,094\\,400$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "Ko‘paytirishni qulay usulda bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Maktab uchun 3 200 so‘mlik 578 ta foto qog‘oz va 13 700 so‘mlik 97 ta foto ramka sotib olindi. Xaridning umumiy qiymati necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "3178500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $1\\,849\\,600 + 1\\,328\\,900 = 3\\,178\\,500$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Qog‘oz: $3\\,200 \\cdot 578 = 1\\,849\\,600$."
+          },
+          "solution": [
+            "Qog‘oz: $3\\,200 \\cdot 578 = 1\\,849\\,600$.",
+            "Ramka: $13\\,700 \\cdot 97 = 1\\,328\\,900$.",
+            "Jami: $1\\,849\\,600 + 1\\,328\\,900 = 3\\,178\\,500$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "Xaridning umumiy qiymatini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalga qarang. Uyni ta’mirlash uchun jami necha so‘m kerak?",
+          "figure": "p127-1",
+          "answer": {
+            "type": "number",
+            "value": "10345550"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $10\\,345\\,550$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Suvoq: $28\\,000 \\cdot 23 = 644\\,000$; kafel yelimi: $36\\,500 \\cdot 125 = 4\\,562\\,500$."
+          },
+          "solution": [
+            "Suvoq: $28\\,000 \\cdot 23 = 644\\,000$; kafel yelimi: $36\\,500 \\cdot 125 = 4\\,562\\,500$.",
+            "Kafel: $330 \\cdot 25 = 8\\,250$; gulqog‘oz: $715\\,000 \\cdot 7 = 5\\,005\\,000$; bo‘yoq: $31\\,450 \\cdot 4 = 125\\,800$.",
+            "Jami: $10\\,345\\,550$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "Uyni ta‘mirlash uchun qancha pul kerakligini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jadvalga qarang. Qaysi xarid eng qimmatga tushadi?",
+          "figure": "p127-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kafel yelimi"
+            },
+            {
+              "id": "o2",
+              "label": "Suvoq materiali"
+            },
+            {
+              "id": "o3",
+              "label": "Bo‘yoq"
+            },
+            {
+              "id": "o4",
+              "label": "Gulqog‘ozlar"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kafel yelimi: $4\\,562\\,500$; suvoq: $644\\,000$; bo‘yoq: $125\\,800$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Gulqog‘oz: $715\\,000 \\cdot 7 = 5\\,005\\,000$ so‘m."
+          },
+          "solution": [
+            "Gulqog‘oz: $715\\,000 \\cdot 7 = 5\\,005\\,000$ so‘m.",
+            "Kafel yelimi: $4\\,562\\,500$; suvoq: $644\\,000$; bo‘yoq: $125\\,800$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "Uyni ta‘mirlash uchun qancha pul kerakligini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "21 minutni sekundlarda ifodalang.",
+          "answer": {
+            "type": "number",
+            "value": "1260"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $21 \\cdot 60 = 1\\,260$ s.",
+            "incorrect": "Yana bir bor qarang: 1 min $= 60$ s."
+          },
+          "solution": [
+            "1 min $= 60$ s.",
+            "$21 \\cdot 60 = 1\\,260$ s."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "21 minutni sekundlarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "3 haftani soatlarda ifodalang.",
+          "answer": {
+            "type": "number",
+            "value": "504"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $21 \\cdot 24 = 504$ soat.",
+            "incorrect": "Yana bir bor qarang: 3 hafta $= 21$ kun."
+          },
+          "solution": [
+            "3 hafta $= 21$ kun.",
+            "$21 \\cdot 24 = 504$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "3 haftani soatlarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p1-41-r2:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang: $45$ h $18$ min $- 37$ h $38$ min.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$8$ h $20$ min"
+            },
+            {
+              "id": "o2",
+              "label": "$8$ h $40$ min"
+            },
+            {
+              "id": "o3",
+              "label": "$7$ h $20$ min"
+            },
+            {
+              "id": "o4",
+              "label": "$7$ h $40$ min"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Javob: $7$ h $40$ min.",
+            "incorrect": "Yana bir bor qarang: 18 minutdan 38 ayrilmaydi: $45$ h $18$ min $= 44$ h $78$ min."
+          },
+          "solution": [
+            "18 minutdan 38 ayrilmaydi: $45$ h $18$ min $= 44$ h $78$ min.",
+            "$78 - 38 = 40$ min, $44 - 37 = 7$ h.",
+            "Javob: $7$ h $40$ min."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "45 h 18 min - 37 h 38 min"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p1",
+              "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+              "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p1",
+          "file_name": "matematika-3-sinf-1-qism-infoedu.pdf",
+          "sha256": "625c00619f74a3e46a63d3bd5e071413612fc6a9c8c160e8ad29ea299ffae8ab",
+          "pdf_pages": [
+            126,
+            127
+          ],
+          "page_text_sha256": [
+            "23f3550ce16f1a127287643fd32e394a92d365599b0018a78d45116544d4b0e7",
+            "59c512af6bab0e837811917dc025e5c9ec99e2909aa57e890c8dc5f7254c2977"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

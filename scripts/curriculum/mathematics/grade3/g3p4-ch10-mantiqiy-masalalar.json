@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p4",
+  "chapter": {
+    "id": "math-3-p4-ch10",
+    "order": 10,
+    "title": "Mantiqiy masalalar"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p4-36-r1",
+      "sequence": 36,
+      "title": "Mantiqiy masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p102-suzish-usullari-diagrammasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p102-suzish-usullari-diagrammasi.webp",
+          "width": 846,
+          "height": 247
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sonli fokus",
+          "body": "Avval qo‘shilgan va ayirilgan sonlar birgalikda natijani qancha o‘zgartirishini toping.",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Ushbu fokusning mohiyatini tushuntiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sinf diagrammasi",
+          "body": "Diagrammada ikkala usulda suzadiganlar o‘rtadagi umumiy qismda turadi. Suzishni bilmaydiganlar doiralardan tashqarida yozilgan. Har bir o‘quvchini bir marta sanang.",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Madinaning sinfida necha nafar o‘quvchi borligini aniqlang."
+            }
+          ],
+          "figure": "p102-suzish-usullari-diagrammasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Olti litr suv",
+          "problem": "9 litrli chelak va 4 litrli bidon bor. Chelakda qanday qilib 6 litr suv qoldirish mumkin?",
+          "steps": [
+            "Chelakni to‘ldiring. Bidonni ikki marta to‘ldirib bo‘shating. Chelakda $9-4-4=1$ litr qoladi.",
+            "Qolgan suvni bo‘sh bidonga quying. Chelakni yana to‘ldiring.",
+            "Bidon to‘lishi uchun chelakdan yana 3 litr quying. Chelakda $9-3=6$ litr qoladi."
+          ],
+          "answer": "Chelakda 6 litr qoladi.",
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "9 litrli chelak va 4 litrli bidon bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-36-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Akmal ikki xonali songa 180 ni qo‘shdi, 170 ni ayirdi va 90 ni qo‘shdi. Birinchi raqamni o‘chirganda qanday son chiqadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘ylagan sonidan 10 ta katta son"
+            },
+            {
+              "id": "o2",
+              "label": "O‘ylagan soni"
+            },
+            {
+              "id": "o3",
+              "label": "O‘ylagan sonidan 20 ta katta son"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzlik raqami 1 ni o‘chirsangiz, eski ikki raqam qoladi.",
+            "incorrect": "Yana bir bor qarang: $180-170+90=100$."
+          },
+          "solution": [
+            "$180-170+90=100$.",
+            "Yuzlik raqami 1 ni o‘chirsangiz, eski ikki raqam qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Akmalda qanday son hosil boldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-36-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Akmal o‘ylagan songa 180 ni qo‘shdi, 170 ni ayirdi va 90 ni qo‘shdi. Birinchi raqamni o‘chirishdan oldin son nechtaga ortgan?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180-170+90=100$.",
+            "incorrect": "Yana bir bor qarang: $180-170+90=100$."
+          },
+          "solution": [
+            "$180-170+90=100$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "yig‘indidan 170 ni ayirib, natijaga 90 ni qo‘shdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-36-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qayiq ikki kishilik. Bitta o‘g‘il bola va bitta qiz eshkak esha oladi. Qizlar qayiqda yolg‘iz ketmaydi. Qayiqni kim yolg‘iz qaytarishi mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Eshkak esha oladigan qiz"
+            },
+            {
+              "id": "o2",
+              "label": "Eshkak esha olmaydigan o‘g‘il bola"
+            },
+            {
+              "id": "o3",
+              "label": "Eshkak esha oladigan o‘g‘il bola"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eshkakchi bola avval bir o‘g‘il bolani o‘tkazib, yolg‘iz qaytadi. Keyin yo‘lovchilarni bittadan o‘tkazib, yana o‘zi qaytishi mumkin.",
+            "incorrect": "Yana bir bor qarang: Eshkakchi bola avval bir o‘g‘il bolani o‘tkazib, yolg‘iz qaytadi. Keyin yo‘lovchilarni bittadan o‘tkazib, yana o‘zi qaytishi mumkin."
+          },
+          "solution": [
+            "Eshkakchi bola avval bir o‘g‘il bolani o‘tkazib, yolg‘iz qaytadi. Keyin yo‘lovchilarni bittadan o‘tkazib, yana o‘zi qaytishi mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Faqat bitta o‘g‘il bola va bitta qiz eshkak esha oladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-36-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "9 litr suvdan 4 litrli bidonni ketma-ket ikki marta to‘ldirdingiz. Chelakda necha litr qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9-4-4=1$.",
+            "incorrect": "Yana bir bor qarang: $9-4-4=1$."
+          },
+          "solution": [
+            "$9-4-4=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "9 litrli chelak va 4 litrli bidon bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-36-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sinfda faqat chalqancha usulda suzadiganlar 17 nafar, faqat brass usulida suzadiganlar 15 nafar, ikkala usulda suzadiganlar 8 nafar. 6 nafari suzishni bilmaydi. Sinfda jami nechta o‘quvchi bor?",
+          "answer": {
+            "type": "number",
+            "value": "46"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Suzishni biladiganlar $17+8+15=40$ nafar. Jami $40+6=46$.",
+            "incorrect": "Yana bir bor qarang: Suzishni biladiganlar $17+8+15=40$ nafar. Jami $40+6=46$."
+          },
+          "solution": [
+            "Suzishni biladiganlar $17+8+15=40$ nafar. Jami $40+6=46$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "Madinaning sinfida necha nafar o‘quvchi borligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "variant_of_book_task": true
+        },
+        {
+          "key": "math-3-p4-36-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "2, 9 va 0 raqamlari bilan, raqamlarni takrorlamay, nechta uch xonali son tuzish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 209, 290, 902 va 920. Birinchi raqam 0 bo‘la olmaydi.",
+            "incorrect": "Yana bir bor qarang: 209, 290, 902 va 920. Birinchi raqam 0 bo‘la olmaydi."
+          },
+          "solution": [
+            "209, 290, 902 va 920. Birinchi raqam 0 bo‘la olmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "2, 9, 0 raqamlaridan nechta turli uch xonali sonlar yasash mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-36-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "2, 9 va 0 raqamlarini takrorlashga ruxsat berilsa, nechta uch xonali son tuzish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi xonaga 2 yoki 9 tushadi. Keyingi har bir xonaga 3 ta raqamdan istalgani tushadi. $2\\times3\\times3=18$.",
+            "incorrect": "Yana bir bor qarang: Birinchi xonaga 2 yoki 9 tushadi. Keyingi har bir xonaga 3 ta raqamdan istalgani tushadi. $2\\times3\\times3=18$."
+          },
+          "solution": [
+            "Birinchi xonaga 2 yoki 9 tushadi. Keyingi har bir xonaga 3 ta raqamdan istalgani tushadi. $2\\times3\\times3=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 102,
+              "quote": "2, 9, 0 raqamlaridan nechta turli uch xonali sonlar yasash mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                102
+              ],
+              "page_text_sha256": [
+                "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            102
+          ],
+          "page_text_sha256": [
+            "ce77fad3c2736f48ef7e30292c7bb2d4c9b1c8fb2acb27005f247168eafb3e08"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

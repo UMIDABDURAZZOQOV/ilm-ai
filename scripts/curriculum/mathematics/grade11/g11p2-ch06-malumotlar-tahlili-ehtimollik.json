@@ -1,0 +1,4109 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 11,
+  "book_id": "math-uz-g11-p2",
+  "chapter": {
+    "id": "math-11-p2-ch06",
+    "order": 6,
+    "title": "Ma’lumotlar tahlili. Ehtimollik"
+  },
+  "lessons": [
+    {
+      "key": "math-11-p2-04-r1",
+      "sequence": 4,
+      "title": "Kombinatorika masalalari",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Variantlarni sanash",
+          "body": "Variantlarga aniq belgi qo‘ying. Ularni alifbo yoki sonlar tartibida yozsangiz, hech bir variant qolib ketmaydi va takrorlanmaydi.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Kombinatsiyalarni harflar yoki raqamlar ketma-ketligi bilan belgilaymiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "4c6e4e60db5aca80548250e76a5453494fc992bb78973f8619b8dc359174ea76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shish va ko‘paytirish",
+          "body": "Bir-biridan ajralgan $m$ va $n$ variantdan bittasini tanlashning $m+n$ usuli bor. Ikki tanlov ketma-ket bajarilsa, har bir birinchi tanlovga ikkinchi tanlovning $n$ usuli mos keladi va jami $mn$ usul bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Qo‘shish qoidasi. Agar A obyekt"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "3814f1ec7570953c83accfe2133031de07a173493680c9b486a35c517556a4e6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rin almashtirish",
+          "body": "$n$ ta turli elementni tartiblash usullari soni $n!=n(n-1)\\cdots 1$. Takrorsiz tanlashda har tanlovdan keyin keyingi o‘rin uchun variantlar soni bittaga kamayadi.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "barcha natural sonlar ko‘paytmasi n! deb belgilanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "21a99476aca8cb34ca5f55aafea3711c496dd331b1d59376a3f0723d1df1650b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bitta mevani tanlash",
+          "problem": "Savatda 5 ta olma va 3 ta nok bor. Bitta mevani necha usulda tanlash mumkin?",
+          "steps": [
+            "Olmani 5 usulda, nokni 3 usulda tanlash mumkin.",
+            "Ikkala guruh alohida: $5+3=8$."
+          ],
+          "answer": "$8$ usul",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Savatdan 1 ta meva tanlashni necha usulda amalga oshirish mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "711dcddf08820f10eaa91af163f0b2aac9d380fddecfa938476688bd3b61efdc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sardor va yordamchi",
+          "problem": "11 nafar futbolchidan sardor va uning yordamchisini necha usulda tayinlash mumkin?",
+          "steps": [
+            "Sardor uchun 11 nomzod bor.",
+            "Har bir tanlovdan so‘ng yordamchi uchun 10 kishi qoladi.",
+            "Usullar soni $11\\cdot10=110$."
+          ],
+          "answer": "$110$ usul",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Futbol jamoasida 11 nafar o‘yinchi bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "ab0602365fa420c76ec97d0d09ad10c04485fee62b78baa2d8e09aabe6c6cd40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-04-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kitob javonida matematikadan 9 ta, chet tilidan 4 ta va ona tilidan 6 ta kitob bor. Bitta kitobni necha usulda tanlash mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "19"
+          },
+          "feedback": {
+            "correct": "$9+4+6=19$.",
+            "incorrect": "Faqat bitta kitob tanlanadi, shuning uchun variantlar sonini qo‘shing."
+          },
+          "solution": [
+            "Faqat bitta kitob tanlanadi, shuning uchun variantlar sonini qo‘shing.",
+            "$9+4+6=19$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Javondan bitta kitobni necha usulda tanlash mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a614866122dd9560a55669deffa564c6fd5a58339f6a6aa623c14d95c730ff89"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-04-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A$ shahardan $B$ shaharga 6 ta, $B$ dan $C$ ga 4 ta yo‘l bor. $A$ dan $B$ orqali $C$ ga necha usulda boriladi?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "$6\\cdot4=24$.",
+            "incorrect": "$A$ dan $B$ gacha tanlovlarning har biriga 4 ta davom mos."
+          },
+          "solution": [
+            "$A$ dan $B$ gacha tanlovlarning har biriga 4 ta davom mos.",
+            "$6\\cdot4=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "A shahardan C shaharga necha usulda borsa bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a614866122dd9560a55669deffa564c6fd5a58339f6a6aa623c14d95c730ff89"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-04-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Do‘konda 7 xil pidjak, 5 xil shim va 4 xil galstuk bor. Har biridan bittadan tanlashning necha usuli bor?",
+          "answer": {
+            "type": "number",
+            "value": "140"
+          },
+          "feedback": {
+            "correct": "$7\\cdot5\\cdot4=140$.",
+            "incorrect": "Uch xil buyum ketma-ket tanlanadi."
+          },
+          "solution": [
+            "Uch xil buyum ketma-ket tanlanadi.",
+            "$7\\cdot5\\cdot4=140$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Pidjak, shim va galstukdan iborat uchlikni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a614866122dd9560a55669deffa564c6fd5a58339f6a6aa623c14d95c730ff89"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-04-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A$ dan $B$ ga 6 ta, $A$ dan $D$ ga 2 ta, $D$ dan $B$ ga 2 ta, $B$ dan $C$ ga 4 ta yo‘l bor. $A$ dan $C$ ga necha yo‘l bor?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "$C$ gacha jami $10\\cdot4=40$ usul.",
+            "incorrect": "$B$ gacha bevosita yoki $D$ orqali $6+2\\cdot2=10$ usul bor."
+          },
+          "solution": [
+            "$B$ gacha bevosita yoki $D$ orqali $6+2\\cdot2=10$ usul bor.",
+            "$C$ gacha jami $10\\cdot4=40$ usul."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "D shahardan B shaharga ham 2 ta yo‘l boradi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a614866122dd9560a55669deffa564c6fd5a58339f6a6aa623c14d95c730ff89"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-04-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Do‘konda 5 xil konvert va 4 xil marka bor. Bir konvert bilan bir markani tanlash uchun qaysi amal ishlatiladi?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5\\cdot4$"
+            },
+            {
+              "id": "o2",
+              "label": "$5+4$"
+            },
+            {
+              "id": "o3",
+              "label": "$5-4$"
+            }
+          ],
+          "feedback": {
+            "correct": "Tanlovlar soni $5\\cdot4=20$.",
+            "incorrect": "Har bir konvertga to‘rtta markadan biri mos keladi."
+          },
+          "solution": [
+            "Har bir konvertga to‘rtta markadan biri mos keladi.",
+            "Tanlovlar soni $5\\cdot4=20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Konvert bilan markani necha usulda sotib olishimiz mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a614866122dd9560a55669deffa564c6fd5a58339f6a6aa623c14d95c730ff89"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-04-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Oltita turli rangli matodan uchta turli rangli gorizontal yo‘lli bayroqni necha usulda tikish mumkin?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$20$"
+            },
+            {
+              "id": "o3",
+              "label": "$216$"
+            },
+            {
+              "id": "o1",
+              "label": "$120$"
+            }
+          ],
+          "feedback": {
+            "correct": "$6\\cdot5\\cdot4=120$.",
+            "incorrect": "Birinchi yo‘l uchun 6, ikkinchisi uchun 5, uchinchisi uchun 4 rang qoladi."
+          },
+          "solution": [
+            "Birinchi yo‘l uchun 6, ikkinchisi uchun 5, uchinchisi uchun 4 rang qoladi.",
+            "$6\\cdot5\\cdot4=120$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "bir xil kenglikdagi gorizontal yo‘lli uchta rangli bayroqni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a614866122dd9560a55669deffa564c6fd5a58339f6a6aa623c14d95c730ff89"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "page_text_sha256": [
+            "4c6e4e60db5aca80548250e76a5453494fc992bb78973f8619b8dc359174ea76",
+            "711dcddf08820f10eaa91af163f0b2aac9d380fddecfa938476688bd3b61efdc",
+            "3814f1ec7570953c83accfe2133031de07a173493680c9b486a35c517556a4e6",
+            "ab0602365fa420c76ec97d0d09ad10c04485fee62b78baa2d8e09aabe6c6cd40",
+            "21a99476aca8cb34ca5f55aafea3711c496dd331b1d59376a3f0723d1df1650b",
+            "a614866122dd9560a55669deffa564c6fd5a58339f6a6aa623c14d95c730ff89"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-05-r1",
+      "sequence": 5,
+      "title": "Nyuton binomi",
+      "xp_reward": 20,
+      "figures": [],
+      "cards": [
+        {
+          "title": "Guruhlashlar",
+          "body": "Tartib muhim bo‘lmasa, $k$ elementni navbat bilan tanlash natijasini $k!$ ga bo‘ling. $C_n^k=\\frac{n!}{k!(n-k)!}$.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "n elementdan k tadan olingan guruhlashlar soni deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "1ddd1c83da5540faec3192883b2470389b3d1826d913a7b758769a4babc06a4a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Binom hadi",
+          "body": "$(a+b)^n$ yoyilmasida $a^{n-k}b^k$ oldidagi koeffitsiyent $C_n^k$. $k$ qiymati 0 dan $n$ gacha o‘zgaradi.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Bu formula Nyuton binomi formulasi deb ataladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "7f03d122c19c13d529e33e4478e8f2bb406c801a21344349658585b781a41618"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Koeffitsiyentlar yig‘indisi",
+          "body": "$a=b=1$ qo‘yilsa, barcha binomial koeffitsiyentlar yig‘indisi $2^n$ ekani kelib chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "binomial koeffitsiyentlar yig‘indisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "7f03d122c19c13d529e33e4478e8f2bb406c801a21344349658585b781a41618"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘pburchak diagonallari",
+          "problem": "Qavariq $n$ burchakning diagonallari soni nechta?",
+          "steps": [
+            "Uchlarni juftlab $C_n^2=\\frac{n(n-1)}{2}$ kesma olamiz.",
+            "Ulardan $n$ tasi tomon. Ayirib, $\\frac{n(n-3)}2$ ni topamiz."
+          ],
+          "answer": "$\\frac{n(n-3)}2$",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Qavariq n- burchakda nechta diagonal bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "82be8aee5ad3dfa6267192cf5e3c39d05b245d12564099b68a078d19450b65a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Duradgorlar tanlovi",
+          "problem": "15 nafar duradgordan 3 nafarini necha usulda tanlash mumkin?",
+          "steps": [
+            "Tartibni hisoblasak, $15\\cdot14\\cdot13$ usul chiqadi.",
+            "Har uchlik $3!=6$ marta sanalgan. Natija $\\frac{15\\cdot14\\cdot13}{6}=455$."
+          ],
+          "answer": "$455$",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "eshiklarini o‘rnatish uchun 3 nafar duradgorni tanlash zarur."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "1ddd1c83da5540faec3192883b2470389b3d1826d913a7b758769a4babc06a4a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-05-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Shaxmat musobaqasida 18 ishtirokchining har biri qolgan har bir ishtirokchi bilan bir martadan o‘ynaydi. Jami nechta o‘yin bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "153"
+          },
+          "feedback": {
+            "correct": "$C_{18}^{2}=\\frac{18\\cdot17}{2}=153$.",
+            "incorrect": "Har bir o‘yin ikkita ishtirokchini tanlashga mos."
+          },
+          "solution": [
+            "Har bir o‘yin ikkita ishtirokchini tanlashga mos.",
+            "$C_{18}^{2}=\\frac{18\\cdot17}{2}=153$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Jami 18 ta ishtirokchi bo‘lsa, nechta o‘yin o‘ynaladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "2781400bf92aa97c494e759dbe39e7e529277de06a23ecd7a21468a54d666105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-05-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "7 ta turli rangli bo‘yoqdan 4 tasini necha usulda tanlash mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "35"
+          },
+          "feedback": {
+            "correct": "Natija $35$ usul.",
+            "incorrect": "Tartib muhim emas. $C_7^4=\\frac{7\\cdot6\\cdot5\\cdot4}{4!}$."
+          },
+          "solution": [
+            "Tartib muhim emas. $C_7^4=\\frac{7\\cdot6\\cdot5\\cdot4}{4!}$.",
+            "Natija $35$ usul."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "7 ta turli rangli bo‘yoqdan 4 tasini necha usulda tanlashimiz mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "2781400bf92aa97c494e759dbe39e7e529277de06a23ecd7a21468a54d666105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-05-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Parallel to‘g‘ri chiziqlarning birida 10, ikkinchisida 11 nuqta bor. Uchlari shu nuqtalarda bo‘lgan nechta to‘rtburchak bor?",
+          "answer": {
+            "type": "number",
+            "value": "2475"
+          },
+          "feedback": {
+            "correct": "$C_{10}^2 C_{11}^2=45\\cdot55=2475$.",
+            "incorrect": "Har chiziqdan ikkita nuqtadan tanlang."
+          },
+          "solution": [
+            "Har chiziqdan ikkita nuqtadan tanlang.",
+            "$C_{10}^2 C_{11}^2=45\\cdot55=2475$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Uchlari bu nuqtalarda bo‘lgan nechta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "2781400bf92aa97c494e759dbe39e7e529277de06a23ecd7a21468a54d666105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-05-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$n$ ta to‘g‘ri chiziq eng ko‘pi bilan nechta nuqtada kesishishi mumkin?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$n(n-1)$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{n(n-3)}2$"
+            },
+            {
+              "id": "o1",
+              "label": "$\\frac{n(n-1)}2$"
+            }
+          ],
+          "feedback": {
+            "correct": "Har bir kesishish bitta juftlikka mos: $C_n^2=\\frac{n(n-1)}2$.",
+            "incorrect": "Eng katta sonni olish uchun parallel chiziqlar va bitta nuqtadan o‘tuvchi uchtaliklar bo‘lmasin."
+          },
+          "solution": [
+            "Eng katta sonni olish uchun parallel chiziqlar va bitta nuqtadan o‘tuvchi uchtaliklar bo‘lmasin.",
+            "Har bir kesishish bitta juftlikka mos: $C_n^2=\\frac{n(n-1)}2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "n ta to‘g‘ri chiziq eng ko‘pi bilan nechta nuqtada kesishishi mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "2781400bf92aa97c494e759dbe39e7e529277de06a23ecd7a21468a54d666105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-05-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "100 elementli to‘plamning 40 elementli va 60 elementli qism to‘plamlari sonini solishtiring.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ikkala son teng."
+            },
+            {
+              "id": "o2",
+              "label": "40 elementli qism to‘plamlar ko‘proq."
+            },
+            {
+              "id": "o3",
+              "label": "60 elementli qism to‘plamlar ko‘proq."
+            }
+          ],
+          "feedback": {
+            "correct": "Shu sababli $C_{100}^{40}=C_{100}^{60}$.",
+            "incorrect": "Har bir 40 elementli qism to‘plamga qolgan 60 ta elementdan iborat to‘ldiruvchi mos keladi."
+          },
+          "solution": [
+            "Har bir 40 elementli qism to‘plamga qolgan 60 ta elementdan iborat to‘ldiruvchi mos keladi.",
+            "Shu sababli $C_{100}^{40}=C_{100}^{60}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "qism to‘plamlari sonini solishtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "2781400bf92aa97c494e759dbe39e7e529277de06a23ecd7a21468a54d666105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-05-r1:q6",
+          "phase": "independent",
+          "kind": "expression",
+          "prompt": "$(a-2)^6$ binom yoyilmasini yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "a^6-12*a^5+60*a^4-160*a^3+240*a^2-192*a+64",
+            "variables": [
+              "a"
+            ]
+          },
+          "feedback": {
+            "correct": "Yoyilma $a^6-12a^5+60a^4-160a^3+240a^2-192a+64$.",
+            "incorrect": "Har bir $a^{6-k}$ oldiga $C_6^k(-2)^k$ ni yozing."
+          },
+          "solution": [
+            "Har bir $a^{6-k}$ oldiga $C_6^k(-2)^k$ ni yozing.",
+            "Yoyilma $a^6-12a^5+60a^4-160a^3+240a^2-192a+64$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "binom yoyilmasini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "2781400bf92aa97c494e759dbe39e7e529277de06a23ecd7a21468a54d666105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            33,
+            34,
+            35,
+            36
+          ],
+          "page_text_sha256": [
+            "82be8aee5ad3dfa6267192cf5e3c39d05b245d12564099b68a078d19450b65a8",
+            "1ddd1c83da5540faec3192883b2470389b3d1826d913a7b758769a4babc06a4a",
+            "7f03d122c19c13d529e33e4478e8f2bb406c801a21344349658585b781a41618",
+            "2781400bf92aa97c494e759dbe39e7e529277de06a23ecd7a21468a54d666105"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-06-r1",
+      "sequence": 6,
+      "title": "Statistik ma’lumotlar. Statistik ma’lumotlarning turli ko‘rinishlari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p038-tanlanma",
+          "kind": "image",
+          "src": "algebra-11-p2/p038-tanlanma.webp",
+          "width": 931,
+          "height": 506
+        },
+        {
+          "id": "p041-chastotalar-poligoni",
+          "kind": "image",
+          "src": "algebra-11-p2/p041-chastotalar-poligoni.webp",
+          "width": 415,
+          "height": 401
+        },
+        {
+          "id": "p041-gistogramma",
+          "kind": "image",
+          "src": "algebra-11-p2/p041-gistogramma.webp",
+          "width": 409,
+          "height": 409
+        },
+        {
+          "id": "p042-xizmat-muddati",
+          "kind": "image",
+          "src": "algebra-11-p2/p042-xizmat-muddati.webp",
+          "width": 698,
+          "height": 368
+        },
+        {
+          "id": "p043-avtomashinalar",
+          "kind": "image",
+          "src": "algebra-11-p2/p043-avtomashinalar.webp",
+          "width": 723,
+          "height": 285
+        },
+        {
+          "id": "p044-kirish-soni",
+          "kind": "image",
+          "src": "algebra-11-p2/p044-kirish-soni.webp",
+          "width": 851,
+          "height": 401
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bosh to‘plam va tanlanma",
+          "body": "Bosh to‘plam barcha o‘rganiladigan obyektlarni qamrab oladi. Tanlanma shu to‘plamdan ajratib olingan obyektlardan iborat.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "O‘rganilishi kerak bo‘lgan barcha obyektlar to‘plami bosh to‘plam deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "effc901bdf02adc5ae06f697be1d640805310fef551160661878eed1f144b911"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sifat va miqdor",
+          "body": "Rang yoki rusum kabi ma’lumotlar kvalitativ, miqdor orqali ifodalangan ma’lumotlar kvantitativ deyiladi.",
+          "figures": [
+            "p038-tanlanma"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "miqdoriy statistik ma‘lumotlar esa kvantitativ"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "4ca309da8bd9ca23781dc0358a203d1c4231d7d0b18a4b92a8be61641728be3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chastota",
+          "body": "Chastota variantaning necha marta kuzatilganini bildiradi. Nisbiy chastotani topish uchun chastotani tanlanma hajmiga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Tanlanmaning har bir elementi varianta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "085d4087e44d1f3342c15b1ba089258805ae712c9dca9e9daf14e5c292980f71"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Poligon va gistogramma",
+          "body": "Chastotalar poligoni varianta va chastotaga mos nuqtalarni tutashtiradi. Gistogramma har bir guruh chastotasini ustun balandligi bilan ko‘rsatadi.",
+          "figures": [
+            "p041-chastotalar-poligoni",
+            "p041-gistogramma",
+            "p042-xizmat-muddati",
+            "p043-avtomashinalar",
+            "p044-kirish-soni"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bunday shakl gistogramma deb nomlanadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "79d961cab2ad60c6455f350a5ec79df82a9a77c65094069a113fe44a76d81bde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Malaka toifasi",
+          "problem": "Toifalar 2, 3, 4, 5, 6. Ishchilar soni mos ravishda 3, 5, 6, 5 va 1. Uchinchi toifa nisbiy chastotasi qancha?",
+          "steps": [
+            "Tanlanma hajmi $3+5+6+5+1=20$.",
+            "Uchinchi toifada 5 ishchi bor, $5:20=0,25$."
+          ],
+          "answer": "$25$%",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "variantaning nisbiy chastotasi esa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "79d961cab2ad60c6455f350a5ec79df82a9a77c65094069a113fe44a76d81bde"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xizmat qilish muddati",
+          "problem": "50 ta asbobdan 16 tasi 800–1000 kun xizmat qiladi. Bu oraliqning nisbiy chastotasi qancha?",
+          "steps": [
+            "Chastota 16, tanlanma hajmi 50.",
+            "$16:50=0,32$."
+          ],
+          "answer": "$32$%",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ishlab chiqarilayotgan elektr asboblarning xizmat qilish muddatini o‘rganish uchun 50 ta mahsulot tanlab olindi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "cb60d252dc2d529e482e6116e526137b08f97cfa89285a3cdc8fa51e74c5f99a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-06-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hududdagi 1 320 nafar qizdan 145 nafari sport bilan shug‘ullangan. Qaysi to‘plam tanlanma?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "So‘rovda qatnashgan 1 320 nafar qiz"
+            },
+            {
+              "id": "o2",
+              "label": "Hududdagi barcha qizlar"
+            },
+            {
+              "id": "o3",
+              "label": "Sport bilan shug‘ullangan 145 nafar qiz"
+            }
+          ],
+          "feedback": {
+            "correct": "Bu yerda kuzatilganlar 1 320 nafar.",
+            "incorrect": "Tanlanma kuzatish uchun ajratilgan barcha kishilarni qamrab oladi."
+          },
+          "solution": [
+            "Tanlanma kuzatish uchun ajratilgan barcha kishilarni qamrab oladi.",
+            "Bu yerda kuzatilganlar 1 320 nafar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Tasodifan olingan 1 320 nafar qizdan 145 nafari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "085d4087e44d1f3342c15b1ba089258805ae712c9dca9e9daf14e5c292980f71"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-06-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Gollar soni 2, 0, 1, 4, 0, 1, 2, 1, 1, 0, 3, 1, 3, 0, 1, 1, 6, 2, 1, 3, 1, 2, 0, 2. Bitta gol qo‘yilgan o‘yinlar soni nechta?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "1 jami 9 marta uchraydi.",
+            "incorrect": "Qatordagi har bir 1 bitta shunday o‘yinni anglatadi."
+          },
+          "solution": [
+            "Qatordagi har bir 1 bitta shunday o‘yinni anglatadi.",
+            "1 jami 9 marta uchraydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Maktab futbol jamoasining har o‘yinda kiritgan gollari quyidagicha:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "71981e221b2b0374d02411a90f8708d629d1f65e2f812398f4fc0ce432a38f87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-06-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "30 kundagi yo‘lovchilar soni 17, 25, 32, 19, 54, 30, 22, 15, 38, 8, 21, 29, 37, 25, 42, 35, 19, 31, 26, 7, 22, 11, 27, 44, 24, 22, 32, 18, 40, 29. Necha kuni 10 nafardan kamroq yo‘lovchi chiqqan?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "Faqat 8 va 7 shu oraliqda: 2 kun.",
+            "incorrect": "$0$ dan $9$ gacha bo‘lgan qiymatlarni ajrating."
+          },
+          "solution": [
+            "$0$ dan $9$ gacha bo‘lgan qiymatlarni ajrating.",
+            "Faqat 8 va 7 shu oraliqda: 2 kun."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Necha kunda avtobusga 10 nafardan kamroq yo‘lovchi chiqqan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "a77eb858f79a648e7cb980f5ca1bd26d7300d1fc5db37fc5d6504fdca7445820"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-06-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yo‘lovchilar soni 17, 25, 32, 19, 54, 30, 22, 15, 38, 8, 21, 29, 37, 25, 42, 35, 19, 31, 26, 7, 22, 11, 27, 44, 24, 22, 32, 18, 40, 29. Necha foiz kuni 30 nafardan ko‘p yo‘lovchi chiqqan?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$30$%"
+            },
+            {
+              "id": "o3",
+              "label": "$36\\frac23$%"
+            },
+            {
+              "id": "o1",
+              "label": "$33\\frac13$%"
+            }
+          ],
+          "feedback": {
+            "correct": "$\\frac{10}{30}=\\frac13$, ya’ni $33\\frac13$%.",
+            "incorrect": "30 dan qat’iy katta qiymatlar 10 ta."
+          },
+          "solution": [
+            "30 dan qat’iy katta qiymatlar 10 ta.",
+            "$\\frac{10}{30}=\\frac13$, ya’ni $33\\frac13$%."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "30 nafardan ko‘proq yo‘lovchi chiqqan kunlar necha foiz?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "a77eb858f79a648e7cb980f5ca1bd26d7300d1fc5db37fc5d6504fdca7445820"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-06-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri javoblar soni 5, 7, 6, 4, 6, 5, 6, 7, 5, 8, 7, 6, 9, 8, 7, 6, 6, 9, 6, 7, 6, 4, 7, 5, 8, 7, 6, 8, 7, 8, 5, 6, 9, 7. Qaysi varianta eng ko‘p uchradi?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "6 soni 10 marta, 7 soni esa 9 marta uchraydi. Eng katta chastota 6 ga tegishli.",
+            "incorrect": "Har xil qiymat necha marta uchraganini sanang."
+          },
+          "solution": [
+            "Har xil qiymat necha marta uchraganini sanang.",
+            "6 soni 10 marta, 7 soni esa 9 marta uchraydi. Eng katta chastota 6 ga tegishli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "10 ta savoldan iborat test nazoratida o‘quvchilar to‘g‘ri yechgan testlar soni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "71981e221b2b0374d02411a90f8708d629d1f65e2f812398f4fc0ce432a38f87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            37,
+            38,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "page_text_sha256": [
+            "effc901bdf02adc5ae06f697be1d640805310fef551160661878eed1f144b911",
+            "4ca309da8bd9ca23781dc0358a203d1c4231d7d0b18a4b92a8be61641728be3e",
+            "085d4087e44d1f3342c15b1ba089258805ae712c9dca9e9daf14e5c292980f71",
+            "79d961cab2ad60c6455f350a5ec79df82a9a77c65094069a113fe44a76d81bde",
+            "cb60d252dc2d529e482e6116e526137b08f97cfa89285a3cdc8fa51e74c5f99a",
+            "71981e221b2b0374d02411a90f8708d629d1f65e2f812398f4fc0ce432a38f87",
+            "a77eb858f79a648e7cb980f5ca1bd26d7300d1fc5db37fc5d6504fdca7445820"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-07-r2",
+      "sequence": 7,
+      "title": "O‘rta qiymat, moda va mediana. Chetlanish, standart chetlanish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p053-yugurish",
+          "kind": "image",
+          "src": "algebra-11-p2/p053-yugurish.webp",
+          "width": 731,
+          "height": 396
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘rta qiymat",
+          "body": "Qatordagi barcha qiymatlarni qo‘shib, natijani qiymatlar soniga bo‘ling. Chastota berilgan bo‘lsa, har bir qiymatni uning chastotasiga ko‘paytirib qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "o‘rta qiymat, moda va mediana."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "8df765fce594280a9018cf6194ab61da714d5538011691af15bdf8570201135d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p053-yugurish"
+        },
+        {
+          "title": "Moda va mediana",
+          "body": "Moda eng ko‘p uchragan qiymat. Medianani topish uchun qatorni tartiblang va o‘rtadagi qiymatni oling. Ikki o‘rta had bo‘lsa, ularning o‘rta arifmetigini hisoblang.",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "ma‘lumotlar qatorining modasi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "e7044af2afc86be4af80d1e3ccdcf4a6bea2d17cddcdd032ea8f16d9c7eaa907"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Standart chetlanish",
+          "body": "Har bir qiymatdan o‘rta qiymatni ayiring. Farqlarni kvadratga ko‘taring, ularning o‘rta qiymatini toping va kvadrat ildiz oling.",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "standart chetlanishdan foydalaniladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "6202d325bd773a4dd2b9e3a728ab5e622290b4d2060ec2e6b7ee970c69d6e180"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki modali qator",
+          "problem": "3, 6, 5, 6, 4, 5, 5, 6, 7 qatorning o‘rta qiymati, modasi va medianasini toping.",
+          "steps": [
+            "Jami $47$, qiymatlar soni 9. O‘rta qiymat $\\frac{47}{9}$.",
+            "5 va 6 uch martadan uchraydi.",
+            "Tartiblangan qatorda beshinchi qiymat 5."
+          ],
+          "answer": "O‘rta qiymat $\\frac{47}{9}$, modalar 5 va 6, mediana 5.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Statistik ma‘lumotlar qatorining o‘rta qiymatini, modasini va medianasini toping:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "9cab3f653948f3c1d792887595bdb6f76ad56575eb3f0069f27a5fe7faba4bd2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chastotalar va standart chetlanish",
+          "problem": "1, 2, 3, 4 qiymatlarining chastotalari 20, 15, 10, 5. Standart chetlanishni toping.",
+          "steps": [
+            "Tanlanma hajmi 50 va tortilgan yig‘indi 100. O‘rta qiymat 2.",
+            "Kvadrat chetlanishlarning tortilgan yig‘indisi $20+0+10+20=50$.",
+            "$s=\\sqrt{\\frac{50}{50}}=1$."
+          ],
+          "answer": "$1$",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Standart chetlanishni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "2600f62c55dd2aee7eadcc2db40590b6bfbcfcf43755e046bcbc8893f0393006"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-07-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Olim yegan olmalar soni 2, 3, 1, 1, 0, 0, 4, 3, 0, 1, 2, 3, 2, 1, 4. Qatorning modasini toping.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1$"
+            },
+            {
+              "id": "o2",
+              "label": "$2$"
+            },
+            {
+              "id": "o3",
+              "label": "$3$"
+            }
+          ],
+          "feedback": {
+            "correct": "1 to‘rt marta uchraydi, boshqa har bir qiymat kamroq uchraydi.",
+            "incorrect": "Har bir qiymatning takrorlanishini sanang."
+          },
+          "solution": [
+            "Har bir qiymatning takrorlanishini sanang.",
+            "1 to‘rt marta uchraydi, boshqa har bir qiymat kamroq uchraydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Olim 15 kun davomida har kuni necha dona olma yeganini yozib bordi:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b600199a1cf19465a5971e99662781ee279eefcdca784943111c3c650a3716ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-07-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "2, 3, 1, 1, 0, 0, 4, 3, 0, 1, 2, 3, 2, 1, 4 qatorning medianasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "15 qiymatdan sakkizinchisi mediana bo‘ladi. U 2 ga teng.",
+            "incorrect": "Qiymatlarni kichikdan kattaga tartiblang."
+          },
+          "solution": [
+            "Qiymatlarni kichikdan kattaga tartiblang.",
+            "15 qiymatdan sakkizinchisi mediana bo‘ladi. U 2 ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Shu qatorning: a) moda; b) o‘rta qiymat; c) medianasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b600199a1cf19465a5971e99662781ee279eefcdca784943111c3c650a3716ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-07-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jamoa to‘rtta o‘yinda 43, 55, 41 va 37 ochko oldi. Bir o‘yinda o‘rtacha necha ochko olgan?",
+          "answer": {
+            "type": "number",
+            "value": "44"
+          },
+          "feedback": {
+            "correct": "$176:4=44$.",
+            "incorrect": "Ochkolarning yig‘indisi $43+55+41+37=176$."
+          },
+          "solution": [
+            "Ochkolarning yig‘indisi $43+55+41+37=176$.",
+            "$176:4=44$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Shu to‘rt o‘yinda savatga o‘rtacha necha ochkoli to‘p tushirildi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b600199a1cf19465a5971e99662781ee279eefcdca784943111c3c650a3716ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-07-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jamoa birinchi to‘rt o‘yinda 43, 55, 41 va 37, beshinchi o‘yinda 25 ochko oldi. Beshta o‘yinda o‘rtacha nechta ochko olgan?",
+          "answer": {
+            "type": "number",
+            "value": "201/5"
+          },
+          "feedback": {
+            "correct": "$201:5=40,2$.",
+            "incorrect": "Jami ochko $176+25=201$."
+          },
+          "solution": [
+            "Jami ochko $176+25=201$.",
+            "$201:5=40,2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "besh o‘yinda o‘rtacha ochkolar soni nechaga teng bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b600199a1cf19465a5971e99662781ee279eefcdca784943111c3c650a3716ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-07-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Test ballari 0–9, 10–19, 20–29, 30–39, 40–49 oraliqlarida. Chastotalar 2, 5, 7, 27, 9. Oraliq o‘rtalari orqali o‘rtacha ballni baholang.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$31,7$"
+            },
+            {
+              "id": "o2",
+              "label": "$24,5$"
+            },
+            {
+              "id": "o3",
+              "label": "$34,5$"
+            }
+          ],
+          "feedback": {
+            "correct": "Tortilgan yig‘indi 1585. $1585:50=31,7$.",
+            "incorrect": "Oraliq o‘rtalari 4,5; 14,5; 24,5; 34,5; 44,5."
+          },
+          "solution": [
+            "Oraliq o‘rtalari 4,5; 14,5; 24,5; 34,5; 44,5.",
+            "Tortilgan yig‘indi 1585. $1585:50=31,7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "O‘rtacha natijani taqriban aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "92075a3bb0ec58b39c8314b235a576c3375f75dced2280c2cb7ea73bb4b698f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-07-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Oiladagi bolalar soni 1, 2, 3, 4, 5 va 6. Chastotalar mos ravishda 5, 28, 15, 8, 2, 1. Medianani toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "1 yoki 2 bolali oilalar dastlabki 33 ta o‘rinni egallaydi. 30-o‘rinda 2 turadi.",
+            "incorrect": "59 oiladan tartib bo‘yicha 30-oila qiymati mediana."
+          },
+          "solution": [
+            "59 oiladan tartib bo‘yicha 30-oila qiymati mediana.",
+            "1 yoki 2 bolali oilalar dastlabki 33 ta o‘rinni egallaydi. 30-o‘rinda 2 turadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "Samandarga modani, medianani va o‘rta qiymatni topishga yordam bering."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "92075a3bb0ec58b39c8314b235a576c3375f75dced2280c2cb7ea73bb4b698f6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-07-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Oilalardagi bolalar soni 0, 1, 2, 3, 4, 5, 6, 7. Mos chastotalar 14, 18, 13, 5, 3, 2, 2, 1. O‘rta qiymatni toping.",
+          "answer": {
+            "type": "number",
+            "value": "50/29"
+          },
+          "feedback": {
+            "correct": "$\\frac{100}{58}=\\frac{50}{29}$.",
+            "incorrect": "Oilalar soni 58. Har bir qiymatni chastotaga ko‘paytirib, natijalarni qo‘shsak 100 chiqadi."
+          },
+          "solution": [
+            "Oilalar soni 58. Har bir qiymatni chastotaga ko‘paytirib, natijalarni qo‘shsak 100 chiqadi.",
+            "$\\frac{100}{58}=\\frac{50}{29}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Ma‘lumotlar qatorining o‘rta qiymatini va standart chetlanishni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "4bcf67db82f5516aba1d592429c58e5c0e2fad5a5ad0bb413ba71b126b1464ca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            45,
+            46,
+            47,
+            48,
+            52,
+            54,
+            55,
+            56
+          ],
+          "page_text_sha256": [
+            "8df765fce594280a9018cf6194ab61da714d5538011691af15bdf8570201135d",
+            "e7044af2afc86be4af80d1e3ccdcf4a6bea2d17cddcdd032ea8f16d9c7eaa907",
+            "9cab3f653948f3c1d792887595bdb6f76ad56575eb3f0069f27a5fe7faba4bd2",
+            "b600199a1cf19465a5971e99662781ee279eefcdca784943111c3c650a3716ac",
+            "92075a3bb0ec58b39c8314b235a576c3375f75dced2280c2cb7ea73bb4b698f6",
+            "6202d325bd773a4dd2b9e3a728ab5e622290b4d2060ec2e6b7ee970c69d6e180",
+            "2600f62c55dd2aee7eadcc2db40590b6bfbcfcf43755e046bcbc8893f0393006",
+            "4bcf67db82f5516aba1d592429c58e5c0e2fad5a5ad0bb413ba71b126b1464ca"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-08-r1",
+      "sequence": 8,
+      "title": "Ikkita tur ma’lumotlar o‘rtasidagi bog‘liqlikni tadqiq qilish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p057-boy-va-vazn",
+          "kind": "image",
+          "src": "algebra-11-p2/p057-boy-va-vazn.webp",
+          "width": 596,
+          "height": 340
+        },
+        {
+          "id": "p058-poyga",
+          "kind": "image",
+          "src": "algebra-11-p2/p058-poyga.webp",
+          "width": 890,
+          "height": 395
+        },
+        {
+          "id": "p059-gaz-bosimi",
+          "kind": "image",
+          "src": "algebra-11-p2/p059-gaz-bosimi.webp",
+          "width": 823,
+          "height": 384
+        },
+        {
+          "id": "p059-yosh-va-uzunlik",
+          "kind": "image",
+          "src": "algebra-11-p2/p059-yosh-va-uzunlik.webp",
+          "width": 639,
+          "height": 439
+        },
+        {
+          "id": "p061-boglanish-yonalishi",
+          "kind": "image",
+          "src": "algebra-11-p2/p061-boglanish-yonalishi.webp",
+          "width": 417,
+          "height": 646
+        },
+        {
+          "id": "p061-boglanish-shakli",
+          "kind": "image",
+          "src": "algebra-11-p2/p061-boglanish-shakli.webp",
+          "width": 1051,
+          "height": 290
+        },
+        {
+          "id": "p062-boglanish-kuchi",
+          "kind": "image",
+          "src": "algebra-11-p2/p062-boglanish-kuchi.webp",
+          "width": 1117,
+          "height": 518
+        },
+        {
+          "id": "p062-sochilish-mashqlari",
+          "kind": "image",
+          "src": "algebra-11-p2/p062-sochilish-mashqlari.webp",
+          "width": 1132,
+          "height": 476
+        },
+        {
+          "id": "p063-baholar-sochilishi",
+          "kind": "image",
+          "src": "algebra-11-p2/p063-baholar-sochilishi.webp",
+          "width": 695,
+          "height": 374
+        },
+        {
+          "id": "p064-musbat-va-manfiy",
+          "kind": "image",
+          "src": "algebra-11-p2/p064-musbat-va-manfiy.webp",
+          "width": 178,
+          "height": 782
+        },
+        {
+          "id": "p064-teng-korrelyatsiya",
+          "kind": "image",
+          "src": "algebra-11-p2/p064-teng-korrelyatsiya.webp",
+          "width": 198,
+          "height": 782
+        },
+        {
+          "id": "p065-elektron-jadval",
+          "kind": "image",
+          "src": "algebra-11-p2/p065-elektron-jadval.webp",
+          "width": 1012,
+          "height": 540
+        },
+        {
+          "id": "p066-oltita-sochilish",
+          "kind": "image",
+          "src": "algebra-11-p2/p066-oltita-sochilish.webp",
+          "width": 1103,
+          "height": 571
+        },
+        {
+          "id": "p066-korrelyatsiya-mashqlari",
+          "kind": "image",
+          "src": "algebra-11-p2/p066-korrelyatsiya-mashqlari.webp",
+          "width": 1109,
+          "height": 265
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sochilish diagrammasi",
+          "body": "Har kuzatuv uchun birinchi belgini abssissa, ikkinchi belgini ordinata qilib, koordinata tekisligiga bitta nuqta qo‘ying.",
+          "figures": [
+            "p057-boy-va-vazn",
+            "p058-poyga",
+            "p059-gaz-bosimi",
+            "p059-yosh-va-uzunlik"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Hosil bo‘lgan diagramma sochilish diagrammasi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "4ca085671c10cf290d50995166212dc00c24bd66aaaa56c86b5c6fc6d75d4ca5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yo‘nalish va shakl",
+          "body": "Birinchi belgi o‘sganda ikkinchi belgi ko‘pincha o‘ssa, bog‘lanish musbat. U kamaysa, bog‘lanish manfiy. Nuqtalarning to‘g‘ri chiziqqa yaqinligi chiziqlilikni ko‘rsatadi.",
+          "figures": [
+            "p061-boglanish-yonalishi",
+            "p061-boglanish-shakli",
+            "p062-boglanish-kuchi",
+            "p062-sochilish-mashqlari",
+            "p063-baholar-sochilishi"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Bog‘lanishning yo‘nalishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "ba98b60aac56ede8786ae759fd547bb4bf686cb52af5205870cc7714fad5dc5c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Korrelyatsiya koeffitsiyenti",
+          "body": "$r$ qiymati $[-1;1]$ da. Uni topish uchun juft chetlanishlar ko‘paytmalari yig‘indisini har ikki qatordagi kvadrat chetlanishlar yig‘indilari ko‘paytmasining ildiziga bo‘ling.",
+          "figures": [
+            "p064-musbat-va-manfiy",
+            "p064-teng-korrelyatsiya",
+            "p065-elektron-jadval",
+            "p066-oltita-sochilish",
+            "p066-korrelyatsiya-mashqlari"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "korrelyatsiya koeffitsiyenti (ing. correlation – bog‘lanish) tushunchasidan foydalaniladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "a3dd4e0a3b77407c04d0f156347112f8c273b3a815862a5b105691a660921519"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "O‘g‘it va o‘sish",
+          "problem": "O‘g‘it miqdori 1, 2, 4, 5 g. Mos o‘sish 3, 3, 6, 8 mm. Chiziqli bog‘lanishni tekshiring.",
+          "steps": [
+            "O‘rta qiymatlar 3 va 5. Juft chetlanishlar ko‘paytmalari yig‘indisi 13.",
+            "Kvadrat chetlanishlar yig‘indilari 10 va 18. $r=\\frac{13}{\\sqrt{180}}\\approx0,969$."
+          ],
+          "answer": "Kuchli musbat bog‘lanish.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Olingan ikki tur ma‘lumotlar orasidagi bog‘lanishni tadqiq qiling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "06fca1cdf862dda46736bd8116d71fa65bb26df2a792f974bbd3125d90b6e6eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tortilgan o‘rtacha maosh",
+          "problem": "Beshta firmada maoshlar 1000, 1500, 2000, 2500, 3000 ming so‘m. Mos ravishda 60, 35, 20, 20, 15 kishi ishdan bo‘shagan. Ularning o‘rtacha maoshini toping.",
+          "steps": [
+            "Jami $60+35+20+20+15=150$ kishi.",
+            "Maoshlarni xodimlar soniga ko‘paytirib qo‘shsak, 247 500 chiqadi.",
+            "$247500:150=1650$ ming so‘m."
+          ],
+          "answer": "1650 ming so‘m.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Bir yil davomida ishdan bo‘shagan xodimlarning o‘rtacha maoshi qancha bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0e459fa95666455181020e9cecc4890a012335ca403b47746f6776c2d9138b62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$(1;2)$, $(2;2)$, $(3;2)$, $(3;4)$, $(4;5)$, $(5;6)$, $(4;3)$, $(4;4)$, $(6;6)$ nuqtalari qanday umumiy yo‘nalishni ko‘rsatadi?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "Musbat bog‘lanish"
+            },
+            {
+              "id": "o2",
+              "label": "Manfiy bog‘lanish"
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘nalish ko‘rinmaydi"
+            }
+          ],
+          "feedback": {
+            "correct": "O‘ngga siljigan sari yuqoriroq qiymatlar uchraydi.",
+            "incorrect": "Chap tomondagi nuqtalarda ikkinchi qiymatlar asosan kichik."
+          },
+          "solution": [
+            "Chap tomondagi nuqtalarda ikkinchi qiymatlar asosan kichik.",
+            "O‘ngga siljigan sari yuqoriroq qiymatlar uchraydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Birinchi koordinata o‘sganda, ikkinchi koordinata ham o‘sadi, degan umumiy xulosaga kela olamizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "1fc2b8328d704502f46b4afafca24d8ebfff8a0a71340c91293df1ad314b7134"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-08-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Besh bolaning yoshlari 2, 5, 7, 5, 8, shifokor tashriflari 10, 6, 5, 4, 3. Korrelyatsiya koeffitsiyentini mingdan birgacha yaxlitlab yozing.",
+          "answer": {
+            "type": "number",
+            "value": "-223/250"
+          },
+          "feedback": {
+            "correct": "$r=\\frac{-22,2}{\\sqrt{21,2\\cdot29,2}}\\approx-0,892$.",
+            "incorrect": "O‘rtacha yosh 5,4, tashriflar o‘rtachasi 5,6. Juft ko‘paytmalar yig‘indisi $-22,2$."
+          },
+          "solution": [
+            "O‘rtacha yosh 5,4, tashriflar o‘rtachasi 5,6. Juft ko‘paytmalar yig‘indisi $-22,2$.",
+            "$r=\\frac{-22,2}{\\sqrt{21,2\\cdot29,2}}\\approx-0,892$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Korrelyatsiya koeffitsiyentini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "6228c5031666aa093a6b17f2477988596aa91a55b079bbcd87a526d704fe6377"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-08-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Maoshlar (ming so‘m) 1000, 1500, 2000, 2500, 3000, ishdan bo‘shaganlar soni 60, 35, 20, 20, 15. Korrelyatsiya koeffitsiyentini mingdan birgacha yaxlitlang.",
+          "answer": {
+            "type": "number",
+            "value": "-113/125"
+          },
+          "feedback": {
+            "correct": "$r=\\frac{-52500}{\\sqrt{2500000\\cdot1350}}\\approx-0,904$.",
+            "incorrect": "O‘rta qiymatlar 2000 va 30. Juft chetlanishlar ko‘paytmalari yig‘indisi $-52500$."
+          },
+          "solution": [
+            "O‘rta qiymatlar 2000 va 30. Juft chetlanishlar ko‘paytmalari yig‘indisi $-52500$.",
+            "$r=\\frac{-52500}{\\sqrt{2500000\\cdot1350}}\\approx-0,904$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "X va Y ma‘lumotlar qatorlari orasidagi bog‘lanishni tahlil qiling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0e459fa95666455181020e9cecc4890a012335ca403b47746f6776c2d9138b62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-08-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sakrash (cm) 180, 194, 190, 215, 210, 170, 175, 202, 205, 195, 205, 200, 190, 186. Yugurish vaqti (s) 10,8; 10,2; 10,6; 9,5; 10,2; 11,0; 11,6; 10,4; 10,0; 11,0; 9,8; 10,6; 10,8; 10,7. Bog‘lanish qaysi tomonga yo‘nalgan?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "Musbat bog‘lanish"
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘nalish ko‘rinmaydi"
+            },
+            {
+              "id": "o1",
+              "label": "Manfiy bog‘lanish"
+            }
+          ],
+          "feedback": {
+            "correct": "Birinchi belgi ortganda ikkinchisi ko‘pincha kamayadi.",
+            "incorrect": "Uzoqroqqa sakraganlar odatda yugurishga kamroq vaqt sarflagan."
+          },
+          "solution": [
+            "Uzoqroqqa sakraganlar odatda yugurishga kamroq vaqt sarflagan.",
+            "Birinchi belgi ortganda ikkinchisi ko‘pincha kamayadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Uzunlikka sakrash hamda 60 m masofaga yugurish orasida qandaydir bog‘lanish bormi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "1fc2b8328d704502f46b4afafca24d8ebfff8a0a71340c91293df1ad314b7134"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-08-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Beshta firmada maoshlar 1000, 1500, 2000, 2500, 3000 ming so‘m, ishdan bo‘shaganlar 60, 35, 20, 20, 15 nafar. Ishdan bo‘shagan xodimlarning o‘rtacha maoshi necha ming so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "1650"
+          },
+          "feedback": {
+            "correct": "$247500:150=1650$.",
+            "incorrect": "Maoshlarning tortilgan yig‘indisi 247 500, xodimlar soni 150."
+          },
+          "solution": [
+            "Maoshlarning tortilgan yig‘indisi 247 500, xodimlar soni 150.",
+            "$247500:150=1650$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Bir yil davomida ishdan bo‘shagan xodimlarning o‘rtacha maoshi qancha bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0e459fa95666455181020e9cecc4890a012335ca403b47746f6776c2d9138b62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            57,
+            60,
+            61,
+            63,
+            64,
+            66,
+            67
+          ],
+          "page_text_sha256": [
+            "4ca085671c10cf290d50995166212dc00c24bd66aaaa56c86b5c6fc6d75d4ca5",
+            "1fc2b8328d704502f46b4afafca24d8ebfff8a0a71340c91293df1ad314b7134",
+            "ba98b60aac56ede8786ae759fd547bb4bf686cb52af5205870cc7714fad5dc5c",
+            "a3dd4e0a3b77407c04d0f156347112f8c273b3a815862a5b105691a660921519",
+            "06fca1cdf862dda46736bd8116d71fa65bb26df2a792f974bbd3125d90b6e6eb",
+            "6228c5031666aa093a6b17f2477988596aa91a55b079bbcd87a526d704fe6377",
+            "0e459fa95666455181020e9cecc4890a012335ca403b47746f6776c2d9138b62"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-09-r1",
+      "sequence": 9,
+      "title": "Tasodifiy hodisalar va ularning ehtimolligi haqida tushuncha",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p077-oktaedr",
+          "kind": "image",
+          "src": "algebra-11-p2/p077-oktaedr.webp",
+          "width": 304,
+          "height": 281
+        },
+        {
+          "id": "p077-gugurt-qutilari",
+          "kind": "image",
+          "src": "algebra-11-p2/p077-gugurt-qutilari.webp",
+          "width": 618,
+          "height": 212
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tajriba va natija",
+          "body": "Kubni tashlash yoki idishdan bir shar olish tajribadir. Kuzatiladigan hodisa ba’zan ro‘y berishi, ba’zan ro‘y bermasligi mumkin.",
+          "figures": [
+            "p077-oktaedr",
+            "p077-gugurt-qutilari"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "kubning yuqori yog‘ida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "d83c38b28dcfd1c4a23128168db3e54959b68fce1e449e8a22fc447813dbee8a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Klassik ehtimollik",
+          "body": "$n$ ta natija teng imkoniyatli va $k$ tasi $A$ ga qulay bo‘lsa, $P(A)=\\frac{k}{n}$. Muqarrar hodisa ehtimolligi 1, mumkin bo‘lmagan hodisaniki 0.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Bu formula ehtimollikning klassik ta‘rifi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "e120d2f1c4eefd0a273803a4ae81a352e7cf0fc942e1850a1c934d6263f0db71"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Statistik ehtimollik",
+          "body": "Hodisa $n$ tajribadan $\\mu$ tasida ro‘y bersa, nisbiy chastota $\\frac{\\mu}{n}$ ga teng. Tajribalar ko‘p marta takrorlanganda bu nisbat ehtimollikni baholash uchun ishlatiladi.",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "Bunday usulda aniqlangan ehtimollikni statistik ehtimollik deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "ecd3612d84907b64d4756fd737d2576ddd619ae6f5928a2368a6c447849d431c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Oq shar",
+          "problem": "10 shardan 1 tasi qora, 9 tasi oq. Tavakkaliga olingan sharning oq bo‘lish ehtimolligini toping.",
+          "steps": [
+            "Teng imkoniyatli natijalar soni 10.",
+            "Oq sharga mos natijalar soni 9."
+          ],
+          "answer": "$\\frac9{10}$",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Idishda 10 ta shar bo‘lib, uning 1 tasi qora, 9 tasi oq rangda."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "b1185cadf679ed6a2e42cd7a774fde633442d0e0031a32b2c706f5296396669d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gerbning nisbiy chastotasi",
+          "problem": "Byuffon tajribasida 4040 tashlashdan 2048 tasida gerb tushgan. Nisbiy chastotani toping.",
+          "steps": [
+            "Gerb tushishlari sonini barcha tashlashlar soniga bo‘ling.",
+            "$\\frac{2048}{4040}\\approx0,5069$."
+          ],
+          "answer": "$0,5069$",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Tajriba o‘tkazuvchilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "bfe44528a5545c3cc16b5281a6dd9f5faeb120276d2404a86acf4180f6a3f50d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Payshanbadan keyin juma kelishi qanday hodisa?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "Muqarrar"
+            },
+            {
+              "id": "o2",
+              "label": "Tasodifiy"
+            },
+            {
+              "id": "o3",
+              "label": "Mumkin bo‘lmagan"
+            }
+          ],
+          "feedback": {
+            "correct": "Payshanbadan so‘ng juma kelishi muqarrar.",
+            "incorrect": "Hafta kunlari qat’iy tartibda keladi."
+          },
+          "solution": [
+            "Hafta kunlari qat’iy tartibda keladi.",
+            "Payshanbadan so‘ng juma kelishi muqarrar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "payshanbadan so‘ng juma keladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "07bd22470066194d2a427034ccad1c2ee48bf3330071d5567134e559a47d342d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-09-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1000 ta mahsulotdan 20 tasi yaroqsiz. Tasodifiy olingan mahsulotning yaroqsiz bo‘lish ehtimolligi necha foiz?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "Foizlarda bu 2%.",
+            "incorrect": "$P=\\frac{20}{1000}=0,02$."
+          },
+          "solution": [
+            "$P=\\frac{20}{1000}=0,02$.",
+            "Foizlarda bu 2%."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "1000 ta mahsulotdan 20 tasi yaroqsiz."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "61077342859cde100e0bae6928dd31f155c3faca6e56a8559afe718fcd1f9ff3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-09-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Savatda 30 ta qizil olma va 20 ta nok bor. Tasodifiy mevaning nok bo‘lish ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2/5"
+          },
+          "feedback": {
+            "correct": "Nokka mos 20 ta natija bor. $P=\\frac{20}{50}=\\frac25$.",
+            "incorrect": "Tanlovlar soni $30+20=50$."
+          },
+          "solution": [
+            "Tanlovlar soni $30+20=50$.",
+            "Nokka mos 20 ta natija bor. $P=\\frac{20}{50}=\\frac25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Savatdan tavakkaliga bir dona meva olindi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "61077342859cde100e0bae6928dd31f155c3faca6e56a8559afe718fcd1f9ff3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikkita teng imkoniyatli kub tashlandi. Raqamlar yig‘indisi 7 bo‘lishining ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/6"
+          },
+          "feedback": {
+            "correct": "Yig‘indisi 7 bo‘lgan juftliklar 6 ta. $6:36=1/6$.",
+            "incorrect": "Jami $6·6=36$ ta tartiblangan juftlik."
+          },
+          "solution": [
+            "Jami $6·6=36$ ta tartiblangan juftlik.",
+            "Yig‘indisi 7 bo‘lgan juftliklar 6 ta. $6:36=1/6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "yoqlaridagi raqamlar yig‘indisining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "61077342859cde100e0bae6928dd31f155c3faca6e56a8559afe718fcd1f9ff3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-09-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Idishda 10 ko‘k, 25 yashil va 15 qora qalam bor. Kamida bitta ko‘k qalam chiqishi uchun eng kamida nechta qalam olish kerak?",
+          "answer": {
+            "type": "number",
+            "value": "41"
+          },
+          "feedback": {
+            "correct": "Ko‘k bo‘lmaganlari $25+15=40$ ta. 41-qalam albatta ko‘k.",
+            "incorrect": "Eng noqulay holatda avval barcha yashil va qora qalamlar olinadi."
+          },
+          "solution": [
+            "Eng noqulay holatda avval barcha yashil va qora qalamlar olinadi.",
+            "Ko‘k bo‘lmaganlari $25+15=40$ ta. 41-qalam albatta ko‘k."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "eng kam deganda idish dan bir yo‘la nechta qalam olish kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "61077342859cde100e0bae6928dd31f155c3faca6e56a8559afe718fcd1f9ff3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-09-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hamidulla 50 variantdan 5 tasini yechishni bilmaydi. Tasodifan berilgan variantni yechishni bilishi ehtimolligi qancha?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$10$%"
+            },
+            {
+              "id": "o3",
+              "label": "$45$%"
+            },
+            {
+              "id": "o1",
+              "label": "$90$%"
+            }
+          ],
+          "feedback": {
+            "correct": "$45:50=0,9$, ya’ni 90%.",
+            "incorrect": "Yechishni bilgan variantlari $50-5=45$ ta."
+          },
+          "solution": [
+            "Yechishni bilgan variantlari $50-5=45$ ta.",
+            "$45:50=0,9$, ya’ni 90%."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Hamid ulla matematikadan 50 ta yozma ish variantlaridan 5 tasini yechishni bilmaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "bfe44528a5545c3cc16b5281a6dd9f5faeb120276d2404a86acf4180f6a3f50d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ],
+          "page_text_sha256": [
+            "d83c38b28dcfd1c4a23128168db3e54959b68fce1e449e8a22fc447813dbee8a",
+            "07bd22470066194d2a427034ccad1c2ee48bf3330071d5567134e559a47d342d",
+            "b1185cadf679ed6a2e42cd7a774fde633442d0e0031a32b2c706f5296396669d",
+            "e120d2f1c4eefd0a273803a4ae81a352e7cf0fc942e1850a1c934d6263f0db71",
+            "61077342859cde100e0bae6928dd31f155c3faca6e56a8559afe718fcd1f9ff3",
+            "bfe44528a5545c3cc16b5281a6dd9f5faeb120276d2404a86acf4180f6a3f50d",
+            "ecd3612d84907b64d4756fd737d2576ddd619ae6f5928a2368a6c447849d431c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-10-r1",
+      "sequence": 10,
+      "title": "Qarama-qarshi hodisalar. Hodisalar ustida amallar va ularni Eyler–Venn diagrammalarida tasvirlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p078-oyin-kublari",
+          "kind": "image",
+          "src": "algebra-11-p2/p078-oyin-kublari.webp",
+          "width": 473,
+          "height": 232
+        },
+        {
+          "id": "p080-qarama-qarshi-diagramma",
+          "kind": "image",
+          "src": "algebra-11-p2/p080-qarama-qarshi-diagramma.webp",
+          "width": 381,
+          "height": 201
+        },
+        {
+          "id": "p080-ergashish-diagrammasi",
+          "kind": "image",
+          "src": "algebra-11-p2/p080-ergashish-diagrammasi.webp",
+          "width": 390,
+          "height": 223
+        },
+        {
+          "id": "p080-kesishma-diagrammasi",
+          "kind": "image",
+          "src": "algebra-11-p2/p080-kesishma-diagrammasi.webp",
+          "width": 379,
+          "height": 215
+        },
+        {
+          "id": "p081-birlashma-va-ayirma",
+          "kind": "image",
+          "src": "algebra-11-p2/p081-birlashma-va-ayirma.webp",
+          "width": 1006,
+          "height": 253
+        },
+        {
+          "id": "p081-vertolyot",
+          "kind": "image",
+          "src": "algebra-11-p2/p081-vertolyot.webp",
+          "width": 892,
+          "height": 479
+        },
+        {
+          "id": "p082-tanga",
+          "kind": "image",
+          "src": "algebra-11-p2/p082-tanga.webp",
+          "width": 460,
+          "height": 232
+        },
+        {
+          "id": "p082-signalizatorlar",
+          "kind": "image",
+          "src": "algebra-11-p2/p082-signalizatorlar.webp",
+          "width": 870,
+          "height": 543
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kesishma",
+          "body": "$A\\cap B$ hodisasi $A$ va $B$ birgalikda ro‘y berganda yuz beradi. Diagrammada u ikki sohaning umumiy qismi.",
+          "figures": [
+            "p078-oyin-kublari"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "ikkalasining bir vaqtda ro‘y berish hodisasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "c8babd456c25bf628caadf9ba2de44a2dde29cc94c439356ea13ae65388fe696"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Birlashma va ayirma",
+          "body": "$A\\cup B$ hodisasi kamida bittasi ro‘y berganini bildiradi. $A-B$ hodisasida $A$ ro‘y beradi, $B$ ro‘y bermaydi.",
+          "figures": [
+            "p080-qarama-qarshi-diagramma",
+            "p080-ergashish-diagrammasi",
+            "p080-kesishma-diagrammasi",
+            "p081-birlashma-va-ayirma",
+            "p081-vertolyot"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "hech bo‘lmaganda bittasining ro‘y berishidan iborat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "c8babd456c25bf628caadf9ba2de44a2dde29cc94c439356ea13ae65388fe696"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qarama-qarshi hodisa",
+          "body": "$A$ ga qarama-qarshi $\\overline A$ hodisasi $A$ sodir bo‘lmagan barcha natijalarni o‘z ichiga oladi. Ularning ehtimolliklari yig‘indisi 1.",
+          "figures": [
+            "p082-tanga",
+            "p082-signalizatorlar"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "qarama-qarshi hodisalar deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "4c88024fe44fc17d6a4672f97913c4f38fae5133f7531a942ede9d446999cd62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kubda kesishma",
+          "problem": "Kub tashlandi. $A=\\{2;3;4\\}$, $B$ esa juft son tushishi. $A\\cap B$ ni toping.",
+          "steps": [
+            "Juft sonlar to‘plami $B=\\{2;4;6\\}$.",
+            "Ikkala ro‘yxatda ham 2 va 4 bor."
+          ],
+          "answer": "$\\{2;4\\}$",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "2 va 4 sonlaridan birining chiqishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "c8babd456c25bf628caadf9ba2de44a2dde29cc94c439356ea13ae65388fe696"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kubda birlashma",
+          "problem": "Kub tashlandi. $A=\\{1;3\\}$ va $B=\\{1;2;6\\}$. $A\\cup B$ ni toping.",
+          "steps": [
+            "Ikkala ro‘yxatdagi qiymatlarni jamlang.",
+            "1 takrorlangani uchun uni bir marta yozing."
+          ],
+          "answer": "$\\{1;2;3;6\\}$",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "1, 2, 6 sonlaridan birining chiqishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "c8babd456c25bf628caadf9ba2de44a2dde29cc94c439356ea13ae65388fe696"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-10-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "30 sayyohdan tasodifiy tartibda 6 nafari vertolyotning birinchi reysiga chiqadi. Alisherning shu reysda uchish ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/5"
+          },
+          "feedback": {
+            "correct": "$P=\\frac6{30}=\\frac15$.",
+            "incorrect": "Birinchi reysda 6 joy, jami 30 sayyoh."
+          },
+          "solution": [
+            "Birinchi reysda 6 joy, jami 30 sayyoh.",
+            "$P=\\frac6{30}=\\frac15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Alisher Imomovning birinchi reysda uchishi ehtimolligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "588418803b9848ff1bdba3838568d1d7f4ad13c066c6a3fbbc876af111211aa5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-10-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "10 dan 199 gacha bo‘lgan sonlardan tasodifan bittasi tanlanadi. U 3 ga karrali bo‘lish ehtimolligi qancha?",
+          "answer": {
+            "type": "number",
+            "value": "63/190"
+          },
+          "feedback": {
+            "correct": "Jami $199-10+1=190$ son bor. Ehtimollik $63/190$.",
+            "incorrect": "3 ga karrali sonlar $12,15,\\ldots,198$. Ular $(198-12):3+1=63$ ta."
+          },
+          "solution": [
+            "3 ga karrali sonlar $12,15,\\ldots,198$. Ular $(198-12):3+1=63$ ta.",
+            "Jami $199-10+1=190$ son bor. Ehtimollik $63/190$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "uning 3 ga karrali bo‘lishi hodisasining ehtimolligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "588418803b9848ff1bdba3838568d1d7f4ad13c066c6a3fbbc876af111211aa5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-10-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1000 suv nasosidan 5 tasi nosoz. Tasodifiy olingan nasosning soz bo‘lish ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "199/200"
+          },
+          "feedback": {
+            "correct": "$P=1-\\frac5{1000}=\\frac{199}{200}$.",
+            "incorrect": "Soz bo‘lish nosoz bo‘lishga qarama-qarshi hodisa."
+          },
+          "solution": [
+            "Soz bo‘lish nosoz bo‘lishga qarama-qarshi hodisa.",
+            "$P=1-\\frac5{1000}=\\frac{199}{200}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Tavakkaliga olingan nasos soz bo‘lishi hodisasining ehtimolligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "588418803b9848ff1bdba3838568d1d7f4ad13c066c6a3fbbc876af111211aa5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-10-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tanga uch marta tashlanganda raqam tomoni biror marta ham tushmaslik ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/8"
+          },
+          "feedback": {
+            "correct": "Ulardan faqat uchta gerb ketma-ket kelgan natija qulay.",
+            "incorrect": "8 ta teng imkoniyatli natija bor."
+          },
+          "solution": [
+            "8 ta teng imkoniyatli natija bor.",
+            "Ulardan faqat uchta gerb ketma-ket kelgan natija qulay."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "raqam tomoni tushmaslik hodisasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "588418803b9848ff1bdba3838568d1d7f4ad13c066c6a3fbbc876af111211aa5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tanga uch marta tashlanganda raqam tomoni aynan bir marta tushish ehtimolligini toping.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac38$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac18$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac78$"
+            }
+          ],
+          "feedback": {
+            "correct": "8 natijadan 3 tasi qulay.",
+            "incorrect": "Raqam birinchi, ikkinchi yoki uchinchi tashlashda kelishi mumkin."
+          },
+          "solution": [
+            "Raqam birinchi, ikkinchi yoki uchinchi tashlashda kelishi mumkin.",
+            "8 natijadan 3 tasi qulay."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "raqam tomoni aynan bir marta tushish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "88946bd08f7a19d7159c6e8ef9788ad61f3017007b40eaec99e88d33d052f786"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-10-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tanga uch marta tashlanganda raqam tomoni kamida bir marta tushish ehtimolligini toping.",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$\\frac38$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac12$"
+            },
+            {
+              "id": "o1",
+              "label": "$\\frac78$"
+            }
+          ],
+          "feedback": {
+            "correct": "$P=1-\\frac18=\\frac78$.",
+            "incorrect": "Qarama-qarshi hodisa uch marta gerb tushishi. Uning ehtimolligi $\\frac18$."
+          },
+          "solution": [
+            "Qarama-qarshi hodisa uch marta gerb tushishi. Uning ehtimolligi $\\frac18$.",
+            "$P=1-\\frac18=\\frac78$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "raqam tomoni kamida bir marta tushish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "88946bd08f7a19d7159c6e8ef9788ad61f3017007b40eaec99e88d33d052f786"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            78,
+            79,
+            81,
+            82
+          ],
+          "page_text_sha256": [
+            "c8babd456c25bf628caadf9ba2de44a2dde29cc94c439356ea13ae65388fe696",
+            "4c88024fe44fc17d6a4672f97913c4f38fae5133f7531a942ede9d446999cd62",
+            "588418803b9848ff1bdba3838568d1d7f4ad13c066c6a3fbbc876af111211aa5",
+            "88946bd08f7a19d7159c6e8ef9788ad61f3017007b40eaec99e88d33d052f786"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-11-r1",
+      "sequence": 11,
+      "title": "Ehtimolliklarni qo‘shish va ko‘paytirish. Shartli ehtimollik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p083-qoshish-diagrammasi",
+          "kind": "image",
+          "src": "algebra-11-p2/p083-qoshish-diagrammasi.webp",
+          "width": 370,
+          "height": 210
+        },
+        {
+          "id": "p085-palov",
+          "kind": "image",
+          "src": "algebra-11-p2/p085-palov.webp",
+          "width": 362,
+          "height": 195
+        },
+        {
+          "id": "p086-shartli-ehtimollik-diagrammasi",
+          "kind": "image",
+          "src": "algebra-11-p2/p086-shartli-ehtimollik-diagrammasi.webp",
+          "width": 745,
+          "height": 203
+        },
+        {
+          "id": "p087-birlashma",
+          "kind": "image",
+          "src": "algebra-11-p2/p087-birlashma.webp",
+          "width": 357,
+          "height": 201
+        },
+        {
+          "id": "p090-harfli-qogozchalar",
+          "kind": "image",
+          "src": "algebra-11-p2/p090-harfli-qogozchalar.webp",
+          "width": 692,
+          "height": 317
+        },
+        {
+          "id": "p090-telefon",
+          "kind": "image",
+          "src": "algebra-11-p2/p090-telefon.webp",
+          "width": 267,
+          "height": 537
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qo‘shish qoidasi",
+          "body": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$. Birgalikda ro‘y bermaydigan hodisalarda oxirgi had nolga teng.",
+          "figures": [
+            "p083-qoshish-diagrammasi"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Bu tenglik ehtimolliklarni qo‘shish qoidasini ifodalaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "f543c6999264106496f0891e3ff1497dc579e0c3253dd8f27ba2f178a00d6a9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Shartli ehtimollik",
+          "body": "$B$ ro‘y bergan va $P(B)>0$ bo‘lsa, $P(A|B)=\\frac{P(A\\cap B)}{P(B)}$. Formuladan $P(A\\cap B)=P(B)P(A|B)$ kelib chiqadi.",
+          "figures": [
+            "p085-palov",
+            "p086-shartli-ehtimollik-diagrammasi",
+            "p087-birlashma"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "ehtimollik shartli ehtimollik deb ataladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "eff7bb0468d4e065498017c44cad4fb1a5a2e132033f5a9df1aa454e8f903f41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bog‘liqsiz hodisalar",
+          "body": "Bog‘liqsiz hodisalarda $P(A|B)=P(A)$. Birgalikdagi ehtimollik $P(A\\cap B)=P(A)P(B)$.",
+          "figures": [
+            "p090-harfli-qogozchalar",
+            "p090-telefon"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "A va B hodisalar o‘zaro bog‘liq bo‘lmasa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "eff7bb0468d4e065498017c44cad4fb1a5a2e132033f5a9df1aa454e8f903f41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Noma’lum ehtimollik",
+          "problem": "$P(A)=0,6$, $P(A\\cup B)=0,7$ va $P(A\\cap B)=0,3$. $P(B)$ ni toping.",
+          "steps": [
+            "$P(B)=P(A\\cup B)-P(A)+P(A\\cap B)$.",
+            "$P(B)=0,7-0,6+0,3=0,4$."
+          ],
+          "answer": "$0,4$",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Bu tenglik ehtimolliklarni qo‘shish qoidasini ifodalaydi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "f543c6999264106496f0891e3ff1497dc579e0c3253dd8f27ba2f178a00d6a9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Palov va manti",
+          "problem": "25 o‘quvchidan 16 nafari mantini, 6 nafari esa ikkala taomni ham yoqtiradi. Mantini yoqtiradigan o‘quvchi palovni ham yoqtirishi ehtimolligi qancha?",
+          "steps": [
+            "Mantini yoqtiradigan 16 o‘quvchini qaraymiz.",
+            "Ulardan 6 nafari palovni ham yoqtiradi. $P=\\frac6{16}=\\frac38$."
+          ],
+          "answer": "$\\frac38$",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "16 nafar mantini yoqtirganlar ichida 6 nafari palovni ham yoqtirganligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "eff7bb0468d4e065498017c44cad4fb1a5a2e132033f5a9df1aa454e8f903f41"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-11-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$P(A)=0,4$, $P(A\\cup B)=0,9$, $P(A\\cap B)=0,1$. $P(B)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "3/5"
+          },
+          "feedback": {
+            "correct": "$P(B)=0,9-0,4+0,1=0,6$.",
+            "incorrect": "Qo‘shish tengligidan $P(B)$ ni ajrating."
+          },
+          "solution": [
+            "Qo‘shish tengligidan $P(B)$ ni ajrating.",
+            "$P(B)=0,9-0,4+0,1=0,6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "P(A ∪ B)=0,9, P(A ⋂ B)=0,1 bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "f207c40ccf9fbbbb168ce2d65dfef3fcf890e3f5400a7d93dfc9422a8e665b52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-11-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$P(A)=0,6$, $P(B)=0,5$, $P(A\\cup B)=0,9$. Ikkalasi birga ro‘y berishi ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/5"
+          },
+          "feedback": {
+            "correct": "$0,6+0,5-0,9=0,2$.",
+            "incorrect": "$P(A\\cap B)=P(A)+P(B)-P(A\\cup B)$."
+          },
+          "solution": [
+            "$P(A\\cap B)=P(A)+P(B)-P(A\\cup B)$.",
+            "$0,6+0,5-0,9=0,2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "P(B)=0,5, P(A ∪ B)=0,9 bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "f207c40ccf9fbbbb168ce2d65dfef3fcf890e3f5400a7d93dfc9422a8e665b52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-11-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A$ va $B$ birgalikda ro‘y bermaydi. $P(A)=0,45$ va $P(A\\cup B)=0,8$. $P(B)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "7/20"
+          },
+          "feedback": {
+            "correct": "$P(B)=0,8-0,45=0,35$.",
+            "incorrect": "Kesishmaning ehtimolligi 0, shuning uchun $P(A)+P(B)=0,8$."
+          },
+          "solution": [
+            "Kesishmaning ehtimolligi 0, shuning uchun $P(A)+P(B)=0,8$.",
+            "$P(B)=0,8-0,45=0,35$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "A va B hodisalar birgalikda bo‘lmasin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "f207c40ccf9fbbbb168ce2d65dfef3fcf890e3f5400a7d93dfc9422a8e665b52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-11-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$P(R)=0,4$, $P(S)=0,5$, $P(R\\cup S)=0,7$. Qaysi hisob hodisalar bog‘liqsizligini ko‘rsatadi?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$P(R\\cap S)=0$"
+            },
+            {
+              "id": "o3",
+              "label": "$P(R\\cap S)=0,7$"
+            },
+            {
+              "id": "o1",
+              "label": "$P(R\\cap S)=0,2=P(R)P(S)$"
+            }
+          ],
+          "feedback": {
+            "correct": "Ko‘paytma $0,4·0,5=0,2$ bo‘lgani uchun hodisalar bog‘liqsiz.",
+            "incorrect": "$P(R\\cap S)=0,4+0,5-0,7=0,2$."
+          },
+          "solution": [
+            "$P(R\\cap S)=0,4+0,5-0,7=0,2$.",
+            "Ko‘paytma $0,4·0,5=0,2$ bo‘lgani uchun hodisalar bog‘liqsiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "R, S lar o‘zaro bog‘liq bo‘ladimi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "e99e730aa1e42be43d7b941fe606d06bf28394837e3fbb0def80dd6a3431a465"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-11-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$P(A)=\\frac25$, $P(B)=\\frac13$ va $P(A\\cup B)=\\frac12$. $P(B|A)$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "7/12"
+          },
+          "feedback": {
+            "correct": "$P(B|A)=\\frac7{30}:\\frac25=\\frac7{12}$.",
+            "incorrect": "$P(A\\cap B)=\\frac25+\\frac13-\\frac12=\\frac7{30}$."
+          },
+          "solution": [
+            "$P(A\\cap B)=\\frac25+\\frac13-\\frac12=\\frac7{30}$.",
+            "$P(B|A)=\\frac7{30}:\\frac25=\\frac7{12}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "P(B|A); c) P(A|B) ni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "e99e730aa1e42be43d7b941fe606d06bf28394837e3fbb0def80dd6a3431a465"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-11-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$X$ va $Y$ bog‘liqsiz. $P(X)=0,5$ va $P(Y)=0,7$. $X$ ro‘y berib, $Y$ ro‘y bermasligi ehtimolligi qancha?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$0,35$"
+            },
+            {
+              "id": "o3",
+              "label": "$0,65$"
+            },
+            {
+              "id": "o1",
+              "label": "$0,15$"
+            }
+          ],
+          "feedback": {
+            "correct": "Bog‘liqsizlikdan $P=0,5·0,3=0,15$.",
+            "incorrect": "$Y$ ning ro‘y bermaslik ehtimolligi $1-0,7=0,3$."
+          },
+          "solution": [
+            "$Y$ ning ro‘y bermaslik ehtimolligi $1-0,7=0,3$.",
+            "Bog‘liqsizlikdan $P=0,5·0,3=0,15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "X ro‘y berdi, ammo Y ro‘y bermadi;"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "3e03a8cd4ef2437980530b77310b3392d446a51f9b22181f8476295acbdbcf46"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            83,
+            84,
+            85,
+            89,
+            90
+          ],
+          "page_text_sha256": [
+            "f543c6999264106496f0891e3ff1497dc579e0c3253dd8f27ba2f178a00d6a9a",
+            "f207c40ccf9fbbbb168ce2d65dfef3fcf890e3f5400a7d93dfc9422a8e665b52",
+            "eff7bb0468d4e065498017c44cad4fb1a5a2e132033f5a9df1aa454e8f903f41",
+            "e99e730aa1e42be43d7b941fe606d06bf28394837e3fbb0def80dd6a3431a465",
+            "3e03a8cd4ef2437980530b77310b3392d446a51f9b22181f8476295acbdbcf46"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-11-p2-12-r1",
+      "sequence": 12,
+      "title": "Binomial va normal taqsimot haqida tushuncha",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p093-binomial-diagramma",
+          "kind": "image",
+          "src": "algebra-11-p2/p093-binomial-diagramma.webp",
+          "width": 1032,
+          "height": 343
+        },
+        {
+          "id": "p094-normal-gistogramma",
+          "kind": "image",
+          "src": "algebra-11-p2/p094-normal-gistogramma.webp",
+          "width": 860,
+          "height": 417
+        },
+        {
+          "id": "p095-normal-egri-chiziqlar",
+          "kind": "image",
+          "src": "algebra-11-p2/p095-normal-egri-chiziqlar.webp",
+          "width": 926,
+          "height": 426
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bernulli sxemasi",
+          "body": "Har bir sinash bog‘liqsiz. Barcha sinashlarda muvaffaqiyat ehtimolligi $p$, muvaffaqiyatsizlik ehtimolligi $q=1-p$.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Mazkur sinashlar ketma-ketligi Bernulli sxemasi deyiladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "ce282aa7b34581f9f1430507c3c5f0cb58953248e429a31bc724673dead55be9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Binomial taqsimot",
+          "body": "$n$ sinashda roppa-rosa $m$ marta muvaffaqiyat ehtimolligi $P(n,m)=C_n^m p^m q^{n-m}$. $C_n^m$ muvaffaqiyatlar qaysi o‘rinlarda kelishini sanaydi.",
+          "figures": [
+            "p093-binomial-diagramma"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "roppa-rosa m marta ro‘y berish ehtimolligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "a0357b506de9cb19267d9cdabcf5d2717c7b7c3e8a66bfd8f4ff46fbf90c3730"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Normal taqsimot",
+          "body": "Normal egri chiziqning markazi $a$ bilan belgilanadi, $\\sigma$ esa standart chetlanish. Sinashlar soni katta bo‘lganda binomial taqsimot normal taqsimotga yaqinlashadi.",
+          "figures": [
+            "p094-normal-gistogramma",
+            "p095-normal-egri-chiziqlar"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "a parametr tasodifiy miqdor qabul qilgan qiymatlar to‘plamining o‘rtasini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "f44f841c122168dd8b9254cdf3e99f3cd570839e8b4a4d41007c160ea195e415"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir ketma-ketlikning ehtimolligi",
+          "problem": "Tanga uch marta tashlandi. Dastlab ikki marta gerb, keyin raqam tushishi ehtimolligini toping.",
+          "steps": [
+            "Har bir tashlash uchun mos tomonning tushish ehtimolligi $\\frac12$.",
+            "Tashlashlar bog‘liqsiz: $(\\frac12)^3=\\frac18$."
+          ],
+          "answer": "$\\frac18$",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Tanga uch marta ketma-ket tashlangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "ce282aa7b34581f9f1430507c3c5f0cb58953248e429a31bc724673dead55be9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uch sinashda bir muvaffaqiyat",
+          "problem": "Uchta Bernulli sinashida $p=0,2$. Hodisa roppa-rosa bir marta ro‘y berishi ehtimolligini toping.",
+          "steps": [
+            "Muvaffaqiyat uchun 3 ta joy bor. Qolgan 2 sinashda hodisa ro‘y bermaydi.",
+            "$P(3,1)=3\\cdot0,2\\cdot0,8^2=0,384$."
+          ],
+          "answer": "$0,384$",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Bu holda 1 0,2 0,8q= −= ."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "a0357b506de9cb19267d9cdabcf5d2717c7b7c3e8a66bfd8f4ff46fbf90c3730"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-11-p2-12-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "25 olmadan 8 tasi qizil, qolganlari yashil. Tasodifiy olingan olmaning qizil bo‘lish ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "8/25"
+          },
+          "feedback": {
+            "correct": "$P=\\frac8{25}$.",
+            "incorrect": "25 teng imkoniyatdan 8 tasi qulay."
+          },
+          "solution": [
+            "25 teng imkoniyatdan 8 tasi qulay.",
+            "$P=\\frac8{25}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "olma qizil rangda bo‘lishi hodisasi ehtimolligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0250304cfed2a1f29ebe812706ea84e3302e2a8fb40d6462d9f5189532dca944"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-12-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Biologiya savollaridan 25 tadan 2 tasi genetikaga oid. Tasodifiy tanlangan savol genetikaga oid bo‘lmasligi ehtimolligi qancha?",
+          "answer": {
+            "type": "number",
+            "value": "23/25"
+          },
+          "feedback": {
+            "correct": "$P=\\frac{23}{25}$.",
+            "incorrect": "Qolgan savollar soni $25-2=23$."
+          },
+          "solution": [
+            "Qolgan savollar soni $25-2=23$.",
+            "$P=\\frac{23}{25}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "da emasligining ehtimolligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0250304cfed2a1f29ebe812706ea84e3302e2a8fb40d6462d9f5189532dca944"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-12-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tanga uch marta tashlandi. Ikki marta gerb va bir marta raqam tushish ehtimolligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3/8"
+          },
+          "feedback": {
+            "correct": "Har bir ketma-ketlikning ehtimolligi $(\\frac12)^3=\\frac18$. Demak, $\\frac38$.",
+            "incorrect": "Bitta raqam uch o‘rindan istalganida kelishi mumkin. $C_3^2=3$."
+          },
+          "solution": [
+            "Bitta raqam uch o‘rindan istalganida kelishi mumkin. $C_3^2=3$.",
+            "Har bir ketma-ketlikning ehtimolligi $(\\frac12)^3=\\frac18$. Demak, $\\frac38$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Tanga 3 marta tashlanganda 2 marta gerb va bir marta raqam tomoni tushishining ehtimolligini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0250304cfed2a1f29ebe812706ea84e3302e2a8fb40d6462d9f5189532dca944"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-12-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uskunaning 10 qismi bir-biriga bog‘liq bo‘lmagan holda $q$ ehtimollik bilan ishdan chiqishi mumkin. Aynan ikki qism ishdan chiqishi ehtimolligi qancha?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o2",
+              "label": "$10q^2(1-q)^8$"
+            },
+            {
+              "id": "o3",
+              "label": "$45q^8(1-q)^2$"
+            },
+            {
+              "id": "o1",
+              "label": "$45q^2(1-q)^8$"
+            }
+          ],
+          "feedback": {
+            "correct": "Har tanlov uchun ehtimollik $q^2(1-q)^8$.",
+            "incorrect": "Ishdan chiqadigan ikkita qismni $C_{10}^2=45$ usulda tanlaymiz."
+          },
+          "solution": [
+            "Ishdan chiqadigan ikkita qismni $C_{10}^2=45$ usulda tanlaymiz.",
+            "Har tanlov uchun ehtimollik $q^2(1-q)^8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "a) ikkita qismning ishdan chiqishi;"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0250304cfed2a1f29ebe812706ea84e3302e2a8fb40d6462d9f5189532dca944"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-11-p2-12-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uskunaning 10 qismi bir-biriga bog‘liq bo‘lmagan holda $q$ ehtimollik bilan ishdan chiqishi mumkin. Kamida bitta qism ishdan chiqishi ehtimolligi qancha?",
+          "answer": {
+            "choice": "o1"
+          },
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1-(1-q)^{10}$"
+            },
+            {
+              "id": "o2",
+              "label": "$1-q^{10}$"
+            },
+            {
+              "id": "o3",
+              "label": "$10q(1-q)^9$"
+            }
+          ],
+          "feedback": {
+            "correct": "Barcha qismlar soz qolishi ehtimolligi $(1-q)^{10}$. Uni 1 dan ayiramiz.",
+            "incorrect": "Qarama-qarshi hodisa barcha qismlar soz qolishi."
+          },
+          "solution": [
+            "Qarama-qarshi hodisa barcha qismlar soz qolishi.",
+            "Barcha qismlar soz qolishi ehtimolligi $(1-q)^{10}$. Uni 1 dan ayiramiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "c) kamida bitta qismning ishdan chiqishi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g11-p2",
+              "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+              "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "0250304cfed2a1f29ebe812706ea84e3302e2a8fb40d6462d9f5189532dca944"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g11-p2",
+          "file_name": "matematika-11-sinf-2-qism-infoedu.pdf",
+          "sha256": "8eba610412e17fdf761eb9503033b770cab42b885e8f89dff8c639edc06c8952",
+          "pdf_pages": [
+            91,
+            92,
+            95,
+            96
+          ],
+          "page_text_sha256": [
+            "ce282aa7b34581f9f1430507c3c5f0cb58953248e429a31bc724673dead55be9",
+            "a0357b506de9cb19267d9cdabcf5d2717c7b7c3e8a66bfd8f4ff46fbf90c3730",
+            "f44f841c122168dd8b9254cdf3e99f3cd570839e8b4a4d41007c160ea195e415",
+            "0250304cfed2a1f29ebe812706ea84e3302e2a8fb40d6462d9f5189532dca944"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

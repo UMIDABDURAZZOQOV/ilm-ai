@@ -1,0 +1,1989 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p4",
+  "chapter": {
+    "id": "math-3-p4-ch03",
+    "order": 3,
+    "title": "Harakatga doir masalalar"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p4-07-r1",
+      "sequence": 7,
+      "title": "Harakat va tezlik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p023-yogoch-kubiklar",
+          "kind": "image",
+          "src": "matematika-3-p4/p023-yogoch-kubiklar.webp",
+          "width": 440,
+          "height": 290
+        },
+        {
+          "id": "p023-mashinalar-tezligi-diagrammasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p023-mashinalar-tezligi-diagrammasi.webp",
+          "width": 822,
+          "height": 307
+        },
+        {
+          "id": "p024-yashil-avtobus",
+          "kind": "image",
+          "src": "matematika-3-p4/p024-yashil-avtobus.webp",
+          "width": 248,
+          "height": 123
+        },
+        {
+          "id": "p025-samolyot-va-avtomobil",
+          "kind": "image",
+          "src": "matematika-3-p4/p025-samolyot-va-avtomobil.webp",
+          "width": 636,
+          "height": 190
+        },
+        {
+          "id": "p025-yulduzchali-taqqoslash",
+          "kind": "image",
+          "src": "matematika-3-p4/p025-yulduzchali-taqqoslash.webp",
+          "width": 817,
+          "height": 84
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tezlik",
+          "body": "Tezlik bir soat, bir minut yoki bir sekundda qancha yo‘l bosilganini ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Tezlik - bu vaqt birligida bosib o‘tilgan yo‘l."
+            }
+          ],
+          "figures": [
+            "p023-mashinalar-tezligi-diagrammasi",
+            "p023-yogoch-kubiklar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "5055c3ba91a19b07f49950fde20cd947c2bad333c4f5d387c10b5f5bf7c1f92b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tezlik birligi",
+          "body": "Bir soatda bosilgan kilometrni km/h bilan yozamiz. Bir minutda bosilgan metrni m/min bilan yozamiz.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "u yo‘l va vaqt birliklaridan iborat."
+            }
+          ],
+          "figures": [
+            "p024-yashil-avtobus",
+            "p025-samolyot-va-avtomobil"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "5055c3ba91a19b07f49950fde20cd947c2bad333c4f5d387c10b5f5bf7c1f92b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Traktor va ot",
+          "problem": "Traktor 72 km yo‘lni 2 soatda bosdi. Otning tezligi uch marta kam. Ot soatiga necha kilometr yuradi?",
+          "steps": [
+            "Traktor tezligi $72\\div2=36$ km/h.",
+            "Ot tezligi $36\\div3=12$ km/h."
+          ],
+          "answer": "12 km/h",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Ot qanday tezlikda yuradi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "adc81c70502e84e3385fb977c6206e7f39b30a576a1ca5afd668542230eff044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Diagrammada qaysi mashina eng tez yurgan?",
+          "figure": "p023-mashinalar-tezligi-diagrammasi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yashil"
+            },
+            {
+              "id": "o2",
+              "label": "Sariq"
+            },
+            {
+              "id": "o3",
+              "label": "Binafsha"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yashil mashinaning tasmasi eng uzun. U 1 sekundda 10 metr yurgan.",
+            "incorrect": "Yana bir bor qarang: Yashil mashinaning tasmasi eng uzun. U 1 sekundda 10 metr yurgan."
+          },
+          "solution": [
+            "Yashil mashinaning tasmasi eng uzun. U 1 sekundda 10 metr yurgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Qanday mashina tezroq harakat qilganini ayta olasizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "5055c3ba91a19b07f49950fde20cd947c2bad333c4f5d387c10b5f5bf7c1f92b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-07-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Diagrammada binafsha mashina bir sekundda necha metr yurdi?",
+          "figure": "p023-mashinalar-tezligi-diagrammasi",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Binafsha tasma 8 metr belgisigacha yetgan.",
+            "incorrect": "Yana bir bor qarang: Binafsha tasma 8 metr belgisigacha yetgan."
+          },
+          "solution": [
+            "Binafsha tasma 8 metr belgisigacha yetgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "qanday masofani bosib o‘tganini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "5055c3ba91a19b07f49950fde20cd947c2bad333c4f5d387c10b5f5bf7c1f92b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-07-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi yozuv tezlikni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "8:30"
+            },
+            {
+              "id": "o2",
+              "label": "2 soat"
+            },
+            {
+              "id": "o3",
+              "label": "80 km/h"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 80 km/h bir soatda bosilgan masofani bildiradi.",
+            "incorrect": "Yana bir bor qarang: 80 km/h bir soatda bosilgan masofani bildiradi."
+          },
+          "solution": [
+            "80 km/h bir soatda bosilgan masofani bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Jasurning matnidan faqat obyektlarning harakat tezligini yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "adc81c70502e84e3385fb977c6206e7f39b30a576a1ca5afd668542230eff044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-07-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Avtobus 6 soatda 240 km yurdi. Tezligi soatiga necha kilometr?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $240\\div6=40$ km/h.",
+            "incorrect": "Yana bir bor qarang: $240\\div6=40$ km/h."
+          },
+          "solution": [
+            "$240\\div6=40$ km/h."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "avtobus 6 soatda 240 km masofani bosib o‘tsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "adc81c70502e84e3385fb977c6206e7f39b30a576a1ca5afd668542230eff044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-07-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ninachi 5 minutda 3 000 m uchdi. Minutiga necha metr uchgan?",
+          "answer": {
+            "type": "number",
+            "value": "600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3000\\div5=600$ metr.",
+            "incorrect": "Yana bir bor qarang: $3000\\div5=600$ metr."
+          },
+          "solution": [
+            "$3000\\div5=600$ metr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "ninachi 5 minutda 3000 m masofani uchib o‘tsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "adc81c70502e84e3385fb977c6206e7f39b30a576a1ca5afd668542230eff044"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-07-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yulduzchalar istalgan raqam bo‘lishi mumkin. 5** va 7** orasiga qaysi belgi tushadi?",
+          "figure": "p025-yulduzchali-taqqoslash",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$>$"
+            },
+            {
+              "id": "o2",
+              "label": "$<$"
+            },
+            {
+              "id": "o3",
+              "label": "$=$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 5 bilan boshlangan uch xonali son 7 bilan boshlanganidan kichik.",
+            "incorrect": "Yana bir bor qarang: 5 bilan boshlangan uch xonali son 7 bilan boshlanganidan kichik."
+          },
+          "solution": [
+            "5 bilan boshlangan uch xonali son 7 bilan boshlanganidan kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Qaysi hollarda taqqoslash belgisini aniq qo‘yish mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "f071ed1df3c24432f49cde64123b81216236d5a1408e783d286d3d706a87f378"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-07-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Mashina necha minut yursa, shuncha kilometr masofani bosadi. Soatiga necha kilometr yuradi?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir minutda 1 km yuradi. Bir soatda 60 minut bor.",
+            "incorrect": "Yana bir bor qarang: Bir minutda 1 km yuradi. Bir soatda 60 minut bor."
+          },
+          "solution": [
+            "Bir minutda 1 km yuradi. Bir soatda 60 minut bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "shuncha kilometr masofani bosib o‘tgan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "f071ed1df3c24432f49cde64123b81216236d5a1408e783d286d3d706a87f378"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-07-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Madina velosipedda 1 km 250 m yo‘lni 5 minutda bosdi. Minutiga necha metr yurgan?",
+          "answer": {
+            "type": "number",
+            "value": "250"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1250\\div5=250$.",
+            "incorrect": "Yana bir bor qarang: $1250\\div5=250$."
+          },
+          "solution": [
+            "$1250\\div5=250$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "1 km 250m masofani 5 minutda bosib o‘tdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "f071ed1df3c24432f49cde64123b81216236d5a1408e783d286d3d706a87f378"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "5055c3ba91a19b07f49950fde20cd947c2bad333c4f5d387c10b5f5bf7c1f92b",
+            "adc81c70502e84e3385fb977c6206e7f39b30a576a1ca5afd668542230eff044",
+            "f071ed1df3c24432f49cde64123b81216236d5a1408e783d286d3d706a87f378"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-08-r1",
+      "sequence": 8,
+      "title": "Masofa, vaqt, tezlik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p026-qogoz-origami",
+          "kind": "image",
+          "src": "matematika-3-p4/p026-qogoz-origami.webp",
+          "width": 433,
+          "height": 288
+        },
+        {
+          "id": "p026-qayiqcha-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-3-p4/p026-qayiqcha-sonli-nuri.webp",
+          "width": 814,
+          "height": 160
+        },
+        {
+          "id": "p026-motorli-qayiq-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p026-motorli-qayiq-jadvali.webp",
+          "width": 884,
+          "height": 118
+        },
+        {
+          "id": "p027-yol-vaqt-tezlik-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p027-yol-vaqt-tezlik-sxemasi.webp",
+          "width": 551,
+          "height": 107
+        },
+        {
+          "id": "p027-ikkita-harakat-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p027-ikkita-harakat-jadvali.webp",
+          "width": 847,
+          "height": 176
+        },
+        {
+          "id": "p028-origami-sonlari-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p028-origami-sonlari-sxemasi.webp",
+          "width": 886,
+          "height": 290
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masofani topish",
+          "body": "Tezlikni vaqtga ko‘paytiring. $s=v\\times t$.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "tezlikni vaqtga ko‘paytirish kerak."
+            }
+          ],
+          "figures": [
+            "p027-yol-vaqt-tezlik-sxemasi",
+            "p026-qogoz-origami"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "78873196ba5aa12e478ffb1e2c4541d36af5ac875b3f7780db863cd06dcc5cfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtni topish",
+          "body": "Masofani tezlikka bo‘ling. $t=s\\div v$.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Yo‘l formulasi: s = v ■ t v = s : t t = s : v"
+            }
+          ],
+          "figure": "p026-qayiqcha-sonli-nuri",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "78873196ba5aa12e478ffb1e2c4541d36af5ac875b3f7780db863cd06dcc5cfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qog‘oz samolyot",
+          "problem": "Samolyot 4 sekundda 1 m 20 cm uchdi. Bir sekundda necha santimetr uchdi?",
+          "steps": [
+            "1 m 20 cm = 120 cm.",
+            "$120\\div4=30$ cm."
+          ],
+          "answer": "30 cm/s",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "4 sekundda 1m 20 cm masofani uchib o‘tadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "78873196ba5aa12e478ffb1e2c4541d36af5ac875b3f7780db863cd06dcc5cfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ari 6 m/s tezlikda uchadi. Bu nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bir minutda 6 metr"
+            },
+            {
+              "id": "o2",
+              "label": "6 metrga 6 sekund"
+            },
+            {
+              "id": "o3",
+              "label": "Bir sekundda 6 metr"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! m/s sekundiga necha metr uchishini bildiradi.",
+            "incorrect": "Yana bir bor qarang: m/s sekundiga necha metr uchishini bildiradi."
+          },
+          "solution": [
+            "m/s sekundiga necha metr uchishini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Ari 6m/s tezlikda uchadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "796652a6799d18a25e6f9b88f086cc3e0b8486d0b9934456f0018a7296ac0d60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-08-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qayiqcha minutiga 20 m suzadi. U 120 m ga necha minutda yetadi?",
+          "figure": "p026-qayiqcha-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $120\\div20=6$ minut.",
+            "incorrect": "Yana bir bor qarang: $120\\div20=6$ minut."
+          },
+          "solution": [
+            "$120\\div20=6$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Akmal oqizgan joyidan 120m uzoqlikda qayiqchasini ushlab oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "796652a6799d18a25e6f9b88f086cc3e0b8486d0b9934456f0018a7296ac0d60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-08-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Motorli qayiqning tezligi 45 km/h. Jadvaldagi 7 soat uchun masofani yozing. Necha kilometr?",
+          "figure": "p026-motorli-qayiq-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "315"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45\\times7=315$ km.",
+            "incorrect": "Yana bir bor qarang: $45\\times7=315$ km."
+          },
+          "solution": [
+            "$45\\times7=315$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Haqiqiy motorli qayiq ko‘lda 45km/h tezlikda suzishi mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "796652a6799d18a25e6f9b88f086cc3e0b8486d0b9934456f0018a7296ac0d60"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-08-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chap jadvalda 5 sekundda 200 metr bosilgan. Tezlik sekundiga necha metr?",
+          "figure": "p027-ikkita-harakat-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $200\\div5=40$ m/s.",
+            "incorrect": "Yana bir bor qarang: $200\\div5=40$ m/s."
+          },
+          "solution": [
+            "$200\\div5=40$ m/s."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Yo‘l formulasidan foydalanib, noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "78873196ba5aa12e478ffb1e2c4541d36af5ac875b3f7780db863cd06dcc5cfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-08-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘ng jadvaldagi oxirgi qatorning vaqtini toping. Necha minut?",
+          "figure": "p027-ikkita-harakat-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "50"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1500\\div30=50$ minut.",
+            "incorrect": "Yana bir bor qarang: $1500\\div30=50$ minut."
+          },
+          "solution": [
+            "$1500\\div30=50$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Yo‘l formulasidan foydalanib, noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "78873196ba5aa12e478ffb1e2c4541d36af5ac875b3f7780db863cd06dcc5cfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-08-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemadagi uch turdagi shaklni qo‘shing. Har o‘quvchi ikkitadan shakl yasagan. Necha o‘quvchi bor?",
+          "figure": "p028-origami-sonlari-sxemasi",
+          "answer": {
+            "type": "number",
+            "value": "31"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(22+11+29)\\div2=31$.",
+            "incorrect": "Yana bir bor qarang: Itlar 22 ta, mushuklar $22\\div2=11$ ta, jirafalar $22+7=29$ ta."
+          },
+          "solution": [
+            "Itlar 22 ta, mushuklar $22\\div2=11$ ta, jirafalar $22+7=29$ ta.",
+            "$(22+11+29)\\div2=31$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "bu to‘garakda jami necha nafar o‘quvchi qatnashgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "d01b64949323aa18a7bace6dbec989a81d9f515f8161a4e03175fc57f5c130eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-08-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Akmalning samolyoti 3 sekundda 15 m, Jasurniki 4 sekundda 12 m uchdi. Akmalniki sekundiga necha metr tezroq?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5-3=2$.",
+            "incorrect": "Yana bir bor qarang: Tezliklar $15\\div3=5$ va $12\\div4=3$ m/s."
+          },
+          "solution": [
+            "Tezliklar $15\\div3=5$ va $12\\div4=3$ m/s.",
+            "$5-3=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Qaysi samolyotning tezligi katta va qancha katta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "d01b64949323aa18a7bace6dbec989a81d9f515f8161a4e03175fc57f5c130eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            26,
+            27,
+            28
+          ],
+          "page_text_sha256": [
+            "796652a6799d18a25e6f9b88f086cc3e0b8486d0b9934456f0018a7296ac0d60",
+            "78873196ba5aa12e478ffb1e2c4541d36af5ac875b3f7780db863cd06dcc5cfc",
+            "d01b64949323aa18a7bace6dbec989a81d9f515f8161a4e03175fc57f5c130eb"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-09-r1",
+      "sequence": 9,
+      "title": "Poyezdning masofasi, tezligi va vaqti",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p029-temiryoldagi-poyezd",
+          "kind": "image",
+          "src": "matematika-3-p4/p029-temiryoldagi-poyezd.webp",
+          "width": 427,
+          "height": 249
+        },
+        {
+          "id": "p029-poyezd-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-3-p4/p029-poyezd-sonli-nuri.webp",
+          "width": 964,
+          "height": 109
+        },
+        {
+          "id": "p029-tezyurar-poyezd-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p029-tezyurar-poyezd-sxemasi.webp",
+          "width": 800,
+          "height": 107
+        },
+        {
+          "id": "p029-yolovchi-poyezdi-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p029-yolovchi-poyezdi-sxemasi.webp",
+          "width": 782,
+          "height": 109
+        },
+        {
+          "id": "p029-parovoz-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p029-parovoz-sxemasi.webp",
+          "width": 874,
+          "height": 111
+        },
+        {
+          "id": "p030-shlagbaum-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p030-shlagbaum-kodi.webp",
+          "width": 832,
+          "height": 126
+        },
+        {
+          "id": "p030-spidometrlar",
+          "kind": "image",
+          "src": "matematika-3-p4/p030-spidometrlar.webp",
+          "width": 966,
+          "height": 221
+        },
+        {
+          "id": "p030-vaqt-taqqoslash-kataklari",
+          "kind": "image",
+          "src": "matematika-3-p4/p030-vaqt-taqqoslash-kataklari.webp",
+          "width": 776,
+          "height": 90
+        },
+        {
+          "id": "p031-uch-gildirak",
+          "kind": "image",
+          "src": "matematika-3-p4/p031-uch-gildirak.webp",
+          "width": 835,
+          "height": 221
+        },
+        {
+          "id": "p031-viaduk",
+          "kind": "image",
+          "src": "matematika-3-p4/p031-viaduk.webp",
+          "width": 400,
+          "height": 281
+        },
+        {
+          "id": "p031-viaduk-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p031-viaduk-kodi.webp",
+          "width": 452,
+          "height": 199
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sonli nurda masofa",
+          "body": "Poyezd 48 km/h tezlikda yursa, har soatda masofa 48 kilometrga ortadi.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Poyezd bekatdan 48km/h tezlikda jo‘nab ketdi."
+            }
+          ],
+          "figures": [
+            "p029-poyezd-sonli-nuri",
+            "p029-temiryoldagi-poyezd"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "7939ece1ec996e5b4c64b31447511aa6ab5f5470efb13efcc1212970f158701b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sxemadan foydalaning",
+          "body": "Butun masofa va bir soatlik masofani toping. Butun masofani bir soatlik masofaga bo‘lsangiz, vaqt chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "U qancha vaqt yo‘lda bo‘lgan?"
+            }
+          ],
+          "figures": [
+            "p029-parovoz-sxemasi",
+            "p029-tezyurar-poyezd-sxemasi",
+            "p031-viaduk",
+            "p030-vaqt-taqqoslash-kataklari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "7939ece1ec996e5b4c64b31447511aa6ab5f5470efb13efcc1212970f158701b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parovozning yo‘l vaqti",
+          "problem": "Parovoz 210 km yo‘lni 42 km/h tezlikda bosdi. Necha soat yurgan?",
+          "steps": [
+            "Har soatda 42 km yurgan. $210\\div42=5$ soat."
+          ],
+          "answer": "5 soat",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Parovoz 210km yo‘lni 42km/h tezlikda bosib o‘tdi."
+            }
+          ],
+          "figure": "p029-parovoz-sxemasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "7939ece1ec996e5b4c64b31447511aa6ab5f5470efb13efcc1212970f158701b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-09-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Poyezd soatiga 48 km yurdi. 5 soatdan keyin bekatdan necha kilometr uzoqda bo‘ladi?",
+          "figure": "p029-poyezd-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "240"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $48\\times5=240$ km.",
+            "incorrect": "Yana bir bor qarang: $48\\times5=240$ km."
+          },
+          "solution": [
+            "$48\\times5=240$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "3 soatdan keyin-chi? 5 soatdan keyin-chi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "7939ece1ec996e5b4c64b31447511aa6ab5f5470efb13efcc1212970f158701b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-09-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Poyezd 3 soatda 195 km yurdi. Tezligi soatiga necha kilometr?",
+          "figure": "p029-yolovchi-poyezdi-sxemasi",
+          "answer": {
+            "type": "number",
+            "value": "65"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $195\\div3=65$.",
+            "incorrect": "Yana bir bor qarang: $195\\div3=65$."
+          },
+          "solution": [
+            "$195\\div3=65$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Poyezd 3 soatda 195km yo‘lni bosib o‘tdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "7939ece1ec996e5b4c64b31447511aa6ab5f5470efb13efcc1212970f158701b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qavslarning ichidan chapdan o‘ngga boshlang. Keyin boshqa amallarni bajaring. Natijalar qaysi so‘zni beradi?",
+          "figure": "p030-shlagbaum-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "SHLABGAUM"
+            },
+            {
+              "id": "o2",
+              "label": "SHLAGBAUM"
+            },
+            {
+              "id": "o3",
+              "label": "SHLAGBUAM"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyin 13 909 B, 184 A, 21 085 U va 20 901 M.",
+            "incorrect": "Yana bir bor qarang: Qavslarda 2 083 SH, 5 093 L, 7 176 A va 8 G."
+          },
+          "solution": [
+            "Qavslarda 2 083 SH, 5 093 L, 7 176 A va 8 G.",
+            "Keyin 13 909 B, 184 A, 21 085 U va 20 901 M."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Bu yerda qanday so‘z yashiringan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "2accf3c7871057f40ef5dfb0fcaf2046e0f0ef745136e870ce0fcd777406894f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chap spidometr soatiga necha mil tezlikni ko‘rsatadi?",
+          "figure": "p030-spidometrlar",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chapdagi qizil ko‘rsatkich 20 belgisiga qaragan.",
+            "incorrect": "Yana bir bor qarang: Chapdagi qizil ko‘rsatkich 20 belgisiga qaragan."
+          },
+          "solution": [
+            "Chapdagi qizil ko‘rsatkich 20 belgisiga qaragan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Spidometrlarning ko‘rsatkichlari bo‘yicha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "2accf3c7871057f40ef5dfb0fcaf2046e0f0ef745136e870ce0fcd777406894f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-09-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi g‘ildirakning diametri katta?",
+          "figure": "p031-uch-gildirak",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Avtomobilniki"
+            },
+            {
+              "id": "o2",
+              "label": "Poyezdniki"
+            },
+            {
+              "id": "o3",
+              "label": "Velosipedniki"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 950 mm eng katta.",
+            "incorrect": "Yana bir bor qarang: Diametrlar 950 mm, 626 mm va 600 mm."
+          },
+          "solution": [
+            "Diametrlar 950 mm, 626 mm va 600 mm.",
+            "950 mm eng katta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Qanday g‘ildirak eng katta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "20dc0ed6c5c19f04d869516cc587bd659438c44e23a30b0d707b225e47190042"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-09-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "6 vagonda 54 tadan, 4 vagonda 36 tadan joy bor. Poyezdda 287 yo‘lovchi bor. Nechta bo‘sh joy qolgan?",
+          "answer": {
+            "type": "number",
+            "value": "181"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $468-287=181$.",
+            "incorrect": "Yana bir bor qarang: $6\\times54+4\\times36=468$."
+          },
+          "solution": [
+            "$6\\times54+4\\times36=468$.",
+            "$468-287=181$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "unda nechta bo‘sh joy bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "20dc0ed6c5c19f04d869516cc587bd659438c44e23a30b0d707b225e47190042"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-09-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Avval qavs ichidagi amallarni hisoblang. Natijalarga mos harflardan ko‘prik nomini toping.",
+          "figure": "p031-viaduk-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "VIAKUD"
+            },
+            {
+              "id": "o2",
+              "label": "VIDAUK"
+            },
+            {
+              "id": "o3",
+              "label": "VIADUK"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 151 V, 160 I, 657 A, 4 D, 661 U, 547 K.",
+            "incorrect": "Yana bir bor qarang: 151 V, 160 I, 657 A, 4 D, 661 U, 547 K."
+          },
+          "solution": [
+            "151 V, 160 I, 657 A, 4 D, 661 U, 547 K."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "temiryo‘l o‘tadigan ko‘prik qanday ataladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "20dc0ed6c5c19f04d869516cc587bd659438c44e23a30b0d707b225e47190042"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            29,
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "7939ece1ec996e5b4c64b31447511aa6ab5f5470efb13efcc1212970f158701b",
+            "2accf3c7871057f40ef5dfb0fcaf2046e0f0ef745136e870ce0fcd777406894f",
+            "20dc0ed6c5c19f04d869516cc587bd659438c44e23a30b0d707b225e47190042"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-10-r1",
+      "sequence": 10,
+      "title": "Jadval yordamida harakat masalalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p032-yuk-mashinalari",
+          "kind": "image",
+          "src": "matematika-3-p4/p032-yuk-mashinalari.webp",
+          "width": 444,
+          "height": 296
+        },
+        {
+          "id": "p032-transport-sonli-ketma-ketliklar",
+          "kind": "image",
+          "src": "matematika-3-p4/p032-transport-sonli-ketma-ketliklar.webp",
+          "width": 864,
+          "height": 366
+        },
+        {
+          "id": "p032-yol-jadvali-olti-qator",
+          "kind": "image",
+          "src": "matematika-3-p4/p032-yol-jadvali-olti-qator.webp",
+          "width": 883,
+          "height": 180
+        },
+        {
+          "id": "p032-bosh-harakat-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p032-bosh-harakat-jadvali.webp",
+          "width": 394,
+          "height": 95
+        },
+        {
+          "id": "p033-bekatgacha-jadval",
+          "kind": "image",
+          "src": "matematika-3-p4/p033-bekatgacha-jadval.webp",
+          "width": 669,
+          "height": 135
+        },
+        {
+          "id": "p033-ikki-qismli-yol-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p033-ikki-qismli-yol-jadvali.webp",
+          "width": 873,
+          "height": 133
+        },
+        {
+          "id": "p033-velosipedchilar-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p033-velosipedchilar-jadvali.webp",
+          "width": 902,
+          "height": 136
+        },
+        {
+          "id": "p033-tenglamali-sonli-nurlar",
+          "kind": "image",
+          "src": "matematika-3-p4/p033-tenglamali-sonli-nurlar.webp",
+          "width": 940,
+          "height": 269
+        },
+        {
+          "id": "p034-transport-tezligi-tenglamalari",
+          "kind": "image",
+          "src": "matematika-3-p4/p034-transport-tezligi-tenglamalari.webp",
+          "width": 835,
+          "height": 245
+        },
+        {
+          "id": "p034-serpantin-yoli",
+          "kind": "image",
+          "src": "matematika-3-p4/p034-serpantin-yoli.webp",
+          "width": 292,
+          "height": 358
+        },
+        {
+          "id": "p034-serpantin-amallari",
+          "kind": "image",
+          "src": "matematika-3-p4/p034-serpantin-amallari.webp",
+          "width": 602,
+          "height": 192
+        },
+        {
+          "id": "p034-serpantin-sonlari",
+          "kind": "image",
+          "src": "matematika-3-p4/p034-serpantin-sonlari.webp",
+          "width": 956,
+          "height": 68
+        }
+      ],
+      "cards": [
+        {
+          "title": "Jadval ustunlari",
+          "body": "Tezlikni $v$ ustuniga, vaqtni $t$ ustuniga, masofani $s$ ustuniga yozing.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Harakatga doir masalalarda shartni jadval yordamida yozish qulay."
+            }
+          ],
+          "figures": [
+            "p032-bosh-harakat-jadvali",
+            "p032-yol-jadvali-olti-qator",
+            "p032-yuk-mashinalari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a189706de3aa29a079f138a74b8926c45f0fdba7fad1b9200bf2b41472daed4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki bosqichli yo‘l",
+          "body": "Har bir yo‘l qismini alohida qatorga yozing. Bo‘laklar masofasini hisoblab, ularni qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "harakatning ikki bosqichini tasvirlaydigan holatlarda qulaydir."
+            }
+          ],
+          "figures": [
+            "p033-ikki-qismli-yol-jadvali",
+            "p034-serpantin-yoli"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a189706de3aa29a079f138a74b8926c45f0fdba7fad1b9200bf2b41472daed4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bekatgacha vaqt",
+          "problem": "Bekatgacha 1 500 metr. Sayyoh minutiga 75 metr yuradi. Poyezd 30 minutdan keyin ketadi. Sayyoh ulguradimi?",
+          "steps": [
+            "$1500\\div75=20$ minut yo‘l yuradi.",
+            "$20<30$. U 10 minut oldin keladi."
+          ],
+          "answer": "Ha, ulguradi",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "sayyoh poyezdga ulguradimi?"
+            }
+          ],
+          "figure": "p033-bekatgacha-jadval",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "3d43147b4b94223325b763239a16507c197eb21662e8746c2c739032cc3235d9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Poyezdlar qatorining keyingi ikki sonini toping.",
+          "figure": "p032-transport-sonli-ketma-ketliklar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "563, 699"
+            },
+            {
+              "id": "o2",
+              "label": "563, 690"
+            },
+            {
+              "id": "o3",
+              "label": "573, 709"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har safar 136 qo‘shiladi. $427+136=563$ va $563+136=699$.",
+            "incorrect": "Yana bir bor qarang: Har safar 136 qo‘shiladi. $427+136=563$ va $563+136=699$."
+          },
+          "solution": [
+            "Har safar 136 qo‘shiladi. $427+136=563$ va $563+136=699$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Bu qatorlardagi yana navbatdagi ikkita sonni ayting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a189706de3aa29a079f138a74b8926c45f0fdba7fad1b9200bf2b41472daed4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-10-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Chap jadvalning oxirgi qatorida vaqt necha minut?",
+          "figure": "p032-yol-jadvali-olti-qator",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $240\\div12=20$ minut.",
+            "incorrect": "Yana bir bor qarang: $240\\div12=20$ minut."
+          },
+          "solution": [
+            "$240\\div12=20$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Yo‘l formulasidan foydalanib, noma‘lum kattalikni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "a189706de3aa29a079f138a74b8926c45f0fdba7fad1b9200bf2b41472daed4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-10-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Avtomobil jadvalidagi ikki yo‘l qismining masofasini qo‘shing. Jami necha kilometr?",
+          "figure": "p033-ikki-qismli-yol-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "415"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $55\\times4+65\\times3=220+195=415$ km.",
+            "incorrect": "Yana bir bor qarang: $55\\times4+65\\times3=220+195=415$ km."
+          },
+          "solution": [
+            "$55\\times4+65\\times3=220+195=415$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Avtomobil jami qanday masofani bosib o‘tgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "3d43147b4b94223325b763239a16507c197eb21662e8746c2c739032cc3235d9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-10-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki velosipedchi uchun yo‘l vaqtini toping. Birinchisi ikkinchisidan necha soat kech keladi?",
+          "figure": "p033-velosipedchilar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $26-22=4$ soat.",
+            "incorrect": "Yana bir bor qarang: $286\\div11=26$ soat. $286\\div13=22$ soat."
+          },
+          "solution": [
+            "$286\\div11=26$ soat. $286\\div13=22$ soat.",
+            "$26-22=4$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "necha soat keyin keladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "3d43147b4b94223325b763239a16507c197eb21662e8746c2c739032cc3235d9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-10-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yuqori chap sonli nurdagi $n$ ni toping.",
+          "figure": "p033-tenglamali-sonli-nurlar",
+          "answer": {
+            "type": "number",
+            "value": "271068"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $938302-667234=271068$.",
+            "incorrect": "Yana bir bor qarang: $938302-667234=271068$."
+          },
+          "solution": [
+            "$938302-667234=271068$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Sxemalar bo‘yicha tenglamalar yozing va ularni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "3d43147b4b94223325b763239a16507c197eb21662e8746c2c739032cc3235d9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-10-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tenglamalarni yeching. Qaysi transport uchun natija 490 km/h chiqadi?",
+          "figure": "p034-transport-tezligi-tenglamalari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Mototsikl"
+            },
+            {
+              "id": "o2",
+              "label": "Avtomobil"
+            },
+            {
+              "id": "o3",
+              "label": "Chana"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chana ostida $y\\div7=70$. Demak, $y=490$. Chana uchun bu tezlik juda katta.",
+            "incorrect": "Yana bir bor qarang: Chana ostida $y\\div7=70$. Demak, $y=490$. Chana uchun bu tezlik juda katta."
+          },
+          "solution": [
+            "Chana ostida $y\\div7=70$. Demak, $y=490$. Chana uchun bu tezlik juda katta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Qaysi holatda xatoga yo‘1 qo‘yilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "e233f29fe4f5c0763a0c7b43ea145f6c191371c36886b30f2437a8f69c8bfc9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-10-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kodda R harfiga mos ifodani hisoblang.",
+          "figure": "p034-serpantin-amallari",
+          "answer": {
+            "type": "number",
+            "value": "37929"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $94507-56578=37929$.",
+            "incorrect": "Yana bir bor qarang: $94507-56578=37929$."
+          },
+          "solution": [
+            "$94507-56578=37929$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Tog‘lardagi ilonizi yo‘llar qanday ataladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "e233f29fe4f5c0763a0c7b43ea145f6c191371c36886b30f2437a8f69c8bfc9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-10-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$45603+39648$ A, $80000-45225$ E, $571\\times22$ I, $36092\\div14$ N, $17299+54224$ P, $94507-56578$ R, $445\\times105$ S, $16734\\div6$ T. Jadvaldagi sonlardan qaysi so‘z chiqadi?",
+          "figure": "p034-serpantin-sonlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "SERPANTIN"
+            },
+            {
+              "id": "o2",
+              "label": "SERPANTNI"
+            },
+            {
+              "id": "o3",
+              "label": "SEPRANTIN"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 46 725 S, 34 775 E, 37 929 R, 71 523 P, 85 251 A, 2 578 N, 2 789 T, 12 562 I, 2 578 N.",
+            "incorrect": "Yana bir bor qarang: 46 725 S, 34 775 E, 37 929 R, 71 523 P, 85 251 A, 2 578 N, 2 789 T, 12 562 I, 2 578 N."
+          },
+          "solution": [
+            "46 725 S, 34 775 E, 37 929 R, 71 523 P, 85 251 A, 2 578 N, 2 789 T, 12 562 I, 2 578 N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Tog‘lardagi ilonizi yo‘llar qanday ataladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "e233f29fe4f5c0763a0c7b43ea145f6c191371c36886b30f2437a8f69c8bfc9f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            32,
+            33,
+            34
+          ],
+          "page_text_sha256": [
+            "a189706de3aa29a079f138a74b8926c45f0fdba7fad1b9200bf2b41472daed4c",
+            "3d43147b4b94223325b763239a16507c197eb21662e8746c2c739032cc3235d9",
+            "e233f29fe4f5c0763a0c7b43ea145f6c191371c36886b30f2437a8f69c8bfc9f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

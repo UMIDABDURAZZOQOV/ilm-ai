@@ -7,8 +7,11 @@ lesson, and that promise must be literally true.
 
 ## Scope: what you may touch
 
-- Write only inside `scripts/curriculum/mathematics/grade*/` (grade5, grade6, grade7, ...) and
-  `scripts/curriculum/mathematics/PROGRESS.md`.
+- Write only inside `scripts/curriculum/mathematics/grade*/` (grade5, grade6, grade7, ...),
+  `scripts/curriculum/mathematics/PROGRESS.md`, and the picture folder `../ilm-ai-media/`
+  (files written by `tools/pictures.py`).
+- The book PDFs are in `../ilm-ai-math-sources/oliygoh/`, under the `file_name` that
+  `books.json` gives. Pass that path to `pictures.py`.
 - Never edit `tools/`, `books.json`, `AGENTS.md`, `services/`, the app, or any other
   subject. If a tool seems wrong, write the problem in `PROGRESS.md` and stop.
 - Commit your work on the current branch (`content/mathematics`) with a clear message,
@@ -213,6 +216,57 @@ and the app scales them to fit.
 - Work the answer out from your cells: count the cubes, or count the squares seen from
   the top, front or side.
 
+## The textbook's own pictures (every topic)
+
+The owner wants every topic to show **all** of the pictures its textbook pages have, as
+in the book: photos, drawings, diagrams, maps. These are pictures the app cannot draw.
+Draw formulas, graphs, number lines, tables and geometry with the figure kinds above.
+
+1. For each page of the topic, list the picture regions:
+   ```
+   python scripts/curriculum/tools/pictures.py scan <book pdf> <pdf page>
+   ```
+   It prints numbered regions and the path of a preview PNG. Open the preview to see which
+   number is which picture.
+2. Cut each picture the topic uses:
+   ```
+   python scripts/curriculum/tools/pictures.py cut <book pdf> <pdf page> <number> <folder>/p<page>-<short-name>.webp
+   ```
+   - The folder is the book in lower case, for example `matematika-10` or `geometriya-10`.
+   - The name uses `a-z`, `0-9` and `-` only.
+   - If the region misses a label, give the box yourself as `x0,y0,x1,y1` in PDF points
+     instead of the number.
+   - The tool removes the "eduportal.uz" watermark.
+   - The cut is made whole and clean by the tool: it grows over any part of the drawing the
+     box cuts through, pulls back from a neighbouring picture, paints out body text,
+     headings and the page footer, and trims the white margin. On books without a text
+     layer (Algebra 8 and 9, Matematika 11 part 1) it finds the text lines by OCR, so a cut
+     takes 5–20 seconds. Still open each new crop and look at it: no sliver of a paragraph,
+     no half of a neighbouring picture, nothing cut off. If one is wrong, give the box
+     yourself, or re-cut an existing file in place with
+     `pictures.py recut <book pdf> <pdf page> <folder>/<file>.webp` and copy the new
+     width and height into the lesson.
+3. Put the printed JSON in the lesson's `figures` list, and reference its `id` from the card
+   or question that teaches with it: `"figure": "p034-hujayra-shakllari"`. A card may also
+   list several pictures as `"figures": ["id1", "id2"]`.
+   ```json
+   {"id": "p034-hujayra-shakllari", "kind": "image", "src": "biologiya-9/p034-hujayra-shakllari.webp", "width": 1085, "height": 821}
+   ```
+4. Do not write any source or page caption ("Darslik, 23-bet"). The lesson already says
+   "Maktab darsliklari asosida tuzilgan". A short `alt` text describing the picture for
+   screen readers is welcome.
+5. Up to 4 extra pictures per topic are allowed, for example a closer crop of a book picture.
+   Every picture still comes from the book.
+6. Never use a picture to give away the answer to the question it sits next to.
+
+`validate.py` checks that each picture file exists in the media folder
+(`../ilm-ai-media`) with the stated size. Commit the new picture files in that folder too:
+```
+git -C ../ilm-ai-media add -A
+git -C ../ilm-ai-media commit -m "Add <book> pictures"
+```
+Never push either repository.
+
 ## Workflow for each chapter
 
 1. Run `mathsrc.py toc <book>` and `pages` for the chapter's page range. Read every page.
@@ -228,7 +282,7 @@ and the app scales them to fit.
 Start with `math-uz-g5-p1`, chapter 1, and continue in book order. `grade5/` already holds a
 reviewed sample lesson: match its style and level of detail.
 
-## Grade 10 (current work)
+## Grade 10 (done: 59 lessons, 12 chapters)
 
 Grades 5, 6 and 7 (chapters 1–3) are done and published. Grade 10 has **two books**, taught
 side by side at school:
@@ -271,7 +325,8 @@ side by side at school:
   which `validate.py` checks exactly as the app reads it:
   - `x`, numbers, `pi`, `e`, `+ - * / ^ ( )`;
   - implicit multiplication (`2x`, `3sin(x)`);
-  - functions `sqrt abs sin cos tan ln lg exp`, with brackets: `sin(x)`, `lg(x)`, `2^x`.
+  - functions `sqrt abs sin cos tan ln lg exp arcsin arccos arctan`, with brackets: `sin(x)`,
+    `lg(x)`, `2^x`, `arcsin(x)`. There is no arcctg: write `pi/2 - arctan(x)`.
   - Write `tan(x)`, never `tg(x)`, inside `expr`; the `label` shows the book's notation:
     `"label": "$y = \\operatorname{tg} x$"`.
   - Draw every function graph the book draws, with the book's ranges and marked points.
@@ -285,3 +340,58 @@ side by side at school:
 
 Work order for grade 10: `math-uz-g10-p1` ch00, ch01, then `math-uz-g10-p2` ch01, then
 algebra ch02, geometry ch02, and so on, one chapter per commit, each validated `OK`.
+
+## Grades 8, 9 and 11 (current work)
+
+Each of these grades has two books. Write them interleaved by chapter, as in grade 10:
+part 1 ch01, part 2 ch01, part 1 ch02, and so on. A grade is published only when both of
+its books are done.
+
+| book_id | Book | PDF (`../ilm-ai-math-sources/oliygoh/`) | Lesson keys |
+|---|---|---|---|
+| `math-uz-g8-p1` | Algebra 8 (Alimov va boshq., 2019) — **scan, OCR** | `algebra-8-sinf-infoedu.pdf` | `math-8-p1-NN-r1` |
+| `math-uz-g8-p2` | Geometriya 8 (4-nashr, 2019) | `geometriya-8-sinf-infoedu.pdf` | `math-8-p2-NN-r1` |
+| `math-uz-g9-p1` | Algebra 9 (Alimov va boshq., 2019) — **scan, OCR** | `algebra-9-sinf-infoedu.pdf` | `math-9-p1-NN-r1` |
+| `math-uz-g9-p2` | Geometriya 9 (4-nashr) | `geometriya-9-sinf-infoedu.pdf` | `math-9-p2-NN-r1` |
+| `math-uz-g11-p1` | Matematika 11, 1-qism (2018) — **scan, OCR** | `matematika-11-sinf-1-qism-infoedu.pdf` | `math-11-p1-NN-r1` |
+| `math-uz-g11-p2` | Matematika 11, 2-qism (2018) | `matematika-11-sinf-2-qism-infoedu.pdf` | `math-11-p2-NN-r1` |
+
+Files go in `grade8/`, `grade9/` and `grade11/` as `g<grade>p<part>-chNN-....json`. `chNN` is
+the book's own chapter (bob) number.
+
+- **Scanned books (OCR).**
+  - `mathsrc.py pages`, `find` and `toc` give their text, read once by Tesseract and cached.
+  - Prose reads well; formulas do not. Always read formulas, tables and drawings from
+    `mathsrc.py render`.
+  - Quote only prose, exactly as `pages` prints it, OCR slips included. The validator
+    compares against that same text.
+  - If a sentence is too garbled to quote, quote a nearby clean sentence of the same item.
+- **Geometriya 8** uses an old font that `mathsrc.py` already decodes ("to‘rtburchak",
+  "∠C=90°", "12 cm").
+  - The triangle sign is printed as the letter `r`: "rABC" means $\triangle ABC$.
+  - Copy quotes exactly as `pages` prints them, and write $\triangle ABC$ in your own text.
+- **Same rules as grade 10:**
+  - formulas from `render`;
+  - every textbook picture through `tools/pictures.py`;
+  - checkable typed answers, `choice` for the rest;
+  - one commit per chapter, validated `OK`.
+- **Work order:** grade 8 (both books, interleaved), then grade 9, then grade 11.
+
+## Grades 1-4 (after grades 8, 9 and 11)
+
+The books are by I.V. Repyova (Novda Edutainment, 2023). Each grade has four parts:
+`math-uz-g1-p1` … `math-uz-g4-p4`.
+- PDFs: `../ilm-ai-math-sources/oliygoh/matematika-<grade>-sinf-<part>-qism-infoedu.pdf`.
+- Files: `grade<grade>/g<grade>p<part>-chNN-....json`.
+- Keys: `math-<grade>-p<part>-NN-r1`.
+
+The learners are 6 to 10 years old:
+- **Wording.** Very short sentences and everyday words, as the book uses them. One idea per
+  card.
+- **Pictures.** The book teaches with pictures (objects to count, number lines, shapes), so
+  almost every card and many questions show a textbook picture or an app figure.
+- **Questions.** A question that counts objects must show the picture it counts, so the
+  learner never needs the book.
+- **Answers.** Typed answers are small whole numbers or simple expressions. Use `choice`
+  questions often, with pictures where the book has them.
+- **Lesson size.** Lessons may be shorter: 2–3 cards, 1–2 worked examples and 5–6 questions.

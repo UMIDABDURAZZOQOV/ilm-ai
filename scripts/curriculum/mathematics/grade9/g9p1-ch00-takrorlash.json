@@ -1,0 +1,1132 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 9,
+  "book_id": "math-uz-g9-p1",
+  "chapter": {
+    "id": "math-9-p1-ch00",
+    "order": 0,
+    "title": "8-sinfda o‘rganilgan mavzularni takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-9-p1-01-r1",
+      "sequence": 1,
+      "title": "Chiziqli funksiya, sistemalar va tengsizliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -6,
+            6
+          ],
+          "functions": [
+            {
+              "expr": "2*x+3",
+              "label": "$y=2x+3$"
+            },
+            {
+              "expr": "-3*x+4",
+              "label": "$y=-3x+4$"
+            },
+            {
+              "expr": "4*x-1",
+              "label": "$y=4x-1$"
+            },
+            {
+              "expr": "-2*x-5",
+              "label": "$y=-2x-5$"
+            }
+          ],
+          "points": []
+        }
+      ],
+      "cards": [
+        {
+          "title": "Chiziqli funksiya grafigi",
+          "body": "$y=kx+b$ funksiyaning grafigi to‘g‘ri chiziq. U $Oy$ o‘qini $(0;b)$ nuqtada kesadi. $Ox$ o‘qi bilan kesishish nuqtasini topish uchun $y=0$ deb olamiz.",
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Grafikning Ox va Oy o‘qlar bilan kesishish nuqtalari koordi- natalarini ayting"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki nuqtadan o‘tuvchi to‘g‘ri chiziq",
+          "body": "Nuqtalarning koordinatalarini $y=kx+b$ ga qo‘yamiz. Hosil bo‘lgan tengliklardan $k$ va $b$ ni topamiz.",
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "nuqtalardan o‘tadi. k va b ni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sistemalar va tengsizliklar",
+          "body": "Tenglamalar sistemasini qo‘shish yoki o‘rniga qo‘yish usuli bilan yechamiz. Tengsizliklar sistemasining yechimi ikkala tengsizlikni ham qanoatlantiradi.",
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki nuqtadan $k$ va $b$ ni topish",
+          "problem": "$y=kx+b$ funksiya grafigi $A(0;-7)$ va $B(2;3)$ nuqtalardan o‘tadi. $k$ va $b$ ni toping.",
+          "steps": [
+            "$A(0;-7)$ nuqtadan: $-7=k\\cdot0+b$, demak $b=-7$.",
+            "$B(2;3)$ nuqtadan: $3=2k-7$, demak $k=5$."
+          ],
+          "answer": "$k=5$, $b=-7$",
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "nuqtalardan o‘tadi. k va b ni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shish usuli",
+          "problem": "$\\begin{cases}7x+4y=29\\\\5x+2y=19\\end{cases}$ sistemani yeching.",
+          "steps": [
+            "Ikkinchi tenglamani 2 ga ko‘paytiramiz: $10x+4y=38$.",
+            "Undan birinchisini ayiramiz: $3x=9$, $x=3$.",
+            "$5\\cdot3+2y=19$, demak $y=2$."
+          ],
+          "answer": "$(3;2)$",
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-01-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$y=2x+3$ funksiya grafigi $Ox$ o‘qini qaysi nuqtada kesadi? Shu nuqtaning abssissasini yozing.",
+          "answer": {
+            "type": "number",
+            "value": "-3/2",
+            "accept": [
+              "-1,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=-\\frac32$.",
+            "incorrect": "Yana bir bor qarang: $Ox$ o‘qida $y=0$: $2x+3=0$."
+          },
+          "solution": [
+            "$Ox$ o‘qida $y=0$: $2x+3=0$.",
+            "$x=-\\frac32$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Grafikning Ox va Oy o‘qlar bilan kesishish nuqtalari koordi- natalarini ayting"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$y=-2x-5$ funksiya grafigi qaysi choraklarda yotadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "I, II va III choraklarda"
+            },
+            {
+              "id": "o2",
+              "label": "I, III va IV choraklarda"
+            },
+            {
+              "id": "o3",
+              "label": "Faqat III chorakda"
+            },
+            {
+              "id": "o4",
+              "label": "II, III va IV choraklarda"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiziq pasayuvchi, shuning uchun II, III va IV choraklardan o‘tadi.",
+            "incorrect": "Yana bir bor qarang: Grafik $Oy$ ni $(0;-5)$ da, $Ox$ ni $(-2{,}5;0)$ da kesadi."
+          },
+          "solution": [
+            "Grafik $Oy$ ni $(0;-5)$ da, $Ox$ ni $(-2{,}5;0)$ da kesadi.",
+            "Chiziq pasayuvchi, shuning uchun II, III va IV choraklardan o‘tadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "funksiya grafigini chizing. Grafik qaysi choraklarda yotadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-01-r1:q3",
+          "phase": "guided",
+          "kind": "expression",
+          "prompt": "To‘g‘ri chiziq $A(0;5)$ va $B(1;2)$ nuqtalardan o‘tadi. Uning tenglamasi $y=kx+b$ ko‘rinishida. $y$ ning ifodasini yozing.",
+          "answer": {
+            "type": "expression",
+            "value": "-3*x+5",
+            "variables": [
+              "x"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=-3x+5$.",
+            "incorrect": "Yana bir bor qarang: $A(0;5)$ dan $b=5$."
+          },
+          "solution": [
+            "$A(0;5)$ dan $b=5$.",
+            "$B(1;2)$ dan $2=k+5$, $k=-3$.",
+            "$y=-3x+5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Shu to‘g‘ri chiziq tenglamasini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-01-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}5x-4y=13\\\\2x-y=4\\end{cases}$ sistemaning yechimida $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=2\\cdot1-4=-2$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi tenglamadan $y=2x-4$."
+          },
+          "solution": [
+            "Ikkinchi tenglamadan $y=2x-4$.",
+            "$5x-4(2x-4)=13$, $-3x=-3$, $x=1$.",
+            "$y=2\\cdot1-4=-2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-01-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "3 ta ot va 4 ta sigirga bir kunda 27 kg yem beriladi. Bir kunda 9 ta otga berilgan yem 5 ta sigirga berilgan yemdan 30 kg ko‘p. Bitta otga bir kunda necha kilogramm yem beriladi?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3x=27-12=15$, $x=5$.",
+            "incorrect": "Yana bir bor qarang: Bitta otga $x$ kg, bitta sigirga $y$ kg: $3x+4y=27$, $9x-5y=30$."
+          },
+          "solution": [
+            "Bitta otga $x$ kg, bitta sigirga $y$ kg: $3x+4y=27$, $9x-5y=30$.",
+            "Birinchisini 3 ga ko‘paytirib, ikkinchisini ayiramiz: $17y=51$, $y=3$.",
+            "$3x=27-12=15$, $x=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "3ta ot va 4 ta sigirga bir kunda 27 kg yem beriladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-01-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kitob va daftar birgalikda 5800 so‘m turadi. Kitob narxining $10\\%$ i daftar narxining $35\\%$ idan 220 so‘m qimmat. Daftar necha so‘m turadi?",
+          "answer": {
+            "type": "number",
+            "value": "800"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Daftar $5800-5000=800$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Kitob $x$ so‘m, daftar $5800-x$ so‘m: $0{,}1x-0{,}35(5800-x)=220$."
+          },
+          "solution": [
+            "Kitob $x$ so‘m, daftar $5800-x$ so‘m: $0{,}1x-0{,}35(5800-x)=220$.",
+            "$0{,}45x=2250$, $x=5000$.",
+            "Daftar $5800-5000=800$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Kitob va daftar birgalikda 5800 so‘m turadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-01-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$|5-2x|\\le3$ tengsizlikning yechimini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(1;4)$"
+            },
+            {
+              "id": "o2",
+              "label": "$[-4;-1]$"
+            },
+            {
+              "id": "o3",
+              "label": "$[1;4]$"
+            },
+            {
+              "id": "o4",
+              "label": "$(-\\infty;1]\\cup[4;+\\infty)$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-8\\le-2x\\le-2$, ya’ni $1\\le x\\le4$.",
+            "incorrect": "Yana bir bor qarang: $-3\\le5-2x\\le3$."
+          },
+          "solution": [
+            "$-3\\le5-2x\\le3$.",
+            "$-8\\le-2x\\le-2$, ya’ni $1\\le x\\le4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-01-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}4(2-x)>7-5x,\\\\15-4x<3\\end{cases}$ sistemaning eng kichik butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy yechim $x>3$. Eng kichik butun son $4$.",
+            "incorrect": "Yana bir bor qarang: Birinchisi: $8-4x>7-5x$, $x>-1$."
+          },
+          "solution": [
+            "Birinchisi: $8-4x>7-5x$, $x>-1$.",
+            "Ikkinchisi: $-4x<-12$, $x>3$.",
+            "Umumiy yechim $x>3$. Eng kichik butun son $4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 3,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                3
+              ],
+              "page_text_sha256": [
+                "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            3
+          ],
+          "page_text_sha256": [
+            "aa923e780dabf15bef198f06fcaf51a6afec2d51a6960e95e12dd14ede5b39c8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-02-r1",
+      "sequence": 2,
+      "title": "Ildizlar, kvadrat tenglamalar va masalalar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Kvadrat ildizlar",
+          "body": "$a\\ge0$ va $b\\ge0$ bo‘lsa, $\\sqrt{ab}=\\sqrt a\\cdot\\sqrt b$. Ko‘paytuvchini ildiz belgisidan chiqarib, o‘xshash ildizlarni qo‘shamiz: $\\sqrt{28}=2\\sqrt7$.",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Soddalashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadrat tenglama va Viyet teoremasi",
+          "body": "$ax^2+bx+c=0$ ning ildizlari $x_{1,2}=\\frac{-b\\pm\\sqrt D}{2a}$, bunda $D=b^2-4ac$. $x^2+px+q=0$ uchun $x_1+x_2=-p$, $x_1x_2=q$.",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "tenglamaning ildizlari x, va x, bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yaxlitlash va standart shakl",
+          "body": "Yuzdan birgacha yaxlitlaganda verguldan keyin ikki raqam qoladi. Sonning standart shakli $a\\cdot10^n$, bunda $1\\le a<10$.",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Sonni standart shaklda yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ildizni hisoblash",
+          "problem": "$\\sqrt{121\\cdot0{,}04\\cdot289}$ ni hisoblang.",
+          "steps": [
+            "$\\sqrt{121}=11$, $\\sqrt{0{,}04}=0{,}2$, $\\sqrt{289}=17$.",
+            "$11\\cdot0{,}2\\cdot17=37{,}4$."
+          ],
+          "answer": "$37{,}4$",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Hisoblang: 1) /121-0,04-289"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Harakatga doir masala",
+          "problem": "240 km masofani bir avtomobil ikkinchisiga qaraganda 1 soat tezroq bosib o‘tdi. Birinchi avtomobilning tezligi ikkinchisinikidan 20 km/h ortiq. Tezliklarni toping.",
+          "steps": [
+            "Ikkinchi avtomobil tezligi $x$ km/h, birinchisiniki $x+20$ km/h.",
+            "$\\frac{240}{x}-\\frac{240}{x+20}=1$, bundan $x^2+20x-4800=0$.",
+            "$x=60$; manfiy ildiz mos kelmaydi. Birinchisining tezligi $80$ km/h."
+          ],
+          "answer": "$80$ km/h va $60$ km/h",
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "240 km masofani bir avtomobil ikkinchisiga qaraganda 1 soat tezroq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-02-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\frac{3x+4}{2}-\\frac{1-x}{3}<\\frac{7x-3}{2}-\\frac{3-x}{3}$ tengsizlikning eng kichik butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng kichik butun yechim $3$.",
+            "incorrect": "Yana bir bor qarang: Ikkala tomonni 6 ga ko‘paytiramiz: $9x+12-2+2x<21x-9-6+2x$."
+          },
+          "solution": [
+            "Ikkala tomonni 6 ga ko‘paytiramiz: $9x+12-2+2x<21x-9-6+2x$.",
+            "$11x+10<23x-15$, $12x>25$, $x>\\frac{25}{12}$.",
+            "Eng kichik butun yechim $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "tengsizlikning eng kichik butun yechi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\sqrt{5\\frac17\\cdot3\\frac47}$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "30/7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt{\\frac{36\\cdot25}{49}}=\\frac{6\\cdot5}{7}=\\frac{30}{7}$.",
+            "incorrect": "Yana bir bor qarang: $5\\frac17=\\frac{36}{7}$, $3\\frac47=\\frac{25}{7}$."
+          },
+          "solution": [
+            "$5\\frac17=\\frac{36}{7}$, $3\\frac47=\\frac{25}{7}$.",
+            "$\\sqrt{\\frac{36\\cdot25}{49}}=\\frac{6\\cdot5}{7}=\\frac{30}{7}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Hisoblang: 1) /121-0,04-289"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(\\sqrt{32}+\\sqrt8)^2$ ni hisoblang.",
+          "answer": {
+            "type": "number",
+            "value": "72"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(6\\sqrt2)^2=36\\cdot2=72$.",
+            "incorrect": "Yana bir bor qarang: $\\sqrt{32}=4\\sqrt2$, $\\sqrt8=2\\sqrt2$."
+          },
+          "solution": [
+            "$\\sqrt{32}=4\\sqrt2$, $\\sqrt8=2\\sqrt2$.",
+            "$(6\\sqrt2)^2=36\\cdot2=72$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Hisoblang: 1) /121-0,04-289"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(8\\sqrt{63}+3\\sqrt{28}-5\\sqrt{112}):2\\sqrt7$ ni soddalashtiring.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(24+6-20)\\sqrt7=10\\sqrt7$, $10\\sqrt7:2\\sqrt7=5$.",
+            "incorrect": "Yana bir bor qarang: $8\\sqrt{63}=24\\sqrt7$, $3\\sqrt{28}=6\\sqrt7$, $5\\sqrt{112}=20\\sqrt7$."
+          },
+          "solution": [
+            "$8\\sqrt{63}=24\\sqrt7$, $3\\sqrt{28}=6\\sqrt7$, $5\\sqrt{112}=20\\sqrt7$.",
+            "$(24+6-20)\\sqrt7=10\\sqrt7$, $10\\sqrt7:2\\sqrt7=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Soddalashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\frac{2}{\\sqrt{11}+3}+\\frac{7}{\\sqrt{11}-2}$ ifoda nimaga teng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$2\\sqrt{11}+1$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\sqrt{11}-1$"
+            },
+            {
+              "id": "o3",
+              "label": "$2\\sqrt{11}-1$"
+            },
+            {
+              "id": "o4",
+              "label": "$-5$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi $2\\sqrt{11}-1$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{2}{\\sqrt{11}+3}=\\frac{2(\\sqrt{11}-3)}{11-9}=\\sqrt{11}-3$."
+          },
+          "solution": [
+            "$\\frac{2}{\\sqrt{11}+3}=\\frac{2(\\sqrt{11}-3)}{11-9}=\\sqrt{11}-3$.",
+            "$\\frac{7}{\\sqrt{11}-2}=\\frac{7(\\sqrt{11}+2)}{11-4}=\\sqrt{11}+2$.",
+            "Yig‘indi $2\\sqrt{11}-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Soddalashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$6x^2+7x-3=0$ tenglamaning musbat ildizini toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Musbat ildiz $\\frac13$.",
+            "incorrect": "Yana bir bor qarang: $D=49+72=121$."
+          },
+          "solution": [
+            "$D=49+72=121$.",
+            "$x=\\frac{-7\\pm11}{12}$: $x_1=\\frac13$, $x_2=-\\frac32$.",
+            "Musbat ildiz $\\frac13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Tenglamani yeching (12-14)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x^2-8x+3=0$ tenglamaning ildizlari $x_1$ va $x_2$. $x_1^3+x_2^3$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "440"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x_1^3+x_2^3=(x_1+x_2)^3-3x_1x_2(x_1+x_2)=512-72=440$.",
+            "incorrect": "Yana bir bor qarang: Viyet teoremasi: $x_1+x_2=8$, $x_1x_2=3$."
+          },
+          "solution": [
+            "Viyet teoremasi: $x_1+x_2=8$, $x_1x_2=3$.",
+            "$x_1^3+x_2^3=(x_1+x_2)^3-3x_1x_2(x_1+x_2)=512-72=440$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "tenglamaning ildizlari x, va x, bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yig‘indisi $1{,}4$ ga, kvadratlarining yig‘indisi $1$ ga teng bo‘lgan ikki sondan kattasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4/5",
+            "accept": [
+              "0,8"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kattasi $0{,}8$.",
+            "incorrect": "Yana bir bor qarang: $(a+b)^2=1{,}96$, demak $2ab=1{,}96-1=0{,}96$, $ab=0{,}48$."
+          },
+          "solution": [
+            "$(a+b)^2=1{,}96$, demak $2ab=1{,}96-1=0{,}96$, $ab=0{,}48$.",
+            "$t^2-1{,}4t+0{,}48=0$: $t=0{,}8$ yoki $t=0{,}6$.",
+            "Kattasi $0{,}8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Yig‘indisi 1,4 ga,kvadratlarining yig‘indisi 1 ga teng bo‘lgan ikkita sonni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$0{,}000\\,000\\,85$ sonining standart shakli qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$8{,}5\\cdot10^{-7}$"
+            },
+            {
+              "id": "o2",
+              "label": "$8{,}5\\cdot10^{-6}$"
+            },
+            {
+              "id": "o3",
+              "label": "$85\\cdot10^{-8}$"
+            },
+            {
+              "id": "o4",
+              "label": "$8{,}5\\cdot10^{7}$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $0{,}000\\,000\\,85=8{,}5\\cdot10^{-7}$.",
+            "incorrect": "Yana bir bor qarang: Vergulni 7 xona o‘ngga surib, $8{,}5$ ni olamiz."
+          },
+          "solution": [
+            "Vergulni 7 xona o‘ngga surib, $8{,}5$ ni olamiz.",
+            "$0{,}000\\,000\\,85=8{,}5\\cdot10^{-7}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Sonni standart shaklda yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-02-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$5{,}6409$ sonini yuzdan birgacha yaxlitlang.",
+          "answer": {
+            "type": "number",
+            "value": "5.64"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5{,}6409\\approx5{,}64$.",
+            "incorrect": "Yana bir bor qarang: Mingdan birlar raqami $0<5$, shuning uchun yuzdan birlar o‘zgarmaydi."
+          },
+          "solution": [
+            "Mingdan birlar raqami $0<5$, shuning uchun yuzdan birlar o‘zgarmaydi.",
+            "$5{,}6409\\approx5{,}64$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 4,
+              "quote": "Sonni yuzdan birgacha yaxlitlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                4
+              ],
+              "page_text_sha256": [
+                "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            4
+          ],
+          "page_text_sha256": [
+            "a226d2f5c455359c5d9d0658a03af39c564a3fe0bb06f476f1137d20ecdacec1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

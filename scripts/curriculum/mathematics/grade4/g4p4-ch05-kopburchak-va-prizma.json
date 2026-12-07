@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch05",
+    "order": 5,
+    "title": "Ko‘pburchak va prizma"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-08-r1",
+      "sequence": 8,
+      "title": "Ko‘pburchak va prizma",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p026-karton-qogoz",
+          "kind": "image",
+          "src": "matematika-4-p4/p026-karton-qogoz.webp",
+          "width": 447,
+          "height": 294
+        },
+        {
+          "id": "p026-prizma-asoslarini-moslash",
+          "kind": "image",
+          "src": "matematika-4-p4/p026-prizma-asoslarini-moslash.webp",
+          "width": 701,
+          "height": 327
+        },
+        {
+          "id": "p026-qizil-oltiburchakli-prizma",
+          "kind": "image",
+          "src": "matematika-4-p4/p026-qizil-oltiburchakli-prizma.webp",
+          "width": 157,
+          "height": 167
+        },
+        {
+          "id": "p026-prizma-izlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p026-prizma-izlari.webp",
+          "width": 935,
+          "height": 122
+        },
+        {
+          "id": "p026-prizma-namunasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p026-prizma-namunasi.webp",
+          "width": 169,
+          "height": 186
+        },
+        {
+          "id": "p027-prizmaning-asos-va-yon-yoqlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p027-prizmaning-asos-va-yon-yoqlari.webp",
+          "width": 330,
+          "height": 333
+        },
+        {
+          "id": "p027-uchburchakli-prizma",
+          "kind": "image",
+          "src": "matematika-4-p4/p027-uchburchakli-prizma.webp",
+          "width": 110,
+          "height": 176
+        },
+        {
+          "id": "p027-uchta-prizma",
+          "kind": "image",
+          "src": "matematika-4-p4/p027-uchta-prizma.webp",
+          "width": 530,
+          "height": 170
+        },
+        {
+          "id": "p028-prizma-yuzi-sxemalari",
+          "kind": "image",
+          "src": "matematika-4-p4/p028-prizma-yuzi-sxemalari.webp",
+          "width": 879,
+          "height": 203
+        },
+        {
+          "id": "p028-vatman-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p028-vatman-kodi.webp",
+          "width": 894,
+          "height": 129
+        }
+      ],
+      "cards": [
+        {
+          "title": "Prizmaning ikki asosi",
+          "body": "Prizmaning ikkita bir xil ko‘pburchak asosi bor. Asoslar qarama-qarshi joylashadi.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Ikki qarama-qarshi yog‘i ko‘pburchak, qolgan yoqlari esa to‘g‘ri to‘rtburchak bo‘lgan hajmli shakl prizma deb ataladi."
+            }
+          ],
+          "figures": [
+            "p026-karton-qogoz",
+            "p026-prizma-namunasi",
+            "p027-prizmaning-asos-va-yon-yoqlari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "fa51e7bf18f8ee6e290753c0f871a2fd6815e914b72e687874203f75aae57028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Prizmaning yon yoqlari",
+          "body": "Uchburchakli prizmaning 2 ta uchburchak asosi va 3 ta to‘g‘ri to‘rtburchak yon yog‘i bor.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Uchta yon yog‘i - to‘g‘ri to‘rtburchaklar."
+            }
+          ],
+          "figures": [
+            "p027-uchburchakli-prizma",
+            "p026-qizil-oltiburchakli-prizma"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "2caf9e0949853944566c98bf490a7f082405b9d870fe8f0067392328dc58b85c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Besh yon yoq",
+          "problem": "Beshburchakli prizma uchun 16 cm ga 25 cm bo‘lgan 5 ta taxtacha tayyorlandi. Jami necha kvadrat detsimetr taxta kerak?",
+          "steps": [
+            "Bitta taxtacha $16\\times25=400$ cm².",
+            "Beshta taxtacha $5\\times400=2000$ cm². $2000\\div100=20$ dm²."
+          ],
+          "answer": "20 dm²",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Bu taxtachalar uchun qancha material ketgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "2caf9e0949853944566c98bf490a7f082405b9d870fe8f0067392328dc58b85c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hajmli shakllarga asos bo‘ladigan yassi shakllarning harflarini chapdan o‘ngga tanlang.",
+          "figure": "p026-prizma-asoslarini-moslash",
+          "options": [
+            {
+              "id": "o1",
+              "label": "f, a, e, b"
+            },
+            {
+              "id": "o2",
+              "label": "f, e, a, b"
+            },
+            {
+              "id": "o3",
+              "label": "f, e, b, a"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos harflar f, e, a va b.",
+            "incorrect": "Yana bir bor qarang: Chapdan asoslar uchburchak, beshburchak, oltiburchak va sakkizburchak."
+          },
+          "solution": [
+            "Chapdan asoslar uchburchak, beshburchak, oltiburchak va sakkizburchak.",
+            "Mos harflar f, e, a va b."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Har bir hajmli shakl uchun yassi shakllar orasidan uning juftini tanlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "fa51e7bf18f8ee6e290753c0f871a2fd6815e914b72e687874203f75aae57028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Oltiburchakli prizma izlarida bitta ortiqcha shakl va bitta yetishmagan shakl bor. Ular qaysi?",
+          "figure": "p026-prizma-izlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ortiqcha doira, yetishmagan to‘g‘ri to‘rtburchak"
+            },
+            {
+              "id": "o2",
+              "label": "Ortiqcha oltiburchak, yetishmagan doira"
+            },
+            {
+              "id": "o3",
+              "label": "Ortiqcha doira, yetishmagan oltiburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Izlarda ikkita oltiburchak va beshta to‘g‘ri to‘rtburchak bor. Doira ortiqcha.",
+            "incorrect": "Yana bir bor qarang: Prizmaga ikkita oltiburchak va oltita to‘g‘ri to‘rtburchak kerak."
+          },
+          "solution": [
+            "Prizmaga ikkita oltiburchak va oltita to‘g‘ri to‘rtburchak kerak.",
+            "Izlarda ikkita oltiburchak va beshta to‘g‘ri to‘rtburchak bor. Doira ortiqcha."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Bu yerda qaysi izni tushirishning imkoni yo‘q? Qaysi iz yetishmayapti?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "fa51e7bf18f8ee6e290753c0f871a2fd6815e914b72e687874203f75aae57028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "O‘rtadagi yashil prizmada nechta uch, yoq va qirra bor? Shu tartibda javobni tanlang.",
+          "figure": "p027-uchta-prizma",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10, 5, 15"
+            },
+            {
+              "id": "o2",
+              "label": "10, 7, 15"
+            },
+            {
+              "id": "o3",
+              "label": "12, 8, 18"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yoq 2 asos va 5 yon yoqdan iborat. Qirralar 5 tadan uch guruh.",
+            "incorrect": "Yana bir bor qarang: Asoslari beshburchak. Ikki asosda 10 ta uch."
+          },
+          "solution": [
+            "Asoslari beshburchak. Ikki asosda 10 ta uch.",
+            "Yoq 2 asos va 5 yon yoqdan iborat. Qirralar 5 tadan uch guruh."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Ularda nechta uch, yoq va qirra borligini ayting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "2caf9e0949853944566c98bf490a7f082405b9d870fe8f0067392328dc58b85c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi o‘ng to‘q sariq prizmaning asoslari oltiburchak. Uning nechta qirrasi bor?",
+          "figure": "p027-uchta-prizma",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6+6+6=18$.",
+            "incorrect": "Yana bir bor qarang: Har asosda 6 tadan qirra bor. Yon tomonda yana 6 ta qirra bor."
+          },
+          "solution": [
+            "Har asosda 6 tadan qirra bor. Yon tomonda yana 6 ta qirra bor.",
+            "$6+6+6=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Ularda nechta uch, yoq va qirra borligini ayting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "2caf9e0949853944566c98bf490a7f082405b9d870fe8f0067392328dc58b85c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chap sxemada $x$ bilan belgilangan bitta katak yuzi necha kvadrat millimetr?",
+          "figure": "p028-prizma-yuzi-sxemalari",
+          "answer": {
+            "type": "number",
+            "value": "2127"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=10635\\div5=2127$ mm².",
+            "incorrect": "Yana bir bor qarang: Besh katak yuzlari yig‘indisi $45242-34607=10635$ mm²."
+          },
+          "solution": [
+            "Besh katak yuzlari yig‘indisi $45242-34607=10635$ mm².",
+            "$x=10635\\div5=2127$ mm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Tenglamalar tuzing va ularni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "3a5e8a4fcee59fb10f97107789f9a7457d52832474236445539bb1d99aa6434b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘ng sxemada $y$ bilan belgilangan bitta katak yuzi necha kvadrat santimetr?",
+          "figure": "p028-prizma-yuzi-sxemalari",
+          "answer": {
+            "type": "number",
+            "value": "1543"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=4629\\div3=1543$ cm².",
+            "incorrect": "Yana bir bor qarang: Uchta katakning yuzi $9183-4554=4629$ cm²."
+          },
+          "solution": [
+            "Uchta katakning yuzi $9183-4554=4629$ cm².",
+            "$y=4629\\div3=1543$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Tenglamalar tuzing va ularni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "3a5e8a4fcee59fb10f97107789f9a7457d52832474236445539bb1d99aa6434b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ifoda kodini yeching. Avval qavs ichini, keyin ko‘paytirishni, so‘ng ayirish va qo‘shishni hisoblang. Qog‘oz nomi qanday?",
+          "figure": "p028-vatman-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "VATAMN"
+            },
+            {
+              "id": "o2",
+              "label": "VATMAN"
+            },
+            {
+              "id": "o3",
+              "label": "VATNAM"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $47\\times208=9776$ M, $90000-14469=75531$ A, $75531+9776=85307$ N.",
+            "incorrect": "Yana bir bor qarang: $62244\\div9=6916$ V, $52871\\div7=7553$ A, $6916+7553=14469$ T."
+          },
+          "solution": [
+            "$62244\\div9=6916$ V, $52871\\div7=7553$ A, $6916+7553=14469$ T.",
+            "$47\\times208=9776$ M, $90000-14469=75531$ A, $75531+9776=85307$ N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "ataluvchi qog‘oz nomini ayting."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "3a5e8a4fcee59fb10f97107789f9a7457d52832474236445539bb1d99aa6434b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qirrasi 1 m bo‘lgan bo‘yalgan kubni qirrasi 1 cm bo‘lgan kubchalarga bo‘lishdi. Uchta yog‘i bo‘yalgan kubchalar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta yog‘i bo‘yalgan kubchalar katta kubning uchlarida. Katta kubning 8 ta uchi bor.",
+            "incorrect": "Yana bir bor qarang: Uchta yog‘i bo‘yalgan kubchalar katta kubning uchlarida. Katta kubning 8 ta uchi bor."
+          },
+          "solution": [
+            "Uchta yog‘i bo‘yalgan kubchalar katta kubning uchlarida. Katta kubning 8 ta uchi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Uchta yog‘i bo‘yalgan kubik nechta bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "3a5e8a4fcee59fb10f97107789f9a7457d52832474236445539bb1d99aa6434b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qirrasi 100 ta kichik kubchadan iborat bo‘yalgan kub bo‘lindi. Ikkita yog‘i bo‘yalgan, bitta yog‘i bo‘yalgan va bo‘yoqsiz kubchalarning sonlarini shu tartibda tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1 200, 60 000, 941 192"
+            },
+            {
+              "id": "o2",
+              "label": "1 176, 57 624, 1 000 000"
+            },
+            {
+              "id": "o3",
+              "label": "1 176, 57 624, 941 192"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ichkarida $98\\times98\\times98=941192$ kubcha.",
+            "incorrect": "Yana bir bor qarang: Qirralarning uchlaridan tashqari qismida $12\\times98=1176$ kubcha."
+          },
+          "solution": [
+            "Qirralarning uchlaridan tashqari qismida $12\\times98=1176$ kubcha.",
+            "Yoqlarning chetlaridan tashqari qismida $6\\times98\\times98=57624$ kubcha.",
+            "Ichkarida $98\\times98\\times98=941192$ kubcha."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Hech qaysi yog‘i bo‘yalmagan nechta kubik hosil bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "3a5e8a4fcee59fb10f97107789f9a7457d52832474236445539bb1d99aa6434b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-08-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Beshburchakli prizmaning barcha yoqlari tekislikda alohida tasvirlansa, nechta shakl chiqadi?",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 ta beshburchak asos va 5 ta to‘g‘ri to‘rtburchak yon yoq bor. $2+5=7$.",
+            "incorrect": "Yana bir bor qarang: 2 ta beshburchak asos va 5 ta to‘g‘ri to‘rtburchak yon yoq bor. $2+5=7$."
+          },
+          "solution": [
+            "2 ta beshburchak asos va 5 ta to‘g‘ri to‘rtburchak yon yoq bor. $2+5=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Nechta shakl hosil bo‘ldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "3a5e8a4fcee59fb10f97107789f9a7457d52832474236445539bb1d99aa6434b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            26,
+            27,
+            28
+          ],
+          "page_text_sha256": [
+            "fa51e7bf18f8ee6e290753c0f871a2fd6815e914b72e687874203f75aae57028",
+            "2caf9e0949853944566c98bf490a7f082405b9d870fe8f0067392328dc58b85c",
+            "3a5e8a4fcee59fb10f97107789f9a7457d52832474236445539bb1d99aa6434b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-09-r1",
+      "sequence": 9,
+      "title": "Prizma va uning yoyilmasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p029-metal-ombori",
+          "kind": "image",
+          "src": "matematika-4-p4/p029-metal-ombori.webp",
+          "width": 442,
+          "height": 255
+        },
+        {
+          "id": "p029-prizma-buyumlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p029-prizma-buyumlari.webp",
+          "width": 706,
+          "height": 158
+        },
+        {
+          "id": "p029-uchburchakli-prizma-yoqlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p029-uchburchakli-prizma-yoqlari.webp",
+          "width": 922,
+          "height": 197
+        },
+        {
+          "id": "p029-oltiburchakli-prizma-yoyilmasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p029-oltiburchakli-prizma-yoyilmasi.webp",
+          "width": 583,
+          "height": 291
+        },
+        {
+          "id": "p030-beshburchakli-prizma",
+          "kind": "image",
+          "src": "matematika-4-p4/p030-beshburchakli-prizma.webp",
+          "width": 194,
+          "height": 312
+        },
+        {
+          "id": "p030-oltiburchakli-qolip",
+          "kind": "image",
+          "src": "matematika-4-p4/p030-oltiburchakli-qolip.webp",
+          "width": 385,
+          "height": 167
+        },
+        {
+          "id": "p030-vaqt-kataklari",
+          "kind": "image",
+          "src": "matematika-4-p4/p030-vaqt-kataklari.webp",
+          "width": 840,
+          "height": 82
+        },
+        {
+          "id": "p031-mis-qalay-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p031-mis-qalay-kodi.webp",
+          "width": 786,
+          "height": 482
+        },
+        {
+          "id": "p031-jez-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p031-jez-kodi.webp",
+          "width": 731,
+          "height": 142
+        }
+      ],
+      "cards": [
+        {
+          "title": "Prizma yoyilmasi",
+          "body": "Yoyilmada ikkita bir xil asos va yon yoqlar bor. Oltiburchakli prizmaning 6 ta to‘g‘ri to‘rtburchak yon yog‘i bor.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Oltiburchakli prizmaning yoyilmasi"
+            }
+          ],
+          "figures": [
+            "p029-metal-ombori",
+            "p029-oltiburchakli-prizma-yoyilmasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "4eb45cec0e0b5d6b6fd118f0bf882625a75a190c62552f3803e36937f54929da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "To‘la sirt",
+          "body": "Prizmaning to‘la sirtini topish uchun ikkala asosning yuzi va barcha yon yoqlar yuzlarini qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Akmal chizmada uchburchakli prizmaning alohida qismlarini tasvirladi."
+            }
+          ],
+          "figure": "p029-uchburchakli-prizma-yoqlari",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "4eb45cec0e0b5d6b6fd118f0bf882625a75a190c62552f3803e36937f54929da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qolip uchun tasma",
+          "problem": "Oltiburchakli qolipning har bir tomoni 35 cm. Balandligi 10 cm. Yon tasmaning yuzi qancha?",
+          "steps": [
+            "Oltita yonning uzunligi $6\\times35=210$ cm.",
+            "Tasmaning yuzi $210\\times10=2100$ cm²."
+          ],
+          "answer": "2 100 cm²",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "bu tasmaning yuzi qanday bo‘lishi kerak?"
+            }
+          ],
+          "figure": "p030-oltiburchakli-qolip",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "2e7c60054603725d07ed3d670d73c3753450c3c75bf89f85466f448bd58c1551"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi qaysi buyum to‘g‘ri to‘rtburchak asosli prizma shaklida?",
+          "figure": "p029-prizma-buyumlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Havo shari"
+            },
+            {
+              "id": "o2",
+              "label": "Yotiq g‘isht"
+            },
+            {
+              "id": "o3",
+              "label": "Sham"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yotiq g‘ishtning qarama-qarshi yoqlari to‘g‘ri to‘rtburchaklar.",
+            "incorrect": "Yana bir bor qarang: Yotiq g‘ishtning qarama-qarshi yoqlari to‘g‘ri to‘rtburchaklar."
+          },
+          "solution": [
+            "Yotiq g‘ishtning qarama-qarshi yoqlari to‘g‘ri to‘rtburchaklar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Ushbu buyumlarning qaysilari yoki ularning qaysi qismlari prizma shakliga ega?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "4eb45cec0e0b5d6b6fd118f0bf882625a75a190c62552f3803e36937f54929da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmdagi yoyilmani to‘ldirish uchun qaysi detaldan nusxa kerak?",
+          "figure": "p029-uchburchakli-prizma-yoqlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Eng katta to‘g‘ri to‘rtburchak"
+            },
+            {
+              "id": "o2",
+              "label": "Eng kichik to‘g‘ri to‘rtburchak"
+            },
+            {
+              "id": "o3",
+              "label": "Uchburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchburchakli prizmaning ikkita bir xil asosi bor. Rasmda hozircha bitta uchburchak ko‘rinadi.",
+            "incorrect": "Yana bir bor qarang: Uchburchakli prizmaning ikkita bir xil asosi bor. Rasmda hozircha bitta uchburchak ko‘rinadi."
+          },
+          "solution": [
+            "Uchburchakli prizmaning ikkita bir xil asosi bor. Rasmda hozircha bitta uchburchak ko‘rinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "To‘liq prizma hosil bo‘lishi uchun qanday detaldan nusxa ko‘chirish kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "4eb45cec0e0b5d6b6fd118f0bf882625a75a190c62552f3803e36937f54929da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi uchburchakli prizmaning ikkinchi asosi ham qo‘shilsa, to‘la sirti nechta katak bo‘ladi?",
+          "figure": "p029-uchburchakli-prizma-yoqlari",
+          "answer": {
+            "type": "number",
+            "value": "144"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yon yoqlar $6\\times4=24$, $8\\times4=32$, $10\\times4=40$ katak. Jami $48+24+32+40=144$.",
+            "incorrect": "Yana bir bor qarang: Bir asos $6\\times8\\div2=24$ katak. Ikki asos 48 katak."
+          },
+          "solution": [
+            "Bir asos $6\\times8\\div2=24$ katak. Ikki asos 48 katak.",
+            "Yon yoqlar $6\\times4=24$, $8\\times4=32$, $10\\times4=40$ katak. Jami $48+24+32+40=144$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "prizma to‘la sirtining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "4eb45cec0e0b5d6b6fd118f0bf882625a75a190c62552f3803e36937f54929da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Beshburchakli prizmaning bir xil yon yoqlari 216 cm² dan. Balandligi 18 cm. Asosining perimetri necha santimetr?",
+          "figure": "p030-beshburchakli-prizma",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\times12=60$ cm.",
+            "incorrect": "Yana bir bor qarang: Asosning bir tomoni $216\\div18=12$ cm."
+          },
+          "solution": [
+            "Asosning bir tomoni $216\\div18=12$ cm.",
+            "$5\\times12=60$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "prizmaning asosida yotuvchi beshburchakning perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "2e7c60054603725d07ed3d670d73c3753450c3c75bf89f85466f448bd58c1551"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "18 kg metalldan 750 ta vint yoki 200 ta bolt chiqadi. Bitta bolt bitta vintdan necha gramm og‘ir?",
+          "answer": {
+            "type": "number",
+            "value": "66"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $90-24=66$ g.",
+            "incorrect": "Yana bir bor qarang: $18000\\div750=24$ g va $18000\\div200=90$ g."
+          },
+          "solution": [
+            "$18000\\div750=24$ g va $18000\\div200=90$ g.",
+            "$90-24=66$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Bolt vintdan necha gramm og‘ir?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "2e7c60054603725d07ed3d670d73c3753450c3c75bf89f85466f448bd58c1551"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Vaqtlarni taqqoslang. Avval chap ustun, keyin o‘ng ustundagi ishoralarni yuqoridan pastga tanlang.",
+          "figure": "p030-vaqt-kataklari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "<, >, <, >"
+            },
+            {
+              "id": "o2",
+              "label": ">, >, <, <"
+            },
+            {
+              "id": "o3",
+              "label": "<, <, >, >"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ngda 440 soniya 560 soniyadan kam, 647 soniya 407 soniyadan ko‘p.",
+            "incorrect": "Yana bir bor qarang: Chapda 467 daqiqa 747 daqiqadan kam, 226 daqiqa 220 daqiqadan ko‘p."
+          },
+          "solution": [
+            "Chapda 467 daqiqa 747 daqiqadan kam, 226 daqiqa 220 daqiqadan ko‘p.",
+            "O‘ngda 440 soniya 560 soniyadan kam, 647 soniya 407 soniyadan ko‘p."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "7. Taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "2e7c60054603725d07ed3d670d73c3753450c3c75bf89f85466f448bd58c1551"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodalarni hisoblang. Pastdagi kasrlar uchun mos harflarni toping. Qotishma tarkibidagi ikki metall qanday?",
+          "figure": "p031-mis-qalay-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "MIS va RUX"
+            },
+            {
+              "id": "o2",
+              "label": "KUMUSH va QALAY"
+            },
+            {
+              "id": "o3",
+              "label": "MIS va QALAY"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2\\frac{17}{22}$ Q, $7\\frac4{11}$ A, $6\\frac8{22}$ L, yana $7\\frac4{11}$ A, $4\\frac{14}{15}$ Y.",
+            "incorrect": "Yana bir bor qarang: $4\\frac8{11}$ M, $4\\frac4{22}$ I, $7\\frac6{11}$ S."
+          },
+          "solution": [
+            "$4\\frac8{11}$ M, $4\\frac4{22}$ I, $7\\frac6{11}$ S.",
+            "$2\\frac{17}{22}$ Q, $7\\frac4{11}$ A, $6\\frac8{22}$ L, yana $7\\frac4{11}$ A, $4\\frac{14}{15}$ Y."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Bronza qanday metallar qotishmasidan iborat ekanini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "84e4d8a4e3c507239891892481fa7873d44b6e0b3abf20fc43c8e73d97912d77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "70 ta metall bo‘lakdan detal yasashadi. Har 7 ta detalning qoldig‘idan yana bir bo‘lak tayyorlash mumkin. Qoldiqlardan qayta foydalansak, jami nechta detal chiqadi?",
+          "answer": {
+            "type": "number",
+            "value": "81"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yangi 10 ta detalning 7 ta qoldig‘idan yana 1 ta bo‘lak chiqadi. Jami $70+10+1=81$ detal.",
+            "incorrect": "Yana bir bor qarang: Avval 70 ta detal va $70\\div7=10$ ta yangi bo‘lak."
+          },
+          "solution": [
+            "Avval 70 ta detal va $70\\div7=10$ ta yangi bo‘lak.",
+            "Yangi 10 ta detalning 7 ta qoldig‘idan yana 1 ta bo‘lak chiqadi. Jami $70+10+1=81$ detal."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "70 ta bo‘lakdan nechta detal yasash mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "84e4d8a4e3c507239891892481fa7873d44b6e0b3abf20fc43c8e73d97912d77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$x=17$ bo‘lganda ifodalarni hisoblang. Natijalarni o‘sish tartibida yozing. Birinchi uchta harf qanday metall nomini beradi?",
+          "figure": "p031-jez-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ZES"
+            },
+            {
+              "id": "o2",
+              "label": "JES"
+            },
+            {
+              "id": "o3",
+              "label": "JEZ"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sish tartibi 368 J, 591 E, 783 Z, 803 S, 2 380 N, 6 800 K. Birinchi uchta harf JEZ.",
+            "incorrect": "Yana bir bor qarang: O‘sish tartibi 368 J, 591 E, 783 Z, 803 S, 2 380 N, 6 800 K. Birinchi uchta harf JEZ."
+          },
+          "solution": [
+            "O‘sish tartibi 368 J, 591 E, 783 Z, 803 S, 2 380 N, 6 800 K. Birinchi uchta harf JEZ."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Natijalarni o‘sib borish tartibida yozib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "84e4d8a4e3c507239891892481fa7873d44b6e0b3abf20fc43c8e73d97912d77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-09-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "250 ta mix 3 kg. 70 ta mix necha gramm?",
+          "answer": {
+            "type": "number",
+            "value": "840"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $70\\times12=840$ g.",
+            "incorrect": "Yana bir bor qarang: Bitta mix $3000\\div250=12$ g."
+          },
+          "solution": [
+            "Bitta mix $3000\\div250=12$ g.",
+            "$70\\times12=840$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "necha gramm mix sotib olish kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "84e4d8a4e3c507239891892481fa7873d44b6e0b3abf20fc43c8e73d97912d77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            29,
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "4eb45cec0e0b5d6b6fd118f0bf882625a75a190c62552f3803e36937f54929da",
+            "2e7c60054603725d07ed3d670d73c3753450c3c75bf89f85466f448bd58c1551",
+            "84e4d8a4e3c507239891892481fa7873d44b6e0b3abf20fc43c8e73d97912d77"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

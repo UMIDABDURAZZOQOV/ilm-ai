@@ -1,0 +1,4881 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p3",
+  "chapter": {
+    "id": "math-3-p3-ch02",
+    "order": 2,
+    "title": "Yuz va hajm birliklari"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p3-07-r2",
+      "sequence": 7,
+      "title": "Yuz birliklari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p023-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p023-2.webp",
+          "width": 346,
+          "height": 351
+        },
+        {
+          "id": "p023-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p023-3.webp",
+          "width": 896,
+          "height": 251
+        },
+        {
+          "id": "p024-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p024-1.webp",
+          "width": 301,
+          "height": 306
+        },
+        {
+          "id": "p024-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p024-2.webp",
+          "width": 190,
+          "height": 199
+        },
+        {
+          "id": "p024-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p024-3.webp",
+          "width": 917,
+          "height": 135
+        },
+        {
+          "id": "p025-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p025-1.webp",
+          "width": 873,
+          "height": 370
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yuz nima?",
+          "body": "Shaklning yuzi — uning ichiga joylashtirish mumkin bo‘lgan o‘lchov kvadratlari soni.\n\nBirlik sifatida tomoni 1 mm, 1 cm, 1 dm, 1 m bo‘lgan kvadratlar olinadi. Ularning yuzi 1 mm², 1 cm², 1 dm², 1 m² deb belgilanadi.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Shaklning yuzi - bu uning ichki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "4ea2a0c02ea355f99cc912efa7fc1d631fc207338bfb3cbfe27fd0f72747863e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p023-2"
+        },
+        {
+          "title": "Yuz birliklarining bog‘lanishi",
+          "body": "1 dm² kvadratga 10 qator, har birida 10 tadan 1 cm² li kvadrat joylashadi: 1 dm² $= 100$ cm².\n\n1 cm² $= 100$ mm², 1 m² $= 100$ dm² $= 10\\,000$ cm².",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "1 kvadrat detsimetrda necha kvadrat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p024-1",
+            "p024-3"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Pavilyon maydoni",
+          "problem": "Maydonning bo‘yi 8 m, eni undan 4 m 6 dm qisqa. Uni tomoni 20 cm li kvadrat plitkalar bilan qoplashadi. Maydon yuzi qancha va nechta plitka kerak?",
+          "steps": [
+            "Eni: 80 dm $-$ 46 dm $= 34$ dm.",
+            "Yuzi: $80 \\cdot 34 = 2720$ dm² $= 27$ m² 20 dm².",
+            "Bitta plitka: 2 dm $\\cdot$ 2 dm $= 4$ dm²; $2720 : 4 = 680$ ta."
+          ],
+          "answer": "27 m² 20 dm², 680 ta plitka",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Avtobus bekati pavilyonining"
+            }
+          ],
+          "figure": "p024-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yo‘l qanday ataladi?",
+          "problem": "Hisoblang va javoblarni jadvaldagi tartibda harflarga almashtiring: 60, 738, 1379, 215, 93, 160, 1000, 331, 160. A $400 : 50 \\cdot 20$, B $6000 : (72 + 28)$, K $93 - 12 \\cdot 7 + 322$, R $42 \\cdot 20 - 17 \\cdot 6$, S $(180 : 3 - 17) \\cdot 5$, T $8000 : (80 : 10)$, U $175 \\cdot 1 + 602 \\cdot 2$, CH $1000 - (222 \\cdot 4 + 19)$.",
+          "steps": [
+            "A 160, B 60, K 331, R 738.",
+            "S 215, T 1000, U 1379, CH 93.",
+            "60 B, 738 R, 1379 U, 215 S, 93 CH, 160 A, 1000 T, 331 K, 160 A."
+          ],
+          "answer": "BRUSCHATKA — kub yoki parallelepiped shaklidagi toshlar yotqizilgan yo‘l",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Hisoblang. To‘g‘ri burchakli parallelepiped"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-07-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchta maydon har xil kvadrat plitkalar bilan qoplangan. Eng kichik plitkalar 10 qator, har birida 10 tadan, tomoni 1 dm. Maydonning yuzi necha kvadrat detsimetr?",
+          "figure": "p023-3",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har biri 1 dm², demak yuz $100$ dm² $= 1$ m².",
+            "incorrect": "Yana bir bor qarang: Eng mayda plitkalar: $10 \\cdot 10 = 100$ ta — eng ko‘p plitka shu holatda kerak."
+          },
+          "solution": [
+            "Eng mayda plitkalar: $10 \\cdot 10 = 100$ ta — eng ko‘p plitka shu holatda kerak.",
+            "Har biri 1 dm², demak yuz $100$ dm² $= 1$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "maydonning yuzi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "4ea2a0c02ea355f99cc912efa7fc1d631fc207338bfb3cbfe27fd0f72747863e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "1 m² necha kvadrat santimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "10000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100 \\cdot 100 = 10000$ cm².",
+            "incorrect": "Yana bir bor qarang: 1 m² $= 100$ dm², 1 dm² $= 100$ cm²."
+          },
+          "solution": [
+            "1 m² $= 100$ dm², 1 dm² $= 100$ cm².",
+            "$100 \\cdot 100 = 10000$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bo‘sh joylarni to‘ldirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 21 cm² va 2100 mm².",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$=$"
+            },
+            {
+              "id": "o2",
+              "label": "$>$"
+            },
+            {
+              "id": "o3",
+              "label": "$<$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 21 cm² $= 2100$ mm² — teng.",
+            "incorrect": "Yana bir bor qarang: 1 cm² $= 100$ mm²."
+          },
+          "solution": [
+            "1 cm² $= 100$ mm².",
+            "21 cm² $= 2100$ mm² — teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Taqqoslang. 5 dm2 30 cm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 75 dm² va 7 m² 5 dm².",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$>$"
+            },
+            {
+              "id": "o2",
+              "label": "$=$"
+            },
+            {
+              "id": "o3",
+              "label": "$<$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $75 < 705$.",
+            "incorrect": "Yana bir bor qarang: 7 m² 5 dm² $= 705$ dm²."
+          },
+          "solution": [
+            "7 m² 5 dm² $= 705$ dm².",
+            "$75 < 705$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Taqqoslang. 5 dm2 30 cm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat detsimetrlarda hisoblang: 33 m² 75 dm² + 42 m² 18 dm² − 19 m² 67 dm².",
+          "answer": {
+            "type": "number",
+            "value": "5626"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7593 - 1967 = 5626$ dm² $= 56$ m² 26 dm².",
+            "incorrect": "Yana bir bor qarang: $3375 + 4218 = 7593$ dm²."
+          },
+          "solution": [
+            "$3375 + 4218 = 7593$ dm².",
+            "$7593 - 1967 = 5626$ dm² $= 56$ m² 26 dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Qulaylik uchun eng kichik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat millimetrlarda hisoblang: 426 cm² : 10 + 4 · (5 cm² 32 mm² − 278 mm²).",
+          "answer": {
+            "type": "number",
+            "value": "5276"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $532 - 278 = 254$, $4 \\cdot 254 = 1016$; $4260 + 1016 = 5276$ mm².",
+            "incorrect": "Yana bir bor qarang: 426 cm² $= 42600$ mm², $42600 : 10 = 4260$."
+          },
+          "solution": [
+            "426 cm² $= 42600$ mm², $42600 : 10 = 4260$.",
+            "$532 - 278 = 254$, $4 \\cdot 254 = 1016$; $4260 + 1016 = 5276$ mm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Qulaylik uchun eng kichik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "O‘yin maydonchalari bir xil uchta bo‘lakdan (sariq, yashil, to‘q sariq) turlicha yig‘ilgan. Birinchi shaklning yuzi 4 cm². Qaysi shaklning yuzi eng katta?",
+          "figure": "p025-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Birinchisiniki"
+            },
+            {
+              "id": "o2",
+              "label": "Uyga o‘xshaganiniki"
+            },
+            {
+              "id": "o3",
+              "label": "Eng balandiniki"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasining yuzi teng — 4 cm² dan"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘laklar yuzlari yig‘indisi o‘zgarmaydi: har birining yuzi 4 cm².",
+            "incorrect": "Yana bir bor qarang: Har bir shakl aynan o‘sha uchta bo‘lakdan tuzilgan."
+          },
+          "solution": [
+            "Har bir shakl aynan o‘sha uchta bo‘lakdan tuzilgan.",
+            "Bo‘laklar yuzlari yig‘indisi o‘zgarmaydi: har birining yuzi 4 cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Qaysi shaklning yuzi eng katta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: 42 dm² 26 cm² − 15 dm² 63 cm² + 14 dm² 19 cm².",
+          "answer": {
+            "type": "number",
+            "value": "4082"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2663 + 1419 = 4082$ cm².",
+            "incorrect": "Yana bir bor qarang: $4226 - 1563 = 2663$ cm²."
+          },
+          "solution": [
+            "$4226 - 1563 = 2663$ cm².",
+            "$2663 + 1419 = 4082$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Eng kichik yuz o‘lchov birligiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: 300 · (4 dm² − 193 cm²).",
+          "answer": {
+            "type": "number",
+            "value": "62100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $300 \\cdot 207 = 62100$ cm².",
+            "incorrect": "Yana bir bor qarang: 4 dm² $= 400$ cm²; $400 - 193 = 207$ cm²."
+          },
+          "solution": [
+            "4 dm² $= 400$ cm²; $400 - 193 = 207$ cm².",
+            "$300 \\cdot 207 = 62100$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Eng kichik yuz o‘lchov birligiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-07-r2:q10",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi yo‘lka 17 m 40 cm ga 1 m 48 cm, ikkinchisi 15 m 80 cm ga 1 m 12 cm. Qaysi yo‘lkaning yuzi katta va qancha katta?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Birinchisiniki, 80 560 cm² ga"
+            },
+            {
+              "id": "o2",
+              "label": "Ikkinchisiniki, 80 560 cm² ga"
+            },
+            {
+              "id": "o3",
+              "label": "Birinchisiniki, 8 056 cm² ga"
+            },
+            {
+              "id": "o4",
+              "label": "Ikkalasi teng"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $257520 - 176960 = 80560$ cm² $= 8$ m² 5 dm² 60 cm².",
+            "incorrect": "Yana bir bor qarang: Birinchi: $1740 \\cdot 148 = 257520$ cm²; ikkinchi: $1580 \\cdot 112 = 176960$ cm²."
+          },
+          "solution": [
+            "Birinchi: $1740 \\cdot 148 = 257520$ cm²; ikkinchi: $1580 \\cdot 112 = 176960$ cm².",
+            "$257520 - 176960 = 80560$ cm² $= 8$ m² 5 dm² 60 cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Qaysi yo‘lkaning yuzi katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "4ea2a0c02ea355f99cc912efa7fc1d631fc207338bfb3cbfe27fd0f72747863e",
+            "c5ece756c0e303fa34513f60fbf038ec76bd0d32a6509dcdf7474f66466af8bd",
+            "9adc8703638b0b3da17957b74c3a2a875d6abe7a9ff4822933b0ac01ba8c5a13"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p3-08-r2",
+      "sequence": 8,
+      "title": "Ar va gektar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p026-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p026-2.webp",
+          "width": 907,
+          "height": 173
+        },
+        {
+          "id": "p027-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p027-1.webp",
+          "width": 870,
+          "height": 273
+        },
+        {
+          "id": "p027-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p027-2.webp",
+          "width": 848,
+          "height": 201
+        },
+        {
+          "id": "p027-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p027-3.webp",
+          "width": 910,
+          "height": 162
+        },
+        {
+          "id": "p028-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p028-1.webp",
+          "width": 284,
+          "height": 292
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ar va gektar",
+          "body": "Katta maydonlar — dalalar, bog‘lar — arlar va gektarlarda o‘lchanadi.\n\n1 ar $= 100$ m² (1 a), 1 gektar $= 100$ a $= 10\\,000$ m² (1 ha).",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Katta maydonlar arlar va gektarlarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "487e3415f22cf032df2379a2dc05f6c0de757e6bb3243b1b044d07687dab19c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p026-2"
+        },
+        {
+          "title": "Hosildorlik",
+          "body": "Hosildorlik — bir birlik maydondan olinadigan hosil.\n\nKartoshka hosildorligi 270 q/ha bo‘lsa, har gektardan 270 sentner hosil olinadi.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Hosildorlik - bu bir birlik maydondan"
+            }
+          ],
+          "figures": [
+            "p028-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "9a8db931743e21550d9c58c841e94b2ee8a4adf090a18c2aad9e798468d5c142"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Dala yuzi",
+          "problem": "Maydonning bo‘yi 2450 m, eni bo‘yidan 7 marta qisqa. Uning yuzini toping. Yuz qiymatida nechta to‘liq yuzlik bor?",
+          "steps": [
+            "Eni: $2450 : 7 = 350$ m.",
+            "Yuzi: $2450 \\cdot 350 = 857500$ m² $= 85$ ha 75 a.",
+            "To‘liq yuzliklar: $857500 : 100 = 8575$ ta."
+          ],
+          "answer": "857 500 m², 8575 ta to‘liq yuzlik",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "eni esa bo‘yidan 7 marta qisqa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "487e3415f22cf032df2379a2dc05f6c0de757e6bb3243b1b044d07687dab19c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kartoshka hosili",
+          "problem": "Hosildorlik 270 q/ha. Bo‘yi 2 km, eni 500 m bo‘lgan maydondan necha tonna kartoshka olinadi?",
+          "steps": [
+            "Yuzi: $2000 \\cdot 500 = 1000000$ m² $= 100$ ha.",
+            "Hosil: $270 \\cdot 100 = 27000$ q.",
+            "1 t $= 10$ q: $27000 : 10 = 2700$ t."
+          ],
+          "answer": "2700 t",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Bo‘yi 2 km, eni 500 m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "9a8db931743e21550d9c58c841e94b2ee8a4adf090a18c2aad9e798468d5c142"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-08-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "3 ha 5 a necha kvadrat metr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "30500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30000 + 500 = 30500$ m².",
+            "incorrect": "Yana bir bor qarang: 3 ha $= 30000$ m², 5 a $= 500$ m²."
+          },
+          "solution": [
+            "3 ha $= 30000$ m², 5 a $= 500$ m².",
+            "$30000 + 500 = 30500$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "kvadrat metrlarda: 7 gektar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "487e3415f22cf032df2379a2dc05f6c0de757e6bb3243b1b044d07687dab19c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "4500 m² necha ar bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4500 : 100 = 45$ a.",
+            "incorrect": "Yana bir bor qarang: 1 a $= 100$ m²."
+          },
+          "solution": [
+            "1 a $= 100$ m².",
+            "$4500 : 100 = 45$ a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "arlarda: 5 gektar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "487e3415f22cf032df2379a2dc05f6c0de757e6bb3243b1b044d07687dab19c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Taqqoslang: 310 a va 3 ha.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$<$"
+            },
+            {
+              "id": "o2",
+              "label": "$>$"
+            },
+            {
+              "id": "o3",
+              "label": "$=$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $310 > 300$.",
+            "incorrect": "Yana bir bor qarang: 3 ha $= 300$ a."
+          },
+          "solution": [
+            "3 ha $= 300$ a.",
+            "$310 > 300$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Taqqoslang. 230m2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "487e3415f22cf032df2379a2dc05f6c0de757e6bb3243b1b044d07687dab19c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Loviya 7 ha 19 a ga ekildi. Makkajo‘xori loviyadan 3 ha 5 a ko‘p, bug‘doy makkajo‘xoridan 4 marta kam. Dehqon yerining umumiy yuzi necha ar?",
+          "figure": "p027-1",
+          "answer": {
+            "type": "number",
+            "value": "1999"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $719 + 1024 + 256 = 1999$ a $= 19$ ha 99 a.",
+            "incorrect": "Yana bir bor qarang: Makkajo‘xori: $719 + 305 = 1024$ a; bug‘doy: $1024 : 4 = 256$ a."
+          },
+          "solution": [
+            "Makkajo‘xori: $719 + 305 = 1024$ a; bug‘doy: $1024 : 4 = 256$ a.",
+            "Jami: $719 + 1024 + 256 = 1999$ a $= 19$ ha 99 a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Fermerga tegishli yerning umumiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "23185725e2031cf1f6f0c58013fb27654100b1b8ec5ad524da4ea044f3a1e44f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi qaysi ko‘pburchaklarda to‘g‘ri burchak bor?",
+          "figure": "p027-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Faqat 3-shaklda"
+            },
+            {
+              "id": "o2",
+              "label": "2- va 3-shakllarda"
+            },
+            {
+              "id": "o3",
+              "label": "1- va 4-shakllarda"
+            },
+            {
+              "id": "o4",
+              "label": "Hammasida"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 4-shakl — to‘g‘ri burchakli uchburchak; 2- va 3-shakllarning burchaklari to‘g‘ri emas.",
+            "incorrect": "Yana bir bor qarang: 1-shaklda chap tomon pastki va yuqori tomonlarga tik."
+          },
+          "solution": [
+            "1-shaklda chap tomon pastki va yuqori tomonlarga tik.",
+            "4-shakl — to‘g‘ri burchakli uchburchak; 2- va 3-shakllarning burchaklari to‘g‘ri emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "To‘g‘ri burchakli ko‘pburchaklarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "23185725e2031cf1f6f0c58013fb27654100b1b8ec5ad524da4ea044f3a1e44f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "12 ta millionlik 400 ta minglik 830 ta birlikdan iborat sonni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "12400830"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $= 12400830$.",
+            "incorrect": "Yana bir bor qarang: $12 \\cdot 1000000 + 400 \\cdot 1000 + 830$."
+          },
+          "solution": [
+            "$12 \\cdot 1000000 + 400 \\cdot 1000 + 830$.",
+            "$= 12400830$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "12ta millionlik 400ta minglik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "23185725e2031cf1f6f0c58013fb27654100b1b8ec5ad524da4ea044f3a1e44f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Javdardan 252 451 kg hosil olindi. Necha to‘liq sentner hosil yig‘ib olindi?",
+          "figure": "p027-3",
+          "answer": {
+            "type": "number",
+            "value": "2524"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $252451 : 100 = 2524$ (qoldiq 51 kg) — 2524 to‘liq sentner.",
+            "incorrect": "Yana bir bor qarang: 1 q $= 100$ kg."
+          },
+          "solution": [
+            "1 q $= 100$ kg.",
+            "$252451 : 100 = 2524$ (qoldiq 51 kg) — 2524 to‘liq sentner."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Necha to‘liq sentner hosil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "23185725e2031cf1f6f0c58013fb27654100b1b8ec5ad524da4ea044f3a1e44f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bir uyum pichanni ot bir oyda, echki ikki oyda, qo‘y uch oyda, quyon olti oyda yeydi. Hammasi birgalikda qancha vaqtda yeydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yarim oyda"
+            },
+            {
+              "id": "o2",
+              "label": "Bir oyda"
+            },
+            {
+              "id": "o3",
+              "label": "Ikki oyda"
+            },
+            {
+              "id": "o4",
+              "label": "Chorak oyda"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $1 + \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = 2$ uyum bir oyda, demak 1 uyum — yarim oyda.",
+            "incorrect": "Yana bir bor qarang: Bir oyda: ot 1 uyum, echki yarim, qo‘y uchdan bir, quyon oltidan bir uyum yeydi."
+          },
+          "solution": [
+            "Bir oyda: ot 1 uyum, echki yarim, qo‘y uchdan bir, quyon oltidan bir uyum yeydi.",
+            "Jami $1 + \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = 2$ uyum bir oyda, demak 1 uyum — yarim oyda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Barcha hayvonlar bu pichanni birgalikda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "9a8db931743e21550d9c58c841e94b2ee8a4adf090a18c2aad9e798468d5c142"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Arlarda hisoblang: 45 ha 12 a + 81 ha 38 a − 16 ha 87 a.",
+          "answer": {
+            "type": "number",
+            "value": "10963"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12650 - 1687 = 10963$ a $= 109$ ha 63 a.",
+            "incorrect": "Yana bir bor qarang: $4512 + 8138 = 12650$ a."
+          },
+          "solution": [
+            "$4512 + 8138 = 12650$ a.",
+            "$12650 - 1687 = 10963$ a $= 109$ ha 63 a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Eng kichik o‘lchov birligiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "9a8db931743e21550d9c58c841e94b2ee8a4adf090a18c2aad9e798468d5c142"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-08-r2:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Maydon 87 ha. Birinchi kun 23 ha 16 a, ikkinchi kun undan 1 ha 45 a ko‘p shudgor qilindi. Uchinchi kunga necha ar qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "3923"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki kunda: $2316 + 2461 = 4777$ a; qoldi $8700 - 4777 = 3923$ a $= 39$ ha 23 a.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi kun: $2316 + 145 = 2461$ a."
+          },
+          "solution": [
+            "Ikkinchi kun: $2316 + 145 = 2461$ a.",
+            "Ikki kunda: $2316 + 2461 = 4777$ a; qoldi $8700 - 4777 = 3923$ a $= 39$ ha 23 a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Uchinchi kunga qancha gektar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "9a8db931743e21550d9c58c841e94b2ee8a4adf090a18c2aad9e798468d5c142"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            26,
+            27,
+            28
+          ],
+          "page_text_sha256": [
+            "487e3415f22cf032df2379a2dc05f6c0de757e6bb3243b1b044d07687dab19c6",
+            "23185725e2031cf1f6f0c58013fb27654100b1b8ec5ad524da4ea044f3a1e44f",
+            "9a8db931743e21550d9c58c841e94b2ee8a4adf090a18c2aad9e798468d5c142"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p3-09-r1",
+      "sequence": 9,
+      "title": "Yuz birliklarining bog‘lanishlari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p029-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p029-1.webp",
+          "width": 421,
+          "height": 237
+        },
+        {
+          "id": "p029-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p029-2.webp",
+          "width": 312,
+          "height": 265
+        },
+        {
+          "id": "p029-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p029-3.webp",
+          "width": 904,
+          "height": 218
+        },
+        {
+          "id": "p030-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p030-1.webp",
+          "width": 342,
+          "height": 306
+        },
+        {
+          "id": "p030-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p030-2.webp",
+          "width": 929,
+          "height": 548
+        },
+        {
+          "id": "p031-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p031-1.webp",
+          "width": 778,
+          "height": 112
+        },
+        {
+          "id": "p031-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p031-2.webp",
+          "width": 378,
+          "height": 312
+        }
+      ],
+      "cards": [
+        {
+          "title": "Barcha yuz birliklari bog‘langan",
+          "body": "Yuz birliklari zanjiri: ha → a → m² → dm² → cm² → mm². Har bir qo‘shni birlik keyingisidan 100 marta katta.\n\nKattadan kichikka o‘tishda 100 ga ko‘paytiramiz, kichikdan kattaga o‘tishda 100 ga bo‘lamiz.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Barcha yuz birliklari"
+            }
+          ],
+          "figures": [
+            "p029-3",
+            "p029-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "df8caee00166cc12eda973faec0a5cb9f54cb669dd9dae53dc9f2d3d9f429274"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir ar qancha?",
+          "body": "Tomoni 10 m bo‘lgan kvadratning yuzi $10 \\cdot 10 = 100$ m², ya’ni 1 ar.\n\n1 a $= 100$ m² $= 10\\,000$ dm², 1 ha $= 100$ a $= 10\\,000$ m².",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Rasmdan foydalanib, bu kvadratda"
+            }
+          ],
+          "figures": [
+            "p030-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "3fb190b0e2655bcdaf30e8803e0a949ed49d38176afb2734fe0cec23bcca486a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Quroq yostiq",
+          "problem": "Madina 10 cm × 10 cm li bir xil parchalar tayyorladi. Yostiqning har bir tomonida 4 tadan parcha bor. Yostiq qanday o‘lchamda va unga nechta parcha ketadi?",
+          "steps": [
+            "Tomoni: $4 \\cdot 10 = 40$ cm.",
+            "Parchalar: $4 \\cdot 4 = 16$ ta."
+          ],
+          "answer": "40 cm × 40 cm, 16 ta parcha",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Yostiq uchun qancha"
+            }
+          ],
+          "figure": "p029-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "df8caee00166cc12eda973faec0a5cb9f54cb669dd9dae53dc9f2d3d9f429274"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Quroq tikish texnikasi",
+          "problem": "$72000 : 60 \\cdot 3 + 90000 : (63000 : 70 + 100) - 2100$ ni amallar tartibida hisoblang. Natijalar: V 3600, K 1590, O 90, P 900, R 3690, CH 1200, E 1000.",
+          "steps": [
+            "Qavs ichida: $63000 : 70 = 900$ (P), $900 + 100 = 1000$ (E).",
+            "So‘ng: $72000 : 60 = 1200$ (CH), $1200 \\cdot 3 = 3600$ (V), $90000 : 1000 = 90$ (O).",
+            "Oxirida: $3600 + 90 = 3690$ (R), $3690 - 2100 = 1590$ (K)."
+          ],
+          "answer": "PECHVORK",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Quroq tikish texnikasi nima deb"
+            }
+          ],
+          "figure": "p031-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "c692e390afa6e7ea4ea2b4ca83b1cb425653bca8c14aad85726ed4ff707094d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-09-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ko‘rpa 180 cm × 220 cm, uning ikkala tomoni ham tomoni 1 dm li kvadrat parchalardan tikiladi. Nechta parcha kerak?",
+          "answer": {
+            "type": "number",
+            "value": "792"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki tomoni: $396 \\cdot 2 = 792$ ta.",
+            "incorrect": "Yana bir bor qarang: Bir tomoni: $18 \\cdot 22 = 396$ ta parcha."
+          },
+          "solution": [
+            "Bir tomoni: $18 \\cdot 22 = 396$ ta parcha.",
+            "Ikki tomoni: $396 \\cdot 2 = 792$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Ko‘rpaning har ikki tomoni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "df8caee00166cc12eda973faec0a5cb9f54cb669dd9dae53dc9f2d3d9f429274"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kvadrat millimetrlarda hisoblang: (400 000 mm² − 30 dm² 4 cm²) · 501.",
+          "answer": {
+            "type": "number",
+            "value": "49899600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $400000 - 300400 = 99600$; $99600 \\cdot 501 = 49899600$ mm².",
+            "incorrect": "Yana bir bor qarang: 30 dm² 4 cm² $= 3004$ cm² $= 300400$ mm²."
+          },
+          "solution": [
+            "30 dm² 4 cm² $= 3004$ cm² $= 300400$ mm².",
+            "$400000 - 300400 = 99600$; $99600 \\cdot 501 = 49899600$ mm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "(400 000 mm2 - 30 dm2 4 cm2)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "df8caee00166cc12eda973faec0a5cb9f54cb669dd9dae53dc9f2d3d9f429274"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: 45 m² 30 dm² : 6 + 1 200 cm² · 82.",
+          "answer": {
+            "type": "number",
+            "value": "173900"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1200 \\cdot 82 = 98400$; $75500 + 98400 = 173900$ cm².",
+            "incorrect": "Yana bir bor qarang: $4530$ dm² $: 6 = 755$ dm² $= 75500$ cm²."
+          },
+          "solution": [
+            "$4530$ dm² $: 6 = 755$ dm² $= 75500$ cm².",
+            "$1200 \\cdot 82 = 98400$; $75500 + 98400 = 173900$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "45 m2 30 dm2: 6 + 1 200 cm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "df8caee00166cc12eda973faec0a5cb9f54cb669dd9dae53dc9f2d3d9f429274"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 ha necha kvadrat metr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "70000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 10000 = 70000$ m².",
+            "incorrect": "Yana bir bor qarang: 1 ha $= 10000$ m²."
+          },
+          "solution": [
+            "1 ha $= 10000$ m².",
+            "$7 \\cdot 10000 = 70000$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Keltirilgan o‘lchov birliklarida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "3fb190b0e2655bcdaf30e8803e0a949ed49d38176afb2734fe0cec23bcca486a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "80 ha necha ar bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "8000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80 \\cdot 100 = 8000$ a.",
+            "incorrect": "Yana bir bor qarang: 1 ha $= 100$ a."
+          },
+          "solution": [
+            "1 ha $= 100$ a.",
+            "$80 \\cdot 100 = 8000$ a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Keltirilgan o‘lchov birliklarida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "3fb190b0e2655bcdaf30e8803e0a949ed49d38176afb2734fe0cec23bcca486a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Quroq ko‘rpada eng kichik kvadrat 8 cm × 8 cm. To‘g‘ri to‘rtburchak bo‘lak 2 ta kichik kvadratga, katta kvadrat 2 ta to‘g‘ri to‘rtburchakka teng. Ko‘rpa har tomonda 6 ta kichik kvadrat uzunligiga teng. Ko‘rpaning yuzi necha cm²?",
+          "figure": "p030-2",
+          "answer": {
+            "type": "number",
+            "value": "2304"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzi: $48 \\cdot 48 = 2304$ cm².",
+            "incorrect": "Yana bir bor qarang: Tomoni: $6 \\cdot 8 = 48$ cm."
+          },
+          "solution": [
+            "Tomoni: $6 \\cdot 8 = 48$ cm.",
+            "Yuzi: $48 \\cdot 48 = 2304$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "bu ko‘rpaning yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "3fb190b0e2655bcdaf30e8803e0a949ed49d38176afb2734fe0cec23bcca486a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ko‘rpa tikish darsi 11:30 da boshlandi: 45 minutlik ikki dars, ular orasida 10 minut tanaffus. Dars soat nechada tugadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "13:00"
+            },
+            {
+              "id": "o2",
+              "label": "12:40"
+            },
+            {
+              "id": "o3",
+              "label": "13:20"
+            },
+            {
+              "id": "o4",
+              "label": "13:10"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 11:30 $+$ 1 soat 40 minut $=$ 13:10.",
+            "incorrect": "Yana bir bor qarang: Jami: $45 + 10 + 45 = 100$ minut $= 1$ soat 40 minut."
+          },
+          "solution": [
+            "Jami: $45 + 10 + 45 = 100$ minut $= 1$ soat 40 minut.",
+            "11:30 $+$ 1 soat 40 minut $=$ 13:10."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Ko‘rpa tikish darsi soat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "c692e390afa6e7ea4ea2b4ca83b1cb425653bca8c14aad85726ed4ff707094d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Naqsh ko‘rinishi va o‘lchamlari bir xil bo‘lgan 4 ta shakldan iborat. Butun naqshning yuzi 784 cm². Har bir shaklning yuzi necha cm²?",
+          "figure": "p031-2",
+          "answer": {
+            "type": "number",
+            "value": "196"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $784 : 4 = 196$ cm².",
+            "incorrect": "Yana bir bor qarang: Shakllar bir xil, demak yuz 4 ga teng bo‘linadi."
+          },
+          "solution": [
+            "Shakllar bir xil, demak yuz 4 ga teng bo‘linadi.",
+            "$784 : 4 = 196$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Agar butun naqshning yuzi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "c692e390afa6e7ea4ea2b4ca83b1cb425653bca8c14aad85726ed4ff707094d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: 14 dm² 53 cm² · 18.",
+          "answer": {
+            "type": "number",
+            "value": "26154"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1453 \\cdot 18 = 26154$ cm².",
+            "incorrect": "Yana bir bor qarang: 14 dm² 53 cm² $= 1453$ cm²."
+          },
+          "solution": [
+            "14 dm² 53 cm² $= 1453$ cm².",
+            "$1453 \\cdot 18 = 26154$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Eng kichik yuz birligiga keltirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "c692e390afa6e7ea4ea2b4ca83b1cb425653bca8c14aad85726ed4ff707094d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-09-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Eng katta quroq choyshabning uzunligi 200 m, kengligi undan 3000 cm qisqa. Uning yuzi necha kvadrat metr?",
+          "answer": {
+            "type": "number",
+            "value": "34000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzi: $200 \\cdot 170 = 34000$ m² $= 3$ ha 40 a.",
+            "incorrect": "Yana bir bor qarang: 3000 cm $= 30$ m; kengligi $200 - 30 = 170$ m."
+          },
+          "solution": [
+            "3000 cm $= 30$ m; kengligi $200 - 30 = 170$ m.",
+            "Yuzi: $200 \\cdot 170 = 34000$ m² $= 3$ ha 40 a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Ushbu quroq choyshabning yuzi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "c692e390afa6e7ea4ea2b4ca83b1cb425653bca8c14aad85726ed4ff707094d6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            29,
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "df8caee00166cc12eda973faec0a5cb9f54cb669dd9dae53dc9f2d3d9f429274",
+            "3fb190b0e2655bcdaf30e8803e0a949ed49d38176afb2734fe0cec23bcca486a",
+            "c692e390afa6e7ea4ea2b4ca83b1cb425653bca8c14aad85726ed4ff707094d6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p3-10-r1",
+      "sequence": 10,
+      "title": "Masalalar yechish: foydali qazilmalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p032-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p032-1.webp",
+          "width": 420,
+          "height": 271
+        },
+        {
+          "id": "p032-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p032-2.webp",
+          "width": 896,
+          "height": 346
+        },
+        {
+          "id": "p032-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p032-3.webp",
+          "width": 507,
+          "height": 151
+        },
+        {
+          "id": "p033-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p033-1.webp",
+          "width": 951,
+          "height": 351
+        },
+        {
+          "id": "p033-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p033-2.webp",
+          "width": 932,
+          "height": 281
+        },
+        {
+          "id": "p034-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p034-1.webp",
+          "width": 946,
+          "height": 506
+        },
+        {
+          "id": "p034-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p034-2.webp",
+          "width": 782,
+          "height": 165
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yuzlarni taqqoslash",
+          "body": "Turli birliklarda yozilgan yuzlarni taqqoslash uchun ularni bir xil birlikka keltiramiz.\n\nMasalan, 37 a $= 3700$ m² $= 370\\,000$ dm², 42 ha $= 420\\,000$ m².",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Jadvaldan teng qiymatlarni"
+            }
+          ],
+          "figures": [
+            "p032-1",
+            "p033-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tenglamani sxema bo‘yicha tuzish",
+          "body": "Sxemada $n$ ga 12 789 qo‘shilib 445 003 hosil bo‘ldi: $n + 12789 = 445003$, $n = 445003 - 12789 = 432214$.\n\nNoma’lum qo‘shiluvchi $=$ yig‘indi $-$ ma’lum qo‘shiluvchi; noma’lum kamayuvchi $=$ ayirma $+$ ayriluvchi; noma’lum ayriluvchi $=$ kamayuvchi $-$ ayirma.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Sxemalar bo‘yicha tenglamalar"
+            }
+          ],
+          "figures": [
+            "p033-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qaysi foydali qazilmalar?",
+          "problem": "Hisoblang: O‘ $6782 + 2509$, E $9278 - 2079$, T $5938 + 3197$, R $12005 - 4917$, M $32 \\cdot 45$, N $3987 : 9$, F $(29 + 31) \\cdot 100$, I $670 \\cdot 12$. Qatorlar: 9135, 7199, 1440, 8040, 7088 va 443, 7199, 6000, 9135.",
+          "steps": [
+            "T 9135, E 7199, M 1440, I 8040, R 7088 — TEMIR.",
+            "N 443, E 7199, F 6000, T 9135 — NEFT."
+          ],
+          "answer": "TEMIR va NEFT",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "qaysi foydali qazilmalar haqida"
+            }
+          ],
+          "figure": "p032-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "52be9fce6edb1286ae76fee7b414b9e71b88917826de3b42f7c276c1a151a029"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Omborda qancha ko‘mir?",
+          "problem": "Ko‘mir 100 kg dan kam. 5 kg dan qoplansa 3 kg, 6 kg dan qoplansa 4 kg ortadi, 7 kg dan qoplansa hammasi to‘liq qoplanadi. Omborda qancha ko‘mir bor?",
+          "steps": [
+            "7 ga karrali sonlar: 7, 14, 21, 28, 35, ...",
+            "6 ga bo‘lganda 4 qoldiq: 28 ($28 = 6 \\cdot 4 + 4$).",
+            "5 ga bo‘lganda: $28 = 5 \\cdot 5 + 3$ — mos keladi."
+          ],
+          "answer": "28 kg",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Omborda 100 kg dan kam"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "5dfcdf2b9be6f337d4ec681f45c41ed8288785ed6a9c216ed5e07d97f48b9845"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-10-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ekskavatorlar qatori: 5, 6, 11, 17, 28, ? Keyingi son qaysi?",
+          "figure": "p032-2",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingisi: $17 + 28 = 45$.",
+            "incorrect": "Yana bir bor qarang: Har bir son oldingi ikki sonning yig‘indisi: $5 + 6 = 11$, $6 + 11 = 17$, $11 + 17 = 28$."
+          },
+          "solution": [
+            "Har bir son oldingi ikki sonning yig‘indisi: $5 + 6 = 11$, $6 + 11 = 17$, $11 + 17 = 28$.",
+            "Keyingisi: $17 + 28 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Transportlar zanjiridagi qonuniyatni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "52be9fce6edb1286ae76fee7b414b9e71b88917826de3b42f7c276c1a151a029"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Buldozerlar qatori: 15, 31, 29, 45, 43, ? Keyingi son qaysi?",
+          "answer": {
+            "type": "number",
+            "value": "59"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingisi: $43 + 16 = 59$.",
+            "incorrect": "Yana bir bor qarang: Navbat bilan $+16$ va $-2$: $15 + 16 = 31$, $31 - 2 = 29$, $29 + 16 = 45$, $45 - 2 = 43$."
+          },
+          "solution": [
+            "Navbat bilan $+16$ va $-2$: $15 + 16 = 31$, $31 - 2 = 29$, $29 + 16 = 45$, $45 - 2 = 43$.",
+            "Keyingisi: $43 + 16 = 59$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Transportlar zanjiridagi qonuniyatni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "52be9fce6edb1286ae76fee7b414b9e71b88917826de3b42f7c276c1a151a029"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvaldagi 780 000 mm² qaysi yuzga teng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "780 cm²"
+            },
+            {
+              "id": "o2",
+              "label": "78 m²"
+            },
+            {
+              "id": "o3",
+              "label": "7 800 cm²"
+            },
+            {
+              "id": "o4",
+              "label": "56 dm²"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $780000 : 100 = 7800$ cm².",
+            "incorrect": "Yana bir bor qarang: 1 cm² $= 100$ mm²."
+          },
+          "solution": [
+            "1 cm² $= 100$ mm².",
+            "$780000 : 100 = 7800$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Jadvaldan teng qiymatlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uch omborda 840 t ko‘mir bor. Birinchisida 319 t, bu ikkinchisidagidan 115 t ko‘p. Uchinchi omborda necha tonna ko‘mir bor?",
+          "answer": {
+            "type": "number",
+            "value": "317"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchinchi: $840 - 319 - 204 = 317$ t.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi: $319 - 115 = 204$ t."
+          },
+          "solution": [
+            "Ikkinchi: $319 - 115 = 204$ t.",
+            "Uchinchi: $840 - 319 - 204 = 317$ t."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Uchinchi omborda qancha ko‘mir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: $(500 - c) \\cdot 5 = 55$.",
+          "answer": {
+            "type": "number",
+            "value": "489"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $c = 500 - 11 = 489$.",
+            "incorrect": "Yana bir bor qarang: $500 - c = 55 : 5 = 11$."
+          },
+          "solution": [
+            "$500 - c = 55 : 5 = 11$.",
+            "$c = 500 - 11 = 489$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Tenglamalarni yeching. x + 5"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxema: $x$ dan 104 117 ayirilsa 62 130 qoladi. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "166247"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 62130 + 104117 = 166247$.",
+            "incorrect": "Yana bir bor qarang: $x - 104117 = 62130$."
+          },
+          "solution": [
+            "$x - 104117 = 62130$.",
+            "$x = 62130 + 104117 = 166247$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Sxemalar bo‘yicha tenglamalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxema: 803 109 dan $t$ ayirilsa 455 927 qoladi. $t$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "347182"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $t = 803109 - 455927 = 347182$.",
+            "incorrect": "Yana bir bor qarang: $803109 - t = 455927$."
+          },
+          "solution": [
+            "$803109 - t = 455927$.",
+            "$t = 803109 - 455927 = 347182$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Sxemalar bo‘yicha tenglamalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmdagi ifodalardan qaysi birining qiymati toq? (Toq qiymatli buyum neftdan ishlab chiqarilmaydi.)",
+          "figure": "p034-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$124 + 189 + 111$ — shina"
+            },
+            {
+              "id": "o2",
+              "label": "$(114 + 322) : 2$ — bo‘yoq"
+            },
+            {
+              "id": "o3",
+              "label": "$(541 + 226) - 141$ — sham"
+            },
+            {
+              "id": "o4",
+              "label": "$912 - (612 + 157)$ — qozon"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qozon: $912 - 769 = 143$ — toq.",
+            "incorrect": "Yana bir bor qarang: Shina 424, kanistr 6, bo‘yoq 218, qalam $2 \\cdot 141 = 282$, sham 626 — juft."
+          },
+          "solution": [
+            "Shina 424, kanistr 6, bo‘yoq 218, qalam $2 \\cdot 141 = 282$, sham 626 — juft.",
+            "Qozon: $912 - 769 = 143$ — toq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Faqat juft qiymatlarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "5dfcdf2b9be6f337d4ec681f45c41ed8288785ed6a9c216ed5e07d97f48b9845"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tenglamani yeching: (9 cm 2 mm − $y$) : 3 = 2 cm 8 mm. $y$ necha millimetr?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 92 - 84 = 8$ mm.",
+            "incorrect": "Yana bir bor qarang: Millimetrlarda: $(92 - y) : 3 = 28$, $92 - y = 84$."
+          },
+          "solution": [
+            "Millimetrlarda: $(92 - y) : 3 = 28$, $92 - y = 84$.",
+            "$y = 92 - 84 = 8$ mm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Tenglamalarni yeching. (x + 1 dm 3 cm)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "5dfcdf2b9be6f337d4ec681f45c41ed8288785ed6a9c216ed5e07d97f48b9845"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-10-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemada ko‘mir 3 ta teng qism, temir shunday 1 qism — 56 t. Ko‘mir temirdan necha tonna ko‘p?",
+          "figure": "p034-2",
+          "answer": {
+            "type": "number",
+            "value": "112"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $168 - 56 = 112$ t.",
+            "incorrect": "Yana bir bor qarang: Ko‘mir: $56 \\cdot 3 = 168$ t."
+          },
+          "solution": [
+            "Ko‘mir: $56 \\cdot 3 = 168$ t.",
+            "$168 - 56 = 112$ t."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Sxema bo‘yicha masala o‘ylab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "5dfcdf2b9be6f337d4ec681f45c41ed8288785ed6a9c216ed5e07d97f48b9845"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            32,
+            33,
+            34
+          ],
+          "page_text_sha256": [
+            "52be9fce6edb1286ae76fee7b414b9e71b88917826de3b42f7c276c1a151a029",
+            "7b52906ec299eeeddf0b6d5198b9e588b378940f6401cf88033f1331e6c72711",
+            "5dfcdf2b9be6f337d4ec681f45c41ed8288785ed6a9c216ed5e07d97f48b9845"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p3-11-r1",
+      "sequence": 11,
+      "title": "Hajm birliklari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p035-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p035-1.webp",
+          "width": 417,
+          "height": 237
+        },
+        {
+          "id": "p035-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p035-2.webp",
+          "width": 817,
+          "height": 131
+        },
+        {
+          "id": "p035-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p035-3.webp",
+          "width": 506,
+          "height": 162
+        },
+        {
+          "id": "p035-4",
+          "kind": "image",
+          "src": "matematika-3-p3/p035-4.webp",
+          "width": 437,
+          "height": 214
+        },
+        {
+          "id": "p036-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p036-1.webp",
+          "width": 837,
+          "height": 225
+        },
+        {
+          "id": "p036-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p036-2.webp",
+          "width": 565,
+          "height": 206
+        },
+        {
+          "id": "p036-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p036-3.webp",
+          "width": 309,
+          "height": 267
+        },
+        {
+          "id": "p037-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p037-1.webp",
+          "width": 890,
+          "height": 282
+        },
+        {
+          "id": "p037-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p037-2.webp",
+          "width": 896,
+          "height": 116
+        }
+      ],
+      "cards": [
+        {
+          "title": "Hajm nima?",
+          "body": "Shaklning hajmi — hajmli shakl ichiga sig‘adigan o‘lchov kublari soni.\n\nO‘lchov birligi sifatida tomoni 1 mm, 1 cm, 1 dm bo‘lgan kublar olinadi. Ularning hajmi 1 mm³, 1 cm³, 1 dm³ deb belgilanadi.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Shaklning hajmi - bu hajmli"
+            }
+          ],
+          "figures": [
+            "p035-1",
+            "p035-2",
+            "p035-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "ae3a44c193526ea884b218b8673d123bec5141fe28f3a4a37393717ccbdeb208"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hajm birliklarining bog‘lanishi",
+          "body": "Bir qatorda 10 ta kubik — 10 cm³, bir qatlamda 100 cm³, 10 ta qatlam — tomoni 1 dm li kub: 1 dm³ $= 1000$ cm³.\n\n1 cm³ $= 1000$ mm³, 1 m³ $= 1000$ dm³. Qo‘shni birliklar 1000 marta farq qiladi.",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "1 cm3 10 cm3 100 cm3"
+            }
+          ],
+          "figures": [
+            "p036-1",
+            "p036-2",
+            "p035-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Taxtalar bloki",
+          "problem": "Har bir blokning pastki qatorida 6 tadan taxta, blokda 9 tadan shunday qator bor. Bitta blokda va 7 ta blokda nechta taxta bor?",
+          "steps": [
+            "Bitta blok: $6 \\cdot 9 = 54$ ta.",
+            "7 ta blok: $7 \\cdot 54 = 378$ ta."
+          ],
+          "answer": "54 ta va 378 ta",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Har bir blokning pastki qatorida"
+            }
+          ],
+          "figure": "p036-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Algoritm bo‘yicha",
+          "problem": "$x$ ga 2693 qo‘shiladi. Natija 3000 dan katta bo‘lsa, 1548 ayiriladi, aks holda 271 qo‘shiladi. $x$: 378 (O), 317 (X), 174 (K), 110 (P), 329 (L), 121 (O). Javoblarni o‘sish tartibida joylashtiring.",
+          "steps": [
+            "378 → 3071 → 1523; 317 → 3010 → 1462; 329 → 3022 → 1474.",
+            "174 → 2867 → 3138; 110 → 2803 → 3074; 121 → 2814 → 3085.",
+            "O‘sish tartibida: 1462 X, 1474 L, 1523 O, 3074 P, 3085 O, 3138 K."
+          ],
+          "answer": "XLOPOK",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Amallarni algoritm bo‘yicha bajaring."
+            }
+          ],
+          "figure": "p037-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "384dd7fd2f6c55ee58b6ca5aa6a0e56c9c1579f4f896225d2dc47dd8e9dac2c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-11-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "5 dm³ necha kub millimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "5000000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 \\cdot 1000000 = 5000000$ mm³.",
+            "incorrect": "Yana bir bor qarang: 1 dm³ $= 1000$ cm³ $= 1000000$ mm³."
+          },
+          "solution": [
+            "1 dm³ $= 1000$ cm³ $= 1000000$ mm³.",
+            "$5 \\cdot 1000000 = 5000000$ mm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Ko‘rsatilgan o‘lchov birliklarida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "4 dm³ necha kub santimetr?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "400 cm³"
+            },
+            {
+              "id": "o2",
+              "label": "40 cm³"
+            },
+            {
+              "id": "o3",
+              "label": "40 000 cm³"
+            },
+            {
+              "id": "o4",
+              "label": "4000 cm³"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4 \\cdot 1000 = 4000$ cm³.",
+            "incorrect": "Yana bir bor qarang: 1 dm³ $= 1000$ cm³."
+          },
+          "solution": [
+            "1 dm³ $= 1000$ cm³.",
+            "$4 \\cdot 1000 = 4000$ cm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Ko‘rsatilgan o‘lchov birliklarida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kub millimetrlarda hisoblang: 1 cm³ 124 mm³ + 8 cm³ 3 mm³ − 5 cm³ 420 mm³.",
+          "answer": {
+            "type": "number",
+            "value": "3707"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9127 - 5420 = 3707$ mm³.",
+            "incorrect": "Yana bir bor qarang: $1124 + 8003 = 9127$ mm³."
+          },
+          "solution": [
+            "$1124 + 8003 = 9127$ mm³.",
+            "$9127 - 5420 = 3707$ mm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Qulay o‘lchov birligiga keltirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub santimetrlarda hisoblang: 16 dm³ 308 cm³ : 6 + 1 235 cm³.",
+          "answer": {
+            "type": "number",
+            "value": "3953"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2718 + 1235 = 3953$ cm³.",
+            "incorrect": "Yana bir bor qarang: $16308 : 6 = 2718$ cm³."
+          },
+          "solution": [
+            "$16308 : 6 = 2718$ cm³.",
+            "$2718 + 1235 = 3953$ cm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Qulay o‘lchov birligiga keltirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub detsimetrlarda hisoblang: (2 m³ − 1 m³ 7 dm³) : 3.",
+          "answer": {
+            "type": "number",
+            "value": "331"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $993 : 3 = 331$ dm³.",
+            "incorrect": "Yana bir bor qarang: $2000 - 1007 = 993$ dm³."
+          },
+          "solution": [
+            "$2000 - 1007 = 993$ dm³.",
+            "$993 : 3 = 331$ dm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Qulay o‘lchov birligiga keltirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Solning yo‘li chizmada to‘rt bo‘lakdan iborat: 1 cm 6 mm, 7 cm 5 mm, 7 cm 1 mm, 6 cm 8 mm. Chiziqning uzunligi necha millimetr?",
+          "figure": "p037-2",
+          "answer": {
+            "type": "number",
+            "value": "230"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $= 230$ mm $= 23$ cm.",
+            "incorrect": "Yana bir bor qarang: Millimetrlarda: $16 + 75 + 71 + 68$."
+          },
+          "solution": [
+            "Millimetrlarda: $16 + 75 + 71 + 68$.",
+            "$= 230$ mm $= 23$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Chizmadagi chiziq uzunligi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "384dd7fd2f6c55ee58b6ca5aa6a0e56c9c1579f4f896225d2dc47dd8e9dac2c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chizmadagi 1 cm 2 km yo‘lga to‘g‘ri keladi, chiziq 23 cm. Sol necha kilometr yo‘l bosgan?",
+          "figure": "p037-2",
+          "answer": {
+            "type": "number",
+            "value": "46"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $23 \\cdot 2 = 46$ km.",
+            "incorrect": "Yana bir bor qarang: Har santimetr — 2 km."
+          },
+          "solution": [
+            "Har santimetr — 2 km.",
+            "$23 \\cdot 2 = 46$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Sol qanday masofani bosib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "384dd7fd2f6c55ee58b6ca5aa6a0e56c9c1579f4f896225d2dc47dd8e9dac2c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Beshta bir xil o‘ramda varaqlar teng. Har biridan 60 tadan varaq olingach, oldin ikkita o‘ramda qancha bo‘lsa, shuncha qoldi. Dastlab har bir o‘ramda necha varaq bo‘lgan?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir o‘ram: $300 : 3 = 100$ varaq.",
+            "incorrect": "Yana bir bor qarang: Olingan varaqlar: $5 \\cdot 60 = 300$ ta — bu uchta o‘ramga teng (5 dan 2 qoldi)."
+          },
+          "solution": [
+            "Olingan varaqlar: $5 \\cdot 60 = 300$ ta — bu uchta o‘ramga teng (5 dan 2 qoldi).",
+            "Bir o‘ram: $300 : 3 = 100$ varaq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Dastlab har bir o‘ramda necha varaqdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "384dd7fd2f6c55ee58b6ca5aa6a0e56c9c1579f4f896225d2dc47dd8e9dac2c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub millimetrlarda hisoblang: 6 cm³ 176 mm³ · 20.",
+          "answer": {
+            "type": "number",
+            "value": "123520"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6176 \\cdot 20 = 123520$ mm³.",
+            "incorrect": "Yana bir bor qarang: 6 cm³ 176 mm³ $= 6176$ mm³."
+          },
+          "solution": [
+            "6 cm³ 176 mm³ $= 6176$ mm³.",
+            "$6176 \\cdot 20 = 123520$ mm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Eng kichik hajm birligiga keltirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "384dd7fd2f6c55ee58b6ca5aa6a0e56c9c1579f4f896225d2dc47dd8e9dac2c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-11-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yupqa qog‘oz o‘ramida 200 varaq, qalin o‘ramda undan 300 varaq ko‘p. 7 ta yupqa va 4 ta qalin o‘ramda jami necha varaq bor?",
+          "answer": {
+            "type": "number",
+            "value": "3400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 200 + 4 \\cdot 500 = 1400 + 2000 = 3400$ varaq.",
+            "incorrect": "Yana bir bor qarang: Qalin o‘ram: $200 + 300 = 500$ varaq."
+          },
+          "solution": [
+            "Qalin o‘ram: $200 + 300 = 500$ varaq.",
+            "$7 \\cdot 200 + 4 \\cdot 500 = 1400 + 2000 = 3400$ varaq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Xonada 7 ta yupqa va 4 ta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "384dd7fd2f6c55ee58b6ca5aa6a0e56c9c1579f4f896225d2dc47dd8e9dac2c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            35,
+            36,
+            37
+          ],
+          "page_text_sha256": [
+            "ae3a44c193526ea884b218b8673d123bec5141fe28f3a4a37393717ccbdeb208",
+            "122cc327e4ab88c92efd4b1c63a4a7fdee2d682b18b459dbd593e768580a5272",
+            "384dd7fd2f6c55ee58b6ca5aa6a0e56c9c1579f4f896225d2dc47dd8e9dac2c7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p3-12-r2",
+      "sequence": 12,
+      "title": "Kub detsimetr va litr",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p038-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p038-1.webp",
+          "width": 418,
+          "height": 274
+        },
+        {
+          "id": "p038-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p038-2.webp",
+          "width": 757,
+          "height": 181
+        },
+        {
+          "id": "p038-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p038-3.webp",
+          "width": 340,
+          "height": 434
+        },
+        {
+          "id": "p039-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-1.webp",
+          "width": 871,
+          "height": 229
+        },
+        {
+          "id": "p039-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-2.webp",
+          "width": 248,
+          "height": 151
+        },
+        {
+          "id": "p039-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-3.webp",
+          "width": 467,
+          "height": 135
+        },
+        {
+          "id": "p039-4",
+          "kind": "image",
+          "src": "matematika-3-p3/p039-4.webp",
+          "width": 295,
+          "height": 278
+        }
+      ],
+      "cards": [
+        {
+          "title": "Litr",
+          "body": "Tomoni 1 dm bo‘lgan kubga sig‘adigan suv bir litrli bankani bo‘g‘izigacha to‘ldiradi: 1 l $= 1$ dm³.\n\n1 dm³ $= 1000$ cm³, 1 l $= 1000$ ml, demak 1 ml $= 1$ cm³.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Yodda tuting! 1 dm3 = 1 000 cm3"
+            }
+          ],
+          "figures": [
+            "p038-1",
+            "p038-3",
+            "p038-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "d8a070c3fe7d01ebaf181a371f3dd1be9e567b717b3f08bd7da65ca96bff2637"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ifodalarni soddalashtirish",
+          "body": "Harfli ifodada sonlarni o‘zaro qo‘shib, ifodani soddalashtiramiz.\n\n$421 + a + 328 = a + 749$, $t + 45 + 59 + 55 = t + 159$.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Ifodalarni soddalashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p039-3"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Muz eridi",
+          "problem": "Stakanga tomoni 3 cm bo‘lgan 14 ta bir xil muz kubik solindi. Muz erib, suvga aylandi. Necha millilitr suv hosil bo‘ldi?",
+          "steps": [
+            "Bitta kubik: 3 qatlam, har birida $3 \\cdot 3 = 9$ ta 1 cm³ — jami $27$ cm³.",
+            "14 ta kubik: $14 \\cdot 27 = 378$ cm³.",
+            "1 cm³ $= 1$ ml, demak 378 ml."
+          ],
+          "answer": "378 ml",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Stakanga tomoni 3 cm"
+            }
+          ],
+          "figure": "p039-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kompot",
+          "problem": "Buvim 37 ta uch litrli va 48 ta ikki litrli bankada kompot yopdi. Jami necha litr? Aziza buvisi 200 dm³ dan ortiq kompot tayyorlaganini aytdi. Aziza haqmi?",
+          "steps": [
+            "$37 \\cdot 3 = 111$ l, $48 \\cdot 2 = 96$ l.",
+            "Jami: $111 + 96 = 207$ l $= 207$ dm³.",
+            "$207 > 200$."
+          ],
+          "answer": "207 l; ha, Aziza haq",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Buvim qish uchun 37 ta uch litrli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-12-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "8000 cm³ necha kub detsimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8000 : 1000 = 8$ dm³.",
+            "incorrect": "Yana bir bor qarang: 1 dm³ $= 1000$ cm³."
+          },
+          "solution": [
+            "1 dm³ $= 1000$ cm³.",
+            "$8000 : 1000 = 8$ dm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Ko‘rsatilgan o‘lchov birliklariga keltiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchinchi stakanda 178 ml suv va har biri 8 cm³ li 3 ta muz kubik bor. Muz erigach, stakanda necha millilitr suv bo‘ladi?",
+          "figure": "p039-1",
+          "answer": {
+            "type": "number",
+            "value": "202"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $178 + 24 = 202$ ml.",
+            "incorrect": "Yana bir bor qarang: Muz: $3 \\cdot 8 = 24$ cm³ $= 24$ ml."
+          },
+          "solution": [
+            "Muz: $3 \\cdot 8 = 24$ cm³ $= 24$ ml.",
+            "$178 + 24 = 202$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Har bir stakanda qancha suv bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikkinchi stakanda 124 ml suv va har biri 8 cm³ li 2 ta muz kubik bor. Muz erigach, necha millilitr suv bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "140"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $124 + 16 = 140$ ml.",
+            "incorrect": "Yana bir bor qarang: Muz: $2 \\cdot 8 = 16$ ml."
+          },
+          "solution": [
+            "Muz: $2 \\cdot 8 = 16$ ml.",
+            "$124 + 16 = 140$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Har bir stakanda qancha suv bor?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Stakanda 173 ml suv bor edi. Unga 5 ta bir xil muz kubik ($x$ ml dan) solingach, 228 ml bo‘ldi. $173 + 5 \\cdot x = 228$ dan $x$ ni toping.",
+          "figure": "p039-4",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 55 : 5 = 11$ ml.",
+            "incorrect": "Yana bir bor qarang: $5 \\cdot x = 228 - 173 = 55$."
+          },
+          "solution": [
+            "$5 \\cdot x = 228 - 173 = 55$.",
+            "$x = 55 : 5 = 11$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Rasm bo‘yicha tenglama tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ifodani soddalashtiring: $1155 : 7 + z + 13 \\cdot 8$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$z + 165$"
+            },
+            {
+              "id": "o2",
+              "label": "$z + 269$"
+            },
+            {
+              "id": "o3",
+              "label": "$z + 104$"
+            },
+            {
+              "id": "o4",
+              "label": "$z + 1176$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $165 + 104 = 269$, ya’ni $z + 269$.",
+            "incorrect": "Yana bir bor qarang: $1155 : 7 = 165$, $13 \\cdot 8 = 104$."
+          },
+          "solution": [
+            "$1155 : 7 = 165$, $13 \\cdot 8 = 104$.",
+            "$165 + 104 = 269$, ya’ni $z + 269$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Ifodalarni soddalashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblamasdan taqqoslang: $129 + 325$ va $325 + 192$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$>$"
+            },
+            {
+              "id": "o2",
+              "label": "$<$"
+            },
+            {
+              "id": "o3",
+              "label": "$=$"
+            },
+            {
+              "id": "o4",
+              "label": "Taqqoslab bo‘lmaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $129 < 192$, demak chap tomon kichik.",
+            "incorrect": "Yana bir bor qarang: Ikkalasida 325 bor."
+          },
+          "solution": [
+            "Ikkalasida 325 bor.",
+            "$129 < 192$, demak chap tomon kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Hisoblashlarni bajarmasdan taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblamasdan taqqoslang: $228 : 12$ va $228 : 19$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$<$"
+            },
+            {
+              "id": "o2",
+              "label": "$=$"
+            },
+            {
+              "id": "o3",
+              "label": "Taqqoslab bo‘lmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "$>$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik songa bo‘lsak, bo‘linma katta: $12 < 19$, demak $228 : 12 > 228 : 19$.",
+            "incorrect": "Yana bir bor qarang: Bo‘linuvchi bir xil."
+          },
+          "solution": [
+            "Bo‘linuvchi bir xil.",
+            "Kichik songa bo‘lsak, bo‘linma katta: $12 < 19$, demak $228 : 12 > 228 : 19$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Hisoblashlarni bajarmasdan taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "23 va 45 sonlari ko‘paytmasini 3 ga bo‘ling.",
+          "answer": {
+            "type": "number",
+            "value": "345"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1035 : 3 = 345$.",
+            "incorrect": "Yana bir bor qarang: $23 \\cdot 45 = 1035$."
+          },
+          "solution": [
+            "$23 \\cdot 45 = 1035$.",
+            "$1035 : 3 = 345$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "23 va 45 sonlari ko‘paytmasini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Madina 14, Jasur 18, Aziza 27, Akmal 13, Umida 20, Sardor 10 ta kubik oldi. Kim o‘zining barcha kubiklaridan kub yasay oladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Aziza"
+            },
+            {
+              "id": "o2",
+              "label": "Madina"
+            },
+            {
+              "id": "o3",
+              "label": "Umida"
+            },
+            {
+              "id": "o4",
+              "label": "Jasur"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Faqat Azizada 27 ta kubik bor: $3 \\cdot 3 \\cdot 3$.",
+            "incorrect": "Yana bir bor qarang: Kub yasash uchun kubiklar soni $2 \\cdot 2 \\cdot 2 = 8$, $3 \\cdot 3 \\cdot 3 = 27$, ... bo‘lishi kerak."
+          },
+          "solution": [
+            "Kub yasash uchun kubiklar soni $2 \\cdot 2 \\cdot 2 = 8$, $3 \\cdot 3 \\cdot 3 = 27$, ... bo‘lishi kerak.",
+            "Faqat Azizada 27 ta kubik bor: $3 \\cdot 3 \\cdot 3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Bolalarning qaysi biri o‘zining barcha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-12-r2:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Litrlarda hisoblang: (228 l − 192 dm³) : 12.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36 : 12 = 3$ l.",
+            "incorrect": "Yana bir bor qarang: 192 dm³ $= 192$ l; $228 - 192 = 36$ l."
+          },
+          "solution": [
+            "192 dm³ $= 192$ l; $228 - 192 = 36$ l.",
+            "$36 : 12 = 3$ l."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Qulay o‘lchov birligiga keltirib hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            38,
+            39,
+            40
+          ],
+          "page_text_sha256": [
+            "d8a070c3fe7d01ebaf181a371f3dd1be9e567b717b3f08bd7da65ca96bff2637",
+            "84c997c863a867f5e5093a51f8bd393e976a4995558282b1e8c3a76d9f1b26b9",
+            "5c55e799b375b9aaedcb288821fc25c0fcf4e8d55c12815ad029e0b9816b66da"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p3-13-r1",
+      "sequence": 13,
+      "title": "Masalalar yechish: kattaliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p041-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p041-1.webp",
+          "width": 415,
+          "height": 234
+        },
+        {
+          "id": "p041-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p041-2.webp",
+          "width": 840,
+          "height": 287
+        },
+        {
+          "id": "p041-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p041-3.webp",
+          "width": 809,
+          "height": 74
+        },
+        {
+          "id": "p042-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p042-1.webp",
+          "width": 901,
+          "height": 265
+        },
+        {
+          "id": "p042-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p042-2.webp",
+          "width": 856,
+          "height": 117
+        },
+        {
+          "id": "p043-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p043-1.webp",
+          "width": 404,
+          "height": 301
+        },
+        {
+          "id": "p043-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p043-2.webp",
+          "width": 465,
+          "height": 257
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kattaliklar va birliklar",
+          "body": "Uzunlik: mm, cm, dm, m, km. Massa: g, kg, q, t. Yuz: mm², cm², dm², m², a, ha. Hajm: mm³, cm³, dm³ (litr), m³.\n\nTurli birliklardagi kattaliklar bilan hisoblashdan oldin ularni bitta qulay birlikka keltiramiz.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Qulay o‘lchov birligiga keltirib hisoblang."
+            }
+          ],
+          "figures": [
+            "p041-1",
+            "p042-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "4571f6f1d05ce43e32e4526755bb55d777967558864bd82239bff28bb1203e98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Idishlar sig‘imi",
+          "body": "Qirrali stakanga $(119 + 841) : 4 = 240$ ml, osh qoshiqqa $75 \\cdot 27 - 2010 = 15$ ml, choy qoshiqqa $(245 + 755) : 200 = 5$ ml suyuqlik sig‘adi.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Har bir idishga necha millilitr"
+            }
+          ],
+          "figures": [
+            "p041-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "4571f6f1d05ce43e32e4526755bb55d777967558864bd82239bff28bb1203e98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qadoq nomi",
+          "problem": "Hisoblang: A $69 : 23 \\cdot 15 + 600 : 100$, E $78 : 39 \\cdot 25 - 400 : 10$, K $180 : (60 : 20) + 1200 : 6$, P $427 + 700 : 5 \\cdot 4$, R $928 - 912 : 4 \\cdot 2$, T $840 : (7 \\cdot 3) \\cdot 10$. Jadval: 400, 10, 400, 472, 51, 987, 51, 260.",
+          "steps": [
+            "A 51, E 10, K 260.",
+            "P 987, R 472, T 400.",
+            "400 T, 10 E, 400 T, 472 R, 51 A, 987 P, 51 A, 260 K."
+          ],
+          "answer": "TETRAPAK",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "qadoq nomini aniqlang"
+            }
+          ],
+          "figure": "p041-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "4571f6f1d05ce43e32e4526755bb55d777967558864bd82239bff28bb1203e98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "4 litr asal",
+          "problem": "8 litrlik bochkada asal bor. 3 litrli va 5 litrli bo‘sh bankalar yordamida 4 litr asal ajratib oling.",
+          "steps": [
+            "Bochkadan 5 l li bankani to‘ldiramiz (3, 5, 0), undan 3 l li bankani to‘ldiramiz (3, 2, 3), 3 l ni bochkaga qaytaramiz (6, 2, 0).",
+            "5 l li bankadagi 2 l ni 3 l li bankaga quyamiz (6, 0, 2), bochkadan 5 l li bankani to‘ldiramiz (1, 5, 2).",
+            "5 l li bankadan 3 l li bankani to‘ldiramiz — 1 l ketadi (1, 4, 3); 3 l ni bochkaga qaytaramiz (4, 4, 0)."
+          ],
+          "answer": "5 litrli bankada 4 l va bochkada 4 l asal qoladi",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "8 litrlik bochkadagi asaldan"
+            }
+          ],
+          "figure": "p043-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c34cd3572618728c85648ce58059a4414f52edcb6b0274e2bc8de7da45f26ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-13-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Metrlarda hisoblang: 81 km 231 m + 22 457 m − 726 000 dm.",
+          "answer": {
+            "type": "number",
+            "value": "31088"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $81231 + 22457 - 72600 = 31088$ m.",
+            "incorrect": "Yana bir bor qarang: 81 km 231 m $= 81231$ m, 726000 dm $= 72600$ m."
+          },
+          "solution": [
+            "81 km 231 m $= 81231$ m, 726000 dm $= 72600$ m.",
+            "$81231 + 22457 - 72600 = 31088$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Qulay o‘lchov birligiga keltirib hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "4571f6f1d05ce43e32e4526755bb55d777967558864bd82239bff28bb1203e98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: (32 dm² 75 cm² − 11 dm² 50 cm²) : 25.",
+          "answer": {
+            "type": "number",
+            "value": "85"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2125 : 25 = 85$ cm².",
+            "incorrect": "Yana bir bor qarang: $3275 - 1150 = 2125$ cm²."
+          },
+          "solution": [
+            "$3275 - 1150 = 2125$ cm².",
+            "$2125 : 25 = 85$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Qulay o‘lchov birligiga keltirib hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "4571f6f1d05ce43e32e4526755bb55d777967558864bd82239bff28bb1203e98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Onam 3 l sut oldi. Pirogga 380 ml, bo‘tqaga undan 140 ml ko‘p sut ishlatdi. Keyin uch bola 170 ml dan sut quyib olishdi. Necha millilitr sut qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "1590"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3000 - 380 - 520 - 510 = 1590$ ml.",
+            "incorrect": "Yana bir bor qarang: Bo‘tqa: $380 + 140 = 520$ ml; bolalar: $3 \\cdot 170 = 510$ ml."
+          },
+          "solution": [
+            "Bo‘tqa: $380 + 140 = 520$ ml; bolalar: $3 \\cdot 170 = 510$ ml.",
+            "$3000 - 380 - 520 - 510 = 1590$ ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Onam 3 litr sut sotib oldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "ce39ae1cfaa361b26ceee480b48d6ef8b0f4723047e6a2c2cecb26d1dc2980c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tug‘ilgan kunga 19 o‘g‘il va 12 qiz taklif qilindi. Har biriga 250 ml li bitta qutidan sharbat berilsa, necha millilitr sharbat kerak?",
+          "answer": {
+            "type": "number",
+            "value": "7750"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $31 \\cdot 250 = 7750$ ml $= 7$ l 750 ml.",
+            "incorrect": "Yana bir bor qarang: Bolalar: $19 + 12 = 31$ nafar."
+          },
+          "solution": [
+            "Bolalar: $19 + 12 = 31$ nafar.",
+            "$31 \\cdot 250 = 7750$ ml $= 7$ l 750 ml."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Jami necha litr sharbat kerak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "ce39ae1cfaa361b26ceee480b48d6ef8b0f4723047e6a2c2cecb26d1dc2980c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "31 ta kichik quti sharbat o‘rniga katta qutilar olinadi; bitta katta qutiga 4 ta kichik qutidagi sharbat sig‘adi. Nechta katta quti kerak?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 7 ta quti yetmaydi, yana bittasi kerak: 8 ta.",
+            "incorrect": "Yana bir bor qarang: $31 : 4 = 7$ (qoldiq 3)."
+          },
+          "solution": [
+            "$31 : 4 = 7$ (qoldiq 3).",
+            "7 ta quti yetmaydi, yana bittasi kerak: 8 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Nechta katta qutili sharbat sotib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "ce39ae1cfaa361b26ceee480b48d6ef8b0f4723047e6a2c2cecb26d1dc2980c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemada $x$ 5 ta teng bo‘lakdan biri, butun kesma 1260. $x$ ni toping.",
+          "figure": "p042-2",
+          "answer": {
+            "type": "number",
+            "value": "252"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 1260 : 5 = 252$; tekshirish: $252 \\cdot 5 = 1260$.",
+            "incorrect": "Yana bir bor qarang: $5 \\cdot x = 1260$."
+          },
+          "solution": [
+            "$5 \\cdot x = 1260$.",
+            "$x = 1260 : 5 = 252$; tekshirish: $252 \\cdot 5 = 1260$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Sxemalar bo‘yicha tenglamalar tuzing va"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "ce39ae1cfaa361b26ceee480b48d6ef8b0f4723047e6a2c2cecb26d1dc2980c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemada $y$ 6 ta teng bo‘lakdan biri, butun kesma 2622. $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "437"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y = 2622 : 6 = 437$; tekshirish: $437 \\cdot 6 = 2622$.",
+            "incorrect": "Yana bir bor qarang: $6 \\cdot y = 2622$."
+          },
+          "solution": [
+            "$6 \\cdot y = 2622$.",
+            "$y = 2622 : 6 = 437$; tekshirish: $437 \\cdot 6 = 2622$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Sxemalar bo‘yicha tenglamalar tuzing va"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "ce39ae1cfaa361b26ceee480b48d6ef8b0f4723047e6a2c2cecb26d1dc2980c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Do‘konga 45 kg dan $a$ qop shakar keltirildi va hammasi $b$ grammdan xaltachalarga solindi. $a = 90$, $b = 30$ bo‘lsa, nechta xaltacha kerak?",
+          "answer": {
+            "type": "number",
+            "value": "135000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45000 \\cdot 90 : 30 = 135000$ ta.",
+            "incorrect": "Yana bir bor qarang: Shakar: $45000 \\cdot a$ g, xaltachalar: $45000 \\cdot a : b$."
+          },
+          "solution": [
+            "Shakar: $45000 \\cdot a$ g, xaltachalar: $45000 \\cdot a : b$.",
+            "$45000 \\cdot 90 : 30 = 135000$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Barcha shakar har biri b grammdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c34cd3572618728c85648ce58059a4414f52edcb6b0274e2bc8de7da45f26ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda hisoblang: (54 dm² 42 cm² : 6 + 12 dm² 3 cm²) : 10.",
+          "answer": {
+            "type": "number",
+            "value": "211"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2110 : 10 = 211$ cm².",
+            "incorrect": "Yana bir bor qarang: $5442 : 6 = 907$ cm²; $907 + 1203 = 2110$ cm²."
+          },
+          "solution": [
+            "$5442 : 6 = 907$ cm²; $907 + 1203 = 2110$ cm².",
+            "$2110 : 10 = 211$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Qulay o‘lchov birligiga keltirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c34cd3572618728c85648ce58059a4414f52edcb6b0274e2bc8de7da45f26ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-13-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sharbat qadog‘i uchun karton bo‘yi 70 cm, eni bo‘yidan 227 mm qisqa. Kartonning yuzi necha kvadrat millimetr?",
+          "figure": "p043-2",
+          "answer": {
+            "type": "number",
+            "value": "331100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzi: $700 \\cdot 473 = 331100$ mm² $= 3311$ cm².",
+            "incorrect": "Yana bir bor qarang: 70 cm $= 700$ mm; eni $700 - 227 = 473$ mm."
+          },
+          "solution": [
+            "70 cm $= 700$ mm; eni $700 - 227 = 473$ mm.",
+            "Yuzi: $700 \\cdot 473 = 331100$ mm² $= 3311$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Kartonning yuzi qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4c34cd3572618728c85648ce58059a4414f52edcb6b0274e2bc8de7da45f26ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            41,
+            42,
+            43
+          ],
+          "page_text_sha256": [
+            "4571f6f1d05ce43e32e4526755bb55d777967558864bd82239bff28bb1203e98",
+            "ce39ae1cfaa361b26ceee480b48d6ef8b0f4723047e6a2c2cecb26d1dc2980c7",
+            "4c34cd3572618728c85648ce58059a4414f52edcb6b0274e2bc8de7da45f26ac"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p3-14-r1",
+      "sequence": 14,
+      "title": "Yakuniy dars",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p044-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p044-1.webp",
+          "width": 837,
+          "height": 190
+        },
+        {
+          "id": "p044-2",
+          "kind": "image",
+          "src": "matematika-3-p3/p044-2.webp",
+          "width": 857,
+          "height": 323
+        },
+        {
+          "id": "p044-3",
+          "kind": "image",
+          "src": "matematika-3-p3/p044-3.webp",
+          "width": 329,
+          "height": 298
+        },
+        {
+          "id": "p045-1",
+          "kind": "image",
+          "src": "matematika-3-p3/p045-1.webp",
+          "width": 773,
+          "height": 251
+        }
+      ],
+      "cards": [
+        {
+          "title": "Biz nimani o‘rgandik?",
+          "body": "Massa: 1 t $= 10$ q $= 1000$ kg, 1 kg $= 1000$ g. Yuz: 1 ha $= 100$ a, 1 a $= 100$ m², 1 m² $= 100$ dm² $= 10\\,000$ cm².\n\nHajm: 1 m³ $= 1000$ dm³, 1 dm³ $= 1$ l $= 1000$ cm³, 1 cm³ $= 1$ ml $= 1000$ mm³.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Biz nimani o‘rgandik?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "bd3e398943d16864211a0aa8a490811e347edeeb11c6dfb34195b87a35a89f26"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Murakkab shaklning yuzi",
+          "body": "Murakkab shaklni to‘g‘ri to‘rtburchaklarga ajratamiz, har birining yuzini topib qo‘shamiz.\n\nMasalan, 75 m ga 28 m li uchastka: $75 \\cdot 28 = 2100$ m² $= 21$ a.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Ushbu ikkita uchastka maydonini"
+            }
+          ],
+          "figures": [
+            "p044-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "bd3e398943d16864211a0aa8a490811e347edeeb11c6dfb34195b87a35a89f26"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yashiklar massasi",
+          "problem": "Yashiklar massasi: apelsin 3 t : 60 : 2, olma 17 kg + 9 kg, limon (12 q − 8 q) : 10, olxo‘ri 400 g · 50. Ularni massasining o‘sish tartibida joylashtiring.",
+          "steps": [
+            "Apelsin: $3000 : 60 : 2 = 25$ kg; olma: $26$ kg.",
+            "Limon: $400 : 10 = 40$ kg; olxo‘ri: $20000$ g $= 20$ kg."
+          ],
+          "answer": "Olxo‘ri 20 kg, apelsin 25 kg, olma 26 kg, limon 40 kg",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "massalarining o‘sishi tartibida"
+            }
+          ],
+          "figure": "p044-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "bd3e398943d16864211a0aa8a490811e347edeeb11c6dfb34195b87a35a89f26"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sxema bo‘yicha masala",
+          "problem": "Madinaning lentasi 3 ta teng qismdan, Azizaniki shunday 1 qismdan iborat. Madinaniki 14 m uzun. Har birining lentasi necha metr?",
+          "steps": [
+            "Farq 2 qismga teng: $14 : 2 = 7$ m — bir qism.",
+            "Aziza: 7 m; Madina: $7 \\cdot 3 = 21$ m."
+          ],
+          "answer": "Madina 21 m, Aziza 7 m",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Sxema bo‘yicha masala o‘ylab"
+            }
+          ],
+          "figure": "p045-1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p3-14-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikkinchi uchastka L shaklida: yuqori qismi 30 m eni va 20 m bo‘yi, pastki qismi 5 m kengroq va 20 m bo‘yi. Uning yuzi necha ar?",
+          "figure": "p044-2",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami: $1300$ m² $= 13$ a.",
+            "incorrect": "Yana bir bor qarang: Yuqori: $30 \\cdot 20 = 600$ m²; pastki: $35 \\cdot 20 = 700$ m²."
+          },
+          "solution": [
+            "Yuqori: $30 \\cdot 20 = 600$ m²; pastki: $35 \\cdot 20 = 700$ m².",
+            "Jami: $1300$ m² $= 13$ a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Bu yuzlarni arlarda ifodalang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "bd3e398943d16864211a0aa8a490811e347edeeb11c6dfb34195b87a35a89f26"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Katta kubning har bir qirrasi bo‘ylab 10 tadan 1 cm³ li kubik joylashadi. Katta kubning hajmi necha cm³?",
+          "figure": "p044-3",
+          "answer": {
+            "type": "number",
+            "value": "1000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hajmi $1000$ cm³ $= 1$ dm³.",
+            "incorrect": "Yana bir bor qarang: Bir qatlam: $10 \\cdot 10 = 100$ kubik; 10 qatlam: $1000$ kubik."
+          },
+          "solution": [
+            "Bir qatlam: $10 \\cdot 10 = 100$ kubik; 10 qatlam: $1000$ kubik.",
+            "Hajmi $1000$ cm³ $= 1$ dm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Katta kubning hajmini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "bd3e398943d16864211a0aa8a490811e347edeeb11c6dfb34195b87a35a89f26"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "7 m³ necha kub detsimetr bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "7000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 \\cdot 1000 = 7000$ dm³.",
+            "incorrect": "Yana bir bor qarang: 1 m³ $= 1000$ dm³."
+          },
+          "solution": [
+            "1 m³ $= 1000$ dm³.",
+            "$7 \\cdot 1000 = 7000$ dm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Bo‘sh joylarni to‘ldirib, daftaringizga ko‘chirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "bd3e398943d16864211a0aa8a490811e347edeeb11c6dfb34195b87a35a89f26"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "23 809 va 45 008 sonlari yig‘indisini 2 marta orttiring.",
+          "answer": {
+            "type": "number",
+            "value": "137634"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $68817 \\cdot 2 = 137634$.",
+            "incorrect": "Yana bir bor qarang: $23809 + 45008 = 68817$."
+          },
+          "solution": [
+            "$23809 + 45008 = 68817$.",
+            "$68817 \\cdot 2 = 137634$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "23 809 va 45 008 sonlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "52 304 va 12 608 sonlari ayirmasini 4 marta kamaytiring.",
+          "answer": {
+            "type": "number",
+            "value": "9924"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $39696 : 4 = 9924$.",
+            "incorrect": "Yana bir bor qarang: $52304 - 12608 = 39696$."
+          },
+          "solution": [
+            "$52304 - 12608 = 39696$.",
+            "$39696 : 4 = 9924$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "52 304 va 12608 sonlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "87 dm − 4 m 6 dm ni metr va santimetrlarda ifodalang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4 m 1 cm"
+            },
+            {
+              "id": "o2",
+              "label": "41 m"
+            },
+            {
+              "id": "o3",
+              "label": "8 m 26 cm"
+            },
+            {
+              "id": "o4",
+              "label": "4 m 10 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 41 dm $= 410$ cm $= 4$ m 10 cm.",
+            "incorrect": "Yana bir bor qarang: 4 m 6 dm $= 46$ dm; $87 - 46 = 41$ dm."
+          },
+          "solution": [
+            "4 m 6 dm $= 46$ dm; $87 - 46 = 41$ dm.",
+            "41 dm $= 410$ cm $= 4$ m 10 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "metr va santimetrlarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat santimetrlarda ifodalang: 45 dm² 12 cm² + 11 dm² 51 cm².",
+          "answer": {
+            "type": "number",
+            "value": "5663"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $= 5663$ cm².",
+            "incorrect": "Yana bir bor qarang: $4512 + 1151$."
+          },
+          "solution": [
+            "$4512 + 1151$.",
+            "$= 5663$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "kvadrat santimetrlarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Arlarda ifodalang: 70 ha 3 a − 15 ha 58 a.",
+          "answer": {
+            "type": "number",
+            "value": "5445"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $= 5445$ a $= 54$ ha 45 a.",
+            "incorrect": "Yana bir bor qarang: $7003 - 1558$."
+          },
+          "solution": [
+            "$7003 - 1558$.",
+            "$= 5445$ a $= 54$ ha 45 a."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "e) arlarda: 5 ha 72 a"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub detsimetrlarda ifodalang: 762 l + 24 l · 6.",
+          "answer": {
+            "type": "number",
+            "value": "906"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 l $= 1$ dm³, demak $906$ dm³.",
+            "incorrect": "Yana bir bor qarang: $24 \\cdot 6 = 144$ l; $762 + 144 = 906$ l."
+          },
+          "solution": [
+            "$24 \\cdot 6 = 144$ l; $762 + 144 = 906$ l.",
+            "1 l $= 1$ dm³, demak $906$ dm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "f) kub detsimetrlarda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p3-14-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "139 302 va 9 sonlari bo‘linmasini 28 294 soniga qo‘shing.",
+          "answer": {
+            "type": "number",
+            "value": "43772"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15478 + 28294 = 43772$.",
+            "incorrect": "Yana bir bor qarang: $139302 : 9 = 15478$."
+          },
+          "solution": [
+            "$139302 : 9 = 15478$.",
+            "$15478 + 28294 = 43772$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "139 302 va 9 sonlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p3",
+              "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+              "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p3",
+          "file_name": "matematika-3-sinf-3-qism-infoedu.pdf",
+          "sha256": "7b29f4e08ba30db9f46f5ea94d27a73ba1d8c8fa038a7ecef3c8c44a642069c0",
+          "pdf_pages": [
+            44,
+            45
+          ],
+          "page_text_sha256": [
+            "bd3e398943d16864211a0aa8a490811e347edeeb11c6dfb34195b87a35a89f26",
+            "e003e6b830b66aec62a848f4db9603a6e437f8a5ae671b6928af0962e4f4d33e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

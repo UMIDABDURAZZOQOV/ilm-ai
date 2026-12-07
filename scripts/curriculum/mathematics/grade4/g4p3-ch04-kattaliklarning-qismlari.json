@@ -1,0 +1,1242 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch04",
+    "order": 4,
+    "title": "Kattaliklarning qismlari"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-06-r2",
+      "sequence": 6,
+      "title": "Kattaliklarning qismlari: uzunlik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p020-metr",
+          "kind": "image",
+          "src": "matematika-4-p3/p020-metr.webp",
+          "width": 799,
+          "height": 126
+        },
+        {
+          "id": "p020-birliklar",
+          "kind": "image",
+          "src": "matematika-4-p3/p020-birliklar.webp",
+          "width": 821,
+          "height": 118
+        },
+        {
+          "id": "p020-chizgich",
+          "kind": "image",
+          "src": "matematika-4-p3/p020-chizgich.webp",
+          "width": 592,
+          "height": 157
+        },
+        {
+          "id": "p021-matolar",
+          "kind": "image",
+          "src": "matematika-4-p3/p021-matolar.webp",
+          "width": 950,
+          "height": 318
+        },
+        {
+          "id": "p021-tasmalar",
+          "kind": "image",
+          "src": "matematika-4-p3/p021-tasmalar.webp",
+          "width": 816,
+          "height": 145
+        },
+        {
+          "id": "p022-kvadratlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p022-kvadratlar.webp",
+          "width": 291,
+          "height": 208
+        }
+      ],
+      "cards": [
+        {
+          "title": "Metrning ulushlari",
+          "body": "1 metr 10 detsimetr yoki 100 santimetr. 1 detsimetr metrning o‘ndan biri. 1 santimetr metrning yuzdan biri.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Bir metrda necha detsimetr va necha santimetr borligini eslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "e3a3942e184600238ac7995ffda0d5f4a17d7f0764f7b988578de0cdb98f3a03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p020-metr"
+        },
+        {
+          "title": "Birliklarni almashtiring",
+          "body": "1 detsimetr 10 santimetr yoki 100 millimetrga teng. Birlikni topib, kerakli ulushni hisoblang.",
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Kichik uzunlik birliklari katta birliklarning ulushlari sifatida ifodalanadi."
+            }
+          ],
+          "figure": "p020-chizgich",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "bf44fb570fb0766ceb90761b3516f61378abcd067d6691fa830a3b7cc26c0147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Detsimetrning qismi",
+          "problem": "17 millimetr bir detsimetrning qanday qismi?",
+          "steps": [
+            "1 detsimetrda 100 millimetr bor.",
+            "17 millimetr — 100 millimetrdan 17 qism."
+          ],
+          "answer": "$\\frac{17}{100}$",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "uzunliklarni detsimetrning qismlari sifatida"
+            }
+          ],
+          "figure": "p020-chizgich",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "e3a3942e184600238ac7995ffda0d5f4a17d7f0764f7b988578de0cdb98f3a03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-06-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda chap ustundagi bo‘sh kataklarga yuqoridan pastga qaysi sonlar mos?",
+          "figure": "p020-birliklar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "100, 10, 1 000"
+            },
+            {
+              "id": "o2",
+              "label": "10, 100, 100"
+            },
+            {
+              "id": "o3",
+              "label": "10, 10, 1 000"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 km = 1 000 m.",
+            "incorrect": "Yana bir bor qarang: 1 m = 10 dm, 1 dm = 10 cm."
+          },
+          "solution": [
+            "1 m = 10 dm, 1 dm = 10 cm.",
+            "1 km = 1 000 m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Bo‘sh kataklarda qanday sonlar turishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "e3a3942e184600238ac7995ffda0d5f4a17d7f0764f7b988578de0cdb98f3a03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda o‘rta ustundagi bo‘sh kataklarga yuqoridan pastga qaysi sonlar mos? q — sentner.",
+          "figure": "p020-birliklar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10, 100, 1 000"
+            },
+            {
+              "id": "o2",
+              "label": "100, 100, 1 000"
+            },
+            {
+              "id": "o3",
+              "label": "10, 10, 100"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 kg = 1 000 g.",
+            "incorrect": "Yana bir bor qarang: 1 tonna = 10 sentner. 1 sentner = 100 kg."
+          },
+          "solution": [
+            "1 tonna = 10 sentner. 1 sentner = 100 kg.",
+            "1 kg = 1 000 g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Bo‘sh kataklarda qanday sonlar turishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "e3a3942e184600238ac7995ffda0d5f4a17d7f0764f7b988578de0cdb98f3a03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda o‘ng ustundagi bo‘sh kataklarga yuqoridan pastga qaysi sonlar mos?",
+          "figure": "p020-birliklar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "24, 100, 60"
+            },
+            {
+              "id": "o2",
+              "label": "12, 60, 100"
+            },
+            {
+              "id": "o3",
+              "label": "24, 60, 60"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir soatda 60 minut, bir minutda 60 sekund bor.",
+            "incorrect": "Yana bir bor qarang: Bir sutkada 24 soat bor."
+          },
+          "solution": [
+            "Bir sutkada 24 soat bor.",
+            "Bir soatda 60 minut, bir minutda 60 sekund bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Bo‘sh kataklarda qanday sonlar turishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "e3a3942e184600238ac7995ffda0d5f4a17d7f0764f7b988578de0cdb98f3a03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir metrning $\\frac{1}{10}$ qismi necha santimetr?",
+          "figure": "p020-metr",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100\\div10=10$.",
+            "incorrect": "Yana bir bor qarang: 1 metrda 100 santimetr bor."
+          },
+          "solution": [
+            "1 metrda 100 santimetr bor.",
+            "$100\\div10=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Bu detsimetr va santimetrlarda qancha bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "e3a3942e184600238ac7995ffda0d5f4a17d7f0764f7b988578de0cdb98f3a03"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ko‘ylak yenglari uchun $\\frac{3}{5}$ metr tasma ishlatildi. Bu necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100\\div5\\times3=60$.",
+            "incorrect": "Yana bir bor qarang: 1 metr 100 santimetrga teng."
+          },
+          "solution": [
+            "1 metr 100 santimetrga teng.",
+            "$100\\div5\\times3=60$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Ko‘ylak yenglarini tikish uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "bf44fb570fb0766ceb90761b3516f61378abcd067d6691fa830a3b7cc26c0147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Rasmda 500 santimetr yozilgan kiyim qaysi matoga mos?",
+          "figure": "p021-matolar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Paxta"
+            },
+            {
+              "id": "o2",
+              "label": "Ipak"
+            },
+            {
+              "id": "o3",
+              "label": "Jun"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rasmda paxta yonida 5 m yozilgan.",
+            "incorrect": "Yana bir bor qarang: $500\\div100=5$ m."
+          },
+          "solution": [
+            "$500\\div100=5$ m.",
+            "Rasmda paxta yonida 5 m yozilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "kiyim qaysi matodan tikilganligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "bf44fb570fb0766ceb90761b3516f61378abcd067d6691fa830a3b7cc26c0147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmda chapdagi tasmaning uzunligi $\\frac{3}{5}$ detsimetr. U necha santimetr?",
+          "figure": "p021-tasmalar",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10\\div5\\times3=6$.",
+            "incorrect": "Yana bir bor qarang: 1 detsimetrda 10 santimetr bor."
+          },
+          "solution": [
+            "1 detsimetrda 10 santimetr bor.",
+            "$10\\div5\\times3=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Har bir tasmaning uzunligini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "bf44fb570fb0766ceb90761b3516f61378abcd067d6691fa830a3b7cc26c0147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "25 ta ko‘ylak tikiladi. Bittasiga $\\frac{1}{4}$ metr oq mato kerak. 70 metrlik oq rulondan necha santimetr qoladi?",
+          "answer": {
+            "type": "number",
+            "value": "6375"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\,000-625=6\\,375$ sm qoladi.",
+            "incorrect": "Yana bir bor qarang: Bir ko‘ylakka $100\\div4=25$ sm kerak."
+          },
+          "solution": [
+            "Bir ko‘ylakka $100\\div4=25$ sm kerak.",
+            "$25\\times25=625$ sm ishlatiladi.",
+            "$7\\,000-625=6\\,375$ sm qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Qancha ko‘k va oq mato ortib qoladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "ed7466daaa666e10dfd850264692e02ad17e59d73ea031718b5c9f1bdf3f7dc4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tomonlari 1 m va 4 dm bo‘lgan ikki kvadrat rasmdagidek tikildi. Chok 4 dm. Tashqi perimetr necha santimetr?",
+          "figure": "p022-kvadratlar",
+          "answer": {
+            "type": "number",
+            "value": "480"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chok ikki marta hisoblangan. $560-2\\times40=480$ sm.",
+            "incorrect": "Yana bir bor qarang: Tomonlar 100 sm va 40 sm."
+          },
+          "solution": [
+            "Tomonlar 100 sm va 40 sm.",
+            "Alohida perimetrlar $4\\times100+4\\times40=560$ sm.",
+            "Chok ikki marta hisoblangan. $560-2\\times40=480$ sm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "shaklning perimetri necha santimetrga teng?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "ed7466daaa666e10dfd850264692e02ad17e59d73ea031718b5c9f1bdf3f7dc4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-06-r2:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "60 m matoning avval $\\frac{2}{5}$ qismi, keyin yana 27 metri kesildi. Necha metr qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60-24-27=9$ m.",
+            "incorrect": "Yana bir bor qarang: $60\\div5\\times2=24$ m."
+          },
+          "solution": [
+            "$60\\div5\\times2=24$ m.",
+            "$60-24-27=9$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Rulonda necha metr mato qoldi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "ed7466daaa666e10dfd850264692e02ad17e59d73ea031718b5c9f1bdf3f7dc4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            20,
+            21,
+            22
+          ],
+          "page_text_sha256": [
+            "e3a3942e184600238ac7995ffda0d5f4a17d7f0764f7b988578de0cdb98f3a03",
+            "bf44fb570fb0766ceb90761b3516f61378abcd067d6691fa830a3b7cc26c0147",
+            "ed7466daaa666e10dfd850264692e02ad17e59d73ea031718b5c9f1bdf3f7dc4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p3-07-r1",
+      "sequence": 7,
+      "title": "Kattaliklarning qismlari: vaqt",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p023-vaqt",
+          "kind": "image",
+          "src": "matematika-4-p3/p023-vaqt.webp",
+          "width": 439,
+          "height": 293
+        },
+        {
+          "id": "p023-soatlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p023-soatlar.webp",
+          "width": 591,
+          "height": 150
+        },
+        {
+          "id": "p023-ulushlar",
+          "kind": "image",
+          "src": "matematika-4-p3/p023-ulushlar.webp",
+          "width": 793,
+          "height": 132
+        },
+        {
+          "id": "p024-kub",
+          "kind": "image",
+          "src": "matematika-4-p3/p024-kub.webp",
+          "width": 770,
+          "height": 309
+        },
+        {
+          "id": "p024-ombor",
+          "kind": "image",
+          "src": "matematika-4-p3/p024-ombor.webp",
+          "width": 299,
+          "height": 260
+        },
+        {
+          "id": "p025-qiya-tor",
+          "kind": "image",
+          "src": "matematika-4-p3/p025-qiya-tor.webp",
+          "width": 919,
+          "height": 232
+        },
+        {
+          "id": "p025-soat-zanjiri",
+          "kind": "image",
+          "src": "matematika-4-p3/p025-soat-zanjiri.webp",
+          "width": 431,
+          "height": 308
+        }
+      ],
+      "cards": [
+        {
+          "title": "Soat va minut",
+          "body": "1 soat 60 minut. Soatning bir qismini topish uchun avval 60 ni maxrajga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "qismi necha minut?"
+            }
+          ],
+          "figures": [
+            "p023-vaqt",
+            "p023-ulushlar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qolgan vaqt",
+          "body": "Har bir ishga ketgan vaqtni toping. Ularni jami vaqtdan ayirsangiz, qolgan vaqt chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Qolgan vaqtda esa ular mustaqil ishlarni bajarishdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiya to‘r",
+          "body": "Shakl egallagan kataklarni sanab, yuzlarni taqqoslash mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Qiya to‘rda uchta shakl tasvirlangan."
+            }
+          ],
+          "figure": "p025-qiya-tor",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d82d48e0b254fa035c0b9bff44f9da54f63b146067cd71a03905a1dbe297159b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mustaqil ish vaqti",
+          "problem": "45 minutning $\\frac{2}{5}$ qismi masalalarga, $\\frac{2}{9}$ qismi tenglamalarga ketdi. Mustaqil ishga necha minut qoldi?",
+          "steps": [
+            "Masalalar: $45\\div5\\times2=18$ minut.",
+            "Tenglamalar: $45\\div9\\times2=10$ minut.",
+            "$45-18-10=17$ minut."
+          ],
+          "answer": "17 minut.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Mustaqil ishlarni bajarish uchun o‘quvchilarga necha minut kerak bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda eng o‘ngdagi soat nechani ko‘rsatadi?",
+          "figure": "p023-soatlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "8:00"
+            },
+            {
+              "id": "o2",
+              "label": "12:40"
+            },
+            {
+              "id": "o3",
+              "label": "8:12"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qisqa mil 8 da. Soat 8:00.",
+            "incorrect": "Yana bir bor qarang: Uzun mil 12 da. Bu 0 minut."
+          },
+          "solution": [
+            "Uzun mil 12 da. Bu 0 minut.",
+            "Qisqa mil 8 da. Soat 8:00."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Bu soatlarda qanday vaqt ko‘rsatilgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda chapdan uchinchi doiraning qanday qismi bo‘yalgan?",
+          "figure": "p023-ulushlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac{4}{8}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac{4}{12}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac{8}{12}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 12 dan boshlab 4 gacha 4 ulush bo‘yalgan.",
+            "incorrect": "Yana bir bor qarang: Doira 12 teng ulushga bo‘linadi."
+          },
+          "solution": [
+            "Doira 12 teng ulushga bo‘linadi.",
+            "12 dan boshlab 4 gacha 4 ulush bo‘yalgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "78. Kattaliklarning qismlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir minutning $\\frac{1}{6}$ qismi necha sekund?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60\\div6=10$.",
+            "incorrect": "Yana bir bor qarang: 1 minut 60 sekund."
+          },
+          "solution": [
+            "1 minut 60 sekund.",
+            "$60\\div6=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Minutning 1 qismi necha sekund?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir soatning $\\frac{2}{5}$ qismi necha minut?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60\\div5\\times2=24$.",
+            "incorrect": "Yana bir bor qarang: Bir soatda 60 minut bor."
+          },
+          "solution": [
+            "Bir soatda 60 minut bor.",
+            "$60\\div5\\times2=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "qismi necha minut?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sardor maktabgacha 1 800 m yurdi. Yo‘lning $\\frac{2}{3}$ qismida tezligi 80 m/min. Qolganida 100 m/min. Jami necha minut yurdi?",
+          "answer": {
+            "type": "number",
+            "value": "21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15+6=21$.",
+            "incorrect": "Yana bir bor qarang: Birinchi qism: $1\\,800\\div3\\times2=1\\,200$ m. $1\\,200\\div80=15$ minut."
+          },
+          "solution": [
+            "Birinchi qism: $1\\,800\\div3\\times2=1\\,200$ m. $1\\,200\\div80=15$ minut.",
+            "Qolgan yo‘l: $1\\,800-1\\,200=600$ m. $600\\div100=6$ minut.",
+            "$15+6=21$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "U qancha vaqtda maktabga yetib bordi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "abd34a2ec1b0bebd8eec7e9779dbec11dae9a078da02bf94aed71ca02822a1c3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kubning o‘ng yonidagi nuqta yoyilmada qaysi harf bilan belgilangan?",
+          "figure": "p024-kub",
+          "options": [
+            {
+              "id": "o1",
+              "label": "A"
+            },
+            {
+              "id": "o2",
+              "label": "B"
+            },
+            {
+              "id": "o3",
+              "label": "C"
+            },
+            {
+              "id": "o4",
+              "label": "D"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yoyilmada yuz ichidagi nuqta — C.",
+            "incorrect": "Yana bir bor qarang: O‘ng yonidagi nuqta yuz ichida joylashgan."
+          },
+          "solution": [
+            "O‘ng yonidagi nuqta yuz ichida joylashgan.",
+            "Yoyilmada yuz ichidagi nuqta — C."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Kub va uning yoyilmasidagi nuqtalarni mos qo‘ying."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "abd34a2ec1b0bebd8eec7e9779dbec11dae9a078da02bf94aed71ca02822a1c3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub shaklidagi omborning tomoni 6 m. Kvadrat plitkaning tomoni 30 sm. Pol uchun nechta plitka kerak?",
+          "figure": "p024-ombor",
+          "answer": {
+            "type": "number",
+            "value": "400"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20\\times20=400$.",
+            "incorrect": "Yana bir bor qarang: 6 m = 600 sm. Bir chet bo‘yicha $600\\div30=20$ ta plitka kerak."
+          },
+          "solution": [
+            "6 m = 600 sm. Bir chet bo‘yicha $600\\div30=20$ ta plitka kerak.",
+            "$20\\times20=400$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bu polni qoplash uchun nechta plitka kerak bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "abd34a2ec1b0bebd8eec7e9779dbec11dae9a078da02bf94aed71ca02822a1c3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kub shaklidagi omborning tomoni 6 m. Har 18 kub metrga bitta shamollatish tuynugi kerak. Nechta tuynuk o‘rnatiladi?",
+          "figure": "p024-ombor",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $216\\div18=12$.",
+            "incorrect": "Yana bir bor qarang: Hajm: $6\\times6\\times6=216$ kub metr."
+          },
+          "solution": [
+            "Hajm: $6\\times6\\times6=216$ kub metr.",
+            "$216\\div18=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "nechta shamollatish tuynugi o‘rnatilishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "abd34a2ec1b0bebd8eec7e9779dbec11dae9a078da02bf94aed71ca02822a1c3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Soatlar chapdan o‘ngga, keyin pastki qatorga o‘tadi. Oxirgi soat nechani ko‘rsatishi kerak?",
+          "figure": "p025-soat-zanjiri",
+          "options": [
+            {
+              "id": "o1",
+              "label": "5:45"
+            },
+            {
+              "id": "o2",
+              "label": "5:35"
+            },
+            {
+              "id": "o3",
+              "label": "6:05"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 7:15 dan 100 minut oldin 5:35 bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: 11:15 dan 10:05 gacha 70 minut, 10:05 dan 8:45 gacha 80 minut orqaga yurilgan."
+          },
+          "solution": [
+            "11:15 dan 10:05 gacha 70 minut, 10:05 dan 8:45 gacha 80 minut orqaga yurilgan.",
+            "8:45 dan 7:15 gacha yana 90 minut orqaga yurilgan.",
+            "7:15 dan 100 minut oldin 5:35 bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Oxirgi soat nechani ko‘rsatishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d82d48e0b254fa035c0b9bff44f9da54f63b146067cd71a03905a1dbe297159b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-07-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aziza uy vazifasini 1 soat 20 minutda bajardi. Shu vaqtning $\\frac{1}{4}$ qismi matematikaga, 15 minuti ona tiliga, $\\frac{1}{5}$ qismi she’rga ketdi. Loyiha ishiga necha minut qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "29"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80-20-15-16=29$.",
+            "incorrect": "Yana bir bor qarang: Jami 80 minut. Matematika $80\\div4=20$ minut."
+          },
+          "solution": [
+            "Jami 80 minut. Matematika $80\\div4=20$ minut.",
+            "She’r $80\\div5=16$ minut.",
+            "$80-20-15-16=29$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Aziza loyiha ishiga qancha vaqt sarflagan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d82d48e0b254fa035c0b9bff44f9da54f63b146067cd71a03905a1dbe297159b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "9a5d757fa19ba6623b54c36ae33e7c5e134821b73ca4c49a33369e5a6688ca96",
+            "abd34a2ec1b0bebd8eec7e9779dbec11dae9a078da02bf94aed71ca02822a1c3",
+            "d82d48e0b254fa035c0b9bff44f9da54f63b146067cd71a03905a1dbe297159b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

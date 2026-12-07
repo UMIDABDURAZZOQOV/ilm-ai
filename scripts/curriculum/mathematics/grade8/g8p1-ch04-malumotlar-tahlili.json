@@ -1,0 +1,3032 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 8,
+  "book_id": "math-uz-g8-p1",
+  "chapter": {
+    "id": "math-8-p1-ch04",
+    "order": 4,
+    "title": "Ma’lumotlar tahlili"
+  },
+  "lessons": [
+    {
+      "key": "math-8-p1-34-r1",
+      "sequence": 34,
+      "title": "Ma’lumotlar tahlili va ma’lumotlarni tasvirlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "Natija",
+            "10",
+            "11",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "rows": [
+            [
+              "Chastota",
+              "1",
+              "1",
+              "3",
+              "2",
+              "2",
+              "1"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "bar_chart",
+          "bars": [
+            {
+              "label": "1",
+              "value": 4
+            },
+            {
+              "label": "2",
+              "value": 6
+            },
+            {
+              "label": "3",
+              "value": 18
+            },
+            {
+              "label": "4",
+              "value": 36
+            },
+            {
+              "label": "5",
+              "value": 22
+            },
+            {
+              "label": "6",
+              "value": 10
+            },
+            {
+              "label": "7",
+              "value": 4
+            }
+          ],
+          "y_label": "Chastota"
+        },
+        {
+          "id": "p191-tezliklar-poligoni",
+          "kind": "image",
+          "src": "algebra-8/p191-tezliklar-poligoni.webp",
+          "width": 638,
+          "height": 393
+        },
+        {
+          "id": "p192-sinflar-poligoni",
+          "kind": "image",
+          "src": "algebra-8/p192-sinflar-poligoni.webp",
+          "width": 408,
+          "height": 391
+        },
+        {
+          "id": "p192-ustunli-diagramma",
+          "kind": "image",
+          "src": "algebra-8/p192-ustunli-diagramma.webp",
+          "width": 433,
+          "height": 330
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bosh to‘plam va tanlanma",
+          "body": "Sinash mumkin bo‘lgan barcha obyektlar bosh to‘plam. Ulardan sinash uchun tanlangan qism tanlanma deyiladi.",
+          "evidence": [
+            {
+              "pdf_page": 188,
+              "quote": "Sinalishi kerak bo‘lgan barcha obyektlar to‘plami"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                188
+              ],
+              "page_text_sha256": [
+                "13eca9a33bc77a8758088f8a7f96973ff2717a828dc39241f0f3867d1d67fdb7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Variatsion qator",
+          "body": "Natijalarni kichigidan kattasiga qarab yozing. Takrorlangan qiymatlar qatorga har safar yoziladi.",
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "Sonlarni o‘sish tartibida yozib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chastota va nisbiy chastota",
+          "body": "Chastota natija necha marta uchraganini ko‘rsatadi. Uni jami kuzatuvlar soniga bo‘lsak, nisbiy chastota chiqadi.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "nisbiy chastotalar deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chastotalar poligoni",
+          "body": "Gorizontal o‘qda qiymat, vertikal o‘qda chastota. Nuqtalarni qiymatlar tartibida kesmalar bilan tutashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 191,
+              "quote": "chastotalar poligoni deyiladi"
+            }
+          ],
+          "figures": [
+            "f2",
+            "p191-tezliklar-poligoni",
+            "p192-sinflar-poligoni",
+            "p192-ustunli-diagramma"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                191
+              ],
+              "page_text_sha256": [
+                "98c5fc87dd1eb4820c52416c11e3a043cfe295778140358fe3de382e26df4ae0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sifat sinovi",
+          "problem": "$1000$ ta lampochkadan $10$ tasi yonmadi. Tanlanmada yaroqsiz lampochkalar ulushi qancha?",
+          "answer": "$1\\% $",
+          "steps": [
+            "Ulush $10:1000=0{,}01$.",
+            "Bu $1\\% $ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 188,
+              "quote": "1000 dona lampochka sinovdan o‘tkazilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                188
+              ],
+              "page_text_sha256": [
+                "13eca9a33bc77a8758088f8a7f96973ff2717a828dc39241f0f3867d1d67fdb7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiymatning chastotasi",
+          "problem": "$10,11,15,15,15,16,16,17,17,18$ tanlanmasida $15$ ning chastotasi va nisbiy chastotasini toping.",
+          "answer": "$3$ va $\\frac3{10}$",
+          "steps": [
+            "$15$ uch marta, jami $10$ ta natija bor.",
+            "Nisbiy chastota $3:10$."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "ushbu variatsion qatorni hosil qilamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p1-34-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$10,11,15,15,15,16,16,17,17,18$ tanlanmasida $10$ natijasining nisbiy chastotasini ulush ko‘rinishida toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1/10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10$ 1 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{1}{10}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10$ 1 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{1}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "nisbiy chastotalar deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-34-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$10,11,15,15,15,16,16,17,17,18$ tanlanmasida $16$ natijasining nisbiy chastotasini ulush ko‘rinishida toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16$ 2 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{2}{10}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$16$ 2 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{2}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "nisbiy chastotalar deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-34-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$10,11,15,15,15,16,16,17,17,18$ tanlanmasida $17$ natijasining nisbiy chastotasini ulush ko‘rinishida toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17$ 2 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{2}{10}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$17$ 2 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{2}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "nisbiy chastotalar deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-34-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$10,11,15,15,15,16,16,17,17,18$ tanlanmasida $18$ natijasining nisbiy chastotasini ulush ko‘rinishida toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1/10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18$ 1 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{1}{10}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$18$ 1 marta qayd etilgan. Jami $10$ ta natija. Ulush $\\frac{1}{10}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "nisbiy chastotalar deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-34-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$15,11,10,15,17,15,16,16,17,18$ tanlanmasining eng kichik natijasi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sish tartibida birinchi qiymat $10$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "O‘sish tartibida birinchi qiymat $10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "Berilgan sonlarning eng kichigi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-34-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$15,11,10,15,17,15,16,16,17,18$ tanlanmasining hajmi qancha?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Takrorlanganlarini ham hisoblab, $10$ ta qiymatni sanaymiz.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Takrorlanganlarini ham hisoblab, $10$ ta qiymatni sanaymiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "Berilgan sonlarning eng kichigi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-34-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$15,11,10,15,17,15,16,16,17,18$ tanlanmasiga qaysi variatsion qator mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$10,11,15,16,17,18$"
+            },
+            {
+              "id": "o2",
+              "label": "$18,17,17,16,16,15,15,15,11,10$"
+            },
+            {
+              "id": "o3",
+              "label": "$10,11,15,15,15,16,16,17,17,18$"
+            },
+            {
+              "id": "o4",
+              "label": "$10,11,15,15,16,16,17,17,18,18$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qiymatlar o‘sish tartibida va takrorlari bilan yoziladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Qiymatlar o‘sish tartibida va takrorlari bilan yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 190,
+              "quote": "ushbu variatsion qatorni hosil qilamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                190
+              ],
+              "page_text_sha256": [
+                "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p1",
+          "file_name": "algebra-8-sinf-infoedu.pdf",
+          "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+          "pdf_pages": [
+            188,
+            190,
+            191
+          ],
+          "page_text_sha256": [
+            "13eca9a33bc77a8758088f8a7f96973ff2717a828dc39241f0f3867d1d67fdb7",
+            "b31cc195d18c89437042d85bb180bd07824c655e8c91414e4ad2d1810b0522c9",
+            "98c5fc87dd1eb4820c52416c11e3a043cfe295778140358fe3de382e26df4ae0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p1-35-r1",
+      "sequence": 35,
+      "title": "O‘rta qiymat, moda, mediana va kenglik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "To‘plar soni",
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "rows": [
+            [
+              "Chastota",
+              "4",
+              "2",
+              "3",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘rta qiymat",
+          "body": "Hamma qiymatlarni qo‘shing va ularning soniga bo‘ling. Jadval bo‘lsa, har qiymatni o‘z chastotasiga ko‘paytirib qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 194,
+              "quote": "O‘rta qiymat tushunchasi bilan tanishsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                194
+              ],
+              "page_text_sha256": [
+                "fb12fd9c8ef57645981ef924b95438320c0e30e5a4637ca2d3a633291045d435"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Moda",
+          "body": "Eng ko‘p takrorlangan qiymat moda deyiladi.",
+          "evidence": [
+            {
+              "pdf_page": 196,
+              "quote": "uchraydigan qiymati moda deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                196
+              ],
+              "page_text_sha256": [
+                "6c6ab9b77d581befb5bdc919539ad66f34938febafc5a89d5cbb4c26249c6112"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mediana",
+          "body": "Ma’lumotlarni tartiblang. Hadlar soni toq bo‘lsa, o‘rta hadni oling. Juft bo‘lsa, o‘rtadagi ikki hadning o‘rtachasini oling.",
+          "evidence": [
+            {
+              "pdf_page": 197,
+              "quote": "o‘rtada turgan ikkita sonning o‘rta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                197
+              ],
+              "page_text_sha256": [
+                "62ddb130d9ad4230a294a9c7bfbe6fd112c2dc59e540c1ddd09edad06d4b4120"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kenglik",
+          "body": "Kenglik — eng katta qiymatdan eng kichik qiymatning ayirmasi.",
+          "evidence": [
+            {
+              "pdf_page": 197,
+              "quote": "orasidagi farq (ayirma)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                197
+              ],
+              "page_text_sha256": [
+                "62ddb130d9ad4230a294a9c7bfbe6fd112c2dc59e540c1ddd09edad06d4b4120"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "O‘rtacha balandlik",
+          "problem": "Natijalar metrda $2{,}1;1{,}97;2{,}44;1{,}85;1{,}97;1{,}96;2{,}06$. O‘rtacha balandlikni toping.",
+          "answer": "$2{,}05$ m",
+          "steps": [
+            "Yig‘indi $14{,}35$ m.",
+            "$14{,}35:7=2{,}05$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 195,
+              "quote": "Sportchi balandlikka 7 marta sakradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                195
+              ],
+              "page_text_sha256": [
+                "1540e30cce68fedbeb0d06ed7f08555340f49a5d6a4d7dbe025430ba7f93152b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Juft sondagi natijalar",
+          "problem": "$12,14,17,21,23,29,32,37$ qatorining medianasini toping.",
+          "answer": "$22$",
+          "steps": [
+            "Jami $8$ ta had. O‘rtadagi ikki had $21$ va $23$.",
+            "$(21+23):2=22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 197,
+              "quote": "o‘rtada turgan ikkita sonning o‘rta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                197
+              ],
+              "page_text_sha256": [
+                "62ddb130d9ad4230a294a9c7bfbe6fd112c2dc59e540c1ddd09edad06d4b4120"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p1-35-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tanlanma $12,14,9,13,15$. medianani toping.",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tartiblangan qator $9,12,13,14,15$. O‘rta had $13$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tartiblangan qator $9,12,13,14,15$. O‘rta had $13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 198,
+              "quote": "Tanlanmalarning:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                198
+              ],
+              "page_text_sha256": [
+                "1951d85e7ca21c0bb602b8dd7132bdf55f787d11bc99f55b68e2d75a7c683b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-35-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tanlanma $16,14,13,17$. kenglikni toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng katta $17$, eng kichik $13$. $17-13=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Eng katta $17$, eng kichik $13$. $17-13=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 198,
+              "quote": "Tanlanmalarning:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                198
+              ],
+              "page_text_sha256": [
+                "1951d85e7ca21c0bb602b8dd7132bdf55f787d11bc99f55b68e2d75a7c683b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-35-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tanlanma $6,8,10,11,10$. modani toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10$ ikki marta uchraydi, qolganlari bir martadan.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10$ ikki marta uchraydi, qolganlari bir martadan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 198,
+              "quote": "Tanlanmalarning:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                198
+              ],
+              "page_text_sha256": [
+                "1951d85e7ca21c0bb602b8dd7132bdf55f787d11bc99f55b68e2d75a7c683b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-35-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tanlanma $3,6,8,4,9$. o‘rta qiymatni toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3+6+8+4+9=30$. $30:5=6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3+6+8+4+9=30$. $30:5=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 198,
+              "quote": "Tanlanmalarning:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                198
+              ],
+              "page_text_sha256": [
+                "1951d85e7ca21c0bb602b8dd7132bdf55f787d11bc99f55b68e2d75a7c683b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-35-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tanlanma $3,8,10,12,11,14$. medianani toping.",
+          "answer": {
+            "type": "number",
+            "value": "21/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tartiblangan qator $3,8,10,11,12,14$. $(10+11):2=10{,}5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tartiblangan qator $3,8,10,11,12,14$. $(10+11):2=10{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 198,
+              "quote": "Tanlanmalarning:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                198
+              ],
+              "page_text_sha256": [
+                "1951d85e7ca21c0bb602b8dd7132bdf55f787d11bc99f55b68e2d75a7c683b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-35-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalga qarab o‘yinlarda urilgan to‘plarning o‘rtacha sonini toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "11/10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $0\\cdot4+1\\cdot2+2\\cdot3+3\\cdot1=11$. $11:10=1{,}1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Jami $0\\cdot4+1\\cdot2+2\\cdot3+3\\cdot1=11$. $11:10=1{,}1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 197,
+              "quote": "to‘plarining chastotalar jadvali"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                197
+              ],
+              "page_text_sha256": [
+                "62ddb130d9ad4230a294a9c7bfbe6fd112c2dc59e540c1ddd09edad06d4b4120"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-35-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$15,13,13,14,16,14$ tanlanmasining modalari qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$13$ va $14$"
+            },
+            {
+              "id": "o2",
+              "label": "Faqat $13$"
+            },
+            {
+              "id": "o3",
+              "label": "Faqat $14$"
+            },
+            {
+              "id": "o4",
+              "label": "$15$ va $16$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13$ va $14$ ikki martadan, $15$ va $16$ bir martadan uchraydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$13$ va $14$ ikki martadan, $15$ va $16$ bir martadan uchraydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 198,
+              "quote": "Tanlanmalarning:"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                198
+              ],
+              "page_text_sha256": [
+                "1951d85e7ca21c0bb602b8dd7132bdf55f787d11bc99f55b68e2d75a7c683b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p1",
+          "file_name": "algebra-8-sinf-infoedu.pdf",
+          "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+          "pdf_pages": [
+            194,
+            195,
+            196,
+            197,
+            198
+          ],
+          "page_text_sha256": [
+            "fb12fd9c8ef57645981ef924b95438320c0e30e5a4637ca2d3a633291045d435",
+            "1540e30cce68fedbeb0d06ed7f08555340f49a5d6a4d7dbe025430ba7f93152b",
+            "6c6ab9b77d581befb5bdc919539ad66f34938febafc5a89d5cbb4c26249c6112",
+            "62ddb130d9ad4230a294a9c7bfbe6fd112c2dc59e540c1ddd09edad06d4b4120",
+            "1951d85e7ca21c0bb602b8dd7132bdf55f787d11bc99f55b68e2d75a7c683b82"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p1-36-r1",
+      "sequence": 36,
+      "title": "Tanlash usuli bilan kombinatorik masalalarni yechish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p200-ikki-xonali-sonlar-daraxti",
+          "kind": "image",
+          "src": "algebra-8/p200-ikki-xonali-sonlar-daraxti.webp",
+          "width": 809,
+          "height": 348
+        },
+        {
+          "id": "p201-uch-xonali-sonlar-daraxti",
+          "kind": "image",
+          "src": "algebra-8/p201-uch-xonali-sonlar-daraxti.webp",
+          "width": 829,
+          "height": 346
+        },
+        {
+          "id": "p201-sayohat-daraxti",
+          "kind": "image",
+          "src": "algebra-8/p201-sayohat-daraxti.webp",
+          "width": 824,
+          "height": 365
+        }
+      ],
+      "cards": [
+        {
+          "title": "Variantlarni tartiblash",
+          "body": "Natijalarni ketma-ket yozing. Avval birinchi tanlovni mahkamlang, keyin unga mos barcha ikkinchi tanlovlarni sanang.",
+          "evidence": [
+            {
+              "pdf_page": 200,
+              "quote": "hamma variantlar (usullar, imkoniyatlar) dan"
+            }
+          ],
+          "figures": [
+            "p200-ikki-xonali-sonlar-daraxti"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                200
+              ],
+              "page_text_sha256": [
+                "f8ac0e4cc4fc1f83912ff32ccce75b3ebcb0738681f8fdd0827007160b596538"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Variantlar daraxti",
+          "body": "Har shox bitta tanlovni bildiradi. Daraxtning boshidan oxirgi shoxgacha boradigan har yo‘l bitta variant.",
+          "evidence": [
+            {
+              "pdf_page": 201,
+              "quote": "mumkin bo‘lgan variantlar (usullar, tanlashlar) daraxti deyiladi"
+            }
+          ],
+          "figures": [
+            "p201-uch-xonali-sonlar-daraxti",
+            "p201-sayohat-daraxti"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                201
+              ],
+              "page_text_sha256": [
+                "03e7424e212cea719e17e24138e807929fed79fd51dc60bf3c7e4b16ae6908f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Variantlar jadvali",
+          "body": "Birinchi raqamlarni satrga, ikkinchi raqamlarni ustunga joylashtirish mumkin. Ikki xonali sonning birinchi raqami nol bo‘la olmaydi.",
+          "evidence": [
+            {
+              "pdf_page": 202,
+              "quote": "Kombinatorik masalalarni yechish vositalaridan biri"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                202
+              ],
+              "page_text_sha256": [
+                "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki xonali sonlar",
+          "problem": "$2,3,5$ dan raqamlar takrorlanishi mumkin bo‘lsa, necha ikki xonali son tuziladi?",
+          "answer": "$9$",
+          "steps": [
+            "Avval $22,23,25$. So‘ng $32,33,35$ va $52,53,55$.",
+            "Jami $9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 200,
+              "quote": "nechta ikki xonali son tu- zish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                200
+              ],
+              "page_text_sha256": [
+                "f8ac0e4cc4fc1f83912ff32ccce75b3ebcb0738681f8fdd0827007160b596538"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uch o‘rindagi tanlov",
+          "problem": "$1,2,3$ raqamlaridan ularni takrorlamasdan nechta uch xonali son tuziladi?",
+          "answer": "$6$",
+          "steps": [
+            "$123,132,213,231,312,321$ sonlarini tartib bilan yozing.",
+            "Jami $6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 201,
+              "quote": "ularni takrorlamay, jami nechta turli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                201
+              ],
+              "page_text_sha256": [
+                "03e7424e212cea719e17e24138e807929fed79fd51dc60bf3c7e4b16ae6908f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p1-36-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$0,4,5$ raqamlaridan takrorlash mumkin bo‘lsa, nechta uch xonali son tuziladi?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi o‘rinda $4$ yoki $5$. Keyingi har o‘ringa $3$ ta tanlov bor. Jami $2\\cdot3\\cdot3=18$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi o‘rinda $4$ yoki $5$. Keyingi har o‘ringa $3$ ta tanlov bor. Jami $2\\cdot3\\cdot3=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 202,
+              "quote": "nechta 3 xonali son tuzish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                202
+              ],
+              "page_text_sha256": [
+                "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-36-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$4,5,8$ raqamlaridan takrorlashga ruxsat berilsa, nechta uch xonali son tuziladi?",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir o‘rin uchun $3$ ta tanlov, jami $27$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har bir o‘rin uchun $3$ ta tanlov, jami $27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 202,
+              "quote": "nechta 3 xonali son tuzish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                202
+              ],
+              "page_text_sha256": [
+                "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-36-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$0,1,4$ raqamlaridan takrorlashga ruxsat berilsa, nechta uch xonali son tuziladi?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzlar uchun $2$ ta, o‘nlar va birlar uchun $3$ tadan. $2\\cdot3\\cdot3=18$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yuzlar uchun $2$ ta, o‘nlar va birlar uchun $3$ tadan. $2\\cdot3\\cdot3=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 202,
+              "quote": "nechta 3 xonali son tuzish mumkin"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                202
+              ],
+              "page_text_sha256": [
+                "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-36-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$1,2,6,8$ raqamlaridan takrorlashga ruxsat berilsa, nechta uch xonali son tuziladi?",
+          "answer": {
+            "type": "number",
+            "value": "64"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har biri uchun $4$ tadan. $4\\cdot4\\cdot4=64$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har biri uchun $4$ tadan. $4\\cdot4\\cdot4=64$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 202,
+              "quote": "nechta 3 xonali son tuzish mumkin"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                202
+              ],
+              "page_text_sha256": [
+                "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-36-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$0,1,2,3$ dan takrorlash mumkin bo‘lsa, nechta ikki xonali son tuziladi?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi o‘rin uchun $3$ ta, ikkinchi o‘ringa $4$ ta tanlov. $3\\cdot4=12$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi o‘rin uchun $3$ ta, ikkinchi o‘ringa $4$ ta tanlov. $3\\cdot4=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 202,
+              "quote": "Ularning soni M nechaga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                202
+              ],
+              "page_text_sha256": [
+                "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-36-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Seyf kodi $A,B,C$ harflarining har birini bir martadan ishlatadi. Nechta uch harfli kod bor?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval $3$ ta imkon, keyin $2$ ta, oxiri $1$ ta. $3\\cdot2\\cdot1=6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Avval $3$ ta imkon, keyin $2$ ta, oxiri $1$ ta. $3\\cdot2\\cdot1=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 203,
+              "quote": "jami nechta shifr tuzish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                203
+              ],
+              "page_text_sha256": [
+                "b1ce34352ded13f81a1e87ef345afa123024165d29b7181fe25f8a1f41663ab8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-36-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$0,1,2,3$ dan tuziladigan ikki xonali sonlardan qaysi bittasi yaroqsiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$03$"
+            },
+            {
+              "id": "o2",
+              "label": "$10$"
+            },
+            {
+              "id": "o3",
+              "label": "$30$"
+            },
+            {
+              "id": "o4",
+              "label": "$33$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki xonali son nol bilan boshlanmaydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikki xonali son nol bilan boshlanmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 202,
+              "quote": "mumkin bo‘lgan barcha ikki xonali sonlarni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                202
+              ],
+              "page_text_sha256": [
+                "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p1",
+          "file_name": "algebra-8-sinf-infoedu.pdf",
+          "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+          "pdf_pages": [
+            200,
+            201,
+            202,
+            203
+          ],
+          "page_text_sha256": [
+            "f8ac0e4cc4fc1f83912ff32ccce75b3ebcb0738681f8fdd0827007160b596538",
+            "03e7424e212cea719e17e24138e807929fed79fd51dc60bf3c7e4b16ae6908f7",
+            "b7d753ae8f6c02e3537732aea8ec1b0fc58e28ee0abcd3a999e0ef531c82f472",
+            "b1ce34352ded13f81a1e87ef345afa123024165d29b7181fe25f8a1f41663ab8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p1-37-r1",
+      "sequence": 37,
+      "title": "Kombinatorikaning asosiy qoidasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p203-shaharlar-yonalishi",
+          "kind": "image",
+          "src": "algebra-8/p203-shaharlar-yonalishi.webp",
+          "width": 826,
+          "height": 184
+        },
+        {
+          "id": "p205-aylanadagi-besh-nuqta",
+          "kind": "image",
+          "src": "algebra-8/p205-aylanadagi-besh-nuqta.webp",
+          "width": 295,
+          "height": 298
+        },
+        {
+          "id": "p207-shaxmat-taxtasi",
+          "kind": "image",
+          "src": "algebra-8/p207-shaxmat-taxtasi.webp",
+          "width": 268,
+          "height": 267
+        },
+        {
+          "id": "p209-dokonlar-marshruti",
+          "kind": "image",
+          "src": "algebra-8/p209-dokonlar-marshruti.webp",
+          "width": 261,
+          "height": 314
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ko‘paytirish qoidasi",
+          "body": "Birinchi tanlov $m$ xil bo‘lib, har biri uchun ikkinchi tanlov $n$ xil bo‘lsa, jami $mn$ variant bor.",
+          "evidence": [
+            {
+              "pdf_page": 204,
+              "quote": "Bu qoida ko‘paytirish qoidasi"
+            }
+          ],
+          "figures": [
+            "p203-shaharlar-yonalishi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                204
+              ],
+              "page_text_sha256": [
+                "af9d9c731193e33e34ebbeb0baa8db5d071705592ea6b248399e3217a45ee33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Turli holatlarni qo‘shish",
+          "body": "Tanlovlar bir-birini takrorlamaydigan guruhlarga ajratilsa, har guruh uchun natijani hisoblab, hammasini qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 204,
+              "quote": "turli nomdagi ikkita buyumni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                204
+              ],
+              "page_text_sha256": [
+                "af9d9c731193e33e34ebbeb0baa8db5d071705592ea6b248399e3217a45ee33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Juftliklarni sanash",
+          "body": "Har nuqtani har boshqa nuqta bilan tutashtirganda kesma ikki tomondan sanaladi. Natijani ikkiga bo‘ling.",
+          "evidence": [
+            {
+              "pdf_page": 205,
+              "quote": "har bir kesma ikki marta sanalgan"
+            }
+          ],
+          "figures": [
+            "p205-aylanadagi-besh-nuqta",
+            "p207-shaxmat-taxtasi",
+            "p209-dokonlar-marshruti"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                205
+              ],
+              "page_text_sha256": [
+                "896554d2e0d03ed59f135f6e8e088288c28f67d0f3c5a12292e5d8757af04db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki bosqichli yo‘l",
+          "problem": "Samarqanddan Toshkentga $4$ xil, Toshkentdan Xo‘jakentga $3$ xil yo‘l bor. Toshkent orqali nechta yo‘l mumkin?",
+          "answer": "$12$",
+          "steps": [
+            "Toshkentgacha $4$ tanlovning har biri uchun yana $3$ tanlov bor.",
+            "$4\\cdot3=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 203,
+              "quote": "Samarqanddan Xo‘jakentga necha xil usulda kelish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                203
+              ],
+              "page_text_sha256": [
+                "b1ce34352ded13f81a1e87ef345afa123024165d29b7181fe25f8a1f41663ab8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki turdagi idish",
+          "problem": "$5$ xil piyola, $6$ xil taqsimcha, $4$ xil qoshiq bor. Ikki turli toifadagi buyumni necha usulda tanlash mumkin?",
+          "answer": "$74$",
+          "steps": [
+            "Piyola va taqsimcha $5\\cdot6=30$, piyola va qoshiq $5\\cdot4=20$, taqsimcha va qoshiq $6\\cdot4=24$.",
+            "$30+20+24=74$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 204,
+              "quote": "turli nomdagi ikkita buyumni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                204
+              ],
+              "page_text_sha256": [
+                "af9d9c731193e33e34ebbeb0baa8db5d071705592ea6b248399e3217a45ee33e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p1-37-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Aylanada $10$ ta nuqta. Har ikki nuqta bitta kesma bilan tutashtirilsa, nechta kesma chiqadi?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har nuqtadan $9$ ta, har kesma ikki marta sanaladi: $10\\cdot9:2=45$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har nuqtadan $9$ ta, har kesma ikki marta sanaladi: $10\\cdot9:2=45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 206,
+              "quote": "jami nechta kesma hosil bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                206
+              ],
+              "page_text_sha256": [
+                "a8b667b4260ffc44a721f32edb1574e320bba9f9858b3ef6c2def8d92437be6d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-37-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Aylanada $100$ ta nuqta. Har ikki nuqta bitta kesma bilan tutashtirilsa, nechta kesma chiqadi?",
+          "answer": {
+            "type": "number",
+            "value": "4950"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $100\\cdot99:2=4950$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$100\\cdot99:2=4950$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 206,
+              "quote": "jami nechta kesma hosil bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                206
+              ],
+              "page_text_sha256": [
+                "a8b667b4260ffc44a721f32edb1574e320bba9f9858b3ef6c2def8d92437be6d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-37-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$8$ do‘stning har biri qolganlari bilan bir martadan qo‘l berib ko‘rishdi. Jami nechta qo‘l berish bo‘ldi?",
+          "answer": {
+            "type": "number",
+            "value": "28"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8\\cdot7:2=28$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$8\\cdot7:2=28$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 206,
+              "quote": "Har bir holda qo‘l berishlar soni nechta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                206
+              ],
+              "page_text_sha256": [
+                "a8b667b4260ffc44a721f32edb1574e320bba9f9858b3ef6c2def8d92437be6d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-37-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$10$ shaxmatchining har biri qolganlar bilan bir partiyadan o‘ynaydi. Jami nechta partiya?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10\\cdot9:2=45$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10\\cdot9:2=45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 206,
+              "quote": "Bu turnirda jami nechta partiya o‘ynaladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                206
+              ],
+              "page_text_sha256": [
+                "a8b667b4260ffc44a721f32edb1574e320bba9f9858b3ef6c2def8d92437be6d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-37-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$12$ ot, $8$ fe’l va $7$ sifat bor. Har turkumdan bittadan tanlash usullari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "672"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12\\cdot8\\cdot7=672$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$12\\cdot8\\cdot7=672$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 207,
+              "quote": "har bir so‘z turkumidan bittadan olish kerak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                207
+              ],
+              "page_text_sha256": [
+                "8ee22acb8f933d4e3ff9d4fa7e4d1222024186cf626a501d5f8c4e5c56d6e5a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-37-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$4$ xil xat va $4$ xil konvert bor. Har konvertga bittadan xat solishning nechta usuli bor?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ketma-ket $4,3,2,1$ tanlov qoladi. $4\\cdot3\\cdot2\\cdot1=24$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ketma-ket $4,3,2,1$ tanlov qoladi. $4\\cdot3\\cdot2\\cdot1=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 207,
+              "quote": "4 ta turli konvertga necha xil usulda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                207
+              ],
+              "page_text_sha256": [
+                "8ee22acb8f933d4e3ff9d4fa7e4d1222024186cf626a501d5f8c4e5c56d6e5a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-37-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$0$ dan $9$ gacha raqamlardan takrorlanmaydigan uch xonali sonlar nechta?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$720$"
+            },
+            {
+              "id": "o2",
+              "label": "$900$"
+            },
+            {
+              "id": "o3",
+              "label": "$648$"
+            },
+            {
+              "id": "o4",
+              "label": "$1000$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzlar uchun $9$, o‘nlar uchun $9$ va birlar uchun $8$ tanlov: $648$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yuzlar uchun $9$, o‘nlar uchun $9$ va birlar uchun $8$ tanlov: $648$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 207,
+              "quote": "raqamlar takrorlanmasa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                207
+              ],
+              "page_text_sha256": [
+                "8ee22acb8f933d4e3ff9d4fa7e4d1222024186cf626a501d5f8c4e5c56d6e5a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p1",
+          "file_name": "algebra-8-sinf-infoedu.pdf",
+          "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+          "pdf_pages": [
+            203,
+            204,
+            205,
+            206,
+            207
+          ],
+          "page_text_sha256": [
+            "b1ce34352ded13f81a1e87ef345afa123024165d29b7181fe25f8a1f41663ab8",
+            "af9d9c731193e33e34ebbeb0baa8db5d071705592ea6b248399e3217a45ee33e",
+            "896554d2e0d03ed59f135f6e8e088288c28f67d0f3c5a12292e5d8757af04db1",
+            "a8b667b4260ffc44a721f32edb1574e320bba9f9858b3ef6c2def8d92437be6d",
+            "8ee22acb8f933d4e3ff9d4fa7e4d1222024186cf626a501d5f8c4e5c56d6e5a6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p1-38-r1",
+      "sequence": 38,
+      "title": "IV bobga doir takrorlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p212-juftliklarni-sanash",
+          "kind": "image",
+          "src": "algebra-8/p212-juftliklarni-sanash.webp",
+          "width": 353,
+          "height": 254
+        }
+      ],
+      "cards": [
+        {
+          "title": "Chastota jadvali",
+          "body": "Har xil natijalarni yozib, har biri necha marta uchraganini hisoblang.",
+          "evidence": [
+            {
+              "pdf_page": 210,
+              "quote": "chastotalar jadvalini tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                210
+              ],
+              "page_text_sha256": [
+                "e66583dd9d8d318126d05c961bc9b48970efb09a30d5cecbd08b10637c5db375"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Medianani tekshirish",
+          "body": "Sonlarni tartiblang va o‘rtadagi hadni toping. Juft sondagi natijada o‘rtadagi ikki hadning o‘rtachasini oling.",
+          "evidence": [
+            {
+              "pdf_page": 213,
+              "quote": "Tanlanmaning medianasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                213
+              ],
+              "page_text_sha256": [
+                "7bac9e0f151cce9f25e24ad5c3793948607912de4fb965dbcea9df1d0f205fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Takrorlanmaydigan juftliklar",
+          "body": "Birinchi juftliklarni ketma-ket sanang. Birinchi a’zosi kichik raqamli bo‘lgan tartib har bir juftlikni bir marta sanashga yordam beradi.",
+          "evidence": [
+            {
+              "pdf_page": 212,
+              "quote": "10 xil usulda tanlash mumkin"
+            }
+          ],
+          "figures": [
+            "p212-juftliklarni-sanash"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                212
+              ],
+              "page_text_sha256": [
+                "59da3deb490dd60541817015f75415383d73ffbc93db0feed4390e3a887671f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki qilichbozni tanlash",
+          "problem": "Besh qilichbozdan musobaqa uchun ikki kishi tanlanadi. Necha juftlik bor?",
+          "answer": "$10$",
+          "steps": [
+            "Birinchi qilichboz bilan $4$, ikkinchisi bilan ilgari sanalmagan $3$ juftlik. Keyin $2$ va $1$ qoladi.",
+            "$4+3+2+1=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 212,
+              "quote": "5 nafar qilichbozdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                212
+              ],
+              "page_text_sha256": [
+                "59da3deb490dd60541817015f75415383d73ffbc93db0feed4390e3a887671f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kenglik",
+          "problem": "$120,100,140,170,95$ tanlanmasining kengligini toping.",
+          "answer": "$75$",
+          "steps": [
+            "Eng katta $170$, eng kichik $95$.",
+            "$170-95=75$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 213,
+              "quote": "Tanlanmaning kengligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                213
+              ],
+              "page_text_sha256": [
+                "7bac9e0f151cce9f25e24ad5c3793948607912de4fb965dbcea9df1d0f205fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p1-38-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$-1,0,2,6,6,5,10$ tanlanmasining medianasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tartiblangan qator $-1,0,2,5,6,6,10$. O‘rta had $5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tartiblangan qator $-1,0,2,5,6,6,10$. O‘rta had $5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 213,
+              "quote": "Tanlanmaning medianasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                213
+              ],
+              "page_text_sha256": [
+                "7bac9e0f151cce9f25e24ad5c3793948607912de4fb965dbcea9df1d0f205fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-38-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$10,7,6,5,4,9$ tanlanmasining medianasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "13/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tartiblangan qator $4,5,6,7,9,10$. $(6+7):2=6{,}5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tartiblangan qator $4,5,6,7,9,10$. $(6+7):2=6{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 213,
+              "quote": "Tanlanmaning medianasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                213
+              ],
+              "page_text_sha256": [
+                "7bac9e0f151cce9f25e24ad5c3793948607912de4fb965dbcea9df1d0f205fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-38-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri chiziqda $6$ ta turli nuqta bor. Ular uch bo‘lgan nechta turli kesma bor?",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{6\\cdot5}{2}=15$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\frac{6\\cdot5}{2}=15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 213,
+              "quote": "Har bir holda nechta kesma hosil bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                213
+              ],
+              "page_text_sha256": [
+                "7bac9e0f151cce9f25e24ad5c3793948607912de4fb965dbcea9df1d0f205fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-38-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi o‘quvchida $7$ kitob, ikkinchisida $9$ kitob. Har biri bittadan kitobni almashtirishi uchun necha tanlov bor?",
+          "answer": {
+            "type": "number",
+            "value": "63"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\cdot9=63$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$7\\cdot9=63$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 214,
+              "quote": "ayirboshlashi mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                214
+              ],
+              "page_text_sha256": [
+                "37074bc4b694adf1492e145106835856562f16a72f5346cc863b7c785678c0ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-38-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Otabek va $9$ do‘stining har biri boshqalar bilan bir martadan qo‘l berib ko‘rishdi. Jami nechta qo‘l berish bo‘ldi?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10$ kishi bor. $10\\cdot9:2=45$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10$ kishi bor. $10\\cdot9:2=45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 214,
+              "quote": "Jami qo‘l berib ko‘rishishlar soni nechta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                214
+              ],
+              "page_text_sha256": [
+                "37074bc4b694adf1492e145106835856562f16a72f5346cc863b7c785678c0ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-38-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$-1,0,2,2,4,5,5,7$ tanlanmasining modalari qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Faqat $2$"
+            },
+            {
+              "id": "o2",
+              "label": "$2$ va $5$"
+            },
+            {
+              "id": "o3",
+              "label": "Faqat $5$"
+            },
+            {
+              "id": "o4",
+              "label": "$4$ va $7$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2$ va $5$ ikki martadan uchraydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2$ va $5$ ikki martadan uchraydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 213,
+              "quote": "Tanlanmaning modasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                213
+              ],
+              "page_text_sha256": [
+                "7bac9e0f151cce9f25e24ad5c3793948607912de4fb965dbcea9df1d0f205fe8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-38-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$1,2,3,4,5,6,7,8$ dan takrorlashga ruxsat bilan nechta besh xonali son tuzish mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$5^8$"
+            },
+            {
+              "id": "o2",
+              "label": "$8\\cdot5$"
+            },
+            {
+              "id": "o3",
+              "label": "$8^5$"
+            },
+            {
+              "id": "o4",
+              "label": "$8^4$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har beshta o‘rin uchun $8$ tadan tanlov bor.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har beshta o‘rin uchun $8$ tadan tanlov bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 214,
+              "quote": "raqamlaridan nechta 5 xonali son tuzish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                214
+              ],
+              "page_text_sha256": [
+                "37074bc4b694adf1492e145106835856562f16a72f5346cc863b7c785678c0ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p1",
+          "file_name": "algebra-8-sinf-infoedu.pdf",
+          "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+          "pdf_pages": [
+            210,
+            212,
+            213,
+            214
+          ],
+          "page_text_sha256": [
+            "e66583dd9d8d318126d05c961bc9b48970efb09a30d5cecbd08b10637c5db375",
+            "59da3deb490dd60541817015f75415383d73ffbc93db0feed4390e3a887671f7",
+            "7bac9e0f151cce9f25e24ad5c3793948607912de4fb965dbcea9df1d0f205fe8",
+            "37074bc4b694adf1492e145106835856562f16a72f5346cc863b7c785678c0ed"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p1-39-r1",
+      "sequence": 39,
+      "title": "Amaliy-tatbiqiy masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "table",
+          "header": [
+            "G‘azallar",
+            "4",
+            "5",
+            "6",
+            "8",
+            "12"
+          ],
+          "rows": [
+            [
+              "Qizlar soni",
+              "3",
+              "2",
+              "3",
+              "1",
+              "1"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "table",
+          "header": [
+            "G‘azallar",
+            "4",
+            "5",
+            "6",
+            "8",
+            "9"
+          ],
+          "rows": [
+            [
+              "O‘g‘il bolalar soni",
+              "2",
+              "4",
+              "1",
+              "1",
+              "1"
+            ]
+          ]
+        },
+        {
+          "id": "f3",
+          "kind": "bar_chart",
+          "bars": [
+            {
+              "label": "4",
+              "value": 3
+            },
+            {
+              "label": "5",
+              "value": 2
+            },
+            {
+              "label": "6",
+              "value": 3
+            },
+            {
+              "label": "8",
+              "value": 1
+            },
+            {
+              "label": "12",
+              "value": 1
+            }
+          ],
+          "y_label": "Chastota"
+        },
+        {
+          "id": "f4",
+          "kind": "bar_chart",
+          "bars": [
+            {
+              "label": "4",
+              "value": 2
+            },
+            {
+              "label": "5",
+              "value": 4
+            },
+            {
+              "label": "6",
+              "value": 1
+            },
+            {
+              "label": "8",
+              "value": 1
+            },
+            {
+              "label": "9",
+              "value": 1
+            }
+          ],
+          "y_label": "Chastota"
+        },
+        {
+          "id": "p217-qizlar-chastota-poligoni",
+          "kind": "image",
+          "src": "algebra-8/p217-qizlar-chastota-poligoni.webp",
+          "width": 750,
+          "height": 417
+        },
+        {
+          "id": "p217-ogillar-chastota-poligoni",
+          "kind": "image",
+          "src": "algebra-8/p217-ogillar-chastota-poligoni.webp",
+          "width": 768,
+          "height": 413
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ikki tanlanma",
+          "body": "Har guruhning jadvalini alohida o‘qing. Bir xil g‘azal soni ikkala guruhda turli chastotaga ega bo‘lishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 216,
+              "quote": "chastotalar bo‘yicha taqsimoti quyidagi jadvallarda berilgan"
+            }
+          ],
+          "figures": [
+            "f3",
+            "f4",
+            "p217-qizlar-chastota-poligoni"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                216
+              ],
+              "page_text_sha256": [
+                "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Jadvaldan mediana",
+          "body": "Qiymatlarni chastotasi qadar takrorlab yozing. O‘rtadagi had yoki hadlarni aniqlang.",
+          "evidence": [
+            {
+              "pdf_page": 216,
+              "quote": "mediana markaz- dagi ikkita hadning o‘rta arifmetigiga teng"
+            }
+          ],
+          "figures": [
+            "f2",
+            "p217-ogillar-chastota-poligoni"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                216
+              ],
+              "page_text_sha256": [
+                "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bosqichma-bosqich sanash",
+          "body": "Belgilarning har o‘rni uchun nechta tanlov borligini toping. Qo‘shni o‘rinlardagi tanlovlar sonini ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 218,
+              "quote": "Nomerlashda 24 ta harf qatnashadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                218
+              ],
+              "page_text_sha256": [
+                "5e139eccf00a193379beda3419f88095cdd75f926f96f3b20b908ea44468075a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qizlar guruhining medianasi",
+          "problem": "Jadvaldagi qizlar yodlagan g‘azallar sonining medianasini toping.",
+          "answer": "$5{,}5$",
+          "steps": [
+            "Tartiblangan qator $4,4,4,5,5,6,6,6,8,12$.",
+            "O‘rtadagi $5$ va $6$ ning o‘rtachasi $5{,}5$."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 216,
+              "quote": "medianalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                216
+              ],
+              "page_text_sha256": [
+                "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Stullarga joylash",
+          "problem": "To‘rt do‘stni to‘rtta turli stulga nechta usulda o‘tqazish mumkin?",
+          "answer": "$24$",
+          "steps": [
+            "Birinchi stulga $4$, keyingilariga $3,2,1$ tanlov bor.",
+            "$4\\cdot3\\cdot2\\cdot1=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 218,
+              "quote": "4 ta do‘stingizni 4 ta stulga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                218
+              ],
+              "page_text_sha256": [
+                "5e139eccf00a193379beda3419f88095cdd75f926f96f3b20b908ea44468075a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p1-39-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvaldagi o‘g‘il bolalar yodlagan g‘azallar sonining medianasi nechaga teng?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qator $4,4,5,5,5,5,6,8,9$. Beshinchi qiymat $5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Qator $4,4,5,5,5,5,6,8,9$. Beshinchi qiymat $5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 216,
+              "quote": "medianalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                216
+              ],
+              "page_text_sha256": [
+                "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-39-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalga ko‘ra, qizlar orasida aynan $6$ ta g‘azal yodlaganlar nechta?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6$ ustunidagi chastota $3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$6$ ustunidagi chastota $3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 216,
+              "quote": "qiz bolalar yodlagan g‘azallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                216
+              ],
+              "page_text_sha256": [
+                "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-39-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvalga ko‘ra, o‘g‘il bolalar orasida aynan $5$ ta g‘azal yodlaganlar nechta?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5$ ustunidagi chastota $4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$5$ ustunidagi chastota $4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 216,
+              "quote": "qiz bolalar yodlagan g‘azallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                216
+              ],
+              "page_text_sha256": [
+                "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-39-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2,4,7,9$ raqamlaridan takrorlamasdan nechta to‘rt xonali son tuziladi?",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4\\cdot3\\cdot2\\cdot1=24$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$4\\cdot3\\cdot2\\cdot1=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 218,
+              "quote": "ularni takrorlamasdan nechta 4xonali son"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                218
+              ],
+              "page_text_sha256": [
+                "5e139eccf00a193379beda3419f88095cdd75f926f96f3b20b908ea44468075a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-39-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2,4,7,9$ dan takrorlamasdan tuzilgan nechta to‘rt xonali son $2$ ga bo‘linadi?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxiriga $2$ yoki $4$ qo‘yiladi. Qolganlari $3\\cdot2\\cdot1$ usulda joylashadi. $2\\cdot6=12$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Oxiriga $2$ yoki $4$ qo‘yiladi. Qolganlari $3\\cdot2\\cdot1$ usulda joylashadi. $2\\cdot6=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 218,
+              "quote": "ularni takrorlamasdan nechta 4xonali son"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                218
+              ],
+              "page_text_sha256": [
+                "5e139eccf00a193379beda3419f88095cdd75f926f96f3b20b908ea44468075a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-39-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uch kishidan ikkitasini ikki turli bo‘sh joyga nechta usulda o‘tqazish mumkin?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi joyga $3$ tanlov, ikkinchisiga $2$. $3\\cdot2=6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Birinchi joyga $3$ tanlov, ikkinchisiga $2$. $3\\cdot2=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 218,
+              "quote": "3 nafar kishidan 2 tasini shu joyga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                218
+              ],
+              "page_text_sha256": [
+                "5e139eccf00a193379beda3419f88095cdd75f926f96f3b20b908ea44468075a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p1-39-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jadvaldagi qizlar yodlagan g‘azallar tanlanmasining modalari qaysi?",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Faqat $4$"
+            },
+            {
+              "id": "o2",
+              "label": "Faqat $6$"
+            },
+            {
+              "id": "o3",
+              "label": "$5$ va $8$"
+            },
+            {
+              "id": "o4",
+              "label": "$4$ va $6$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4$ va $6$ qiymatlari uch martadan uchraydi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$4$ va $6$ qiymatlari uch martadan uchraydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 216,
+              "quote": "tanlanmada 2 ta moda bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p1",
+              "file_name": "algebra-8-sinf-infoedu.pdf",
+              "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+              "pdf_pages": [
+                216
+              ],
+              "page_text_sha256": [
+                "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p1",
+          "file_name": "algebra-8-sinf-infoedu.pdf",
+          "sha256": "ab4e74d3eebb194afc6d65563d95c6a524489035ad6c0a3a8b4c555c08ab1f7f",
+          "pdf_pages": [
+            216,
+            218
+          ],
+          "page_text_sha256": [
+            "c5b8dd479fdbfc7657089dbb4e6cdd553c184e905fea373615638e9e8aece3b6",
+            "5e139eccf00a193379beda3419f88095cdd75f926f96f3b20b908ea44468075a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

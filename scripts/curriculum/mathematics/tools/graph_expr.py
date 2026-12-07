@@ -5,15 +5,16 @@ numbers, x, pi, e, + - * / ^ ( ), implicit multiplication (2x, 3sin(x)) and
 the functions below, always with brackets. Anything the app would reject is
 an error here, so a lesson never ships a graph that draws nothing.
 
-ln, lg, exp and e need app 1.0.8 or later; 1.0.7 draws the others.
+ln, lg, exp, e, arcsin, arccos and arctan need app 1.0.8 or later; 1.0.7
+draws the others. There is no arcctg: write pi/2 - arctan(x).
 """
 from __future__ import annotations
 
 import math
 import re
 
-FUNCTIONS = {"sqrt", "abs", "sin", "cos", "tan", "ln", "lg", "exp"}
-NEEDS_1_0_8 = {"ln", "lg", "exp", "e"}
+FUNCTIONS = {"sqrt", "abs", "sin", "cos", "tan", "ln", "lg", "exp", "arcsin", "arccos", "arctan"}
+NEEDS_1_0_8 = {"ln", "lg", "exp", "e", "arcsin", "arccos", "arctan"}
 PRECEDENCE = {"+": 1, "-": 1, "*": 2, "/": 2, "neg": 3, "pos": 3, "^": 4}
 
 

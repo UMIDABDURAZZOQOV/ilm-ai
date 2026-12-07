@@ -1,0 +1,1942 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p4",
+  "chapter": {
+    "id": "math-3-p4-ch04",
+    "order": 4,
+    "title": "Narx, miqdor, qiymat"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p4-11-r2",
+      "sequence": 11,
+      "title": "Narx, miqdor, qiymat",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p035-tortta-xarid",
+          "kind": "image",
+          "src": "matematika-3-p4/p035-tortta-xarid.webp",
+          "width": 773,
+          "height": 470
+        },
+        {
+          "id": "p036-mevalar-massasi-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p036-mevalar-massasi-sxemasi.webp",
+          "width": 838,
+          "height": 226
+        },
+        {
+          "id": "p036-raqam-kataklari",
+          "kind": "image",
+          "src": "matematika-3-p4/p036-raqam-kataklari.webp",
+          "width": 866,
+          "height": 142
+        },
+        {
+          "id": "p036-cost-va-price-kodlari",
+          "kind": "image",
+          "src": "matematika-3-p4/p036-cost-va-price-kodlari.webp",
+          "width": 818,
+          "height": 254
+        },
+        {
+          "id": "p037-oyinchoq-narxlari-diagrammasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p037-oyinchoq-narxlari-diagrammasi.webp",
+          "width": 901,
+          "height": 457
+        }
+      ],
+      "cards": [
+        {
+          "title": "Narx",
+          "body": "Narx bitta buyum, bir kilogramm yoki bir metr uchun qancha to‘lashni ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Mahsulot narxi - bu mahsulot birligi uchun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "5774e8a5f183c74cd5c1248c994e1903f1f188bf0f0b03eceb48d28b3b5de62a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p035-tortta-xarid"
+        },
+        {
+          "title": "Qiymat",
+          "body": "Qiymat butun xarid uchun to‘lanadigan pul. Bir xil tovarlarning qiymatini topish uchun narxni miqdorga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "pulning umumiy miqdori."
+            }
+          ],
+          "figure": "p037-oyinchoq-narxlari-diagrammasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "5774e8a5f183c74cd5c1248c994e1903f1f188bf0f0b03eceb48d28b3b5de62a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki quti choy",
+          "problem": "3 quti choy 51 000 so‘m. 2 quti choy qanday narxda tushadi?",
+          "steps": [
+            "Bir quti $51000\\div3=17000$ so‘m.",
+            "Ikki quti $17000\\times2=34000$ so‘m."
+          ],
+          "answer": "34 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "3 quti choy uchun 51 000 so‘m to‘landi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "8ae2d823b5fe711863f966afff62f9e8a195bcc5da119da9828e989087e3ed28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-11-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmda 8 kg kartoshka bor. Jami necha so‘m turadi?",
+          "figure": "p035-tortta-xarid",
+          "answer": {
+            "type": "number",
+            "value": "56000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir kilogramm 7 000 so‘m. $8\\times7000=56000$.",
+            "incorrect": "Yana bir bor qarang: Bir kilogramm 7 000 so‘m. $8\\times7000=56000$."
+          },
+          "solution": [
+            "Bir kilogramm 7 000 so‘m. $8\\times7000=56000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Har bir xarid qancha turishini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "5774e8a5f183c74cd5c1248c994e1903f1f188bf0f0b03eceb48d28b3b5de62a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-11-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sxemadan uch guruhning jami massasini kilogrammda toping.",
+          "figure": "p036-mevalar-massasi-sxemasi",
+          "answer": {
+            "type": "number",
+            "value": "1059"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $223+446+390=1059$ kg.",
+            "incorrect": "Yana bir bor qarang: Rezavor 223 kg. Ho‘l meva $223\\times2=446$ kg. Sabzavot $223+167=390$ kg."
+          },
+          "solution": [
+            "Rezavor 223 kg. Ho‘l meva $223\\times2=446$ kg. Sabzavot $223+167=390$ kg.",
+            "$223+446+390=1059$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Masalani sxema bo‘yicha yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "8ae2d823b5fe711863f966afff62f9e8a195bcc5da119da9828e989087e3ed28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-11-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Chapdagi qo‘shishda birinchi qo‘shiluvchining birliklar xonasidagi bo‘sh katakka qaysi raqam tushadi?",
+          "figure": "p036-raqam-kataklari",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birliklar qo‘shilganda natija 3 bilan tugaydi. 4 ga 9 qo‘shilsa, 13 chiqadi.",
+            "incorrect": "Yana bir bor qarang: Birliklar qo‘shilganda natija 3 bilan tugaydi. 4 ga 9 qo‘shilsa, 13 chiqadi."
+          },
+          "solution": [
+            "Birliklar qo‘shilganda natija 3 bilan tugaydi. 4 ga 9 qo‘shilsa, 13 chiqadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Tushirib qoldirilgan raqamlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "8ae2d823b5fe711863f966afff62f9e8a195bcc5da119da9828e989087e3ed28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-11-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘rtadagi ayirishda ayiruvchining o‘nliklar xonasidagi bo‘sh katakka qaysi raqam tushadi?",
+          "figure": "p036-raqam-kataklari",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birliklarda 6 dan 0 ayiriladi va qarz olinmaydi. O‘nliklarda $7-2=5$.",
+            "incorrect": "Yana bir bor qarang: Birliklarda 6 dan 0 ayiriladi va qarz olinmaydi. O‘nliklarda $7-2=5$."
+          },
+          "solution": [
+            "Birliklarda 6 dan 0 ayiriladi va qarz olinmaydi. O‘nliklarda $7-2=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Tushirib qoldirilgan raqamlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "8ae2d823b5fe711863f966afff62f9e8a195bcc5da119da9828e989087e3ed28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-11-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birinchi ifodani hisoblang. Natijalarga mos harflardan qaysi so‘z chiqadi?",
+          "figure": "p036-cost-va-price-kodlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "COTS"
+            },
+            {
+              "id": "o2",
+              "label": "COST"
+            },
+            {
+              "id": "o3",
+              "label": "CSOT"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 1 603 C, 84 959 O, 57 324 S va 27 635 T.",
+            "incorrect": "Yana bir bor qarang: 1 603 C, 84 959 O, 57 324 S va 27 635 T."
+          },
+          "solution": [
+            "1 603 C, 84 959 O, 57 324 S va 27 635 T."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "nima uchun qiymat С harfi bilan, narx esa p harfi bilan belgilanishini bilib oling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "8ae2d823b5fe711863f966afff62f9e8a195bcc5da119da9828e989087e3ed28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-11-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikkinchi ifodada qavsdan boshlang. Natijalarga mos harflar qaysi so‘zni beradi?",
+          "figure": "p036-cost-va-price-kodlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "PRIEC"
+            },
+            {
+              "id": "o2",
+              "label": "PRICE"
+            },
+            {
+              "id": "o3",
+              "label": "PIRCE"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 161 P, 289 R, 4 I, 1 156 C va 68 E.",
+            "incorrect": "Yana bir bor qarang: 161 P, 289 R, 4 I, 1 156 C va 68 E."
+          },
+          "solution": [
+            "161 P, 289 R, 4 I, 1 156 C va 68 E."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "nima uchun qiymat С harfi bilan, narx esa p harfi bilan belgilanishini bilib oling."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "8ae2d823b5fe711863f966afff62f9e8a195bcc5da119da9828e989087e3ed28"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-11-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Diagrammaga qarang. Ikki qo‘g‘irchoq va bir koptok necha so‘m turadi?",
+          "figure": "p037-oyinchoq-narxlari-diagrammasi",
+          "answer": {
+            "type": "number",
+            "value": "64000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qo‘g‘irchoq 26 000 so‘m, koptok 12 000 so‘m. $26000\\times2+12000=64000$.",
+            "incorrect": "Yana bir bor qarang: Qo‘g‘irchoq 26 000 so‘m, koptok 12 000 so‘m. $26000\\times2+12000=64000$."
+          },
+          "solution": [
+            "Qo‘g‘irchoq 26 000 so‘m, koptok 12 000 so‘m. $26000\\times2+12000=64000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "U qancha pul to‘plashi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "ca09337370d3b3c739d8fd0032a29dcd6ded98b75da5d036fe0b4637b2fe06dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-11-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "18 quti sharbat 135 000 so‘m turadi. Bir quti necha so‘m?",
+          "answer": {
+            "type": "number",
+            "value": "7500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $135000\\div18=7500$.",
+            "incorrect": "Yana bir bor qarang: $135000\\div18=7500$."
+          },
+          "solution": [
+            "$135000\\div18=7500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Bir quti sharbatning narxi qancha?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "ca09337370d3b3c739d8fd0032a29dcd6ded98b75da5d036fe0b4637b2fe06dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            35,
+            36,
+            37
+          ],
+          "page_text_sha256": [
+            "5774e8a5f183c74cd5c1248c994e1903f1f188bf0f0b03eceb48d28b3b5de62a",
+            "8ae2d823b5fe711863f966afff62f9e8a195bcc5da119da9828e989087e3ed28",
+            "ca09337370d3b3c739d8fd0032a29dcd6ded98b75da5d036fe0b4637b2fe06dd"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-12-r2",
+      "sequence": 12,
+      "title": "Qiymat formulasi va ayirboshlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p038-goz-va-olma-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-3-p4/p038-goz-va-olma-sonli-nuri.webp",
+          "width": 843,
+          "height": 180
+        },
+        {
+          "id": "p038-goz-narxi-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p038-goz-narxi-jadvali.webp",
+          "width": 852,
+          "height": 121
+        },
+        {
+          "id": "p038-qiymat-formulasi-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p038-qiymat-formulasi-sxemasi.webp",
+          "width": 561,
+          "height": 104
+        },
+        {
+          "id": "p039-qiymat-uchta-bosh-katak",
+          "kind": "image",
+          "src": "matematika-3-p4/p039-qiymat-uchta-bosh-katak.webp",
+          "width": 723,
+          "height": 176
+        },
+        {
+          "id": "p039-qadimgi-savdo-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p039-qadimgi-savdo-kodi.webp",
+          "width": 932,
+          "height": 366
+        },
+        {
+          "id": "p040-tanga-algoritmi",
+          "kind": "image",
+          "src": "matematika-3-p4/p040-tanga-algoritmi.webp",
+          "width": 885,
+          "height": 293
+        },
+        {
+          "id": "p040-oyin-tangalari",
+          "kind": "image",
+          "src": "matematika-3-p4/p040-oyin-tangalari.webp",
+          "width": 786,
+          "height": 109
+        },
+        {
+          "id": "p040-barter-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p040-barter-kodi.webp",
+          "width": 883,
+          "height": 208
+        }
+      ],
+      "cards": [
+        {
+          "title": "Miqdor va qiymat",
+          "body": "Narx $p$, miqdor $n$, qiymat $C$. Qiymatni $C=p\\times n$ deb toping.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Qiymat formulasi: С = p ■ n"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "a3496c71947036c337a17713abcb0b24f7959b0b9ed5b8250df2a1cc2567291b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p038-qiymat-formulasi-sxemasi"
+        },
+        {
+          "title": "Tovar ayirboshlash",
+          "body": "Tovarni boshqa tovarga almashtirish mumkin. Bu misolda bitta g‘ozga beshta olma berilgan.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Odamlar o‘z tovarlarini boshqa turdagi tovarlarga almashtirishgan."
+            }
+          ],
+          "figure": "p038-goz-va-olma-sonli-nuri",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "a3496c71947036c337a17713abcb0b24f7959b0b9ed5b8250df2a1cc2567291b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kiyim xaridi",
+          "problem": "Mayka 90 000 so‘m. Ko‘ylak 20 000 so‘m qimmat. Paypoq 7 000 so‘m. Mayka, ko‘ylak va 3 juft paypoq qancha turadi?",
+          "steps": [
+            "Ko‘ylak $90000+20000=110000$ so‘m.",
+            "$90000+110000+3\\times7000=221000$."
+          ],
+          "answer": "221 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Barcha xarid uchun qancha to‘langan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "497b5801915b2517cba94671d87dd338b9a563a72219ee323f75fcf546afa692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-12-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bir g‘oz 300 000 so‘m. Jadvalda 4 ta g‘oz uchun qancha so‘m yoziladi?",
+          "figure": "p038-goz-narxi-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "1200000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $300000\\times4=1200000$.",
+            "incorrect": "Yana bir bor qarang: $300000\\times4=1200000$."
+          },
+          "solution": [
+            "$300000\\times4=1200000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "g‘oz 300000 so‘m tursa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "a3496c71947036c337a17713abcb0b24f7959b0b9ed5b8250df2a1cc2567291b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-12-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalda 8 metr uchun 160 000 so‘m to‘langan. Bir metr necha so‘m?",
+          "figure": "p039-qiymat-uchta-bosh-katak",
+          "answer": {
+            "type": "number",
+            "value": "20000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $160000\\div8=20000$.",
+            "incorrect": "Yana bir bor qarang: $160000\\div8=20000$."
+          },
+          "solution": [
+            "$160000\\div8=20000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Qiymat formulasidan foydalanib, noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "497b5801915b2517cba94671d87dd338b9a563a72219ee323f75fcf546afa692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-12-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalning oxirgi qatorida necha kilogramm sotib olingan?",
+          "figure": "p039-qiymat-uchta-bosh-katak",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72000\\div12000=6$ kg.",
+            "incorrect": "Yana bir bor qarang: $72000\\div12000=6$ kg."
+          },
+          "solution": [
+            "$72000\\div12000=6$ kg."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Qiymat formulasidan foydalanib, noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "497b5801915b2517cba94671d87dd338b9a563a72219ee323f75fcf546afa692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-12-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kakao donachalari yonidagi ifodani hisoblang. Natija qaysi mamlakatga mos?",
+          "figure": "p039-qadimgi-savdo-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Meksika"
+            },
+            {
+              "id": "o2",
+              "label": "Yaponiya"
+            },
+            {
+              "id": "o3",
+              "label": "Islandiya"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $734+(922+266)=1922$. Bu Meksikaga mos.",
+            "incorrect": "Yana bir bor qarang: $734+(922+266)=1922$. Bu Meksikaga mos."
+          },
+          "solution": [
+            "$734+(922+266)=1922$. Bu Meksikaga mos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Ilgari turli xil qimmatbaho buyumlar pul vazifasini bajargan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "497b5801915b2517cba94671d87dd338b9a563a72219ee323f75fcf546afa692"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-12-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Har bir sonni sxema bo‘yicha hisoblang. Natijalarni kichigidan kattasiga qo‘ying. Qaysi so‘z chiqadi?",
+          "figure": "p040-tanga-algoritmi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "TAGNA"
+            },
+            {
+              "id": "o2",
+              "label": "TANGA"
+            },
+            {
+              "id": "o3",
+              "label": "TANAG"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichigidan kattasiga 2 080 T, 2 360 A, 2 945 N, 3 430 G va 3 440 A.",
+            "incorrect": "Yana bir bor qarang: Kichigidan kattasiga 2 080 T, 2 360 A, 2 945 N, 3 430 G va 3 440 A."
+          },
+          "solution": [
+            "Kichigidan kattasiga 2 080 T, 2 360 A, 2 945 N, 3 430 G va 3 440 A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Amallarni algoritm bo‘yicha bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "fad439b02d0d5578dcfd403462d148fe2e7dec994a4d81b657c7a7834dd0064c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-12-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Har bir tangadan bittadan bor. 29 tangalik stikerlarni qaysi tangalar bilan olasiz?",
+          "figure": "p040-oyin-tangalari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "16, 8, 4, 1"
+            },
+            {
+              "id": "o2",
+              "label": "16, 8, 4, 2"
+            },
+            {
+              "id": "o3",
+              "label": "16, 8, 2, 1"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $16+8+4+1=29$.",
+            "incorrect": "Yana bir bor qarang: $16+8+4+1=29$."
+          },
+          "solution": [
+            "$16+8+4+1=29$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "stikerlar - 29 tanga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "fad439b02d0d5578dcfd403462d148fe2e7dec994a4d81b657c7a7834dd0064c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-12-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblang. Jadval tartibida harflardan qaysi so‘z chiqadi?",
+          "figure": "p040-barter-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "BARRET"
+            },
+            {
+              "id": "o2",
+              "label": "BARTER"
+            },
+            {
+              "id": "o3",
+              "label": "BARTRE"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 9 784 B, 9 480 A, 9 251 R, 9 854 T, 9 881 E, 9 251 R.",
+            "incorrect": "Yana bir bor qarang: 9 784 B, 9 480 A, 9 251 R, 9 854 T, 9 881 E, 9 251 R."
+          },
+          "solution": [
+            "9 784 B, 9 480 A, 9 251 R, 9 854 T, 9 881 E, 9 251 R."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Pul ishlatmasdan tovarni tovarga almashtirish qanday ataladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "fad439b02d0d5578dcfd403462d148fe2e7dec994a4d81b657c7a7834dd0064c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            38,
+            39,
+            40
+          ],
+          "page_text_sha256": [
+            "a3496c71947036c337a17713abcb0b24f7959b0b9ed5b8250df2a1cc2567291b",
+            "497b5801915b2517cba94671d87dd338b9a563a72219ee323f75fcf546afa692",
+            "fad439b02d0d5578dcfd403462d148fe2e7dec994a4d81b657c7a7834dd0064c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-13-r2",
+      "sequence": 13,
+      "title": "Tangalar bilan qiymat masalalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p041-oltin-va-kumush-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-3-p4/p041-oltin-va-kumush-sonli-nuri.webp",
+          "width": 873,
+          "height": 166
+        },
+        {
+          "id": "p041-sigir-xaridi-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p041-sigir-xaridi-sxemasi.webp",
+          "width": 689,
+          "height": 145
+        },
+        {
+          "id": "p041-qilich-xaridi-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p041-qilich-xaridi-sxemasi.webp",
+          "width": 676,
+          "height": 113
+        },
+        {
+          "id": "p041-ton-xaridi-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p041-ton-xaridi-sxemasi.webp",
+          "width": 692,
+          "height": 138
+        },
+        {
+          "id": "p042-dinor-va-dirham-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p042-dinor-va-dirham-kodi.webp",
+          "width": 810,
+          "height": 344
+        },
+        {
+          "id": "p042-pirog-va-kulcha-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p042-pirog-va-kulcha-sxemasi.webp",
+          "width": 340,
+          "height": 110
+        },
+        {
+          "id": "p042-kiyimlar-va-kupyurlar",
+          "kind": "image",
+          "src": "matematika-3-p4/p042-kiyimlar-va-kupyurlar.webp",
+          "width": 917,
+          "height": 248
+        },
+        {
+          "id": "p043-vaqtni-taqqoslash",
+          "kind": "image",
+          "src": "matematika-3-p4/p043-vaqtni-taqqoslash.webp",
+          "width": 766,
+          "height": 88
+        },
+        {
+          "id": "p043-pallali-tarozi",
+          "kind": "image",
+          "src": "matematika-3-p4/p043-pallali-tarozi.webp",
+          "width": 256,
+          "height": 102
+        },
+        {
+          "id": "p043-stol-va-stul-puli",
+          "kind": "image",
+          "src": "matematika-3-p4/p043-stol-va-stul-puli.webp",
+          "width": 349,
+          "height": 131
+        }
+      ],
+      "cards": [
+        {
+          "title": "Oltin va kumush",
+          "body": "Bu masalada bitta oltin tangaga 12 ta kumush tanga beriladi.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bitta oltin tangani 12ta kumush tangaga almashtirish mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7bf3084f0b2ed3f4fb81fca3a8fd41dedcbe135853024f9530a549f1e3f26697"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p041-oltin-va-kumush-sonli-nuri"
+        },
+        {
+          "title": "Bir buyum narxi",
+          "body": "Jami qiymatni buyumlar soniga bo‘ling. Bir buyumning narxi chiqadi.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bitta qilichning narxi qancha bo‘lgan?"
+            }
+          ],
+          "figures": [
+            "p041-qilich-xaridi-sxemasi",
+            "p042-kiyimlar-va-kupyurlar",
+            "p043-vaqtni-taqqoslash",
+            "p043-stol-va-stul-puli"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7bf3084f0b2ed3f4fb81fca3a8fd41dedcbe135853024f9530a549f1e3f26697"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kulcha narxi",
+          "problem": "Katta pirog va 4 ta kulcha uchun 152 000 so‘m to‘landi. Pirog 120 000 so‘m. Bitta kulcha necha so‘m?",
+          "steps": [
+            "Kulchalar $152000-120000=32000$ so‘m.",
+            "Bittasi $32000\\div4=8000$ so‘m."
+          ],
+          "answer": "8 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "bitta kulcha qancha turadi?"
+            }
+          ],
+          "figure": "p042-pirog-va-kulcha-sxemasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "118193d3b5f6d3c2dbbd2b8307d7b0a2c920af124286a4bb6d551bed1a00ab50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-13-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bitta oltin tanga 12 ta kumush tangaga teng. 5 ta oltin tanga necha kumush tanga bo‘ladi?",
+          "figure": "p041-oltin-va-kumush-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5\\times12=60$.",
+            "incorrect": "Yana bir bor qarang: $5\\times12=60$."
+          },
+          "solution": [
+            "$5\\times12=60$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "5ta oltin tanga uchun-chi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7bf3084f0b2ed3f4fb81fca3a8fd41dedcbe135853024f9530a549f1e3f26697"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-13-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sxemadagi 5 ta sigirning jami qiymati necha tanga?",
+          "figure": "p041-sigir-xaridi-sxemasi",
+          "answer": {
+            "type": "number",
+            "value": "250"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50\\times5=250$.",
+            "incorrect": "Yana bir bor qarang: $50\\times5=250$."
+          },
+          "solution": [
+            "$50\\times5=250$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "5ta sigirga qancha tanga berilishi kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7bf3084f0b2ed3f4fb81fca3a8fd41dedcbe135853024f9530a549f1e3f26697"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-13-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sxema bo‘yicha 180 tangaga nechta zarbof to‘n olasiz?",
+          "figure": "p041-ton-xaridi-sxemasi",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180\\div6=30$.",
+            "incorrect": "Yana bir bor qarang: $180\\div6=30$."
+          },
+          "solution": [
+            "$180\\div6=30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "nechta zarbof to‘n sotib olish mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "7bf3084f0b2ed3f4fb81fca3a8fd41dedcbe135853024f9530a549f1e3f26697"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-13-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisoblab, jadvaldagi sonlar tartibida harflarni o‘qing. Qaysi tanga nomlari chiqadi?",
+          "figure": "p042-dinor-va-dirham-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "DINOR va DIRHAM"
+            },
+            {
+              "id": "o2",
+              "label": "DIRHAM va DINOR"
+            },
+            {
+              "id": "o3",
+              "label": "DINOR va DIRMAH"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkinchi qator 62 007 D, 62 120 I, 61 206 R, 58 154 H, 62 894 A, 63 155 M.",
+            "incorrect": "Yana bir bor qarang: Birinchi qator 62 007 D, 62 120 I, 67 969 N, 59 865 O, 61 206 R."
+          },
+          "solution": [
+            "Birinchi qator 62 007 D, 62 120 I, 67 969 N, 59 865 O, 61 206 R.",
+            "Ikkinchi qator 62 007 D, 62 120 I, 61 206 R, 58 154 H, 62 894 A, 63 155 M."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "tangalar qadimda qanday atalganini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "118193d3b5f6d3c2dbbd2b8307d7b0a2c920af124286a4bb6d551bed1a00ab50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-13-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$500\\div(t-24)=25$. $t$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "44"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $t=20+24=44$.",
+            "incorrect": "Yana bir bor qarang: $t-24=500\\div25=20$."
+          },
+          "solution": [
+            "$t-24=500\\div25=20$.",
+            "$t=20+24=44$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Tenglamalardan birini tanlang va uni tekshirish bilan yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "80943ca7074c511e6cbbf9a95ece8be2555f4f04a32b4cc6c7f913c0f12a04b4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-13-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Usta 12 ta qo‘g‘irchoqni 35 tangadan sotsa, necha tanga oladi?",
+          "answer": {
+            "type": "number",
+            "value": "420"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12\\times35=420$ tanga.",
+            "incorrect": "Yana bir bor qarang: $12\\times35=420$ tanga."
+          },
+          "solution": [
+            "$12\\times35=420$ tanga."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Agar u hamma qo‘g‘irchoqlami sotsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "80943ca7074c511e6cbbf9a95ece8be2555f4f04a32b4cc6c7f913c0f12a04b4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-13-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "100 g li tosh bilan pallali tarozida ketma-ket to‘rtta don uyumi tortiladi. Qaysi uyumlarni qo‘shsak 1 500 g chiqadi?",
+          "figure": "p043-pallali-tarozi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "100, 200, 300 va 400 g"
+            },
+            {
+              "id": "o2",
+              "label": "100, 200, 400 va 800 g"
+            },
+            {
+              "id": "o3",
+              "label": "100, 200, 400 va 700 g"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tosh bilan tortilgan donlarni birga ishlatib, keyin 400 g, so‘ng 800 g torting. Jami 1 500 g.",
+            "incorrect": "Yana bir bor qarang: Avval 100 g don torting. Tosh va shu donni bir pallaga qo‘yib 200 g torting."
+          },
+          "solution": [
+            "Avval 100 g don torting. Tosh va shu donni bir pallaga qo‘yib 200 g torting.",
+            "Tosh bilan tortilgan donlarni birga ishlatib, keyin 400 g, so‘ng 800 g torting. Jami 1 500 g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "U 4 marta tortishda 1 500g donni torta oladimi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "80943ca7074c511e6cbbf9a95ece8be2555f4f04a32b4cc6c7f913c0f12a04b4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            41,
+            42,
+            43
+          ],
+          "page_text_sha256": [
+            "7bf3084f0b2ed3f4fb81fca3a8fd41dedcbe135853024f9530a549f1e3f26697",
+            "118193d3b5f6d3c2dbbd2b8307d7b0a2c920af124286a4bb6d551bed1a00ab50",
+            "80943ca7074c511e6cbbf9a95ece8be2555f4f04a32b4cc6c7f913c0f12a04b4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-14-r1",
+      "sequence": 14,
+      "title": "Jadvaldan xarid qiymatini topish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p044-uch-xil-banknot",
+          "kind": "image",
+          "src": "matematika-3-p4/p044-uch-xil-banknot.webp",
+          "width": 442,
+          "height": 292
+        },
+        {
+          "id": "p044-banknotlar-toplami",
+          "kind": "image",
+          "src": "matematika-3-p4/p044-banknotlar-toplami.webp",
+          "width": 842,
+          "height": 152
+        },
+        {
+          "id": "p044-narx-miqdor-qiymat-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p044-narx-miqdor-qiymat-jadvali.webp",
+          "width": 718,
+          "height": 177
+        },
+        {
+          "id": "p044-uch-ustunli-bosh-jadval",
+          "kind": "image",
+          "src": "matematika-3-p4/p044-uch-ustunli-bosh-jadval.webp",
+          "width": 395,
+          "height": 101
+        },
+        {
+          "id": "p045-suv-xaridi-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p045-suv-xaridi-jadvali.webp",
+          "width": 731,
+          "height": 136
+        },
+        {
+          "id": "p045-grechka-va-guruch-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p045-grechka-va-guruch-jadvali.webp",
+          "width": 823,
+          "height": 160
+        },
+        {
+          "id": "p045-oq-va-devzira-guruch",
+          "kind": "image",
+          "src": "matematika-3-p4/p045-oq-va-devzira-guruch.webp",
+          "width": 338,
+          "height": 150
+        },
+        {
+          "id": "p045-ikki-guruch-narxi-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p045-ikki-guruch-narxi-jadvali.webp",
+          "width": 856,
+          "height": 136
+        },
+        {
+          "id": "p045-yigindi-va-ayirma-kartalari",
+          "kind": "image",
+          "src": "matematika-3-p4/p045-yigindi-va-ayirma-kartalari.webp",
+          "width": 927,
+          "height": 246
+        },
+        {
+          "id": "p046-qaytim-uchun-banknotlar",
+          "kind": "image",
+          "src": "matematika-3-p4/p046-qaytim-uchun-banknotlar.webp",
+          "width": 806,
+          "height": 125
+        },
+        {
+          "id": "p046-xitoy-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p046-xitoy-kodi.webp",
+          "width": 789,
+          "height": 130
+        }
+      ],
+      "cards": [
+        {
+          "title": "Jadvalni to‘ldiring",
+          "body": "Narx, miqdor va qiymatni alohida ustunlarga yozing. Yetishmagan sonni formula bilan toping.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Qiymatga doir masalalarda shartni jadvallar yordamida yozish qulay."
+            }
+          ],
+          "figures": [
+            "p044-uch-ustunli-bosh-jadval",
+            "p044-uch-xil-banknot",
+            "p045-grechka-va-guruch-jadvali",
+            "p045-oq-va-devzira-guruch"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "6eccb10bf6c1faf5a12ca2dbd6ff217cc006d1b8e4880949e950e34a25447bd9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir xil qiymat, turli narx",
+          "body": "Bir xil pulga turli miqdorda mahsulot olish mumkin. Bir kilogramm narxini topib, narxlarni taqqoslang.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "1 kg devzira guruch 1 kg oq guruchdan qancha qimmat?"
+            }
+          ],
+          "figure": "p045-ikki-guruch-narxi-jadvali",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "d9912c9b7c2a6c686d86e2a3d64ebef1d5b73c0fe95630f0ae2026406d73581f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Suv va qaytim",
+          "problem": "Bir shisha suv 3 000 so‘m. 20 000 so‘mga eng ko‘pi bilan nechta shisha olish mumkin? Qaytim qancha?",
+          "steps": [
+            "6 shisha $6\\times3000=18000$ so‘m. 7 shisha uchun pul yetmaydi.",
+            "$20000-18000=2000$ so‘m qaytim."
+          ],
+          "answer": "6 shisha, 2 000 so‘m qaytim",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Qancha qaytim qaytadi?"
+            }
+          ],
+          "figure": "p045-suv-xaridi-jadvali",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "d9912c9b7c2a6c686d86e2a3d64ebef1d5b73c0fe95630f0ae2026406d73581f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-14-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Birinchi to‘plamda 50 000 so‘mlikdan 70 ta bor. Jami necha so‘m?",
+          "figure": "p044-banknotlar-toplami",
+          "answer": {
+            "type": "number",
+            "value": "3500000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50000\\times70=3500000$.",
+            "incorrect": "Yana bir bor qarang: $50000\\times70=3500000$."
+          },
+          "solution": [
+            "$50000\\times70=3500000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Har bir to‘plamda qancha pul borligini hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "6eccb10bf6c1faf5a12ca2dbd6ff217cc006d1b8e4880949e950e34a25447bd9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-14-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalda 12 dona buyum 720 000 so‘m turadi. Bitta buyumning narxi necha so‘m?",
+          "figure": "p044-narx-miqdor-qiymat-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "60000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $720000\\div12=60000$.",
+            "incorrect": "Yana bir bor qarang: $720000\\div12=60000$."
+          },
+          "solution": [
+            "$720000\\div12=60000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Qiymat formulasidan foydalanib, noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "6eccb10bf6c1faf5a12ca2dbd6ff217cc006d1b8e4880949e950e34a25447bd9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-14-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "600 000 so‘mga 24 kg oq guruch yoki 10 kg devzira olinadi. 1 kg devzira necha so‘m qimmatroq?",
+          "figure": "p045-ikki-guruch-narxi-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "35000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60000-25000=35000$.",
+            "incorrect": "Yana bir bor qarang: Kilogramm narxlari $600000\\div24=25000$ va $600000\\div10=60000$."
+          },
+          "solution": [
+            "Kilogramm narxlari $600000\\div24=25000$ va $600000\\div10=60000$.",
+            "$60000-25000=35000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "1 kg devzira guruch 1 kg oq guruchdan qancha qimmat?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "d9912c9b7c2a6c686d86e2a3d64ebef1d5b73c0fe95630f0ae2026406d73581f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-14-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kartochkalarning chap yuqorisidagi yig‘indini toping. Dastlab 128 769 va 337 114 yig‘indisi 465 883 edi.",
+          "figure": "p045-yigindi-va-ayirma-kartalari",
+          "answer": {
+            "type": "number",
+            "value": "465884"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi qo‘shiluvchi 1 ga oshgan. Yig‘indi ham 1 ga oshadi.",
+            "incorrect": "Yana bir bor qarang: Birinchi qo‘shiluvchi 1 ga oshgan. Yig‘indi ham 1 ga oshadi."
+          },
+          "solution": [
+            "Birinchi qo‘shiluvchi 1 ga oshgan. Yig‘indi ham 1 ga oshadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "128769 + 337114 = 465883 ekanini bilgan holda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "d9912c9b7c2a6c686d86e2a3d64ebef1d5b73c0fe95630f0ae2026406d73581f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-14-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Muqovalar 12 000 so‘m. 4 ta qalamning har biri 1 500 so‘m. 50 000 so‘mlik kupyuradan necha so‘m qaytim olinadi?",
+          "figure": "p046-qaytim-uchun-banknotlar",
+          "answer": {
+            "type": "number",
+            "value": "32000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $50000-18000=32000$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Xarid $12000+4\\times1500=18000$ so‘m."
+          },
+          "solution": [
+            "Xarid $12000+4\\times1500=18000$ so‘m.",
+            "$50000-18000=32000$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "har biridan qancha qaytim oladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "4928bdd914398e6b5f85b198d6eed20962c2aed0ad37c4515d5638f52afe6d1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-14-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikkala ko‘paytuvchi ham 3 marta oshirilsa, ko‘paytma nima bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "9 marta ortadi"
+            },
+            {
+              "id": "o2",
+              "label": "6 marta ortadi"
+            },
+            {
+              "id": "o3",
+              "label": "3 marta ortadi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\times3=9$ marta ortadi.",
+            "incorrect": "Yana bir bor qarang: $3\\times3=9$ marta ortadi."
+          },
+          "solution": [
+            "$3\\times3=9$ marta ortadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "har bir ko‘paytuvchi 3 marta orttirilsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "4928bdd914398e6b5f85b198d6eed20962c2aed0ad37c4515d5638f52afe6d1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-14-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Avval qavsni hisoblang. Natijalarga mos harflardan qaysi davlat nomi chiqadi?",
+          "figure": "p046-xitoy-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "XIYOT"
+            },
+            {
+              "id": "o2",
+              "label": "XITOY"
+            },
+            {
+              "id": "o3",
+              "label": "XOTIY"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 64 X, 791 200 I, 1 350 T, 86 400 O va 704 800 Y.",
+            "incorrect": "Yana bir bor qarang: 64 X, 791 200 I, 1 350 T, 86 400 O va 704 800 Y."
+          },
+          "solution": [
+            "64 X, 791 200 I, 1 350 T, 86 400 O va 704 800 Y."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Pul tarixidagi eng katta banknot qaysi davlatda bo‘lgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "4928bdd914398e6b5f85b198d6eed20962c2aed0ad37c4515d5638f52afe6d1a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            44,
+            45,
+            46
+          ],
+          "page_text_sha256": [
+            "6eccb10bf6c1faf5a12ca2dbd6ff217cc006d1b8e4880949e950e34a25447bd9",
+            "d9912c9b7c2a6c686d86e2a3d64ebef1d5b73c0fe95630f0ae2026406d73581f",
+            "4928bdd914398e6b5f85b198d6eed20962c2aed0ad37c4515d5638f52afe6d1a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

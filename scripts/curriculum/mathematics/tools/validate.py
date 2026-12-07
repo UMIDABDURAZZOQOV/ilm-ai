@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -41,7 +42,8 @@ LATEX_COMMANDS = {
     "sigma", "lambda", "mu", "rho", "epsilon", "varepsilon", "tau", "psi",
 }
 LATEX_ENVIRONMENTS = {"array", "cases", "aligned", "matrix", "pmatrix"}
-FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value", "cubes"}
+FIGURE_KINDS = {"number_line", "fraction_model", "bar_chart", "table", "graph", "geometry", "place_value", "cubes", "image"}
+MEDIA_DIR = Path(os.environ.get("ILM_MEDIA_DIR") or (HERE.parents[4] / "ilm-ai-media")).resolve()
 # Mentioning the textbook is fine (the owner wants lessons to follow it openly), but the
 # learner cannot see its pictures: a question that points at a picture needs a figure.
 RELEASED_WITH_LOST_BACKSLASH = ("math-7-p1-01-r1.cards[0].body",)
@@ -90,6 +92,10 @@ def text_fields(where: str, value: str, problems: Problems) -> None:
             problems.add(where, f"write \\\\{name} with two backslashes in JSON; \\{name[0]} became a control character")
         if re.search(r"(?<!\^)(?<!\^\{)\\circ", latex):
             problems.add(where, f"write degrees as 60^\\circ (with ^), not 60\\circ: ${latex}$")
+        if "\\begin" not in latex and re.search(r"\\\\[A-Za-z]", latex):
+            # "\\frac" outside a cases/array row break renders as a line break
+            # followed by the letters "frac": the backslash was doubled twice.
+            problems.add(where, f"doubled backslash outside an environment (write one \\ in the string): ${latex}$")
         for env in re.findall(r"\\begin\{(\w+)\}", latex):
             if env not in LATEX_ENVIRONMENTS:
                 problems.add(where, f"LaTeX environment {env} is not supported")
@@ -150,10 +156,25 @@ def figure(where: str, fig: dict, problems: Problems) -> None:
         "geometry": ["points"],
         "place_value": ["columns", "digits"],
         "cubes": ["cubes"],
+        "image": ["src", "width", "height"],
     }[kind]
     for key in need:
         if key not in fig:
             problems.add(where, f"{kind} figure needs {key!r}")
+    if kind == "image":
+        # A textbook picture cut by tools/pictures.py: the file must exist in
+        # the media folder with the size the lesson states.
+        src = str(fig.get("src", ""))
+        path = MEDIA_DIR / src
+        if not re.fullmatch(r"[a-z0-9\-]+(/[a-z0-9\-]+)*\.webp", src) or not path.is_file():
+            problems.add(where, f"image {src!r} not found in {MEDIA_DIR}; cut it with tools/pictures.py")
+        else:
+            from PIL import Image
+
+            with Image.open(path) as picture:
+                if (picture.width, picture.height) != (fig.get("width"), fig.get("height")):
+                    problems.add(where, f"image {src!r} is {picture.width}x{picture.height}, not "
+                                        f"{fig.get('width')}x{fig.get('height')}")
     if kind == "fraction_model" and not (0 <= fig.get("shaded", -1) <= fig.get("parts", 0) <= 24):
         problems.add(where, "fraction_model needs 0 <= shaded <= parts <= 24")
     if kind == "graph":
@@ -191,10 +212,13 @@ def assessment(where: str, q: dict, lesson_key: str, figures: set, problems: Pro
         return
     text_fields(f"{where}.prompt", q.get("prompt", ""), problems)
     prompt = q.get("prompt", "")
-    if PICTURE_REFERENCE.search(prompt) and not q.get("figure"):
+    if PICTURE_REFERENCE.search(prompt) and not (q.get("figure") or q.get("figures")):
         problems.add(where, "prompt refers to a picture/shape but has no figure; attach a figure or describe it fully")
     if q.get("figure") and q["figure"] not in figures:
         problems.add(where, f"unknown figure {q['figure']!r}")
+    for ident in q.get("figures") or []:
+        if ident not in figures:
+            problems.add(where, f"unknown figure {ident!r}")
     answer = q.get("answer", {})
     if kind == "choice":
         options = q.get("options", [])
@@ -266,6 +290,9 @@ def lesson(path: Path, data: dict, index: int, les: dict, fill: bool, problems: 
         text_fields(f"{spot}.body", card.get("body", ""), problems)
         if card.get("figure") and card["figure"] not in figures:
             problems.add(spot, f"unknown figure {card['figure']!r}")
+        for ident in card.get("figures") or []:
+            if ident not in figures:
+                problems.add(spot, f"unknown figure {ident!r}")
         used: dict = {}
         evidence(spot, card, book_id, problems, used)
         check_refs(spot, card, used, fill, problems)
@@ -279,7 +306,7 @@ def lesson(path: Path, data: dict, index: int, les: dict, fill: bool, problems: 
         spot = f"{where}.examples[{e_index}]"
         for field in ("title", "problem", "answer"):
             text_fields(f"{spot}.{field}", example.get(field, ""), problems)
-        if PICTURE_REFERENCE.search(example.get("problem", "")) and not example.get("figure"):
+        if PICTURE_REFERENCE.search(example.get("problem", "")) and not (example.get("figure") or example.get("figures")):
             problems.add(spot, "problem refers to a picture but has no figure")
         steps = example.get("steps", [])
         if not steps:
@@ -288,6 +315,9 @@ def lesson(path: Path, data: dict, index: int, les: dict, fill: bool, problems: 
             text_fields(f"{spot}.steps[{s_index}]", step if isinstance(step, str) else "", problems)
         if example.get("figure") and example["figure"] not in figures:
             problems.add(spot, f"unknown figure {example['figure']!r}")
+        for ident in example.get("figures") or []:
+            if ident not in figures:
+                problems.add(spot, f"unknown figure {ident!r}")
         used = {}
         evidence(spot, example, book_id, problems, used)
         check_refs(spot, example, used, fill, problems)
@@ -344,6 +374,19 @@ def validate(path: Path, fill: bool) -> list[str]:
         problems.add("top", "no lessons")
     if len(set(keys)) != len(keys):
         problems.add("top", "lesson keys must be unique")
+    # The right option must not sit in the same place every time, or the
+    # learner picks the position instead of the answer.
+    positions = []
+    for les in data.get("lessons", []):
+        for q in les.get("assessments", []):
+            ids = [o.get("id") for o in q.get("options", [])] if q.get("kind") == "choice" else []
+            if q.get("answer", {}).get("choice") in ids:
+                positions.append(ids.index(q["answer"]["choice"]))
+    if len(positions) >= 12:
+        common = max(positions.count(p) for p in set(positions))
+        if common > 0.7 * len(positions):
+            problems.add("top", f"the right option is in the same position in {common} of {len(positions)} "
+                                "choice questions: vary where it stands")
     if fill and not problems.items:
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return problems.items

@@ -1,0 +1,5085 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 8,
+  "book_id": "math-uz-g8-p2",
+  "chapter": {
+    "id": "math-8-p2-ch03",
+    "order": 3,
+    "title": "Koordinatalar usuli. Vektorlar"
+  },
+  "lessons": [
+    {
+      "key": "math-8-p2-25-r1",
+      "sequence": 25,
+      "title": "Nuqta va kesma o‘rtasining koordinatalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p069-koordinata-tasviri",
+          "kind": "image",
+          "src": "geometriya-8/p069-koordinata-tasviri.webp",
+          "width": 273,
+          "height": 213
+        },
+        {
+          "id": "p069-vektor-tasviri",
+          "kind": "image",
+          "src": "geometriya-8/p069-vektor-tasviri.webp",
+          "width": 301,
+          "height": 215
+        },
+        {
+          "id": "p069-nuqta",
+          "kind": "image",
+          "src": "geometriya-8/p069-nuqta.webp",
+          "width": 348,
+          "height": 327
+        },
+        {
+          "id": "p069-choraklar",
+          "kind": "image",
+          "src": "geometriya-8/p069-choraklar.webp",
+          "width": 348,
+          "height": 319
+        },
+        {
+          "id": "p070-kesma-ortasi",
+          "kind": "image",
+          "src": "geometriya-8/p070-kesma-ortasi.webp",
+          "width": 323,
+          "height": 357
+        },
+        {
+          "id": "p071-globus",
+          "kind": "image",
+          "src": "geometriya-8/p071-globus.webp",
+          "width": 319,
+          "height": 317
+        }
+      ],
+      "cards": [
+        {
+          "title": "Nuqta koordinatalari",
+          "body": "$(x;y)$ da avval gorizontal $x$, keyin vertikal $y$ yoziladi.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "birinchi abssissa, keyin ordinata yoziladi"
+            }
+          ],
+          "figures": [
+            "p069-koordinata-tasviri",
+            "p069-vektor-tasviri",
+            "p069-nuqta",
+            "p069-choraklar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "3101b447678b7d30f20dadcb94352171a0bed10aa9aba28ae42d42a9680054da"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Choraklar",
+          "body": "I, II, III, IV choraklardagi ishoralar mos ravishda $(+;+)$, $(-;+)$, $(-;-)$, $(+;-)$.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "koordinata choraklari yoki koordinata burchaklari deyiladi"
+            }
+          ],
+          "figures": [
+            "p070-kesma-ortasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "06cba520650c567fdb8229fc1e03014aa50d1352b54494acc23775b2e15bdfb1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesmaning o‘rtasi",
+          "body": "Uchlarning $x$ koordinatalarini alohida, $y$ koordinatalarini alohida o‘rtachalang.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Kesma o‘rtasining koordinatalari quyidagi formulalar"
+            }
+          ],
+          "figures": [
+            "p071-globus"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "06cba520650c567fdb8229fc1e03014aa50d1352b54494acc23775b2e15bdfb1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki o‘rtacha",
+          "problem": "$A(-12;-3)$ va $B(-8;1)$ kesma o‘rtasini toping.",
+          "answer": "$(-10;-1)$",
+          "steps": [
+            "$(-12-8):2=-10$.",
+            "$(-3+1):2=-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "o‘rtasining koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Noma’lum uch",
+          "problem": "$A(2;-3)$ va $C(0{,}5;1)$, $C$ — $AB$ o‘rtasi. $B$ ni toping.",
+          "answer": "$(-1;5)$",
+          "steps": [
+            "$x_B=2\\cdot0{,}5-2=-1$.",
+            "$y_B=2\\cdot1-(-3)=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Bnuqtaning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-25-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(-12;-3)$ va $B(-8;1)$. $AB$ ning o‘rtasi abssissasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-20}{2}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-20}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "o‘rtasining koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-25-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(4;-11)$ va $B(-4;0)$. $AB$ ning o‘rtasi ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-11/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-11}{2}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-11}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "o‘rtasining koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-25-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-6;2)$ va $B(4;4)$. $AB$ ning o‘rtasi abssissasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-2}{2}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-2}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "o‘rtasining koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-25-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-8;-4)$ va $B(-1;3)$. $AB$ ning o‘rtasi ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-1/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-1}{2}$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni qo‘shing va ikkiga bo‘ling: $\\frac{-1}{2}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "o‘rtasining koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-25-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(4;-5)$ dan $Oy$ ga tushirilgan perpendikular oyog‘ining ordinatasi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "-5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Perpendikular gorizontal, $y=-5$ saqlanadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Perpendikular gorizontal, $y=-5$ saqlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "perpendikularlar asosining koordinatalarini yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-25-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(2;-3)$ va $C(0{,}5;1)$, $C$ — $AB$ o‘rtasi. $B$ ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-3+y_B):2=1$, demak $y_B=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-3+y_B):2=1$, demak $y_B=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Bnuqtaning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-25-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(-3;5)$ qaysi chorakda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "I chorak"
+            },
+            {
+              "id": "o2",
+              "label": "III chorak"
+            },
+            {
+              "id": "o3",
+              "label": "II chorak"
+            },
+            {
+              "id": "o4",
+              "label": "IV chorak"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Abssissa manfiy, ordinata musbat.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Abssissa manfiy, ordinata musbat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "nuqtaning qaysi chorakda yotishini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            69,
+            70,
+            71
+          ],
+          "page_text_sha256": [
+            "3101b447678b7d30f20dadcb94352171a0bed10aa9aba28ae42d42a9680054da",
+            "06cba520650c567fdb8229fc1e03014aa50d1352b54494acc23775b2e15bdfb1",
+            "51846d351c405ed793632fc92fb53739a911160acc079f6716319251268568f3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-26-r1",
+      "sequence": 26,
+      "title": "Ikki nuqta orasidagi masofa va aylana tenglamasi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p072-ikki-nuqta",
+          "kind": "image",
+          "src": "geometriya-8/p072-ikki-nuqta.webp",
+          "width": 519,
+          "height": 449
+        },
+        {
+          "id": "p073-aylana-markazi",
+          "kind": "image",
+          "src": "geometriya-8/p073-aylana-markazi.webp",
+          "width": 413,
+          "height": 428
+        },
+        {
+          "id": "p074-shaxmat",
+          "kind": "image",
+          "src": "geometriya-8/p074-shaxmat.webp",
+          "width": 462,
+          "height": 501
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masofa",
+          "body": "$AB=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "nuqtalar orasidagi masofa quyidagi formulalar"
+            }
+          ],
+          "figures": [
+            "p072-ikki-nuqta"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "e95c9ed2c9eaca5c7127972d178303c544dbc7db7c6799c373ae46ff3f71c443"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylana tenglamasi",
+          "body": "Markaz $(a;b)$ va radius $R$ bo‘lsa, $(x-a)^2+(y-b)^2=R^2$.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "markazi C nuqtada va radiusi R dan iborat"
+            }
+          ],
+          "figures": [
+            "p073-aylana-markazi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "860205a4c3b97cc3a7dc29a6d61cc6f37ee1a51d3551b1abb6175908cd457f47"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Markaz koordinatalar boshida",
+          "body": "Markaz $(0;0)$ bo‘lsa, tenglama $x^2+y^2=R^2$.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Markazi koordinatalar boshida"
+            }
+          ],
+          "figures": [
+            "p074-shaxmat"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "860205a4c3b97cc3a7dc29a6d61cc6f37ee1a51d3551b1abb6175908cd457f47"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Perimetr",
+          "problem": "$A(-1;2)$, $B(2;6)$, $C(5;2)$. Uchburchak perimetrini toping.",
+          "answer": "$16$",
+          "steps": [
+            "$AB=BC=\\sqrt{3^2+4^2}=5$.",
+            "$AC=6$. Yig‘indi $16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "uchburchakning perimet- rini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Markaz va radius",
+          "problem": "$x^2-4x+y^2+2y-11=0$ aylana markazini va radiusini toping.",
+          "answer": "$(2;-1)$, $R=4$",
+          "steps": [
+            "To‘la kvadratlarni ajrating: $(x-2)^2+(y+1)^2=16$.",
+            "Markaz $(2;-1)$ va radius $\\sqrt{16}=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "kazining koordinatalari va radiusini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "860205a4c3b97cc3a7dc29a6d61cc6f37ee1a51d3551b1abb6175908cd457f47"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-26-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(-3;8)$ va $B(5;2)$ orasidagi masofani toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Masofa $\\sqrt{100}=10$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirmalar $8$ va $-6$.",
+            "Masofa $\\sqrt{100}=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "AB kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-26-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(8;-1)$ va $B(-7;7)$ orasidagi masofani toping.",
+          "answer": {
+            "type": "number",
+            "value": "17"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Masofa $\\sqrt{289}=17$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirmalar $-15$ va $8$.",
+            "Masofa $\\sqrt{289}=17$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "AB kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-26-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(5;0)$ va $B(0;-12)$ orasidagi masofani toping.",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Masofa $\\sqrt{169}=13$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirmalar $-5$ va $-12$.",
+            "Masofa $\\sqrt{169}=13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "AB kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-26-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(x;0)$ va $B(2;-1)$ orasida masofa $1$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(x-2)^2+1=1$, demak $x=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(x-2)^2+1=1$, demak $x=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "nuqtalar orasidagi masofa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-26-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(x-7)^2+(y+2)^2=25$ aylana radiusini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $R^2=25$ va $R>0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$R^2=25$ va $R>0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "aylana markazining koordinatalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-26-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x^2+y^2=100$ aylanada $y=-6$ va $x>0$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x^2=64$. Musbat ildiz $8$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x^2=64$. Musbat ildiz $8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "ga teng nuqtalarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-26-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Markazi $(-2;3)$, radiusi $1$ bo‘lgan aylana tenglamasini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(x-2)^2+(y-3)^2=1$"
+            },
+            {
+              "id": "o2",
+              "label": "$(x+2)^2+(y+3)^2=1$"
+            },
+            {
+              "id": "o3",
+              "label": "$(x+2)^2+(y-3)^2=2$"
+            },
+            {
+              "id": "o4",
+              "label": "$(x+2)^2+(y-3)^2=1$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x-(-2)=x+2$ va $y-3$. O‘ng tomon $1^2=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x-(-2)=x+2$ va $y-3$. O‘ng tomon $1^2=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "radiusi R bo‘lgan aylana tenglamasini tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            72,
+            73,
+            74
+          ],
+          "page_text_sha256": [
+            "e95c9ed2c9eaca5c7127972d178303c544dbc7db7c6799c373ae46ff3f71c443",
+            "860205a4c3b97cc3a7dc29a6d61cc6f37ee1a51d3551b1abb6175908cd457f47",
+            "323a1a8c57e82f438df8758f8e5ed64dba18c19b07874a2e36e5e008c491891c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-27-r1",
+      "sequence": 27,
+      "title": "To‘g‘ri chiziq tenglamasi va koordinatalar usuli",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -4,
+            4
+          ],
+          "functions": [
+            {
+              "expr": "-(3/4)*x-1/4",
+              "label": "$3x+4y+1=0$"
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": -1,
+              "label": "A"
+            },
+            {
+              "x": -3,
+              "y": 2,
+              "label": "B"
+            }
+          ]
+        },
+        {
+          "id": "p075-orta-perpendikulyar",
+          "kind": "image",
+          "src": "geometriya-8/p075-orta-perpendikulyar.webp",
+          "width": 376,
+          "height": 354
+        },
+        {
+          "id": "p076-gorizontal-chiziq",
+          "kind": "image",
+          "src": "geometriya-8/p076-gorizontal-chiziq.webp",
+          "width": 329,
+          "height": 306
+        },
+        {
+          "id": "p076-vertikal-chiziq",
+          "kind": "image",
+          "src": "geometriya-8/p076-vertikal-chiziq.webp",
+          "width": 326,
+          "height": 304
+        },
+        {
+          "id": "p076-boshdan-otuvchi-chiziq",
+          "kind": "image",
+          "src": "geometriya-8/p076-boshdan-otuvchi-chiziq.webp",
+          "width": 326,
+          "height": 318
+        },
+        {
+          "id": "p077-gipotenuza-ortasi",
+          "kind": "image",
+          "src": "geometriya-8/p077-gipotenuza-ortasi.webp",
+          "width": 303,
+          "height": 326
+        }
+      ],
+      "cards": [
+        {
+          "title": "Chiziq tenglamasi",
+          "body": "$ax+by+c=0$ da $a,b$ dan kamida bittasi noldan farqli bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "a va b sonlardan biri nolga teng emas"
+            }
+          ],
+          "figures": [
+            "p075-orta-perpendikulyar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "8e861c15afc0e31d21b687a9adf262fae867b33078ac3f40ab80ed7aab2ed76c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘qlarga parallel chiziqlar",
+          "body": "$x=k$ vertikal, $y=k$ gorizontal chiziq.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "hamma nuqtalari bir xil abssissaga ega"
+            }
+          ],
+          "figures": [
+            "p076-gorizontal-chiziq",
+            "p076-boshdan-otuvchi-chiziq"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "759dc45ba3b955b4495c06a755f0e715fd48325ee08b03e3ced280a3a8075147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Koordinatalar boshidan o‘tuvchi chiziq",
+          "body": "$c=0$ va $b\\ne0$ bo‘lsa, $y=-\\frac abx$. Bu chiziq $(0;0)$ dan o‘tadi.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "koordinatalar boshidan o‘tadi"
+            }
+          ],
+          "figures": [
+            "p076-vertikal-chiziq",
+            "p077-gipotenuza-ortasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "759dc45ba3b955b4495c06a755f0e715fd48325ee08b03e3ced280a3a8075147"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki nuqtadan o‘tuvchi chiziq",
+          "problem": "$A(1;-1)$ va $B(-3;2)$ dan o‘tuvchi chiziq tenglamasini toping.",
+          "answer": "$3x+4y+1=0$",
+          "steps": [
+            "Nuqtalarni tenglamaga qo‘ying: $a-b+c=0$ va $-3a+2b+c=0$.",
+            "$a=3c$, $b=4c$. $c=1$ ni tanlang."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "nuqtalardan o‘tuvchi to‘g‘ri chiziq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "8e861c15afc0e31d21b687a9adf262fae867b33078ac3f40ab80ed7aab2ed76c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘qlar bilan kesishish",
+          "problem": "$3x+4y=12$ chiziq o‘qlar bilan qayerda kesishadi?",
+          "answer": "$(4;0)$ va $(0;3)$",
+          "steps": [
+            "$y=0$ da $3x=12$.",
+            "$x=0$ da $4y=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "kesishish nuqtalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-27-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$x+y+c=0$ chiziq $(1;2)$ dan o‘tadi. $c$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "-3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1+2+c=0$, demak $c=-3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1+2+c=0$, demak $c=-3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "ckoeffitsiyent nimaga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-27-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$x+2y+3=0$ chiziq $Ox$ ni qaysi abssissada kesadi?",
+          "answer": {
+            "type": "number",
+            "value": "-3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=0$ qo‘ying: $x+3=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=0$ qo‘ying: $x+3=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "kesishish nuqtalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-27-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x+2y+3=0$ chiziq $Oy$ ni qaysi ordinatada kesadi?",
+          "answer": {
+            "type": "number",
+            "value": "-3/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=0$ qo‘ying: $2y+3=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=0$ qo‘ying: $2y+3=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "kesishish nuqtalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-27-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$4x-2y-10=0$ chiziq $Ox$ ni qaysi abssissada kesadi?",
+          "answer": {
+            "type": "number",
+            "value": "5/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=0$ da $4x=10$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y=0$ da $4x=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "kesishish nuqtalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-27-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$4x-2y-10=0$ chiziq $Oy$ ni qaysi ordinatada kesadi?",
+          "answer": {
+            "type": "number",
+            "value": "-5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=0$ da $-2y=10$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=0$ da $-2y=10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "kesishish nuqtalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-27-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ax+by-1=0$ chiziq $(1;2)$ va $(2;1)$ dan o‘tadi. $a$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "1/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a+2b=1$ va $2a+b=1$. Ayirmadan $a=b$, demak $3a=1$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$a+2b=1$ va $2a+b=1$. Ayirmadan $a=b$, demak $3a=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "a va b koeffitsiyentlar nimaga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-27-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$8x-4y-8=0$ chiziqqa qaysi nuqta tegishli?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(4;2)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(-4;-5)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(0;-2)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(0;0)$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8\\cdot0-4(-2)-8=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$8\\cdot0-4(-2)-8=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "to‘g‘ri chiziqqa tegishli, qaysilari tegishli emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            75,
+            76,
+            77
+          ],
+          "page_text_sha256": [
+            "8e861c15afc0e31d21b687a9adf262fae867b33078ac3f40ab80ed7aab2ed76c",
+            "759dc45ba3b955b4495c06a755f0e715fd48325ee08b03e3ced280a3a8075147",
+            "db5fb3476e2639e3b8a8ebd389d8bd070e5d39517a66209ee51fa5c47caebe50"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-28-r1",
+      "sequence": 28,
+      "title": "Vektor tushunchasi, uzunligi va yo‘nalishi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              6,
+              3
+            ],
+            "D": [
+              2,
+              3
+            ],
+            "O": [
+              3,
+              1.5
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ]
+        },
+        {
+          "id": "p078-yonalgan-kesma",
+          "kind": "image",
+          "src": "geometriya-8/p078-yonalgan-kesma.webp",
+          "width": 326,
+          "height": 299
+        },
+        {
+          "id": "p078-vektor-boshi-va-uchi",
+          "kind": "image",
+          "src": "geometriya-8/p078-vektor-boshi-va-uchi.webp",
+          "width": 395,
+          "height": 290
+        },
+        {
+          "id": "p078-nol-vektor",
+          "kind": "image",
+          "src": "geometriya-8/p078-nol-vektor.webp",
+          "width": 370,
+          "height": 290
+        },
+        {
+          "id": "p079-vektor-moduli",
+          "kind": "image",
+          "src": "geometriya-8/p079-vektor-moduli.webp",
+          "width": 319,
+          "height": 255
+        },
+        {
+          "id": "p079-yonalishdosh",
+          "kind": "image",
+          "src": "geometriya-8/p079-yonalishdosh.webp",
+          "width": 309,
+          "height": 255
+        },
+        {
+          "id": "p079-qarama-qarshi",
+          "kind": "image",
+          "src": "geometriya-8/p079-qarama-qarshi.webp",
+          "width": 362,
+          "height": 250
+        },
+        {
+          "id": "p080-teng-vektorlar",
+          "kind": "image",
+          "src": "geometriya-8/p080-teng-vektorlar.webp",
+          "width": 368,
+          "height": 286
+        },
+        {
+          "id": "p080-parallelogramm-diagonallari",
+          "kind": "image",
+          "src": "geometriya-8/p080-parallelogramm-diagonallari.webp",
+          "width": 331,
+          "height": 273
+        },
+        {
+          "id": "p080-parallelogrammdagi-vektorlar",
+          "kind": "image",
+          "src": "geometriya-8/p080-parallelogrammdagi-vektorlar.webp",
+          "width": 414,
+          "height": 285
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yo‘nalgan kesma",
+          "body": "$\\overrightarrow{AB}$ ning boshi $A$, uchi $B$. Uning uzunligi $AB$ kesma uzunligiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "yo‘nalishga ega bo‘lgan kesmaga aytiladi"
+            }
+          ],
+          "figures": [
+            "p079-vektor-moduli",
+            "p079-yonalishdosh",
+            "p079-qarama-qarshi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "3207b64894df8b2107dc1a6bed7cef477729a9eb4840666c286e5a26908f8cc1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Skalar va vektor",
+          "body": "Yuza faqat son bilan o‘lchanadi. Kuchni tasvirlash uchun miqdori bilan birga yo‘nalishini ham ko‘rsating.",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Masalan, kuch, tezlik – bular vektorlardir"
+            }
+          ],
+          "figures": [
+            "p078-yonalgan-kesma",
+            "p078-vektor-boshi-va-uchi",
+            "p078-nol-vektor"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "ebe927eff78d52dee5d53df0a49e971b0b2a56e1bdef673c3f32dd0f9d1c4a20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teng vektorlar",
+          "body": "Ikki vektorning uzunligi va yo‘nalishi bir xil bo‘lsa, ular teng. Bosh nuqtasi har xil bo‘lishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "uzunliklari teng va yo‘nalishlari bir xil bo‘lsa"
+            }
+          ],
+          "figures": [
+            "p080-teng-vektorlar",
+            "p080-parallelogramm-diagonallari",
+            "p080-parallelogrammdagi-vektorlar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parallelogrammdagi teng vektorlar",
+          "problem": "$ABCD$ parallelogrammda $\\overrightarrow{AB}$ ga teng boshqa vektorni toping.",
+          "answer": "$\\overrightarrow{DC}$",
+          "steps": [
+            "$AB$ va $DC$ tomonlari teng va parallel.",
+            "$A$ dan $B$ ga va $D$ dan $C$ ga yo‘nalish bir xil."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ABCD parallelogrammda (7-rasm)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teng yarim diagonallar",
+          "problem": "$ABCD$ parallelogrammning diagonallari $O$ da kesishadi. $\\overrightarrow{AO}$ ga teng boshqa vektorni toping.",
+          "answer": "$\\overrightarrow{OC}$",
+          "steps": [
+            "Diagonallar kesishish nuqtasida teng ikkiga bo‘linadi.",
+            "Ikkala vektor $A$ dan $C$ ga qarab yo‘nalgan."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "diagonallari O nuqtada kesishadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-28-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$ABCD$ parallelogrammda $\\overrightarrow{AD}$ ga qarama-qarshi yo‘nalgan vektorni tanlang.",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\overrightarrow{BC}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\overrightarrow{CB}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\overrightarrow{AB}$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\overrightarrow{DC}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AD$ va $BC$ parallel; $C$ dan $B$ ga qarab olsak yo‘nalish almashadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AD$ va $BC$ parallel; $C$ dan $B$ ga qarab olsak yo‘nalish almashadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ABCD parallelogrammda (7-rasm)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-28-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$ABCD$ parallelogrammda $O$ diagonallar kesishgan nuqta. $\\overrightarrow{BD}$ ga qarama-qarshi yo‘nalgan vektor qaysi?",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\overrightarrow{BO}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\overrightarrow{OD}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\overrightarrow{AC}$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\overrightarrow{DB}$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xuddi shu kesma bo‘ylab $D$ dan $B$ ga boriladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Xuddi shu kesma bo‘ylab $D$ dan $B$ ga boriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ABCD parallelogrammda (7-rasm)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-28-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $AB=6$ cm. $\\overrightarrow{DC}$ uzunligi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qarama-qarshi tomonlar teng, $DC=6$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Qarama-qarshi tomonlar teng, $DC=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ABCD parallelogrammda (7-rasm)"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-28-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $AD=9$ cm. $\\overrightarrow{BC}$ uzunligi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BC=AD=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$BC=AD=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ABCD parallelogrammda (7-rasm)"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-28-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $AC=14$ cm va diagonallar $O$ da kesishadi. $\\overrightarrow{AO}$ uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AO=AC:2=7$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AO=AC:2=7$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "diagonallari O nuqtada kesishadi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-28-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $BD=16$ cm va diagonallar $O$ da kesishadi. $\\overrightarrow{OB}$ uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $OB=BD:2=8$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$OB=BD:2=8$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "diagonallari O nuqtada kesishadi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-28-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ parallelogrammda $AC=9$ cm. $\\overrightarrow{OC}$ uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9/2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $O$ — diagonallar kesishgan nuqta. $OC=9:2$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$O$ — diagonallar kesishgan nuqta. $OC=9:2$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "diagonallari O nuqtada kesishadi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            78,
+            79,
+            80
+          ],
+          "page_text_sha256": [
+            "ebe927eff78d52dee5d53df0a49e971b0b2a56e1bdef673c3f32dd0f9d1c4a20",
+            "3207b64894df8b2107dc1a6bed7cef477729a9eb4840666c286e5a26908f8cc1",
+            "31b628fd2a3783263c460ceca6a76b41162e4b45a70cff8850a3f7d117ad1d40"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-29-r1",
+      "sequence": 29,
+      "title": "Vektorlarni qo‘shish va ayirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              6,
+              3
+            ],
+            "D": [
+              2,
+              3
+            ],
+            "O": [
+              3,
+              1.5
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ]
+        },
+        {
+          "id": "p081-uchburchak-qoidasi",
+          "kind": "image",
+          "src": "geometriya-8/p081-uchburchak-qoidasi.webp",
+          "width": 757,
+          "height": 284
+        },
+        {
+          "id": "p081-parallelogramm-qoidasi",
+          "kind": "image",
+          "src": "geometriya-8/p081-parallelogramm-qoidasi.webp",
+          "width": 338,
+          "height": 284
+        },
+        {
+          "id": "p082-uchta-vektor-yigindisi",
+          "kind": "image",
+          "src": "geometriya-8/p082-uchta-vektor-yigindisi.webp",
+          "width": 428,
+          "height": 267
+        },
+        {
+          "id": "p082-yopiq-uchburchak",
+          "kind": "image",
+          "src": "geometriya-8/p082-yopiq-uchburchak.webp",
+          "width": 290,
+          "height": 273
+        },
+        {
+          "id": "p082-qarama-qarshi-vektorlar",
+          "kind": "image",
+          "src": "geometriya-8/p082-qarama-qarshi-vektorlar.webp",
+          "width": 362,
+          "height": 273
+        },
+        {
+          "id": "p083-ayirma-qoidasi",
+          "kind": "image",
+          "src": "geometriya-8/p083-ayirma-qoidasi.webp",
+          "width": 693,
+          "height": 289
+        },
+        {
+          "id": "p083-ayirma-diagonali",
+          "kind": "image",
+          "src": "geometriya-8/p083-ayirma-diagonali.webp",
+          "width": 387,
+          "height": 297
+        },
+        {
+          "id": "p084-ikki-vektor",
+          "kind": "image",
+          "src": "geometriya-8/p084-ikki-vektor.webp",
+          "width": 398,
+          "height": 206
+        },
+        {
+          "id": "p084-uchta-vektor",
+          "kind": "image",
+          "src": "geometriya-8/p084-uchta-vektor.webp",
+          "width": 662,
+          "height": 206
+        },
+        {
+          "id": "p084-vektorlar-amali",
+          "kind": "image",
+          "src": "geometriya-8/p084-vektorlar-amali.webp",
+          "width": 734,
+          "height": 267
+        },
+        {
+          "id": "p084-uchburchak-boyicha-qoshish",
+          "kind": "image",
+          "src": "geometriya-8/p084-uchburchak-boyicha-qoshish.webp",
+          "width": 330,
+          "height": 266
+        }
+      ],
+      "cards": [
+        {
+          "title": "Uchburchak qoidasi",
+          "body": "Ikkinchi vektor boshini birinchining uchiga qo‘ying. Birinchining boshidan ikkinchining uchiga chizilgan vektor yig‘indi.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "vektorlarni qo‘shishning o‘rin almashtirish qonuni"
+            }
+          ],
+          "figures": [
+            "p081-uchburchak-qoidasi",
+            "p082-yopiq-uchburchak"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e1f25a1e78405ecbc5bf8eab3a907dffdf53d16e4a1e3acc2eba8c17af10015a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallelogramm qoidasi",
+          "body": "Umumiy boshdan chizilgan ikki vektor parallelogramm tomonlari bo‘lsa, shu boshdan chiquvchi diagonal ularning yig‘indisi.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "umumiy boshidan chiquvchi diagonaldan iborat"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p081-parallelogramm-qoidasi",
+            "p082-qarama-qarshi-vektorlar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e1f25a1e78405ecbc5bf8eab3a907dffdf53d16e4a1e3acc2eba8c17af10015a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vektorlar ayirmasi",
+          "body": "Bir boshdan chizilgan $\\vec a-\\vec b$ ayirma uchun $\\vec b$ ning uchidan $\\vec a$ ning uchiga yo‘naling.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "ayirma vektorning boshi"
+            }
+          ],
+          "figures": [
+            "p082-uchta-vektor-yigindisi",
+            "p083-ayirma-qoidasi",
+            "p083-ayirma-diagonali",
+            "p084-ikki-vektor",
+            "p084-uchta-vektor",
+            "p084-vektorlar-amali",
+            "p084-uchburchak-boyicha-qoshish"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "ff360e2428d084a63ceba11e5e481075214798467f6c07ca49073ab797436a61"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchburchakdagi ayirma",
+          "problem": "$\\vec a=\\overrightarrow{AB}$, $\\vec b=\\overrightarrow{AC}$. $\\overrightarrow{CB}$ ni ifodalang.",
+          "answer": "$\\vec a-\\vec b$",
+          "steps": [
+            "$\\overrightarrow{CB}=\\overrightarrow{CA}+\\overrightarrow{AB}$.",
+            "$\\overrightarrow{CA}=-\\vec b$, demak $\\vec a-\\vec b$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "vektorlar orqali ifodalang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "ff360e2428d084a63ceba11e5e481075214798467f6c07ca49073ab797436a61"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Rombdagi vektor",
+          "problem": "$ABCD$ rombda $AD=20$ cm, $BD=24$ cm, diagonallar $O$ da kesishadi. $\\overrightarrow{AD}+\\overrightarrow{AB}-\\overrightarrow{BC}-\\overrightarrow{OB}$ ning uzunligini toping.",
+          "answer": "$16$ cm",
+          "steps": [
+            "$\\overrightarrow{AD}=\\overrightarrow{BC}$ qisqaradi.",
+            "$\\overrightarrow{AB}-\\overrightarrow{OB}=\\overrightarrow{AO}$.",
+            "Romb diagonallari tik va teng ikkiga bo‘linadi. $DO=12$ cm, demak $AO=\\sqrt{20^2-12^2}=16$ cm."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "diagonallarning kesishish nuqtasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-29-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$ABCD$ rombda $AC=30$ cm. $O$ diagonallar kesishgan nuqta. $\\overrightarrow{AB}-\\overrightarrow{OB}$ ning uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma $\\overrightarrow{AO}$. $AO=AC:2=15$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirma $\\overrightarrow{AO}$. $AO=AC:2=15$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "diagonallarning kesishish nuqtasi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-29-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$ABCD$ rombda $AC=18$ cm. $O$ diagonallar kesishgan nuqta. $\\overrightarrow{AB}-\\overrightarrow{OB}$ ning uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma $\\overrightarrow{AO}$. $AO=AC:2=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirma $\\overrightarrow{AO}$. $AO=AC:2=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "diagonallarning kesishish nuqtasi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-29-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ rombda $BD=22$ cm va $O$ diagonallar kesishgan nuqta. $\\overrightarrow{BD}-\\overrightarrow{OD}$ ning uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma $\\overrightarrow{BO}$. $BO=BD:2=11$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirma $\\overrightarrow{BO}$. $BO=BD:2=11$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "diagonallarning kesishish nuqtasi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-29-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ rombda $BD=30$ cm va $O$ diagonallar kesishgan nuqta. $\\overrightarrow{BD}-\\overrightarrow{OD}$ ning uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirma $\\overrightarrow{BO}$. $BO=BD:2=15$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ayirma $\\overrightarrow{BO}$. $BO=BD:2=15$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "diagonallarning kesishish nuqtasi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-29-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$ABCD$ parallelogrammda $\\overrightarrow{AB}+\\overrightarrow{AD}$ nimaga teng?",
+          "figure": "f1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\overrightarrow{BD}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\overrightarrow{CA}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\overrightarrow{AC}$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\overrightarrow{BC}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi umumiy bosh $A$ dan chiqqan diagonal.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yig‘indi umumiy bosh $A$ dan chiqqan diagonal."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "parallelogramm qoidasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-29-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ixtiyoriy $ABCD$ to‘rtburchakda $\\overrightarrow{AB}+\\overrightarrow{BC}$ qaysi vektorlar yig‘indisiga teng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\overrightarrow{DA}+\\overrightarrow{DC}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\overrightarrow{AB}+\\overrightarrow{CB}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\overrightarrow{AD}+\\overrightarrow{DC}$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\overrightarrow{BA}+\\overrightarrow{BC}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkala yig‘indi uchburchak qoidasidan $\\overrightarrow{AC}$ ga teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikkala yig‘indi uchburchak qoidasidan $\\overrightarrow{AC}$ ga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "ixtiyoriy to‘rtburchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-29-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ rombda $AC=26$ cm va $O$ diagonallar kesishgan nuqta. $\\overrightarrow{AB}-\\overrightarrow{OB}$ uzunligini toping.",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\overrightarrow{AB}-\\overrightarrow{OB}=\\overrightarrow{AO}$. $AO=26:2=13$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\overrightarrow{AB}-\\overrightarrow{OB}=\\overrightarrow{AO}$. $AO=26:2=13$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "diagonallarning kesishish nuqtasi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            81,
+            83,
+            84
+          ],
+          "page_text_sha256": [
+            "e1f25a1e78405ecbc5bf8eab3a907dffdf53d16e4a1e3acc2eba8c17af10015a",
+            "ff360e2428d084a63ceba11e5e481075214798467f6c07ca49073ab797436a61",
+            "4d9ea3956290daf5845d81ea22efb1943a51afbfc2db616aecd943ba9ae663ed"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-30-r1",
+      "sequence": 30,
+      "title": "Vektorni songa ko‘paytirish va vektor koordinatalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p085-vektorni-uchga-kopaytirish",
+          "kind": "image",
+          "src": "geometriya-8/p085-vektorni-uchga-kopaytirish.webp",
+          "width": 590,
+          "height": 292
+        },
+        {
+          "id": "p085-kollinear-vektorlar",
+          "kind": "image",
+          "src": "geometriya-8/p085-kollinear-vektorlar.webp",
+          "width": 490,
+          "height": 291
+        },
+        {
+          "id": "p087-birlik-vektorlar",
+          "kind": "image",
+          "src": "geometriya-8/p087-birlik-vektorlar.webp",
+          "width": 368,
+          "height": 434
+        },
+        {
+          "id": "p087-vektor-yoyilmasi",
+          "kind": "image",
+          "src": "geometriya-8/p087-vektor-yoyilmasi.webp",
+          "width": 387,
+          "height": 434
+        },
+        {
+          "id": "p087-vektor-koordinatalari",
+          "kind": "image",
+          "src": "geometriya-8/p087-vektor-koordinatalari.webp",
+          "width": 371,
+          "height": 434
+        }
+      ],
+      "cards": [
+        {
+          "title": "Songa ko‘paytirish",
+          "body": "$k\\vec a$ ning uzunligi $|k||\\vec a|$. $k>0$ da yo‘nalish saqlanadi, $k<0$ da teskari bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "vektorning 3soniga ko‘paytmasi"
+            }
+          ],
+          "figures": [
+            "p085-vektorni-uchga-kopaytirish",
+            "p085-kollinear-vektorlar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "613c9e0c630208e5c14138475ef2778b8fb3f6c1b1fd53166c94bd1ad7575f47"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vektor koordinatalari",
+          "body": "$\\overrightarrow{AB}=(x_B-x_A;y_B-y_A)$.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "boshining mos koordinatalarini ayirish kifoya"
+            }
+          ],
+          "figures": [
+            "p087-birlik-vektorlar",
+            "p087-vektor-koordinatalari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "8747a7f458f9335fcfe3a60c41ea1cc1233ee6307e38ab04997dde40bb0bcfec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uzunlik",
+          "body": "$\\vec a=(a_1;a_2)$ bo‘lsa, $|\\vec a|=\\sqrt{a_1^2+a_2^2}$.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Nuqtalar orasidagi masofani topish formulasiga ko‘ra"
+            }
+          ],
+          "figures": [
+            "p087-vektor-yoyilmasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "8747a7f458f9335fcfe3a60c41ea1cc1233ee6307e38ab04997dde40bb0bcfec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qarama-qarshi vektor",
+          "problem": "$A(-3;0)$ va $B(5;-4)$. $\\overrightarrow{AB}$ va $\\overrightarrow{BA}$ ni toping.",
+          "answer": "$(8;-4)$ va $(-8;4)$",
+          "steps": [
+            "$\\overrightarrow{AB}=(5-(-3);-4-0)=(8;-4)$.",
+            "Qarama-qarshi vektorda ishoralar o‘zgaradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "vektorning koordinatalari ishorasini qarama-qarshisiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vektorning uchi",
+          "problem": "$A(5;-3)$ dan boshlangan vektor $(-7;-8)$. Uchining koordinatalarini toping.",
+          "answer": "$(-2;-11)$",
+          "steps": [
+            "$x_B=5-7=-2$.",
+            "$y_B=-3-8=-11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "bu vektor oxiri (B)ning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-30-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(-1;4)$, $B(3;9)$. $\\overrightarrow{AB}$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirdan boshning mos koordinatasini ayiring: $3-(-1)=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Oxirdan boshning mos koordinatasini ayiring: $3-(-1)=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-30-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(2;-5)$, $B(1;-1)$. $\\overrightarrow{AB}$ ning ikkinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirdan boshning mos koordinatasini ayiring: $-1-(-5)=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Oxirdan boshning mos koordinatasini ayiring: $-1-(-5)=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-30-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(3;2)$, $B(3;2)$. $\\overrightarrow{AB}$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirdan boshning mos koordinatasini ayiring: $3-(3)=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Oxirdan boshning mos koordinatasini ayiring: $3-(3)=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-30-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Vektor koordinatalari $(7;24)$. Vektor uzunligi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt{7^2+24^2}=\\sqrt{625}=25$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$\\sqrt{7^2+24^2}=\\sqrt{625}=25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "vektorning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-30-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(0;-1)$ va $B(3;-5)$. $\\overrightarrow{AB}$ uzunligi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vektor $(3;-4)$. Uzunlik $\\sqrt{9+16}=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Vektor $(3;-4)$. Uzunlik $\\sqrt{9+16}=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "vektorning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-30-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(12;0)$ va $B(0;-5)$. $\\overrightarrow{AB}$ uzunligi nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vektor $(-12;-5)$. Uzunlik $\\sqrt{144+25}=13$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Vektor $(-12;-5)$. Uzunlik $\\sqrt{144+25}=13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "torning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-30-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Nol bo‘lmagan $\\vec a$ va $k\\vec a$ qachon qarama-qarshi yo‘nalgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$k>0$"
+            },
+            {
+              "id": "o2",
+              "label": "$k=0$"
+            },
+            {
+              "id": "o3",
+              "label": "$k<0$"
+            },
+            {
+              "id": "o4",
+              "label": "$k=1$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Manfiy ko‘paytuvchi yo‘nalishni teskari qiladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Manfiy ko‘paytuvchi yo‘nalishni teskari qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "qarama-qarshi yo‘nalgan; 3) teng bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            85,
+            87,
+            89
+          ],
+          "page_text_sha256": [
+            "613c9e0c630208e5c14138475ef2778b8fb3f6c1b1fd53166c94bd1ad7575f47",
+            "8747a7f458f9335fcfe3a60c41ea1cc1233ee6307e38ab04997dde40bb0bcfec",
+            "76e5fbe0a1c9d88c8fb694deda8a5e91616a7e0dd2b79b5952a40d6739ae62e9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-31-r1",
+      "sequence": 31,
+      "title": "Koordinatalari berilgan vektorlar ustida amallar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p090-koordinatalarda-yigindi",
+          "kind": "image",
+          "src": "geometriya-8/p090-koordinatalarda-yigindi.webp",
+          "width": 378,
+          "height": 315
+        },
+        {
+          "id": "p091-parallelogrammda-yigindi",
+          "kind": "image",
+          "src": "geometriya-8/p091-parallelogrammda-yigindi.webp",
+          "width": 414,
+          "height": 482
+        },
+        {
+          "id": "p091-musbat-songa-kopaytirish",
+          "kind": "image",
+          "src": "geometriya-8/p091-musbat-songa-kopaytirish.webp",
+          "width": 339,
+          "height": 504
+        },
+        {
+          "id": "p091-manfiy-songa-kopaytirish",
+          "kind": "image",
+          "src": "geometriya-8/p091-manfiy-songa-kopaytirish.webp",
+          "width": 323,
+          "height": 504
+        }
+      ],
+      "cards": [
+        {
+          "title": "Vektorlar yig‘indisi",
+          "body": "$(\\vec a+\\vec b)=(a_1+b_1;a_2+b_2)$. Birinchi koordinatalarni alohida, ikkinchilarini alohida qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "ularning mos koordinatalarini qo‘shish kifoya"
+            }
+          ],
+          "figures": [
+            "p090-koordinatalarda-yigindi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "43451d36c5e7af70ee73aadb0831c3d003adf17617c6085ccb0c5b9033fab368"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vektorlar ayirmasi",
+          "body": "$\\vec a-\\vec b=(a_1-b_1;a_2-b_2)$. Har ikkala ayirmada tartib bir xil.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "dinatalarini ayirish kifoya"
+            }
+          ],
+          "figures": [
+            "p091-parallelogrammda-yigindi",
+            "p091-manfiy-songa-kopaytirish"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "2e1f1ec1692253c8e9d84362e1549183857205ab1e58c016ce23cadb05c53f62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Songa ko‘paytirish",
+          "body": "$k\\vec a=(ka_1;ka_2)$.",
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "uning koordinatalarini shu songa ko‘paytirish yetarli"
+            }
+          ],
+          "figures": [
+            "p091-musbat-songa-kopaytirish"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "2e1f1ec1692253c8e9d84362e1549183857205ab1e58c016ce23cadb05c53f62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yig‘indi",
+          "problem": "$(3;5)$ va $(2;7)$ ni qo‘shing.",
+          "answer": "$(5;12)$",
+          "steps": [
+            "$3+2=5$ va $5+7=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "vektorlar yig‘indisini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "2e1f1ec1692253c8e9d84362e1549183857205ab1e58c016ce23cadb05c53f62"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ayirma",
+          "problem": "$(-3;5)$ dan $(3;-3)$ ni ayiring.",
+          "answer": "$(-6;8)$",
+          "steps": [
+            "$-3-3=-6$.",
+            "$5-(-3)=8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "vektorlar ayirmasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-31-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\vec a=(-2;6)$, $\\vec b=(-2;4)$. $\\vec a+\\vec b$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni qo‘shing: $(-4;10)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni qo‘shing: $(-4;10)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-31-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\vec a=(-2;6)$, $\\vec b=(-2;4)$. $\\vec a+\\vec b$ ning ikkinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni qo‘shing: $(-4;10)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni qo‘shing: $(-4;10)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-31-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\vec a=(-2;6)$, $\\vec b=(-2;4)$. $\\vec a-\\vec b$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni ayiring: $(0;2)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni ayiring: $(0;2)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-31-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\vec a=(-2;6)$, $\\vec b=(-2;4)$. $\\vec a-\\vec b$ ning ikkinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mos koordinatalarni ayiring: $(0;2)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mos koordinatalarni ayiring: $(0;2)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-31-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\vec a=(2;3)$ va $\\vec b=(-1;0)$. $2\\vec a+\\vec b$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2\\cdot2+(-1)=3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2\\cdot2+(-1)=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-31-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\vec a=(2;3)$ va $\\vec b=(-1;0)$. $\\vec a-3\\vec b$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2-3(-1)=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2-3(-1)=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "Vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-31-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\vec a=(-3;4)$ bo‘lsa, $4\\vec a$ qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(12;16)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(-12;4)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(-7;8)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(-12;16)$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4(-3)=-12$ va $4\\cdot4=16$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$4(-3)=-12$ va $4\\cdot4=16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "vektorning koordinatalarini to- ping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            90,
+            91,
+            92
+          ],
+          "page_text_sha256": [
+            "43451d36c5e7af70ee73aadb0831c3d003adf17617c6085ccb0c5b9033fab368",
+            "2e1f1ec1692253c8e9d84362e1549183857205ab1e58c016ce23cadb05c53f62",
+            "21bf6d9f13cfa964cde16369d2db0b51ad50da7754e63052a317dcc95d2464d2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-32-r1",
+      "sequence": 32,
+      "title": "Vektorning fizik va geometrik talqinlari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p093-teng-tasir-etuvchi-kuch",
+          "kind": "image",
+          "src": "geometriya-8/p093-teng-tasir-etuvchi-kuch.webp",
+          "width": 359,
+          "height": 278
+        },
+        {
+          "id": "p093-aylanma-harakat",
+          "kind": "image",
+          "src": "geometriya-8/p093-aylanma-harakat.webp",
+          "width": 359,
+          "height": 283
+        },
+        {
+          "id": "p094-medianaga-vektor",
+          "kind": "image",
+          "src": "geometriya-8/p094-medianaga-vektor.webp",
+          "width": 334,
+          "height": 290
+        },
+        {
+          "id": "p094-diagonallar-ortasi",
+          "kind": "image",
+          "src": "geometriya-8/p094-diagonallar-ortasi.webp",
+          "width": 395,
+          "height": 290
+        },
+        {
+          "id": "p094-tomon-ortalari",
+          "kind": "image",
+          "src": "geometriya-8/p094-tomon-ortalari.webp",
+          "width": 359,
+          "height": 290
+        }
+      ],
+      "cards": [
+        {
+          "title": "Vektor kattaliklar",
+          "body": "Masalan, kuchning miqdori va yo‘nalishi bor. Bir xil masshtab tanlab, kuchlarni kesmalar bilan tasvirlash mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "Ma‘lum masshtab tanlab olinganda"
+            }
+          ],
+          "figures": [
+            "p093-teng-tasir-etuvchi-kuch",
+            "p093-aylanma-harakat"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "594045c9e266d943d21569c545eaff3199ea0cb578f45161979af11614267b55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesma o‘rtasi",
+          "body": "$C$ kesma $AB$ ning o‘rtasi bo‘lsa, $\\overrightarrow{OC}=\\frac12(\\overrightarrow{OA}+\\overrightarrow{OB})$.",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "qarama-qarshi vektorlarning yig‘indisi nol vektorga teng"
+            }
+          ],
+          "figures": [
+            "p094-medianaga-vektor",
+            "p094-diagonallar-ortasi",
+            "p094-tomon-ortalari"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "8cf9ace3ab871d40c8f36ff385715956e7cf104faef39e30862b0f02a857455f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vektor usuli",
+          "body": "Avval shartni vektorlar bilan yozing. Vektor xossalari orqali soddalashtiring, so‘ng natijani masala tilida ifodalang.",
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "Masala (teorema) shartini vektor ko‘rinishida yozish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘rtburchak tomonlarining o‘rtalari",
+          "problem": "$E,F,G,H$ mos ravishda $AB,BC,CD,DA$ tomonlarining o‘rtalari. Nima uchun $EFGH$ parallelogramm?",
+          "answer": "$\\overrightarrow{EF}=\\overrightarrow{HG}$, shuning uchun $EFGH$ parallelogramm.",
+          "steps": [
+            "O‘rta chiziqdan $\\overrightarrow{EF}=\\frac12\\overrightarrow{AC}$.",
+            "Xuddi shunday $\\overrightarrow{HG}=\\frac12\\overrightarrow{AC}$.",
+            "Bu ikki qarama-qarshi tomon parallel va teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "tomonlarining o‘rtalari paralle- logrammning uchlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "8cf9ace3ab871d40c8f36ff385715956e7cf104faef39e30862b0f02a857455f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki vektor yig‘indisi",
+          "problem": "$A(2;4)$, $B(3;6)$ va $C(6;14)$. $\\overrightarrow{AB}+\\overrightarrow{AC}$ ni toping.",
+          "answer": "$(5;12)$",
+          "steps": [
+            "$\\overrightarrow{AB}=(1;2)$ va $\\overrightarrow{AC}=(4;10)$.",
+            "Yig‘indi $(5;12)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-32-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(2;4)$, $B(3;6)$, $C(6;14)$. $\\overrightarrow{AB}+\\overrightarrow{AC}$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(3-2)+(6-2)=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(3-2)+(6-2)=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-32-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(2;4)$, $B(3;6)$, $C(6;14)$. $\\overrightarrow{AB}+\\overrightarrow{AC}$ ning ikkinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(6-4)+(14-4)=12$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(6-4)+(14-4)=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-32-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-2;3)$ dan boshlangan $(-3;8)$ vektorning uchi $B$. $B$ abssissasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-2+(-3)=-5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-2+(-3)=-5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "bu vektor oxiri (B(x;y)) ning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-32-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-2;3)$ dan boshlangan $(-3;8)$ vektorning uchi $B$. $B$ ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3+8=11$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$3+8=11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "bu vektor oxiri (B(x;y)) ning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-32-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(7;-2)$ dan boshlangan $(-4;5)$ vektor uchining ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-2+5=3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-2+5=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "bu vektor oxiri (B(x;y)) ning koordinatalarini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-32-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-3;4)$ dan boshlangan $(5;3)$ vektor uchining abssissasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $-3+5=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$-3+5=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "bu vektor oxiri (B(x;y)) ning koordinatalarini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-32-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(1;3)$ vektorga qaysi vektor qarama-qarshi yo‘nalgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(3;9)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(-1;2)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(-1;-3)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(-4;4)$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkala koordinata $-1$ ga ko‘paytirilgan.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikkala koordinata $-1$ ga ko‘paytirilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 95,
+              "quote": "bir juft qarama-qarshi yo‘nalgan vektorlarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                95
+              ],
+              "page_text_sha256": [
+                "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            93,
+            94,
+            95
+          ],
+          "page_text_sha256": [
+            "594045c9e266d943d21569c545eaff3199ea0cb578f45161979af11614267b55",
+            "8cf9ace3ab871d40c8f36ff385715956e7cf104faef39e30862b0f02a857455f",
+            "7659dad00f2b4effdd04cf5b01fed236a4a696276917bf465d29ab3036f8d2d1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-33-r2",
+      "sequence": 33,
+      "title": "Amaliy mashq va tatbiq",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p096-parashut",
+          "kind": "image",
+          "src": "geometriya-8/p096-parashut.webp",
+          "width": 536,
+          "height": 481
+        },
+        {
+          "id": "p096-qiya-tekislik",
+          "kind": "image",
+          "src": "geometriya-8/p096-qiya-tekislik.webp",
+          "width": 420,
+          "height": 347
+        },
+        {
+          "id": "p097-ogirlik-kuchi",
+          "kind": "image",
+          "src": "geometriya-8/p097-ogirlik-kuchi.webp",
+          "width": 409,
+          "height": 367
+        },
+        {
+          "id": "p097-qayiq",
+          "kind": "image",
+          "src": "geometriya-8/p097-qayiq.webp",
+          "width": 543,
+          "height": 334
+        },
+        {
+          "id": "p098-nisbatda-bolish",
+          "kind": "image",
+          "src": "geometriya-8/p098-nisbatda-bolish.webp",
+          "width": 374,
+          "height": 339
+        },
+        {
+          "id": "p098-vektor-isboti",
+          "kind": "image",
+          "src": "geometriya-8/p098-vektor-isboti.webp",
+          "width": 396,
+          "height": 308
+        }
+      ],
+      "cards": [
+        {
+          "title": "Perpendikular yo‘nalishlar",
+          "body": "Gorizontal va vertikal siljish to‘g‘ri burchakli uchburchakning katetlarini beradi. Natijaviy siljish gipotenuza.",
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "Vektorlarning amaliy tatbig‘iga doir masalalar"
+            }
+          ],
+          "figures": [
+            "p096-parashut",
+            "p096-qiya-tekislik"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "091603d32fba8a7cac4e5e282c4fc4ec2cd7a250cb1cb5307f67296f35a8344c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesmani nisbatda bo‘lish",
+          "body": "$AC=\\lambda CB$ bo‘lsa, $x_C=\\frac{x_A+\\lambda x_B}{1+\\lambda}$ va $y_C=\\frac{y_A+\\lambda y_B}{1+\\lambda}$.",
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Kesmani berilgan nisbatda bo‘lish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p097-ogirlik-kuchi",
+            "p097-qayiq"
+          ]
+        },
+        {
+          "title": "Og‘irlik markazi",
+          "body": "Ikkita yukning og‘irlik markazida har koordinata massalar bilan og‘irlashtiriladi: $x_C=\\frac{m_1x_1+m_2x_2}{m_1+m_2}$. $y_C$ uchun ham shu tartib.",
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "massalar sistemasining og‘irlik markazi"
+            }
+          ],
+          "figures": [
+            "p098-nisbatda-bolish",
+            "p098-vektor-isboti"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "9f1b50d6838f9ed83853afa04b1edc82ce885298cb59523acf04dbb0bf1ed0a2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Natijaviy tezlik",
+          "problem": "Vertikal tezlik $3$ m/s, gorizontal tezlik $3\\sqrt3$ m/s. Natijaviy tezlik yo‘nalishi gorizontal bilan qanday burchak hosil qiladi?",
+          "answer": "$30^\\circ$",
+          "steps": [
+            "Natijaviy tezlik moduli $\\sqrt{3^2+(3\\sqrt3)^2}=6$ m/s.",
+            "$\\sin\\alpha=3:6=\\frac12$, demak $\\alpha=30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "parashutchi yerga qanday burchak ostida tushadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "091603d32fba8a7cac4e5e282c4fc4ec2cd7a250cb1cb5307f67296f35a8344c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qiya tekislikdagi kuch",
+          "problem": "Og‘irlik $50$ N va qiyalik $30^\\circ$. Og‘irlikning qiya tekislikka parallel qismini toping.",
+          "answer": "$25$ N",
+          "steps": [
+            "Parallel tashkil etuvchi $F=P\\sin\\alpha$.",
+            "$50\\cdot\\frac12=25$ N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "sirpanish kuchi va bosim kuchini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-33-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Og‘irlik $40$ N, qiyalik $30^\\circ$. Og‘irlikning qiyalikka parallel tashkil etuvchisi necha nyuton?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $40\\sin30^\\circ=40:2=20$ N.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$40\\sin30^\\circ=40:2=20$ N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "sirpanish kuchi va bosim kuchini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-33-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Og‘irlik $72$ N, qiyalik $30^\\circ$. Og‘irlikning qiyalikka parallel tashkil etuvchisi necha nyuton?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72\\sin30^\\circ=36$ N.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$72\\sin30^\\circ=36$ N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "sirpanish kuchi va bosim kuchini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-33-r2:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(2;3)$, $B(8;9)$, $C$ kesmada va $AC=2CB$. $C$ ning abssissasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x_C=(2+2\\cdot8):3=6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x_C=(2+2\\cdot8):3=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Kesmani berilgan nisbatda bo‘lish"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-33-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-2;1)$, $B(6;9)$, $C$ kesmada va $AC=3CB$. $C$ ning ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y_C=(1+3\\cdot9):4=7$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y_C=(1+3\\cdot9):4=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "Kesmani berilgan nisbatda bo‘lish"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-33-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$M_1(0;0)$ da $1$ kg va $M_2(6;0)$ da $2$ kg yuk bor. Og‘irlik markazining abssissasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x_C=(1\\cdot0+2\\cdot6):(1+2)=4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x_C=(1\\cdot0+2\\cdot6):(1+2)=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "massalar sistemasining og‘irlik markazi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "9f1b50d6838f9ed83853afa04b1edc82ce885298cb59523acf04dbb0bf1ed0a2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-33-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$M_1(0;0)$ da $3$ kg, $M_2(0;8)$ da $1$ kg yuk bor. Og‘irlik markazining ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y_C=(3\\cdot0+1\\cdot8):(3+1)=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y_C=(3\\cdot0+1\\cdot8):(3+1)=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 98,
+              "quote": "massalar sistemasining og‘irlik markazi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                98
+              ],
+              "page_text_sha256": [
+                "9f1b50d6838f9ed83853afa04b1edc82ce885298cb59523acf04dbb0bf1ed0a2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-33-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Og‘irlik $50$ N, qiyalik $30^\\circ$. Og‘irlikning tekislikka tik qismi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$25$ N"
+            },
+            {
+              "id": "o2",
+              "label": "$50$ N"
+            },
+            {
+              "id": "o3",
+              "label": "$25\\sqrt3$ N"
+            },
+            {
+              "id": "o4",
+              "label": "$50\\sqrt3$ N"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Parallel qism $25$ N. Tik qism $\\sqrt{50^2-25^2}=25\\sqrt3$ N.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Parallel qism $25$ N. Tik qism $\\sqrt{50^2-25^2}=25\\sqrt3$ N."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "sirpanish kuchi va bosim kuchini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            96,
+            97,
+            98
+          ],
+          "page_text_sha256": [
+            "091603d32fba8a7cac4e5e282c4fc4ec2cd7a250cb1cb5307f67296f35a8344c",
+            "54ac35c9897ca2617dc578c39dbc2b0ff485f757af3b9b5f8d2b9025486cfb9c",
+            "9f1b50d6838f9ed83853afa04b1edc82ce885298cb59523acf04dbb0bf1ed0a2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-34-r2",
+      "sequence": 34,
+      "title": "3-nazorat ishi. Xatolar ustida ishlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p099-ingliz-tili",
+          "kind": "image",
+          "src": "geometriya-8/p099-ingliz-tili.webp",
+          "width": 168,
+          "height": 121
+        }
+      ],
+      "cards": [
+        {
+          "title": "Chiziqni tekshirish",
+          "body": "Chiziq tenglamasiga berilgan har ikki nuqtani qo‘ying. Har biri tenglamani qanoatlantirishi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "nuqtalardan o‘tuvchi to‘g‘ri chiziq"
+            }
+          ],
+          "figures": [
+            "p099-ingliz-tili"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylana tenglamasini tuzish",
+          "body": "Markaz koordinatalarini o‘zgaruvchilardan ayiring. Kvadratlar yig‘indisi radiusning kvadratiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "markazi C nuqtada, radiusi R bo‘lgan aylana tenglamasini tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Dekart koordinatalari",
+          "body": "To‘g‘ri burchakli koordinatalar sistemasi Rene Dekart nomi bilan ham ataladi.",
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "Dekart koordinatalar sistemasi ham deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "cfbbe3548200fb5efedc037c5f03ab6d360c20c2c2afe96a4b8f7a7909111d1f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki nuqtadan chiziq",
+          "problem": "$A(-2;3)$ va $B(4;0)$ orqali o‘tuvchi chiziqni toping.",
+          "answer": "$x+2y-4=0$",
+          "steps": [
+            "$a(-2)+3b+c=0$ va $4a+c=0$.",
+            "$c=-4a$ va $b=2a$. $a=1$ tanlang."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "nuqtalardan o‘tuvchi to‘g‘ri chiziq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylana",
+          "problem": "Markaz $(4;9)$, radius $5$. Aylana tenglamasini yozing.",
+          "answer": "$(x-4)^2+(y-9)^2=25$",
+          "steps": [
+            "Markazni qavslarga qo‘ying.",
+            "$5^2=25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "markazi C nuqtada, radiusi R bo‘lgan aylana tenglamasini tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-34-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(-4;0)$ va $B(-4;4)$ kesmasining o‘rtasi ordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(0+4):2=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(0+4):2=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "kesma o‘rtasining koor- dinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-34-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$A(-2;0)$ va $C(2;0)$ kesmasining o‘rtasi abssissasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(-2+2):2=0$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(-2+2):2=0$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "o‘rtasining koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-34-r2:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-3;0)$ va $B(-5;4)$. $\\overrightarrow{BA}$ ning ikkinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y_A-y_B=0-4=-4$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$y_A-y_B=0-4=-4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-34-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A(-3;0)$ va $B(-5;4)$. $\\overrightarrow{BA}$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x_A-x_B=-3-(-5)=2$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x_A-x_B=-3-(-5)=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "vektorning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-34-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\vec a=(-3;1)$ va $\\vec b=(5;-6)$. $\\vec b-3\\vec a$ ning birinchi koordinatasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5-3(-3)=14$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$5-3(-3)=14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "vektorning koordina- talarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-34-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(-2;0)$ va $(-2;2)$ dan o‘tuvchi chiziq qaysi choraklarda yotadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "I va IV"
+            },
+            {
+              "id": "o2",
+              "label": "I va II"
+            },
+            {
+              "id": "o3",
+              "label": "II va III"
+            },
+            {
+              "id": "o4",
+              "label": "II va IV"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=-2$ doim manfiy. $y$ musbat yoki manfiy bo‘lishi mumkin.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$x=-2$ doim manfiy. $y$ musbat yoki manfiy bo‘lishi mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "nuqtalardan o‘tuvchi to‘g‘ri chiziq qaysi choraklarda yotadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-34-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$\\vec b=(1;2)$ va $\\vec c=(1;3)$. $\\vec b+\\vec c$ qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(2;5)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(0;-1)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(2;6)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(1;5)$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1+1=2$ va $2+3=5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1+1=2$ va $2+3=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 99,
+              "quote": "vektorlarning koordinatalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                99
+              ],
+              "page_text_sha256": [
+                "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            99,
+            100
+          ],
+          "page_text_sha256": [
+            "ccf9d579f590e884ac11dd59ed54afe0b834e33ffa2d2b9ad326e913602f1c87",
+            "cfbbe3548200fb5efedc037c5f03ab6d360c20c2c2afe96a4b8f7a7909111d1f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

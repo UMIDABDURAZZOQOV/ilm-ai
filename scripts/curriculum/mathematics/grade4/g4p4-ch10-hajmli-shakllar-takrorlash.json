@@ -1,0 +1,969 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch10",
+    "order": 10,
+    "title": "Masalalar yechish va yakuniy dars"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-18-r1",
+      "sequence": 18,
+      "title": "Hajmli shakllarga doir masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p056-toglar",
+          "kind": "image",
+          "src": "matematika-4-p4/p056-toglar.webp",
+          "width": 437,
+          "height": 248
+        },
+        {
+          "id": "p056-yoyilmalar-va-hajmli-shakllar",
+          "kind": "image",
+          "src": "matematika-4-p4/p056-yoyilmalar-va-hajmli-shakllar.webp",
+          "width": 916,
+          "height": 361
+        },
+        {
+          "id": "p056-uch-shakl-massasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p056-uch-shakl-massasi.webp",
+          "width": 903,
+          "height": 231
+        },
+        {
+          "id": "p057-toglar-balandligi-diagrammasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p057-toglar-balandligi-diagrammasi.webp",
+          "width": 882,
+          "height": 383
+        },
+        {
+          "id": "p057-toglar-va-materiklar-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p057-toglar-va-materiklar-kodi.webp",
+          "width": 566,
+          "height": 232
+        },
+        {
+          "id": "p058-piramida-yoqlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p058-piramida-yoqlari.webp",
+          "width": 908,
+          "height": 194
+        },
+        {
+          "id": "p058-bir-chiziqda-chizish",
+          "kind": "image",
+          "src": "matematika-4-p4/p058-bir-chiziqda-chizish.webp",
+          "width": 690,
+          "height": 122
+        },
+        {
+          "id": "p058-adelunga-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p058-adelunga-kodi.webp",
+          "width": 776,
+          "height": 123
+        }
+      ],
+      "cards": [
+        {
+          "title": "Shakl va yoyilma",
+          "body": "Bir guruhda hajmli shakllar bor. Boshqa guruhda ularni yasash uchun yoyilmalar bor.",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Har bir guruhdagi predmetlarni umumiy nom bilan atang."
+            }
+          ],
+          "figure": "p056-yoyilmalar-va-hajmli-shakllar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "eefa427f5bb5f5ae11b63b789c6c76f5a8858b4617f7bc4369bbabd5546d5c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Cho‘qqilar balandligi",
+          "body": "Cho‘qqilar balandligini diagrammadan o‘qing. Farqni topish uchun kichik balandlikni kattasidan ayiring.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Diagramma yordamida savollarga javob bering."
+            }
+          ],
+          "figures": [
+            "p056-toglar",
+            "p057-toglar-balandligi-diagrammasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "d85de6506728a2a0ac204a0b412edd2c17d12ed77bb647c21ebd2945b926c30d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Oltiburchakli prizmalar",
+          "problem": "240 shaklning choragi kub, oltidan biri to‘rtburchakli piramida, beshdan biri silindr. Qolganlari teng miqdorda konus va oltiburchakli prizma. Prizma nechta?",
+          "steps": [
+            "Kub $240\\div4=60$ ta. Piramida $240\\div6=40$ ta. Silindr $240\\div5=48$ ta.",
+            "$240-60-40-48=92$ ta shakl qolgan.",
+            "$92\\div2=46$ ta prizma."
+          ],
+          "answer": "46 ta",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "oltiburchakli prizmalar nechta?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "eefa427f5bb5f5ae11b63b789c6c76f5a8858b4617f7bc4369bbabd5546d5c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-18-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sariq silindrning massasi necha gramm?",
+          "figure": "p056-uch-shakl-massasi",
+          "answer": {
+            "type": "number",
+            "value": "1570"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘ng $1440+130=1570$ g.",
+            "incorrect": "Yana bir bor qarang: Avval $24\\times60=1440$."
+          },
+          "solution": [
+            "Avval $24\\times60=1440$.",
+            "So‘ng $1440+130=1570$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Har bir shaklning massasini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "eefa427f5bb5f5ae11b63b789c6c76f5a8858b4617f7bc4369bbabd5546d5c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Diagrammaga qarang. Jomolungma Akonkaguadan necha metr baland?",
+          "figure": "p057-toglar-balandligi-diagrammasi",
+          "answer": {
+            "type": "number",
+            "value": "1887"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8848-6961=1887$ metr.",
+            "incorrect": "Yana bir bor qarang: $8848-6961=1887$ metr."
+          },
+          "solution": [
+            "$8848-6961=1887$ metr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Diagramma yordamida savollarga javob bering."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "d85de6506728a2a0ac204a0b412edd2c17d12ed77bb647c21ebd2945b926c30d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-18-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kilimanjaro balandligi 5 895 metr. Ifodalarni hisoblang. Shu balandlik qaysi qit’aga mos keladi?",
+          "figure": "p057-toglar-va-materiklar-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Afrika"
+            },
+            {
+              "id": "o2",
+              "label": "Osiyo"
+            },
+            {
+              "id": "o3",
+              "label": "Yevropa"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Afrika ifodasi $789\\times12-3573=9468-3573=5895$.",
+            "incorrect": "Yana bir bor qarang: Afrika ifodasi $789\\times12-3573=9468-3573=5895$."
+          },
+          "solution": [
+            "Afrika ifodasi $789\\times12-3573=9468-3573=5895$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "ularni har bir cho‘qqining balandligi bilan taqqoslang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "d85de6506728a2a0ac204a0b412edd2c17d12ed77bb647c21ebd2945b926c30d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sayyoh 2 km yo‘lni 40 minutda chiqdi. Tushishda 400 metr ko‘proq yurdi va 30 minut sarfladi. Tushishda tezligi minutiga necha metrga ortdi?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tushishda $2400\\div30=80$ metr/minut. Farq $80-50=30$.",
+            "incorrect": "Yana bir bor qarang: Chiqishda $2000\\div40=50$ metr/minut."
+          },
+          "solution": [
+            "Chiqishda $2000\\div40=50$ metr/minut.",
+            "Tushishda $2400\\div30=80$ metr/minut. Farq $80-50=30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Sayyohning tezligi qanchaga o‘zgargan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "d85de6506728a2a0ac204a0b412edd2c17d12ed77bb647c21ebd2945b926c30d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Katakli chizmadan foydalaning. Bitta kvadrat va to‘rtta uchburchakning umumiy yuzi necha katak?",
+          "figure": "p058-piramida-yoqlari",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $36+4\\times36=180$ katak.",
+            "incorrect": "Yana bir bor qarang: Kvadrat yuzi $6\\times6=36$ katak."
+          },
+          "solution": [
+            "Kvadrat yuzi $6\\times6=36$ katak.",
+            "Bitta uchburchak $6\\times12\\div2=36$ katak.",
+            "Jami $36+4\\times36=180$ katak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "piramidalar sirtining umumiy yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "cff47ea6eb7ea87d07b82e847e597095377876b7c438547e201a0c4ccbd87a11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-18-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi shaklning chiziqlarini qalamni uzmasdan, biror chiziqdan ikki marta o‘tmay chizish mumkin?",
+          "figure": "p058-bir-chiziqda-chizish",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Silindr"
+            },
+            {
+              "id": "o2",
+              "label": "Konus"
+            },
+            {
+              "id": "o3",
+              "label": "Kub"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘ng ovalning old yarmidan chap nuqtaga qayting va orqa yarmidan o‘ng nuqtagacha yuring. Har bir chiziqdan bir marta o‘tdingiz.",
+            "incorrect": "Yana bir bor qarang: Asosning chap chetidagi nuqtadan boshlang: chap yon chiziq bo‘ylab uchiga chiqing, o‘ng yon chiziq bo‘ylab pastga tushing."
+          },
+          "solution": [
+            "Asosning chap chetidagi nuqtadan boshlang: chap yon chiziq bo‘ylab uchiga chiqing, o‘ng yon chiziq bo‘ylab pastga tushing.",
+            "So‘ng ovalning old yarmidan chap nuqtaga qayting va orqa yarmidan o‘ng nuqtagacha yuring. Har bir chiziqdan bir marta o‘tdingiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "qalamning uchini qog‘ozdan uzmagan holda chizish mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "cff47ea6eb7ea87d07b82e847e597095377876b7c438547e201a0c4ccbd87a11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-18-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Avval qavs ichidagi amallarni chapdan o‘ngga bajaring. So‘ng tashqaridagi amallarni bajaring. Har bir natijaning harfini o‘qing. Qaysi tog‘ nomi chiqadi?",
+          "figure": "p058-adelunga-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ADELUNAG"
+            },
+            {
+              "id": "o2",
+              "label": "ADLEUNGA"
+            },
+            {
+              "id": "o3",
+              "label": "ADELUNGA"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qavsdan tashqarida 18 U, 810 N, 7 G, 817 A.",
+            "incorrect": "Yana bir bor qarang: Qavslarda 70 A, 45 D, 51 E, 49 L."
+          },
+          "solution": [
+            "Qavslarda 70 A, 45 D, 51 E, 49 L.",
+            "Qavsdan tashqarida 18 U, 810 N, 7 G, 817 A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "O‘zbekistonda ikkinchi o‘rinda turuvchi tog‘ nomini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "cff47ea6eb7ea87d07b82e847e597095377876b7c438547e201a0c4ccbd87a11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-18-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "24 sayyohning uchdan birida 500 ml lik termos, qolganlarida 750 ml lik termos bor. Termoslar to‘la. Jami necha litr suv bor?",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8\\times500+16\\times750=16000$ ml. Bu 16 litr.",
+            "incorrect": "Yana bir bor qarang: $24\\div3=8$ ta kichik termos va 16 ta katta termos."
+          },
+          "solution": [
+            "$24\\div3=8$ ta kichik termos va 16 ta katta termos.",
+            "$8\\times500+16\\times750=16000$ ml. Bu 16 litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "Guruhlarning umumiy suv zaxirasi qancha?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "cff47ea6eb7ea87d07b82e847e597095377876b7c438547e201a0c4ccbd87a11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            56,
+            57,
+            58
+          ],
+          "page_text_sha256": [
+            "eefa427f5bb5f5ae11b63b789c6c76f5a8858b4617f7bc4369bbabd5546d5c3c",
+            "d85de6506728a2a0ac204a0b412edd2c17d12ed77bb647c21ebd2945b926c30d",
+            "cff47ea6eb7ea87d07b82e847e597095377876b7c438547e201a0c4ccbd87a11"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-19-r1",
+      "sequence": 19,
+      "title": "Yakuniy dars: hajmli shakllar va yuz",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p059-hajmli-shakllar-nomlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p059-hajmli-shakllar-nomlari.webp",
+          "width": 900,
+          "height": 297
+        },
+        {
+          "id": "p059-toqqiz-hajmli-shakl",
+          "kind": "image",
+          "src": "matematika-4-p4/p059-toqqiz-hajmli-shakl.webp",
+          "width": 885,
+          "height": 344
+        },
+        {
+          "id": "p060-bayramdagi-tort",
+          "kind": "image",
+          "src": "matematika-4-p4/p060-bayramdagi-tort.webp",
+          "width": 321,
+          "height": 366
+        }
+      ],
+      "cards": [
+        {
+          "title": "Hajmli shakllarni tanish",
+          "body": "Shaklning yoqlariga va asosiga qarang. Shakllarning nomlarini eslang.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Har bir shaklni uning nomi bilan tutashtiring."
+            }
+          ],
+          "figures": [
+            "p059-hajmli-shakllar-nomlari",
+            "p059-toqqiz-hajmli-shakl"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ec93bd9c39c6b6a9cc125b5edc2bafb78a83aacc77223869baedf8af191a94cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yoqlar yuzi",
+          "body": "To‘g‘ri burchakli parallelepipedning qarama-qarshi yoqlari teng. Umumiy sirtni topish uchun hamma yoqning yuzini qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "parallelepiped umumiy sirtining yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ec93bd9c39c6b6a9cc125b5edc2bafb78a83aacc77223869baedf8af191a94cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parallelepipedning sirti",
+          "problem": "Bo‘yi 6 cm, eni 8 cm, balandligi 9 cm. Sirtining yuzi qancha?",
+          "steps": [
+            "Uch xil yoqning yuzlari $6\\times8=48$, $6\\times9=54$ va $8\\times9=72$ cm².",
+            "Har biridan ikkitadan bor. $2\\times(48+54+72)=348$ cm²."
+          ],
+          "answer": "348 cm²",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Bo‘yi 6 cm, eni 8 cm, balandligi esa 9 cm"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ec93bd9c39c6b6a9cc125b5edc2bafb78a83aacc77223869baedf8af191a94cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-19-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yuqori qatordagi havorang shakl qanday nomlanadi?",
+          "figure": "p059-toqqiz-hajmli-shakl",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Silindr"
+            },
+            {
+              "id": "o2",
+              "label": "Shar"
+            },
+            {
+              "id": "o3",
+              "label": "Kub"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Havorang shaklning har bir yog‘i kvadrat.",
+            "incorrect": "Yana bir bor qarang: Havorang shaklning har bir yog‘i kvadrat."
+          },
+          "solution": [
+            "Havorang shaklning har bir yog‘i kvadrat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Har bir shaklni uning nomi bilan tutashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ec93bd9c39c6b6a9cc125b5edc2bafb78a83aacc77223869baedf8af191a94cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-19-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Pastki qatordagi qizil shakl qanday nomlanadi?",
+          "figure": "p059-toqqiz-hajmli-shakl",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Uchburchakli prizma"
+            },
+            {
+              "id": "o2",
+              "label": "Konus"
+            },
+            {
+              "id": "o3",
+              "label": "To‘rtburchakli piramida"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yon yoqlari bitta uchda tutashadi. Asosi to‘rtburchak.",
+            "incorrect": "Yana bir bor qarang: Yon yoqlari bitta uchda tutashadi. Asosi to‘rtburchak."
+          },
+          "solution": [
+            "Yon yoqlari bitta uchda tutashadi. Asosi to‘rtburchak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Har bir shaklni uning nomi bilan tutashtiring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ec93bd9c39c6b6a9cc125b5edc2bafb78a83aacc77223869baedf8af191a94cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-19-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Bo‘yi 6 cm, eni 8 cm, balandligi 9 cm bo‘lgan yashikning hajmi necha kub santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "432"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6\\times8\\times9=432$ cm³.",
+            "incorrect": "Yana bir bor qarang: $6\\times8\\times9=432$ cm³."
+          },
+          "solution": [
+            "$6\\times8\\times9=432$ cm³."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "parallelepipedning hajmini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "ec93bd9c39c6b6a9cc125b5edc2bafb78a83aacc77223869baedf8af191a94cd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-19-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bayram rasmidagi tortning har bir qavati qaysi shaklga o‘xshaydi?",
+          "figure": "p060-bayramdagi-tort",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Silindr"
+            },
+            {
+              "id": "o2",
+              "label": "Konus"
+            },
+            {
+              "id": "o3",
+              "label": "Kub"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir qavatning ustki va pastki asosi doira. Yon sirti tik va egri.",
+            "incorrect": "Yana bir bor qarang: Har bir qavatning ustki va pastki asosi doira. Yon sirti tik va egri."
+          },
+          "solution": [
+            "Har bir qavatning ustki va pastki asosi doira. Yon sirti tik va egri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Rasmdan shakli o‘zingiz bilgan hajmli shakllarga o‘xshash predmetlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "2a47b2cfd15705ae28ef3a35e9eb3a2e723a8619a49e2c63f71bdf3578492972"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "17 m² 65 dm² ga 24 m² 10 dm² ni qo‘shing. 13 m² 63 dm² ni ayiring. Javob necha kvadrat detsimetr?",
+          "answer": {
+            "type": "number",
+            "value": "2812"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1765+2410-1363=2812$ dm².",
+            "incorrect": "Yana bir bor qarang: Kvadrat detsimetrlarda 1 765, 2 410 va 1 363."
+          },
+          "solution": [
+            "Kvadrat detsimetrlarda 1 765, 2 410 va 1 363.",
+            "$1765+2410-1363=2812$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "17 m2 65 dm2 + 24 m2 10 dm2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "2a47b2cfd15705ae28ef3a35e9eb3a2e723a8619a49e2c63f71bdf3578492972"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "15 dm² 3 cm² ni 3 ga ko‘paytiring. 16 dm² 72 cm² ni 8 ga bo‘ling. Birinchi natijadan ikkinchisini ayiring. Javob necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "4300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4509-209=4300$ cm².",
+            "incorrect": "Yana bir bor qarang: $1503\\times3=4509$ cm². $1672\\div8=209$ cm²."
+          },
+          "solution": [
+            "$1503\\times3=4509$ cm². $1672\\div8=209$ cm².",
+            "$4509-209=4300$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "15 dm2 3 cm2 ■ 3 - 16 dm2 72 cm2 : 8"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "2a47b2cfd15705ae28ef3a35e9eb3a2e723a8619a49e2c63f71bdf3578492972"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "7 ha 5 a ni 4 ga ko‘paytiring. 2 ha 34 a ni 2 ga bo‘ling. Birinchi natijadan ikkinchisini ayiring. Javob necha ar?",
+          "answer": {
+            "type": "number",
+            "value": "2703"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2820-117=2703$ ar.",
+            "incorrect": "Yana bir bor qarang: $705\\times4=2820$ ar. $234\\div2=117$ ar."
+          },
+          "solution": [
+            "$705\\times4=2820$ ar. $234\\div2=117$ ar.",
+            "$2820-117=2703$ ar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "7 ha 5 a ■ 4 - 2 ha 34 a : 2"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "2a47b2cfd15705ae28ef3a35e9eb3a2e723a8619a49e2c63f71bdf3578492972"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            59,
+            60
+          ],
+          "page_text_sha256": [
+            "ec93bd9c39c6b6a9cc125b5edc2bafb78a83aacc77223869baedf8af191a94cd",
+            "2a47b2cfd15705ae28ef3a35e9eb3a2e723a8619a49e2c63f71bdf3578492972"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

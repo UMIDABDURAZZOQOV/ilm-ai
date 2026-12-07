@@ -1,0 +1,1476 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "math-uz-g1-p4",
+  "chapter": {
+    "id": "math-1-p4-ch06",
+    "order": 6,
+    "title": "Takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-1-p4-31-r2",
+      "sequence": 31,
+      "title": "Takrorlash: murakkab masalalar va kattaliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p065-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p065-1-b.webp",
+          "width": 806,
+          "height": 223
+        },
+        {
+          "id": "p065-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p065-2.webp",
+          "width": 418,
+          "height": 128
+        },
+        {
+          "id": "p065-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p065-3.webp",
+          "width": 884,
+          "height": 135
+        },
+        {
+          "id": "p066-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p066-1.webp",
+          "width": 439,
+          "height": 146
+        },
+        {
+          "id": "p066-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p066-2.webp",
+          "width": 917,
+          "height": 473
+        },
+        {
+          "id": "p066-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p066-3.webp",
+          "width": 784,
+          "height": 229
+        }
+      ],
+      "cards": [
+        {
+          "title": "Murakkab masala",
+          "body": "Murakkab masala bir necha amal bilan yechiladi.\n\nUchta tokchada 78 quti bor, birinchisida 23, ikkinchisida 34 quti. Avval ma’lum qismlarni qo‘shamiz: $23 + 34 = 57$, keyin butundan ayiramiz: $78 - 57 = 21$.",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Masalani sxema bo‘yicha yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "6d547dd7ccd90148e27ac0d12b0a314bb9d8f58162042100f561937d899b912c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p065-1",
+            "p065-2",
+            "p066-3"
+          ]
+        },
+        {
+          "title": "Kattaliklar va atamalar",
+          "body": "1 detsimetr = 10 cm. Uzunlikni chizg‘ich yoki ruletka bilan, massani tarozi bilan o‘lchaymiz.\n\nYig‘indining komponentlari — **qo‘shiluvchilar**. Ayirma **ayirish** amali bilan topiladi.",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Juftliklarni toping"
+            }
+          ],
+          "figures": [
+            "p066-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "5ba0faa78260807cb75a041a8fbacba8b151ddec7aab5c95c7cf351d558b6136"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tish pastasi",
+          "problem": "Birinchi tokchada 23 quti, ikkinchisida 34 quti tish pastasi bor. Uchta tokchada 78 quti bo‘lsa, uchinchisida nechta?",
+          "steps": [
+            "Ikki tokchada: $23 + 34 = 57$.",
+            "Uchinchisida: $78 - 57 = 21$."
+          ],
+          "answer": "21 quti",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Supermarket rastasining birinchi tokchasida 23 quti"
+            }
+          ],
+          "figure": "p065-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "6d547dd7ccd90148e27ac0d12b0a314bb9d8f58162042100f561937d899b912c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-31-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$75 - 14 = ?$",
+          "figure": "p065-3",
+          "answer": {
+            "type": "number",
+            "value": "61"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $75 - 14 = 61$.",
+            "incorrect": "Yana bir bor qarang: $75 - 14 = 61$."
+          },
+          "solution": [
+            "$75 - 14 = 61$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Hisoblang va javoblarni o'sish tartibida joylashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "6d547dd7ccd90148e27ac0d12b0a314bb9d8f58162042100f561937d899b912c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-31-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$35 + 41 = ?$",
+          "figure": "p065-3",
+          "answer": {
+            "type": "number",
+            "value": "76"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $35 + 41 = 76$.",
+            "incorrect": "Yana bir bor qarang: $35 + 41 = 76$."
+          },
+          "solution": [
+            "$35 + 41 = 76$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Hisoblang va javoblarni o'sish tartibida joylashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "6d547dd7ccd90148e27ac0d12b0a314bb9d8f58162042100f561937d899b912c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-31-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Javoblarni o‘sish tartibida joylashtirsak, qaysi so‘z hosil bo‘ladi? (I 65−40, G 10+11, G 68−34, N 75−14, I 59−13, A 35+41, E 24+34, Y 87−34)",
+          "figure": "p065-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "GIYGIENA"
+            },
+            {
+              "id": "o2",
+              "label": "IGIGYENA"
+            },
+            {
+              "id": "o3",
+              "label": "GIGIYENA"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tartib bo‘yicha: G-I-G-I-Y-E-N-A.",
+            "incorrect": "Yana bir bor qarang: Javoblar: G 21, I 25, G 34, I 46, Y 53, E 58, N 61, A 76."
+          },
+          "solution": [
+            "Javoblar: G 21, I 25, G 34, I 46, Y 53, E 58, N 61, A 76.",
+            "Tartib bo‘yicha: G-I-G-I-Y-E-N-A."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Hisoblang va javoblarni o'sish tartibida joylashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "6d547dd7ccd90148e27ac0d12b0a314bb9d8f58162042100f561937d899b912c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-31-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tokchada 19 ta sochiq bor, 8 tasi hammom uchun. Qo‘l artadiganlari nechta?",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $19 - 8 = 11$.",
+            "incorrect": "Yana bir bor qarang: $19 - 8 = 11$."
+          },
+          "solution": [
+            "$19 - 8 = 11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Tokchada 19 ta sochiq bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "6d547dd7ccd90148e27ac0d12b0a314bb9d8f58162042100f561937d899b912c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-31-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "1 detsimetr nechaga teng?",
+          "figure": "p066-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1 cm"
+            },
+            {
+              "id": "o2",
+              "label": "10 cm"
+            },
+            {
+              "id": "o3",
+              "label": "100 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\text{ dm} = 10\\text{ cm}$.",
+            "incorrect": "Yana bir bor qarang: $1\\text{ dm} = 10\\text{ cm}$."
+          },
+          "solution": [
+            "$1\\text{ dm} = 10\\text{ cm}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Juftliklarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "5ba0faa78260807cb75a041a8fbacba8b151ddec7aab5c95c7cf351d558b6136"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-31-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Massa nima bilan o‘lchanadi?",
+          "figure": "p066-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chizg‘ich bilan"
+            },
+            {
+              "id": "o2",
+              "label": "Ruletka bilan"
+            },
+            {
+              "id": "o3",
+              "label": "Tarozi bilan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Massani tarozi o‘lchaydi.",
+            "incorrect": "Yana bir bor qarang: Massani tarozi o‘lchaydi."
+          },
+          "solution": [
+            "Massani tarozi o‘lchaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Juftliklarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "5ba0faa78260807cb75a041a8fbacba8b151ddec7aab5c95c7cf351d558b6136"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-31-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qator: taroq, tish cho‘tkalari, tish pastasi, taroq, … Keyingi narsa nima?",
+          "figure": "p066-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tish pastasi"
+            },
+            {
+              "id": "o2",
+              "label": "Taroq"
+            },
+            {
+              "id": "o3",
+              "label": "Tish cho‘tkalari"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Narsalar shu tartibda takrorlanadi: taroq → cho‘tkalar → pasta.",
+            "incorrect": "Yana bir bor qarang: Narsalar shu tartibda takrorlanadi: taroq → cho‘tkalar → pasta."
+          },
+          "solution": [
+            "Narsalar shu tartibda takrorlanadi: taroq → cho‘tkalar → pasta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Narsalarning qatorini o‘ng va chap tomon"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "5ba0faa78260807cb75a041a8fbacba8b151ddec7aab5c95c7cf351d558b6136"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            65,
+            66
+          ],
+          "page_text_sha256": [
+            "6d547dd7ccd90148e27ac0d12b0a314bb9d8f58162042100f561937d899b912c",
+            "5ba0faa78260807cb75a041a8fbacba8b151ddec7aab5c95c7cf351d558b6136"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-32-r2",
+      "sequence": 32,
+      "title": "Takrorlash: qismlar, butun va harfiy ifodalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p067-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p067-1-b.webp",
+          "width": 822,
+          "height": 228
+        },
+        {
+          "id": "p067-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p067-2.webp",
+          "width": 435,
+          "height": 451
+        },
+        {
+          "id": "p067-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p067-3.webp",
+          "width": 584,
+          "height": 73
+        },
+        {
+          "id": "p068-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p068-1.webp",
+          "width": 301,
+          "height": 290
+        },
+        {
+          "id": "p068-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p068-2.webp",
+          "width": 879,
+          "height": 262
+        },
+        {
+          "id": "p068-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p068-3.webp",
+          "width": 917,
+          "height": 235
+        }
+      ],
+      "cards": [
+        {
+          "title": "Qism va butun",
+          "body": "Butun noma’lum bo‘lsa — qismlarni qo‘shamiz. Qism noma’lum bo‘lsa — butundan ma’lum qismni ayiramiz.\n\n27 o‘quvchidan 16 tasi somsa yedi: $16 + x = 27$, $x = 27 - 16 = 11$.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Masalaga tenglama"
+            }
+          ],
+          "figures": [
+            "p067-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "5179bb216708148394320351ce493fdcf9f38b5d0b5c9a7eae1932bf2c22f97f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ifodalarni o‘qiymiz",
+          "body": "$a - (d + c)$ — sondan yig‘indini ayirish.\n\n$b + (r + s)$ — songa yig‘indini qo‘shish.\n\n$(k - m) - l$ — sonni ayirmadan ayirish. $(f + l) + t$ — sonni yig‘indiga qo‘shish. $k - (v - x)$ — sondan ayirmani ayirish.",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Ifoda bilan uning yozuvni tutashtiring"
+            }
+          ],
+          "figures": [
+            "p068-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "4d93a9b1b1e1653a5666d309089f766707adb3fd5c478d47051cff6076b49fd1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yashiringan so‘z",
+          "problem": "T 32+23, L 89−38, O 22+73, R 58−21, A 34+30, A 22+24, D 89−13. Javoblarni kamayish tartibida qo‘ying va so‘zni toping.",
+          "steps": [
+            "Javoblar: T 55, L 51, O 95, R 37, A 64, A 46, D 76.",
+            "Kamayish tartibida: 95, 76, 64, 55, 51, 46, 37.",
+            "Harflar: O-D-A-T-L-A-R."
+          ],
+          "answer": "ODATLAR",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Javoblarni kamayish"
+            }
+          ],
+          "figure": "p067-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "5179bb216708148394320351ce493fdcf9f38b5d0b5c9a7eae1932bf2c22f97f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-32-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sinfda 27 nafar o‘quvchi, 16 nafari somsa yedi. Necha nafari somsa yemagan?",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 27 - 16 = 11$.",
+            "incorrect": "Yana bir bor qarang: $16 + x = 27$."
+          },
+          "solution": [
+            "$16 + x = 27$.",
+            "$x = 27 - 16 = 11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Sinfda 27 nafar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "5179bb216708148394320351ce493fdcf9f38b5d0b5c9a7eae1932bf2c22f97f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-32-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$89 - 38 = ?$",
+          "figure": "p067-2",
+          "answer": {
+            "type": "number",
+            "value": "51"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $89 - 38 = 51$.",
+            "incorrect": "Yana bir bor qarang: $89 - 38 = 51$."
+          },
+          "solution": [
+            "$89 - 38 = 51$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Javoblarni kamayish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "5179bb216708148394320351ce493fdcf9f38b5d0b5c9a7eae1932bf2c22f97f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-32-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$22 + 73 = ?$",
+          "figure": "p067-2",
+          "answer": {
+            "type": "number",
+            "value": "95"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22 + 73 = 95$.",
+            "incorrect": "Yana bir bor qarang: $22 + 73 = 95$."
+          },
+          "solution": [
+            "$22 + 73 = 95$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Javoblarni kamayish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "5179bb216708148394320351ce493fdcf9f38b5d0b5c9a7eae1932bf2c22f97f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-32-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(28 + 10) + 20 = ?$ (litr)",
+          "figure": "p068-2",
+          "answer": {
+            "type": "number",
+            "value": "58"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $38 + 20 = 58$.",
+            "incorrect": "Yana bir bor qarang: $28 + 10 = 38$."
+          },
+          "solution": [
+            "$28 + 10 = 38$.",
+            "$38 + 20 = 58$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Sonni yig'indiga qo'shish"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "4d93a9b1b1e1653a5666d309089f766707adb3fd5c478d47051cff6076b49fd1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-32-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$99 - (45 + 32) = ?$",
+          "figure": "p068-2",
+          "answer": {
+            "type": "number",
+            "value": "22"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $99 - 77 = 22$.",
+            "incorrect": "Yana bir bor qarang: $45 + 32 = 77$."
+          },
+          "solution": [
+            "$45 + 32 = 77$.",
+            "$99 - 77 = 22$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Ifoda bilan uning yozuvni tutashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "4d93a9b1b1e1653a5666d309089f766707adb3fd5c478d47051cff6076b49fd1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-32-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$54 + (24 - 12) = ?$",
+          "figure": "p068-2",
+          "answer": {
+            "type": "number",
+            "value": "66"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $54 + 12 = 66$.",
+            "incorrect": "Yana bir bor qarang: $24 - 12 = 12$."
+          },
+          "solution": [
+            "$24 - 12 = 12$.",
+            "$54 + 12 = 66$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Ifoda bilan uning yozuvni tutashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "4d93a9b1b1e1653a5666d309089f766707adb3fd5c478d47051cff6076b49fd1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-32-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$a - (d + c)$ qanday o‘qiladi?",
+          "figure": "p068-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Sondan yig‘indini ayirish"
+            },
+            {
+              "id": "o2",
+              "label": "Songa yig‘indini qo‘shish"
+            },
+            {
+              "id": "o3",
+              "label": "Sondan ayirmani ayirish"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a$ sonidan $(d + c)$ yig‘indi ayirilyapti.",
+            "incorrect": "Yana bir bor qarang: $a$ sonidan $(d + c)$ yig‘indi ayirilyapti."
+          },
+          "solution": [
+            "$a$ sonidan $(d + c)$ yig‘indi ayirilyapti."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Ifoda bilan uning yozuvni tutashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "4d93a9b1b1e1653a5666d309089f766707adb3fd5c478d47051cff6076b49fd1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-32-r2:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Zanjirni davom ettiring: A D F H J L N …",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O"
+            },
+            {
+              "id": "o2",
+              "label": "Q"
+            },
+            {
+              "id": "o3",
+              "label": "P"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! D dan boshlab har safar bitta harf tashlab ketiladi: N dan keyin O tashlanadi — P.",
+            "incorrect": "Yana bir bor qarang: D dan boshlab har safar bitta harf tashlab ketiladi: N dan keyin O tashlanadi — P."
+          },
+          "solution": [
+            "D dan boshlab har safar bitta harf tashlab ketiladi: N dan keyin O tashlanadi — P."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Qonuniyatni toping va zanjirni davom ettiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "4d93a9b1b1e1653a5666d309089f766707adb3fd5c478d47051cff6076b49fd1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            67,
+            68
+          ],
+          "page_text_sha256": [
+            "5179bb216708148394320351ce493fdcf9f38b5d0b5c9a7eae1932bf2c22f97f",
+            "4d93a9b1b1e1653a5666d309089f766707adb3fd5c478d47051cff6076b49fd1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-33-r2",
+      "sequence": 33,
+      "title": "Takrorlash: kesma qismlari va tenglamalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p069-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p069-1-b.webp",
+          "width": 800,
+          "height": 229
+        },
+        {
+          "id": "p069-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p069-2.webp",
+          "width": 956,
+          "height": 234
+        },
+        {
+          "id": "p069-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p069-3.webp",
+          "width": 445,
+          "height": 151
+        },
+        {
+          "id": "p070-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p070-2.webp",
+          "width": 939,
+          "height": 145
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kesma va uning qismlari",
+          "body": "$AB$ kesmada $C$ va $D$ nuqtalar bo‘lsa, kesmalar: $AC, AD, AB, CD, CB, DB$ — jami 6 ta.\n\n$AB$ ni qismlar yig‘indisi qilib yozamiz: $AB = AC + CB = AD + DB = AC + CD + DB$.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "AB kesma С va D nuqtalar bilan qismlarga"
+            }
+          ],
+          "figures": [
+            "p069-1",
+            "p069-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "537fd6c7de50e0163f237926dc34a8c895200732fe7efafe18a2b8cd37529dbf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘zingizni tekshiring",
+          "body": "Qo‘shish bilan **butunni** topishga doir masalalar yechiladi. Ayirish komponenti — **kamayuvchi**. Hajm **litr** bilan o‘lchanadi.\n\n$x + 5 = 20$ ning yechimi: $x = 20 - 5$. $x - 5 = 10$ da $x$ **qo‘shish** bilan topiladi.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "tenglamaning yechimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "8db71079e1e4a6fd87b42bc0698b63dc11f3881aff9fe8d1162cd265468c9bfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yashiringan so‘z",
+          "problem": "Jadvaldagi ifodalarni hisoblang, faqat juft javoblarni o‘sish tartibida joylashtiring.",
+          "steps": [
+            "Juft javoblar: S 22, A 48, Y 54, O 60, H 76, A 88, T 98.",
+            "Toq javoblar (D 21, K 19, Q 63, J 17, B 11) olinmaydi.",
+            "So‘z: S-A-Y-O-H-A-T."
+          ],
+          "answer": "SAYOHAT",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Juft sonlarni o'sish tartibida joylashtiring"
+            }
+          ],
+          "figure": "p069-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "537fd6c7de50e0163f237926dc34a8c895200732fe7efafe18a2b8cd37529dbf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-33-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(12 + 57) - 21 = ?$",
+          "figure": "p069-2",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $69 - 21 = 48$.",
+            "incorrect": "Yana bir bor qarang: $12 + 57 = 69$."
+          },
+          "solution": [
+            "$12 + 57 = 69$.",
+            "$69 - 21 = 48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Juft sonlarni o'sish tartibida joylashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "537fd6c7de50e0163f237926dc34a8c895200732fe7efafe18a2b8cd37529dbf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-33-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$54 + (99 - 77) = ?$",
+          "figure": "p069-2",
+          "answer": {
+            "type": "number",
+            "value": "76"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $54 + 22 = 76$.",
+            "incorrect": "Yana bir bor qarang: $99 - 77 = 22$."
+          },
+          "solution": [
+            "$99 - 77 = 22$.",
+            "$54 + 22 = 76$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Juft sonlarni o'sish tartibida joylashtiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "537fd6c7de50e0163f237926dc34a8c895200732fe7efafe18a2b8cd37529dbf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-33-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Dam olish maskaniga 20 kishi keldi, hozir 56 kishi. Dastlab necha kishi bo‘lgan?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x = 56 - 20 = 36$.",
+            "incorrect": "Yana bir bor qarang: $x + 20 = 56$."
+          },
+          "solution": [
+            "$x + 20 = 56$.",
+            "$x = 56 - 20 = 36$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Dam olish maskaniga 20 kishi keldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "537fd6c7de50e0163f237926dc34a8c895200732fe7efafe18a2b8cd37529dbf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-33-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ kesma $C$ va $D$ nuqtalar bilan qismlarga bo‘lingan. Nechta kesma hosil bo‘ldi?",
+          "figure": "p069-3",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AC, AD, AB, CD, CB, DB$ — 6 ta.",
+            "incorrect": "Yana bir bor qarang: $AC, AD, AB, CD, CB, DB$ — 6 ta."
+          },
+          "solution": [
+            "$AC, AD, AB, CD, CB, DB$ — 6 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Nechta kesma hosil bo'ldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "537fd6c7de50e0163f237926dc34a8c895200732fe7efafe18a2b8cd37529dbf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-33-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ayirish komponenti qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kamayuvchi"
+            },
+            {
+              "id": "o2",
+              "label": "Yig‘indi"
+            },
+            {
+              "id": "o3",
+              "label": "Qo‘shiluvchi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayirish komponentlari: kamayuvchi va ayriluvchi.",
+            "incorrect": "Yana bir bor qarang: Ayirish komponentlari: kamayuvchi va ayriluvchi."
+          },
+          "solution": [
+            "Ayirish komponentlari: kamayuvchi va ayriluvchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Ayirish komponenti"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "8db71079e1e4a6fd87b42bc0698b63dc11f3881aff9fe8d1162cd265468c9bfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-33-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$x + 5 = 20$ tenglamaning yechimi:",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x = 20 + 5$"
+            },
+            {
+              "id": "o2",
+              "label": "$20 = x - 5$"
+            },
+            {
+              "id": "o3",
+              "label": "$x = 20 - 5$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Noma’lum qo‘shiluvchi: yig‘indidan ma’lum qo‘shiluvchi ayiriladi.",
+            "incorrect": "Yana bir bor qarang: Noma’lum qo‘shiluvchi: yig‘indidan ma’lum qo‘shiluvchi ayiriladi."
+          },
+          "solution": [
+            "Noma’lum qo‘shiluvchi: yig‘indidan ma’lum qo‘shiluvchi ayiriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "tenglamaning yechimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "8db71079e1e4a6fd87b42bc0698b63dc11f3881aff9fe8d1162cd265468c9bfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-33-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$x - 5 = 10$ tenglamada $x$ qanday amal bilan topiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ayirish bilan"
+            },
+            {
+              "id": "o2",
+              "label": "Qo‘shish bilan"
+            },
+            {
+              "id": "o3",
+              "label": "Taqqoslash bilan"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Noma’lum kamayuvchi: $x = 10 + 5$.",
+            "incorrect": "Yana bir bor qarang: Noma’lum kamayuvchi: $x = 10 + 5$."
+          },
+          "solution": [
+            "Noma’lum kamayuvchi: $x = 10 + 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "tenglamada x qanday amal bilan topiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "8db71079e1e4a6fd87b42bc0698b63dc11f3881aff9fe8d1162cd265468c9bfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-33-r2:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Zanjir: to‘q sariq doira, ko‘k uchburchak, yashil doira, to‘q sariq uchburchak, ko‘k doira, … Keyingisi?",
+          "figure": "p070-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yashil doira"
+            },
+            {
+              "id": "o2",
+              "label": "Ko‘k uchburchak"
+            },
+            {
+              "id": "o3",
+              "label": "Yashil uchburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ranglar takrorlanadi: to‘q sariq, ko‘k, yashil.",
+            "incorrect": "Yana bir bor qarang: Shakllar navbatma-navbat: doira, uchburchak."
+          },
+          "solution": [
+            "Shakllar navbatma-navbat: doira, uchburchak.",
+            "Ranglar takrorlanadi: to‘q sariq, ko‘k, yashil."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Qonuniyatni aniqlang va zanjirni davom ettiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "8db71079e1e4a6fd87b42bc0698b63dc11f3881aff9fe8d1162cd265468c9bfb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            69,
+            70
+          ],
+          "page_text_sha256": [
+            "537fd6c7de50e0163f237926dc34a8c895200732fe7efafe18a2b8cd37529dbf",
+            "8db71079e1e4a6fd87b42bc0698b63dc11f3881aff9fe8d1162cd265468c9bfb"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

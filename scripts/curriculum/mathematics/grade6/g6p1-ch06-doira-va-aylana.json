@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-6-p1-24-r1",
+      "key": "math-6-p1-24-r2",
       "sequence": 24,
       "title": "Doira va aylana elementlari",
       "xp_reward": 20,
@@ -87,13 +87,145 @@
               "radius": 4
             }
           ]
+        },
+        {
+          "id": "p131-pi-taxtasi",
+          "kind": "image",
+          "src": "matematika-6-p1/p131-pi-taxtasi.webp",
+          "width": 973,
+          "height": 398
+        },
+        {
+          "id": "p131-devor-soati",
+          "kind": "image",
+          "src": "matematika-6-p1/p131-devor-soati.webp",
+          "width": 371,
+          "height": 374
+        },
+        {
+          "id": "p132-yarim-doira-buklash",
+          "kind": "image",
+          "src": "matematika-6-p1/p132-yarim-doira-buklash.webp",
+          "width": 1080,
+          "height": 383
+        },
+        {
+          "id": "p132-chorak-doira-buklash",
+          "kind": "image",
+          "src": "matematika-6-p1/p132-chorak-doira-buklash.webp",
+          "width": 1456,
+          "height": 365
+        },
+        {
+          "id": "p132-aylana-yoy-kesma",
+          "kind": "image",
+          "src": "matematika-6-p1/p132-aylana-yoy-kesma.webp",
+          "width": 1373,
+          "height": 395
+        },
+        {
+          "id": "p133-doira-elementlari",
+          "kind": "image",
+          "src": "matematika-6-p1/p133-doira-elementlari.webp",
+          "width": 1297,
+          "height": 600
+        },
+        {
+          "id": "p134-doira-pqrstu",
+          "kind": "image",
+          "src": "matematika-6-p1/p134-doira-pqrstu.webp",
+          "width": 499,
+          "height": 456
+        },
+        {
+          "id": "p134-igna-qalam-ip",
+          "kind": "image",
+          "src": "matematika-6-p1/p134-igna-qalam-ip.webp",
+          "width": 395,
+          "height": 249
+        },
+        {
+          "id": "p135-namuna-radiuslar",
+          "kind": "image",
+          "src": "matematika-6-p1/p135-namuna-radiuslar.webp",
+          "width": 710,
+          "height": 328
+        },
+        {
+          "id": "p135-namuna-uch-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p135-namuna-uch-doira.webp",
+          "width": 1025,
+          "height": 392
+        },
+        {
+          "id": "p136-doira-radius-4cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p136-doira-radius-4cm.webp",
+          "width": 422,
+          "height": 389
+        },
+        {
+          "id": "p136-doira-diametr-15m",
+          "kind": "image",
+          "src": "matematika-6-p1/p136-doira-diametr-15m.webp",
+          "width": 499,
+          "height": 524
+        },
+        {
+          "id": "p136-doira-32cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p136-doira-32cm.webp",
+          "width": 371,
+          "height": 380
+        },
+        {
+          "id": "p136-gildirak-h",
+          "kind": "image",
+          "src": "matematika-6-p1/p136-gildirak-h.webp",
+          "width": 512,
+          "height": 365
+        },
+        {
+          "id": "p137-diametrlar-ab-cd",
+          "kind": "image",
+          "src": "matematika-6-p1/p137-diametrlar-ab-cd.webp",
+          "width": 319,
+          "height": 353
+        },
+        {
+          "id": "p137-radiuslar-oa-ob",
+          "kind": "image",
+          "src": "matematika-6-p1/p137-radiuslar-oa-ob.webp",
+          "width": 331,
+          "height": 350
+        },
+        {
+          "id": "p137-doira-6cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p137-doira-6cm.webp",
+          "width": 331,
+          "height": 318
+        },
+        {
+          "id": "p137-doira-24cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p137-doira-24cm.webp",
+          "width": 340,
+          "height": 318
+        },
+        {
+          "id": "p137-radius-diametr-jadval",
+          "kind": "image",
+          "src": "matematika-6-p1/p137-radius-diametr-jadval.webp",
+          "width": 1192,
+          "height": 533
         }
       ],
       "cards": [
         {
           "title": "Eslang. Doira va uning chegarasi",
           "body": "Doirani o‘rab turgan egri chiziq aylana deyiladi. Yarim doira chegarasida yarim aylana yoyi va kesma bor.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 132,
@@ -113,12 +245,19 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p131-pi-taxtasi",
+            "p131-devor-soati",
+            "p132-yarim-doira-buklash",
+            "p132-chorak-doira-buklash",
+            "p132-aylana-yoy-kesma"
           ]
         },
         {
           "title": "Radius",
           "body": "Markazdan aylana ustidagi nuqtagacha chizilgan kesma radius deyiladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 133,
@@ -138,12 +277,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p133-doira-elementlari"
           ]
         },
         {
           "title": "Diametr",
           "body": "Diametr aylana ustidagi ikkita nuqtani tutashtiradi va markazdan o‘tadi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 133,
@@ -163,6 +305,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p134-doira-pqrstu",
+            "p134-igna-qalam-ip"
           ]
         },
         {
@@ -187,6 +334,14 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p135-namuna-radiuslar",
+            "p135-namuna-uch-doira",
+            "p136-doira-32cm",
+            "p136-gildirak-h",
+            "p137-doira-6cm",
+            "p137-doira-24cm"
           ]
         }
       ],
@@ -204,7 +359,6 @@
               "quote": "Radius = 4 cm Diametr = 2 × 4 = 8 cm"
             }
           ],
-          "figure": "f2",
           "source_refs": [
             {
               "book_id": "math-uz-g6-p1",
@@ -218,6 +372,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p136-doira-radius-4cm"
           ]
         },
         {
@@ -246,12 +404,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p136-doira-diametr-15m"
         }
       ],
       "assessments": [
         {
-          "key": "math-6-p1-24-r1:q1",
+          "key": "math-6-p1-24-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "$O$ markazdan o‘tib, aylananing ikki nuqtasini tutashtiruvchi $AB$ kesma nima deb ataladi?",
@@ -301,7 +460,7 @@
           ]
         },
         {
-          "key": "math-6-p1-24-r1:q2",
+          "key": "math-6-p1-24-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$W$ doiraning radiusi 13 cm. Diametri necha santimetr?",
@@ -335,10 +494,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p137-radius-diametr-jadval"
         },
         {
-          "key": "math-6-p1-24-r1:q3",
+          "key": "math-6-p1-24-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "$X$ doiraning diametri 13 cm. Radiusi necha santimetr?",
@@ -375,7 +535,7 @@
           ]
         },
         {
-          "key": "math-6-p1-24-r1:q4",
+          "key": "math-6-p1-24-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "$Y$ doiraning diametri 38 cm. Radiusi necha santimetr?",
@@ -412,7 +572,7 @@
           ]
         },
         {
-          "key": "math-6-p1-24-r1:q5",
+          "key": "math-6-p1-24-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "$Z$ doiraning radiusi 22 cm. Diametri necha santimetr?",
@@ -449,7 +609,7 @@
           ]
         },
         {
-          "key": "math-6-p1-24-r1:q6",
+          "key": "math-6-p1-24-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "$AB$ va $CD$ bitta doiraning diametrlari. $AB$ 18 cm bo‘lsa, $CD$ necha santimetr?",
@@ -483,10 +643,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p137-diametrlar-ab-cd"
         },
         {
-          "key": "math-6-p1-24-r1:q7",
+          "key": "math-6-p1-24-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "$OA$ va $OB$ bitta doiraning radiuslari. $OA$ 7 cm bo‘lsa, $OB$ necha santimetr?",
@@ -520,7 +681,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p137-radiuslar-oa-ob"
         }
       ],
       "source_refs": [
@@ -545,7 +707,7 @@
       ]
     },
     {
-      "key": "math-6-p1-25-r1",
+      "key": "math-6-p1-25-r2",
       "sequence": 25,
       "title": "Aylananing uzunligi",
       "xp_reward": 20,
@@ -588,6 +750,132 @@
               "radius": 3.5
             }
           ]
+        },
+        {
+          "id": "p138-olchov-tasmasi",
+          "kind": "image",
+          "src": "matematika-6-p1/p138-olchov-tasmasi.webp",
+          "width": 475,
+          "height": 206
+        },
+        {
+          "id": "p138-velosiped-rul-tanga",
+          "kind": "image",
+          "src": "matematika-6-p1/p138-velosiped-rul-tanga.webp",
+          "width": 1089,
+          "height": 414
+        },
+        {
+          "id": "p139-disk-tasmada",
+          "kind": "image",
+          "src": "matematika-6-p1/p139-disk-tasmada.webp",
+          "width": 1330,
+          "height": 273
+        },
+        {
+          "id": "p139-disk-aylantirish",
+          "kind": "image",
+          "src": "matematika-6-p1/p139-disk-aylantirish.webp",
+          "width": 1370,
+          "height": 233
+        },
+        {
+          "id": "p139-ip-tasmada",
+          "kind": "image",
+          "src": "matematika-6-p1/p139-ip-tasmada.webp",
+          "width": 486,
+          "height": 141
+        },
+        {
+          "id": "p140-uchburchakli-chizgich-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p140-uchburchakli-chizgich-doira.webp",
+          "width": 487,
+          "height": 309
+        },
+        {
+          "id": "p141-doira-d-r",
+          "kind": "image",
+          "src": "matematika-6-p1/p141-doira-d-r.webp",
+          "width": 316,
+          "height": 328
+        },
+        {
+          "id": "p141-doira-21cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p141-doira-21cm.webp",
+          "width": 361,
+          "height": 349
+        },
+        {
+          "id": "p141-doira-7m",
+          "kind": "image",
+          "src": "matematika-6-p1/p141-doira-7m.webp",
+          "width": 364,
+          "height": 343
+        },
+        {
+          "id": "p142-idish-13cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p142-idish-13cm.webp",
+          "width": 300,
+          "height": 288
+        },
+        {
+          "id": "p142-doira-10cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p142-doira-10cm.webp",
+          "width": 313,
+          "height": 297
+        },
+        {
+          "id": "p142-likopchalar-ip",
+          "kind": "image",
+          "src": "matematika-6-p1/p142-likopchalar-ip.webp",
+          "width": 444,
+          "height": 173
+        },
+        {
+          "id": "p143-velosiped-gildiragi",
+          "kind": "image",
+          "src": "matematika-6-p1/p143-velosiped-gildiragi.webp",
+          "width": 392,
+          "height": 389
+        },
+        {
+          "id": "p143-devor-soati-yashil",
+          "kind": "image",
+          "src": "matematika-6-p1/p143-devor-soati-yashil.webp",
+          "width": 246,
+          "height": 246
+        },
+        {
+          "id": "p143-pitsa",
+          "kind": "image",
+          "src": "matematika-6-p1/p143-pitsa.webp",
+          "width": 413,
+          "height": 395
+        },
+        {
+          "id": "p143-dart-nishon",
+          "kind": "image",
+          "src": "matematika-6-p1/p143-dart-nishon.webp",
+          "width": 471,
+          "height": 469
+        },
+        {
+          "id": "p143-doira-28cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p143-doira-28cm.webp",
+          "width": 304,
+          "height": 297
+        },
+        {
+          "id": "p143-doira-12cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p143-doira-12cm.webp",
+          "width": 300,
+          "height": 307
         }
       ],
       "cards": [
@@ -613,12 +901,18 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p138-olchov-tasmasi",
+            "p138-velosiped-rul-tanga",
+            "p139-disk-tasmada",
+            "p139-disk-aylantirish",
+            "p139-ip-tasmada"
           ]
         },
         {
           "title": "Pi soni",
           "body": "Aylana uzunligini diametrga bo‘lganda $\\pi$ soni chiqadi. Masalada berilgan taqribiy qiymatdan foydalaning.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 141,
@@ -638,6 +932,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p140-uchburchakli-chizgich-doira",
+            "p141-doira-d-r"
           ]
         },
         {
@@ -662,6 +961,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p141-doira-21cm",
+            "p141-doira-7m",
+            "p142-doira-10cm",
+            "p142-likopchalar-ip"
           ]
         }
       ],
@@ -727,7 +1032,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p1-25-r1:q1",
+          "key": "math-6-p1-25-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Aylana uzunligini toping. Radiusi 40 cm. $\\pi = 3{,}14$. Javobni santimetrda yozing.",
@@ -775,10 +1080,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p143-velosiped-gildiragi"
         },
         {
-          "key": "math-6-p1-25-r1:q2",
+          "key": "math-6-p1-25-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Aylana uzunligini toping. Diametri 20,5 cm. $\\pi = 3{,}14$. Javobni santimetrda yozing.",
@@ -812,10 +1118,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p143-devor-soati-yashil"
         },
         {
-          "key": "math-6-p1-25-r1:q3",
+          "key": "math-6-p1-25-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aylana uzunligini toping. Diametri 35 cm. $\\pi = \\frac{22}{7}$. Javobni santimetrda yozing.",
@@ -849,10 +1156,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p143-pitsa"
         },
         {
-          "key": "math-6-p1-25-r1:q4",
+          "key": "math-6-p1-25-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aylana uzunligini toping. Radiusi 21 cm. $\\pi = \\frac{22}{7}$. Javobni santimetrda yozing.",
@@ -887,10 +1195,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p143-dart-nishon"
         },
         {
-          "key": "math-6-p1-25-r1:q5",
+          "key": "math-6-p1-25-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aylana uzunligini toping. Idish diametri 13 cm. $\\pi = 3{,}14$. Javobni santimetrda yozing.",
@@ -924,10 +1233,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p142-idish-13cm"
         },
         {
-          "key": "math-6-p1-25-r1:q6",
+          "key": "math-6-p1-25-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aylana uzunligini toping. Diametri 28 cm. $\\pi = \\frac{22}{7}$. Javobni santimetrda yozing.",
@@ -962,10 +1272,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p143-doira-28cm"
         },
         {
-          "key": "math-6-p1-25-r1:q7",
+          "key": "math-6-p1-25-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aylana uzunligini toping. Radiusi 12 cm. $\\pi = 3{,}14$. Javobni santimetrda yozing.",
@@ -1001,7 +1312,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p143-doira-12cm"
         }
       ],
       "source_refs": [
@@ -1026,7 +1338,7 @@
       ]
     },
     {
-      "key": "math-6-p1-26-r1",
+      "key": "math-6-p1-26-r2",
       "sequence": 26,
       "title": "Yarim va chorak doira perimetri",
       "xp_reward": 20,
@@ -1046,13 +1358,131 @@
           "parts": 4,
           "shaded": 1,
           "caption": "Bo‘yalgan chorak doiraning chegarasida yoy va ikki radius bor"
+        },
+        {
+          "id": "p144-yarim-doira-10cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p144-yarim-doira-10cm.webp",
+          "width": 414,
+          "height": 258
+        },
+        {
+          "id": "p144-chorak-doira-5cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p144-chorak-doira-5cm.webp",
+          "width": 309,
+          "height": 263
+        },
+        {
+          "id": "p145-chorak-doira-7cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p145-chorak-doira-7cm.webp",
+          "width": 301,
+          "height": 267
+        },
+        {
+          "id": "p145-uchdan-tort-doira-14cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p145-uchdan-tort-doira-14cm.webp",
+          "width": 331,
+          "height": 322
+        },
+        {
+          "id": "p145-yarim-chorak-8cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p145-yarim-chorak-8cm.webp",
+          "width": 331,
+          "height": 352
+        },
+        {
+          "id": "p146-katta-kichik-yarim-aylanalar",
+          "kind": "image",
+          "src": "matematika-6-p1/p146-katta-kichik-yarim-aylanalar.webp",
+          "width": 585,
+          "height": 393
+        },
+        {
+          "id": "p146-ikki-chorak-doira-a-shakl",
+          "kind": "image",
+          "src": "matematika-6-p1/p146-ikki-chorak-doira-a-shakl.webp",
+          "width": 921,
+          "height": 297
+        },
+        {
+          "id": "p147-ikki-yarim-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p147-ikki-yarim-doira.webp",
+          "width": 582,
+          "height": 266
+        },
+        {
+          "id": "p147-ikki-chorak-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p147-ikki-chorak-doira.webp",
+          "width": 401,
+          "height": 389
+        },
+        {
+          "id": "p147-yarim-doira-35cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p147-yarim-doira-35cm.webp",
+          "width": 526,
+          "height": 331
+        },
+        {
+          "id": "p147-yarim-doira-22m",
+          "kind": "image",
+          "src": "matematika-6-p1/p147-yarim-doira-22m.webp",
+          "width": 514,
+          "height": 331
+        },
+        {
+          "id": "p147-chorak-doira-14m",
+          "kind": "image",
+          "src": "matematika-6-p1/p147-chorak-doira-14m.webp",
+          "width": 221,
+          "height": 266
+        },
+        {
+          "id": "p147-chorak-doira-5-5cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p147-chorak-doira-5-5cm.webp",
+          "width": 233,
+          "height": 266
+        },
+        {
+          "id": "p148-shakl-a-7cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p148-shakl-a-7cm.webp",
+          "width": 457,
+          "height": 310
+        },
+        {
+          "id": "p148-shakl-b-28cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p148-shakl-b-28cm.webp",
+          "width": 582,
+          "height": 417
+        },
+        {
+          "id": "p148-shakl-c-21cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p148-shakl-c-21cm.webp",
+          "width": 539,
+          "height": 275
+        },
+        {
+          "id": "p148-shakl-d-14cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p148-shakl-d-14cm.webp",
+          "width": 267,
+          "height": 266
         }
       ],
       "cards": [
         {
           "title": "Yarim doiraning chegarasi",
           "body": "Aylana uzunligining yarmini oling va diametrni qo‘shing.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 144,
@@ -1072,12 +1502,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p144-yarim-doira-10cm"
           ]
         },
         {
           "title": "Chorak doiraning chegarasi",
           "body": "Aylana uzunligining to‘rtdan biriga ikkita radius uzunligini qo‘shing.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 144,
@@ -1097,6 +1530,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p144-chorak-doira-5cm"
           ]
         },
         {
@@ -1121,6 +1558,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p145-yarim-chorak-8cm",
+            "p146-ikki-chorak-doira-a-shakl",
+            "p147-ikki-yarim-doira",
+            "p147-ikki-chorak-doira",
+            "p148-shakl-a-7cm",
+            "p148-shakl-b-28cm",
+            "p148-shakl-c-21cm",
+            "p148-shakl-d-14cm"
           ]
         }
       ],
@@ -1169,7 +1616,6 @@
               "quote": "Chorak doira aylanasining perimetri = 11 + 7 + 7 = 11 + 14 = 25 cm"
             }
           ],
-          "figure": "f2",
           "source_refs": [
             {
               "book_id": "math-uz-g6-p1",
@@ -1183,12 +1629,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p145-chorak-doira-7cm"
           ]
         }
       ],
       "assessments": [
         {
-          "key": "math-6-p1-26-r1:q1",
+          "key": "math-6-p1-26-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Yarim doira perimetrini toping. Diametri 35 cm. $\\pi = \\frac{22}{7}$. Javobni santimetrda yozing.",
@@ -1236,10 +1686,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p147-yarim-doira-35cm"
         },
         {
-          "key": "math-6-p1-26-r1:q2",
+          "key": "math-6-p1-26-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Yarim doira perimetrini toping. Radiusi 22 m. $\\pi = 3{,}14$. Javobni metrda yozing.",
@@ -1275,10 +1726,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p147-yarim-doira-22m"
         },
         {
-          "key": "math-6-p1-26-r1:q3",
+          "key": "math-6-p1-26-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chorak doiraning perimetrini toping. Radiusi 14 m. $\\pi = \\frac{22}{7}$. Javobni metrda yozing.",
@@ -1313,10 +1765,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p147-chorak-doira-14m"
         },
         {
-          "key": "math-6-p1-26-r1:q4",
+          "key": "math-6-p1-26-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chorak doiraning perimetrini toping va yuzdan birgacha yaxlitlang. Radiusi 5,5 cm. $\\pi = 3{,}14$. Javobni santimetrda yozing.",
@@ -1352,10 +1805,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p147-chorak-doira-5-5cm"
         },
         {
-          "key": "math-6-p1-26-r1:q5",
+          "key": "math-6-p1-26-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aylananing to‘rtdan uch yoyi va ikkita radius bilan chegaralangan shakl perimetrini toping. Radiusi 14 cm. $\\pi = \\frac{22}{7}$. Javobni santimetrda yozing.",
@@ -1390,10 +1844,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p145-uchdan-tort-doira-14cm"
         },
         {
-          "key": "math-6-p1-26-r1:q6",
+          "key": "math-6-p1-26-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chegarasi bitta katta va uchta kichik yarim aylana yoyidan iborat shakl perimetrini toping. Har bir kichik yoyning diametri 8 cm, katta yoyniki 24 cm. $\\pi = 3{,}14$. Javobni santimetrda yozing.",
@@ -1429,10 +1884,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p146-katta-kichik-yarim-aylanalar"
         },
         {
-          "key": "math-6-p1-26-r1:q7",
+          "key": "math-6-p1-26-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yarim doira perimetrini toping. Diametri 14 cm. $\\pi = \\frac{22}{7}$. Javobni santimetrda yozing.",
@@ -1493,7 +1949,7 @@
       ]
     },
     {
-      "key": "math-6-p1-27-r1",
+      "key": "math-6-p1-27-r2",
       "sequence": 27,
       "title": "Doiraning yuzi",
       "xp_reward": 20,
@@ -1544,13 +2000,145 @@
               "radius": 7
             }
           ]
+        },
+        {
+          "id": "p149-katakli-chorak-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p149-katakli-chorak-doira.webp",
+          "width": 1168,
+          "height": 1128
+        },
+        {
+          "id": "p150-doira-24-bolak",
+          "kind": "image",
+          "src": "matematika-6-p1/p150-doira-24-bolak.webp",
+          "width": 520,
+          "height": 468
+        },
+        {
+          "id": "p150-bolaklar-qator",
+          "kind": "image",
+          "src": "matematika-6-p1/p150-bolaklar-qator.webp",
+          "width": 1192,
+          "height": 349
+        },
+        {
+          "id": "p150-bolaklar-tortburchak",
+          "kind": "image",
+          "src": "matematika-6-p1/p150-bolaklar-tortburchak.webp",
+          "width": 835,
+          "height": 377
+        },
+        {
+          "id": "p151-doira-va-kvadratlar",
+          "kind": "image",
+          "src": "matematika-6-p1/p151-doira-va-kvadratlar.webp",
+          "width": 1067,
+          "height": 380
+        },
+        {
+          "id": "p151-1-qadam-kvadrat",
+          "kind": "image",
+          "src": "matematika-6-p1/p151-1-qadam-kvadrat.webp",
+          "width": 193,
+          "height": 269
+        },
+        {
+          "id": "p151-2-qadam-kvadrat",
+          "kind": "image",
+          "src": "matematika-6-p1/p151-2-qadam-kvadrat.webp",
+          "width": 288,
+          "height": 288
+        },
+        {
+          "id": "p151-3-qadam-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p151-3-qadam-doira.webp",
+          "width": 288,
+          "height": 270
+        },
+        {
+          "id": "p151-4-qadam-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p151-4-qadam-doira.webp",
+          "width": 288,
+          "height": 270
+        },
+        {
+          "id": "p152-doira-7cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p152-doira-7cm.webp",
+          "width": 331,
+          "height": 322
+        },
+        {
+          "id": "p152-kvadrat-ichida-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p152-kvadrat-ichida-doira.webp",
+          "width": 362,
+          "height": 392
+        },
+        {
+          "id": "p152-halqa",
+          "kind": "image",
+          "src": "matematika-6-p1/p152-halqa.webp",
+          "width": 550,
+          "height": 554
+        },
+        {
+          "id": "p153-probka-6cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p153-probka-6cm.webp",
+          "width": 331,
+          "height": 315
+        },
+        {
+          "id": "p153-doira-14cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p153-doira-14cm.webp",
+          "width": 364,
+          "height": 364
+        },
+        {
+          "id": "p153-doira-42m",
+          "kind": "image",
+          "src": "matematika-6-p1/p153-doira-42m.webp",
+          "width": 358,
+          "height": 364
+        },
+        {
+          "id": "p153-doira-18cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p153-doira-18cm.webp",
+          "width": 364,
+          "height": 361
+        },
+        {
+          "id": "p153-doira-26m",
+          "kind": "image",
+          "src": "matematika-6-p1/p153-doira-26m.webp",
+          "width": 358,
+          "height": 361
+        },
+        {
+          "id": "p153-doira-11m",
+          "kind": "image",
+          "src": "matematika-6-p1/p153-doira-11m.webp",
+          "width": 364,
+          "height": 358
+        },
+        {
+          "id": "p153-doira-15cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p153-doira-15cm.webp",
+          "width": 358,
+          "height": 358
         }
       ],
       "cards": [
         {
           "title": "Chorakdan butunga",
           "body": "To‘rtta bir xil chorak doira bitta butun doirani hosil qiladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 149,
@@ -1570,12 +2158,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p149-katakli-chorak-doira"
           ]
         },
         {
           "title": "Radiusning kvadrati",
           "body": "Doira yuzi $\\pi r^2$ ga teng. Radiusni o‘ziga va natijani $\\pi$ ga ko‘paytiring.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 150,
@@ -1595,6 +2186,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p150-doira-24-bolak",
+            "p150-bolaklar-qator",
+            "p150-bolaklar-tortburchak"
           ]
         },
         {
@@ -1619,6 +2216,19 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p151-doira-va-kvadratlar",
+            "p151-1-qadam-kvadrat",
+            "p151-2-qadam-kvadrat",
+            "p151-3-qadam-doira",
+            "p151-4-qadam-doira",
+            "p152-kvadrat-ichida-doira",
+            "p153-doira-42m",
+            "p153-doira-18cm",
+            "p153-doira-26m",
+            "p153-doira-11m",
+            "p153-doira-15cm"
           ]
         }
       ],
@@ -1637,7 +2247,6 @@
               "quote": "Doira radiusi 7 cm ga teng."
             }
           ],
-          "figure": "f2",
           "source_refs": [
             {
               "book_id": "math-uz-g6-p1",
@@ -1651,6 +2260,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p152-doira-7cm"
           ]
         },
         {
@@ -1685,7 +2298,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p1-27-r1:q1",
+          "key": "math-6-p1-27-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Doiraning yuzini toping. Diametri 6 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -1720,10 +2333,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p153-probka-6cm"
         },
         {
-          "key": "math-6-p1-27-r1:q2",
+          "key": "math-6-p1-27-r2:q2",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Katta doiraning yuzini toping. Radiusi 15 cm. $\\pi = 3{,}14$. Javobni kvadrat santimetrda yozing.",
@@ -1770,10 +2384,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p152-halqa"
         },
         {
-          "key": "math-6-p1-27-r1:q3",
+          "key": "math-6-p1-27-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kichik doiraning yuzini toping. Radiusi 8 cm. $\\pi = 3{,}14$. Javobni kvadrat santimetrda yozing.",
@@ -1810,7 +2425,7 @@
           ]
         },
         {
-          "key": "math-6-p1-27-r1:q4",
+          "key": "math-6-p1-27-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Doiraning yuzini toping. Radiusi 14 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -1845,10 +2460,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p153-doira-14cm"
         },
         {
-          "key": "math-6-p1-27-r1:q5",
+          "key": "math-6-p1-27-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Doiraning yuzini toping. Diametri 14 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -1887,7 +2503,7 @@
           ]
         },
         {
-          "key": "math-6-p1-27-r1:q6",
+          "key": "math-6-p1-27-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Doiraning yuzini toping. Diametri 12 cm. $\\pi = 3{,}14$. Javobni kvadrat santimetrda yozing.",
@@ -1926,7 +2542,7 @@
           ]
         },
         {
-          "key": "math-6-p1-27-r1:q7",
+          "key": "math-6-p1-27-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Doiraning yuzini toping. Radiusi 10 cm. $\\pi = 3{,}14$. Javobni kvadrat santimetrda yozing.",
@@ -1986,7 +2602,7 @@
       ]
     },
     {
-      "key": "math-6-p1-28-r1",
+      "key": "math-6-p1-28-r2",
       "sequence": 28,
       "title": "Yarim va chorak doira yuzi",
       "xp_reward": 20,
@@ -2006,13 +2622,110 @@
           "parts": 4,
           "shaded": 1,
           "caption": "Chorak doira butun doiraning to‘rtdan biriga teng"
+        },
+        {
+          "id": "p154-yarim-doira-42cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p154-yarim-doira-42cm.webp",
+          "width": 490,
+          "height": 301
+        },
+        {
+          "id": "p154-chorak-doira-4cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p154-chorak-doira-4cm.webp",
+          "width": 289,
+          "height": 240
+        },
+        {
+          "id": "p154-tort-chorak-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p154-tort-chorak-doira.webp",
+          "width": 508,
+          "height": 456
+        },
+        {
+          "id": "p155-uch-yarim-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p155-uch-yarim-doira.webp",
+          "width": 563,
+          "height": 353
+        },
+        {
+          "id": "p155-yarim-doira-9cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p155-yarim-doira-9cm.webp",
+          "width": 337,
+          "height": 221
+        },
+        {
+          "id": "p155-doira-12cm-kesik",
+          "kind": "image",
+          "src": "matematika-6-p1/p155-doira-12cm-kesik.webp",
+          "width": 331,
+          "height": 331
+        },
+        {
+          "id": "p155-yarim-doira-28cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p155-yarim-doira-28cm.webp",
+          "width": 297,
+          "height": 233
+        },
+        {
+          "id": "p155-yarim-doira-12cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p155-yarim-doira-12cm.webp",
+          "width": 263,
+          "height": 303
+        },
+        {
+          "id": "p156-chorak-doira-35cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p156-chorak-doira-35cm.webp",
+          "width": 267,
+          "height": 307
+        },
+        {
+          "id": "p156-chorak-doira-22cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p156-chorak-doira-22cm.webp",
+          "width": 267,
+          "height": 319
+        },
+        {
+          "id": "p156-shakl-7cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p156-shakl-7cm.webp",
+          "width": 359,
+          "height": 496
+        },
+        {
+          "id": "p156-shakl-14-28cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p156-shakl-14-28cm.webp",
+          "width": 435,
+          "height": 398
+        },
+        {
+          "id": "p156-shakl-14cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p156-shakl-14cm.webp",
+          "width": 371,
+          "height": 309
+        },
+        {
+          "id": "p156-shakl-28cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p156-shakl-28cm.webp",
+          "width": 371,
+          "height": 343
         }
       ],
       "cards": [
         {
           "title": "Yarim doira yuzi",
           "body": "Yarim doira yuzi to‘liq doira yuzining yarmi. Diametr berilsa, avval radiusni toping.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 154,
@@ -2032,12 +2745,15 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p154-yarim-doira-42cm"
           ]
         },
         {
           "title": "Chorak doira yuzi",
           "body": "Radius bilan to‘liq doira yuzini hisoblang. Natijani to‘rtga bo‘ling.",
-          "figure": "f2",
           "evidence": [
             {
               "pdf_page": 154,
@@ -2057,6 +2773,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f2",
+            "p154-chorak-doira-4cm"
           ]
         },
         {
@@ -2081,6 +2801,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p154-tort-chorak-doira",
+            "p155-uch-yarim-doira",
+            "p155-yarim-doira-9cm",
+            "p155-doira-12cm-kesik",
+            "p156-shakl-7cm",
+            "p156-shakl-14-28cm",
+            "p156-shakl-14cm",
+            "p156-shakl-28cm"
           ]
         }
       ],
@@ -2148,7 +2878,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p1-28-r1:q1",
+          "key": "math-6-p1-28-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Yarim doiraning yuzini toping. Diametri 28 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2196,10 +2926,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p155-yarim-doira-28cm"
         },
         {
-          "key": "math-6-p1-28-r1:q2",
+          "key": "math-6-p1-28-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Yarim doiraning yuzini toping. Radiusi 12 cm. $\\pi = 3{,}14$. Javobni kvadrat santimetrda yozing.",
@@ -2233,10 +2964,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p155-yarim-doira-12cm"
         },
         {
-          "key": "math-6-p1-28-r1:q3",
+          "key": "math-6-p1-28-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chorak doiraning yuzini toping. Radiusi 35 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2271,10 +3003,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p156-chorak-doira-35cm"
         },
         {
-          "key": "math-6-p1-28-r1:q4",
+          "key": "math-6-p1-28-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chorak doiraning yuzini toping. Radiusi 22 cm. $\\pi = 3{,}14$. Javobni kvadrat santimetrda yozing.",
@@ -2309,10 +3042,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p156-chorak-doira-22cm"
         },
         {
-          "key": "math-6-p1-28-r1:q5",
+          "key": "math-6-p1-28-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bir-biriga ustma-ust tushmaydigan ikkita bir xil yarim doiraning jami yuzini toping. Har birining radiusi 7 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2349,7 +3083,7 @@
           ]
         },
         {
-          "key": "math-6-p1-28-r1:q6",
+          "key": "math-6-p1-28-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yarim doiraning yuzini toping. Radiusi 10 cm. $\\pi = 3{,}14$. Javobni kvadrat santimetrda yozing.",
@@ -2387,7 +3121,7 @@
           ]
         },
         {
-          "key": "math-6-p1-28-r1:q7",
+          "key": "math-6-p1-28-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chorak doiraning yuzini toping. Radiusi 14 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2445,7 +3179,7 @@
       ]
     },
     {
-      "key": "math-6-p1-29-r1",
+      "key": "math-6-p1-29-r2",
       "sequence": 29,
       "title": "Murakkab shakllarning yuzi va perimetri",
       "xp_reward": 20,
@@ -2457,6 +3191,132 @@
           "parts": 4,
           "shaded": 1,
           "caption": "Kvadrat burchagidan chiqarilgan chorak doira"
+        },
+        {
+          "id": "p157-kvadrat-chorak-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p157-kvadrat-chorak-doira.webp",
+          "width": 386,
+          "height": 315
+        },
+        {
+          "id": "p157-chorak-doira-uchburchak",
+          "kind": "image",
+          "src": "matematika-6-p1/p157-chorak-doira-uchburchak.webp",
+          "width": 322,
+          "height": 353
+        },
+        {
+          "id": "p158-kvadrat-tort-chorak",
+          "kind": "image",
+          "src": "matematika-6-p1/p158-kvadrat-tort-chorak.webp",
+          "width": 365,
+          "height": 393
+        },
+        {
+          "id": "p158-oy-shakl-8cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p158-oy-shakl-8cm.webp",
+          "width": 322,
+          "height": 352
+        },
+        {
+          "id": "p159-kvadratlar-yarim-chorak",
+          "kind": "image",
+          "src": "matematika-6-p1/p159-kvadratlar-yarim-chorak.webp",
+          "width": 487,
+          "height": 304
+        },
+        {
+          "id": "p160-yugurish-yolagi",
+          "kind": "image",
+          "src": "matematika-6-p1/p160-yugurish-yolagi.webp",
+          "width": 1171,
+          "height": 474
+        },
+        {
+          "id": "p161-oyin-maydoni",
+          "kind": "image",
+          "src": "matematika-6-p1/p161-oyin-maydoni.webp",
+          "width": 581,
+          "height": 603
+        },
+        {
+          "id": "p162-bog-shakli",
+          "kind": "image",
+          "src": "matematika-6-p1/p162-bog-shakli.webp",
+          "width": 515,
+          "height": 456
+        },
+        {
+          "id": "p162-bog-chorak-1",
+          "kind": "image",
+          "src": "matematika-6-p1/p162-bog-chorak-1.webp",
+          "width": 196,
+          "height": 200
+        },
+        {
+          "id": "p162-bog-chorak-2",
+          "kind": "image",
+          "src": "matematika-6-p1/p162-bog-chorak-2.webp",
+          "width": 196,
+          "height": 212
+        },
+        {
+          "id": "p163-shakl-14cm-a",
+          "kind": "image",
+          "src": "matematika-6-p1/p163-shakl-14cm-a.webp",
+          "width": 306,
+          "height": 300
+        },
+        {
+          "id": "p163-shakl-28cm-b",
+          "kind": "image",
+          "src": "matematika-6-p1/p163-shakl-28cm-b.webp",
+          "width": 289,
+          "height": 313
+        },
+        {
+          "id": "p163-yarim-doira-uchburchak",
+          "kind": "image",
+          "src": "matematika-6-p1/p163-yarim-doira-uchburchak.webp",
+          "width": 490,
+          "height": 304
+        },
+        {
+          "id": "p163-ikki-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p163-ikki-doira.webp",
+          "width": 569,
+          "height": 331
+        },
+        {
+          "id": "p164-kvadrat-yoylar",
+          "kind": "image",
+          "src": "matematika-6-p1/p164-kvadrat-yoylar.webp",
+          "width": 477,
+          "height": 539
+        },
+        {
+          "id": "p164-romolcha",
+          "kind": "image",
+          "src": "matematika-6-p1/p164-romolcha.webp",
+          "width": 457,
+          "height": 444
+        },
+        {
+          "id": "p165-uch-bolak-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p165-uch-bolak-doira.webp",
+          "width": 344,
+          "height": 361
+        },
+        {
+          "id": "p165-uch-doira-abc",
+          "kind": "image",
+          "src": "matematika-6-p1/p165-uch-doira-abc.webp",
+          "width": 389,
+          "height": 401
         }
       ],
       "cards": [
@@ -2507,6 +3367,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p158-oy-shakl-8cm",
+            "p159-kvadratlar-yarim-chorak"
           ]
         },
         {
@@ -2531,6 +3395,19 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p162-bog-shakli",
+            "p162-bog-chorak-1",
+            "p162-bog-chorak-2",
+            "p163-shakl-14cm-a",
+            "p163-shakl-28cm-b",
+            "p163-yarim-doira-uchburchak",
+            "p163-ikki-doira",
+            "p164-kvadrat-yoylar",
+            "p164-romolcha",
+            "p165-uch-bolak-doira",
+            "p165-uch-doira-abc"
           ]
         }
       ],
@@ -2550,7 +3427,6 @@
               "quote": "Rasmdagi kvadrat ichiga chorak doira joylangan."
             }
           ],
-          "figure": "f1",
           "source_refs": [
             {
               "book_id": "math-uz-g6-p1",
@@ -2564,6 +3440,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p157-kvadrat-chorak-doira"
           ]
         },
         {
@@ -2598,7 +3478,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p1-29-r1:q1",
+          "key": "math-6-p1-29-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Tomoni 14 cm bo‘lgan kvadratdan to‘rtta chorak doira chiqarildi. Qolgan yuzni toping. Har bir chorakning radiusi 7 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2647,10 +3527,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p158-kvadrat-tort-chorak"
         },
         {
-          "key": "math-6-p1-29-r1:q2",
+          "key": "math-6-p1-29-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Chorak doiradan uning radiuslari hosil qilgan to‘g‘ri burchakli uchburchak chiqarildi. Qolgan yuzni toping. Radiusi 7 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2686,10 +3567,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p157-chorak-doira-uchburchak"
         },
         {
-          "key": "math-6-p1-29-r1:q3",
+          "key": "math-6-p1-29-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "O‘yin maydonida katetlari 8 m va 6 m, gipotenuzasi 10 m bo‘lgan uchburchak bor. Har bir tomoniga uning uzunligicha diametrli tashqi yarim doira qo‘shilgan. Jami yuzni yuzdan birgacha yaxlitlang. Yarim doiralar ustma-ust tushmaydi. $\\pi = 3{,}1415$. Javobni kvadrat metrda yozing.",
@@ -2726,10 +3608,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p161-oyin-maydoni"
         },
         {
-          "key": "math-6-p1-29-r1:q4",
+          "key": "math-6-p1-29-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yarim doiradan kichik doira yuzini ayiring. Yarim doira radiusi 42 cm. Kichik doira radiusi 21 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2768,7 +3651,7 @@
           ]
         },
         {
-          "key": "math-6-p1-29-r1:q5",
+          "key": "math-6-p1-29-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yo‘lakda har biri 100 m ga 2 m li ikkita to‘g‘ri qism bor. Egri qismlar birlashganda tashqi radiusi 26 m, ichki radiusi 24 m bo‘lgan halqa hosil qiladi. Jami yuzni toping. Qismlar ustma-ust tushmaydi. $\\pi = 3{,}14$. Javobni kvadrat metrda yozing.",
@@ -2804,10 +3687,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p160-yugurish-yolagi"
         },
         {
-          "key": "math-6-p1-29-r1:q6",
+          "key": "math-6-p1-29-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Kvadrat ichidan burchakda joylashgan chorak doira chiqarildi. Qolgan yuzni toping. Kvadrat tomoni ham, radius ham 14 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2847,7 +3731,7 @@
           ]
         },
         {
-          "key": "math-6-p1-29-r1:q7",
+          "key": "math-6-p1-29-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Chorak doiradan uning radiuslari hosil qilgan to‘g‘ri burchakli uchburchak chiqarildi. Qolgan yuzni toping. Radiusi 14 cm. $\\pi = \\frac{22}{7}$. Javobni kvadrat santimetrda yozing.",
@@ -2909,7 +3793,7 @@
       ]
     },
     {
-      "key": "math-6-p1-30-r1",
+      "key": "math-6-p1-30-r2",
       "sequence": 30,
       "title": "O‘ylab ko‘ring. Muammoli topshiriq",
       "xp_reward": 20,
@@ -2932,13 +3816,19 @@
             ]
           ],
           "caption": "Yo‘l 4 m keng"
+        },
+        {
+          "id": "p166-yol-dono-kamola",
+          "kind": "image",
+          "src": "matematika-6-p1/p166-yol-dono-kamola.webp",
+          "width": 793,
+          "height": 374
         }
       ],
       "cards": [
         {
           "title": "Tashqi yoy kattaroq",
           "body": "Tashqi radius ichki radiusdan yo‘l kengligicha uzun. Diametr berilsa, ichki radiusni topish uchun uni ikkiga bo‘ling.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 166,
@@ -2958,6 +3848,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p166-yol-dono-kamola"
           ]
         },
         {
@@ -3073,7 +3967,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p1-30-r1:q1",
+          "key": "math-6-p1-30-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "Ichki radius 13 m, yo‘l 4 m keng. Tashqi radiusni tanlang.",
@@ -3124,7 +4018,7 @@
           ]
         },
         {
-          "key": "math-6-p1-30-r1:q2",
+          "key": "math-6-p1-30-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Yo‘lak kengligi 4 m, kichik yarim aylana diametri 26 m. Uchta burilish bor. Dono ikkita tashqi va bitta ichki yoydan, Kamola bitta tashqi va ikkita ichki yoydan yurdi. Dononing masofasi $k\\pi$ metr. $k$ ni toping.",
@@ -3162,7 +4056,7 @@
           ]
         },
         {
-          "key": "math-6-p1-30-r1:q3",
+          "key": "math-6-p1-30-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yo‘lak kengligi 4 m, kichik yarim aylana diametri 26 m. Uchta burilish bor. Dono ikkita tashqi va bitta ichki yoydan, Kamola bitta tashqi va ikkita ichki yoydan yurdi. Kamolaning masofasi $k\\pi$ metr. $k$ ni toping.",
@@ -3200,7 +4094,7 @@
           ]
         },
         {
-          "key": "math-6-p1-30-r1:q4",
+          "key": "math-6-p1-30-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yo‘lak kengligi 3 m, kichik yarim aylana diametri 20 m. Uchta burilish bor. Dono ikkita tashqi va bitta ichki yoydan, Kamola bitta tashqi va ikkita ichki yoydan yurdi. Masofalar farqi $k\\pi$ metr. $k$ ni toping.",
@@ -3239,7 +4133,7 @@
           ]
         },
         {
-          "key": "math-6-p1-30-r1:q5",
+          "key": "math-6-p1-30-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yo‘lak kengligi 5 m, kichik yarim aylana diametri 22 m. Uchta burilish bor. Dono ikkita tashqi va bitta ichki yoydan, Kamola bitta tashqi va ikkita ichki yoydan yurdi. Masofalar farqi $k\\pi$ metr. $k$ ni toping.",
@@ -3278,7 +4172,7 @@
           ]
         },
         {
-          "key": "math-6-p1-30-r1:q6",
+          "key": "math-6-p1-30-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yo‘lak kengligi 2 m, kichik yarim aylana diametri 18 m. Uchta burilish bor. Dono ikkita tashqi va bitta ichki yoydan, Kamola bitta tashqi va ikkita ichki yoydan yurdi. Masofalar farqi $k\\pi$ metr. $k$ ni toping.",
@@ -3317,7 +4211,7 @@
           ]
         },
         {
-          "key": "math-6-p1-30-r1:q7",
+          "key": "math-6-p1-30-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Yo‘lak kengligi 6 m, kichik yarim aylana diametri 30 m. Uchta burilish bor. Dono ikkita tashqi va bitta ichki yoydan, Kamola bitta tashqi va ikkita ichki yoydan yurdi. Masofalar farqi $k\\pi$ metr. $k$ ni toping.",
@@ -3372,7 +4266,7 @@
       ]
     },
     {
-      "key": "math-6-p1-31-r1",
+      "key": "math-6-p1-31-r2",
       "sequence": 31,
       "title": "III takrorlash. Geometrik shakllardagi burchaklar va doira",
       "xp_reward": 20,
@@ -3415,6 +4309,160 @@
               "radius": 3
             }
           ]
+        },
+        {
+          "id": "p167-trapetsiya-abcd-ade",
+          "kind": "image",
+          "src": "matematika-6-p1/p167-trapetsiya-abcd-ade.webp",
+          "width": 792,
+          "height": 316
+        },
+        {
+          "id": "p167-parallelogramm-efgh",
+          "kind": "image",
+          "src": "matematika-6-p1/p167-parallelogramm-efgh.webp",
+          "width": 612,
+          "height": 466
+        },
+        {
+          "id": "p167-uchburchak-acd",
+          "kind": "image",
+          "src": "matematika-6-p1/p167-uchburchak-acd.webp",
+          "width": 612,
+          "height": 431
+        },
+        {
+          "id": "p168-trapetsiya-jklm",
+          "kind": "image",
+          "src": "matematika-6-p1/p168-trapetsiya-jklm.webp",
+          "width": 920,
+          "height": 288
+        },
+        {
+          "id": "p168-romb-pqrs-ptr",
+          "kind": "image",
+          "src": "matematika-6-p1/p168-romb-pqrs-ptr.webp",
+          "width": 692,
+          "height": 371
+        },
+        {
+          "id": "p168-kvadrat-abcd-bce",
+          "kind": "image",
+          "src": "matematika-6-p1/p168-kvadrat-abcd-bce.webp",
+          "width": 395,
+          "height": 416
+        },
+        {
+          "id": "p169-parallelogramm-pqrs-tpw",
+          "kind": "image",
+          "src": "matematika-6-p1/p169-parallelogramm-pqrs-tpw.webp",
+          "width": 780,
+          "height": 407
+        },
+        {
+          "id": "p169-acef-cde-bef",
+          "kind": "image",
+          "src": "matematika-6-p1/p169-acef-cde-bef.webp",
+          "width": 633,
+          "height": 370
+        },
+        {
+          "id": "p169-aeh-befg-bcdg",
+          "kind": "image",
+          "src": "matematika-6-p1/p169-aeh-befg-bcdg.webp",
+          "width": 548,
+          "height": 512
+        },
+        {
+          "id": "p170-kvadrat-efgh",
+          "kind": "image",
+          "src": "matematika-6-p1/p170-kvadrat-efgh.webp",
+          "width": 374,
+          "height": 380
+        },
+        {
+          "id": "p170-doira-7cm-o",
+          "kind": "image",
+          "src": "matematika-6-p1/p170-doira-7cm-o.webp",
+          "width": 331,
+          "height": 300
+        },
+        {
+          "id": "p170-doira-56cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p170-doira-56cm.webp",
+          "width": 456,
+          "height": 425
+        },
+        {
+          "id": "p170-chorak-doira-9cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p170-chorak-doira-9cm.webp",
+          "width": 246,
+          "height": 249
+        },
+        {
+          "id": "p170-yarim-doira-16cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p170-yarim-doira-16cm.webp",
+          "width": 371,
+          "height": 254
+        },
+        {
+          "id": "p170-kvadrat-yulduz",
+          "kind": "image",
+          "src": "matematika-6-p1/p170-kvadrat-yulduz.webp",
+          "width": 413,
+          "height": 322
+        },
+        {
+          "id": "p171-romb-ichida-doira",
+          "kind": "image",
+          "src": "matematika-6-p1/p171-romb-ichida-doira.webp",
+          "width": 428,
+          "height": 416
+        },
+        {
+          "id": "p171-shakl-28cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p171-shakl-28cm.webp",
+          "width": 399,
+          "height": 401
+        },
+        {
+          "id": "p171-gildirak-30cm",
+          "kind": "image",
+          "src": "matematika-6-p1/p171-gildirak-30cm.webp",
+          "width": 344,
+          "height": 331
+        },
+        {
+          "id": "p171-kesishuvchi-doiralar",
+          "kind": "image",
+          "src": "matematika-6-p1/p171-kesishuvchi-doiralar.webp",
+          "width": 490,
+          "height": 316
+        },
+        {
+          "id": "p172-katakli-shakl",
+          "kind": "image",
+          "src": "matematika-6-p1/p172-katakli-shakl.webp",
+          "width": 658,
+          "height": 594
+        },
+        {
+          "id": "p172-ikki-gildirak",
+          "kind": "image",
+          "src": "matematika-6-p1/p172-ikki-gildirak.webp",
+          "width": 912,
+          "height": 425
+        },
+        {
+          "id": "p172-doira-ichida-kvadrat",
+          "kind": "image",
+          "src": "matematika-6-p1/p172-doira-ichida-kvadrat.webp",
+          "width": 408,
+          "height": 392
         }
       ],
       "cards": [
@@ -3440,6 +4488,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p167-parallelogramm-efgh",
+            "p167-uchburchak-acd"
           ]
         },
         {
@@ -3464,12 +4516,17 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p168-trapetsiya-jklm",
+            "p168-romb-pqrs-ptr",
+            "p169-acef-cde-bef",
+            "p169-aeh-befg-bcdg"
           ]
         },
         {
           "title": "Bir aylanish va jami masofa",
           "body": "G‘ildirak bir marta aylanganda aylana uzunligicha yuradi. Aylana uzunligini aylanishlar soniga ko‘paytiring.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 171,
@@ -3489,6 +4546,20 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p170-kvadrat-efgh",
+            "p170-doira-7cm-o",
+            "p170-doira-56cm",
+            "p170-chorak-doira-9cm",
+            "p170-yarim-doira-16cm",
+            "p170-kvadrat-yulduz",
+            "p171-romb-ichida-doira",
+            "p171-shakl-28cm",
+            "p171-kesishuvchi-doiralar",
+            "p172-katakli-shakl",
+            "p172-doira-ichida-kvadrat"
           ]
         }
       ],
@@ -3556,7 +4627,7 @@
       ],
       "assessments": [
         {
-          "key": "math-6-p1-31-r1:q1",
+          "key": "math-6-p1-31-r2:q1",
           "phase": "guided",
           "kind": "choice",
           "prompt": "$E$, $D$, $C$ bir to‘g‘ri chiziqda shu tartibda. $A$ va $B$ shu chiziqning bir tomonida, $AD=BD$. $\\angle ADE$ $52^\\circ$, $\\angle CDB$ $38^\\circ$. $\\angle ADB$ ni toping. Javobni darajalarda yozing.",
@@ -3603,10 +4674,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p167-trapetsiya-abcd-ade"
         },
         {
-          "key": "math-6-p1-31-r1:q2",
+          "key": "math-6-p1-31-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "$ABCD$ kvadratda $BD$ diagonali chizildi. $\\angle DBC$ ni toping. Javobni darajalarda yozing.",
@@ -3640,10 +4712,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p168-kvadrat-abcd-bce"
         },
         {
-          "key": "math-6-p1-31-r1:q3",
+          "key": "math-6-p1-31-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "$BCE$ muntazam uchburchak. $\\angle BCE$ ni toping. Javobni darajalarda yozing.",
@@ -3680,7 +4753,7 @@
           ]
         },
         {
-          "key": "math-6-p1-31-r1:q4",
+          "key": "math-6-p1-31-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "$PQRS$ parallelogrammda $\\angle PQR$ $108^\\circ$. $\\angle SPQ$ ni toping. Javobni darajalarda yozing.",
@@ -3714,10 +4787,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p169-parallelogramm-pqrs-tpw"
         },
         {
-          "key": "math-6-p1-31-r1:q5",
+          "key": "math-6-p1-31-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "G‘ildirakning bitta to‘liq aylanishidagi masofani toping. Radiusi 30 cm. $\\pi = 3{,}14$. Javobni santimetrda yozing.",
@@ -3751,10 +4825,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p171-gildirak-30cm"
         },
         {
-          "key": "math-6-p1-31-r1:q6",
+          "key": "math-6-p1-31-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bir xil ikkita g‘ildirak bir-biriga tegib turibdi. Markazlari 42 cm masofada. Har biri markazlarni tutashtirgan chiziq bo‘ylab boshqasidan uzoqlashib, ikki marta aylanadi. Yangi masofani toping. Har bir g‘ildirakning diametri 42 cm. $\\pi = \\frac{22}{7}$. Javobni santimetrda yozing.",
@@ -3790,10 +4865,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p172-ikki-gildirak"
         },
         {
-          "key": "math-6-p1-31-r1:q7",
+          "key": "math-6-p1-31-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bir-biriga urinuvchi ikkita teng g‘ildirakning markazlari 42 cm masofada. Bir g‘ildirakning radiusi necha santimetr?",

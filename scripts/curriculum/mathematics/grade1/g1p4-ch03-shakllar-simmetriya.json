@@ -1,0 +1,2555 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "math-uz-g1-p4",
+  "chapter": {
+    "id": "math-1-p4-ch03",
+    "order": 3,
+    "title": "Shakllar, simmetriya va hajmli shakllar"
+  },
+  "lessons": [
+    {
+      "key": "math-1-p4-12-r2",
+      "sequence": 12,
+      "title": "Sohalar va chegaralar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p027-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p027-1-b.webp",
+          "width": 833,
+          "height": 234
+        },
+        {
+          "id": "p027-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p027-2.webp",
+          "width": 934,
+          "height": 162
+        },
+        {
+          "id": "p027-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p027-3.webp",
+          "width": 823,
+          "height": 185
+        },
+        {
+          "id": "p028-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p028-1.webp",
+          "width": 345,
+          "height": 212
+        },
+        {
+          "id": "p028-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p028-2.webp",
+          "width": 201,
+          "height": 146
+        },
+        {
+          "id": "p028-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p028-3.webp",
+          "width": 779,
+          "height": 490
+        }
+      ],
+      "cards": [
+        {
+          "title": "Chegara va soha",
+          "body": "Shaklning **chegarasi** — uning atrofidagi yopiq chiziq.\n\nShaklning **sohasi** — uning ichki qismi.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Shaklning chegarasi — bu uning atrofidagi yopiq"
+            }
+          ],
+          "figures": [
+            "p027-1",
+            "p027-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "33319fb8e38eb9c5a4074c41fb0cff660d314a9aa541e216f2b36797982f4dea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ichida, chegarada, tashqarida",
+          "body": "Nuqta shaklning ichida (sohasida), chegarasida yoki tashqarisida yotishi mumkin.\n\nIkki doira ustma-ust tushsa, ularning **umumiy sohasi** paydo bo‘ladi: undagi nuqta ikkala doiraning ichida yotadi.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Shaklning chegarasiga"
+            }
+          ],
+          "figures": [
+            "p028-1",
+            "p028-2",
+            "p028-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "0e6770cc4eb11d3705c140faed4e954962ebb29ab9642490eee351999aa85370"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Xatjilddagi shakllar",
+          "problem": "Xatjildda 35 ta uchburchak, ulardan 22 ta kam kvadrat bor. Xatjildda nechta shakl bor?",
+          "steps": [
+            "Kvadratlar: $35 - 22 = 13$.",
+            "Hammasi: $35 + 13 = 48$."
+          ],
+          "answer": "48 ta",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Xatjildda 35 ta uchburchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "33319fb8e38eb9c5a4074c41fb0cff660d314a9aa541e216f2b36797982f4dea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-12-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$23 + 56 - 18 = ?$",
+          "figure": "p027-2",
+          "answer": {
+            "type": "number",
+            "value": "61"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $79 - 18 = 61$.",
+            "incorrect": "Yana bir bor qarang: $23 + 56 = 79$."
+          },
+          "solution": [
+            "$23 + 56 = 79$.",
+            "$79 - 18 = 61$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Amallarni bajaring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "33319fb8e38eb9c5a4074c41fb0cff660d314a9aa541e216f2b36797982f4dea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-12-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$98 - (79 - 57) = ?$",
+          "figure": "p027-2",
+          "answer": {
+            "type": "number",
+            "value": "76"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $98 - 22 = 76$.",
+            "incorrect": "Yana bir bor qarang: $79 - 57 = 22$."
+          },
+          "solution": [
+            "$79 - 57 = 22$.",
+            "$98 - 22 = 76$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Amallarni bajaring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "33319fb8e38eb9c5a4074c41fb0cff660d314a9aa541e216f2b36797982f4dea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-12-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$82 - (30 + 42) = ?$",
+          "figure": "p027-2",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $82 - 72 = 10$.",
+            "incorrect": "Yana bir bor qarang: $30 + 42 = 72$."
+          },
+          "solution": [
+            "$30 + 42 = 72$.",
+            "$82 - 72 = 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Amallarni bajaring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "33319fb8e38eb9c5a4074c41fb0cff660d314a9aa541e216f2b36797982f4dea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-12-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikki doira ustma-ust tushgan: A faqat chap doirada, B ikkalasining umumiy qismida, M faqat o‘ng doirada. Qaysi nuqta ikkala doiraning ichida?",
+          "figure": "p028-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "A"
+            },
+            {
+              "id": "o2",
+              "label": "M"
+            },
+            {
+              "id": "o3",
+              "label": "B"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy sohadagi nuqta ikkala doiraga tegishli — bu B.",
+            "incorrect": "Yana bir bor qarang: Umumiy sohadagi nuqta ikkala doiraga tegishli — bu B."
+          },
+          "solution": [
+            "Umumiy sohadagi nuqta ikkala doiraga tegishli — bu B."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Qaysi nuqta bir vaqtda ikkala doiraning ichida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "0e6770cc4eb11d3705c140faed4e954962ebb29ab9642490eee351999aa85370"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-12-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Shaklning ichki qismi nima deyiladi?",
+          "figure": "p027-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Sohasi"
+            },
+            {
+              "id": "o2",
+              "label": "Chegarasi"
+            },
+            {
+              "id": "o3",
+              "label": "Tashqarisi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ichki qism — soha, atrofidagi yopiq chiziq — chegara.",
+            "incorrect": "Yana bir bor qarang: Ichki qism — soha, atrofidagi yopiq chiziq — chegara."
+          },
+          "solution": [
+            "Ichki qism — soha, atrofidagi yopiq chiziq — chegara."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Shaklning sohasi — bu uning ichki qismi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "33319fb8e38eb9c5a4074c41fb0cff660d314a9aa541e216f2b36797982f4dea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-12-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Xaritada davlat chegarasi qanday chiziq?",
+          "figure": "p028-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ochiq chiziq"
+            },
+            {
+              "id": "o2",
+              "label": "Nur"
+            },
+            {
+              "id": "o3",
+              "label": "Yopiq chiziq"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chegara shaklni har tomondan o‘rab turadi — u yopiq chiziq.",
+            "incorrect": "Yana bir bor qarang: Chegara shaklni har tomondan o‘rab turadi — u yopiq chiziq."
+          },
+          "solution": [
+            "Chegara shaklni har tomondan o‘rab turadi — u yopiq chiziq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Bu davlatimiz xaritasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "0e6770cc4eb11d3705c140faed4e954962ebb29ab9642490eee351999aa85370"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            27,
+            28
+          ],
+          "page_text_sha256": [
+            "33319fb8e38eb9c5a4074c41fb0cff660d314a9aa541e216f2b36797982f4dea",
+            "0e6770cc4eb11d3705c140faed4e954962ebb29ab9642490eee351999aa85370"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-13-r2",
+      "sequence": 13,
+      "title": "Teng shakllar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p029-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p029-1-b.webp",
+          "width": 814,
+          "height": 240
+        },
+        {
+          "id": "p029-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p029-2.webp",
+          "width": 939,
+          "height": 156
+        },
+        {
+          "id": "p029-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p029-3.webp",
+          "width": 890,
+          "height": 201
+        },
+        {
+          "id": "p029-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p029-4.webp",
+          "width": 868,
+          "height": 178
+        },
+        {
+          "id": "p030-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p030-2.webp",
+          "width": 950,
+          "height": 151
+        },
+        {
+          "id": "p030-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p030-3.webp",
+          "width": 856,
+          "height": 196
+        },
+        {
+          "id": "p030-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p030-4.webp",
+          "width": 923,
+          "height": 229
+        }
+      ],
+      "cards": [
+        {
+          "title": "Teng shakllar",
+          "body": "Shakllarni ustma-ust qo‘yganda hamma tomonlari mos kelsa, ular **teng** hisoblanadi.\n\nTeng shakllarning shakli ham, o‘lchami ham bir xil.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Agar shakllarni ustma-ust qo‘yganimizda hamma"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "46e50b66cfea3e0f0a6711eb6736347a3caefa148e2684989d79d65ca0d1ce02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p030-2"
+        },
+        {
+          "title": "Shakllarning xossalari",
+          "body": "Shakllar **shakli**, **o‘lchami**, **rangi** va **miqdori** bilan farq qilishi mumkin.\n\nBir xil shakllarni topish uchun ularning shakli va o‘lchamini solishtiramiz.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "mos keladigan shakllar"
+            }
+          ],
+          "figures": [
+            "p029-1",
+            "p029-3",
+            "p029-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "0b285aed20c8016338e6035e980668d47adcfa6ac114312e8ac657998bf242a5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uch shaklning perimetri",
+          "problem": "A beshburchak: 12, 12, 12, 10, 10. B to‘rtburchak: 20, 10, 20, 10. D uchburchak: 15, 25, 20. Qaysi shakllarning perimetri bir xil?",
+          "steps": [
+            "A: $12 + 12 + 12 + 10 + 10 = 56$.",
+            "B: $20 + 10 + 20 + 10 = 60$.",
+            "D: $15 + 25 + 20 = 60$."
+          ],
+          "answer": "B va D (60 dan); eng kichigi A (56)",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Qaysi shakllarning perimetrlari bir xil"
+            }
+          ],
+          "figure": "p030-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "46e50b66cfea3e0f0a6711eb6736347a3caefa148e2684989d79d65ca0d1ce02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-13-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(40 + 4) + 3 = ?$",
+          "figure": "p029-2",
+          "answer": {
+            "type": "number",
+            "value": "47"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $44 + 3 = 47$.",
+            "incorrect": "Yana bir bor qarang: $44 + 3 = 47$."
+          },
+          "solution": [
+            "$44 + 3 = 47$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "mos keladigan shakllar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "0b285aed20c8016338e6035e980668d47adcfa6ac114312e8ac657998bf242a5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-13-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(60 + 9) + 10 = ?$",
+          "figure": "p029-2",
+          "answer": {
+            "type": "number",
+            "value": "79"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $69 + 10 = 79$.",
+            "incorrect": "Yana bir bor qarang: $69 + 10 = 79$."
+          },
+          "solution": [
+            "$69 + 10 = 79$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "mos keladigan shakllar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "0b285aed20c8016338e6035e980668d47adcfa6ac114312e8ac657998bf242a5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-13-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "A beshburchakning tomonlari 12, 12, 12, 10 va 10. Perimetri?",
+          "figure": "p030-3",
+          "answer": {
+            "type": "number",
+            "value": "56"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $36 + 20 = 56$.",
+            "incorrect": "Yana bir bor qarang: $36 + 20 = 56$."
+          },
+          "solution": [
+            "$36 + 20 = 56$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Qaysi shakllarning perimetrlari bir xil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "46e50b66cfea3e0f0a6711eb6736347a3caefa148e2684989d79d65ca0d1ce02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-13-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bobur bilan Ahmad qizil baliqcha yasamadi. Bobur va Alisher sariq baliqcha yasamadi. Kim **yashil** baliqcha yasadi?",
+          "figure": "p030-4",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ahmad"
+            },
+            {
+              "id": "o2",
+              "label": "Bobur"
+            },
+            {
+              "id": "o3",
+              "label": "Alisher"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yashil Boburga qoladi.",
+            "incorrect": "Yana bir bor qarang: Qizilni Alisher yasagan (Bobur ham, Ahmad ham emas)."
+          },
+          "solution": [
+            "Qizilni Alisher yasagan (Bobur ham, Ahmad ham emas).",
+            "Sariqni Ahmad yasagan.",
+            "Yashil Boburga qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Bobur, Ahmad hamda Alisher rangli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "46e50b66cfea3e0f0a6711eb6736347a3caefa148e2684989d79d65ca0d1ce02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-13-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Shu masalada kim **qizil** baliqcha yasadi?",
+          "figure": "p030-4",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Alisher"
+            },
+            {
+              "id": "o2",
+              "label": "Bobur"
+            },
+            {
+              "id": "o3",
+              "label": "Ahmad"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bobur ham, Ahmad ham qizil yasamadi — demak Alisher.",
+            "incorrect": "Yana bir bor qarang: Bobur ham, Ahmad ham qizil yasamadi — demak Alisher."
+          },
+          "solution": [
+            "Bobur ham, Ahmad ham qizil yasamadi — demak Alisher."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Bobur, Ahmad hamda Alisher rangli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "46e50b66cfea3e0f0a6711eb6736347a3caefa148e2684989d79d65ca0d1ce02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-13-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikki shakl qachon teng bo‘ladi?",
+          "figure": "p030-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ustma-ust qo‘yganda hamma tomonlari mos kelsa"
+            },
+            {
+              "id": "o2",
+              "label": "Rangi bir xil bo‘lsa"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkalasi ham to‘rtburchak bo‘lsa"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Teng shakllarning shakli va o‘lchami bir xil.",
+            "incorrect": "Yana bir bor qarang: Teng shakllarning shakli va o‘lchami bir xil."
+          },
+          "solution": [
+            "Teng shakllarning shakli va o‘lchami bir xil."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Agar shakllarni ustma-ust qo‘yganimizda hamma"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "46e50b66cfea3e0f0a6711eb6736347a3caefa148e2684989d79d65ca0d1ce02"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            29,
+            30
+          ],
+          "page_text_sha256": [
+            "0b285aed20c8016338e6035e980668d47adcfa6ac114312e8ac657998bf242a5",
+            "46e50b66cfea3e0f0a6711eb6736347a3caefa148e2684989d79d65ca0d1ce02"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-14-r2",
+      "sequence": 14,
+      "title": "Alohida qismlardan shakllar tuzish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p031-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p031-1-b.webp",
+          "width": 843,
+          "height": 234
+        },
+        {
+          "id": "p031-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p031-2.webp",
+          "width": 240,
+          "height": 239
+        },
+        {
+          "id": "p031-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p031-3.webp",
+          "width": 734,
+          "height": 257
+        },
+        {
+          "id": "p031-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p031-4.webp",
+          "width": 906,
+          "height": 245
+        },
+        {
+          "id": "p032-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p032-1.webp",
+          "width": 823,
+          "height": 223
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tangram",
+          "body": "**Tangram** — kvadratdan kesilgan 7 ta qism: 5 ta uchburchak va 2 ta to‘rtburchak (kvadrat va parallelogramm).\n\nShu qismlardan odam, qush, hayvon va boshqa shakllar yasash mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Tangramda nechta uchburchak bor"
+            }
+          ],
+          "figures": [
+            "p031-2",
+            "p031-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "2e5b3e9da704d6364410d9c6e4278e86ef314c91c5e8685829a450a25ced2f8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qismlardan butun",
+          "body": "Shakllarni qismlarga bo‘lish va qismlardan yangi shakl yig‘ish mumkin.\n\nQismlar soni o‘zgarmaydi: shakl qanday yasalsa ham, tangramda 7 ta qism bor.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Tangram qismlaridan shakllar yasashga"
+            }
+          ],
+          "figures": [
+            "p031-1",
+            "p031-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "2e5b3e9da704d6364410d9c6e4278e86ef314c91c5e8685829a450a25ced2f8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki to‘plam",
+          "problem": "Qutida «Tangram»ning 2 ta to‘plami aralashgan. Har to‘plamda 7 ta qism. Qutida hammasi bo‘lib nechta qism bor?",
+          "steps": [
+            "Ifoda: $7 + 7$.",
+            "$7 + 7 = 14$."
+          ],
+          "answer": "14 ta",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "boshqotirmasining 2 ta to'plami"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "e801bb23cbe7b5a42ac2ba3ce5f11925fe800bf885283d60ecb4d3353274cb2a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-14-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tangram to‘plamidan 2 ta uchburchak yo‘qoldi. Nechta qism qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 - 2 = 5$.",
+            "incorrect": "Yana bir bor qarang: $7 - 2 = 5$."
+          },
+          "solution": [
+            "$7 - 2 = 5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "to'plamidan 2 ta uchburchak yo'qoldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "e801bb23cbe7b5a42ac2ba3ce5f11925fe800bf885283d60ecb4d3353274cb2a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-14-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kitobchada 80 ta shakl bor, Dilnoza 30 tasini yasadi. Yana nechta shakl qoldi?",
+          "answer": {
+            "type": "number",
+            "value": "50"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80 - 30 = 50$.",
+            "incorrect": "Yana bir bor qarang: $80 - 30 = 50$."
+          },
+          "solution": [
+            "$80 - 30 = 50$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "kitobchada 80 ta shakl tasvirlangan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "e801bb23cbe7b5a42ac2ba3ce5f11925fe800bf885283d60ecb4d3353274cb2a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-14-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchburchak burchaklarida 2, 7 va 1. O‘rtadagi son — ularning yig‘indisi. U nechaga teng?",
+          "figure": "p031-1",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2 + 7 + 1 = 10$.",
+            "incorrect": "Yana bir bor qarang: $2 + 7 + 1 = 10$."
+          },
+          "solution": [
+            "$2 + 7 + 1 = 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "uchburchak to‘rtburchak tangram"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "2e5b3e9da704d6364410d9c6e4278e86ef314c91c5e8685829a450a25ced2f8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-14-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Shu qoida bo‘yicha: burchaklarda 9, 9 va 1. O‘rtadagi son?",
+          "figure": "p031-1",
+          "answer": {
+            "type": "number",
+            "value": "19"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $9 + 9 + 1 = 19$.",
+            "incorrect": "Yana bir bor qarang: $9 + 9 + 1 = 19$."
+          },
+          "solution": [
+            "$9 + 9 + 1 = 19$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "uchburchak to‘rtburchak tangram"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "2e5b3e9da704d6364410d9c6e4278e86ef314c91c5e8685829a450a25ced2f8b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-14-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Keyingi sonni yozing: 19, 28, 37, 46, 55, 64, …",
+          "answer": {
+            "type": "number",
+            "value": "73"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $64 + 9 = 73$.",
+            "incorrect": "Yana bir bor qarang: Har safar 9 ga ortadi."
+          },
+          "solution": [
+            "Har safar 9 ga ortadi.",
+            "$64 + 9 = 73$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Har bir qatorda keyingi ikki sonni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "e801bb23cbe7b5a42ac2ba3ce5f11925fe800bf885283d60ecb4d3353274cb2a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-14-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Keyingi sonni yozing: 19, 16, 13, 10, …",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 - 3 = 7$.",
+            "incorrect": "Yana bir bor qarang: Har safar 3 ga kamayadi."
+          },
+          "solution": [
+            "Har safar 3 ga kamayadi.",
+            "$10 - 3 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Har bir qatorda keyingi ikki sonni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "e801bb23cbe7b5a42ac2ba3ce5f11925fe800bf885283d60ecb4d3353274cb2a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-14-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$45 + 12 - 31 = ?$",
+          "figure": "p032-1",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $57 - 31 = 26$.",
+            "incorrect": "Yana bir bor qarang: $45 + 12 = 57$."
+          },
+          "solution": [
+            "$45 + 12 = 57$.",
+            "$57 - 31 = 26$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Masalalarga ifodalar tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "e801bb23cbe7b5a42ac2ba3ce5f11925fe800bf885283d60ecb4d3353274cb2a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            31,
+            32
+          ],
+          "page_text_sha256": [
+            "2e5b3e9da704d6364410d9c6e4278e86ef314c91c5e8685829a450a25ced2f8b",
+            "e801bb23cbe7b5a42ac2ba3ce5f11925fe800bf885283d60ecb4d3353274cb2a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-15-r2",
+      "sequence": 15,
+      "title": "Simmetriya",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p033-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p033-1-b.webp",
+          "width": 799,
+          "height": 223
+        },
+        {
+          "id": "p033-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p033-2.webp",
+          "width": 879,
+          "height": 167
+        },
+        {
+          "id": "p033-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p033-3.webp",
+          "width": 389,
+          "height": 217
+        },
+        {
+          "id": "p033-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p033-4.webp",
+          "width": 467,
+          "height": 251
+        },
+        {
+          "id": "p034-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p034-1.webp",
+          "width": 923,
+          "height": 267
+        },
+        {
+          "id": "p034-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p034-2.webp",
+          "width": 867,
+          "height": 145
+        }
+      ],
+      "cards": [
+        {
+          "title": "Simmetriya o‘qi",
+          "body": "Shaklni ikkita bir xil qismga bo‘lgan chiziq **simmetriya o‘qi** deyiladi.\n\nSimmetriya — narsaning xossasi: u qismlarning bir xilligini bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Shaklni ikkita bir xil qismga bo'lgan chiziq"
+            }
+          ],
+          "figures": [
+            "p033-3",
+            "p033-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "b3c451c037b5ff088a6fc45d1c5ddfe23da79ce261a6d24b586a8ee113647735"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘q yo‘nalishlari",
+          "body": "Simmetriya o‘qi **vertikal**, **gorizontal** va **diagonal** bo‘lishi mumkin.\n\nAyrim shakllarda bir nechta simmetriya o‘qi bor: masalan, kvadratda 4 ta.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Simmetriya o‘qi nafaqat vertikal, balki gorizontal"
+            }
+          ],
+          "figures": [
+            "p034-2",
+            "p033-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3c83a0f1d4dd3959295754de87e66ce4dfb126cc4a01b08a2cffa63407723f2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Simmetrik shakllar",
+          "problem": "Aziza 35 ta simmetrik shakl chizdi. Madina 14 ta kam chizdi. Ular jami nechta shakl chizishdi?",
+          "steps": [
+            "Madina: $35 - 14 = 21$.",
+            "Jami: $35 + 21 = 56$."
+          ],
+          "answer": "56 ta",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Aziza 35 ta simmetrik shakl chizdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3c83a0f1d4dd3959295754de87e66ce4dfb126cc4a01b08a2cffa63407723f2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-15-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Piramidada har bir son ostidagi ikki son ayirmasiga teng. Pastki qator: 8, 2, 3, 7. Uning ustida: 6, 1, ?. Noma’lum son?",
+          "figure": "p033-1",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 - 3 = 4$.",
+            "incorrect": "Yana bir bor qarang: $8 - 2 = 6$, $3 - 2 = 1$."
+          },
+          "solution": [
+            "$8 - 2 = 6$, $3 - 2 = 1$.",
+            "$7 - 3 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "simmetriya o‘qi vertikal o‘q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "b3c451c037b5ff088a6fc45d1c5ddfe23da79ce261a6d24b586a8ee113647735"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-15-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Shu piramidada 6, 1, 4 qatorining ustida 5 va ?. Noma’lum son?",
+          "figure": "p033-1",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng tepada: $5 - 3 = 2$.",
+            "incorrect": "Yana bir bor qarang: $6 - 1 = 5$, $4 - 1 = 3$."
+          },
+          "solution": [
+            "$6 - 1 = 5$, $4 - 1 = 3$.",
+            "Eng tepada: $5 - 3 = 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "simmetriya o‘qi vertikal o‘q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "b3c451c037b5ff088a6fc45d1c5ddfe23da79ce261a6d24b586a8ee113647735"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-15-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Anvar chizgan narsalar orasida bitta harf bor. U qaysi harf?",
+          "figure": "p034-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "M"
+            },
+            {
+              "id": "o2",
+              "label": "S"
+            },
+            {
+              "id": "o3",
+              "label": "A"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Anvarning rasmida simmetrik **A** harfi bor.",
+            "incorrect": "Yana bir bor qarang: Anvarning rasmida simmetrik **A** harfi bor."
+          },
+          "solution": [
+            "Anvarning rasmida simmetrik **A** harfi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Kim hammadan ko‘p simmetrik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3c83a0f1d4dd3959295754de87e66ce4dfb126cc4a01b08a2cffa63407723f2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-15-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi harf vertikal o‘qqa nisbatan simmetrik?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "A"
+            },
+            {
+              "id": "o2",
+              "label": "F"
+            },
+            {
+              "id": "o3",
+              "label": "R"
+            },
+            {
+              "id": "o4",
+              "label": "S"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! A ni o‘rtasidan tik bo‘lsak, ikki bir xil yarim hosil bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: A ni o‘rtasidan tik bo‘lsak, ikki bir xil yarim hosil bo‘ladi."
+          },
+          "solution": [
+            "A ni o‘rtasidan tik bo‘lsak, ikki bir xil yarim hosil bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Alifbodagi bir nechta simmetrik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3c83a0f1d4dd3959295754de87e66ce4dfb126cc4a01b08a2cffa63407723f2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-15-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Simmetriya o‘qi shaklni qanday qismlarga bo‘ladi?",
+          "figure": "p033-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Uchta qismga"
+            },
+            {
+              "id": "o2",
+              "label": "Turli o‘lchamli qismlarga"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkita bir xil qismga"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘q shaklni ikki bir xil yarmiga ajratadi.",
+            "incorrect": "Yana bir bor qarang: O‘q shaklni ikki bir xil yarmiga ajratadi."
+          },
+          "solution": [
+            "O‘q shaklni ikki bir xil yarmiga ajratadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Shaklni ikkita bir xil qismga bo'lgan chiziq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "b3c451c037b5ff088a6fc45d1c5ddfe23da79ce261a6d24b586a8ee113647735"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-15-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Doiraning nechta simmetriya o‘qi bor?",
+          "figure": "p034-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bitta"
+            },
+            {
+              "id": "o2",
+              "label": "Juda ko‘p (cheksiz)"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkita"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Doira markazidan o‘tgan har qanday chiziq uni ikki teng qismga bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Doira markazidan o‘tgan har qanday chiziq uni ikki teng qismga bo‘ladi."
+          },
+          "solution": [
+            "Doira markazidan o‘tgan har qanday chiziq uni ikki teng qismga bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Simmetriya o‘qi nafaqat vertikal, balki gorizontal"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3c83a0f1d4dd3959295754de87e66ce4dfb126cc4a01b08a2cffa63407723f2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            33,
+            34
+          ],
+          "page_text_sha256": [
+            "b3c451c037b5ff088a6fc45d1c5ddfe23da79ce261a6d24b586a8ee113647735",
+            "3c83a0f1d4dd3959295754de87e66ce4dfb126cc4a01b08a2cffa63407723f2f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-16-r2",
+      "sequence": 16,
+      "title": "Simmetriya o‘qlariga ega bo‘lgan yassi shakllar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p035-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p035-1-b.webp",
+          "width": 843,
+          "height": 223
+        },
+        {
+          "id": "p035-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p035-2.webp",
+          "width": 917,
+          "height": 206
+        },
+        {
+          "id": "p035-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p035-3.webp",
+          "width": 929,
+          "height": 162
+        },
+        {
+          "id": "p035-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p035-4.webp",
+          "width": 951,
+          "height": 184
+        },
+        {
+          "id": "p036-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p036-1.webp",
+          "width": 912,
+          "height": 217
+        },
+        {
+          "id": "p036-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p036-2.webp",
+          "width": 906,
+          "height": 435
+        },
+        {
+          "id": "p036-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p036-3.webp",
+          "width": 912,
+          "height": 218
+        }
+      ],
+      "cards": [
+        {
+          "title": "Simmetrik shakllar",
+          "body": "Vaza, harf yoki geometrik shakl simmetriya o‘qi bo‘yicha bukilganda ikki yarmi ustma-ust tushsa, u **simmetrik**.\n\nYarmi berilgan bo‘lsa, ikkinchi yarmini ko‘zgudagidek chizib, butun shaklni tiklaymiz.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Berilgan rasmdan simmetrik vazalarni toping"
+            }
+          ],
+          "figures": [
+            "p035-2",
+            "p036-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "752bbc9054c1eb40e9a22629396f609df045d5601b66ffddc6a60ca99841afdb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘qlar soni",
+          "body": "Kvadrat — 4 ta o‘q, to‘g‘ri to‘rtburchak — 2 ta, romb — 2 ta, teng yonli trapetsiya — 1 ta, muntazam oltiburchak — 6 ta, doira — juda ko‘p.",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Har bir shaklda nechtadan simmetriya o'qlari"
+            }
+          ],
+          "figures": [
+            "p036-2",
+            "p035-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "37ccb87fef1f44bf3e84e7fc2a2139623567aa44ae29445a00fb32c3ec93fdd4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yashirin so‘z",
+          "problem": "Harflar ostida sonlar: A — 31, 56, 92; E — 40; I — 63; K — 71; M — 22, 45; T — 37, 61. Sonlarni o‘sish tartibida qo‘ying.",
+          "steps": [
+            "22 M, 31 A, 37 T, 40 E, 45 M, 56 A, 61 T, 63 I, 71 K, 92 A."
+          ],
+          "answer": "MATEMATIKA",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Sonlarni o'sish tartibida qo‘ying va"
+            }
+          ],
+          "figure": "p035-4",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "752bbc9054c1eb40e9a22629396f609df045d5601b66ffddc6a60ca99841afdb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-16-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Shahrizoda simmetriya o‘qi bittadan ko‘p bo‘lgan shakllarni qirqdi: kvadrat, to‘g‘ri to‘rtburchak, romb, trapetsiya, doira, oltiburchak. Qaysi shaklda xato qildi?",
+          "figure": "p035-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Trapetsiya"
+            },
+            {
+              "id": "o2",
+              "label": "Romb"
+            },
+            {
+              "id": "o3",
+              "label": "Doira"
+            },
+            {
+              "id": "o4",
+              "label": "Oltiburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Teng yonli trapetsiyaning faqat bitta simmetriya o‘qi bor.",
+            "incorrect": "Yana bir bor qarang: Teng yonli trapetsiyaning faqat bitta simmetriya o‘qi bor."
+          },
+          "solution": [
+            "Teng yonli trapetsiyaning faqat bitta simmetriya o‘qi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Shahrizoda simmetriya o'qlari bittadan ortiq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "752bbc9054c1eb40e9a22629396f609df045d5601b66ffddc6a60ca99841afdb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-16-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Piyola = 12. Choynak va 3 ta piyola = 56. Choynak nechaga teng?",
+          "figure": "p035-1",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $56 - 36 = 20$.",
+            "incorrect": "Yana bir bor qarang: 3 ta piyola: $12 + 12 + 12 = 36$."
+          },
+          "solution": [
+            "3 ta piyola: $12 + 12 + 12 = 36$.",
+            "$56 - 36 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "vertikal o‘qi gorizontal o‘qi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "752bbc9054c1eb40e9a22629396f609df045d5601b66ffddc6a60ca99841afdb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-16-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Choynak = 20, piyola = 12. Choynak + piyola = ?",
+          "figure": "p035-1",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $20 + 12 = 32$.",
+            "incorrect": "Yana bir bor qarang: $20 + 12 = 32$."
+          },
+          "solution": [
+            "$20 + 12 = 32$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "vertikal o‘qi gorizontal o‘qi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "752bbc9054c1eb40e9a22629396f609df045d5601b66ffddc6a60ca99841afdb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-16-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Romb = 4, uchburchak = 3, beshburchak = 5. $(\\text{romb} + \\text{uchburchak}) - (\\text{beshburchak} - \\text{romb}) = ?$",
+          "figure": "p036-3",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 - 1 = 6$.",
+            "incorrect": "Yana bir bor qarang: $4 + 3 = 7$."
+          },
+          "solution": [
+            "$4 + 3 = 7$.",
+            "$5 - 4 = 1$.",
+            "$7 - 1 = 6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "ekanini bilgan holda topshiriqni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "37ccb87fef1f44bf3e84e7fc2a2139623567aa44ae29445a00fb32c3ec93fdd4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-16-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Beshburchak + beshburchak + uchburchak + uchburchak = ? (beshburchak = 5, uchburchak = 3)",
+          "figure": "p036-3",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 + 5 + 3 + 3 = 16$.",
+            "incorrect": "Yana bir bor qarang: $5 + 5 + 3 + 3 = 16$."
+          },
+          "solution": [
+            "$5 + 5 + 3 + 3 = 16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "ekanini bilgan holda topshiriqni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "37ccb87fef1f44bf3e84e7fc2a2139623567aa44ae29445a00fb32c3ec93fdd4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-16-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadratning nechta simmetriya o‘qi bor?",
+          "figure": "p036-2",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 ta o‘rta chiziq va 2 ta diagonal.",
+            "incorrect": "Yana bir bor qarang: 2 ta o‘rta chiziq va 2 ta diagonal."
+          },
+          "solution": [
+            "2 ta o‘rta chiziq va 2 ta diagonal."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Har bir shaklda nechtadan simmetriya o'qlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "37ccb87fef1f44bf3e84e7fc2a2139623567aa44ae29445a00fb32c3ec93fdd4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            35,
+            36
+          ],
+          "page_text_sha256": [
+            "752bbc9054c1eb40e9a22629396f609df045d5601b66ffddc6a60ca99841afdb",
+            "37ccb87fef1f44bf3e84e7fc2a2139623567aa44ae29445a00fb32c3ec93fdd4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-17-r2",
+      "sequence": 17,
+      "title": "Hajmli shakllar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p037-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p037-1-b.webp",
+          "width": 814,
+          "height": 262
+        },
+        {
+          "id": "p037-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p037-2.webp",
+          "width": 945,
+          "height": 95
+        },
+        {
+          "id": "p037-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p037-3.webp",
+          "width": 946,
+          "height": 562
+        },
+        {
+          "id": "p038-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p038-1.webp",
+          "width": 918,
+          "height": 284
+        },
+        {
+          "id": "p038-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p038-2.webp",
+          "width": 551,
+          "height": 179
+        }
+      ],
+      "cards": [
+        {
+          "title": "Hajmli shakllar",
+          "body": "**Shar**, **kub**, **piramida**, **konus**, **silindr**, **kuboid** (to‘g‘ri burchakli parallelepiped) va **prizma** — hajmli shakllar.\n\nAtrofimizda: koptok — shar, Rubik kubigi — kub, shlyapa — silindr, chamadon — kuboid.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Hajmli shakllarga qarang"
+            }
+          ],
+          "figures": [
+            "p037-1",
+            "p037-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "b12cc47433d6181f53da2cecb30a76ca6c32095ccdcbb15c0de1ad5e6774d5af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yassi va hajmli",
+          "body": "Doira, uchburchak, kvadrat — **yassi** shakllar: ular qog‘ozda yotadi.\n\nShar, kub, piramida — **hajmli**: ularni qo‘lga olish mumkin. Konusga yondan qarasak uchburchak, silindrga yondan qarasak to‘rtburchak ko‘ramiz.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Shakllarni ikki guruhga bo'ling"
+            }
+          ],
+          "figures": [
+            "p037-2",
+            "p038-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "b12cc47433d6181f53da2cecb30a76ca6c32095ccdcbb15c0de1ad5e6774d5af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Piramidalar",
+          "problem": "O‘quvchilar 28 ta shakl tayyorladi: 14 tasi shar, 3 tasi kub, qolganlari piramida. Nechta piramida?",
+          "steps": [
+            "$14 + 3 = 17$.",
+            "$28 - 17 = 11$."
+          ],
+          "answer": "11 ta",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "hajmli naqsh yasash uchun 28 ta shakl"
+            }
+          ],
+          "figure": "p038-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "74148a1c7fd9b07771711078303cc885a170735a7343929691dfe6bf031126ff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-17-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Simdan tomoni 3 dm bo‘lgan kvadrat yasaldi. Sim necha detsimetr?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 + 3 + 3 + 3 = 12$.",
+            "incorrect": "Yana bir bor qarang: $3 + 3 + 3 + 3 = 12$."
+          },
+          "solution": [
+            "$3 + 3 + 3 + 3 = 12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Simdan tomoni 3 dm bo'lgan kvadrat yasaldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "74148a1c7fd9b07771711078303cc885a170735a7343929691dfe6bf031126ff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-17-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Shu 12 dm simdan teng tomonli uchburchak yasaldi. Uning har bir tomoni necha detsimetr?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta teng tomon: $4 + 4 + 4 = 12$.",
+            "incorrect": "Yana bir bor qarang: Uchta teng tomon: $4 + 4 + 4 = 12$."
+          },
+          "solution": [
+            "Uchta teng tomon: $4 + 4 + 4 = 12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Simdan tomoni 3 dm bo'lgan kvadrat yasaldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "74148a1c7fd9b07771711078303cc885a170735a7343929691dfe6bf031126ff"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-17-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kvadrat jadvalda qatorlar yig‘indisi 13, 15, 17; ustunlar 15, 19, 11. Birinchi qatorda 8 va 2 bor. Birinchi katakdagi son?",
+          "figure": "p037-1",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $13 - 8 - 2 = 3$.",
+            "incorrect": "Yana bir bor qarang: $13 - 8 - 2 = 3$."
+          },
+          "solution": [
+            "$13 - 8 - 2 = 3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "shar, kub, piramida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "b12cc47433d6181f53da2cecb30a76ca6c32095ccdcbb15c0de1ad5e6774d5af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-17-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Shu jadvalda birinchi ustun: 3, 2 va ?; yig‘indisi 15. Noma’lum son?",
+          "figure": "p037-1",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15 - 3 - 2 = 10$.",
+            "incorrect": "Yana bir bor qarang: $15 - 3 - 2 = 10$."
+          },
+          "solution": [
+            "$15 - 3 - 2 = 10$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "shar, kub, piramida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "b12cc47433d6181f53da2cecb30a76ca6c32095ccdcbb15c0de1ad5e6774d5af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-17-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi narsa shar shakliga o‘xshaydi?",
+          "figure": "p037-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chamadon"
+            },
+            {
+              "id": "o2",
+              "label": "Koptok"
+            },
+            {
+              "id": "o3",
+              "label": "Shlyapa"
+            },
+            {
+              "id": "o4",
+              "label": "Tort bo‘lagi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Koptok — shar, chamadon — kuboid, shlyapa — silindr.",
+            "incorrect": "Yana bir bor qarang: Koptok — shar, chamadon — kuboid, shlyapa — silindr."
+          },
+          "solution": [
+            "Koptok — shar, chamadon — kuboid, shlyapa — silindr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Hajmli shakllarga qarang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "b12cc47433d6181f53da2cecb30a76ca6c32095ccdcbb15c0de1ad5e6774d5af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-17-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi shakl hajmli emas?",
+          "figure": "p037-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kub"
+            },
+            {
+              "id": "o2",
+              "label": "Doira"
+            },
+            {
+              "id": "o3",
+              "label": "Piramida"
+            },
+            {
+              "id": "o4",
+              "label": "Shar"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Doira — yassi shakl, qolganlari hajmli.",
+            "incorrect": "Yana bir bor qarang: Doira — yassi shakl, qolganlari hajmli."
+          },
+          "solution": [
+            "Doira — yassi shakl, qolganlari hajmli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Shakllarni ikki guruhga bo'ling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "b12cc47433d6181f53da2cecb30a76ca6c32095ccdcbb15c0de1ad5e6774d5af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            37,
+            38
+          ],
+          "page_text_sha256": [
+            "b12cc47433d6181f53da2cecb30a76ca6c32095ccdcbb15c0de1ad5e6774d5af",
+            "74148a1c7fd9b07771711078303cc885a170735a7343929691dfe6bf031126ff"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1297 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch15",
+    "order": 15,
+    "title": "Takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-29-r1",
+      "sequence": 29,
+      "title": "Takrorlash: aeroportlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p085-aeroportdagi-samolyotlar",
+          "kind": "image",
+          "src": "matematika-4-p4/p085-aeroportdagi-samolyotlar.webp",
+          "width": 439,
+          "height": 255
+        },
+        {
+          "id": "p085-aeroportlar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p085-aeroportlar-jadvali.webp",
+          "width": 944,
+          "height": 248
+        },
+        {
+          "id": "p085-introskop-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p085-introskop-kodi.webp",
+          "width": 970,
+          "height": 286
+        }
+      ],
+      "cards": [
+        {
+          "title": "Amallar tartibi",
+          "body": "Qavs ichini avval hisoblang. Keyin ko‘paytirish yoki bo‘lishni, so‘ng qo‘shish yoki ayirishni bajaring.",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Maydoni bo‘yicha dunyodagi eng katta aeroport qaysi?"
+            }
+          ],
+          "figure": "p085-aeroportlar-jadvali",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "f50a83c059606353d6c9cacad8952c29dd61ea864a2874c9877b6cddbf408e7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Soatlik miqdor",
+          "body": "Aeroportda bir soatda 1 000 kishi tekshiruvdan o‘tishi mumkin. Bir necha soat uchun 1 000 ni soatlar soniga ko‘paytiring.",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "imkoniyati 1000 kishi/soat."
+            }
+          ],
+          "figure": "p085-aeroportdagi-samolyotlar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "f50a83c059606353d6c9cacad8952c29dd61ea864a2874c9877b6cddbf408e7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uchish-qo‘nish yo‘lagi",
+          "problem": "Yo‘lakning bo‘yi 3 905 m, eni 60 m. Har kvadrat metriga 25 kg asfalt ketadi. Jami qancha asfalt kerak?",
+          "steps": [
+            "Yo‘lak yuzi $3905\\times60=234300$ m².",
+            "Asfalt $234300\\times25=5857500$ kg."
+          ],
+          "answer": "5 857 500 kg",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Yo‘lakning har bir kvadrat metriga 25 kg asfalt sarflandi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b81e5f32e855374218327fe9781aff622c4a3d9658b3aade635ebd2847573eb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-29-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Aeroportlar ostidagi ifodalarni hisoblang. Eng katta natija qaysi aeroportniki?",
+          "figure": "p085-aeroportlar-jadvali",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qirol Fahd aeroporti"
+            },
+            {
+              "id": "o2",
+              "label": "Denver aeroporti"
+            },
+            {
+              "id": "o3",
+              "label": "Istanbul aeroporti"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chapdan o‘ngga 776, 136 va 77 chiqadi. Eng kattasi 776.",
+            "incorrect": "Yana bir bor qarang: Chapdan o‘ngga 776, 136 va 77 chiqadi. Eng kattasi 776."
+          },
+          "solution": [
+            "Chapdan o‘ngga 776, 136 va 77 chiqadi. Eng kattasi 776."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Maydoni bo‘yicha dunyodagi eng katta aeroport qaysi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "f50a83c059606353d6c9cacad8952c29dd61ea864a2874c9877b6cddbf408e7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-29-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ifodalarni hisoblang. Pastdagi sonlarga mos harflarni o‘qing. Asbobning nomi qanday?",
+          "figure": "p085-introskop-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "INTROSKOP"
+            },
+            {
+              "id": "o2",
+              "label": "INTORSKOP"
+            },
+            {
+              "id": "o3",
+              "label": "INTROKSOP"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2 497 I, 5 747 N, 8 427 T, 4 215 R, 28 O, 602 S, 15 296 K, 28 O, 49 140 P.",
+            "incorrect": "Yana bir bor qarang: 2 497 I, 5 747 N, 8 427 T, 4 215 R, 28 O, 602 S, 15 296 K, 28 O, 49 140 P."
+          },
+          "solution": [
+            "2 497 I, 5 747 N, 8 427 T, 4 215 R, 28 O, 602 S, 15 296 K, 28 O, 49 140 P."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "U yo‘lovchilarning yukidagi xavfli moddalarni topishga yordam beradi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "f50a83c059606353d6c9cacad8952c29dd61ea864a2874c9877b6cddbf408e7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-29-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Aeroport soatiga 1 000 kishini tekshira oladi. Bir haftada necha kishini tekshira oladi?",
+          "answer": {
+            "type": "number",
+            "value": "168000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $168\\times1000=168000$.",
+            "incorrect": "Yana bir bor qarang: Bir hafta $7\\times24=168$ soat."
+          },
+          "solution": [
+            "Bir hafta $7\\times24=168$ soat.",
+            "$168\\times1000=168000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Aeroport bir sutkada, bir haftada, bir oyda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "f50a83c059606353d6c9cacad8952c29dd61ea864a2874c9877b6cddbf408e7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-29-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aeroportda 11 512 xodim bor. Ularning $\\frac18$ qismi yozda, yarmi qishda, 25 foizi kuzda tug‘ilgan. Bahorda tug‘ilganlar nechta?",
+          "answer": {
+            "type": "number",
+            "value": "1439"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bahorga $\\frac18$ qoldi. $11512\\div8=1439$.",
+            "incorrect": "Yana bir bor qarang: Qish $\\frac48$, kuz $\\frac28$, yoz $\\frac18$."
+          },
+          "solution": [
+            "Qish $\\frac48$, kuz $\\frac28$, yoz $\\frac18$.",
+            "Bahorga $\\frac18$ qoldi. $11512\\div8=1439$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Bahorda aeroport xodimlarining necha nafariga tabriknoma yoziladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b81e5f32e855374218327fe9781aff622c4a3d9658b3aade635ebd2847573eb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-29-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$(1042+x)\\div12=95$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "98"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=1140-1042=98$.",
+            "incorrect": "Yana bir bor qarang: $1042+x=95\\times12=1140$."
+          },
+          "solution": [
+            "$1042+x=95\\times12=1140$.",
+            "$x=1140-1042=98$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Tenglamalarni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b81e5f32e855374218327fe9781aff622c4a3d9658b3aade635ebd2847573eb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-29-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "32 ta samolyotning har biri 3 kunda 2 marta uchadi. 30 kunlik aprelda barcha samolyotlar jami necha marta uchadi?",
+          "answer": {
+            "type": "number",
+            "value": "640"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $32\\times20=640$ marta.",
+            "incorrect": "Yana bir bor qarang: Bitta samolyot $30\\div3\\times2=20$ marta uchadi."
+          },
+          "solution": [
+            "Bitta samolyot $30\\div3\\times2=20$ marta uchadi.",
+            "Jami $32\\times20=640$ marta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "aprel oyida jami necha marta parvoz qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b81e5f32e855374218327fe9781aff622c4a3d9658b3aade635ebd2847573eb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-29-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aeroport to‘rt oyda 2 419 700 yo‘lovchiga xizmat ko‘rsatdi. O‘rtacha bir oyda nechta yo‘lovchi bo‘lgan?",
+          "answer": {
+            "type": "number",
+            "value": "604925"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2419700\\div4=604925$.",
+            "incorrect": "Yana bir bor qarang: $2419700\\div4=604925$."
+          },
+          "solution": [
+            "$2419700\\div4=604925$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Aeroport bu yil har oyda o‘rtacha necha nafar yo‘lovchiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b81e5f32e855374218327fe9781aff622c4a3d9658b3aade635ebd2847573eb3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            85,
+            86
+          ],
+          "page_text_sha256": [
+            "f50a83c059606353d6c9cacad8952c29dd61ea864a2874c9877b6cddbf408e7a",
+            "b81e5f32e855374218327fe9781aff622c4a3d9658b3aade635ebd2847573eb3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-30-r2",
+      "sequence": 30,
+      "title": "Takrorlash: qo‘l yuki va chiptalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p087-qol-yuki-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p087-qol-yuki-jadvali.webp",
+          "width": 900,
+          "height": 291
+        },
+        {
+          "id": "p088-aravacha-va-orindiq-olchamlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p088-aravacha-va-orindiq-olchamlari.webp",
+          "width": 964,
+          "height": 287
+        },
+        {
+          "id": "p088-boyalgan-kasrlar",
+          "kind": "image",
+          "src": "matematika-4-p4/p088-boyalgan-kasrlar.webp",
+          "width": 625,
+          "height": 182
+        },
+        {
+          "id": "p088-boyalgan-uchburchak",
+          "kind": "image",
+          "src": "matematika-4-p4/p088-boyalgan-uchburchak.webp",
+          "width": 296,
+          "height": 233
+        }
+      ],
+      "cards": [
+        {
+          "title": "Yuk massasini topish",
+          "body": "Buyumlar massasini bir xil birlikda yozing. Massalarni qo‘shing va 5 kg bilan taqqoslang.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "11 yoshgacha bo‘lgan bolalar uchun qo‘l yuki 5 kg deb belgilangan."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "873913a31b9c218bca643d6267c7d29ebd5f2e35f379e71e89b94d97d89a60d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p087-qol-yuki-jadvali"
+        },
+        {
+          "title": "Noto‘g‘ri kasrdan aralash kasrga",
+          "body": "Suratni maxrajga bo‘ling. Bo‘linma butun qism, qoldiq esa kasrning surati bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Noto‘g‘ri kasrni aralash kasr ko‘rinishida yozing"
+            }
+          ],
+          "figure": "p088-boyalgan-uchburchak",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "003c71039ec5f17d4b279a4d9576237106d9a827768a44280f13b1cc612c15e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ona va bola chiptasi",
+          "problem": "Onaning chiptasi 1 178 000 so‘m. Besh yoshli bolaning chiptasi shuning yarmi. Jami qancha to‘lashadi?",
+          "steps": [
+            "Bolaga $1178000\\div2=589000$ so‘m.",
+            "Jami $1178000+589000=1767000$ so‘m."
+          ],
+          "answer": "1 767 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Bolalar chiptasining narxi kattalar chiptasi narxining yarmiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "873913a31b9c218bca643d6267c7d29ebd5f2e35f379e71e89b94d97d89a60d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-30-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvalga qarang. Qaysi uchta buyum birga 5 kg dan oshmaydi?",
+          "figure": "p087-qol-yuki-jadvali",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kurtka, adyol, kitob"
+            },
+            {
+              "id": "o2",
+              "label": "Kurtka, chambarak, planshet"
+            },
+            {
+              "id": "o3",
+              "label": "Termos, kitob, planshet"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Termos, kitob va planshet $1280+560+1980=3820$ g. Bu 5 kg dan kam.",
+            "incorrect": "Yana bir bor qarang: Termos, kitob va planshet $1280+560+1980=3820$ g. Bu 5 kg dan kam."
+          },
+          "solution": [
+            "Termos, kitob va planshet $1280+560+1980=3820$ g. Bu 5 kg dan kam."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Ularning massasi qancha bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "873913a31b9c218bca643d6267c7d29ebd5f2e35f379e71e89b94d97d89a60d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-30-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kurtka va termos birga necha gramm?",
+          "figure": "p087-qol-yuki-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "4930"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3650+1280=4930$ g.",
+            "incorrect": "Yana bir bor qarang: $3650+1280=4930$ g."
+          },
+          "solution": [
+            "$3650+1280=4930$ g."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Ularning massasi qancha bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "873913a31b9c218bca643d6267c7d29ebd5f2e35f379e71e89b94d97d89a60d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-30-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "22 ning barcha bo‘luvchilarini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "1, 2, 4, 11, 22"
+            },
+            {
+              "id": "o2",
+              "label": "1, 2, 11, 22"
+            },
+            {
+              "id": "o3",
+              "label": "1, 11, 22"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1\\times22=22$ va $2\\times11=22$. Barcha bo‘luvchilar shu juftliklarda.",
+            "incorrect": "Yana bir bor qarang: $1\\times22=22$ va $2\\times11=22$. Barcha bo‘luvchilar shu juftliklarda."
+          },
+          "solution": [
+            "$1\\times22=22$ va $2\\times11=22$. Barcha bo‘luvchilar shu juftliklarda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "12, 59, 60 sonlarining barcha bo‘luvchilarini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "873913a31b9c218bca643d6267c7d29ebd5f2e35f379e71e89b94d97d89a60d4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-30-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uchta o‘lchami yig‘indisi 115 cm dan oshmaydigan buyumni tanlang.",
+          "figure": "p088-aravacha-va-orindiq-olchamlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bolalar aravachasi"
+            },
+            {
+              "id": "o2",
+              "label": "Avtoo‘rindiq"
+            },
+            {
+              "id": "o3",
+              "label": "Yo‘lbeshik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘lchamlarni qo‘shing. Aravacha 114 cm, avtoo‘rindiq 165 cm va yo‘lbeshik 154 cm.",
+            "incorrect": "Yana bir bor qarang: O‘lchamlarni qo‘shing. Aravacha 114 cm, avtoo‘rindiq 165 cm va yo‘lbeshik 154 cm."
+          },
+          "solution": [
+            "O‘lchamlarni qo‘shing. Aravacha 114 cm, avtoo‘rindiq 165 cm va yo‘lbeshik 154 cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "yig‘indisi 115 cm dan oshmasligi kerak."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "003c71039ec5f17d4b279a4d9576237106d9a827768a44280f13b1cc612c15e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-30-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Qizil shaklning bo‘yalgan qismini kasrda yozing.",
+          "figure": "p088-boyalgan-kasrlar",
+          "answer": {
+            "type": "number",
+            "value": "3/7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 7 ta olti burchakdan 3 tasi bo‘yalgan. $\\frac37$.",
+            "incorrect": "Yana bir bor qarang: 7 ta olti burchakdan 3 tasi bo‘yalgan. $\\frac37$."
+          },
+          "solution": [
+            "7 ta olti burchakdan 3 tasi bo‘yalgan. $\\frac37$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Kasr ko‘rinishida yozing."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "003c71039ec5f17d4b279a4d9576237106d9a827768a44280f13b1cc612c15e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-30-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac{67}{13}$ ni aralash kasrda yozing.",
+          "answer": {
+            "type": "number",
+            "value": "5 2/13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $67=13\\times5+2$. Aralash kasr $5\\frac2{13}$.",
+            "incorrect": "Yana bir bor qarang: $67=13\\times5+2$. Aralash kasr $5\\frac2{13}$."
+          },
+          "solution": [
+            "$67=13\\times5+2$. Aralash kasr $5\\frac2{13}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Noto‘g‘ri kasrni aralash kasr ko‘rinishida yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "003c71039ec5f17d4b279a4d9576237106d9a827768a44280f13b1cc612c15e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-30-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kattalar chiptasi 976 000 so‘m. 11 yoshli bolaniki shu narxning $\\frac{75}{100}$ qismi, 18 oylik bolaniki $\\frac1{10}$ qismi. Ikki katta va ikki bola uchun jami necha so‘m kerak?",
+          "answer": {
+            "type": "number",
+            "value": "2781600"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $1952000+732000+97600=2781600$.",
+            "incorrect": "Yana bir bor qarang: Kattalar uchun $976000\\times2=1952000$ so‘m."
+          },
+          "solution": [
+            "Kattalar uchun $976000\\times2=1952000$ so‘m.",
+            "Bolalar uchun 732 000 va 97 600 so‘m.",
+            "$1952000+732000+97600=2781600$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "11 yoshli o‘g‘li va 18 oylik qizchasi bo‘lgan ota va ona"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "003c71039ec5f17d4b279a4d9576237106d9a827768a44280f13b1cc612c15e7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            87,
+            88
+          ],
+          "page_text_sha256": [
+            "873913a31b9c218bca643d6267c7d29ebd5f2e35f379e71e89b94d97d89a60d4",
+            "003c71039ec5f17d4b279a4d9576237106d9a827768a44280f13b1cc612c15e7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-4-p4-31-r2",
+      "sequence": 31,
+      "title": "Takrorlash: sayohat va xarajat",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p089-valutalar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p089-valutalar-jadvali.webp",
+          "width": 734,
+          "height": 369
+        },
+        {
+          "id": "p089-teatr-uchun-pul",
+          "kind": "image",
+          "src": "matematika-4-p4/p089-teatr-uchun-pul.webp",
+          "width": 715,
+          "height": 122
+        },
+        {
+          "id": "p089-kiyim-tikish-xarajatlari-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p089-kiyim-tikish-xarajatlari-jadvali.webp",
+          "width": 902,
+          "height": 237
+        },
+        {
+          "id": "p090-gulqogoz-yopishtiriladigan-xona",
+          "kind": "image",
+          "src": "matematika-4-p4/p090-gulqogoz-yopishtiriladigan-xona.webp",
+          "width": 398,
+          "height": 347
+        }
+      ],
+      "cards": [
+        {
+          "title": "Jadval bo‘yicha valuta hisoblash",
+          "body": "Har bir pul birligini jadvaldagi qiymatiga ko‘paytiring. Keyin natijalarni qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Valuta ayirboshlash shoxobchasida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "d00bdb5dc5d8eb693e1427878bc41c2144a5d8590c135d29f45756723858183c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figure": "p089-valutalar-jadvali"
+        },
+        {
+          "title": "Xaridning narxi",
+          "body": "Har bir narxni miqdoriga ko‘paytiring. Natijalarni qo‘shib, jami xarajatni toping.",
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Teatr to‘garagida spektakl uchun 8 ta kiyim tikish kerak."
+            }
+          ],
+          "figures": [
+            "p089-kiyim-tikish-xarajatlari-jadvali",
+            "p089-teatr-uchun-pul"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "d00bdb5dc5d8eb693e1427878bc41c2144a5d8590c135d29f45756723858183c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Dam olish uyida bo‘sh joy",
+          "problem": "Uchta binoning har biri ikki qavatli. Har qavatda oltita ikki kishilik xona bor. 50 sayyohdan keyin nechta bo‘sh joy qoladi?",
+          "steps": [
+            "Jami $3\\times2\\times6\\times2=72$ joy.",
+            "$72-50=22$ joy qoladi."
+          ],
+          "answer": "22 joy",
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Dam olish uyiga avtobusda 50 nafar sayyoh keldi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "2f92efdaf66e0df0eff339109d2903fe7e1d1e8d1a5341426384b2af10f2e48f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-31-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadval bo‘yicha 130 dollar va 60 yevroga jami necha mahalliy pul birligi beriladi?",
+          "figure": "p089-valutalar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "29740"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60\\times162=9720$. Jami $20020+9720=29740$.",
+            "incorrect": "Yana bir bor qarang: $130\\times154=20020$."
+          },
+          "solution": [
+            "$130\\times154=20020$.",
+            "$60\\times162=9720$. Jami $20020+9720=29740$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "130 dollar va 60 yevro pulingiz bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "d00bdb5dc5d8eb693e1427878bc41c2144a5d8590c135d29f45756723858183c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-31-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kiyim tikish uchun kerakli to‘rtta xarid jadvalda berilgan. Jami necha so‘m kerak?",
+          "figure": "p089-kiyim-tikish-xarajatlari-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "65500"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $48000+4000+3000+10500=65500$.",
+            "incorrect": "Yana bir bor qarang: Gazlama 48 000 so‘m, ip 4 000 so‘m, tugma 3 000 so‘m, tasma 10 500 so‘m."
+          },
+          "solution": [
+            "Gazlama 48 000 so‘m, ip 4 000 so‘m, tugma 3 000 so‘m, tasma 10 500 so‘m.",
+            "$48000+4000+3000+10500=65500$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Teatr to‘garagida spektakl uchun 8 ta kiyim tikish kerak."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "d00bdb5dc5d8eb693e1427878bc41c2144a5d8590c135d29f45756723858183c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-31-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Avtobus va metro uchun yo‘l haqi har birida 1 600 so‘m. Muzqaymoq 7 000 so‘m. Faqat bog‘ga borish va muzqaymoq uchun qancha pul kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10 200 so‘m"
+            },
+            {
+              "id": "o2",
+              "label": "8 600 so‘m"
+            },
+            {
+              "id": "o3",
+              "label": "13 400 so‘m"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki yo‘l haqi $1600\\times2=3200$ so‘m. $3200+7000=10200$ so‘m.",
+            "incorrect": "Yana bir bor qarang: Ikki yo‘l haqi $1600\\times2=3200$ so‘m. $3200+7000=10200$ so‘m."
+          },
+          "solution": [
+            "Ikki yo‘l haqi $1600\\times2=3200$ so‘m. $3200+7000=10200$ so‘m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Agar yo‘l haqi 1 600 so‘m, muzqaymoq narxi 7000 so‘m"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "2f92efdaf66e0df0eff339109d2903fe7e1d1e8d1a5341426384b2af10f2e48f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-31-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$16+48\\div x=40$. $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=48\\div24=2$.",
+            "incorrect": "Yana bir bor qarang: $48\\div x=40-16=24$."
+          },
+          "solution": [
+            "$48\\div x=40-16=24$.",
+            "$x=48\\div24=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Tenglamalarni tekshirishlar bilan yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "2f92efdaf66e0df0eff339109d2903fe7e1d1e8d1a5341426384b2af10f2e48f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-31-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$320\\div(52-y)=8$. $y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=52-40=12$.",
+            "incorrect": "Yana bir bor qarang: $52-y=320\\div8=40$."
+          },
+          "solution": [
+            "$52-y=320\\div8=40$.",
+            "$y=52-40=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Tenglamalarni tekshirishlar bilan yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "2f92efdaf66e0df0eff339109d2903fe7e1d1e8d1a5341426384b2af10f2e48f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-31-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Xona devorlaridan 2 m² li deraza va 3 m² li eshik yuzini ayiring. Necha kvadrat metrga gulqog‘oz yopishtiriladi?",
+          "figure": "p090-gulqogoz-yopishtiriladigan-xona",
+          "answer": {
+            "type": "number",
+            "value": "37"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $42-2-3=37$ m².",
+            "incorrect": "Yana bir bor qarang: Devorlar yuzi $2\\times(4+3)\\times3=42$ m²."
+          },
+          "solution": [
+            "Devorlar yuzi $2\\times(4+3)\\times3=42$ m².",
+            "$42-2-3=37$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Xonada yuzi 2 m2 bo‘lgan deraza va yuzi 3 m2 bo‘lgan eshik bor."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "2f92efdaf66e0df0eff339109d2903fe7e1d1e8d1a5341426384b2af10f2e48f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-31-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Devorga 37 m² gulqog‘oz kerak. Bir o‘ram 10 m² va 80 000 so‘m turadi. Usta har kvadrat metr uchun 30 000 so‘m oladi. Jami necha so‘m sarflanadi?",
+          "answer": {
+            "type": "number",
+            "value": "1430000"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Usta haqi $37\\times30000=1110000$ so‘m. Jami $320000+1110000=1430000$.",
+            "incorrect": "Yana bir bor qarang: 4 ta o‘ram kerak. $4\\times80000=320000$ so‘m."
+          },
+          "solution": [
+            "4 ta o‘ram kerak. $4\\times80000=320000$ so‘m.",
+            "Usta haqi $37\\times30000=1110000$ so‘m. Jami $320000+1110000=1430000$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "ota-onangiz jami qancha pul sarflashini hisoblab toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "2f92efdaf66e0df0eff339109d2903fe7e1d1e8d1a5341426384b2af10f2e48f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            89,
+            90
+          ],
+          "page_text_sha256": [
+            "d00bdb5dc5d8eb693e1427878bc41c2144a5d8590c135d29f45756723858183c",
+            "2f92efdaf66e0df0eff339109d2903fe7e1d1e8d1a5341426384b2af10f2e48f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

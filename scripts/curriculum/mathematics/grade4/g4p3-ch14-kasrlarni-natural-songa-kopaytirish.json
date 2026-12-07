@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p3",
+  "chapter": {
+    "id": "math-4-p3-ch14",
+    "order": 14,
+    "title": "Kasrlarni natural songa ko‘paytirish"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p3-29-r2",
+      "sequence": 29,
+      "title": "Kasrlarni natural songa ko‘paytirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p088-teatr-niqoblari",
+          "kind": "image",
+          "src": "matematika-4-p3/p088-teatr-niqoblari.webp",
+          "width": 423,
+          "height": 278
+        },
+        {
+          "id": "p088-chipta-taxlamlari",
+          "kind": "image",
+          "src": "matematika-4-p3/p088-chipta-taxlamlari.webp",
+          "width": 876,
+          "height": 102
+        },
+        {
+          "id": "p089-teatr-chiptalari-sxemasi",
+          "kind": "image",
+          "src": "matematika-4-p3/p089-teatr-chiptalari-sxemasi-b.webp",
+          "width": 954,
+          "height": 281
+        },
+        {
+          "id": "p090-sahna-pardasi",
+          "kind": "image",
+          "src": "matematika-4-p3/p090-sahna-pardasi.webp",
+          "width": 245,
+          "height": 239
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir xil kasrlarni takroran qo‘shing",
+          "body": "$\\frac25\\times2=\\frac25+\\frac25=\\frac45$.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Ko‘p martali qo‘shishni eslang."
+            }
+          ],
+          "figure": "p088-teatr-niqoblari",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "a4fa64775a1f18e572b42a0145f53e6f929561c2e4e58ab67e119c24a5df4075"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Suratni ko‘paytiring",
+          "body": "Kasrni natural songa ko‘paytirganda maxraj o‘zgarmaydi. Masalan, $\\frac23\\times4=\\frac83=2\\frac23$.",
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "suratni shu songa ko‘paytirish kerak."
+            }
+          ],
+          "figure": "p090-sahna-pardasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "a4fa64775a1f18e572b42a0145f53e6f929561c2e4e58ab67e119c24a5df4075"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘ylaklar uchun tasma",
+          "problem": "Bitta raqqosa ko‘ylagiga $\\frac58$ m sariq tasma kerak. 10 ta ko‘ylakka necha metr kerak?",
+          "steps": [
+            "Suratni 10 ga ko‘paytiring. $\\frac58\\times10=\\frac{50}{8}$.",
+            "$\\frac{50}{8}=6\\frac28$ m."
+          ],
+          "answer": "$6\\frac28$ m",
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Bitta raqqosaning ko‘ylagiga sariq tasma kerak."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "45ce2fc035941c4a6fcca1357226181a5fb4b1b3bda210cde008e9f9c3eaa08a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p3-29-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi 5 ta taxlamning har birida 5 tadan chipta bor. Jami nechta chipta qolgan?",
+          "figure": "p088-chipta-taxlamlari",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5+5+5+5+5=5\\times5=25$ ta.",
+            "incorrect": "Yana bir bor qarang: $5+5+5+5+5=5\\times5=25$ ta."
+          },
+          "solution": [
+            "$5+5+5+5+5=5\\times5=25$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Agar 5 ta taxlam chiqqan bo‘lsa, nechta chipta qolgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "a4fa64775a1f18e572b42a0145f53e6f929561c2e4e58ab67e119c24a5df4075"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$\\frac3{11}\\times3$ ning javobini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\frac9{33}$"
+            },
+            {
+              "id": "o2",
+              "label": "$\\frac6{11}$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\frac9{11}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac3{11}+\\frac3{11}+\\frac3{11}=\\frac9{11}$.",
+            "incorrect": "Yana bir bor qarang: $\\frac3{11}+\\frac3{11}+\\frac3{11}=\\frac9{11}$."
+          },
+          "solution": [
+            "$\\frac3{11}+\\frac3{11}+\\frac3{11}=\\frac9{11}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "Mustaqil hisoblang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "a4fa64775a1f18e572b42a0145f53e6f929561c2e4e58ab67e119c24a5df4075"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\frac57\\times8=?$",
+          "answer": {
+            "type": "number",
+            "value": "5 5/7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Suratni 8 ga ko‘paytiring. $\\frac{5\\times8}{7}=\\frac{40}7=5\\frac57$.",
+            "incorrect": "Yana bir bor qarang: Suratni 8 ga ko‘paytiring. $\\frac{5\\times8}{7}=\\frac{40}7=5\\frac57$."
+          },
+          "solution": [
+            "Suratni 8 ga ko‘paytiring. $\\frac{5\\times8}{7}=\\frac{40}7=5\\frac57$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "O‘rganilgan qoida yordamida ko‘paytirishni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "a4fa64775a1f18e572b42a0145f53e6f929561c2e4e58ab67e119c24a5df4075"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\frac8{20}\\times14=?$",
+          "answer": {
+            "type": "number",
+            "value": "5 12/20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{112}{20}=5\\frac{12}{20}$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{8\\times14}{20}=\\frac{112}{20}$."
+          },
+          "solution": [
+            "$\\frac{8\\times14}{20}=\\frac{112}{20}$.",
+            "$\\frac{112}{20}=5\\frac{12}{20}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "O‘rganilgan qoida yordamida ko‘paytirishni bajaring."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "a4fa64775a1f18e572b42a0145f53e6f929561c2e4e58ab67e119c24a5df4075"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Konsertda $\\frac23$ soatdan uch bo‘lim, $\\frac13$ soatdan ikki tanaffus bor. Konsert necha soat davom etadi?",
+          "answer": {
+            "type": "number",
+            "value": "2 2/3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jami $2\\frac23$ soat.",
+            "incorrect": "Yana bir bor qarang: Bo‘limlar $\\frac23\\times3=2$ soat. Tanaffuslar $\\frac13\\times2=\\frac23$ soat."
+          },
+          "solution": [
+            "Bo‘limlar $\\frac23\\times3=2$ soat. Tanaffuslar $\\frac13\\times2=\\frac23$ soat.",
+            "Jami $2\\frac23$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "konsert qancha vaqt davom etadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "45ce2fc035941c4a6fcca1357226181a5fb4b1b3bda210cde008e9f9c3eaa08a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sxemaga qarang. Balet, opera va teatrga jami nechta chipta sotilgan?",
+          "figure": "p089-teatr-chiptalari-sxemasi",
+          "answer": {
+            "type": "number",
+            "value": "510"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Teatrga $340\\div2=170$ ta. Jami $340+170=510$ ta.",
+            "incorrect": "Yana bir bor qarang: Operaga $176-12=164$ ta. Balet va operaga jami $176+164=340$ ta."
+          },
+          "solution": [
+            "Operaga $176-12=164$ ta. Balet va operaga jami $176+164=340$ ta.",
+            "Teatrga $340\\div2=170$ ta. Jami $340+170=510$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Sxema bo‘yicha masala tuzing va uni yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "45ce2fc035941c4a6fcca1357226181a5fb4b1b3bda210cde008e9f9c3eaa08a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sahna eni 24 m, balandligi 17 m. Parda matosining umumiy eni sahna enidan ikki marta uzun. Matoning yuzi qancha?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "816 m²"
+            },
+            {
+              "id": "o2",
+              "label": "408 m²"
+            },
+            {
+              "id": "o3",
+              "label": "1 632 m²"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuzi $48\\times17=816$ m².",
+            "incorrect": "Yana bir bor qarang: Matoning eni $24\\times2=48$ m."
+          },
+          "solution": [
+            "Matoning eni $24\\times2=48$ m.",
+            "Yuzi $48\\times17=816$ m²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "pardaga ketadigan matoning yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "5f21defe07973dba6b09e54444cac779a04266a94b3ddb7cd1b713f2853cd00b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Spektakl 90 daqiqa. Birinchi bo‘lim bilan tanaffus 60 daqiqa, ikkinchi bo‘lim bilan tanaffus 50 daqiqa. Tanaffus necha daqiqa?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60+50-90=20$ daqiqa.",
+            "incorrect": "Yana bir bor qarang: Ikki vaqtni qo‘shganda tanaffus ikki marta sanaladi."
+          },
+          "solution": [
+            "Ikki vaqtni qo‘shganda tanaffus ikki marta sanaladi.",
+            "$60+50-90=20$ daqiqa."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Antrakt necha minut davom etadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "5f21defe07973dba6b09e54444cac779a04266a94b3ddb7cd1b713f2853cd00b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p3-29-r2:q9",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jamoada 96 kishi bor. $\\frac34$ qismi «Uyqudagi go‘zal»da, $\\frac56$ qismi «Qarsildoq»da qatnashadi. Qaysi baletda ko‘proq va necha marta?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "«Qarsildoq»da, $\\frac98$ marta"
+            },
+            {
+              "id": "o2",
+              "label": "«Uyqudagi go‘zal»da, $\\frac{10}9$ marta"
+            },
+            {
+              "id": "o3",
+              "label": "«Qarsildoq»da, $\\frac{10}9$ marta"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $80\\div72=\\frac{10}{9}$.",
+            "incorrect": "Yana bir bor qarang: «Uyqudagi go‘zal»da $96\\div4\\times3=72$ kishi, «Qarsildoq»da $96\\div6\\times5=80$ kishi."
+          },
+          "solution": [
+            "«Uyqudagi go‘zal»da $96\\div4\\times3=72$ kishi, «Qarsildoq»da $96\\div6\\times5=80$ kishi.",
+            "$80\\div72=\\frac{10}{9}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 90,
+              "quote": "Qaysi spektaklda ko‘p va necha marta ko‘p odam qatnashadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p3",
+              "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+              "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+              "pdf_pages": [
+                90
+              ],
+              "page_text_sha256": [
+                "5f21defe07973dba6b09e54444cac779a04266a94b3ddb7cd1b713f2853cd00b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p3",
+          "file_name": "matematika-4-sinf-3-qism-infoedu.pdf",
+          "sha256": "e3b10fa5243be0083b8b1200a3e0191e467903ecbd3f722baac672bbd9a05951",
+          "pdf_pages": [
+            88,
+            89,
+            90
+          ],
+          "page_text_sha256": [
+            "a4fa64775a1f18e572b42a0145f53e6f929561c2e4e58ab67e119c24a5df4075",
+            "45ce2fc035941c4a6fcca1357226181a5fb4b1b3bda210cde008e9f9c3eaa08a",
+            "5f21defe07973dba6b09e54444cac779a04266a94b3ddb7cd1b713f2853cd00b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3419 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 9,
+  "book_id": "math-uz-g9-p1",
+  "chapter": {
+    "id": "math-9-p1-ch02",
+    "order": 2,
+    "title": "Tenglamalar va tengsizliklar sistemalari"
+  },
+  "lessons": [
+    {
+      "key": "math-9-p1-16-r1",
+      "sequence": 16,
+      "title": "Ikkinchi darajali tenglama qatnashgan eng sodda sistemalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -5,
+            5
+          ],
+          "functions": [
+            {
+              "expr": "sqrt(13-x^2)",
+              "label": "$x^2+y^2=13$"
+            },
+            {
+              "expr": "-sqrt(13-x^2)"
+            },
+            {
+              "expr": "6/x",
+              "label": "$xy=6$"
+            }
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": 3,
+              "label": "$(2;3)$"
+            },
+            {
+              "x": 3,
+              "y": 2,
+              "label": "$(3;2)$"
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "graph",
+          "x_range": [
+            -8,
+            8
+          ],
+          "y_range": [
+            -8,
+            8
+          ],
+          "functions": [
+            {
+              "expr": "3-x",
+              "label": "$x+y=3$"
+            },
+            {
+              "expr": "-10/x",
+              "label": "$xy=-10$"
+            }
+          ],
+          "points": [
+            {
+              "x": 5,
+              "y": -2,
+              "label": "$(5;-2)$"
+            },
+            {
+              "x": -2,
+              "y": 5,
+              "label": "$(-2;5)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Masaladan sistemaga",
+          "body": "To‘g‘ri burchakli uchburchakning gipotenuzasi $\\sqrt{13}$ cm, yuzi $3\\ \\text{cm}^2$. Katetlarni $x$ va $y$ desak, Pifagor teoremasi va yuz formulasidan $\\begin{cases}x^2+y^2=13,\\\\ \\frac12xy=3\\end{cases}$ sistema hosil bo‘ladi. Rasmda aylana va giperbolaning kesishish nuqtalari sistemaning yechimlari.",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Uchburchakning katetlari x va y santimetrga teng bo‘lsin"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "3cc0c8e29b1bf57f7096666029d039957f8822ad00e1eba67898cfd55c0f747d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rniga qo‘yish usuli",
+          "body": "Sistemada birinchi darajali tenglama bo‘lsa, undan bir noma’lumni ikkinchisi orqali ifodalab, ikkinchi tenglamaga qo‘yamiz. Natijada bir noma’lumli kvadrat tenglama hosil bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Bu sistemani o‘rniga qo‘yish usuli bilan yechamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b808112bbf528e62eafb97b119a9e7310d580c228f300944c5c6e399529dcf52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Viyet teoremasi yordamida",
+          "body": "$\\begin{cases}x+y=3,\\\\ xy=-10\\end{cases}$ sistemada $x$ va $y$ sonlar $z^2-3z-10=0$ tenglamaning ildizlari (Viyet teoremasiga teskari teorema). $z_1=5$, $z_2=-2$, shuning uchun yechimlar $(5;-2)$ va $(-2;5)$.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Viyet teoremasiga teskari teoremaga ko‘ra"
+            }
+          ],
+          "figure": "f2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b808112bbf528e62eafb97b119a9e7310d580c228f300944c5c6e399529dcf52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘paytuvchilarga ajratish",
+          "body": "$\\begin{cases}x^2-y^2=16,\\\\ x-y=2\\end{cases}$ sistemada $x^2-y^2=(x-y)(x+y)$. $x-y=2$ ni qo‘yib, $x+y=8$ ni olamiz va chiziqli sistemani yechamiz.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "ni hosil qilamiz. Shunday qilib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "246a3e22a582f57ddb4241f8eeb77b3caa631e51b4a9be83cb81826ec95d4921"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Katetlarni topish",
+          "problem": "Gipotenuzasi $\\sqrt{13}$ cm, yuzi $3\\ \\text{cm}^2$ bo‘lgan to‘g‘ri burchakli uchburchakning katetlarini toping.",
+          "steps": [
+            "$\\begin{cases}x^2+y^2=13,\\\\ \\frac12xy=3.\\end{cases}$",
+            "Ikkinchi tenglamani $4$ ga ko‘paytirib birinchisiga qo‘shamiz: $x^2+y^2+2xy=25$, ya’ni $(x+y)^2=25$.",
+            "$x,y>0$, shuning uchun $x+y=5$, $y=5-x$.",
+            "$\\frac12x(5-x)=3$, ya’ni $x^2-5x+6=0$: $x_1=2$, $x_2=3$; mos ravishda $y_1=3$, $y_2=2$."
+          ],
+          "answer": "$2$ cm va $3$ cm",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Uchburchakning katetlari x va y santimetrga teng bo‘lsin"
+            },
+            {
+              "pdf_page": 69,
+              "quote": "Ikkala holda ham katetlardan biri 2 cm"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                68,
+                69
+              ],
+              "page_text_sha256": [
+                "3cc0c8e29b1bf57f7096666029d039957f8822ad00e1eba67898cfd55c0f747d",
+                "b808112bbf528e62eafb97b119a9e7310d580c228f300944c5c6e399529dcf52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rniga qo‘yish",
+          "problem": "Sistemani yeching: $\\begin{cases}x^2+4xy-2y^2=-29,\\\\ 3x-y-6=0.\\end{cases}$",
+          "steps": [
+            "Ikkinchi tenglamadan $y=3x-6$.",
+            "$x^2+4x(3x-6)-2(3x-6)^2=-29$, soddalashtirsak $5x^2-48x+43=0$.",
+            "$x_1=1$, $x_2=8{,}6$; $y=3x-6$ dan $y_1=-3$, $y_2=19{,}8$."
+          ],
+          "answer": "$(1;-3)$, $(8{,}6;\\ 19{,}8)$",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Bu sistemani o‘rniga qo‘yish usuli bilan yechamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "b808112bbf528e62eafb97b119a9e7310d580c228f300944c5c6e399529dcf52"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kvadratlar ayirmasi",
+          "problem": "Sistemani yeching: $\\begin{cases}x^2-y^2=16,\\\\ x-y=2.\\end{cases}$",
+          "steps": [
+            "$(x-y)(x+y)=16$, bunga $x-y=2$ ni qo‘yib $x+y=8$.",
+            "$\\begin{cases}x+y=8,\\\\ x-y=2\\end{cases}$ ni qo‘shish usuli bilan yechamiz: $x=5$, $y=3$."
+          ],
+          "answer": "$(5;3)$",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "ni hosil qilamiz. Shunday qilib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "246a3e22a582f57ddb4241f8eeb77b3caa631e51b4a9be83cb81826ec95d4921"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sistemani yeching: $\\begin{cases}x+y=5,\\\\ xy=6.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(2;3)$ va $(3;2)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(1;6)$ va $(6;1)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(-2;-3)$ va $(-3;-2)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(4;1)$ va $(1;4)$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $z_1=2$, $z_2=3$, shuning uchun $(2;3)$ va $(3;2)$.",
+            "incorrect": "Yana bir bor qarang: $x$ va $y$ — $z^2-5z+6=0$ tenglamaning ildizlari."
+          },
+          "solution": [
+            "$x$ va $y$ — $z^2-5z+6=0$ tenglamaning ildizlari.",
+            "$z_1=2$, $z_2=3$, shuning uchun $(2;3)$ va $(3;2)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "3c19b9f96ca1bfd0f81c3788a541cecd7a0dfe42fd48770423127222c97389e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikki sonning yig‘indisi $18$ ga, ko‘paytmasi esa $65$ ga teng. Shu sonlarning kattasini toping.",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $z=9\\pm\\sqrt{81-65}=9\\pm4$: $5$ va $13$. Kattasi $13$.",
+            "incorrect": "Yana bir bor qarang: Sonlar $z^2-18z+65=0$ tenglamaning ildizlari."
+          },
+          "solution": [
+            "Sonlar $z^2-18z+65=0$ tenglamaning ildizlari.",
+            "$z=9\\pm\\sqrt{81-65}=9\\pm4$: $5$ va $13$. Kattasi $13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Ikki sonning yig‘indisi 18 ga,ularning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "3c19b9f96ca1bfd0f81c3788a541cecd7a0dfe42fd48770423127222c97389e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-16-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikki sonning o‘rta arifmetigi $20$ ga, o‘rta geometrigi esa $12$ ga teng. Shu sonlarning kichigini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $z^2-40z+144=0$: $z=20\\pm16$, ya’ni $36$ va $4$. Kichigi $4$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{x+y}2=20$ va $\\sqrt{xy}=12$, ya’ni $x+y=40$, $xy=144$."
+          },
+          "solution": [
+            "$\\frac{x+y}2=20$ va $\\sqrt{xy}=12$, ya’ni $x+y=40$, $xy=144$.",
+            "$z^2-40z+144=0$: $z=20\\pm16$, ya’ni $36$ va $4$. Kichigi $4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Ikki sonning o‘rta arifmetigi 20 ga,ularning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "3c19b9f96ca1bfd0f81c3788a541cecd7a0dfe42fd48770423127222c97389e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Sistemani yeching va $y$ ni yozing: $\\begin{cases}2x-y=3,\\\\ 2y+x=14.\\end{cases}$",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $y=2\\cdot4-3=5$.",
+            "incorrect": "Yana bir bor qarang: Birinchi tenglamadan $y=2x-3$."
+          },
+          "solution": [
+            "Birinchi tenglamadan $y=2x-3$.",
+            "$2(2x-3)+x=14$, $5x=20$, $x=4$.",
+            "$y=2\\cdot4-3=5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Ikki noma‘lumli birinchi darajali tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "246a3e22a582f57ddb4241f8eeb77b3caa631e51b4a9be83cb81826ec95d4921"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}y=x+6,\\\\ x^2-4y=-3\\end{cases}$ sistemaning $x>0$ bo‘lgan yechimida $y$ nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x_1=7$, $x_2=-3$. Musbat $x=7$ da $y=13$.",
+            "incorrect": "Yana bir bor qarang: $x^2-4(x+6)=-3$, ya’ni $x^2-4x-21=0$."
+          },
+          "solution": [
+            "$x^2-4(x+6)=-3$, ya’ni $x^2-4x-21=0$.",
+            "$x_1=7$, $x_2=-3$. Musbat $x=7$ da $y=13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "246a3e22a582f57ddb4241f8eeb77b3caa631e51b4a9be83cb81826ec95d4921"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-16-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sistemani yeching: $\\begin{cases}x-y=7,\\\\ x^2-y^2=14.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(2{,}5;\\ -4{,}5)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(7;\\ 0)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(4{,}5;\\ -2{,}5)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(4;\\ -3)$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\begin{cases}x+y=2,\\\\ x-y=7\\end{cases}$: $x=4{,}5$, $y=-2{,}5$.",
+            "incorrect": "Yana bir bor qarang: $(x-y)(x+y)=14$, bundan $7(x+y)=14$, $x+y=2$."
+          },
+          "solution": [
+            "$(x-y)(x+y)=14$, bundan $7(x+y)=14$, $x+y=2$.",
+            "$\\begin{cases}x+y=2,\\\\ x-y=7\\end{cases}$: $x=4{,}5$, $y=-2{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "3c19b9f96ca1bfd0f81c3788a541cecd7a0dfe42fd48770423127222c97389e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-16-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2+y^2=17,\\\\ xy=4\\end{cases}$ sistemada $x+y$ ning musbat qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x+y=\\pm5$; musbat qiymati $5$.",
+            "incorrect": "Yana bir bor qarang: $(x+y)^2=x^2+y^2+2xy=17+8=25$."
+          },
+          "solution": [
+            "$(x+y)^2=x^2+y^2+2xy=17+8=25$.",
+            "$x+y=\\pm5$; musbat qiymati $5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "3c19b9f96ca1bfd0f81c3788a541cecd7a0dfe42fd48770423127222c97389e8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-16-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchak shaklidagi maydon perimetri $1$ km bo‘lgan devor bilan o‘ralgan, yuzi $6$ ga. Maydonning bo‘yini toping (metrda).",
+          "answer": {
+            "type": "number",
+            "value": "300",
+            "unit": "m"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘yi $300$ m, eni $200$ m.",
+            "incorrect": "Yana bir bor qarang: $1\\ \\text{km}=1000$ m, $6$ ga $=60\\,000\\ \\text{m}^2$. $x+y=500$, $xy=60\\,000$."
+          },
+          "solution": [
+            "$1\\ \\text{km}=1000$ m, $6$ ga $=60\\,000\\ \\text{m}^2$. $x+y=500$, $xy=60\\,000$.",
+            "$z^2-500z+60\\,000=0$: $z=250\\pm50$, ya’ni $300$ va $200$.",
+            "Bo‘yi $300$ m, eni $200$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "To‘g‘ri to‘rtburchak shaklidagi maydonni 1 km uzunlikdagi devor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "241ddb9b61e73c05e4faf33aca02894e265a0a8f90d933be2e5cc01126409be0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            68,
+            69,
+            70,
+            71,
+            72
+          ],
+          "page_text_sha256": [
+            "3cc0c8e29b1bf57f7096666029d039957f8822ad00e1eba67898cfd55c0f747d",
+            "b808112bbf528e62eafb97b119a9e7310d580c228f300944c5c6e399529dcf52",
+            "246a3e22a582f57ddb4241f8eeb77b3caa631e51b4a9be83cb81826ec95d4921",
+            "3c19b9f96ca1bfd0f81c3788a541cecd7a0dfe42fd48770423127222c97389e8",
+            "241ddb9b61e73c05e4faf33aca02894e265a0a8f90d933be2e5cc01126409be0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-17-r1",
+      "sequence": 17,
+      "title": "Sistemalarni yechishning turli usullari: qo‘shish va almashtirish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "graph",
+          "x_range": [
+            -2,
+            14
+          ],
+          "y_range": [
+            -2,
+            14
+          ],
+          "functions": [
+            {
+              "expr": "12-x",
+              "label": "$x+y=12$"
+            },
+            {
+              "expr": "32/x",
+              "label": "$xy=32$"
+            }
+          ],
+          "points": [
+            {
+              "x": 4,
+              "y": 8,
+              "label": "$(4;8)$"
+            },
+            {
+              "x": 8,
+              "y": 4,
+              "label": "$(8;4)$"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "title": "Hadma-had qo‘shish",
+          "body": "Tenglamalarni qo‘shganda (yoki ayirganda) ba’zi hadlar yo‘qolsa, sistema soddalashadi. $\\begin{cases}x+y+2xy=10,\\\\ x+y-2xy=-2\\end{cases}$ da qo‘shsak $2x+2y=8$, ya’ni $y=4-x$.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sistema tenglamalarini hadma-had qo‘shib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "241ddb9b61e73c05e4faf33aca02894e265a0a8f90d933be2e5cc01126409be0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Butun ifodani almashtirish",
+          "body": "$\\begin{cases}x-y^2=3,\\\\ xy^2=28\\end{cases}$ da birinchi tenglamadan $y^2=x-3$ ni ikkinchisiga qo‘yamiz: $x(x-3)=28$. Agar $y^2$ manfiy chiqsa, bu holda haqiqiy yechim yo‘q.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sistemaning birinchi tenglamasidan"
+            },
+            {
+              "pdf_page": 73,
+              "quote": "haqiqiy ildizlar mavjud emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                72,
+                73
+              ],
+              "page_text_sha256": [
+                "241ddb9b61e73c05e4faf33aca02894e265a0a8f90d933be2e5cc01126409be0",
+                "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasrli tenglama",
+          "body": "$\\frac1x+\\frac1y=\\frac{x+y}{xy}$. Agar $x+y$ ma’lum bo‘lsa, ikkinchi tenglamadan $xy$ topiladi va Viyet teoremasi qo‘llanadi. Bunda $x\\ne0$, $y\\ne0$.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Sistemaning ikkinchi tenglamasini quyidagicha yozamiz"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qo‘shish usuli",
+          "problem": "Sistemani yeching: $\\begin{cases}x+y+2xy=10,\\\\ x+y-2xy=-2.\\end{cases}$",
+          "steps": [
+            "Qo‘shamiz: $2x+2y=8$, $y=4-x$.",
+            "Ikkinchi tenglamaga qo‘yamiz: $4-2x(4-x)=-2$, ya’ni $x^2-4x+3=0$.",
+            "$x_1=1$, $x_2=3$; $y_1=3$, $y_2=1$."
+          ],
+          "answer": "$(1;3)$, $(3;1)$",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sistema tenglamalarini hadma-had qo‘shib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "241ddb9b61e73c05e4faf33aca02894e265a0a8f90d933be2e5cc01126409be0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "$y^2$ ni ifodalash",
+          "problem": "Sistemani yeching: $\\begin{cases}x-y^2=3,\\\\ xy^2=28.\\end{cases}$",
+          "steps": [
+            "$y^2=x-3$, shuning uchun $x(x-3)=28$, $x^2-3x-28=0$: $x_1=7$, $x_2=-4$.",
+            "$x=7$ da $y^2=4$, $y=\\pm2$.",
+            "$x=-4$ da $y^2=-7<0$ — haqiqiy yechim yo‘q."
+          ],
+          "answer": "$(7;2)$, $(7;-2)$",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Sistemaning birinchi tenglamasidan"
+            },
+            {
+              "pdf_page": 73,
+              "quote": "haqiqiy ildizlar mavjud emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                72,
+                73
+              ],
+              "page_text_sha256": [
+                "241ddb9b61e73c05e4faf33aca02894e265a0a8f90d933be2e5cc01126409be0",
+                "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kasrli sistema",
+          "problem": "Sistemani yeching: $\\begin{cases}x+y=12,\\\\ \\frac1x+\\frac1y=\\frac38.\\end{cases}$",
+          "steps": [
+            "$\\frac{x+y}{xy}=\\frac38$, bunga $x+y=12$ ni qo‘yamiz: $\\frac{12}{xy}=\\frac38$, $xy=32$.",
+            "$\\begin{cases}x+y=12,\\\\ xy=32\\end{cases}$: $z^2-12z+32=0$, $z_1=4$, $z_2=8$."
+          ],
+          "answer": "$(4;8)$, $(8;4)$",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Berilgan sistemani yechish quyidagi sistemani yechishga keltirildi"
+            }
+          ],
+          "figure": "f1",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-17-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sistemani yeching: $\\begin{cases}xy-x+y=7,\\\\ xy+x-y=13.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(5;2)$ va $(2;5)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(5;2)$ va $(-2;-5)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(-5;-2)$ va $(2;5)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(10;1)$ va $(1;10)$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x(x-3)=10$: $x=5$ yoki $x=-2$; mos ravishda $y=2$ yoki $y=-5$.",
+            "incorrect": "Yana bir bor qarang: Qo‘shsak $2xy=20$, $xy=10$; ayirsak $2(x-y)=6$, $x-y=3$."
+          },
+          "solution": [
+            "Qo‘shsak $2xy=20$, $xy=10$; ayirsak $2(x-y)=6$, $x-y=3$.",
+            "$x(x-3)=10$: $x=5$ yoki $x=-2$; mos ravishda $y=2$ yoki $y=-5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-17-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}(x-1)(y-1)=2,\\\\ x+y=5\\end{cases}$ sistemada $xy$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $xy-5+1=2$, bundan $xy=6$.",
+            "incorrect": "Yana bir bor qarang: $(x-1)(y-1)=xy-(x+y)+1$."
+          },
+          "solution": [
+            "$(x-1)(y-1)=xy-(x+y)+1$.",
+            "$xy-5+1=2$, bundan $xy=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-17-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}2x+3y=3,\\\\ 4x^2-9y^2=27\\end{cases}$ sistemani yeching va $x$ ni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\begin{cases}2x+3y=3,\\\\ 2x-3y=9\\end{cases}$: $4x=12$, $x=3$, $y=-1$.",
+            "incorrect": "Yana bir bor qarang: $4x^2-9y^2=(2x-3y)(2x+3y)=27$, bundan $2x-3y=9$."
+          },
+          "solution": [
+            "$4x^2-9y^2=(2x-3y)(2x+3y)=27$, bundan $2x-3y=9$.",
+            "$\\begin{cases}2x+3y=3,\\\\ 2x-3y=9\\end{cases}$: $4x=12$, $x=3$, $y=-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-17-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2+y^2=34,\\\\ xy=15\\end{cases}$ sistemada $x+y$ ning eng katta qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x+y=\\pm8$, eng kattasi $8$.",
+            "incorrect": "Yana bir bor qarang: $(x+y)^2=34+2\\cdot15=64$."
+          },
+          "solution": [
+            "$(x+y)^2=34+2\\cdot15=64$.",
+            "$x+y=\\pm8$, eng kattasi $8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-17-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\frac1x+\\frac1y=1,\\\\ x+y=4\\end{cases}$ sistemani yeching va $x$ ni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $z^2-4z+4=0$, $z=2$. Demak $x=y=2$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{x+y}{xy}=1$, bundan $xy=x+y=4$."
+          },
+          "solution": [
+            "$\\frac{x+y}{xy}=1$, bundan $xy=x+y=4$.",
+            "$z^2-4z+4=0$, $z=2$. Demak $x=y=2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-17-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sistemani yeching: $\\begin{cases}x^2+y^2=10,\\\\ xy=3.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(3;1)$, $(1;3)$, $(-3;-1)$, $(-1;-3)$"
+            },
+            {
+              "id": "o2",
+              "label": "faqat $(3;1)$ va $(1;3)$"
+            },
+            {
+              "id": "o3",
+              "label": "faqat $(3;1)$ va $(-3;-1)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(2;1)$, $(1;2)$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x+y=4$ dan $(3;1)$, $(1;3)$; $x+y=-4$ dan $(-3;-1)$, $(-1;-3)$.",
+            "incorrect": "Yana bir bor qarang: $(x+y)^2=16$, $x+y=\\pm4$; $xy=3$."
+          },
+          "solution": [
+            "$(x+y)^2=16$, $x+y=\\pm4$; $xy=3$.",
+            "$x+y=4$ dan $(3;1)$, $(1;3)$; $x+y=-4$ dan $(-3;-1)$, $(-1;-3)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            72,
+            73,
+            76
+          ],
+          "page_text_sha256": [
+            "241ddb9b61e73c05e4faf33aca02894e265a0a8f90d933be2e5cc01126409be0",
+            "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7",
+            "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-18-r1",
+      "sequence": 18,
+      "title": "Sistemalarni yechishning turli usullari: bo‘lish va yangi o‘zgaruvchi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tenglamalarni bo‘lish",
+          "body": "$\\begin{cases}x^3-y^3=7,\\\\ x^2y-xy^2=2\\end{cases}$ da $x\\ne0$, $y\\ne0$, $x-y\\ne0$. Birinchisini ikkinchisiga bo‘lsak, $\\frac{x^2+xy+y^2}{xy}=\\frac72$, ya’ni $2x^2-5xy+2y^2=0$. Bu tenglamani $x$ ga nisbatan kvadrat tenglama deb yechamiz: $x=2y$ yoki $x=\\frac y2$.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "ikkinchi tenglamaga bo‘lib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kublar yig‘indisi formulasi",
+          "body": "$x^3+8y^3=(x+2y)(x^2-2xy+4y^2)$. Agar sistemada $x^2-2xy+4y^2$ ma’lum bo‘lsa, bo‘lish orqali $x+2y$ topiladi.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Kublar yig‘indisi formulasini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "e6921a24736be6186a9e49f2790f01851f65ee63216e77cb347b4958cb5377cb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yangi o‘zgaruvchi kiritish",
+          "body": "$\\sqrt{\\frac xy}-\\sqrt{\\frac yx}=\\frac56$ tenglamada $\\sqrt{\\frac xy}=t$ deb belgilasak, $\\sqrt{\\frac yx}=\\frac1t$, $t>0$ va tenglama $t-\\frac1t=\\frac56$ ko‘rinishga keladi.",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "deb belgilasak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "907dcda31dab94db2fa7ccce33d4daa869734ed2da7c77bdc07da7d9f7c3acc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bo‘lish usuli",
+          "problem": "Sistemani yeching: $\\begin{cases}x^3-y^3=7,\\\\ x^2y-xy^2=2.\\end{cases}$",
+          "steps": [
+            "Bo‘lamiz: $\\frac{(x-y)(x^2+xy+y^2)}{xy(x-y)}=\\frac72$, ya’ni $2x^2-5xy+2y^2=0$.",
+            "$x=2y$ bo‘lsa: $4y^3-2y^3=2$, $y=1$, $x=2$.",
+            "$x=\\frac y2$ bo‘lsa: $\\frac{y^3}4-\\frac{y^3}2=2$, $y^3=-8$, $y=-2$, $x=-1$."
+          ],
+          "answer": "$(2;1)$, $(-1;-2)$",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "ikkinchi tenglamaga bo‘lib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kublar yig‘indisi",
+          "problem": "Sistemani yeching: $\\begin{cases}x^2-2xy+4y^2=7,\\\\ x^3+8y^3=35.\\end{cases}$",
+          "steps": [
+            "$(x+2y)(x^2-2xy+4y^2)=35$, birinchi tenglamaga bo‘lsak $x+2y=5$.",
+            "$2y=5-x$ ni qo‘yamiz: $x^3+(5-x)^3=35$, ya’ni $x^2-5x+6=0$.",
+            "$x_1=3$, $y_1=1$; $x_2=2$, $y_2=\\frac32$."
+          ],
+          "answer": "$(3;1)$, $\\left(2;\\frac32\\right)$",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Kublar yig‘indisi formulasini"
+            },
+            {
+              "pdf_page": 75,
+              "quote": "Mos ravishda, y ning qiymatlarini topamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                74,
+                75
+              ],
+              "page_text_sha256": [
+                "e6921a24736be6186a9e49f2790f01851f65ee63216e77cb347b4958cb5377cb",
+                "907dcda31dab94db2fa7ccce33d4daa869734ed2da7c77bdc07da7d9f7c3acc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yangi o‘zgaruvchi",
+          "problem": "Sistemani yeching: $\\begin{cases}x-y=5,\\\\ \\sqrt{\\frac xy}-\\sqrt{\\frac yx}=\\frac56.\\end{cases}$",
+          "steps": [
+            "$t=\\sqrt{\\frac xy}>0$: $t-\\frac1t=\\frac56$, ya’ni $6t^2-5t-6=0$, $t=\\frac32$ (manfiy ildiz yaroqsiz).",
+            "$\\frac xy=\\frac94$, $x=\\frac94y$.",
+            "$\\frac94y-y=5$, $y=4$, $x=9$."
+          ],
+          "answer": "$(9;4)$",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "deb belgilasak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "907dcda31dab94db2fa7ccce33d4daa869734ed2da7c77bdc07da7d9f7c3acc6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-18-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sistemani yeching: $\\begin{cases}x^3+y^3=133,\\\\ x+y=7.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(4;3)$ va $(3;4)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(6;1)$ va $(1;6)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(5;2)$ va $(-2;9)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(5;2)$ va $(2;5)$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(x+y)^2-3xy=19$: $49-3xy=19$, $xy=10$. $z^2-7z+10=0$: $5$ va $2$.",
+            "incorrect": "Yana bir bor qarang: $x^3+y^3=(x+y)(x^2-xy+y^2)$, bundan $x^2-xy+y^2=19$."
+          },
+          "solution": [
+            "$x^3+y^3=(x+y)(x^2-xy+y^2)$, bundan $x^2-xy+y^2=19$.",
+            "$(x+y)^2-3xy=19$: $49-3xy=19$, $xy=10$. $z^2-7z+10=0$: $5$ va $2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^3+y^3=28,\\\\ xy^2+x^2y=12\\end{cases}$ sistemada $x+y$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $xy^2+x^2y=xy(x+y)=12$, shuning uchun $(x+y)^3=28+36=64$, $x+y=4$.",
+            "incorrect": "Yana bir bor qarang: $(x+y)^3=x^3+y^3+3xy(x+y)$."
+          },
+          "solution": [
+            "$(x+y)^3=x^3+y^3+3xy(x+y)$.",
+            "$xy^2+x^2y=xy(x+y)=12$, shuning uchun $(x+y)^3=28+36=64$, $x+y=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-18-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\begin{cases}\\frac{x+y}{x-y}=\\frac32,\\\\ xy=80\\end{cases}$ sistemaning $x>0$ bo‘lgan yechimida $x$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5y^2=80$, $y=\\pm4$; $x>0$ uchun $y=4$, $x=20$.",
+            "incorrect": "Yana bir bor qarang: $2(x+y)=3(x-y)$, bundan $x=5y$."
+          },
+          "solution": [
+            "$2(x+y)=3(x-y)$, bundan $x=5y$.",
+            "$5y^2=80$, $y=\\pm4$; $x>0$ uchun $y=4$, $x=20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2-xy+y^2=19,\\\\ x^2+xy+y^2=49\\end{cases}$ sistemada $xy$ ni toping.",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2xy=30$, $xy=15$.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi tenglamadan birinchisini ayiramiz."
+          },
+          "solution": [
+            "Ikkinchi tenglamadan birinchisini ayiramiz.",
+            "$2xy=30$, $xy=15$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x+y=10,\\\\ \\sqrt x+\\sqrt y=4\\end{cases}$ sistemada $x$ ning eng katta qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=9$, $y=1$ yoki $x=1$, $y=9$. Eng kattasi $9$.",
+            "incorrect": "Yana bir bor qarang: $u=\\sqrt x$, $v=\\sqrt y$: $u+v=4$, $u^2+v^2=10$."
+          },
+          "solution": [
+            "$u=\\sqrt x$, $v=\\sqrt y$: $u+v=4$, $u^2+v^2=10$.",
+            "$(u+v)^2=16$, bundan $2uv=6$, $uv=3$. $u,v$ — $1$ va $3$.",
+            "$x=9$, $y=1$ yoki $x=1$, $y=9$. Eng kattasi $9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-18-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sistemani yeching: $\\begin{cases}x-y=5,\\\\ \\sqrt x-\\sqrt y=1.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(4;9)$"
+            },
+            {
+              "id": "o2",
+              "label": "$(9;4)$"
+            },
+            {
+              "id": "o3",
+              "label": "$(16;11)$"
+            },
+            {
+              "id": "o4",
+              "label": "$(9;4)$ va $(4;9)$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt x=3$, $\\sqrt y=2$: $x=9$, $y=4$.",
+            "incorrect": "Yana bir bor qarang: $x-y=(\\sqrt x-\\sqrt y)(\\sqrt x+\\sqrt y)$, bundan $\\sqrt x+\\sqrt y=5$."
+          },
+          "solution": [
+            "$x-y=(\\sqrt x-\\sqrt y)(\\sqrt x+\\sqrt y)$, bundan $\\sqrt x+\\sqrt y=5$.",
+            "$\\sqrt x=3$, $\\sqrt y=2$: $x=9$, $y=4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}2x-3y=1,\\\\ 2x^2-xy-3y^2=3\\end{cases}$ sistemani yeching va $x$ ni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\begin{cases}2x-3y=1,\\\\ x+y=3\\end{cases}$: $5x=10$, $x=2$, $y=1$.",
+            "incorrect": "Yana bir bor qarang: $2x^2-xy-3y^2=(2x-3y)(x+y)$, bundan $x+y=3$."
+          },
+          "solution": [
+            "$2x^2-xy-3y^2=(2x-3y)(x+y)$, bundan $x+y=3$.",
+            "$\\begin{cases}2x-3y=1,\\\\ x+y=3\\end{cases}$: $5x=10$, $x=2$, $y=1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            73,
+            74,
+            75,
+            76
+          ],
+          "page_text_sha256": [
+            "83966c34edac80090377831d79d73c5926dd6d57004bc30ead7f7d656a0b1af7",
+            "e6921a24736be6186a9e49f2790f01851f65ee63216e77cb347b4958cb5377cb",
+            "907dcda31dab94db2fa7ccce33d4daa869734ed2da7c77bdc07da7d9f7c3acc6",
+            "55ab94f7c08455c68f2729080e6607851bc0cbd2eb2dfcc83d8a83239999e83c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-19-r1",
+      "sequence": 19,
+      "title": "Ikkinchi darajali bir noma’lumli tengsizliklar sistemalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p078-sistema-yechimi",
+          "kind": "image",
+          "src": "algebra-9/p078-sistema-yechimi.webp",
+          "width": 456,
+          "height": 146
+        },
+        {
+          "id": "p079-modulli-tengsizlik-yechimi",
+          "kind": "image",
+          "src": "algebra-9/p079-modulli-tengsizlik-yechimi.webp",
+          "width": 704,
+          "height": 117
+        },
+        {
+          "id": "p079-aniqlanish-sohasi-yechimi",
+          "kind": "image",
+          "src": "algebra-9/p079-aniqlanish-sohasi-yechimi.webp",
+          "width": 612,
+          "height": 122
+        }
+      ],
+      "cards": [
+        {
+          "title": "Sistemaning yechimi",
+          "body": "Tengsizliklar sistemasining yechimi — har bir tengsizlikni bir vaqtda qanoatlantiruvchi sonlar. Har bir tengsizlikni alohida yechib, yechimlarni bitta son o‘qida tasvirlaymiz va umumiy qismini olamiz.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Bu tengsizliklardan birinchisi kvadrat tengsizlik"
+            }
+          ],
+          "figure": "p078-sistema-yechimi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "2585ba05d9c45f5036fd0b9d55a0a0dff908d2ddd6c6a6849a7905f10ac16d5d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Modulli tengsizlik",
+          "body": "$|f(x)|<a$ ($a>0$) tengsizlik ikki tomonlama $-a<f(x)<a$ tengsizlikka, ya’ni $\\begin{cases}f(x)<a,\\\\ f(x)>-a\\end{cases}$ sistemaga teng kuchli.",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "ikki tomonlama tengsizlikka"
+            }
+          ],
+          "figure": "p079-modulli-tengsizlik-yechimi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "1c37aba89bf3d1d2290deef22a513d38e0a44f861e339ed444415648b4914e5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniqlanish sohasi",
+          "body": "Kvadrat ildiz ostidagi ifoda manfiy bo‘lmasligi kerak. Bir nechta ildiz bo‘lsa, har biri uchun tengsizlik yozamiz va sistemani yechamiz.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Kvadrat ildiz ostida turgan sonlar manfiy"
+            }
+          ],
+          "figure": "p079-aniqlanish-sohasi-yechimi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "3e484ed2d38c1b7367c88cfc9c09af0a50678df6fe0ad17a5bfa3e5046e28808"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kvadrat va chiziqli tengsizlik",
+          "problem": "Tengsizliklar sistemasini yeching: $\\begin{cases}x^2-5x+6>0,\\\\ 3x+4\\ge0.\\end{cases}$",
+          "steps": [
+            "Birinchisining yechimi: $x<2$ va $x>3$.",
+            "Ikkinchisining yechimi: $x\\ge-1\\frac13$.",
+            "Son o‘qida umumiy qismi: $-1\\frac13\\le x<2$ va $x>3$."
+          ],
+          "answer": "$-1\\frac13\\le x<2$, $x>3$",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Bu tengsizliklardan birinchisi kvadrat tengsizlik"
+            },
+            {
+              "pdf_page": 78,
+              "quote": "qanoatlantiruvchi sonlar"
+            }
+          ],
+          "figure": "p078-sistema-yechimi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                77,
+                78
+              ],
+              "page_text_sha256": [
+                "2585ba05d9c45f5036fd0b9d55a0a0dff908d2ddd6c6a6849a7905f10ac16d5d",
+                "1c37aba89bf3d1d2290deef22a513d38e0a44f861e339ed444415648b4914e5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Modulli tengsizlik",
+          "problem": "Tengsizlikni yeching: $|x^2-x-1|<1$.",
+          "steps": [
+            "$-1<x^2-x-1<1$, ya’ni $\\begin{cases}x^2-x-2<0,\\\\ x^2-x>0.\\end{cases}$",
+            "Birinchisi: $-1<x<2$. Ikkinchisi: $x<0$ va $x>1$.",
+            "Umumiy qismi: $-1<x<0$ va $1<x<2$."
+          ],
+          "answer": "$-1<x<0$, $1<x<2$",
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "ikki tomonlama tengsizlikka"
+            },
+            {
+              "pdf_page": 79,
+              "quote": "Bundan sistemaning yechimi"
+            }
+          ],
+          "figure": "p079-modulli-tengsizlik-yechimi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                78,
+                79
+              ],
+              "page_text_sha256": [
+                "1c37aba89bf3d1d2290deef22a513d38e0a44f861e339ed444415648b4914e5e",
+                "3e484ed2d38c1b7367c88cfc9c09af0a50678df6fe0ad17a5bfa3e5046e28808"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniqlanish sohasi",
+          "problem": "Funksiyaning aniqlanish sohasini toping: $y=\\sqrt{3x^2-x-14}+\\sqrt{-x}$.",
+          "steps": [
+            "$\\begin{cases}3x^2-x-14\\ge0,\\\\ -x\\ge0.\\end{cases}$",
+            "$D=1+168=169$, $x_1=-2$, $x_2=\\frac73$; birinchisining yechimi $x\\le-2$ va $x\\ge\\frac73$.",
+            "Ikkinchisi $x\\le0$. Umumiy qismi $x\\le-2$."
+          ],
+          "answer": "$x\\le-2$",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Kvadrat ildiz ostida turgan sonlar manfiy"
+            }
+          ],
+          "figure": "p079-aniqlanish-sohasi-yechimi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "3e484ed2d38c1b7367c88cfc9c09af0a50678df6fe0ad17a5bfa3e5046e28808"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-19-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tengsizliklar sistemasini yeching: $\\begin{cases}3x^2+5x-2<0,\\\\ 4x+9>0.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$-\\frac94<x<\\frac13$"
+            },
+            {
+              "id": "o2",
+              "label": "$-2<x<\\frac13$"
+            },
+            {
+              "id": "o3",
+              "label": "$x<-2$"
+            },
+            {
+              "id": "o4",
+              "label": "$x>\\frac13$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4x+9>0$ dan $x>-\\frac94$. Umumiy qismi $-2<x<\\frac13$.",
+            "incorrect": "Yana bir bor qarang: $3x^2+5x-2=0$ ning ildizlari $-2$ va $\\frac13$, shuning uchun $-2<x<\\frac13$."
+          },
+          "solution": [
+            "$3x^2+5x-2=0$ ning ildizlari $-2$ va $\\frac13$, shuning uchun $-2<x<\\frac13$.",
+            "$4x+9>0$ dan $x>-\\frac94$. Umumiy qismi $-2<x<\\frac13$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-19-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tengsizliklar sistemasini yeching: $\\begin{cases}3x^2+5x-2\\le0,\\\\ 2x+7<0.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$-2\\le x\\le\\frac13$"
+            },
+            {
+              "id": "o2",
+              "label": "$x<-3{,}5$"
+            },
+            {
+              "id": "o3",
+              "label": "$-3{,}5<x\\le-2$"
+            },
+            {
+              "id": "o4",
+              "label": "yechimi yo‘q"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu oraliqlar kesishmaydi — yechim yo‘q.",
+            "incorrect": "Yana bir bor qarang: Birinchisi: $-2\\le x\\le\\frac13$. Ikkinchisi: $x<-3{,}5$."
+          },
+          "solution": [
+            "Birinchisi: $-2\\le x\\le\\frac13$. Ikkinchisi: $x<-3{,}5$.",
+            "Bu oraliqlar kesishmaydi — yechim yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-19-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$|x^2+4x|<12$ tengsizlikning nechta butun yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun yechimlar: $-5,-4,\\dots,1$ — jami $7$ ta.",
+            "incorrect": "Yana bir bor qarang: $-12<x^2+4x<12$. $x^2+4x+12>0$ har doim to‘g‘ri."
+          },
+          "solution": [
+            "$-12<x^2+4x<12$. $x^2+4x+12>0$ har doim to‘g‘ri.",
+            "$x^2+4x-12<0$: $-6<x<2$.",
+            "Butun yechimlar: $-5,-4,\\dots,1$ — jami $7$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizlikni yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2+x-6<0,\\\\ -x^2+2x+3\\le0\\end{cases}$ sistemaning eng katta butun yechimini toping.",
+          "answer": {
+            "type": "number",
+            "value": "-1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy qismi $-3<x\\le-1$; eng katta butun yechim $-1$.",
+            "incorrect": "Yana bir bor qarang: Birinchisi: $-3<x<2$."
+          },
+          "solution": [
+            "Birinchisi: $-3<x<2$.",
+            "Ikkinchisi: $x^2-2x-3\\ge0$, ya’ni $x\\le-1$ va $x\\ge3$.",
+            "Umumiy qismi $-3<x\\le-1$; eng katta butun yechim $-1$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizliklar sistemalarini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-19-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tengsizliklar sistemasini yeching: $\\begin{cases}x^2-3x+2\\ge0,\\\\ x^2-7x+12>0.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1\\le x\\le2$"
+            },
+            {
+              "id": "o2",
+              "label": "$x\\le1$, $x>4$"
+            },
+            {
+              "id": "o3",
+              "label": "$3<x<4$"
+            },
+            {
+              "id": "o4",
+              "label": "$x\\le1$, $2\\le x<3$, $x>4$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Son o‘qida umumiy qismi: $x\\le1$, $2\\le x<3$, $x>4$.",
+            "incorrect": "Yana bir bor qarang: Birinchisi: $x\\le1$ va $x\\ge2$. Ikkinchisi: $x<3$ va $x>4$."
+          },
+          "solution": [
+            "Birinchisi: $x\\le1$ va $x\\ge2$. Ikkinchisi: $x<3$ va $x>4$.",
+            "Son o‘qida umumiy qismi: $x\\le1$, $2\\le x<3$, $x>4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizliklar sistemalarini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}7x-x^2>0,\\\\ 36-x^2>0\\end{cases}$ sistemaning nechta butun yechimi bor?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Umumiy qismi $0<x<6$: butun yechimlar $1,2,3,4,5$ — $5$ ta.",
+            "incorrect": "Yana bir bor qarang: Birinchisi: $0<x<7$. Ikkinchisi: $-6<x<6$."
+          },
+          "solution": [
+            "Birinchisi: $0<x<7$. Ikkinchisi: $-6<x<6$.",
+            "Umumiy qismi $0<x<6$: butun yechimlar $1,2,3,4,5$ — $5$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Tengsizliklar sistemalarini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-19-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Funksiyaning aniqlanish sohasini toping: $y=\\sqrt{-x^2-6x-8}+\\sqrt{\\frac13x+2}$.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$x\\ge-6$"
+            },
+            {
+              "id": "o2",
+              "label": "$-4\\le x\\le-2$"
+            },
+            {
+              "id": "o3",
+              "label": "$-6\\le x\\le-4$"
+            },
+            {
+              "id": "o4",
+              "label": "$x\\le-2$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac13x+2\\ge0$: $x\\ge-6$. Umumiy qismi $-4\\le x\\le-2$.",
+            "incorrect": "Yana bir bor qarang: $-x^2-6x-8\\ge0$, ya’ni $x^2+6x+8\\le0$: $-4\\le x\\le-2$."
+          },
+          "solution": [
+            "$-x^2-6x-8\\ge0$, ya’ni $x^2+6x+8\\le0$: $-4\\le x\\le-2$.",
+            "$\\frac13x+2\\ge0$: $x\\ge-6$. Umumiy qismi $-4\\le x\\le-2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Funksiyaning aniqlanish sohasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "page_text_sha256": [
+            "2585ba05d9c45f5036fd0b9d55a0a0dff908d2ddd6c6a6849a7905f10ac16d5d",
+            "1c37aba89bf3d1d2290deef22a513d38e0a44f861e339ed444415648b4914e5e",
+            "3e484ed2d38c1b7367c88cfc9c09af0a50678df6fe0ad17a5bfa3e5046e28808",
+            "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-20-r1",
+      "sequence": 20,
+      "title": "Sodda tengsizliklarni isbotlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p082-shayinli-tarozi",
+          "kind": "image",
+          "src": "algebra-9/p082-shayinli-tarozi.webp",
+          "width": 340,
+          "height": 259
+        }
+      ],
+      "cards": [
+        {
+          "title": "O‘rta arifmetik va o‘rta geometrik",
+          "body": "Musbat $a$ va $b$ uchun $\\frac{a+b}2\\ge\\sqrt{ab}$. Isbot: $\\frac{a+b}2-\\sqrt{ab}=\\frac{(\\sqrt a-\\sqrt b)^2}2\\ge0$. Tenglik faqat $a=b$ bo‘lganda bajariladi.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "munosabatda tenglik belgisi faqat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘rta garmonik",
+          "body": "Musbat $a$ va $b$ uchun $\\sqrt{ab}\\ge\\frac{2}{\\frac1a+\\frac1b}$: o‘rta geometrik o‘rta garmonikdan kichik emas.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "o‘rta garmonigidan kichik emasligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskarisini faraz qilish",
+          "body": "$a+\\frac1a\\ge2$ ($a>0$) ni isbotlash uchun teskarisini faraz qilamiz: $a+\\frac1a<2$. U holda $a^2+1<2a$, ya’ni $(a-1)^2<0$ — bu noto‘g‘ri. Demak, faraz noto‘g‘ri va tengsizlik to‘g‘ri.",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "teskarisini faraz qilish usuli bilan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tarozi masalasi",
+          "body": "Tarozi yelkalari $a\\ne b$ bo‘lsa, birinchi tortishda $x=\\frac ab$ kg, ikkinchisida $y=\\frac ba$ kg olma beriladi. $\\frac ab+\\frac ba>2$, ya’ni xaridor $2$ kg dan ko‘p oladi — sotuvchi zarar ko‘radi.",
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Sotuvchi olmalarni shayinli tarozida tortmoqda"
+            },
+            {
+              "pdf_page": 83,
+              "quote": "sotuvchi zarar ko‘radi"
+            }
+          ],
+          "figure": "p082-shayinli-tarozi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                82,
+                83
+              ],
+              "page_text_sha256": [
+                "f11448c484414fa353afef73c67bd22e96273b321137a638c9b9b8a70b7db0d1",
+                "98f3a6b97fe7d1b37ca6fb502708a84cedebefed09e0256e82274e0d20c8281f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "O‘rta arifmetik va o‘rta geometrik",
+          "problem": "Musbat $a$ va $b$ uchun $\\frac{a+b}2\\ge\\sqrt{ab}$ ekanini isbotlang.",
+          "steps": [
+            "$\\frac{a+b}2-\\sqrt{ab}\\ge0$ ekanini ko‘rsatamiz.",
+            "$\\frac{a+b}2-\\sqrt{ab}=\\frac{a-2\\sqrt{ab}+b}2=\\frac{(\\sqrt a-\\sqrt b)^2}2$.",
+            "Kvadrat manfiy emas, demak ayirma $\\ge0$; tenglik faqat $a=b$ da."
+          ],
+          "answer": "Isbotlandi",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "o‘rta geometrigidan kichik emasligini"
+            },
+            {
+              "pdf_page": 81,
+              "quote": "munosabatda tenglik belgisi faqat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80,
+                81
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8",
+                "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kim zarar ko‘radi?",
+          "problem": "Sotuvchi rostlanmagan shayinli tarozida $1$ kg olma tortdi, keyin olma va toshning o‘rnini almashtirib yana $1$ kg tortdi. Kim zarar ko‘radi?",
+          "steps": [
+            "Yelkalar $a\\ne b$. Muvozanat: $x\\cdot b=1\\cdot a$, $x=\\frac ab$; $y\\cdot a=1\\cdot b$, $y=\\frac ba$.",
+            "Jami $\\frac ab+\\frac ba$ kg. O‘rta arifmetik va o‘rta geometrik tengsizligidan $\\frac ab+\\frac ba>2$ ($a\\ne b$).",
+            "Xaridor $2$ kg dan ko‘p olma oldi."
+          ],
+          "answer": "sotuvchi zarar ko‘radi",
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Sotuvchi olmalarni shayinli tarozida tortmoqda"
+            },
+            {
+              "pdf_page": 83,
+              "quote": "sotuvchi zarar ko‘radi"
+            }
+          ],
+          "figure": "p082-shayinli-tarozi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                82,
+                83
+              ],
+              "page_text_sha256": [
+                "f11448c484414fa353afef73c67bd22e96273b321137a638c9b9b8a70b7db0d1",
+                "98f3a6b97fe7d1b37ca6fb502708a84cedebefed09e0256e82274e0d20c8281f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-20-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi tengsizlik har qanday musbat $a$ uchun to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$a+\\frac1a>2$"
+            },
+            {
+              "id": "o2",
+              "label": "$a+\\frac1a\\le2$"
+            },
+            {
+              "id": "o3",
+              "label": "$a+\\frac1a\\ge3$"
+            },
+            {
+              "id": "o4",
+              "label": "$a+\\frac1a\\ge2$"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $a=1$ da tenglik bo‘ladi, shuning uchun $\\ge2$ to‘g‘ri, $>2$ esa emas.",
+            "incorrect": "Yana bir bor qarang: $a+\\frac1a-2=\\frac{(a-1)^2}a\\ge0$."
+          },
+          "solution": [
+            "$a+\\frac1a-2=\\frac{(a-1)^2}a\\ge0$.",
+            "$a=1$ da tenglik bo‘ladi, shuning uchun $\\ge2$ to‘g‘ri, $>2$ esa emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "teskarisini faraz qilish usuli bilan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-20-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a=4$, $b=9$ sonlarining o‘rta geometrigini toping.",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\sqrt{4\\cdot9}=\\sqrt{36}=6$.",
+            "incorrect": "Yana bir bor qarang: O‘rta geometrik $\\sqrt{ab}$."
+          },
+          "solution": [
+            "O‘rta geometrik $\\sqrt{ab}$.",
+            "$\\sqrt{4\\cdot9}=\\sqrt{36}=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "o‘rta geometrigidan kichik emasligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-20-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$a=4$, $b=9$ uchun o‘rta arifmetik o‘rta geometrikdan qanchaga katta?",
+          "answer": {
+            "type": "number",
+            "value": "1/2",
+            "accept": [
+              "0,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{(2-3)^2}2=\\frac12$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{a+b}2-\\sqrt{ab}=\\frac{(\\sqrt a-\\sqrt b)^2}2$."
+          },
+          "solution": [
+            "$\\frac{a+b}2-\\sqrt{ab}=\\frac{(\\sqrt a-\\sqrt b)^2}2$.",
+            "$\\frac{(2-3)^2}2=\\frac12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "munosabatda tenglik belgisi faqat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-20-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$a=3$, $b=6$ sonlarining o‘rta garmonigini $\\frac{2}{\\frac1a+\\frac1b}$ toping.",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{2}{1/2}=4$. U o‘rta geometrikdan ($\\sqrt{18}\\approx4{,}24$) kichik.",
+            "incorrect": "Yana bir bor qarang: $\\frac13+\\frac16=\\frac12$."
+          },
+          "solution": [
+            "$\\frac13+\\frac16=\\frac12$.",
+            "$\\frac{2}{1/2}=4$. U o‘rta geometrikdan ($\\sqrt{18}\\approx4{,}24$) kichik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "o‘rta garmonigidan kichik emasligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-20-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tarozi yelkalari $a=2$ va $b=1$. Rasmdagi usulda ikki marta $1$ kg dan tortilsa, xaridor jami necha kg olma oladi?",
+          "figure": "p082-shayinli-tarozi",
+          "answer": {
+            "type": "number",
+            "value": "5/2",
+            "unit": "kg",
+            "accept": [
+              "2,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2+\\frac12=2{,}5$ kg — $2$ kg dan ko‘p.",
+            "incorrect": "Yana bir bor qarang: $x=\\frac ab=2$ kg, $y=\\frac ba=\\frac12$ kg."
+          },
+          "solution": [
+            "$x=\\frac ab=2$ kg, $y=\\frac ba=\\frac12$ kg.",
+            "$2+\\frac12=2{,}5$ kg — $2$ kg dan ko‘p."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Sotuvchi olmalarni shayinli tarozida tortmoqda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "f11448c484414fa353afef73c67bd22e96273b321137a638c9b9b8a70b7db0d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-20-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$a\\ge0$, $b\\ge0$, $a\\ne b$. Qaysi biri katta: $(\\sqrt a+\\sqrt b)^2$ yoki $2\\sqrt{2(a+b)\\sqrt{ab}}$?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(\\sqrt a+\\sqrt b)^2$"
+            },
+            {
+              "id": "o2",
+              "label": "$2\\sqrt{2(a+b)\\sqrt{ab}}$"
+            },
+            {
+              "id": "o3",
+              "label": "ular teng"
+            },
+            {
+              "id": "o4",
+              "label": "$a$ va $b$ ga bog‘liq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\frac{(a+b)+2\\sqrt{ab}}2>\\sqrt{(a+b)\\cdot2\\sqrt{ab}}$, chunki $a+b\\ne2\\sqrt{ab}$ ($a\\ne b$). Demak $(\\sqrt a+\\sqrt b)^2$ katta.",
+            "incorrect": "Yana bir bor qarang: $(\\sqrt a+\\sqrt b)^2=(a+b)+2\\sqrt{ab}$ — ikki son yig‘indisi."
+          },
+          "solution": [
+            "$(\\sqrt a+\\sqrt b)^2=(a+b)+2\\sqrt{ab}$ — ikki son yig‘indisi.",
+            "$\\frac{(a+b)+2\\sqrt{ab}}2>\\sqrt{(a+b)\\cdot2\\sqrt{ab}}$, chunki $a+b\\ne2\\sqrt{ab}$ ($a\\ne b$). Demak $(\\sqrt a+\\sqrt b)^2$ katta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "larning qaysi biri katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "98f3a6b97fe7d1b37ca6fb502708a84cedebefed09e0256e82274e0d20c8281f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-20-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$(a+1)(a+2)(a+3)(a+6)>96a^2$ ($a>0$) ni isbotlashda har bir qavsga o‘rta arifmetik va o‘rta geometrik tengsizligi qo‘llanadi. $a+6$ qaysi ifodadan kichik emas?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$6a$"
+            },
+            {
+              "id": "o2",
+              "label": "$2\\sqrt{6a}$"
+            },
+            {
+              "id": "o3",
+              "label": "$2\\sqrt6$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\sqrt{6a}$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xuddi shunday $a+1\\ge2\\sqrt a$, $a+2\\ge2\\sqrt{2a}$, $a+3\\ge2\\sqrt{3a}$; ko‘paytmasi $16\\sqrt{36a^4}=96a^2$.",
+            "incorrect": "Yana bir bor qarang: $\\frac{a+6}2\\ge\\sqrt{6a}$, bundan $a+6\\ge2\\sqrt{6a}$."
+          },
+          "solution": [
+            "$\\frac{a+6}2\\ge\\sqrt{6a}$, bundan $a+6\\ge2\\sqrt{6a}$.",
+            "Xuddi shunday $a+1\\ge2\\sqrt a$, $a+2\\ge2\\sqrt{2a}$, $a+3\\ge2\\sqrt{3a}$; ko‘paytmasi $16\\sqrt{36a^4}=96a^2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Tengsizlikni isbotlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "98f3a6b97fe7d1b37ca6fb502708a84cedebefed09e0256e82274e0d20c8281f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-20-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x$ ning qanday qiymatida $\\frac{2x}{x^2+1}$ ifoda eng katta qiymatga ($1$ ga) erishadi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tenglik $x=1$ da bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: $1-\\frac{2x}{x^2+1}=\\frac{(x-1)^2}{x^2+1}\\ge0$."
+          },
+          "solution": [
+            "$1-\\frac{2x}{x^2+1}=\\frac{(x-1)^2}{x^2+1}\\ge0$.",
+            "Tenglik $x=1$ da bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Ixtiyoriy haqiqiy a, b, x larda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "98f3a6b97fe7d1b37ca6fb502708a84cedebefed09e0256e82274e0d20c8281f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            80,
+            81,
+            82,
+            83
+          ],
+          "page_text_sha256": [
+            "a4bbb7b628ba289f4d001b9a9c7c9c83d93ce28a46ae4a9d3e7824b324fdc6b8",
+            "e8695e17c8b4c882ae4bb5f4b8a5149433e2683051c855c203670f3e5f37d766",
+            "f11448c484414fa353afef73c67bd22e96273b321137a638c9b9b8a70b7db0d1",
+            "98f3a6b97fe7d1b37ca6fb502708a84cedebefed09e0256e82274e0d20c8281f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-9-p1-21-r1",
+      "sequence": 21,
+      "title": "II bobni takrorlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Sistemalarni yechish usullari",
+          "body": "O‘rniga qo‘yish, qo‘shish (ayirish), tenglamalarni bo‘lish, Viyet teoremasi, ko‘paytuvchilarga ajratish va yangi o‘zgaruvchi kiritish. Avval sistemaga qarab qulay usulni tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "o‘rniga qo‘yish usuli bilan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "eee44674d468fb084b4f332168c1ef1976431c3ae3f861289db043e152c3b103"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Eng kichik va eng katta qiymat",
+          "body": "$\\frac{a+b}2\\ge\\sqrt{ab}$ dan: ko‘paytma o‘zgarmas bo‘lsa, yig‘indi eng kichik qiymatga sonlar teng bo‘lganda erishadi; yig‘indi o‘zgarmas bo‘lsa, ko‘paytma sonlar teng bo‘lganda eng katta bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "xy ning eng katta qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "d3f89fedb1c484f42b559f2a10d0daaa0debb739ee674d4b776df2924bbaf4f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yuk mashinalari",
+          "problem": "Ikki yuk mashinasi birgalikda yukni $6$ soatda tashishi kerak edi. Ikkinchisi kechikdi va u kelguncha birinchisi yukning $\\frac35$ qismini tashidi; qolganini ikkinchisi tashidi. Hammasi $12$ soat davom etdi. Har bir mashina yolg‘iz o‘zi yukni qancha vaqtda tashir edi?",
+          "steps": [
+            "Birinchisi $x$ soatda, ikkinchisi $y$ soatda tashisin: $\\left(\\frac1x+\\frac1y\\right)\\cdot6=1$.",
+            "Birinchisi $\\frac35x$ soat, ikkinchisi $\\frac25y$ soat ishladi: $\\frac35x+\\frac25y=12$.",
+            "Soddalashtirsak: $6x+6y=xy$, $3x+2y=60$; bundan $y^2-27y+180=0$, $y_1=15$, $y_2=12$.",
+            "Mos ravishda $x_1=10$, $x_2=12$."
+          ],
+          "answer": "$10$ soat va $15$ soat (yoki $12$ soat va $12$ soat)",
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Ikkita yuk mashinasi birgalikda ishlab"
+            },
+            {
+              "pdf_page": 91,
+              "quote": "10 soat va 15 soat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                89,
+                91
+              ],
+              "page_text_sha256": [
+                "0487f5fcc952ea2c618ff251e18b04233425351a79be194509126894f6b3d38f",
+                "67a8d3abf78f8cb13fdf68901d2139eb2497649eabb8a247bc55eb1deae38cee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Eng kichik qiymat",
+          "problem": "$xy=9$ va $x>0$ bo‘lsa, $x+y$ ning eng kichik qiymatini toping.",
+          "steps": [
+            "$y=\\frac9x>0$. $\\frac{x+y}2\\ge\\sqrt{xy}=3$.",
+            "$x+y\\ge6$, tenglik $x=y=3$ da."
+          ],
+          "answer": "$6$",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "ning eng kichik qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "d3f89fedb1c484f42b559f2a10d0daaa0debb739ee674d4b776df2924bbaf4f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-9-p1-21-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tenglamalar sistemasini yeching: $\\begin{cases}x+y=5,\\\\ xy=4.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$(1;4)$ va $(4;1)$"
+            },
+            {
+              "id": "o2",
+              "label": "$x=-4$, $y=-1$"
+            },
+            {
+              "id": "o3",
+              "label": "$x=1$, $y=-4$"
+            },
+            {
+              "id": "o4",
+              "label": "$x=4$, $y=-1$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yechimlar $(1;4)$ va $(4;1)$.",
+            "incorrect": "Yana bir bor qarang: $z^2-5z+4=0$ ning ildizlari $1$ va $4$."
+          },
+          "solution": [
+            "$z^2-5z+4=0$ ning ildizlari $1$ va $4$.",
+            "Yechimlar $(1;4)$ va $(4;1)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "d3f89fedb1c484f42b559f2a10d0daaa0debb739ee674d4b776df2924bbaf4f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "To‘g‘ri to‘rtburchakning perimetri $30$ m, yuzi $56\\ \\text{m}^2$. Uning bo‘yi enidan necha metr uzun?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1{,}2$ m"
+            },
+            {
+              "id": "o2",
+              "label": "$2$ m"
+            },
+            {
+              "id": "o3",
+              "label": "$2{,}5$ m"
+            },
+            {
+              "id": "o4",
+              "label": "$1$ m"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8-7=1$ m.",
+            "incorrect": "Yana bir bor qarang: $x+y=15$, $xy=56$: $z^2-15z+56=0$, $z=8$ va $z=7$."
+          },
+          "solution": [
+            "$x+y=15$, $xy=56$: $z^2-15z+56=0$, $z=8$ va $z=7$.",
+            "$8-7=1$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "perimetri 30 m ga, yuzi esa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "33490758b399a36c4eda1f61d262c1cca78eb6859b1724891d1c2a36e5c44f0c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$60$ km masofani bir velosipedchi ikkinchisidan $1$ soat kech bosib o‘tdi. Birinchisining tezligi ikkinchisinikidan $5$ km/h kam. Tezliklarni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$20$ km/h va $25$ km/h"
+            },
+            {
+              "id": "o2",
+              "label": "$10$ km/h va $15$ km/h"
+            },
+            {
+              "id": "o3",
+              "label": "$12$ km/h va $17$ km/h"
+            },
+            {
+              "id": "o4",
+              "label": "$15$ km/h va $20$ km/h"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $v^2+5v-300=0$, $v=15$; ikkinchisi $20$ km/h.",
+            "incorrect": "Yana bir bor qarang: $\\frac{60}v-\\frac{60}{v+5}=1$, bundan $v(v+5)=300$."
+          },
+          "solution": [
+            "$\\frac{60}v-\\frac{60}{v+5}=1$, bundan $v(v+5)=300$.",
+            "$v^2+5v-300=0$, $v=15$; ikkinchisi $20$ km/h."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 88,
+              "quote": "masofani bir velosipedchi ikkinchisiga qaraganda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                88
+              ],
+              "page_text_sha256": [
+                "33490758b399a36c4eda1f61d262c1cca78eb6859b1724891d1c2a36e5c44f0c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tengsizliklar sistemasini yeching: $\\begin{cases}3x^2+10x-8<0,\\\\ 2x+9\\ge0.\\end{cases}$",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$-4<x<\\frac23$"
+            },
+            {
+              "id": "o2",
+              "label": "$-4{,}5<x<\\frac23$"
+            },
+            {
+              "id": "o3",
+              "label": "$x>-4{,}5$"
+            },
+            {
+              "id": "o4",
+              "label": "$x<\\frac23$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x\\ge-4{,}5$ bilan umumiy qismi $-4<x<\\frac23$.",
+            "incorrect": "Yana bir bor qarang: $3x^2+10x-8=0$: $x=-4$ va $x=\\frac23$, shuning uchun $-4<x<\\frac23$."
+          },
+          "solution": [
+            "$3x^2+10x-8=0$: $x=-4$ va $x=\\frac23$, shuning uchun $-4<x<\\frac23$.",
+            "$x\\ge-4{,}5$ bilan umumiy qismi $-4<x<\\frac23$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 89,
+              "quote": "Tengsizliklar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                89
+              ],
+              "page_text_sha256": [
+                "0487f5fcc952ea2c618ff251e18b04233425351a79be194509126894f6b3d38f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$\\begin{cases}x^2-y^2=18,\\\\ x+y=9\\end{cases}$ sistemani yeching va $x$ ni yozing.",
+          "answer": {
+            "type": "number",
+            "value": "11/2",
+            "accept": [
+              "5,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2x=11$, $x=5{,}5$, $y=3{,}5$.",
+            "incorrect": "Yana bir bor qarang: $(x-y)(x+y)=18$, bundan $x-y=2$."
+          },
+          "solution": [
+            "$(x-y)(x+y)=18$, bundan $x-y=2$.",
+            "$2x=11$, $x=5{,}5$, $y=3{,}5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Tenglamalar sistemasini yeching"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "b5459be1931e4173f00990a139abaf00e38b3ca5437a1093251da4e532ac5495"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ab=8$ va $b>0$ bo‘lsa, $2a+b$ ning eng kichik qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2a+b\\ge8$, tenglik $2a=b=4$ da.",
+            "incorrect": "Yana bir bor qarang: $a=\\frac8b>0$. $\\frac{2a+b}2\\ge\\sqrt{2ab}=\\sqrt{16}=4$."
+          },
+          "solution": [
+            "$a=\\frac8b>0$. $\\frac{2a+b}2\\ge\\sqrt{2ab}=\\sqrt{16}=4$.",
+            "$2a+b\\ge8$, tenglik $2a=b=4$ da."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "2a+b ning eng kichik qiymatini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "d3f89fedb1c484f42b559f2a10d0daaa0debb739ee674d4b776df2924bbaf4f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$x+y=10$, $x>0$, $y>0$ bo‘lsa, $xy$ ning eng katta qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $xy\\le25$, tenglik $x=y=5$ da.",
+            "incorrect": "Yana bir bor qarang: $\\sqrt{xy}\\le\\frac{x+y}2=5$."
+          },
+          "solution": [
+            "$\\sqrt{xy}\\le\\frac{x+y}2=5$.",
+            "$xy\\le25$, tenglik $x=y=5$ da."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "xy ning eng katta qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "d3f89fedb1c484f42b559f2a10d0daaa0debb739ee674d4b776df2924bbaf4f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q8",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$2x+y=6$, $x>0$, $y>0$ bo‘lsa, $xy$ ning eng katta qiymatini toping.",
+          "answer": {
+            "type": "number",
+            "value": "9/2",
+            "accept": [
+              "4,5"
+            ]
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $xy\\le\\frac92$, tenglik $2x=y=3$ da.",
+            "incorrect": "Yana bir bor qarang: $xy=\\frac12\\cdot(2x)\\cdot y$ va $\\sqrt{2x\\cdot y}\\le\\frac{2x+y}2=3$, ya’ni $2xy\\le9$."
+          },
+          "solution": [
+            "$xy=\\frac12\\cdot(2x)\\cdot y$ va $\\sqrt{2x\\cdot y}\\le\\frac{2x+y}2=3$, ya’ni $2xy\\le9$.",
+            "$xy\\le\\frac92$, tenglik $2x=y=3$ da."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "xy ning eng katta qiymatini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "d3f89fedb1c484f42b559f2a10d0daaa0debb739ee674d4b776df2924bbaf4f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki xonali son o‘z raqamlari yig‘indisidan $3$ marta katta, raqamlari yig‘indisining kvadrati esa sondan $3$ marta katta. Sonni toping.",
+          "answer": {
+            "type": "number",
+            "value": "27"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $s=9$, son $27$. Tekshiramiz: $2+7=9$, $81=3\\cdot27$.",
+            "incorrect": "Yana bir bor qarang: Raqamlar yig‘indisi $s$ bo‘lsin: son $3s$, $s^2=3\\cdot3s=9s$."
+          },
+          "solution": [
+            "Raqamlar yig‘indisi $s$ bo‘lsin: son $3s$, $s^2=3\\cdot3s=9s$.",
+            "$s=9$, son $27$. Tekshiramiz: $2+7=9$, $81=3\\cdot27$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "raqamlari yig‘indisidan uch"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "32ce459cef90df2dd2eb8aeff50b743ab5b0bbf11b00ae84a9ffabcd922113d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-9-p1-21-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi zalda $420$ ta, ikkinchisida $480$ ta o‘rindiq bor. Ikkinchi zalda $5$ ta qator kam, lekin har qatorda $10$ ta o‘rindiq ko‘p. Birinchi zalning har bir qatorida nechta o‘rindiq bor?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $k=420:21=20$.",
+            "incorrect": "Yana bir bor qarang: Birinchi zalda $r$ qator, har birida $k$ o‘rindiq: $rk=420$, $(r-5)(k+10)=480$."
+          },
+          "solution": [
+            "Birinchi zalda $r$ qator, har birida $k$ o‘rindiq: $rk=420$, $(r-5)(k+10)=480$.",
+            "$10r-5k=110$, ya’ni $k=2r-22$; $r^2-11r-210=0$, $r=21$.",
+            "$k=420:21=20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 91,
+              "quote": "Birinchi tomosha zalida 420"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g9-p1",
+              "file_name": "algebra-9-sinf-infoedu.pdf",
+              "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+              "pdf_pages": [
+                91
+              ],
+              "page_text_sha256": [
+                "67a8d3abf78f8cb13fdf68901d2139eb2497649eabb8a247bc55eb1deae38cee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g9-p1",
+          "file_name": "algebra-9-sinf-infoedu.pdf",
+          "sha256": "52c850f0b94868c4fe3c66b1b970040afc252d4b0b49a8bd1348a77890c85aad",
+          "pdf_pages": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            91
+          ],
+          "page_text_sha256": [
+            "eee44674d468fb084b4f332168c1ef1976431c3ae3f861289db043e152c3b103",
+            "b5459be1931e4173f00990a139abaf00e38b3ca5437a1093251da4e532ac5495",
+            "32ce459cef90df2dd2eb8aeff50b743ab5b0bbf11b00ae84a9ffabcd922113d3",
+            "d3f89fedb1c484f42b559f2a10d0daaa0debb739ee674d4b776df2924bbaf4f5",
+            "33490758b399a36c4eda1f61d262c1cca78eb6859b1724891d1c2a36e5c44f0c",
+            "0487f5fcc952ea2c618ff251e18b04233425351a79be194509126894f6b3d38f",
+            "67a8d3abf78f8cb13fdf68901d2139eb2497649eabb8a247bc55eb1deae38cee"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

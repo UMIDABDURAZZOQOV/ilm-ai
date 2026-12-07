@@ -1,0 +1,4238 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 8,
+  "book_id": "math-uz-g8-p2",
+  "chapter": {
+    "id": "math-8-p2-ch05",
+    "order": 5,
+    "title": "Aylana"
+  },
+  "lessons": [
+    {
+      "key": "math-8-p2-42-r2",
+      "sequence": 42,
+      "title": "Aylana va urinma",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "O": [
+              0,
+              0
+            ],
+            "A": [
+              0,
+              5
+            ],
+            "B": [
+              12,
+              5
+            ]
+          },
+          "circles": [
+            {
+              "center": "O",
+              "radius": 5
+            }
+          ],
+          "segments": [
+            [
+              "O",
+              "A"
+            ],
+            [
+              "A",
+              "B"
+            ],
+            [
+              "O",
+              "B"
+            ]
+          ]
+        },
+        {
+          "id": "p128-globe-va-pargar",
+          "kind": "image",
+          "src": "geometriya-8/p128-globe-va-pargar.webp",
+          "width": 262,
+          "height": 206
+        },
+        {
+          "id": "p128-radius",
+          "kind": "image",
+          "src": "geometriya-8/p128-radius.webp",
+          "width": 356,
+          "height": 351
+        },
+        {
+          "id": "p128-vatar-va-diametr",
+          "kind": "image",
+          "src": "geometriya-8/p128-vatar-va-diametr.webp",
+          "width": 356,
+          "height": 384
+        },
+        {
+          "id": "p129-kesishmaydi",
+          "kind": "image",
+          "src": "geometriya-8/p129-kesishmaydi.webp",
+          "width": 264,
+          "height": 359
+        },
+        {
+          "id": "p129-urinadi",
+          "kind": "image",
+          "src": "geometriya-8/p129-urinadi.webp",
+          "width": 251,
+          "height": 359
+        },
+        {
+          "id": "p129-ikki-kesishuv",
+          "kind": "image",
+          "src": "geometriya-8/p129-ikki-kesishuv.webp",
+          "width": 245,
+          "height": 359
+        },
+        {
+          "id": "p129-urinma-yagonaligi",
+          "kind": "image",
+          "src": "geometriya-8/p129-urinma-yagonaligi.webp",
+          "width": 326,
+          "height": 368
+        },
+        {
+          "id": "p130-uchburchakda-urinma",
+          "kind": "image",
+          "src": "geometriya-8/p130-uchburchakda-urinma.webp",
+          "width": 315,
+          "height": 289
+        },
+        {
+          "id": "p131-radius-va-urinma",
+          "kind": "image",
+          "src": "geometriya-8/p131-radius-va-urinma.webp",
+          "width": 358,
+          "height": 298
+        },
+        {
+          "id": "p131-ikki-urinma",
+          "kind": "image",
+          "src": "geometriya-8/p131-ikki-urinma.webp",
+          "width": 365,
+          "height": 298
+        },
+        {
+          "id": "p131-kvadrat-va-aylana",
+          "kind": "image",
+          "src": "geometriya-8/p131-kvadrat-va-aylana.webp",
+          "width": 354,
+          "height": 298
+        }
+      ],
+      "cards": [
+        {
+          "title": "Radius, vatar va diametr",
+          "body": "Aylana nuqtasidan markazgacha masofa radiusga teng. Vatar aylananing ikki nuqtasini tutashtiradi. Markazdan o‘tadigan vatar diametr bo‘lib, uning uzunligi $2R$.",
+          "evidence": [
+            {
+              "pdf_page": 128,
+              "quote": "diametr radiusdan ikki marta katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                128
+              ],
+              "page_text_sha256": [
+                "e4aab2b1c77ea4b0c188a9d34024297298db03b39103424a5879f854627f5fa4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p128-globe-va-pargar",
+            "p128-radius",
+            "p128-vatar-va-diametr"
+          ]
+        },
+        {
+          "title": "To‘g‘ri chiziq va aylana",
+          "body": "Markazdan chiziqqacha tik masofa $d$ bo‘lsin. $d>R$ bo‘lsa, umumiy nuqta yo‘q. $d=R$ bo‘lsa, bitta urinish nuqtasi bor. $d<R$ bo‘lsa, chiziq aylanani ikki nuqtada kesadi.",
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "Aylananing markazidan to‘g‘ri chiziqqa tushirilgan perpendikular"
+            }
+          ],
+          "figures": [
+            "p129-kesishmaydi",
+            "p129-urinadi",
+            "p129-ikki-kesishuv",
+            "p129-urinma-yagonaligi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "6c0ed93b06d139659080aedba387ed574941f6282aa5c1ff1339166ffb530479"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Urinma va radius",
+          "body": "Urinish nuqtasiga chizilgan radius urinmaga tik. Radiusning aylana ustidagi uchidan unga tik o‘tgan chiziq ham aylanaga urinadi.",
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "urinish nuqtasiga o‘tkazilgan radiusga perpendikulardir"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p130-uchburchakda-urinma",
+            "p131-radius-va-urinma",
+            "p131-ikki-urinma",
+            "p131-kvadrat-va-aylana"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "07ea38b46d1dea035c897ae3fb8460b323009e260cb112ddd46dc11bd41d699c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kesuvchi",
+          "problem": "Radius $8$ cm. Markazdan chiziqqacha masofa $6$ cm. Ularning nechta umumiy nuqtasi bor?",
+          "answer": "$2$ ta",
+          "steps": [
+            "$6<8$.",
+            "Chiziq aylananing ichidan o‘tib, uni ikki nuqtada kesadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "o‘zaro qanday joylashgan bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Markazgacha masofa",
+          "problem": "$AB$ aylananing $A$ nuqtasidagi urinma. $OA=7$ cm va $AB=24$ cm. $OB$ ni toping.",
+          "answer": "$25$ cm",
+          "steps": [
+            "$OA\\perp AB$, demak $OB$ gipotenuza.",
+            "$OB=\\sqrt{7^2+24^2}=25$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "AB to‘g‘ri chiziq O markazli aylananing A nuqtasiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-42-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Aylananing diametri $18$ cm. Radiusi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18\\div2=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$18\\div2=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 128,
+              "quote": "diametr radiusdan ikki marta katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                128
+              ],
+              "page_text_sha256": [
+                "e4aab2b1c77ea4b0c188a9d34024297298db03b39103424a5879f854627f5fa4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-42-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Aylana radiusi $4$ cm. Markazdan to‘g‘ri chiziqqacha masofa $40$ mm. Nechta umumiy nuqta bor?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Masofa radiusga teng, shuning uchun bitta nuqta bor.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$40$ mm $=4$ cm.",
+            "Masofa radiusga teng, shuning uchun bitta nuqta bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "o‘zaro qanday joylashgan bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-42-r2:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aylana radiusi $1{,}6$ dm. Markazdan chiziqqacha masofa $24$ cm. Nechta umumiy nuqta bor?",
+          "answer": {
+            "type": "number",
+            "value": "0"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $24>16$, shuning uchun umumiy nuqta yo‘q.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$1{,}6$ dm $=16$ cm.",
+            "$24>16$, shuning uchun umumiy nuqta yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "o‘zaro qanday joylashgan bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-42-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$O$ markazli aylanaga $A$ nuqtada $AB$ urinma o‘tkazilgan. $\\angle OAB$ necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Urinma va radius perpendikular. Burchak $90^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Urinma va radius perpendikular. Burchak $90^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 130,
+              "quote": "urinish nuqtasiga o‘tkazilgan radiusga perpendikulardir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                130
+              ],
+              "page_text_sha256": [
+                "07ea38b46d1dea035c897ae3fb8460b323009e260cb112ddd46dc11bd41d699c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-42-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ aylananing $A$ nuqtasidagi urinma. $OA=5$ cm, $AB=12$ cm. $OB$ necha santimetr?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $OB=\\sqrt{5^2+12^2}=13$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$OA\\perp AB$.",
+            "$OB=\\sqrt{5^2+12^2}=13$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "AB to‘g‘ri chiziq O markazli aylananing A nuqtasiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-42-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ACB$ to‘g‘ri burchakli uchburchakda $\\angle C=90^\\circ$, $\\angle B=30^\\circ$, $AB=10$ cm. $A$ markazli aylana $BC$ ga urinishi uchun radius necha santimetr bo‘lishi kerak?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30^\\circ$ qarshisidagi katet gipotenuzaning yarmi: $AC=5$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AC$ masofa $BC$ ga tik.",
+            "$30^\\circ$ qarshisidagi katet gipotenuzaning yarmi: $AC=5$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "Markazi A nuqtada bo‘lgan aylana"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-42-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$ABCD$ tomoni $8$ cm bo‘lgan kvadrat. $A$ markazli aylananing radiusi $7$ cm. Qaysi chiziq aylanani ikki nuqtada kesadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$BC$"
+            },
+            {
+              "id": "o2",
+              "label": "$AB$"
+            },
+            {
+              "id": "o3",
+              "label": "$CD$"
+            },
+            {
+              "id": "o4",
+              "label": "$BC$ va $CD$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB$ markazdan o‘tadi. $BC$ va $CD$ markazdan $8$ cm uzoqda.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB$ markazdan o‘tadi. $BC$ va $CD$ markazdan $8$ cm uzoqda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 131,
+              "quote": "kvadratning tomoni 8 cm ga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                131
+              ],
+              "page_text_sha256": [
+                "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            128,
+            129,
+            130,
+            131
+          ],
+          "page_text_sha256": [
+            "e4aab2b1c77ea4b0c188a9d34024297298db03b39103424a5879f854627f5fa4",
+            "6c0ed93b06d139659080aedba387ed574941f6282aa5c1ff1339166ffb530479",
+            "07ea38b46d1dea035c897ae3fb8460b323009e260cb112ddd46dc11bd41d699c",
+            "32c0b6559adfb1440fd13cd6b5e3d479ee93265d308b108dbaa0f6dfcac6d23d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-43-r1",
+      "sequence": 43,
+      "title": "Ikki aylana va markaziy burchak",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p132-tashqi-aylanalar",
+          "kind": "image",
+          "src": "geometriya-8/p132-tashqi-aylanalar.webp",
+          "width": 361,
+          "height": 316
+        },
+        {
+          "id": "p132-ichki-aylanalar",
+          "kind": "image",
+          "src": "geometriya-8/p132-ichki-aylanalar.webp",
+          "width": 271,
+          "height": 318
+        },
+        {
+          "id": "p132-tashqi-urinish",
+          "kind": "image",
+          "src": "geometriya-8/p132-tashqi-urinish.webp",
+          "width": 329,
+          "height": 316
+        },
+        {
+          "id": "p132-ichki-urinish",
+          "kind": "image",
+          "src": "geometriya-8/p132-ichki-urinish.webp",
+          "width": 271,
+          "height": 318
+        },
+        {
+          "id": "p132-kesishgan-aylanalar",
+          "kind": "image",
+          "src": "geometriya-8/p132-kesishgan-aylanalar.webp",
+          "width": 356,
+          "height": 288
+        },
+        {
+          "id": "p132-konsentrik-aylanalar",
+          "kind": "image",
+          "src": "geometriya-8/p132-konsentrik-aylanalar.webp",
+          "width": 267,
+          "height": 290
+        },
+        {
+          "id": "p132-aylanalar-masofasi",
+          "kind": "image",
+          "src": "geometriya-8/p132-aylanalar-masofasi.webp",
+          "width": 462,
+          "height": 293
+        },
+        {
+          "id": "p133-markaziy-burchak",
+          "kind": "image",
+          "src": "geometriya-8/p133-markaziy-burchak.webp",
+          "width": 359,
+          "height": 389
+        },
+        {
+          "id": "p133-kichik-yoy",
+          "kind": "image",
+          "src": "geometriya-8/p133-kichik-yoy.webp",
+          "width": 273,
+          "height": 387
+        },
+        {
+          "id": "p133-yarim-aylana",
+          "kind": "image",
+          "src": "geometriya-8/p133-yarim-aylana.webp",
+          "width": 237,
+          "height": 387
+        },
+        {
+          "id": "p133-katta-yoy",
+          "kind": "image",
+          "src": "geometriya-8/p133-katta-yoy.webp",
+          "width": 278,
+          "height": 387
+        },
+        {
+          "id": "p133-yoy-yigindisi",
+          "kind": "image",
+          "src": "geometriya-8/p133-yoy-yigindisi.webp",
+          "width": 309,
+          "height": 387
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ikki aylana",
+          "body": "Markazlar orasidagi masofani $d$, radiuslar yig‘indisini $s$ va ayirmasining modulini $r$ deb olaylik. $r<d<s$ bo‘lsa, ikki umumiy nuqta bor. $d=s$ da tashqi, $d=r>0$ da ichki urinish yuz beradi.",
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "aylana bitta umumiy nuqtaga ega bo‘ladi"
+            }
+          ],
+          "figures": [
+            "p132-tashqi-aylanalar",
+            "p132-tashqi-urinish",
+            "p132-kesishgan-aylanalar",
+            "p132-aylanalar-masofasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "46b66e62a8775aa249b32ddcc3c1d9b3376a8074d55c62c3f238a38c61482ae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Konsentrik aylanalar",
+          "body": "Markazi bitta bo‘lgan aylanalar konsentrik deyiladi. Radiuslari turlicha bo‘lsa, ular kesishmaydi. Markazlari va radiuslari bir xil aylanalar ustma-ust tushadi.",
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "konsentrik aylanalar deyiladi"
+            }
+          ],
+          "figures": [
+            "p132-ichki-aylanalar",
+            "p132-ichki-urinish",
+            "p132-konsentrik-aylanalar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "46b66e62a8775aa249b32ddcc3c1d9b3376a8074d55c62c3f238a38c61482ae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Markaziy burchak va yoy",
+          "body": "Markaziy burchakning uchi markazda yotadi. Yoyning gradus o‘lchovi unga mos markaziy burchakning o‘lchovidir. Ikki uch orasidagi yoylarning yig‘indisi $360^\\circ$.",
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Uchi aylananing markazida bo‘lgan burchak markaziy burchak"
+            }
+          ],
+          "figures": [
+            "p133-markaziy-burchak",
+            "p133-kichik-yoy",
+            "p133-yarim-aylana",
+            "p133-katta-yoy",
+            "p133-yoy-yigindisi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "8e2c114c1c718264688313de5e0a5774adfa8bba8bc325ad409480aa3327b31d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ichki urinish",
+          "problem": "Radiuslar $3$ cm va $5$ cm, markazlar orasi $2$ cm. Aylanalar qanday joylashgan?",
+          "answer": "Ichki tomondan urinadi",
+          "steps": [
+            "$5-3=2$ cm.",
+            "Masofa radiuslar ayirmasiga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "o‘zaro qanday joylashgan bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "36c16a9918003c7cf9373a6bef8f85604c21f473c498d45ca2d0bb4f33557091"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qolgan yoy",
+          "problem": "Aylananing ketma-ket $AB$ va $BC$ yoylari $115^\\circ$ dan. $B$ ni o‘z ichiga olmagan $AC$ yoyini toping.",
+          "answer": "$130^\\circ$",
+          "steps": [
+            "$115^\\circ+115^\\circ=230^\\circ$.",
+            "$360^\\circ-230^\\circ=130^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "yoy yarim aylanadan katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "36c16a9918003c7cf9373a6bef8f85604c21f473c498d45ca2d0bb4f33557091"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-43-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Radiuslari $3$ va $5$ cm bo‘lgan ikki aylana ichki tomondan urinadi. Markazlar orasi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ichki urinishda masofa $5-3=2$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ichki urinishda masofa $5-3=2$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "o‘zaro qanday joylashgan bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "36c16a9918003c7cf9373a6bef8f85604c21f473c498d45ca2d0bb4f33557091"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-43-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Radiuslari $4$ va $6$ cm bo‘lgan ikki aylana tashqi tomondan urinadi. Markazlar orasi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tashqi urinishda masofa $4+6=10$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tashqi urinishda masofa $4+6=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "o‘zaro qanday joylashgan bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "36c16a9918003c7cf9373a6bef8f85604c21f473c498d45ca2d0bb4f33557091"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-43-r1:q3",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Radiuslar $2$ va $5$ cm, markazlar orasi $2$ cm. Aylanalar qanday joylashgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Biri ikkinchisining ichida, umumiy nuqta yo‘q"
+            },
+            {
+              "id": "o2",
+              "label": "Ichki tomondan urinadi"
+            },
+            {
+              "id": "o3",
+              "label": "Tashqi tomondan urinadi"
+            },
+            {
+              "id": "o4",
+              "label": "Ikki nuqtada kesishadi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $2<5-2$. Kichik aylana ichkarida joylashadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2<5-2$. Kichik aylana ichkarida joylashadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "o‘zaro qanday joylashgan bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "36c16a9918003c7cf9373a6bef8f85604c21f473c498d45ca2d0bb4f33557091"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-43-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Radiuslar $4$ va $6$ cm, markazlar orasi $7$ cm. Nechta umumiy nuqta bor?",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6-4<7<4+6$. Aylanalar ikki nuqtada kesishadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$6-4<7<4+6$. Aylanalar ikki nuqtada kesishadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "aylana bitta umumiy nuqtaga ega bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "46b66e62a8775aa249b32ddcc3c1d9b3376a8074d55c62c3f238a38c61482ae6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-43-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aylana markazidan o‘tuvchi ikkita turli chiziq aylanani nechta yoyga ajratadi?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir chiziq aylanada ikkitadan nuqta belgilaydi. To‘rt nuqta to‘rtta yoy hosil qiladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har bir chiziq aylanada ikkitadan nuqta belgilaydi. To‘rt nuqta to‘rtta yoy hosil qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 134,
+              "quote": "Aylana markazidan o‘tuvchi ikki to‘g‘ri chiziq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                134
+              ],
+              "page_text_sha256": [
+                "36c16a9918003c7cf9373a6bef8f85604c21f473c498d45ca2d0bb4f33557091"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-43-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yarim aylananing gradus o‘lchovini yozing.",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yarim aylana $360^\\circ/2=180^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yarim aylana $360^\\circ/2=180^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Aylana yoyini graduslarda o‘lchash mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "8e2c114c1c718264688313de5e0a5774adfa8bba8bc325ad409480aa3327b31d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-43-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir aylana $2:7$ nisbatdagi ikki yoyga bo‘lingan. Kichik yoy necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "80"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik yoy $2\\cdot40^\\circ=80^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Jami $9$ ulush: $360^\\circ/9=40^\\circ$.",
+            "Kichik yoy $2\\cdot40^\\circ=80^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "Aylana yoyini graduslarda o‘lchash mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "8e2c114c1c718264688313de5e0a5774adfa8bba8bc325ad409480aa3327b31d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            132,
+            133,
+            134
+          ],
+          "page_text_sha256": [
+            "46b66e62a8775aa249b32ddcc3c1d9b3376a8074d55c62c3f238a38c61482ae6",
+            "8e2c114c1c718264688313de5e0a5774adfa8bba8bc325ad409480aa3327b31d",
+            "36c16a9918003c7cf9373a6bef8f85604c21f473c498d45ca2d0bb4f33557091"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-44-r1",
+      "sequence": 44,
+      "title": "Aylanaga ichki chizilgan burchak",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "O": [
+              0,
+              0
+            ],
+            "A": [
+              -5,
+              0
+            ],
+            "B": [
+              5,
+              0
+            ],
+            "C": [
+              0,
+              5
+            ]
+          },
+          "circles": [
+            {
+              "center": "O",
+              "radius": 5
+            }
+          ],
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C"
+            ]
+          ]
+        },
+        {
+          "id": "p135-ichki-burchak",
+          "kind": "image",
+          "src": "geometriya-8/p135-ichki-burchak.webp",
+          "width": 290,
+          "height": 370
+        },
+        {
+          "id": "p135-tomonda-markaz",
+          "kind": "image",
+          "src": "geometriya-8/p135-tomonda-markaz.webp",
+          "width": 285,
+          "height": 365
+        },
+        {
+          "id": "p135-ichkarida-markaz",
+          "kind": "image",
+          "src": "geometriya-8/p135-ichkarida-markaz.webp",
+          "width": 262,
+          "height": 365
+        },
+        {
+          "id": "p135-tashqarida-markaz",
+          "kind": "image",
+          "src": "geometriya-8/p135-tashqarida-markaz.webp",
+          "width": 284,
+          "height": 365
+        },
+        {
+          "id": "p136-bir-yoydagi-burchaklar",
+          "kind": "image",
+          "src": "geometriya-8/p136-bir-yoydagi-burchaklar.webp",
+          "width": 359,
+          "height": 400
+        },
+        {
+          "id": "p136-diametrga-tiralgan",
+          "kind": "image",
+          "src": "geometriya-8/p136-diametrga-tiralgan.webp",
+          "width": 362,
+          "height": 400
+        },
+        {
+          "id": "p136-radiusga-teng-vatar",
+          "kind": "image",
+          "src": "geometriya-8/p136-radiusga-teng-vatar.webp",
+          "width": 403,
+          "height": 400
+        },
+        {
+          "id": "p137-markaz-va-vatar",
+          "kind": "image",
+          "src": "geometriya-8/p137-markaz-va-vatar.webp",
+          "width": 329,
+          "height": 345
+        },
+        {
+          "id": "p137-katta-yoyga-tiralgan",
+          "kind": "image",
+          "src": "geometriya-8/p137-katta-yoyga-tiralgan.webp",
+          "width": 362,
+          "height": 360
+        },
+        {
+          "id": "p137-vatarlarda-burchak",
+          "kind": "image",
+          "src": "geometriya-8/p137-vatarlarda-burchak.webp",
+          "width": 338,
+          "height": 359
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ichki chizilgan burchak",
+          "body": "Burchakning uchi aylanada yotadi. Tomonlari aylanani yana ikki nuqtada kesadi. Shu ikki nuqta orasida burchakning uchini o‘z ichiga olmagan yoyni tanlaymiz.",
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "Uchi aylanada yotuvchi, tomonlari esa shu aylanani"
+            }
+          ],
+          "figures": [
+            "p135-ichki-burchak",
+            "p135-ichkarida-markaz"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "966d3906907ad1fad59a42eabded5a79923e96b7be7991846cbb43fb4fd5a8a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yoyning yarmi",
+          "body": "Ichki chizilgan burchakning gradus o‘lchovi tanlangan yoyning gradus o‘lchovidan ikki marta kichik. Yoy $180^\\circ$ dan katta bo‘lsa, burchak o‘tmas bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "o‘zi tiralgan yoyning yarmi bilan o‘lchanadi"
+            }
+          ],
+          "figures": [
+            "p135-tomonda-markaz",
+            "p135-tashqarida-markaz"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "966d3906907ad1fad59a42eabded5a79923e96b7be7991846cbb43fb4fd5a8a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir yoy va diametr",
+          "body": "Bir yoyga tiralgan burchaklar teng. Diametrga tiralgan ichki chizilgan burchak $90^\\circ$.",
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "tiralgan hamma ichki chizilgan burchaklar to‘g‘ri burchakdir"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p136-bir-yoydagi-burchaklar",
+            "p136-diametrga-tiralgan",
+            "p136-radiusga-teng-vatar",
+            "p137-markaz-va-vatar",
+            "p137-katta-yoyga-tiralgan",
+            "p137-vatarlarda-burchak"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "19653f5ab552cc820a87fc53786ac3ff992ee7b51a92b882622efaea77a33fc4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Burchakdan yoyga",
+          "problem": "Ichki chizilgan burchak $25^\\circ$. U tiralgan yoy necha gradus?",
+          "answer": "$50^\\circ$",
+          "steps": [
+            "Yoy burchakdan ikki marta katta.",
+            "$2\\cdot25^\\circ=50^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "ichki burchakka tiralgan yoyning kattaligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "42a7fa475f09e5e38763e45cb636e005b26adabfba01712c52500ff72d64e990"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Katta yoy",
+          "problem": "$C$ dan $A$ orqali $B$ gacha yoy $130^\\circ$. $\\angle CAB$ ni toping.",
+          "answer": "$115^\\circ$",
+          "steps": [
+            "Burchak $A$ ni o‘z ichiga olmagan yoyga tiraladi.",
+            "Uning o‘lchovi $360^\\circ-130^\\circ=230^\\circ$, burchak esa $115^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "CAB burchak aylanaga ichki chizilgan burchak bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "42a7fa475f09e5e38763e45cb636e005b26adabfba01712c52500ff72d64e990"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-44-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ichki chizilgan burchak $84^\\circ$ li yoyga tiralgan. Burchak necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "42"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $84^\\circ/2=42^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$84^\\circ/2=42^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "o‘zi tiralgan yoyning yarmi bilan o‘lchanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "966d3906907ad1fad59a42eabded5a79923e96b7be7991846cbb43fb4fd5a8a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-44-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmdagi $AB$ diametr. $\\angle ACB$ necha gradus?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180^\\circ/2=90^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB$ diametr ajratgan yoy $180^\\circ$.",
+            "$180^\\circ/2=90^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "tiralgan hamma ichki chizilgan burchaklar to‘g‘ri burchakdir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "19653f5ab552cc820a87fc53786ac3ff992ee7b51a92b882622efaea77a33fc4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-44-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $BC$ aylana vatarlari, $\\angle ABC=30^\\circ$. Radius $10$ cm. $AC$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki radius va $AC$ teng tomonli uchburchak hosil qiladi, demak $AC=10$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AC$ vatar ajratgan kichik yoy $60^\\circ$.",
+            "Ikki radius va $AC$ teng tomonli uchburchak hosil qiladi, demak $AC=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "AC vatarning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "42a7fa475f09e5e38763e45cb636e005b26adabfba01712c52500ff72d64e990"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-44-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABC$ uchburchakning uchlari aylanada. $A$, $B$, $C$ ni o‘z ichiga olmaydigan qarshi yoylar mos ravishda $3:5:7$ nisbatda. $\\angle C$ necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "84"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $C$ qarshisidagi yoy $7\\cdot24^\\circ=168^\\circ$. Burchak $84^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir ulush $360^\\circ/15=24^\\circ$.",
+            "$C$ qarshisidagi yoy $7\\cdot24^\\circ=168^\\circ$. Burchak $84^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "yoylarning gradus o‘lchovlari nisbati"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "42a7fa475f09e5e38763e45cb636e005b26adabfba01712c52500ff72d64e990"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-44-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Vatar aylanani $5:4$ nisbatda ikki yoyga bo‘ladi. Shu vatarga tiralgan o‘tmas ichki burchak necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "100"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yarmi $100^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Katta yoy $360^\\circ\\cdot5/9=200^\\circ$.",
+            "Yarmi $100^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 137,
+              "quote": "Vatar aylanani ikki yoyga bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                137
+              ],
+              "page_text_sha256": [
+                "42a7fa475f09e5e38763e45cb636e005b26adabfba01712c52500ff72d64e990"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-44-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$B$ va $D$ bir xil $AC$ yoyiga tiralgan ichki chizilgan $ABC$ va $ADC$ burchaklarning uchlari. $\\angle ABC=32^\\circ$ bo‘lsa, $\\angle ADC$ necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir yoyga tiralgan burchaklar teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir yoyga tiralgan burchaklar teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "hamma ichki chizilgan burchaklar o‘zaro tengdir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "19653f5ab552cc820a87fc53786ac3ff992ee7b51a92b882622efaea77a33fc4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-44-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$AB$ vatar aylana radiusiga teng. $C$ katta $AB$ yoyida yotadi. $\\angle ACB$ ni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$60^\\circ$"
+            },
+            {
+              "id": "o2",
+              "label": "$30^\\circ$"
+            },
+            {
+              "id": "o3",
+              "label": "$120^\\circ$"
+            },
+            {
+              "id": "o4",
+              "label": "$150^\\circ$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle ACB=60^\\circ/2=30^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kichik yoy $60^\\circ$, chunki $AOB$ uchburchak teng tomonli.",
+            "$\\angle ACB=60^\\circ/2=30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 136,
+              "quote": "aylana markazidan AB vatar ko‘rinadigan burchak"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                136
+              ],
+              "page_text_sha256": [
+                "19653f5ab552cc820a87fc53786ac3ff992ee7b51a92b882622efaea77a33fc4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            135,
+            136,
+            137
+          ],
+          "page_text_sha256": [
+            "966d3906907ad1fad59a42eabded5a79923e96b7be7991846cbb43fb4fd5a8a4",
+            "19653f5ab552cc820a87fc53786ac3ff992ee7b51a92b882622efaea77a33fc4",
+            "42a7fa475f09e5e38763e45cb636e005b26adabfba01712c52500ff72d64e990"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-45-r1",
+      "sequence": 45,
+      "title": "Vatar, kesuvchi va urinmalar orasidagi burchak",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p138-urinma-va-vatar",
+          "kind": "image",
+          "src": "geometriya-8/p138-urinma-va-vatar.webp",
+          "width": 337,
+          "height": 305
+        },
+        {
+          "id": "p138-ikki-burchak",
+          "kind": "image",
+          "src": "geometriya-8/p138-ikki-burchak.webp",
+          "width": 346,
+          "height": 326
+        },
+        {
+          "id": "p138-kesishgan-vatarlar",
+          "kind": "image",
+          "src": "geometriya-8/p138-kesishgan-vatarlar.webp",
+          "width": 329,
+          "height": 326
+        },
+        {
+          "id": "p139-ichki-kesishma",
+          "kind": "image",
+          "src": "geometriya-8/p139-ichki-kesishma.webp",
+          "width": 337,
+          "height": 325
+        },
+        {
+          "id": "p139-tashqi-kesuvchilar",
+          "kind": "image",
+          "src": "geometriya-8/p139-tashqi-kesuvchilar.webp",
+          "width": 356,
+          "height": 326
+        },
+        {
+          "id": "p140-ikki-urinma-burchagi",
+          "kind": "image",
+          "src": "geometriya-8/p140-ikki-urinma-burchagi.webp",
+          "width": 373,
+          "height": 281
+        },
+        {
+          "id": "p140-uch-urinma",
+          "kind": "image",
+          "src": "geometriya-8/p140-uch-urinma.webp",
+          "width": 378,
+          "height": 271
+        },
+        {
+          "id": "p141-urinma-burchagi-mashqi",
+          "kind": "image",
+          "src": "geometriya-8/p141-urinma-burchagi-mashqi.webp",
+          "width": 359,
+          "height": 298
+        },
+        {
+          "id": "p141-kesuvchi-burchagi-mashqi",
+          "kind": "image",
+          "src": "geometriya-8/p141-kesuvchi-burchagi-mashqi.webp",
+          "width": 356,
+          "height": 273
+        },
+        {
+          "id": "p141-ikkita-urinma-mashqi",
+          "kind": "image",
+          "src": "geometriya-8/p141-ikkita-urinma-mashqi.webp",
+          "width": 372,
+          "height": 301
+        }
+      ],
+      "cards": [
+        {
+          "title": "Urinma va vatar",
+          "body": "Urinma nuri bilan vatar orasidagi burchak o‘zi ichiga olgan yoyning yarmiga teng. Qarama-qarshi urinma nuri bilan hosil bo‘lgan burchak qolgan yoyning yarmiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "Urinma bilan vatardan tuzilgan burchak"
+            }
+          ],
+          "figures": [
+            "p138-urinma-va-vatar",
+            "p138-ikki-burchak",
+            "p138-kesishgan-vatarlar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "f3702e74778c5043fda331f924a88869da7b72077899e2d408af47af7d7ede8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylana ichidagi kesishma",
+          "body": "Ikki vatar aylana ichida kesishsa, burchak va unga vertikal burchak tiralgan yoylarni qo‘shamiz. Shu yig‘indining yarmi izlangan burchakdir.",
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "yoylar yig‘indisining yarmiga teng"
+            }
+          ],
+          "figures": [
+            "p139-ichki-kesishma",
+            "p139-tashqi-kesuvchilar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "4d4bcf79c922006f93e41f7f117855fc619f659fe751f4dd99682700d93540ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylana tashqarisidagi kesishma",
+          "body": "Aylana tashqarisida kesishuvchi ikki kesuvchi orasidagi burchak uzoq yoy bilan yaqin yoy ayirmasining yarmiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Ammo ∠AEC=0,5∪AC"
+            }
+          ],
+          "figures": [
+            "p140-ikki-urinma-burchagi",
+            "p141-urinma-burchagi-mashqi",
+            "p141-ikkita-urinma-mashqi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "b498eab0fef315370b6043f184b5ac520bdf06e01eb16cbcdee7d1838162d4d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir nuqtadan chiqqan urinmalar",
+          "body": "Urinish nuqtalarigacha bo‘lgan ikki kesma teng. Ular orasidagi burchak $180^\\circ$ dan urinish nuqtalari orasidagi kichik yoyni ayirish orqali topiladi.",
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "ular orasidagi burchak bissektrisasida yotadi"
+            }
+          ],
+          "figures": [
+            "p140-uch-urinma",
+            "p141-kesuvchi-burchagi-mashqi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "b498eab0fef315370b6043f184b5ac520bdf06e01eb16cbcdee7d1838162d4d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Urinma va kichik yoy",
+          "problem": "Vatar $56^\\circ$ li kichik yoy ajratadi. Urinma bilan vatar orasidagi o‘tkir burchak qancha?",
+          "answer": "$28^\\circ$",
+          "steps": [
+            "Kichik yoyni ikkiga bo‘lamiz: $56^\\circ/2=28^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "Urinma bilan vatardan tuzilgan burchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "f3702e74778c5043fda331f924a88869da7b72077899e2d408af47af7d7ede8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shni burchaklar",
+          "problem": "Ikki vatar $P$ da kesishadi. $PC$ va $PD$ qarama-qarshi nurlar. $\\angle BPD=4\\angle BPC$. Kichik burchakni toping.",
+          "answer": "$36^\\circ$",
+          "steps": [
+            "Qo‘shni burchaklar yig‘indisi $180^\\circ$.",
+            "$5\\angle BPC=180^\\circ$, demak $\\angle BPC=36^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "BPD burchak BPC burchakdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "4d4bcf79c922006f93e41f7f117855fc619f659fe751f4dd99682700d93540ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-45-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikki vatar orasidagi burchaklardan biri $70^\\circ$. Shu burchakka qo‘shni ikkita burchakning yig‘indisi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "220"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi $220^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har biri $180^\\circ-70^\\circ=110^\\circ$.",
+            "Yig‘indi $220^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Aylanani kesuvchi ikki vatari orasidagi burchaklardan biri"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "26d7d47459434b37c1bca1979cca9ece4464cfa91d3ca429d39845ab8eae9c9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-45-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikki radius orasidagi kichik burchak $150^\\circ$. Radiuslar uchlarida o‘tkazilgan urinmalarning kesishish nuqtasidan urinish nuqtalariga qaragan nurlar orasidagi burchak necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Urinmalar orasidagi burchak $180^\\circ-150^\\circ=30^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Urinmalar orasidagi burchak $180^\\circ-150^\\circ=30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "Ikki radius orasidagi burchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "26d7d47459434b37c1bca1979cca9ece4464cfa91d3ca429d39845ab8eae9c9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-45-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kesishgan ikki vatar hosil qilgan burchak va uning vertikal burchagi mos ravishda $70^\\circ$ va $50^\\circ$ li yoylarga tiralgan. Burchak necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(70^\\circ+50^\\circ)/2=60^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(70^\\circ+50^\\circ)/2=60^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "yoylar yig‘indisining yarmiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "4d4bcf79c922006f93e41f7f117855fc619f659fe751f4dd99682700d93540ef"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-45-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aylana tashqarisidagi bir nuqtadan ikki kesuvchi o‘tkazildi. Uzoq yoy $120^\\circ$, yaqin yoy $40^\\circ$. Kesuvchilar orasidagi burchak necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $(120^\\circ-40^\\circ)/2=40^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$(120^\\circ-40^\\circ)/2=40^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Ammo ∠AEC=0,5∪AC"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "b498eab0fef315370b6043f184b5ac520bdf06e01eb16cbcdee7d1838162d4d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-45-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki urinmaning urinish nuqtalari aylanani $5:4$ nisbatdagi yoylarga ajratadi. Urinmalar orasidagi burchak necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Burchak $180^\\circ-160^\\circ=20^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kichik yoy $360^\\circ\\cdot4/9=160^\\circ$.",
+            "Burchak $180^\\circ-160^\\circ=20^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "ikki yoyga bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "26d7d47459434b37c1bca1979cca9ece4464cfa91d3ca429d39845ab8eae9c9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-45-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tashqi $B$ nuqtadan o‘tkazilgan ikki urinma aylanaga $A$ va $C$ nuqtalarda tegadi. $BA=8$ cm. $BC$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir nuqtadan urinish nuqtalarigacha kesmalar teng, $BC=BA=8$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir nuqtadan urinish nuqtalarigacha kesmalar teng, $BC=BA=8$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "ular orasidagi burchak bissektrisasida yotadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "b498eab0fef315370b6043f184b5ac520bdf06e01eb16cbcdee7d1838162d4d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-45-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Vatar ajratgan kichik yoy $60^\\circ$. Urinma bilan vatar orasidagi o‘tmas burchakni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$150^\\circ$"
+            },
+            {
+              "id": "o2",
+              "label": "$30^\\circ$"
+            },
+            {
+              "id": "o3",
+              "label": "$60^\\circ$"
+            },
+            {
+              "id": "o4",
+              "label": "$120^\\circ$"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘tmas burchak $300^\\circ$ li katta yoyga tiraladi. Yarmi $150^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "O‘tmas burchak $300^\\circ$ li katta yoyga tiraladi. Yarmi $150^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "Urinma bilan vatardan tuzilgan burchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "f3702e74778c5043fda331f924a88869da7b72077899e2d408af47af7d7ede8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            138,
+            139,
+            140,
+            141
+          ],
+          "page_text_sha256": [
+            "f3702e74778c5043fda331f924a88869da7b72077899e2d408af47af7d7ede8c",
+            "4d4bcf79c922006f93e41f7f117855fc619f659fe751f4dd99682700d93540ef",
+            "b498eab0fef315370b6043f184b5ac520bdf06e01eb16cbcdee7d1838162d4d2",
+            "26d7d47459434b37c1bca1979cca9ece4464cfa91d3ca429d39845ab8eae9c9a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-46-r1",
+      "sequence": 46,
+      "title": "Vatarga perpendikular diametr",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "O": [
+              0,
+              0
+            ],
+            "A": [
+              -4,
+              3
+            ],
+            "B": [
+              4,
+              3
+            ],
+            "P": [
+              0,
+              3
+            ],
+            "D": [
+              0,
+              5
+            ],
+            "C": [
+              0,
+              -5
+            ]
+          },
+          "circles": [
+            {
+              "center": "O",
+              "radius": 5
+            }
+          ],
+          "segments": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "C",
+              "D"
+            ],
+            [
+              "O",
+              "B"
+            ]
+          ]
+        },
+        {
+          "id": "p142-vatarga-tik-diametr",
+          "kind": "image",
+          "src": "geometriya-8/p142-vatarga-tik-diametr.webp",
+          "width": 306,
+          "height": 342
+        },
+        {
+          "id": "p143-vatar-uzunligi",
+          "kind": "image",
+          "src": "geometriya-8/p143-vatar-uzunligi.webp",
+          "width": 318,
+          "height": 287
+        },
+        {
+          "id": "p143-aylanagacha-masofa",
+          "kind": "image",
+          "src": "geometriya-8/p143-aylanagacha-masofa.webp",
+          "width": 379,
+          "height": 287
+        },
+        {
+          "id": "p143-diametr-va-vatar",
+          "kind": "image",
+          "src": "geometriya-8/p143-diametr-va-vatar.webp",
+          "width": 332,
+          "height": 287
+        }
+      ],
+      "cards": [
+        {
+          "title": "Vatar va uning o‘rtasi",
+          "body": "Vatarga tik diametr vatarni ikkita teng kesmaga bo‘ladi. Diametr vatar ajratgan har ikki yoyni ham ikkiga bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Vatarga perpendikular diametr shu vatarni"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p142-vatarga-tik-diametr"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "d0b9d721536f7783eb95e06d196d3cefdeff468f184e87f2dc4686c06a94bc50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vatar uzunligining chegarasi",
+          "body": "Markazdan vatarga tik tushirilsa, radius gipotenuza, yarim vatar katet bo‘ladi. Shuning uchun vatar uzunligi diametrdan oshmaydi.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Aylana vatari uning diametridan katta bo‘lmaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "d0b9d721536f7783eb95e06d196d3cefdeff468f184e87f2dc4686c06a94bc50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylanagacha eng qisqa masofa",
+          "body": "Aylana tashqarisidagi nuqtadan markazgacha masofa $d$ bo‘lsa, eng yaqin aylana nuqtasi markaz bilan shu nuqtani tutashtiruvchi kesmada yotadi. Masofa $d-R$ ga teng.",
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "eng qisqa masofa AB kesmaning uzunligiga"
+            }
+          ],
+          "figures": [
+            "p143-vatar-uzunligi",
+            "p143-aylanagacha-masofa",
+            "p143-diametr-va-vatar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d0390cd6ac6d07e4b76bd9db69c50ec821716503719e63d61c53e11fcbb44f35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘g‘ri burchakli markaziy uchburchak",
+          "problem": "$8$ cm li vatar $90^\\circ$ li yoy ajratadi. Markazdan vatargacha masofa qancha?",
+          "answer": "$4$ cm",
+          "steps": [
+            "Vatar yarmi $4$ cm. Tik diametr markaziy burchakni ham ikkiga bo‘ladi.",
+            "Hosil bo‘lgan $45^\\circ$ li to‘g‘ri burchakli uchburchakda katetlar teng, shuning uchun masofa $4$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "aylanadan 90° li yoy ajratadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d0390cd6ac6d07e4b76bd9db69c50ec821716503719e63d61c53e11fcbb44f35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Radiusga teng vatar",
+          "problem": "Diametr bilan uzunligi radiusga teng vatar umumiy uchga ega. Ular orasidagi burchakni toping.",
+          "answer": "$60^\\circ$",
+          "steps": [
+            "Markaz va vatarning ikki uchi teng tomonli uchburchak hosil qiladi.",
+            "Umumiy uchdagi burchak $60^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "Diametr bilan vatar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d0390cd6ac6d07e4b76bd9db69c50ec821716503719e63d61c53e11fcbb44f35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-46-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Rasmda $CD$ diametr $AB$ vatarga perpendikular. $AB=8$ cm. $AP$ necha santimetr?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $P$ vatarning o‘rtasi: $8/2=4$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$P$ vatarning o‘rtasi: $8/2=4$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Vatarga perpendikular diametr shu vatarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "d0b9d721536f7783eb95e06d196d3cefdeff468f184e87f2dc4686c06a94bc50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-46-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB$ vatar $120^\\circ$ li kichik yoy ajratadi. Unga tik diametr kichik yoyni necha gradusli teng qismlarga bo‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Diametr yoyni teng ikkiga ajratadi: $120^\\circ/2=60^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Diametr yoyni teng ikkiga ajratadi: $120^\\circ/2=60^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Vatarga perpendikular diametr shu vatarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "d0b9d721536f7783eb95e06d196d3cefdeff468f184e87f2dc4686c06a94bc50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-46-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki perpendikular diametr aylanani to‘rtta teng yoyga ajratdi. Bir yoy necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $360^\\circ/4=90^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$360^\\circ/4=90^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "bir-biriga perpendikular ikkita AB va CD diametrlarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d0390cd6ac6d07e4b76bd9db69c50ec821716503719e63d61c53e11fcbb44f35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-46-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aylana radiusi $9$ cm. Eng uzun vatarning uzunligi necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eng uzun vatar diametr, $2\\cdot9=18$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Eng uzun vatar diametr, $2\\cdot9=18$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Aylana vatari uning diametridan katta bo‘lmaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "d0b9d721536f7783eb95e06d196d3cefdeff468f184e87f2dc4686c06a94bc50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-46-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Markazdan tashqi nuqtagacha $17$ cm, aylana radiusi $6$ cm. Shu nuqtadan aylananing eng yaqin nuqtasigacha masofa necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $17-6=11$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$17-6=11$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "eng qisqa masofa AB kesmaning uzunligiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d0390cd6ac6d07e4b76bd9db69c50ec821716503719e63d61c53e11fcbb44f35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-46-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aylanadagi $12$ cm li vatar ajratgan kichik yoy $90^\\circ$. Markazdan vatargacha masofa necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $45^\\circ$ li to‘g‘ri burchakli uchburchak katetlari teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Vatar yarmi $6$ cm.",
+            "$45^\\circ$ li to‘g‘ri burchakli uchburchak katetlari teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "aylanadan 90° li yoy ajratadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "d0390cd6ac6d07e4b76bd9db69c50ec821716503719e63d61c53e11fcbb44f35"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-46-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Diametr markazdan o‘tmaydigan vatarga tik. Vatarni qanday nisbatda bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$1:2$"
+            },
+            {
+              "id": "o2",
+              "label": "$2:3$"
+            },
+            {
+              "id": "o3",
+              "label": "$1:1$"
+            },
+            {
+              "id": "o4",
+              "label": "$1:3$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tik diametr vatarning o‘rtasidan o‘tadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tik diametr vatarning o‘rtasidan o‘tadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "Vatarga perpendikular diametr shu vatarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "d0b9d721536f7783eb95e06d196d3cefdeff468f184e87f2dc4686c06a94bc50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            142,
+            143
+          ],
+          "page_text_sha256": [
+            "d0b9d721536f7783eb95e06d196d3cefdeff468f184e87f2dc4686c06a94bc50",
+            "d0390cd6ac6d07e4b76bd9db69c50ec821716503719e63d61c53e11fcbb44f35"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-47-r1",
+      "sequence": 47,
+      "title": "Gorizontning uzoqligi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p144-kesuvchi-va-urinma",
+          "kind": "image",
+          "src": "geometriya-8/p144-kesuvchi-va-urinma.webp",
+          "width": 302,
+          "height": 408
+        },
+        {
+          "id": "p145-gorizont",
+          "kind": "image",
+          "src": "geometriya-8/p145-gorizont.webp",
+          "width": 411,
+          "height": 459
+        }
+      ],
+      "cards": [
+        {
+          "title": "Urinma va kesuvchi kesmalari",
+          "body": "Tashqi $B$ nuqtadan markaz orqali o‘tgan kesuvchi aylanani yaqin $A$ va uzoq $E$ nuqtalarda kessin. Urinma $C$ da tegsa, $BC^2=BA\\cdot BE$. Buni $BC^2=BO^2-R^2$ ni ko‘paytuvchilarga ajratib ham ko‘ramiz.",
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "Kesuvchi bilan uning tashqi qismi ko‘paytmasi urinma kvadratiga teng"
+            }
+          ],
+          "figures": [
+            "p144-kesuvchi-va-urinma"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "25d1e1146f82e03603515f4885ea50eae9de517db095d842d6efc6994455dd7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gorizont modeli",
+          "body": "Yer sirtini shar deb model qilamiz. Kuzatuvchidan gorizontga qaragan chiziq Yerga urinadi. Urinish nuqtasidagi radius shu chiziqqa tik.",
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "Uzoqni ko‘rish uchun hech narsa xalaqit qilmaydigan ochiq joyda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "25d1e1146f82e03603515f4885ea50eae9de517db095d842d6efc6994455dd7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Masofa formulasi",
+          "body": "Yer radiusi $R$ va kuzatuvchi balandligi $h$ bo‘lsa, gorizontgacha to‘g‘ri masofa $d=\\sqrt{h(2R+h)}$. Balandlik diametrga nisbatan juda kichik bo‘lsa, $d\\approx\\sqrt{2Rh}$ dan foydalanish mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Masala kuzatuvchining ko‘zidan yer sirtiga"
+            }
+          ],
+          "figures": [
+            "p145-gorizont"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "daf778ae63fb8c4f3ad7ec6e60daacde6ad99a1937dfb18d8f4f21206d403eca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Urinma uzunligini topish",
+          "problem": "Markazdan o‘tgan kesuvchining tashqi qismi $4$ m, to‘liq kesmasi $25$ m. Urinma uzunligini toping.",
+          "answer": "$10$ m",
+          "steps": [
+            "$BC^2=4\\cdot25=100$.",
+            "Musbat ildiz $BC=10$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "Kesuvchi bilan uning tashqi qismi ko‘paytmasi urinma kvadratiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "25d1e1146f82e03603515f4885ea50eae9de517db095d842d6efc6994455dd7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Samolyotdan ko‘rinadigan masofa",
+          "problem": "$R=6370$ km, $h=10$ km. Masofani eng yaqin o‘n kilometrgacha yaxlitlang.",
+          "answer": "$360$ km",
+          "steps": [
+            "$d=\\sqrt{10(12740+10)}=\\sqrt{127500}$ km.",
+            "$357^2=127449$ va $358^2=128164$, demak masofa $357$ va $358$ km orasida. O‘nlikka yaxlitlasak $360$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Yerdan 10 km balandlikda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "daf778ae63fb8c4f3ad7ec6e60daacde6ad99a1937dfb18d8f4f21206d403eca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-47-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Markazdan o‘tgan kesuvchining tashqi qismi $3$ cm, to‘liq kesmasi $12$ cm. Urinma necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BC^2=3\\cdot12=36$, demak $BC=6$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$BC^2=3\\cdot12=36$, demak $BC=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "Kesuvchi bilan uning tashqi qismi ko‘paytmasi urinma kvadratiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "25d1e1146f82e03603515f4885ea50eae9de517db095d842d6efc6994455dd7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-47-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Urinma $15$ cm, markazdan o‘tgan kesuvchining tashqi qismi $9$ cm. To‘liq kesuvchi kesma necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BE=15^2/9=25$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$BE=15^2/9=25$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "Kesuvchi bilan uning tashqi qismi ko‘paytmasi urinma kvadratiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "25d1e1146f82e03603515f4885ea50eae9de517db095d842d6efc6994455dd7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-47-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Aylana radiusi $8$ m. Markazdan o‘tuvchi kesuvchining tashqi qismi $9$ m. To‘liq kesuvchi kesma necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘liq kesma $9+16=25$ m.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ichki qism diametr: $16$ m.",
+            "To‘liq kesma $9+16=25$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 144,
+              "quote": "Kesuvchi bilan uning tashqi qismi ko‘paytmasi urinma kvadratiga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                144
+              ],
+              "page_text_sha256": [
+                "25d1e1146f82e03603515f4885ea50eae9de517db095d842d6efc6994455dd7a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-47-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Shar radiusi $12$ km, kuzatuvchi undan $3$ km balandda. Gorizontgacha to‘g‘ri masofa necha kilometr?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $d=\\sqrt{3(2\\cdot12+3)}=\\sqrt{81}=9$ km.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$d=\\sqrt{3(2\\cdot12+3)}=\\sqrt{81}=9$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Masala kuzatuvchining ko‘zidan yer sirtiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "daf778ae63fb8c4f3ad7ec6e60daacde6ad99a1937dfb18d8f4f21206d403eca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-47-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$R=6400$ km va $h=2$ km. $\\sqrt{2Rh}$ yaqinlashuvi gorizontgacha necha kilometr beradi?",
+          "answer": {
+            "type": "number",
+            "value": "160"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $160^2=25600$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$2\\cdot6400\\cdot2=25600$.",
+            "$160^2=25600$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Yer sharining radiusi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "daf778ae63fb8c4f3ad7ec6e60daacde6ad99a1937dfb18d8f4f21206d403eca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-47-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yer radiusini $6370$ km deb oling. Kuzatuvchi $1$ km balandda. Aniq formuladan foydalanib, masofani eng yaqin butun kilometrga yaxlitlang.",
+          "answer": {
+            "type": "number",
+            "value": "113"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $112{,}5^2=12656{,}25<12741<12769=113^2$. Masofa $113$ km ga yaxlitlanadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$d^2=1\\cdot(12740+1)=12741$.",
+            "$112{,}5^2=12656{,}25<12741<12769=113^2$. Masofa $113$ km ga yaxlitlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Masala kuzatuvchining ko‘zidan yer sirtiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "daf778ae63fb8c4f3ad7ec6e60daacde6ad99a1937dfb18d8f4f21206d403eca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-47-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi ifoda radiusi $R$ bo‘lgan shardan $h$ balandlikdagi kuzatuvchining gorizontgacha bo‘lgan to‘g‘ri masofasini beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$\\sqrt{Rh}$"
+            },
+            {
+              "id": "o2",
+              "label": "$2R+h$"
+            },
+            {
+              "id": "o3",
+              "label": "$\\sqrt{h(2R+h)}$"
+            },
+            {
+              "id": "o4",
+              "label": "$\\sqrt{R+h}$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gipotenuza $R+h$, radius $R$. Pifagor teoremasidan $d^2=(R+h)^2-R^2=h(2R+h)$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Gipotenuza $R+h$, radius $R$. Pifagor teoremasidan $d^2=(R+h)^2-R^2=h(2R+h)$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "Masala kuzatuvchining ko‘zidan yer sirtiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "daf778ae63fb8c4f3ad7ec6e60daacde6ad99a1937dfb18d8f4f21206d403eca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            144,
+            145
+          ],
+          "page_text_sha256": [
+            "25d1e1146f82e03603515f4885ea50eae9de517db095d842d6efc6994455dd7a",
+            "daf778ae63fb8c4f3ad7ec6e60daacde6ad99a1937dfb18d8f4f21206d403eca"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-48-r2",
+      "sequence": 48,
+      "title": "Uchburchakning ajoyib nuqtalari",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p146-balandliklar-isboti",
+          "kind": "image",
+          "src": "geometriya-8/p146-balandliklar-isboti.webp",
+          "width": 358,
+          "height": 302
+        },
+        {
+          "id": "p146-otmas-uchburchak-balandliklari",
+          "kind": "image",
+          "src": "geometriya-8/p146-otmas-uchburchak-balandliklari.webp",
+          "width": 356,
+          "height": 340
+        },
+        {
+          "id": "p146-ortomarkaz",
+          "kind": "image",
+          "src": "geometriya-8/p146-ortomarkaz.webp",
+          "width": 372,
+          "height": 381
+        },
+        {
+          "id": "p147-medianalar",
+          "kind": "image",
+          "src": "geometriya-8/p147-medianalar.webp",
+          "width": 309,
+          "height": 387
+        },
+        {
+          "id": "p147-bissektrisalar",
+          "kind": "image",
+          "src": "geometriya-8/p147-bissektrisalar.webp",
+          "width": 490,
+          "height": 357
+        },
+        {
+          "id": "p148-orta-perpendikulyarlar",
+          "kind": "image",
+          "src": "geometriya-8/p148-orta-perpendikulyarlar.webp",
+          "width": 502,
+          "height": 353
+        },
+        {
+          "id": "p148-teng-medianalar",
+          "kind": "image",
+          "src": "geometriya-8/p148-teng-medianalar.webp",
+          "width": 272,
+          "height": 313
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ortomarkaz",
+          "body": "Balandliklar yoki ularning davomlari ortomarkazda kesishadi. O‘tkir burchakli uchburchakda u ichkarida, o‘tmas burchaklida tashqarida, to‘g‘ri burchaklida to‘g‘ri burchak uchida yotadi.",
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Uchburchakning balandliklari (yoki ularning davomi) bir nuqtada kesishadi"
+            }
+          ],
+          "figures": [
+            "p146-balandliklar-isboti",
+            "p146-otmas-uchburchak-balandliklari",
+            "p146-ortomarkaz"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "24b91cea5859d745b21607d130b8c2649321fe8fe73e454644afb6dfae062754"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sentroid",
+          "body": "Uchta mediana sentroidda kesishadi. Har bir medianada uchdan sentroidgacha bo‘lgan bo‘lak qolgan bo‘lakdan ikki marta uzun.",
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "medianalarining kesishish nuqtasi sentroid"
+            }
+          ],
+          "figures": [
+            "p147-medianalar",
+            "p147-bissektrisalar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ichki aylana markazi",
+          "body": "Uchta ichki bissektrisa bir nuqtada kesishadi. Shu nuqtadan uchala tomongacha tik masofalar teng. Bu masofa ichki chizilgan aylananing radiusidir.",
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "bissektrisalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tashqi aylana markazi",
+          "body": "Tomonlarning o‘rta perpendikularlari bir nuqtada kesishadi. Shu nuqtadan uchlargacha masofalar teng.",
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "Uchburchak tomonlarining o‘rta perpendikularlari"
+            }
+          ],
+          "figures": [
+            "p148-orta-perpendikulyarlar",
+            "p148-teng-medianalar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "2311dc10bd3b252ad317ece42d223938f1995197980943a5547353285a97f647"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Medianani bo‘lish",
+          "problem": "Mediana $18$ cm. Uchdan sentroidgacha qancha?",
+          "answer": "$12$ cm",
+          "steps": [
+            "Mediana $2:1$ nisbatda bo‘linadi.",
+            "Bir ulush $18/3=6$ cm. Ikki ulush $12$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "medianalarining kesishish nuqtasi sentroid"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylana radiusi",
+          "problem": "$O$ nuqta $AB$ va $BC$ tomonlarining o‘rta perpendikularlari kesishgan nuqta. $OA=7$ cm bo‘lsa, $OC$ ni toping.",
+          "answer": "$7$ cm",
+          "steps": [
+            "Birinchi o‘rta perpendikulardan $OA=OB$.",
+            "Ikkinchisidan $OB=OC$. Demak, $OC=7$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "Uchburchak tomonlarining o‘rta perpendikularlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "2311dc10bd3b252ad317ece42d223938f1995197980943a5547353285a97f647"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-48-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Mediana $15$ cm. Sentroiddan qarshi tomon o‘rtasigacha masofa necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tomon o‘rtasiga yaqin bo‘lak butun mediananing uchdan biri, $15/3=5$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tomon o‘rtasiga yaqin bo‘lak butun mediananing uchdan biri, $15/3=5$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "medianalarining kesishish nuqtasi sentroid"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-48-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Sentroid medianani ikki bo‘lakka ajratadi. Ularning uzunliklari farqi $3$ cm. Mediana necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mediana $3x=9$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bo‘laklar $2x$ va $x$. Farq $x=3$ cm.",
+            "Mediana $3x=9$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "medianalarining kesishish nuqtasi sentroid"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-48-r2:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchdan sentroidgacha $10$ cm. Shu mediana necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "15"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10$ cm ikki ulush. Qolgan ulush $5$ cm, jami $15$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10$ cm ikki ulush. Qolgan ulush $5$ cm, jami $15$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "medianalarining kesishish nuqtasi sentroid"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-48-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$O$ uchburchak tomonlarining o‘rta perpendikularlari kesishgan nuqta. $OB=11$ cm. $OC$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $O$ uchala uchdan teng uzoqlikda, $OC=OB=11$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$O$ uchala uchdan teng uzoqlikda, $OC=OB=11$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "Uchburchak tomonlarining o‘rta perpendikularlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "2311dc10bd3b252ad317ece42d223938f1995197980943a5547353285a97f647"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-48-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ichki chizilgan aylana markazidan uchburchakning bir tomonigacha masofa $4$ cm. Boshqa tomonigacha masofa necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bissektrisalar kesishgan nuqtadan uchala tomongacha masofalar teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bissektrisalar kesishgan nuqtadan uchala tomongacha masofalar teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 147,
+              "quote": "bissektrisalari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                147
+              ],
+              "page_text_sha256": [
+                "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-48-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "$ABC$ uchburchakda $\\angle C=90^\\circ$. Ortomarkaz qayerda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$C$ nuqtada"
+            },
+            {
+              "id": "o2",
+              "label": "$A$ nuqtada"
+            },
+            {
+              "id": "o3",
+              "label": "$B$ nuqtada"
+            },
+            {
+              "id": "o4",
+              "label": "$AB$ ning o‘rtasida"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AC$ va $BC$ balandlik bo‘lib, $C$ da kesishadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AC$ va $BC$ balandlik bo‘lib, $C$ da kesishadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "Uchburchakning balandliklari (yoki ularning davomi) bir nuqtada kesishadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "24b91cea5859d745b21607d130b8c2649321fe8fe73e454644afb6dfae062754"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-48-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uchburchakning uchta uchidan teng uzoqlikdagi nuqtani qaysi chiziqlar kesishmasidan topamiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Medianalar"
+            },
+            {
+              "id": "o2",
+              "label": "Balandliklar"
+            },
+            {
+              "id": "o3",
+              "label": "Tomonlarning o‘rta perpendikularlari"
+            },
+            {
+              "id": "o4",
+              "label": "Ichki bissektrisalar"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kesmaning o‘rta perpendikularidagi nuqta uning ikki uchidan teng uzoqlikda.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kesmaning o‘rta perpendikularidagi nuqta uning ikki uchidan teng uzoqlikda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "Uchburchak tomonlarining o‘rta perpendikularlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "2311dc10bd3b252ad317ece42d223938f1995197980943a5547353285a97f647"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            146,
+            147,
+            148
+          ],
+          "page_text_sha256": [
+            "24b91cea5859d745b21607d130b8c2649321fe8fe73e454644afb6dfae062754",
+            "643aa0a7f224bc432a6795ebbe6657c7bbf5847eafb2fe75aac07a0035b73c3c",
+            "2311dc10bd3b252ad317ece42d223938f1995197980943a5547353285a97f647"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-8-p2-49-r2",
+      "sequence": 49,
+      "title": "Aylana bo‘yicha takrorlash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p150-aylana-markazini-topish",
+          "kind": "image",
+          "src": "geometriya-8/p150-aylana-markazini-topish.webp",
+          "width": 523,
+          "height": 292
+        },
+        {
+          "id": "p150-aylanaga-urinma-yasash",
+          "kind": "image",
+          "src": "geometriya-8/p150-aylanaga-urinma-yasash.webp",
+          "width": 437,
+          "height": 304
+        }
+      ],
+      "cards": [
+        {
+          "title": "Aylana nuqtalarigacha masofalar",
+          "body": "Markazdan berilgan nuqtagacha masofa $d$, radius $R$ bo‘lsa, eng kichik masofa $|d-R|$, eng kattasi $d+R$. Tashqi nuqta uchun bu ikki masofa farqi diametrga teng.",
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "eng katta va eng kichik masofalar mos ravishda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yoylardan burchaklarga",
+          "body": "Uch yoy yig‘indisi $360^\\circ$. Uchta bo‘linish nuqtasini tutashtirganda har bir ichki burchak qarshisidagi yoyning yarmiga teng.",
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "nisbatda uch yoyga bo‘lingan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aylana markazini yasash",
+          "body": "$AB$ vatar uchlaridan bir xil radiusli yoylar chizib, ularning ikki kesishish nuqtasini tutashtiramiz. Hosil bo‘lgan o‘rta perpendikular aylanani diametr uchlarida kesadi. Ularning o‘rtasi markazdir.",
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "markazini topish masalasini keltiramiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "4f7a49e5f31e32d9ec48a21fc5c3c7d1aa5bbed684e872d5e8ca60fcfb609c3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p150-aylana-markazini-topish",
+            "p150-aylanaga-urinma-yasash"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tashqi nuqta va radius",
+          "problem": "Tashqi nuqtadan eng yaqin va eng uzoq aylana nuqtalarigacha masofalar $20$ cm va $50$ cm. Radiusni toping.",
+          "answer": "$15$ cm",
+          "steps": [
+            "Masofalar farqi diametrga teng: $50-20=30$ cm.",
+            "Radius $30/2=15$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "eng katta va eng kichik masofalar mos ravishda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Urinmalardan hosil bo‘lgan uchburchak",
+          "problem": "$AB$ va $AC$ aylanaga $B$ va $C$ da urinadi. $\\angle OAB=30^\\circ$ va $AB=5$ cm. $BC$ ni toping.",
+          "answer": "$5$ cm",
+          "steps": [
+            "$AO$ ikki urinma orasidagi burchakni ikkiga bo‘ladi, $\\angle BAC=60^\\circ$.",
+            "$AB=AC$ bo‘lgani uchun uchburchak teng tomonli, $BC=5$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "aylanaga B va C nuqtalarda urinadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-8-p2-49-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Radius $10$ cm. $B$ dan markazgacha $3$ cm. $B$ dan aylananing eng yaqin nuqtasigacha masofa necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10-3=7$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10-3=7$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "radius 10 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-49-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Radius $10$ cm. $B$ dan markazgacha $3$ cm. $B$ dan aylananing eng uzoq nuqtasigacha masofa necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10+3=13$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$10+3=13$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "radius 10 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-49-r2:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Tashqi nuqtadan aylana nuqtalarigacha eng uzoq masofa $30$ cm, eng yaqin masofa $10$ cm. Radius necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Radius $20/2=10$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Diametr $30-10=20$ cm.",
+            "Radius $20/2=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "eng katta va eng kichik masofalar mos ravishda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-49-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ aylananing diametri, $O$ markazi. $C$ aylanada va $BC=OC$. $\\angle CAO$ necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\angle AOC=120^\\circ$. $AOC$ teng yonli uchburchak asosidagi burchak $(180^\\circ-120^\\circ)/2=30^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$BO=CO=BC$, demak $\\angle BOC=60^\\circ$.",
+            "$\\angle AOC=120^\\circ$. $AOC$ teng yonli uchburchak asosidagi burchak $(180^\\circ-120^\\circ)/2=30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "BC bo‘lsa, CAO burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-49-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uch yoy $11:16:9$ nisbatda. Uchburchakning eng katta burchagi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "80"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Burchak $80^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir ulush $360^\\circ/36=10^\\circ$. Eng katta yoy $160^\\circ$.",
+            "Burchak $80^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "nisbatda uch yoyga bo‘lingan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-49-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki vatar orasidagi burchaklardan biri $80^\\circ$. Shu burchakka qo‘shni ikkita burchak yig‘indisi necha gradus?",
+          "answer": {
+            "type": "number",
+            "value": "200"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yig‘indi $2\\cdot100^\\circ=200^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Har biri $180^\\circ-80^\\circ=100^\\circ$.",
+            "Yig‘indi $2\\cdot100^\\circ=200^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "Shu burchakka qo‘shni"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-8-p2-49-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Aylana markazini topish uchun $AB$ vatarning o‘rta perpendikularini chizdik. U aylanani $E$ va $F$ nuqtalarda kesdi. Markaz qayerda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$E$ nuqtada"
+            },
+            {
+              "id": "o2",
+              "label": "$F$ nuqtada"
+            },
+            {
+              "id": "o3",
+              "label": "$EF$ ning o‘rtasida"
+            },
+            {
+              "id": "o4",
+              "label": "$AB$ ning o‘rtasida"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘rta perpendikular markazdan o‘tadi, shuning uchun $EF$ diametr.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "O‘rta perpendikular markazdan o‘tadi, shuning uchun $EF$ diametr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "markazini topish masalasini keltiramiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g8-p2",
+              "file_name": "geometriya-8-sinf-infoedu.pdf",
+              "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "4f7a49e5f31e32d9ec48a21fc5c3c7d1aa5bbed684e872d5e8ca60fcfb609c3e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g8-p2",
+          "file_name": "geometriya-8-sinf-infoedu.pdf",
+          "sha256": "d6480ee6aa98fa8e9a2d3bdde29617de681684a5b04ef98e23bb019e65b87203",
+          "pdf_pages": [
+            149,
+            150
+          ],
+          "page_text_sha256": [
+            "28d3e5f7d94abc3e1b1a4fbd84e1f738dc2ee699e8b253fd59309c77e035e7f5",
+            "4f7a49e5f31e32d9ec48a21fc5c3c7d1aa5bbed684e872d5e8ca60fcfb609c3e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

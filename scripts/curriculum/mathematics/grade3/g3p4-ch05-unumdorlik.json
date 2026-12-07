@@ -1,0 +1,1844 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "math-uz-g3-p4",
+  "chapter": {
+    "id": "math-3-p4-ch05",
+    "order": 5,
+    "title": "Unumdorlik va yakuniy dars"
+  },
+  "lessons": [
+    {
+      "key": "math-3-p4-15-r2",
+      "sequence": 15,
+      "title": "Unumdorlik",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p047-koza-va-choynak",
+          "kind": "image",
+          "src": "matematika-3-p4/p047-koza-va-choynak.webp",
+          "width": 896,
+          "height": 190
+        },
+        {
+          "id": "p047-kosa-va-lagan",
+          "kind": "image",
+          "src": "matematika-3-p4/p047-kosa-va-lagan.webp",
+          "width": 700,
+          "height": 195
+        },
+        {
+          "id": "p048-naqshli-koza",
+          "kind": "image",
+          "src": "matematika-3-p4/p048-naqshli-koza.webp",
+          "width": 132,
+          "height": 160
+        },
+        {
+          "id": "p048-karton-quti",
+          "kind": "image",
+          "src": "matematika-3-p4/p048-karton-quti.webp",
+          "width": 208,
+          "height": 183
+        },
+        {
+          "id": "p049-geometrik-naqshli-likopcha",
+          "kind": "image",
+          "src": "matematika-3-p4/p049-geometrik-naqshli-likopcha.webp",
+          "width": 238,
+          "height": 237
+        },
+        {
+          "id": "p049-qalam-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p049-qalam-kodi.webp",
+          "width": 858,
+          "height": 223
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bir vaqtdagi ish",
+          "body": "Bir soatda yoki bir kunda qancha ish bajarilsa, shu miqdor unumdorlik bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Vaqt birligi ichida bajarilgan ish mehnat unumdorlig deb ataladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "96c17643717a0b93c9ccf34740c051d7411affc23a4e7a25e4eeceb8241895ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Unumdorlik birligi",
+          "body": "Unumdorlikda ish birligi va vaqt birligi birga yoziladi. Masalan, dona/soat.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Unumdorlik tarkibli birliklar: dona/h, kg/min, m/s bilan belgilanadi."
+            }
+          ],
+          "figures": [
+            "p047-koza-va-choynak",
+            "p047-kosa-va-lagan"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "96c17643717a0b93c9ccf34740c051d7411affc23a4e7a25e4eeceb8241895ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bitta listdan qutilar",
+          "problem": "Bir list kartondan 12 ta quti yasash mumkin. 48 ta quti uchun nechta list kerak?",
+          "steps": [
+            "48 ta qutini 12 tadan guruhlang. $48\\div12=4$."
+          ],
+          "answer": "4 list",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "48ta quti yasash uchun necha list karton kerak bo‘ladi?"
+            }
+          ],
+          "figure": "p048-karton-quti",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2616b3eb03ed7838c7f2354dde1f144dff3cbc120ea4b7074884eda15fd85f3a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-15-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Usta 7 soat davomida har soatda 3 tadan ko‘za yasadi. Jami nechta ko‘za?",
+          "figure": "p047-koza-va-choynak",
+          "answer": {
+            "type": "number",
+            "value": "21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\times3=21$.",
+            "incorrect": "Yana bir bor qarang: $7\\times3=21$."
+          },
+          "solution": [
+            "$7\\times3=21$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Usta jami nechta buyum yasaganini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "96c17643717a0b93c9ccf34740c051d7411affc23a4e7a25e4eeceb8241895ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-15-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Usta 216 ta laganni 18 kunda yasadi. Kuniga nechta lagan yasagan?",
+          "figure": "p047-kosa-va-lagan",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $216\\div18=12$.",
+            "incorrect": "Yana bir bor qarang: $216\\div18=12$."
+          },
+          "solution": [
+            "$216\\div18=12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Usta bir kunda jami nechta buyum yasaganini aniqlang."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "96c17643717a0b93c9ccf34740c051d7411affc23a4e7a25e4eeceb8241895ec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-15-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jasur 1 minutda 60 ta belgi yozadi. Uning unumdorligi qaysi birlikda o‘lchanadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Metr/soat"
+            },
+            {
+              "id": "o2",
+              "label": "Belgi/minut"
+            },
+            {
+              "id": "o3",
+              "label": "Idish/kun"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U yozilgan belgilarni bir minutda sanaydi.",
+            "incorrect": "Yana bir bor qarang: U yozilgan belgilarni bir minutda sanaydi."
+          },
+          "solution": [
+            "U yozilgan belgilarni bir minutda sanaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Jasur 1 minutda 60 ta belgi yozadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2616b3eb03ed7838c7f2354dde1f144dff3cbc120ea4b7074884eda15fd85f3a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-15-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Usta oyiga 15 ta ko‘zaga naqsh chizadi. 12 oyda nechta ko‘zaga naqsh chizadi?",
+          "figure": "p048-naqshli-koza",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15\\times12=180$.",
+            "incorrect": "Yana bir bor qarang: $15\\times12=180$."
+          },
+          "solution": [
+            "$15\\times12=180$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Usta bir oyda 15ta ko‘zaga naqsh chiza oladi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2616b3eb03ed7838c7f2354dde1f144dff3cbc120ea4b7074884eda15fd85f3a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-15-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "48 ta to‘plamga 6 tadan piyola kerak. Omborda 152 ta piyola bor. Yana nechta yasash kerak?",
+          "answer": {
+            "type": "number",
+            "value": "136"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $288-152=136$ ta.",
+            "incorrect": "Yana bir bor qarang: $48\\times6=288$ ta piyola kerak."
+          },
+          "solution": [
+            "$48\\times6=288$ ta piyola kerak.",
+            "$288-152=136$ ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "yana nechta piyola yasash kerak?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2616b3eb03ed7838c7f2354dde1f144dff3cbc120ea4b7074884eda15fd85f3a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-15-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Likopchaning radiusi 15 cm. Uni sig‘diradigan kvadrat qutining ichki tomoni kamida necha santimetr bo‘lishi kerak?",
+          "figure": "p049-geometrik-naqshli-likopcha",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tomon likopcha diametriga teng bo‘lishi mumkin. $15\\times2=30$ cm.",
+            "incorrect": "Yana bir bor qarang: Tomon likopcha diametriga teng bo‘lishi mumkin. $15\\times2=30$ cm."
+          },
+          "solution": [
+            "Tomon likopcha diametriga teng bo‘lishi mumkin. $15\\times2=30$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Agar likopchaning radiusi 15 cm bo‘lsa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "3cf28a69d1041ce9b7d1ae814e4f1ba7813a63e3739e938adff95a948ff059b5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-15-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ifodalarni hisoblang. Kalitdagi oxirgi son 75 008 o‘rniga 75 088 deb o‘qilsa, qaysi so‘z chiqadi?",
+          "figure": "p049-qalam-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "QALAM"
+            },
+            {
+              "id": "o2",
+              "label": "QALMA"
+            },
+            {
+              "id": "o3",
+              "label": "QAALM"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 77 952 Q, 176 668 A, 26 000 L, 176 668 A va 75 088 M.",
+            "incorrect": "Yana bir bor qarang: 77 952 Q, 176 668 A, 26 000 L, 176 668 A va 75 088 M."
+          },
+          "solution": [
+            "77 952 Q, 176 668 A, 26 000 L, 176 668 A va 75 088 M."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Naqshlarni yasash uchun naqqosh qanday asbobdan foydalanadi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "3cf28a69d1041ce9b7d1ae814e4f1ba7813a63e3739e938adff95a948ff059b5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            47,
+            48,
+            49
+          ],
+          "page_text_sha256": [
+            "96c17643717a0b93c9ccf34740c051d7411affc23a4e7a25e4eeceb8241895ec",
+            "2616b3eb03ed7838c7f2354dde1f144dff3cbc120ea4b7074884eda15fd85f3a",
+            "3cf28a69d1041ce9b7d1ae814e4f1ba7813a63e3739e938adff95a948ff059b5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-16-r1",
+      "sequence": 16,
+      "title": "Ish hajmi, unumdorlik va vaqt",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p050-quvurlar-va-nasoslar",
+          "kind": "image",
+          "src": "matematika-3-p4/p050-quvurlar-va-nasoslar.webp",
+          "width": 443,
+          "height": 257
+        },
+        {
+          "id": "p050-suv-litrlari-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-3-p4/p050-suv-litrlari-sonli-nuri.webp",
+          "width": 976,
+          "height": 162
+        },
+        {
+          "id": "p050-tomchi-suv-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p050-tomchi-suv-jadvali.webp",
+          "width": 858,
+          "height": 133
+        },
+        {
+          "id": "p050-ish-hajmi-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p050-ish-hajmi-sxemasi.webp",
+          "width": 559,
+          "height": 108
+        },
+        {
+          "id": "p051-ish-hajmining-bosh-kataklari",
+          "kind": "image",
+          "src": "matematika-3-p4/p051-ish-hajmining-bosh-kataklari.webp",
+          "width": 778,
+          "height": 179
+        },
+        {
+          "id": "p051-basseyn",
+          "kind": "image",
+          "src": "matematika-3-p4/p051-basseyn.webp",
+          "width": 422,
+          "height": 214
+        },
+        {
+          "id": "p051-ikki-brigada-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p051-ikki-brigada-jadvali.webp",
+          "width": 819,
+          "height": 137
+        },
+        {
+          "id": "p052-beshta-simmetriya-shakli",
+          "kind": "image",
+          "src": "matematika-3-p4/p052-beshta-simmetriya-shakli.webp",
+          "width": 930,
+          "height": 216
+        },
+        {
+          "id": "p052-katakli-yuzlar",
+          "kind": "image",
+          "src": "matematika-3-p4/p052-katakli-yuzlar.webp",
+          "width": 938,
+          "height": 262
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ish hajmi",
+          "body": "Unumdorlikni vaqtga ko‘paytiring. Ish hajmi $A=w\\times t$ bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Ish hajmi formulasi: w = A : t t = A : w"
+            }
+          ],
+          "figures": [
+            "p050-ish-hajmi-sxemasi",
+            "p050-quvurlar-va-nasoslar",
+            "p051-basseyn"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "3ead30ebd039c55aea4c3c23f1ac59375ee646315964b13ca2647a8237a04e0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vaqtni hisoblash",
+          "body": "Ish hajmini unumdorlikka bo‘ling. Vaqt nechaga tengligini bilasiz.",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Ish hajmi formulasi: w = A : t t = A : w"
+            }
+          ],
+          "figure": "p050-suv-litrlari-sonli-nuri",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "3ead30ebd039c55aea4c3c23f1ac59375ee646315964b13ca2647a8237a04e0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki brigada",
+          "problem": "Brigadalar kuniga 270 m va 290 m quvur yotqizadi. 5 kunda ikkalasi jami necha metr yotqizadi?",
+          "steps": [
+            "Bir kunda $270+290=560$ m.",
+            "$560\\times5=2800$ m."
+          ],
+          "answer": "2 800 m",
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "ikki brigada birgalikda necha metr quvur yotqizadi?"
+            }
+          ],
+          "figure": "p051-ikki-brigada-jadvali",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "7930b2590aac94f21a15e5c12d6ba4f7f5827b91dd43a20476c682c2018419d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-16-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Quvur bir minutda 6 litr suv beradi. 5 minutda necha litr suv beradi?",
+          "figure": "p050-suv-litrlari-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6\\times5=30$.",
+            "incorrect": "Yana bir bor qarang: $6\\times5=30$."
+          },
+          "solution": [
+            "$6\\times5=30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Quvurdan 1 minutda 6 litr suv oqib chiqadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "3ead30ebd039c55aea4c3c23f1ac59375ee646315964b13ca2647a8237a04e0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-16-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jo‘mrakdan har soatda 10 litr suv tomadi. Jadvalda 6 soat ostiga necha litr yoziladi?",
+          "figure": "p050-tomchi-suv-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10\\times6=60$.",
+            "incorrect": "Yana bir bor qarang: $10\\times6=60$."
+          },
+          "solution": [
+            "$10\\times6=60$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Tomchilab turgan jo‘mrakdan 1 soatda 10 litr suv oqib chiqadi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "3ead30ebd039c55aea4c3c23f1ac59375ee646315964b13ca2647a8237a04e0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-16-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvaldagi 8 minutda 320 cm² ishga mos unumdorlik necha kvadrat santimetr/minut?",
+          "figure": "p051-ish-hajmining-bosh-kataklari",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $320\\div8=40$.",
+            "incorrect": "Yana bir bor qarang: $320\\div8=40$."
+          },
+          "solution": [
+            "$320\\div8=40$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Ish hajmini hisoblash formulasidan foydalanib, noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "7930b2590aac94f21a15e5c12d6ba4f7f5827b91dd43a20476c682c2018419d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-16-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Printer 10 minutda 180 sahifa chiqardi. Bir minutda necha sahifa chiqargan?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180\\div10=18$.",
+            "incorrect": "Yana bir bor qarang: $180\\div10=18$."
+          },
+          "solution": [
+            "$180\\div10=18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Printer 10 minutda 180sahifani chop etdi."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "7930b2590aac94f21a15e5c12d6ba4f7f5827b91dd43a20476c682c2018419d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-16-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi shaklda kamida ikkita simmetriya o‘qi bor?",
+          "figure": "p052-beshta-simmetriya-shakli",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yashil kapalakda"
+            },
+            {
+              "id": "o2",
+              "label": "Qizil yulduzda"
+            },
+            {
+              "id": "o3",
+              "label": "Binafsha shaklda"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yulduzning uchlari orqali bir nechta simmetriya o‘qi o‘tkazish mumkin.",
+            "incorrect": "Yana bir bor qarang: Yulduzning uchlari orqali bir nechta simmetriya o‘qi o‘tkazish mumkin."
+          },
+          "solution": [
+            "Yulduzning uchlari orqali bir nechta simmetriya o‘qi o‘tkazish mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "Ulardan qaysilari bir nechta simmetriya o‘qiga ega?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "5a62b8146a899e36caeec3be3211975e25f9acffba7ac2c6c87a258ce3e95fa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-16-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Chapdagi katta bo‘yalgan shaklning yuzi nechta katak?",
+          "figure": "p052-katakli-yuzlar",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuqorida $10\\times2=20$, o‘rtada $2\\times2=4$, pastda $12\\times3=36$ katak. Jami 60.",
+            "incorrect": "Yana bir bor qarang: Yuqorida $10\\times2=20$, o‘rtada $2\\times2=4$, pastda $12\\times3=36$ katak. Jami 60."
+          },
+          "solution": [
+            "Yuqorida $10\\times2=20$, o‘rtada $2\\times2=4$, pastda $12\\times3=36$ katak. Jami 60."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "Ularning yuzini kataklar va kvadrat santimetrlarda toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "5a62b8146a899e36caeec3be3211975e25f9acffba7ac2c6c87a258ce3e95fa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-16-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "630 litrli akvariumga quvur minutiga 9 litr suv quyadi. Akvarium necha minutda to‘ladi?",
+          "answer": {
+            "type": "number",
+            "value": "70"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $630\\div9=70$ minut.",
+            "incorrect": "Yana bir bor qarang: $630\\div9=70$ minut."
+          },
+          "solution": [
+            "$630\\div9=70$ minut."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "Har bir quvur alohida 630 litr hajmli akvariumni qancha vaqtda to‘ldiradi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "5a62b8146a899e36caeec3be3211975e25f9acffba7ac2c6c87a258ce3e95fa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            50,
+            51,
+            52
+          ],
+          "page_text_sha256": [
+            "3ead30ebd039c55aea4c3c23f1ac59375ee646315964b13ca2647a8237a04e0d",
+            "7930b2590aac94f21a15e5c12d6ba4f7f5827b91dd43a20476c682c2018419d2",
+            "5a62b8146a899e36caeec3be3211975e25f9acffba7ac2c6c87a258ce3e95fa8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-17-r1",
+      "sequence": 17,
+      "title": "Ish jadvali yordamida masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p053-yashil-toglar",
+          "kind": "image",
+          "src": "matematika-3-p4/p053-yashil-toglar.webp",
+          "width": 442,
+          "height": 294
+        },
+        {
+          "id": "p053-quvur-zanjiri",
+          "kind": "image",
+          "src": "matematika-3-p4/p053-quvur-zanjiri.webp",
+          "width": 947,
+          "height": 238
+        },
+        {
+          "id": "p053-unumdorlik-uch-qator",
+          "kind": "image",
+          "src": "matematika-3-p4/p053-unumdorlik-uch-qator.webp",
+          "width": 770,
+          "height": 179
+        },
+        {
+          "id": "p053-bosh-unumdorlik-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p053-bosh-unumdorlik-jadvali.webp",
+          "width": 395,
+          "height": 100
+        },
+        {
+          "id": "p054-referat-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p054-referat-jadvali.webp",
+          "width": 758,
+          "height": 150
+        },
+        {
+          "id": "p054-tozalashning-ikki-bosqichi",
+          "kind": "image",
+          "src": "matematika-3-p4/p054-tozalashning-ikki-bosqichi.webp",
+          "width": 871,
+          "height": 136
+        },
+        {
+          "id": "p054-ikki-teshik-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p054-ikki-teshik-jadvali.webp",
+          "width": 868,
+          "height": 131
+        },
+        {
+          "id": "p054-teskari-amallar",
+          "kind": "image",
+          "src": "matematika-3-p4/p054-teskari-amallar.webp",
+          "width": 848,
+          "height": 193
+        },
+        {
+          "id": "p055-nilufar",
+          "kind": "image",
+          "src": "matematika-3-p4/p055-nilufar.webp",
+          "width": 266,
+          "height": 205
+        },
+        {
+          "id": "p055-suvni-asrang-kodi",
+          "kind": "image",
+          "src": "matematika-3-p4/p055-suvni-asrang-kodi.webp",
+          "width": 810,
+          "height": 391
+        },
+        {
+          "id": "p055-daraxt-va-oynalar-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p055-daraxt-va-oynalar-jadvali.webp",
+          "width": 844,
+          "height": 134
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ishni jadvalga yozing",
+          "body": "Unumdorlikni $w$, vaqtni $t$, ish hajmini $A$ ustuniga yozing.",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "Unumdorlikka doir masalalarda shartni jadval yordamida yozish qulay."
+            }
+          ],
+          "figures": [
+            "p053-bosh-unumdorlik-jadvali",
+            "p053-unumdorlik-uch-qator",
+            "p053-yashil-toglar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "1ec8e353335bbe0f8c83c979f8641aa8412bef913a30eab133beaa40396f028f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki xil ish",
+          "body": "Har ishga alohida qator ajrating. Har qatorning ish hajmini hisoblang.",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "ishning ikki bosqichini tavsiflagan hollarda qulaydir."
+            }
+          ],
+          "figures": [
+            "p054-ikki-teshik-jadvali",
+            "p055-daraxt-va-oynalar-jadvali"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "1ec8e353335bbe0f8c83c979f8641aa8412bef913a30eab133beaa40396f028f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Referatni terish",
+          "problem": "Madina soatiga 6 sahifa teradi. 18:00 dan 22:00 gacha 30 sahifa terishga ulguradimi?",
+          "steps": [
+            "$22-18=4$ soat bor.",
+            "$6\\times4=24$ sahifa. 6 sahifa qoladi."
+          ],
+          "answer": "Yana bir soat kerak",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "butun referatni terib tugatishga ulguradimi?"
+            }
+          ],
+          "figure": "p054-referat-jadvali",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "f2f2009676dc39a87839cf60912fc9f6bbd40408d14991363b25e99c098d323d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-17-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Quvur zanjirini 18 dan boshlab yeching. Oxirida qaysi son chiqadi?",
+          "figure": "p053-quvur-zanjiri",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Natijalar ketma-ket 33, 30, 150, 15, 8, 96, 100, 4, 56, 80 va 16.",
+            "incorrect": "Yana bir bor qarang: Natijalar ketma-ket 33, 30, 150, 15, 8, 96, 100, 4, 56, 80 va 16."
+          },
+          "solution": [
+            "Natijalar ketma-ket 33, 30, 150, 15, 8, 96, 100, 4, 56, 80 va 16."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "Zanjir bo‘ylab yeching 18"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "1ec8e353335bbe0f8c83c979f8641aa8412bef913a30eab133beaa40396f028f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-17-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Jadvalning oxirgi qatorida 6 000 ta buyum yasalgan. Vaqt necha soat?",
+          "figure": "p053-unumdorlik-uch-qator",
+          "answer": {
+            "type": "number",
+            "value": "300"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6000\\div20=300$ soat.",
+            "incorrect": "Yana bir bor qarang: $6000\\div20=300$ soat."
+          },
+          "solution": [
+            "$6000\\div20=300$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "Ish hajmini hisoblash formulasidan foydalanib, noma‘lum kattaliklarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "1ec8e353335bbe0f8c83c979f8641aa8412bef913a30eab133beaa40396f028f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-17-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Volontyorlar 20 soatda 2 400 m² tozaladilar. Shu unumdorlikda 840 m² uchun necha soat kerak?",
+          "figure": "p054-tozalashning-ikki-bosqichi",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $840\\div120=7$ soat.",
+            "incorrect": "Yana bir bor qarang: Bir soatda $2400\\div20=120$ m²."
+          },
+          "solution": [
+            "Bir soatda $2400\\div20=120$ m².",
+            "$840\\div120=7$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "bunga qancha vaqt kerak bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "f2f2009676dc39a87839cf60912fc9f6bbd40408d14991363b25e99c098d323d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-17-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki teshikdan bir sutkada jami necha litr suv oqadi?",
+          "figure": "p054-ikki-teshik-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "456"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir soatda $7+12=19$ litr. Bir sutkada $19\\times24=456$ litr.",
+            "incorrect": "Yana bir bor qarang: Bir soatda $7+12=19$ litr. Bir sutkada $19\\times24=456$ litr."
+          },
+          "solution": [
+            "Bir soatda $7+12=19$ litr. Bir sutkada $19\\times24=456$ litr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Bir sutkada necha litr suv isrof bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "f2f2009676dc39a87839cf60912fc9f6bbd40408d14991363b25e99c098d323d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-17-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "O‘rtadagi sxemada 36 qo‘shilgan. Orqaga qaytish uchun qaysi amal kerak?",
+          "figure": "p054-teskari-amallar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "36 ni qo‘shish"
+            },
+            {
+              "id": "o2",
+              "label": "36 ni ayirish"
+            },
+            {
+              "id": "o3",
+              "label": "36 ga bo‘lish"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72+36=108$. Orqaga qaytish uchun $108-36=72$.",
+            "incorrect": "Yana bir bor qarang: $72+36=108$. Orqaga qaytish uchun $108-36=72$."
+          },
+          "solution": [
+            "$72+36=108$. Orqaga qaytish uchun $108-36=72$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Teskari amallarni tanlang va noma‘lum qiymatlarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "f2f2009676dc39a87839cf60912fc9f6bbd40408d14991363b25e99c098d323d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-17-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Nilufar qoplagan maydon har hafta ikki marta ortadi. 8 haftada butun ko‘l qoplanadi. Yarmi necha haftada qoplanadi?",
+          "figure": "p055-nilufar",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Butun ko‘l qoplanishidan bir hafta oldin uning yarmi qoplangan. $8-1=7$.",
+            "incorrect": "Yana bir bor qarang: Butun ko‘l qoplanishidan bir hafta oldin uning yarmi qoplangan. $8-1=7$."
+          },
+          "solution": [
+            "Butun ko‘l qoplanishidan bir hafta oldin uning yarmi qoplangan. $8-1=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Ko‘lning yarmi nilufar guli bilan qoplanishi uchun necha hafta kerak bo‘ladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "890d98e6c828b0c70a8bebd3114765a8740c3a496f497e82cace76927c2e08ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-17-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Misollarni yeching. Jadvaldagi sonlarga mos harflardan qaysi chaqiriq chiqadi?",
+          "figure": "p055-suvni-asrang-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "SUVNI SARANG!"
+            },
+            {
+              "id": "o2",
+              "label": "SUVNI ASRANG!"
+            },
+            {
+              "id": "o3",
+              "label": "SUVNI ASRGAN!"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 5 076 A, 11 444 S, 11 900 R, 5 076 A, 3 088 N, 12 271 G va 987 !.",
+            "incorrect": "Yana bir bor qarang: 11 444 S, 50 603 U, 540 V, 3 088 N va 5 578 I."
+          },
+          "solution": [
+            "11 444 S, 50 603 U, 540 V, 3 088 N va 5 578 I.",
+            "5 076 A, 11 444 S, 11 900 R, 5 076 A, 3 088 N, 12 271 G va 987 !."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Bu yerda qanday chaqiriq yashiringan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "890d98e6c828b0c70a8bebd3114765a8740c3a496f497e82cace76927c2e08ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            53,
+            54,
+            55
+          ],
+          "page_text_sha256": [
+            "1ec8e353335bbe0f8c83c979f8641aa8412bef913a30eab133beaa40396f028f",
+            "f2f2009676dc39a87839cf60912fc9f6bbd40408d14991363b25e99c098d323d",
+            "890d98e6c828b0c70a8bebd3114765a8740c3a496f497e82cace76927c2e08ed"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-3-p4-18-r1",
+      "sequence": 18,
+      "title": "Yakuniy dars: formulalarni qo‘llash",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p056-belgilar-va-kattaliklar",
+          "kind": "image",
+          "src": "matematika-3-p4/p056-belgilar-va-kattaliklar.webp",
+          "width": 986,
+          "height": 471
+        },
+        {
+          "id": "p056-geologlar-yoli-jadvali",
+          "kind": "image",
+          "src": "matematika-3-p4/p056-geologlar-yoli-jadvali.webp",
+          "width": 873,
+          "height": 174
+        },
+        {
+          "id": "p057-bloknot-va-ruchkalar-sxemasi",
+          "kind": "image",
+          "src": "matematika-3-p4/p057-bloknot-va-ruchkalar-sxemasi.webp",
+          "width": 674,
+          "height": 118
+        },
+        {
+          "id": "p057-tekshirilgan-ishlar-sonli-nuri",
+          "kind": "image",
+          "src": "matematika-3-p4/p057-tekshirilgan-ishlar-sonli-nuri.webp",
+          "width": 849,
+          "height": 82
+        },
+        {
+          "id": "p057-katakli-shakl-yuzi",
+          "kind": "image",
+          "src": "matematika-3-p4/p057-katakli-shakl-yuzi.webp",
+          "width": 934,
+          "height": 290
+        }
+      ],
+      "cards": [
+        {
+          "title": "Harf nimani bildiradi?",
+          "body": "$v$ tezlikni, $t$ vaqtni, $s$ masofani bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Berilgan kattaliklar uchun harfiy belgilarni toping."
+            }
+          ],
+          "figure": "p056-belgilar-va-kattaliklar",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "99f772fe838cdf6472034c651cce8be52f6d83556d3ede1fcd786fc85eaa73b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kataklarni guruhlang",
+          "body": "Shaklni to‘g‘ri to‘rtburchaklarga bo‘ling. Ularning yuzlarini qo‘shing.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Ushbu shaklning yuzi va perimetrini toping."
+            }
+          ],
+          "figure": "p057-katakli-shakl-yuzi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "3c0a32aa8fccb5a54ce4b1ba0a3193a9ebd60808bf8be172570572eb13316a59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bitta ruchka",
+          "problem": "Bloknot va to‘rtta ruchka 27 000 so‘m turadi. Bloknot 15 000 so‘m. Bitta ruchka qancha turadi?",
+          "steps": [
+            "Ruchkalarga $27000-15000=12000$ so‘m ketgan.",
+            "$12000\\div4=3000$ so‘m."
+          ],
+          "answer": "3 000 so‘m",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Bitta ruchka qancha turadi?"
+            }
+          ],
+          "figure": "p057-bloknot-va-ruchkalar-sxemasi",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "3c0a32aa8fccb5a54ce4b1ba0a3193a9ebd60808bf8be172570572eb13316a59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-3-p4-18-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Narx uchun qaysi harf ishlatiladi?",
+          "figure": "p056-belgilar-va-kattaliklar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$n$"
+            },
+            {
+              "id": "o2",
+              "label": "$p$"
+            },
+            {
+              "id": "o3",
+              "label": "$w$"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Narx odatda p bilan belgilanadi.",
+            "incorrect": "Yana bir bor qarang: Narx odatda p bilan belgilanadi."
+          },
+          "solution": [
+            "Narx odatda p bilan belgilanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Berilgan kattaliklar uchun harfiy belgilarni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "99f772fe838cdf6472034c651cce8be52f6d83556d3ede1fcd786fc85eaa73b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-18-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Jadvalning qaysi ustuni vaqtni bildiradi?",
+          "figure": "p056-geologlar-yoli-jadvali",
+          "options": [
+            {
+              "id": "o1",
+              "label": "$s$"
+            },
+            {
+              "id": "o2",
+              "label": "$v$"
+            },
+            {
+              "id": "o3",
+              "label": "$t$"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vaqtni t harfi bilan belgilaymiz.",
+            "incorrect": "Yana bir bor qarang: Vaqtni t harfi bilan belgilaymiz."
+          },
+          "solution": [
+            "Vaqtni t harfi bilan belgilaymiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Jadvalni to‘ldiring. Masalani bosqichlar bo‘yicha yeching."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "99f772fe838cdf6472034c651cce8be52f6d83556d3ede1fcd786fc85eaa73b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-18-r1:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Geologlar mashinada 4 soat, otda 2 soat, piyoda 4 soat yurdilar. Jami necha soat?",
+          "figure": "p056-geologlar-yoli-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $4+2+4=10$ soat.",
+            "incorrect": "Yana bir bor qarang: $4+2+4=10$ soat."
+          },
+          "solution": [
+            "$4+2+4=10$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Geologlar stansiyaga qancha vaqtda yetib kelishgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "99f772fe838cdf6472034c651cce8be52f6d83556d3ede1fcd786fc85eaa73b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Geologlar 75 km/h tezlikda 4 soat, 7 km/h tezlikda 2 soat va 3 km/h tezlikda 4 soat yurishdi. Jami necha kilometr?",
+          "figure": "p056-geologlar-yoli-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "326"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $75\\times4+7\\times2+3\\times4=300+14+12=326$ km.",
+            "incorrect": "Yana bir bor qarang: $75\\times4+7\\times2+3\\times4=300+14+12=326$ km."
+          },
+          "solution": [
+            "$75\\times4+7\\times2+3\\times4=300+14+12=326$ km."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Ular qanday masofani bosib o‘tishgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "99f772fe838cdf6472034c651cce8be52f6d83556d3ede1fcd786fc85eaa73b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "O‘qituvchi bir soatda 15 ta ishni tekshiradi. 4 soatda nechta ishni tekshiradi?",
+          "figure": "p057-tekshirilgan-ishlar-sonli-nuri",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $15\\times4=60$.",
+            "incorrect": "Yana bir bor qarang: $15\\times4=60$."
+          },
+          "solution": [
+            "$15\\times4=60$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "O‘qituvchi bir soatda matematikaga doir 15ta ishni tekshirishi mumkin."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "3c0a32aa8fccb5a54ce4b1ba0a3193a9ebd60808bf8be172570572eb13316a59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘yalgan shaklning yuzi nechta katak?",
+          "figure": "p057-katakli-shakl-yuzi",
+          "answer": {
+            "type": "number",
+            "value": "180"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chapdan o‘ngga bo‘laklarning yuzlari $16+48+32+36+16+32=180$.",
+            "incorrect": "Yana bir bor qarang: Chapdan o‘ngga bo‘laklarning yuzlari $16+48+32+36+16+32=180$."
+          },
+          "solution": [
+            "Chapdan o‘ngga bo‘laklarning yuzlari $16+48+32+36+16+32=180$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Ushbu shaklning yuzi va perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "3c0a32aa8fccb5a54ce4b1ba0a3193a9ebd60808bf8be172570572eb13316a59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-3-p4-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bo‘yalgan shaklning perimetri nechta katak tomoniga teng?",
+          "figure": "p057-katakli-shakl-yuzi",
+          "answer": {
+            "type": "number",
+            "value": "84"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $60+24=84$.",
+            "incorrect": "Yana bir bor qarang: Gorizontal qirralarning jami uzunligi 60 katak tomoni. Tik qirralarniki 24."
+          },
+          "solution": [
+            "Gorizontal qirralarning jami uzunligi 60 katak tomoni. Tik qirralarniki 24.",
+            "$60+24=84$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Ushbu shaklning yuzi va perimetrini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g3-p4",
+              "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+              "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "3c0a32aa8fccb5a54ce4b1ba0a3193a9ebd60808bf8be172570572eb13316a59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g3-p4",
+          "file_name": "matematika-3-sinf-4-qism-infoedu.pdf",
+          "sha256": "e771a3bc4cbaf5b6b30330619866cf64da687950e1207f2bbc7f0ef90d91b7e8",
+          "pdf_pages": [
+            56,
+            57
+          ],
+          "page_text_sha256": [
+            "99f772fe838cdf6472034c651cce8be52f6d83556d3ede1fcd786fc85eaa73b0",
+            "3c0a32aa8fccb5a54ce4b1ba0a3193a9ebd60808bf8be172570572eb13316a59"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

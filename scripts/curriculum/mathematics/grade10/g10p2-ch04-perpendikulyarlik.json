@@ -1,0 +1,4441 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "math-uz-g10-p2",
+  "chapter": {
+    "id": "math-10-p2-ch04",
+    "order": 4,
+    "title": "Fazoda to‘g‘ri chiziq va tekisliklarning perpendikulyarligi"
+  },
+  "lessons": [
+    {
+      "key": "math-10-p2-17-r1",
+      "sequence": 17,
+      "title": "Fazoda perpendikulyar to‘g‘ri chiziqlar va tekisliklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5,
+              2
+            ],
+            "D": [
+              1,
+              2
+            ],
+            "S": [
+              4,
+              4
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "S",
+              "B"
+            ],
+            [
+              "S",
+              "A"
+            ],
+            [
+              "S",
+              "C"
+            ]
+          ]
+        },
+        {
+          "id": "p119-favvora",
+          "kind": "image",
+          "src": "geometriya-10/p119-favvora.webp",
+          "width": 1400,
+          "height": 779
+        },
+        {
+          "id": "p120-ayqash-chiziqlar",
+          "kind": "image",
+          "src": "geometriya-10/p120-ayqash-chiziqlar.webp",
+          "width": 456,
+          "height": 298
+        },
+        {
+          "id": "p120-tekislikka-tik-chiziq",
+          "kind": "image",
+          "src": "geometriya-10/p120-tekislikka-tik-chiziq.webp",
+          "width": 434,
+          "height": 343
+        },
+        {
+          "id": "p120-minora",
+          "kind": "image",
+          "src": "geometriya-10/p120-minora.webp",
+          "width": 432,
+          "height": 512
+        },
+        {
+          "id": "p120-uy",
+          "kind": "image",
+          "src": "geometriya-10/p120-uy.webp",
+          "width": 467,
+          "height": 326
+        },
+        {
+          "id": "p120-chiroq-ustunlari",
+          "kind": "image",
+          "src": "geometriya-10/p120-chiroq-ustunlari.webp",
+          "width": 421,
+          "height": 339
+        },
+        {
+          "id": "p120-yodgorlik",
+          "kind": "image",
+          "src": "geometriya-10/p120-yodgorlik.webp",
+          "width": 682,
+          "height": 434
+        },
+        {
+          "id": "p120-binolar",
+          "kind": "image",
+          "src": "geometriya-10/p120-binolar.webp",
+          "width": 646,
+          "height": 456
+        },
+        {
+          "id": "p121-parallel-perpendikulyarlar",
+          "kind": "image",
+          "src": "geometriya-10/p121-parallel-perpendikulyarlar.webp",
+          "width": 559,
+          "height": 511
+        },
+        {
+          "id": "p121-perpendikulyarlik-alomati",
+          "kind": "image",
+          "src": "geometriya-10/p121-perpendikulyarlik-alomati.webp",
+          "width": 618,
+          "height": 869
+        },
+        {
+          "id": "p122-uchburchakli-piramida",
+          "kind": "image",
+          "src": "geometriya-10/p122-uchburchakli-piramida.webp",
+          "width": 490,
+          "height": 429
+        },
+        {
+          "id": "p122-parallelepiped-diagonali",
+          "kind": "image",
+          "src": "geometriya-10/p122-parallelepiped-diagonali.webp",
+          "width": 516,
+          "height": 512
+        },
+        {
+          "id": "p123-london",
+          "kind": "image",
+          "src": "geometriya-10/p123-london.webp",
+          "width": 638,
+          "height": 440
+        },
+        {
+          "id": "p123-tiklik-tarifi",
+          "kind": "image",
+          "src": "geometriya-10/p123-tiklik-tarifi.webp",
+          "width": 434,
+          "height": 348
+        },
+        {
+          "id": "p123-tiklik-alomati",
+          "kind": "image",
+          "src": "geometriya-10/p123-tiklik-alomati.webp",
+          "width": 526,
+          "height": 348
+        },
+        {
+          "id": "p124-parallel-tik-chiziqlar",
+          "kind": "image",
+          "src": "geometriya-10/p124-parallel-tik-chiziqlar.webp",
+          "width": 285,
+          "height": 190
+        },
+        {
+          "id": "p124-parallel-tekisliklar",
+          "kind": "image",
+          "src": "geometriya-10/p124-parallel-tekisliklar.webp",
+          "width": 273,
+          "height": 190
+        },
+        {
+          "id": "p124-parallelogramm",
+          "kind": "image",
+          "src": "geometriya-10/p124-parallelogramm.webp",
+          "width": 363,
+          "height": 493
+        },
+        {
+          "id": "p124-kesishuvchi-chiziqlar",
+          "kind": "image",
+          "src": "geometriya-10/p124-kesishuvchi-chiziqlar.webp",
+          "width": 334,
+          "height": 231
+        },
+        {
+          "id": "p124-uchburchak",
+          "kind": "image",
+          "src": "geometriya-10/p124-uchburchak.webp",
+          "width": 345,
+          "height": 250
+        },
+        {
+          "id": "p124-togri-tortburchak",
+          "kind": "image",
+          "src": "geometriya-10/p124-togri-tortburchak.webp",
+          "width": 371,
+          "height": 302
+        },
+        {
+          "id": "p124-oltiburchak",
+          "kind": "image",
+          "src": "geometriya-10/p124-oltiburchak.webp",
+          "width": 357,
+          "height": 309
+        },
+        {
+          "id": "p125-kub-kesimi",
+          "kind": "image",
+          "src": "geometriya-10/p125-kub-kesimi.webp",
+          "width": 389,
+          "height": 416
+        },
+        {
+          "id": "p125-ikkita-uchburchak",
+          "kind": "image",
+          "src": "geometriya-10/p125-ikkita-uchburchak.webp",
+          "width": 402,
+          "height": 417
+        },
+        {
+          "id": "p125-parallelogramm-tekisligi",
+          "kind": "image",
+          "src": "geometriya-10/p125-parallelogramm-tekisligi.webp",
+          "width": 401,
+          "height": 358
+        },
+        {
+          "id": "p125-uchburchakka-tik",
+          "kind": "image",
+          "src": "geometriya-10/p125-uchburchakka-tik.webp",
+          "width": 465,
+          "height": 381
+        },
+        {
+          "id": "p126-uchta-tik-qirra",
+          "kind": "image",
+          "src": "geometriya-10/p126-uchta-tik-qirra.webp",
+          "width": 450,
+          "height": 339
+        },
+        {
+          "id": "p126-kub-diagonallari",
+          "kind": "image",
+          "src": "geometriya-10/p126-kub-diagonallari.webp",
+          "width": 405,
+          "height": 348
+        },
+        {
+          "id": "p126-parallelepiped",
+          "kind": "image",
+          "src": "geometriya-10/p126-parallelepiped.webp",
+          "width": 356,
+          "height": 435
+        },
+        {
+          "id": "p126-ustunlar",
+          "kind": "image",
+          "src": "geometriya-10/p126-ustunlar.webp",
+          "width": 369,
+          "height": 444
+        },
+        {
+          "id": "p126-uy-va-sim",
+          "kind": "image",
+          "src": "geometriya-10/p126-uy-va-sim.webp",
+          "width": 450,
+          "height": 278
+        }
+      ],
+      "cards": [
+        {
+          "title": "Chiziq va tekislik",
+          "body": "Tekislikdagi har bir to‘g‘ri chiziqqa perpendikulyar chiziq shu tekislikka perpendikulyar.",
+          "evidence": [
+            {
+              "pdf_page": 120,
+              "quote": "Tekislikdagi ixtiyoriy to‘g‘ri chiziqqa"
+            }
+          ],
+          "figures": [
+            "p119-favvora",
+            "p120-ayqash-chiziqlar",
+            "p120-tekislikka-tik-chiziq",
+            "p120-minora",
+            "p120-uy",
+            "p120-chiroq-ustunlari",
+            "p120-yodgorlik",
+            "p120-binolar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                120
+              ],
+              "page_text_sha256": [
+                "34e4a4f1928a53f8d712a7cbe1b46cb84e5c3745d22d315a6779a12d7aac0484"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Perpendikulyarlik alomati",
+          "body": "Chiziq tekislikdagi kesishuvchi ikki chiziqqa perpendikulyar bo‘lsa, shu tekislikka ham perpendikulyar.",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "tekislikda yotgan ikki kesishuvchi"
+            }
+          ],
+          "figures": [
+            "p121-parallel-perpendikulyarlar",
+            "p122-parallelepiped-diagonali"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "e7c6a5f645dd0dd768aff14ebb500a24e01742cdf287d13e9bf3ccf24861b317"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tekislikka tik chiziqlar",
+          "body": "Bir tekislikka perpendikulyar ikkita turli to‘g‘ri chiziq o‘zaro parallel.",
+          "evidence": [
+            {
+              "pdf_page": 121,
+              "quote": "ular o‘zaro parallel bo‘ladi"
+            }
+          ],
+          "figures": [
+            "p121-perpendikulyarlik-alomati"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                121
+              ],
+              "page_text_sha256": [
+                "e7c6a5f645dd0dd768aff14ebb500a24e01742cdf287d13e9bf3ccf24861b317"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallelepiped diagonali",
+          "body": "Parallelepiped to‘g‘ri burchakli bo‘lsa, fazoviy diagonal uchun $d^2=a^2+b^2+c^2$. Avval asos diagonalini, keyin balandlik yordamida fazoviy diagonalni toping.",
+          "evidence": [
+            {
+              "pdf_page": 123,
+              "quote": "umumlashgan Pifagor"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p122-uchburchakli-piramida",
+            "p123-london",
+            "p123-tiklik-tarifi",
+            "p123-tiklik-alomati",
+            "p124-parallel-tik-chiziqlar",
+            "p124-parallel-tekisliklar",
+            "p124-parallelogramm",
+            "p124-kesishuvchi-chiziqlar",
+            "p124-uchburchak",
+            "p124-togri-tortburchak",
+            "p124-oltiburchak",
+            "p125-kub-kesimi",
+            "p125-ikkita-uchburchak",
+            "p125-parallelogramm-tekisligi",
+            "p125-uchburchakka-tik",
+            "p126-uchta-tik-qirra",
+            "p126-kub-diagonallari",
+            "p126-parallelepiped",
+            "p126-ustunlar",
+            "p126-uy-va-sim"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                123
+              ],
+              "page_text_sha256": [
+                "6a0a25d1df72b1470c290414465d865a61a12dc12961d61fa87c8343e35bef78"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Parallelogrammga tik kesma",
+          "problem": "$SB$ kesma $ABCD$ tekisligiga perpendikulyar. $SB$ va $AD$ orasidagi burchakni toping.",
+          "answer": "$90^\\circ$",
+          "steps": [
+            "$AD$ parallelogramm tekisligida yotadi.",
+            "Tekislikka tik chiziq undagi har bir chiziqqa, jumladan $AD$ ga tik."
+          ],
+          "figure": "f2",
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "perpendikulyar bo‘lgan to‘g‘ri chiziqlarni ayting"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "b9a19721980b7a7801b13fa9361ba65992473737c3f7f09a1a6112392a63385b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gipotenuza o‘rtasi",
+          "problem": "$ABC$ da $\\angle C=90^\\circ$, $AC=6$ cm, $BC=8$ cm. $CD=12$ cm va $CD\\perp ABC$. Gipotenuza o‘rtasi $M$ dan $D$ gacha masofani toping.",
+          "answer": "$13$ cm",
+          "steps": [
+            "$AB=\\sqrt{6^2+8^2}=10$ cm.",
+            "To‘g‘ri burchakli uchburchakda $CM=AB/2=5$ cm.",
+            "$DM=\\sqrt{12^2+5^2}=13$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "gipotenuzasi o‘rtasigacha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "4b8ca6aa9a8bd96d6009d692df3282e5d895d5ff8a15dde0518260736f63f742"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-17-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$l$ chiziq $ABC$ uchburchakning $AB$ va $AC$ tomonlariga perpendikulyar. $l$ va $ABC$ tekisligi qanday joylashgan?",
+          "options": [
+            {
+              "label": "Parallel",
+              "id": "o1"
+            },
+            {
+              "label": "Perpendikulyar",
+              "id": "o2"
+            },
+            {
+              "label": "Chiziq tekislikda yotadi",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki kesishuvchi chiziqqa tiklik tekislikka tiklikni beradi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB$ va $AC$ kesishadi.",
+            "Ikki kesishuvchi chiziqqa tiklik tekislikka tiklikni beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "uchburchak tekisligining o‘zaro joylashishini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "b9a19721980b7a7801b13fa9361ba65992473737c3f7f09a1a6112392a63385b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-17-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Berilgan nuqtadan berilgan tekislikka nechta perpendikulyar to‘g‘ri chiziq o‘tadi?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mavjudlik va yagonalik teoremasiga ko‘ra bitta chiziq o‘tadi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Mavjudlik va yagonalik teoremasiga ko‘ra bitta chiziq o‘tadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 122,
+              "quote": "yagona to‘g‘ri chiziq o‘tkazish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                122
+              ],
+              "page_text_sha256": [
+                "51fdf6eab91656f9c4665c44ea0a6376abd46d8eb20141826cf321139578f05f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-17-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$SB$ chiziq $ABCD$ parallelogramm tekisligiga tik. $SB$ va $BC$ orasidagi burchak necha daraja?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, burchak $90^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$BC$ tekislikda yotadi.",
+            "Demak, burchak $90^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 124,
+              "quote": "perpendikulyar bo‘lgan to‘g‘ri chiziqlarni ayting"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                124
+              ],
+              "page_text_sha256": [
+                "b9a19721980b7a7801b13fa9361ba65992473737c3f7f09a1a6112392a63385b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-17-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli parallelepiped o‘lchamlari $12,8,16$ cm. Fazoviy diagonal uzunligining kvadratini toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "464"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $d^2=12^2+8^2+16^2=144+64+256=464$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$d^2=12^2+8^2+16^2=144+64+256=464$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "uning diagonalini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "4b8ca6aa9a8bd96d6009d692df3282e5d895d5ff8a15dde0518260736f63f742"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-17-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli parallelepiped o‘lchamlari $5,10,12$ cm. Fazoviy diagonal uzunligining kvadratini toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "269"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $d^2=25+100+144=269$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$d^2=25+100+144=269$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "uning diagonalini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "4b8ca6aa9a8bd96d6009d692df3282e5d895d5ff8a15dde0518260736f63f742"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-17-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABC$ da $\\angle C=90^\\circ$, $AC=12$ cm va $BC=16$ cm. $CD$ uchburchak tekisligiga tik va $CD=24$ cm. $D$ dan gipotenuzaning $M$ o‘rtasigacha necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $DM=\\sqrt{24^2+10^2}=26$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB=20$ va $CM=10$ cm.",
+            "$DM=\\sqrt{24^2+10^2}=26$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 126,
+              "quote": "gipotenuzasi o‘rtasigacha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                126
+              ],
+              "page_text_sha256": [
+                "4b8ca6aa9a8bd96d6009d692df3282e5d895d5ff8a15dde0518260736f63f742"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-17-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$A,B$ tekislikning bir tomonida. Ularning shu tekislikka tik proyeksiyalari $C,D$. $AC=3$ m, $BD=2$ m, $CD=2{,}4$ m. $AB$ necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "13/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB=\\sqrt{1^2+2{,}4^2}=\\sqrt{6{,}76}=2{,}6$ m.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Balandliklar farqi $1$ m.",
+            "$AB=\\sqrt{1^2+2{,}4^2}=\\sqrt{6{,}76}=2{,}6$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 125,
+              "quote": "A va B nuqtalar orasidagi masofani toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                125
+              ],
+              "page_text_sha256": [
+                "ef60a42e24b721562816cd2b046a6d382c9b326534b1dddce85c160a82243890"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126
+          ],
+          "page_text_sha256": [
+            "34e4a4f1928a53f8d712a7cbe1b46cb84e5c3745d22d315a6779a12d7aac0484",
+            "e7c6a5f645dd0dd768aff14ebb500a24e01742cdf287d13e9bf3ccf24861b317",
+            "51fdf6eab91656f9c4665c44ea0a6376abd46d8eb20141826cf321139578f05f",
+            "6a0a25d1df72b1470c290414465d865a61a12dc12961d61fa87c8343e35bef78",
+            "b9a19721980b7a7801b13fa9361ba65992473737c3f7f09a1a6112392a63385b",
+            "ef60a42e24b721562816cd2b046a6d382c9b326534b1dddce85c160a82243890",
+            "4b8ca6aa9a8bd96d6009d692df3282e5d895d5ff8a15dde0518260736f63f742"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-18-r1",
+      "sequence": 18,
+      "title": "Fazoda perpendikulyar, og‘ma va masofa",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              2,
+              4
+            ],
+            "B": [
+              2,
+              0
+            ],
+            "C": [
+              5,
+              0
+            ],
+            "D": [
+              1,
+              2
+            ]
+          },
+          "polygons": [
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "A",
+              "C"
+            ],
+            [
+              "A",
+              "D"
+            ]
+          ]
+        },
+        {
+          "id": "p127-ogma",
+          "kind": "image",
+          "src": "geometriya-10/p127-ogma.webp",
+          "width": 492,
+          "height": 438
+        },
+        {
+          "id": "p127-ikki-ogma",
+          "kind": "image",
+          "src": "geometriya-10/p127-ikki-ogma.webp",
+          "width": 492,
+          "height": 404
+        },
+        {
+          "id": "p127-parallel-chiziqgacha-masofa",
+          "kind": "image",
+          "src": "geometriya-10/p127-parallel-chiziqgacha-masofa.webp",
+          "width": 523,
+          "height": 365
+        },
+        {
+          "id": "p128-soat-minorasi",
+          "kind": "image",
+          "src": "geometriya-10/p128-soat-minorasi.webp",
+          "width": 617,
+          "height": 596
+        },
+        {
+          "id": "p128-parallel-tekisliklar-masofasi",
+          "kind": "image",
+          "src": "geometriya-10/p128-parallel-tekisliklar-masofasi.webp",
+          "width": 524,
+          "height": 405
+        },
+        {
+          "id": "p128-kvadratga-perpendikulyar",
+          "kind": "image",
+          "src": "geometriya-10/p128-kvadratga-perpendikulyar.webp",
+          "width": 487,
+          "height": 437
+        },
+        {
+          "id": "p129-ayqash-chiziqlar",
+          "kind": "image",
+          "src": "geometriya-10/p129-ayqash-chiziqlar.webp",
+          "width": 553,
+          "height": 348
+        },
+        {
+          "id": "p129-umumiy-perpendikulyar",
+          "kind": "image",
+          "src": "geometriya-10/p129-umumiy-perpendikulyar.webp",
+          "width": 522,
+          "height": 316
+        },
+        {
+          "id": "p129-kesishuvchi-chiziqlar",
+          "kind": "image",
+          "src": "geometriya-10/p129-kesishuvchi-chiziqlar.webp",
+          "width": 542,
+          "height": 315
+        },
+        {
+          "id": "p129-parallel-chiziqlar",
+          "kind": "image",
+          "src": "geometriya-10/p129-parallel-chiziqlar.webp",
+          "width": 456,
+          "height": 169
+        },
+        {
+          "id": "p130-ayqashlik-burchagi",
+          "kind": "image",
+          "src": "geometriya-10/p130-ayqashlik-burchagi.webp",
+          "width": 470,
+          "height": 284
+        },
+        {
+          "id": "p130-antenna",
+          "kind": "image",
+          "src": "geometriya-10/p130-antenna.webp",
+          "width": 509,
+          "height": 806
+        },
+        {
+          "id": "p131-ogma-tarifi",
+          "kind": "image",
+          "src": "geometriya-10/p131-ogma-tarifi.webp",
+          "width": 308,
+          "height": 230
+        },
+        {
+          "id": "p131-ogmalar-xossasi",
+          "kind": "image",
+          "src": "geometriya-10/p131-ogmalar-xossasi.webp",
+          "width": 326,
+          "height": 309
+        },
+        {
+          "id": "p131-nuqtadan-tekislikkacha",
+          "kind": "image",
+          "src": "geometriya-10/p131-nuqtadan-tekislikkacha.webp",
+          "width": 326,
+          "height": 262
+        },
+        {
+          "id": "p131-chiziqdan-tekislikkacha",
+          "kind": "image",
+          "src": "geometriya-10/p131-chiziqdan-tekislikkacha.webp",
+          "width": 345,
+          "height": 448
+        },
+        {
+          "id": "p131-parallel-tekisliklar",
+          "kind": "image",
+          "src": "geometriya-10/p131-parallel-tekisliklar.webp",
+          "width": 340,
+          "height": 437
+        },
+        {
+          "id": "p132-tik-kesma",
+          "kind": "image",
+          "src": "geometriya-10/p132-tik-kesma.webp",
+          "width": 479,
+          "height": 424
+        },
+        {
+          "id": "p132-ikkita-proyeksiya",
+          "kind": "image",
+          "src": "geometriya-10/p132-ikkita-proyeksiya.webp",
+          "width": 360,
+          "height": 388
+        },
+        {
+          "id": "p132-uchburchak-12a",
+          "kind": "image",
+          "src": "geometriya-10/p132-uchburchak-12a.webp",
+          "width": 446,
+          "height": 348
+        },
+        {
+          "id": "p132-uchburchak-12b",
+          "kind": "image",
+          "src": "geometriya-10/p132-uchburchak-12b.webp",
+          "width": 409,
+          "height": 349
+        },
+        {
+          "id": "p132-ogma-13a",
+          "kind": "image",
+          "src": "geometriya-10/p132-ogma-13a.webp",
+          "width": 430,
+          "height": 486
+        },
+        {
+          "id": "p132-ogma-13b",
+          "kind": "image",
+          "src": "geometriya-10/p132-ogma-13b.webp",
+          "width": 468,
+          "height": 481
+        },
+        {
+          "id": "p133-ikki-ogma-proyeksiyasi",
+          "kind": "image",
+          "src": "geometriya-10/p133-ikki-ogma-proyeksiyasi.webp",
+          "width": 451,
+          "height": 377
+        },
+        {
+          "id": "p133-ogma-burchagi",
+          "kind": "image",
+          "src": "geometriya-10/p133-ogma-burchagi.webp",
+          "width": 496,
+          "height": 437
+        },
+        {
+          "id": "p134-geogebra-kub",
+          "kind": "image",
+          "src": "geometriya-10/p134-geogebra-kub.webp",
+          "width": 959,
+          "height": 459
+        }
+      ],
+      "cards": [
+        {
+          "title": "Perpendikulyar va og‘ma",
+          "body": "$AB$ tekislikka tik, $AC$ esa og‘ma bo‘lsa, $BC$ og‘maning tekislikdagi proyeksiyasidir. $ABC$ uchburchak $B$ da to‘g‘ri burchakli.",
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "og‘maning proyeksiyasi uzun bo‘lsa"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p127-ogma",
+            "p127-parallel-chiziqgacha-masofa"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "50c659f8594a70be32298a6bc6c6c7f50d32c9f38d8f7882d91addc0d9aa6e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nuqtadan tekislikkacha masofa",
+          "body": "Nuqtadan tekislikkacha masofa shu nuqtadan tekislikka tushirilgan perpendikulyarning uzunligidir.",
+          "evidence": [
+            {
+              "pdf_page": 128,
+              "quote": "nuqtadan tekislikka tushirilgan perpendikulyar"
+            }
+          ],
+          "figures": [
+            "p128-soat-minorasi",
+            "p128-parallel-tekisliklar-masofasi",
+            "p128-kvadratga-perpendikulyar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                128
+              ],
+              "page_text_sha256": [
+                "694c5c042314a9ee0eda3ce709a4da995c16fb374ad0971c4578ad791c13592e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Parallel chiziqdan tekislikkacha",
+          "body": "Tekislikka parallel chiziqning har bir nuqtasidan tekislikkacha masofa bir xil.",
+          "evidence": [
+            {
+              "pdf_page": 127,
+              "quote": "tekislikdan baravar masofada bo‘ladi"
+            }
+          ],
+          "figures": [
+            "p127-ikki-ogma"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                127
+              ],
+              "page_text_sha256": [
+                "50c659f8594a70be32298a6bc6c6c7f50d32c9f38d8f7882d91addc0d9aa6e8e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ayqash chiziqlar orasidagi masofa",
+          "body": "Ikki ayqash chiziqning umumiy perpendikulyari bor. Uning chiziqlar orasidagi kesmasi masofani beradi.",
+          "evidence": [
+            {
+              "pdf_page": 129,
+              "quote": "umumiy perpendikulyarga ega bo‘ladi"
+            }
+          ],
+          "figures": [
+            "p129-ayqash-chiziqlar",
+            "p129-umumiy-perpendikulyar",
+            "p129-kesishuvchi-chiziqlar",
+            "p129-parallel-chiziqlar",
+            "p130-ayqashlik-burchagi",
+            "p130-antenna",
+            "p131-ogma-tarifi",
+            "p131-ogmalar-xossasi",
+            "p131-nuqtadan-tekislikkacha",
+            "p131-chiziqdan-tekislikkacha",
+            "p131-parallel-tekisliklar",
+            "p132-tik-kesma",
+            "p132-ikkita-proyeksiya",
+            "p132-uchburchak-12a",
+            "p132-uchburchak-12b",
+            "p132-ogma-13a",
+            "p132-ogma-13b",
+            "p133-ikki-ogma-proyeksiyasi",
+            "p133-ogma-burchagi",
+            "p134-geogebra-kub"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                129
+              ],
+              "page_text_sha256": [
+                "b73b2aad5bcc5594252a290a4ab43cd5d43dd080bcefda3691a49d19e40fa670"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Perpendikulyar va proyeksiya",
+          "problem": "$AB=24$ cm va $BC=7$ cm. $AB$ tekislikka tik, $C$ tekislikda. $AC$ og‘mani toping.",
+          "answer": "$25$ cm",
+          "steps": [
+            "$ABC$ burchak to‘g‘ri.",
+            "$AC=\\sqrt{24^2+7^2}=\\sqrt{625}=25$ cm."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "jadvalni berilganlardan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "5c318ef2371cc3cb744f9927b1c08523a0de09a9a710fe686d83b2b341e4cdb8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki og‘ma",
+          "problem": "Bir nuqtadan tekislikka tushirilgan og‘malarning proyeksiyalari $12$ va $40$ cm. Uzun og‘ma qisqasidan $26$ cm uzun. Og‘malarni toping.",
+          "answer": "$15$ cm va $41$ cm",
+          "steps": [
+            "Qisqa og‘mani $x$ deb oling.",
+            "Balandlik kvadratlari teng: $(x+26)^2-40^2=x^2-12^2$.",
+            "$52x=780$, demak $x=15$ va $x+26=41$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "og‘malarning uzunliklarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "1815a172ae68582df5f7faa3875e7cf82f87ac71f5ddb0fdd2f3b1195ce44f11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-18-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$MQ\\perp\\alpha$, $A,Q$ tekislikda, $M$ tekislikdan tashqarida va $A\\ne Q$. $MA$ og‘maning proyeksiyasi qaysi?",
+          "options": [
+            {
+              "label": "$MQ$",
+              "id": "o1"
+            },
+            {
+              "label": "$AQ$",
+              "id": "o2"
+            },
+            {
+              "label": "$MA$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Demak, kesma $AQ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$M$ nuqtaning proyeksiyasi $Q$, $A$ ning proyeksiyasi $A$.",
+            "Demak, kesma $AQ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "og‘ma proyeksiyasi ekanini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "5c318ef2371cc3cb744f9927b1c08523a0de09a9a710fe686d83b2b341e4cdb8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-18-r1:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB$ tekislikka tik, $C$ tekislikda. $AC=26$ cm va $BC=24$ cm. $AB$ necha santimetr?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AB=10$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB^2=AC^2-BC^2=676-576=100$.",
+            "$AB=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 132,
+              "quote": "jadvalni berilganlardan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                132
+              ],
+              "page_text_sha256": [
+                "5c318ef2371cc3cb744f9927b1c08523a0de09a9a710fe686d83b2b341e4cdb8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-18-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ kvadrat yuzi $21$ cm², $DM=10$ cm va $DM$ kvadrat tekisligiga tik. $MA$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $MA=\\sqrt{DM^2+DA^2}=\\sqrt{100+21}=11$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$DA^2=21$.",
+            "$MA=\\sqrt{DM^2+DA^2}=\\sqrt{100+21}=11$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "MA og‘maning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "1815a172ae68582df5f7faa3875e7cf82f87ac71f5ddb0fdd2f3b1195ce44f11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-18-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ kvadrat yuzi $96$ cm², $DM=10$ cm va $DM$ kvadrat tekisligiga tik. $MA$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $MA=\\sqrt{100+96}=14$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$DA^2=96$.",
+            "$MA=\\sqrt{100+96}=14$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "MA og‘maning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "1815a172ae68582df5f7faa3875e7cf82f87ac71f5ddb0fdd2f3b1195ce44f11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-18-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$M$ muntazam $ABC$ uchburchakning har bir uchidan $40$ cm uzoqda. Uchburchak tomoni $60$ cm. $M$ dan tekislikkacha necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $OA=60/\\sqrt3$. $MO=\\sqrt{40^2-60^2/3}=20$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tik proyeksiya tashqi aylana markazi $O$.",
+            "$OA=60/\\sqrt3$. $MO=\\sqrt{40^2-60^2/3}=20$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "bo‘lgan masofani toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "1815a172ae68582df5f7faa3875e7cf82f87ac71f5ddb0fdd2f3b1195ce44f11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-18-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir nuqtadan tekislikka ikki og‘ma tushirilgan. Proyeksiyalari $12$ va $40$ cm. Uzun og‘ma qisqasidan $26$ cm uzun. Uzun og‘ma necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "41"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $x=15$, uzun og‘ma $15+26=41$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Qisqa og‘mani $x$ deb oling. $x^2-12^2=(x+26)^2-40^2$.",
+            "$x=15$, uzun og‘ma $15+26=41$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "og‘malarning uzunliklarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "1815a172ae68582df5f7faa3875e7cf82f87ac71f5ddb0fdd2f3b1195ce44f11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-18-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$BC=6$ va $BD\\perp\\beta$. $B,C$ tekislikda va $\\angle DCB=45^\\circ$. $CD$ uzunligining kvadratini toping.",
+          "answer": {
+            "type": "number",
+            "value": "72"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BD=BC=6$, demak $CD^2=36+36=72$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$DBC$ to‘g‘ri burchakli teng yonli uchburchak.",
+            "$BD=BC=6$, demak $CD^2=36+36=72$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 133,
+              "quote": "og‘malar tushirilgan"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                133
+              ],
+              "page_text_sha256": [
+                "1815a172ae68582df5f7faa3875e7cf82f87ac71f5ddb0fdd2f3b1195ce44f11"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            127,
+            128,
+            129,
+            132,
+            133
+          ],
+          "page_text_sha256": [
+            "50c659f8594a70be32298a6bc6c6c7f50d32c9f38d8f7882d91addc0d9aa6e8e",
+            "694c5c042314a9ee0eda3ce709a4da995c16fb374ad0971c4578ad791c13592e",
+            "b73b2aad5bcc5594252a290a4ab43cd5d43dd080bcefda3691a49d19e40fa670",
+            "5c318ef2371cc3cb744f9927b1c08523a0de09a9a710fe686d83b2b341e4cdb8",
+            "1815a172ae68582df5f7faa3875e7cf82f87ac71f5ddb0fdd2f3b1195ce44f11"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-19-r1",
+      "sequence": 19,
+      "title": "Uch perpendikulyar haqidagi teorema",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        },
+        {
+          "id": "p135-uch-perpendikulyar",
+          "kind": "image",
+          "src": "geometriya-10/p135-uch-perpendikulyar.webp",
+          "width": 538,
+          "height": 362
+        },
+        {
+          "id": "p135-tashqi-aylana-markazi",
+          "kind": "image",
+          "src": "geometriya-10/p135-tashqi-aylana-markazi.webp",
+          "width": 499,
+          "height": 513
+        },
+        {
+          "id": "p136-ichki-aylana-markazi",
+          "kind": "image",
+          "src": "geometriya-10/p136-ichki-aylana-markazi.webp",
+          "width": 479,
+          "height": 486
+        },
+        {
+          "id": "p136-piramida-ichki-aylana",
+          "kind": "image",
+          "src": "geometriya-10/p136-piramida-ichki-aylana.webp",
+          "width": 421,
+          "height": 373
+        },
+        {
+          "id": "p136-tashqi-aylanali-asos",
+          "kind": "image",
+          "src": "geometriya-10/p136-tashqi-aylanali-asos.webp",
+          "width": 453,
+          "height": 404
+        },
+        {
+          "id": "p136-piramida-tashqi-aylana",
+          "kind": "image",
+          "src": "geometriya-10/p136-piramida-tashqi-aylana.webp",
+          "width": 447,
+          "height": 400
+        },
+        {
+          "id": "p137-ogmalar-uzunligi",
+          "kind": "image",
+          "src": "geometriya-10/p137-ogmalar-uzunligi.webp",
+          "width": 464,
+          "height": 450
+        },
+        {
+          "id": "p137-nuqtadan-tomongacha",
+          "kind": "image",
+          "src": "geometriya-10/p137-nuqtadan-tomongacha.webp",
+          "width": 496,
+          "height": 451
+        },
+        {
+          "id": "p138-chiziqning-proyeksiyasi",
+          "kind": "image",
+          "src": "geometriya-10/p138-chiziqning-proyeksiyasi.webp",
+          "width": 509,
+          "height": 321
+        },
+        {
+          "id": "p138-chiziq-va-tekislik",
+          "kind": "image",
+          "src": "geometriya-10/p138-chiziq-va-tekislik.webp",
+          "width": 485,
+          "height": 282
+        },
+        {
+          "id": "p138-uch-perpendikulyar-qoida",
+          "kind": "image",
+          "src": "geometriya-10/p138-uch-perpendikulyar-qoida.webp",
+          "width": 553,
+          "height": 373
+        },
+        {
+          "id": "p138-chiziqning-ogish-burchagi",
+          "kind": "image",
+          "src": "geometriya-10/p138-chiziqning-ogish-burchagi.webp",
+          "width": 549,
+          "height": 373
+        },
+        {
+          "id": "p139-fazoviy-chiziqlar-a",
+          "kind": "image",
+          "src": "geometriya-10/p139-fazoviy-chiziqlar-a.webp",
+          "width": 487,
+          "height": 418
+        },
+        {
+          "id": "p139-fazoviy-chiziqlar-b",
+          "kind": "image",
+          "src": "geometriya-10/p139-fazoviy-chiziqlar-b.webp",
+          "width": 393,
+          "height": 418
+        },
+        {
+          "id": "p139-fazoviy-chiziqlar-c",
+          "kind": "image",
+          "src": "geometriya-10/p139-fazoviy-chiziqlar-c.webp",
+          "width": 398,
+          "height": 421
+        },
+        {
+          "id": "p139-burchak-a",
+          "kind": "image",
+          "src": "geometriya-10/p139-burchak-a.webp",
+          "width": 422,
+          "height": 326
+        },
+        {
+          "id": "p139-burchak-b",
+          "kind": "image",
+          "src": "geometriya-10/p139-burchak-b.webp",
+          "width": 431,
+          "height": 263
+        },
+        {
+          "id": "p139-burchak-c",
+          "kind": "image",
+          "src": "geometriya-10/p139-burchak-c.webp",
+          "width": 421,
+          "height": 298
+        },
+        {
+          "id": "p139-kub",
+          "kind": "image",
+          "src": "geometriya-10/p139-kub.webp",
+          "width": 377,
+          "height": 413
+        },
+        {
+          "id": "p139-tekislikdagi-proyeksiya",
+          "kind": "image",
+          "src": "geometriya-10/p139-tekislikdagi-proyeksiya.webp",
+          "width": 409,
+          "height": 455
+        },
+        {
+          "id": "p139-uch-perpendikulyar-chizma",
+          "kind": "image",
+          "src": "geometriya-10/p139-uch-perpendikulyar-chizma.webp",
+          "width": 458,
+          "height": 452
+        },
+        {
+          "id": "p141-uchburchak-ogmasi",
+          "kind": "image",
+          "src": "geometriya-10/p141-uchburchak-ogmasi.webp",
+          "width": 475,
+          "height": 543
+        },
+        {
+          "id": "p141-teng-perpendikulyarlar",
+          "kind": "image",
+          "src": "geometriya-10/p141-teng-perpendikulyarlar.webp",
+          "width": 521,
+          "height": 389
+        },
+        {
+          "id": "p141-uchburchak-kesmalari",
+          "kind": "image",
+          "src": "geometriya-10/p141-uchburchak-kesmalari.webp",
+          "width": 445,
+          "height": 307
+        },
+        {
+          "id": "p141-togri-tortburchak-ogmasi",
+          "kind": "image",
+          "src": "geometriya-10/p141-togri-tortburchak-ogmasi.webp",
+          "width": 539,
+          "height": 425
+        }
+      ],
+      "cards": [
+        {
+          "title": "Uch perpendikulyar",
+          "body": "Tekislikda og‘maning asosidan o‘tuvchi chiziq og‘maning proyeksiyasiga perpendikulyar bo‘lsa, og‘maning o‘ziga ham perpendikulyar.",
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "og‘maning proyeksiyasiga perpendikulyar bo‘lsa"
+            }
+          ],
+          "figures": [
+            "p135-uch-perpendikulyar",
+            "p136-ichki-aylana-markazi",
+            "p136-tashqi-aylanali-asos"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "8cca71c6837adfb035fd39cf639245ea2645d93af2e89e065cfa0bbd8657343a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Teskari teorema",
+          "body": "Yassi chiziq og‘maning asosidan o‘tib, og‘maga perpendikulyar bo‘lsa, uning tekislikdagi proyeksiyasiga ham perpendikulyar.",
+          "evidence": [
+            {
+              "pdf_page": 135,
+              "quote": "og‘maga perpendikulyar bo‘lsa"
+            }
+          ],
+          "figures": [
+            "p135-tashqi-aylana-markazi",
+            "p136-piramida-ichki-aylana",
+            "p136-piramida-tashqi-aylana"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                135
+              ],
+              "page_text_sha256": [
+                "8cca71c6837adfb035fd39cf639245ea2645d93af2e89e065cfa0bbd8657343a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chiziq va tekislik orasidagi burchak",
+          "body": "Og‘ma bilan tekislik orasidagi burchak og‘ma bilan uning tekislikdagi tik proyeksiyasi orasidagi o‘tkir burchakdir.",
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "bu tekislikdagi proyeksiyasi orasidagi"
+            }
+          ],
+          "figures": [
+            "p137-ogmalar-uzunligi",
+            "p137-nuqtadan-tomongacha",
+            "p138-chiziqning-proyeksiyasi",
+            "p138-chiziq-va-tekislik",
+            "p138-uch-perpendikulyar-qoida",
+            "p138-chiziqning-ogish-burchagi",
+            "p139-fazoviy-chiziqlar-a",
+            "p139-fazoviy-chiziqlar-b",
+            "p139-fazoviy-chiziqlar-c",
+            "p139-burchak-a",
+            "p139-burchak-b",
+            "p139-burchak-c",
+            "p139-kub",
+            "p139-tekislikdagi-proyeksiya",
+            "p139-uch-perpendikulyar-chizma",
+            "p141-uchburchak-ogmasi",
+            "p141-teng-perpendikulyarlar",
+            "p141-uchburchak-kesmalari",
+            "p141-togri-tortburchak-ogmasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "f83463406ef0a2e56a95ca0cf58f41d59109b926c4aef1a64c9ce53eee115dbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki og‘maning proyeksiyalari",
+          "problem": "Bir nuqtadan chiqqan og‘malar $10$ va $17$ cm. Proyeksiyalari farqi $9$ cm. Proyeksiyalarni toping.",
+          "answer": "$6$ cm va $15$ cm",
+          "steps": [
+            "Qisqa proyeksiya $x$ bo‘lsa, uzuni $x+9$.",
+            "Balandliklar bir xil: $100-x^2=289-(x+9)^2$.",
+            "$18x+81=189$, demak $x=6$ va $x+9=15$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "Og‘malar proyeksiyalarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "e0c2f75b19e5464cac54bdda58341b102933f6fbc9e1c9adeb03c1f1210049ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gipotenuzagacha fazoviy masofa",
+          "problem": "To‘g‘ri burchakli uchburchak katetlari $15$ va $20$ cm. To‘g‘ri burchak uchidan tik $16$ cm kesma o‘tkazilgan. Kesmaning tekislikdan tashqaridagi uchidan gipotenuzagacha masofani toping.",
+          "answer": "$20$ cm",
+          "steps": [
+            "Gipotenuza $25$, unga tushirilgan balandlik $15\\cdot20/25=12$ cm.",
+            "Uch perpendikulyar teoremasiga ko‘ra, fazoviy perpendikulyar ham shu asos nuqtasiga tushadi.",
+            "Masofa $\\sqrt{16^2+12^2}=20$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "gipotenuzagacha bo‘lgan masofani toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "97b1e3bd0239660fccb00de4ad2e96978efea23b74406ac7ab09c93cb3dfed06"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-19-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kubda $DC_1$ diagonalning $ABCD$ asos tekisligi bilan burchagi necha daraja?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $DCC_1$ teng katetli to‘g‘ri burchakli uchburchak, demak burchak $45^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$C_1$ ning asosdagi proyeksiyasi $C$.",
+            "$DCC_1$ teng katetli to‘g‘ri burchakli uchburchak, demak burchak $45^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 139,
+              "quote": "burchakni aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                139
+              ],
+              "page_text_sha256": [
+                "e303685ceb4dd7bfd156001abeec853f4d81d1ee94e465509347cd02c50ceacb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-19-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "$AB$ og‘ma, $AC$ uning tekislikdagi proyeksiyasi, $BC$ tekislikka tik. $AB$ bilan tekislik orasidagi burchak qaysi?",
+          "options": [
+            {
+              "label": "$\\angle BAC$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\angle ABC$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\angle ACB$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Burchak $\\angle BAC$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Og‘ma va uning proyeksiyasi $A$ nuqtada tutashadi.",
+            "Burchak $\\angle BAC$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 138,
+              "quote": "bu tekislikdagi proyeksiyasi orasidagi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                138
+              ],
+              "page_text_sha256": [
+                "f83463406ef0a2e56a95ca0cf58f41d59109b926c4aef1a64c9ce53eee115dbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-19-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Muntazam uchburchak tomoni $3$ m. $M$ nuqta uning har bir uchidan $2$ m uzoqda. $M$ dan uchburchak tekisligigacha necha metr?",
+          "answer": {
+            "type": "number",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Radius $3/\\sqrt3=\\sqrt3$ m, demak masofa $\\sqrt{2^2-3}=1$ m.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tik proyeksiya tashqi aylana markazi.",
+            "Radius $3/\\sqrt3=\\sqrt3$ m, demak masofa $\\sqrt{2^2-3}=1$ m."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 140,
+              "quote": "masofani toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                140
+              ],
+              "page_text_sha256": [
+                "e0c2f75b19e5464cac54bdda58341b102933f6fbc9e1c9adeb03c1f1210049ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-19-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$SO$ tekislikka tik, $SA=20$ cm, $AO=16$ cm va $OB=5$ cm. $SB$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "13"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $SB=\\sqrt{144+25}=13$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$SO^2=20^2-16^2=144$.",
+            "$SB=\\sqrt{144+25}=13$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "perpendikulyar SO, SA va SB og‘malar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "97b1e3bd0239660fccb00de4ad2e96978efea23b74406ac7ab09c93cb3dfed06"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-19-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$AB$ va $AC$ og‘malar bir nuqtadan tekislikka tushirilgan. Ikkalasi tekislik bilan $60^\\circ$ burchak hosil qiladi. $AC=6$. $AB$ nechaga teng?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Balandlik $AB\\sin60^\\circ=AC\\sin60^\\circ$. Demak $AB=AC=6$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tik balandlik har ikki og‘ma uchun bir xil.",
+            "Balandlik $AB\\sin60^\\circ=AC\\sin60^\\circ$. Demak $AB=AC=6$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "hosil qiluvchi AB va AC og‘malar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "97b1e3bd0239660fccb00de4ad2e96978efea23b74406ac7ab09c93cb3dfed06"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-19-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$CD$ tekislikka tik. $A,B,C$ shu tekislikda, $AD=10$, $AC=8$ va $BC=6$. $\\angle DBC$ necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $BCD$ to‘g‘ri burchakli va $BC=CD$, demak burchak $45^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$CD=\\sqrt{10^2-8^2}=6$.",
+            "$BCD$ to‘g‘ri burchakli va $BC=CD$, demak burchak $45^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "perpendikulyar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "97b1e3bd0239660fccb00de4ad2e96978efea23b74406ac7ab09c93cb3dfed06"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-19-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABCD$ to‘g‘ri to‘rtburchak va $MC$ uning tekisligiga tik. $\\angle BAM=64^\\circ$. $\\angle AMB$ necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "26"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180^\\circ-90^\\circ-64^\\circ=26^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB$ chiziq $BC$ proyeksiyasiga tik, demak $BM$ ga ham tik.",
+            "$AMB$ uchburchakda $\\angle ABM=90^\\circ$.",
+            "$180^\\circ-90^\\circ-64^\\circ=26^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 141,
+              "quote": "to‘g‘ri to‘rtburchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                141
+              ],
+              "page_text_sha256": [
+                "97b1e3bd0239660fccb00de4ad2e96978efea23b74406ac7ab09c93cb3dfed06"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            135,
+            138,
+            139,
+            140,
+            141
+          ],
+          "page_text_sha256": [
+            "8cca71c6837adfb035fd39cf639245ea2645d93af2e89e065cfa0bbd8657343a",
+            "f83463406ef0a2e56a95ca0cf58f41d59109b926c4aef1a64c9ce53eee115dbe",
+            "e303685ceb4dd7bfd156001abeec853f4d81d1ee94e465509347cd02c50ceacb",
+            "e0c2f75b19e5464cac54bdda58341b102933f6fbc9e1c9adeb03c1f1210049ba",
+            "97b1e3bd0239660fccb00de4ad2e96978efea23b74406ac7ab09c93cb3dfed06"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-20-r1",
+      "sequence": 20,
+      "title": "Fazoda tekisliklarning perpendikulyarligi",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              1,
+              2
+            ],
+            "B": [
+              5,
+              2
+            ],
+            "C": [
+              2,
+              0
+            ],
+            "D": [
+              2,
+              5
+            ],
+            "K": [
+              3,
+              2
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "B",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "K",
+              "C"
+            ],
+            [
+              "K",
+              "D"
+            ]
+          ]
+        },
+        {
+          "id": "f2",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        },
+        {
+          "id": "p142-ikki-yoqli-burchak",
+          "kind": "image",
+          "src": "geometriya-10/p142-ikki-yoqli-burchak.webp",
+          "width": 526,
+          "height": 395
+        },
+        {
+          "id": "p142-ikki-yoqli-burchak-misollari",
+          "kind": "image",
+          "src": "geometriya-10/p142-ikki-yoqli-burchak-misollari.webp",
+          "width": 871,
+          "height": 926
+        },
+        {
+          "id": "p142-chiziqli-burchak",
+          "kind": "image",
+          "src": "geometriya-10/p142-chiziqli-burchak.webp",
+          "width": 414,
+          "height": 514
+        },
+        {
+          "id": "p142-otkir-togri-va-otmas",
+          "kind": "image",
+          "src": "geometriya-10/p142-otkir-togri-va-otmas.webp",
+          "width": 1318,
+          "height": 362
+        },
+        {
+          "id": "p143-kesishuvchi-tekisliklar",
+          "kind": "image",
+          "src": "geometriya-10/p143-kesishuvchi-tekisliklar.webp",
+          "width": 423,
+          "height": 815
+        },
+        {
+          "id": "p143-xona-burchagi",
+          "kind": "image",
+          "src": "geometriya-10/p143-xona-burchagi.webp",
+          "width": 526,
+          "height": 385
+        },
+        {
+          "id": "p143-kub-va-bino",
+          "kind": "image",
+          "src": "geometriya-10/p143-kub-va-bino.webp",
+          "width": 787,
+          "height": 357
+        },
+        {
+          "id": "p143-tekisliklar-tikligi",
+          "kind": "image",
+          "src": "geometriya-10/p143-tekisliklar-tikligi.webp",
+          "width": 518,
+          "height": 512
+        },
+        {
+          "id": "p144-kesishish-chizigiga-tik",
+          "kind": "image",
+          "src": "geometriya-10/p144-kesishish-chizigiga-tik.webp",
+          "width": 434,
+          "height": 422
+        },
+        {
+          "id": "p144-ikki-perpendikulyar-tekislik",
+          "kind": "image",
+          "src": "geometriya-10/p144-ikki-perpendikulyar-tekislik.webp",
+          "width": 475,
+          "height": 407
+        },
+        {
+          "id": "p144-piramida-kesimi",
+          "kind": "image",
+          "src": "geometriya-10/p144-piramida-kesimi.webp",
+          "width": 383,
+          "height": 435
+        },
+        {
+          "id": "p144-piramida-ikki-yoqli-burchak",
+          "kind": "image",
+          "src": "geometriya-10/p144-piramida-ikki-yoqli-burchak.webp",
+          "width": 401,
+          "height": 571
+        },
+        {
+          "id": "p145-tekisliklar-burchagi",
+          "kind": "image",
+          "src": "geometriya-10/p145-tekisliklar-burchagi.webp",
+          "width": 420,
+          "height": 401
+        },
+        {
+          "id": "p145-tik-tekisliklar",
+          "kind": "image",
+          "src": "geometriya-10/p145-tik-tekisliklar.webp",
+          "width": 426,
+          "height": 393
+        },
+        {
+          "id": "p145-tik-tekisliklar-alomati",
+          "kind": "image",
+          "src": "geometriya-10/p145-tik-tekisliklar-alomati.webp",
+          "width": 418,
+          "height": 399
+        },
+        {
+          "id": "p145-kub-burchagi",
+          "kind": "image",
+          "src": "geometriya-10/p145-kub-burchagi.webp",
+          "width": 363,
+          "height": 359
+        },
+        {
+          "id": "p145-uchburchak-balandligi",
+          "kind": "image",
+          "src": "geometriya-10/p145-uchburchak-balandligi.webp",
+          "width": 385,
+          "height": 374
+        },
+        {
+          "id": "p146-ogma-a",
+          "kind": "image",
+          "src": "geometriya-10/p146-ogma-a.webp",
+          "width": 460,
+          "height": 306
+        },
+        {
+          "id": "p146-ogma-b",
+          "kind": "image",
+          "src": "geometriya-10/p146-ogma-b.webp",
+          "width": 448,
+          "height": 339
+        },
+        {
+          "id": "p146-ogma-c",
+          "kind": "image",
+          "src": "geometriya-10/p146-ogma-c.webp",
+          "width": 440,
+          "height": 309
+        },
+        {
+          "id": "p146-ogma-d",
+          "kind": "image",
+          "src": "geometriya-10/p146-ogma-d.webp",
+          "width": 423,
+          "height": 288
+        },
+        {
+          "id": "p146-ogma-e",
+          "kind": "image",
+          "src": "geometriya-10/p146-ogma-e.webp",
+          "width": 440,
+          "height": 298
+        },
+        {
+          "id": "p146-kvadrat-va-uchburchak",
+          "kind": "image",
+          "src": "geometriya-10/p146-kvadrat-va-uchburchak.webp",
+          "width": 439,
+          "height": 398
+        },
+        {
+          "id": "p146-orta-chiziq",
+          "kind": "image",
+          "src": "geometriya-10/p146-orta-chiziq.webp",
+          "width": 440,
+          "height": 365
+        },
+        {
+          "id": "p146-ikkita-teng-yonli-uchburchak",
+          "kind": "image",
+          "src": "geometriya-10/p146-ikkita-teng-yonli-uchburchak.webp",
+          "width": 423,
+          "height": 434
+        },
+        {
+          "id": "p147-geogebra-prizma",
+          "kind": "image",
+          "src": "geometriya-10/p147-geogebra-prizma.webp",
+          "width": 793,
+          "height": 471
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ikki yoqli burchak",
+          "body": "Bitta umumiy chegaraga ega ikki yarimtekislik ikki yoqli burchakni hosil qiladi. Umumiy chiziq uning qirrasidir.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "ikki yoqli burchak deb ataladi"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p142-ikki-yoqli-burchak",
+            "p142-chiziqli-burchak"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "06250c466c8333c2fb72a655db9af3a4484d33bd363b8003bbf4351720aca991"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Chiziqli burchak",
+          "body": "Qirraning bitta nuqtasidan har ikki yoqda qirraga tik nur chizing. Ularning burchagi ikki yoqli burchakning o‘lchovini beradi.",
+          "evidence": [
+            {
+              "pdf_page": 142,
+              "quote": "chiziqli burchagi deb ataladi"
+            }
+          ],
+          "figures": [
+            "p142-ikki-yoqli-burchak-misollari",
+            "p142-otkir-togri-va-otmas"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                142
+              ],
+              "page_text_sha256": [
+                "06250c466c8333c2fb72a655db9af3a4484d33bd363b8003bbf4351720aca991"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tekisliklar orasidagi burchak",
+          "body": "Kesishuvchi tekisliklar hosil qilgan ikki yoqli burchaklarning kichigi tekisliklar orasidagi burchakdir. U $90^\\circ$ bo‘lsa, tekisliklar perpendikulyar.",
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "tekisliklar orasidagi burchak deb olinadi"
+            }
+          ],
+          "figures": [
+            "p143-kesishuvchi-tekisliklar",
+            "p143-kub-va-bino",
+            "p144-kesishish-chizigiga-tik",
+            "p144-piramida-kesimi",
+            "p145-tekisliklar-burchagi",
+            "p145-tik-tekisliklar-alomati",
+            "p145-uchburchak-balandligi",
+            "p146-ogma-b",
+            "p146-ogma-d",
+            "p146-kvadrat-va-uchburchak",
+            "p146-ikkita-teng-yonli-uchburchak"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "4441d25bf24ca849ecb289ace1730f32ac4f5a41aa67dce2a4c68778c3e73505"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tekisliklarning perpendikulyarlik alomati",
+          "body": "Bir tekislik ikkinchi tekislikka perpendikulyar chiziqni o‘z ichiga olsa, tekisliklar perpendikulyar.",
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "o‘zaro perpendikulyar bo‘ladi"
+            }
+          ],
+          "figures": [
+            "p143-xona-burchagi",
+            "p143-tekisliklar-tikligi",
+            "p144-ikki-perpendikulyar-tekislik",
+            "p144-piramida-ikki-yoqli-burchak",
+            "p145-tik-tekisliklar",
+            "p145-kub-burchagi",
+            "p146-ogma-a",
+            "p146-ogma-c",
+            "p146-ogma-e",
+            "p146-orta-chiziq",
+            "p147-geogebra-prizma"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "4441d25bf24ca849ecb289ace1730f32ac4f5a41aa67dce2a4c68778c3e73505"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki teng yonli uchburchak",
+          "problem": "$ABC$ va $ADC$ teng yonli uchburchaklar tekisliklari perpendikulyar. $AC$ umumiy asos, $K$ uning o‘rtasi. $BK=8$ cm, $DK=15$ cm. $BD$ ni toping.",
+          "answer": "$17$ cm",
+          "steps": [
+            "Medianalar $BK$ va $DK$ umumiy asosga tik.",
+            "Ular chiziqli burchak hosil qiladi, demak $\\angle BKD=90^\\circ$.",
+            "$BD=\\sqrt{8^2+15^2}=17$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "BD kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "d10b87af542ea45f16cd7210337f948aeb513ecb3380820f7b7fc9d11b9c64cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tik tekisliklardagi kvadrat va uchburchak",
+          "problem": "$ACPR$ kvadrat va $ABC$ to‘g‘ri burchakli uchburchak tekisliklari perpendikulyar. $\\angle C=90^\\circ$, $AC=6$ cm va $AB=10$ cm. $BP$ ni toping.",
+          "answer": "$10$ cm",
+          "steps": [
+            "$BC=\\sqrt{10^2-6^2}=8$ cm.",
+            "$CP=6$ cm va $BC\\perp CP$, chunki ikkalasi tik tekisliklarda $AC$ ga tik.",
+            "$BP=\\sqrt{8^2+6^2}=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "BP kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "d10b87af542ea45f16cd7210337f948aeb513ecb3380820f7b7fc9d11b9c64cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-20-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Ikki tekislik hosil qilgan ikki yoqli burchaklardan biri $120^\\circ$. Tekisliklar orasidagi burchak necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "60"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tekisliklar orasidagi burchak kichik qiymatga teng.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Qo‘shni burchak $180^\\circ-120^\\circ=60^\\circ$.",
+            "Tekisliklar orasidagi burchak kichik qiymatga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 143,
+              "quote": "tekisliklar orasidagi burchak deb olinadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                143
+              ],
+              "page_text_sha256": [
+                "4441d25bf24ca849ecb289ace1730f32ac4f5a41aa67dce2a4c68778c3e73505"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-20-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Rasmda $AB$ umumiy qirra, $K$ uning nuqtasi. $KC$ va $KD$ mos yoqlarda $AB$ ga tik. Ikki yoqli burchakning chiziqli burchagi qaysi?",
+          "figure": "f1",
+          "options": [
+            {
+              "label": "$\\angle CKD$",
+              "id": "o1"
+            },
+            {
+              "label": "$\\angle AKC$",
+              "id": "o2"
+            },
+            {
+              "label": "$\\angle BKC$",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ular $\\angle CKD$ ni hosil qiladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ikkala nur $K$ dan chiqadi va qirraga tik.",
+            "Ular $\\angle CKD$ ni hosil qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "ikki yoqli bur- chakning chiziqli burchagi"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "ce9ca542c307d280d7ff33dd4b46033eabbf9b0b904ed5ada5f1559f7c561fee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-20-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ikki ikki yoqli burchakning bir yog‘i umumiy, qolgan yoqlari birgalikda tekislik hosil qiladi. Biri $40^\\circ$ bo‘lsa, ikkinchisi necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "140"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $180^\\circ-40^\\circ=140^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chiziqli burchaklar yoyiq burchakni hosil qiladi.",
+            "$180^\\circ-40^\\circ=140^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "yig‘indisi 180"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "ce9ca542c307d280d7ff33dd4b46033eabbf9b0b904ed5ada5f1559f7c561fee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-20-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Bir yoqdagi ikki nuqta qirradan mos ravishda $51$ va $34$ cm uzoqda. Birinchi nuqtadan ikkinchi yoqning tekisligigacha masofa $15$ cm. Ikkinchi nuqta uchun masofa necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Masofa $15\\cdot34/51=10$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Chiziqli burchak bo‘yicha kesimlarda o‘xshash to‘g‘ri burchakli uchburchaklar hosil bo‘ladi.",
+            "Masofa $15\\cdot34/51=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "shu yoqdan ikkinchi nuqtagacha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "d10b87af542ea45f16cd7210337f948aeb513ecb3380820f7b7fc9d11b9c64cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-20-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABC$ da $\\angle C=90^\\circ$. $K$ — $AB$ ning o‘rtasi, $N$ — $BC$ da va $KN\\parallel AC$. $AC=12$ cm, $MK=8$ cm va $MK$ uchburchak tekisligiga tik. $MN$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $MN=\\sqrt{6^2+8^2}=10$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$KN$ uchburchakning o‘rta chizig‘i, $KN=6$ cm.",
+            "$MN=\\sqrt{6^2+8^2}=10$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "MN kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "d10b87af542ea45f16cd7210337f948aeb513ecb3380820f7b7fc9d11b9c64cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-20-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Rasmdagi kubning $ABCD$ asosiga nechta yoq perpendikulyar?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtta yon yoq asosga perpendikulyar.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "To‘rtta yon yoq asosga perpendikulyar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 145,
+              "quote": "perpendikulyar yoqlarini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                145
+              ],
+              "page_text_sha256": [
+                "ce9ca542c307d280d7ff33dd4b46033eabbf9b0b904ed5ada5f1559f7c561fee"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-20-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kvadrat asosli to‘g‘ri parallelepipedning $AA_1C_1C$ va $BB_1D_1D$ diagonal kesimlari orasidagi burchak necha daraja?",
+          "figure": "f2",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Asos diagonallari shu chiziqqa tik va o‘zaro $90^\\circ$ burchak hosil qiladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Kesimlarning umumiy chizig‘i asosga tik.",
+            "Asos diagonallari shu chiziqqa tik va o‘zaro $90^\\circ$ burchak hosil qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 146,
+              "quote": "diagonal kesimlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                146
+              ],
+              "page_text_sha256": [
+                "d10b87af542ea45f16cd7210337f948aeb513ecb3380820f7b7fc9d11b9c64cc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            142,
+            143,
+            145,
+            146
+          ],
+          "page_text_sha256": [
+            "06250c466c8333c2fb72a655db9af3a4484d33bd363b8003bbf4351720aca991",
+            "4441d25bf24ca849ecb289ace1730f32ac4f5a41aa67dce2a4c68778c3e73505",
+            "ce9ca542c307d280d7ff33dd4b46033eabbf9b0b904ed5ada5f1559f7c561fee",
+            "d10b87af542ea45f16cd7210337f948aeb513ecb3380820f7b7fc9d11b9c64cc"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-21-r1",
+      "sequence": 21,
+      "title": "Fazoda ortogonal proyeksiya va undan texnikada foydalanish",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              5,
+              1
+            ],
+            "C": [
+              2,
+              4
+            ],
+            "C1": [
+              2,
+              2
+            ],
+            "D": [
+              1,
+              3
+            ],
+            "E": [
+              6,
+              3
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "C"
+            ],
+            [
+              "A",
+              "B",
+              "E",
+              "D"
+            ]
+          ],
+          "segments": [
+            [
+              "A",
+              "C1"
+            ],
+            [
+              "B",
+              "C1"
+            ],
+            [
+              "C",
+              "C1"
+            ]
+          ]
+        },
+        {
+          "id": "p148-ortogonal-nuqta",
+          "kind": "image",
+          "src": "geometriya-10/p148-ortogonal-nuqta.webp",
+          "width": 500,
+          "height": 395
+        },
+        {
+          "id": "p148-ortogonal-shakllar",
+          "kind": "image",
+          "src": "geometriya-10/p148-ortogonal-shakllar.webp",
+          "width": 1211,
+          "height": 492
+        },
+        {
+          "id": "p149-uchburchak-proyeksiyasi",
+          "kind": "image",
+          "src": "geometriya-10/p149-uchburchak-proyeksiyasi.webp",
+          "width": 475,
+          "height": 392
+        },
+        {
+          "id": "p149-proyeksiya-yuzi",
+          "kind": "image",
+          "src": "geometriya-10/p149-proyeksiya-yuzi.webp",
+          "width": 495,
+          "height": 512
+        },
+        {
+          "id": "p149-kopburchak-proyeksiyasi",
+          "kind": "image",
+          "src": "geometriya-10/p149-kopburchak-proyeksiyasi.webp",
+          "width": 498,
+          "height": 525
+        },
+        {
+          "id": "p149-texnik-chizma",
+          "kind": "image",
+          "src": "geometriya-10/p149-texnik-chizma.webp",
+          "width": 509,
+          "height": 465
+        },
+        {
+          "id": "p150-kesmalar-proyeksiyasi",
+          "kind": "image",
+          "src": "geometriya-10/p150-kesmalar-proyeksiyasi.webp",
+          "width": 457,
+          "height": 301
+        },
+        {
+          "id": "p150-yuz-proyeksiyasi",
+          "kind": "image",
+          "src": "geometriya-10/p150-yuz-proyeksiyasi.webp",
+          "width": 482,
+          "height": 304
+        },
+        {
+          "id": "p151-vertikal-shakl",
+          "kind": "image",
+          "src": "geometriya-10/p151-vertikal-shakl.webp",
+          "width": 440,
+          "height": 547
+        },
+        {
+          "id": "p151-kesma-proyeksiyasi",
+          "kind": "image",
+          "src": "geometriya-10/p151-kesma-proyeksiyasi.webp",
+          "width": 385,
+          "height": 360
+        },
+        {
+          "id": "p151-qiya-kesma",
+          "kind": "image",
+          "src": "geometriya-10/p151-qiya-kesma.webp",
+          "width": 411,
+          "height": 277
+        },
+        {
+          "id": "p151-ikki-tekislik",
+          "kind": "image",
+          "src": "geometriya-10/p151-ikki-tekislik.webp",
+          "width": 457,
+          "height": 287
+        },
+        {
+          "id": "p151-uchburchaklar-yuzi",
+          "kind": "image",
+          "src": "geometriya-10/p151-uchburchaklar-yuzi.webp",
+          "width": 394,
+          "height": 343
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ortogonal proyeksiya",
+          "body": "Proyeksiyalash yo‘nalishi tekislikka tik bo‘lsa, proyeksiya ortogonal bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "ortogonal proyeksiyalash deb ataladi"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p148-ortogonal-nuqta"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "81bc82849786a6101ec3f8d408920a42b876b40b87bcb98189ca43a61f7439b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kesma proyeksiyasi",
+          "body": "Kesmaning har uchidan tekislikka perpendikulyar tushiring. Ularning asoslarini tutashtirsangiz, kesmaning proyeksiyasi hosil bo‘ladi. Asoslar ustma-ust tushsa, proyeksiya bitta nuqta.",
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "shaklning ortogonal proyeksiyasi"
+            }
+          ],
+          "figures": [
+            "p148-ortogonal-shakllar"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "81bc82849786a6101ec3f8d408920a42b876b40b87bcb98189ca43a61f7439b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Proyeksiya yuzi",
+          "body": "Ko‘pburchak yuzi $S$ va tekisliklar orasidagi burchak $\\varphi$ bo‘lsa, ortogonal proyeksiya yuzi $S_1=S\\cos\\varphi$.",
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "burchak kosinusining ko‘paytmasiga teng"
+            }
+          ],
+          "figures": [
+            "f1",
+            "p149-uchburchak-proyeksiyasi",
+            "p149-kopburchak-proyeksiyasi",
+            "p150-kesmalar-proyeksiyasi",
+            "p151-vertikal-shakl",
+            "p151-qiya-kesma",
+            "p151-uchburchaklar-yuzi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "836510e235022f1d06a28d77875cbdae6e7fab5d2743c6a1692d70e85eaa4082"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Texnik chizma",
+          "body": "Jismning vertikal, gorizontal va frontal proyeksiyalari turli yo‘nalishlardagi ko‘rinishlarni beradi.",
+          "evidence": [
+            {
+              "pdf_page": 149,
+              "quote": "texnik chizmachilikda"
+            }
+          ],
+          "figures": [
+            "p149-proyeksiya-yuzi",
+            "p149-texnik-chizma",
+            "p150-yuz-proyeksiyasi",
+            "p151-kesma-proyeksiyasi",
+            "p151-ikki-tekislik"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                149
+              ],
+              "page_text_sha256": [
+                "836510e235022f1d06a28d77875cbdae6e7fab5d2743c6a1692d70e85eaa4082"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tasvir yuzidan asl yuzga",
+          "problem": "Uchburchak ortogonal proyeksiyasining tomonlari $13,14,15$ cm. Tekisliklar orasidagi burchak $60^\\circ$. Asl uchburchak yuzini toping.",
+          "answer": "$168$ cm²",
+          "steps": [
+            "Yarim perimetr $21$ cm.",
+            "Geron formulasi bilan $S_1=\\sqrt{21\\cdot8\\cdot7\\cdot6}=84$ cm².",
+            "$S=84/\\cos60^\\circ=168$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 150,
+              "quote": "Geron formulasidan foydalanib hisoblaymiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                150
+              ],
+              "page_text_sha256": [
+                "60069f140ceb6aca4a3af665f0b34ba9832a326eb0f8a6a90e76ed3caeec006a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Og‘ish burchagi kosinusi",
+          "problem": "$AB=5$ cm va tekislikka ortogonal proyeksiyasi $AC=3$ cm. Og‘ish burchagining kosinusini toping.",
+          "answer": "$\\frac35$",
+          "steps": [
+            "$ABC$ to‘g‘ri burchakli uchburchakda $AB$ gipotenuza.",
+            "Og‘ish burchagi $\\angle BAC$ va kosinusi $AC/AB=3/5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "kosinusini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-21-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$AB=20$ cm. $C$ nuqta $AB$ kesmada va $AC=10$ cm. $A_1B_1=12$ cm — $AB$ ning ortogonal proyeksiyasi. $B_1C_1$ necha santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Proyeksiyada ham $C_1$ o‘rta nuqta, demak $B_1C_1=12/2=6$ cm.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$C$ kesmaning o‘rtasi.",
+            "Proyeksiyada ham $C_1$ o‘rta nuqta, demak $B_1C_1=12/2=6$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "kesma uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-21-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qachon parallel proyeksiya ortogonal bo‘ladi?",
+          "options": [
+            {
+              "label": "Yo‘nalish tekislikka tik bo‘lsa",
+              "id": "o1"
+            },
+            {
+              "label": "Yo‘nalish tekislikka parallel bo‘lsa",
+              "id": "o2"
+            },
+            {
+              "label": "Yo‘nalish tekislik bilan $45^\\circ$ hosil qilsa",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ortogonal proyeksiyalashda yo‘nalish tekislik normaliga mos keladi.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Ortogonal proyeksiyalashda yo‘nalish tekislik normaliga mos keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 148,
+              "quote": "ortogonal proyeksiyalash deb ataladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                148
+              ],
+              "page_text_sha256": [
+                "81bc82849786a6101ec3f8d408920a42b876b40b87bcb98189ca43a61f7439b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-21-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchak yuzi $72$. Uning ortogonal proyeksiyasi kvadrat. Tekisliklar orasidagi burchak $60^\\circ$. Kvadrat perimetrini toping.",
+          "answer": {
+            "type": "number",
+            "value": "24"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tomon $6$, perimetr $4\\cdot6=24$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$S_1=72\\cos60^\\circ=36$.",
+            "Tomon $6$, perimetr $4\\cdot6=24$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "Kvadratning perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-21-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABC$ yuzi $18$ cm². $K$ dan $ABC$ tekisligiga tik tushirilganda asosi $C$. $ABK$ va $ABC$ tekisliklari orasidagi burchak $60^\\circ$. $ABK$ yuzi necha kvadrat santimetr?",
+          "answer": {
+            "type": "number",
+            "value": "36"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $S_{ABK}=18/\\cos60^\\circ=36$ cm².",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$ABC$ — $ABK$ ning ortogonal proyeksiyasi.",
+            "$S_{ABK}=18/\\cos60^\\circ=36$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "uchburchak yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-21-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$C$ dan umumiy $AB$ chizig‘igacha masofa $C$ dan $ABD$ tekisligigacha masofadan ikki marta katta. $ABC$ va $ABD$ tekisliklari orasidagi burchak necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichik burchak sinusi $1/2$, demak $30^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$AB$ ga tik kesimda qisqa masofa qarshi katet, uzun masofa gipotenuza.",
+            "Kichik burchak sinusi $1/2$, demak $30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "tekisliklar orasidagi burchakni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-21-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchak yuzi $48$ cm², uning ortogonal proyeksiyasi tomonlari $14,16,6$ cm. Tekisliklar orasidagi burchak necha daraja?",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\cos\\varphi=24\\sqrt3/48=\\sqrt3/2$, demak $30^\\circ$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Yarim perimetr $18$. Proyeksiya yuzi $\\sqrt{18\\cdot4\\cdot2\\cdot12}=24\\sqrt3$ cm².",
+            "$\\cos\\varphi=24\\sqrt3/48=\\sqrt3/2$, demak $30^\\circ$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "uchburchak tekisligi va uning proyeksiyasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-21-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Kesma $5$ cm va uning ortogonal proyeksiyasi $3$ cm. Kesma va tekislik orasidagi burchak sinusini toping.",
+          "answer": {
+            "type": "number",
+            "value": "4/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Burchak sinusi $4/5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Tik katet $\\sqrt{5^2-3^2}=4$ cm.",
+            "Burchak sinusi $4/5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 151,
+              "quote": "kosinusini toping"
+            }
+          ],
+          "variant_of_book_task": true,
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                151
+              ],
+              "page_text_sha256": [
+                "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            148,
+            149,
+            150,
+            151
+          ],
+          "page_text_sha256": [
+            "81bc82849786a6101ec3f8d408920a42b876b40b87bcb98189ca43a61f7439b8",
+            "836510e235022f1d06a28d77875cbdae6e7fab5d2743c6a1692d70e85eaa4082",
+            "60069f140ceb6aca4a3af665f0b34ba9832a326eb0f8a6a90e76ed3caeec006a",
+            "119fe47a431e36e9c3cd95a8c4fa6abeb54d2acce77b0da21f5221f884150bd0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-10-p2-22-r1",
+      "sequence": 22,
+      "title": "Bobni takrorlashga doir amaliy mashqlar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "f1",
+          "kind": "geometry",
+          "points": {
+            "A": [
+              0,
+              0
+            ],
+            "B": [
+              4,
+              0
+            ],
+            "C": [
+              5.6,
+              1.15
+            ],
+            "D": [
+              1.6,
+              1.15
+            ],
+            "A1": [
+              0,
+              4
+            ],
+            "B1": [
+              4,
+              4
+            ],
+            "C1": [
+              5.6,
+              5.15
+            ],
+            "D1": [
+              1.6,
+              5.15
+            ]
+          },
+          "polygons": [
+            [
+              "A",
+              "B",
+              "B1",
+              "A1"
+            ],
+            [
+              "B",
+              "C",
+              "C1",
+              "B1"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "segments": []
+        },
+        {
+          "id": "p153-fazoviy-diagonal",
+          "kind": "image",
+          "src": "geometriya-10/p153-fazoviy-diagonal.webp",
+          "width": 629,
+          "height": 496
+        },
+        {
+          "id": "p153-tom-chizmasi",
+          "kind": "image",
+          "src": "geometriya-10/p153-tom-chizmasi.webp",
+          "width": 568,
+          "height": 465
+        },
+        {
+          "id": "p153-uy-tomi",
+          "kind": "image",
+          "src": "geometriya-10/p153-uy-tomi.webp",
+          "width": 580,
+          "height": 425
+        },
+        {
+          "id": "p154-gildirak",
+          "kind": "image",
+          "src": "geometriya-10/p154-gildirak.webp",
+          "width": 409,
+          "height": 336
+        },
+        {
+          "id": "p154-ikki-ustun",
+          "kind": "image",
+          "src": "geometriya-10/p154-ikki-ustun.webp",
+          "width": 453,
+          "height": 373
+        },
+        {
+          "id": "p154-soyalar",
+          "kind": "image",
+          "src": "geometriya-10/p154-soyalar.webp",
+          "width": 428,
+          "height": 365
+        },
+        {
+          "id": "p155-tom-shakli",
+          "kind": "image",
+          "src": "geometriya-10/p155-tom-shakli.webp",
+          "width": 432,
+          "height": 405
+        },
+        {
+          "id": "p156-romb-va-tekislik",
+          "kind": "image",
+          "src": "geometriya-10/p156-romb-va-tekislik.webp",
+          "width": 440,
+          "height": 429
+        },
+        {
+          "id": "p156-ikki-yoqli-burchak",
+          "kind": "image",
+          "src": "geometriya-10/p156-ikki-yoqli-burchak.webp",
+          "width": 490,
+          "height": 354
+        },
+        {
+          "id": "p157-piramida",
+          "kind": "image",
+          "src": "geometriya-10/p157-piramida.webp",
+          "width": 432,
+          "height": 381
+        },
+        {
+          "id": "p157-uchburchak-balandliklari",
+          "kind": "image",
+          "src": "geometriya-10/p157-uchburchak-balandliklari.webp",
+          "width": 381,
+          "height": 480
+        },
+        {
+          "id": "p157-perpendikulyar-va-ogma",
+          "kind": "image",
+          "src": "geometriya-10/p157-perpendikulyar-va-ogma.webp",
+          "width": 442,
+          "height": 337
+        },
+        {
+          "id": "p157-fazoviy-tortburchak",
+          "kind": "image",
+          "src": "geometriya-10/p157-fazoviy-tortburchak.webp",
+          "width": 328,
+          "height": 256
+        },
+        {
+          "id": "p157-uchburchak-tekisligi",
+          "kind": "image",
+          "src": "geometriya-10/p157-uchburchak-tekisligi.webp",
+          "width": 429,
+          "height": 334
+        },
+        {
+          "id": "p158-kub-a",
+          "kind": "image",
+          "src": "geometriya-10/p158-kub-a.webp",
+          "width": 382,
+          "height": 385
+        },
+        {
+          "id": "p158-kub-b",
+          "kind": "image",
+          "src": "geometriya-10/p158-kub-b.webp",
+          "width": 311,
+          "height": 304
+        },
+        {
+          "id": "p158-kub-c",
+          "kind": "image",
+          "src": "geometriya-10/p158-kub-c.webp",
+          "width": 310,
+          "height": 306
+        },
+        {
+          "id": "p158-mediana-bissektrisa-balandlik",
+          "kind": "image",
+          "src": "geometriya-10/p158-mediana-bissektrisa-balandlik.webp",
+          "width": 400,
+          "height": 428
+        },
+        {
+          "id": "p158-tetraedr",
+          "kind": "image",
+          "src": "geometriya-10/p158-tetraedr.webp",
+          "width": 396,
+          "height": 323
+        },
+        {
+          "id": "p158-ogmalar",
+          "kind": "image",
+          "src": "geometriya-10/p158-ogmalar.webp",
+          "width": 507,
+          "height": 279
+        },
+        {
+          "id": "p158-tekislikka-tik",
+          "kind": "image",
+          "src": "geometriya-10/p158-tekislikka-tik.webp",
+          "width": 426,
+          "height": 305
+        },
+        {
+          "id": "p159-kub-va-kesim",
+          "kind": "image",
+          "src": "geometriya-10/p159-kub-va-kesim.webp",
+          "width": 498,
+          "height": 425
+        },
+        {
+          "id": "p159-teng-ogmalar",
+          "kind": "image",
+          "src": "geometriya-10/p159-teng-ogmalar.webp",
+          "width": 543,
+          "height": 358
+        },
+        {
+          "id": "p159-ogma-masofa",
+          "kind": "image",
+          "src": "geometriya-10/p159-ogma-masofa.webp",
+          "width": 543,
+          "height": 404
+        },
+        {
+          "id": "p160-tetraedr-burchagi",
+          "kind": "image",
+          "src": "geometriya-10/p160-tetraedr-burchagi.webp",
+          "width": 507,
+          "height": 603
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tekislikka tiklik",
+          "body": "Tekislikdagi kesishuvchi ikkita chiziqqa tik bo‘lgan chiziq tekislikka tik bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "ikki kesishuvchi to‘g‘ri chiziqqa"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Fazoviy diagonal",
+          "body": "To‘g‘ri burchakli parallelepipedning diagonalini $d=\\sqrt{a^2+b^2+c^2}$ formulasi bilan toping.",
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "uning diagonali uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Perpendikulyar va og‘ma",
+          "body": "Perpendikulyar va og‘ma orasidagi burchak $t$ bo‘lsa, perpendikulyar uzunligi og‘ma uzunligining $\\cos t$ ga ko‘paytmasidir.",
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "Perpendikulyar bilan og‘ma orasidagi"
+            }
+          ],
+          "figures": [
+            "p153-fazoviy-diagonal",
+            "p153-tom-chizmasi",
+            "p153-uy-tomi",
+            "p154-gildirak",
+            "p154-ikki-ustun",
+            "p154-soyalar",
+            "p155-tom-shakli",
+            "p156-romb-va-tekislik",
+            "p156-ikki-yoqli-burchak",
+            "p157-piramida",
+            "p157-uchburchak-balandliklari",
+            "p157-perpendikulyar-va-ogma",
+            "p157-fazoviy-tortburchak",
+            "p157-uchburchak-tekisligi",
+            "p158-kub-a",
+            "p158-kub-b",
+            "p158-kub-c",
+            "p158-mediana-bissektrisa-balandlik",
+            "p158-tetraedr",
+            "p158-ogmalar",
+            "p158-tekislikka-tik",
+            "p159-kub-va-kesim",
+            "p159-teng-ogmalar",
+            "p159-ogma-masofa",
+            "p160-tetraedr-burchagi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "7ef3fad2df2ed13903c16fd019d676173b33aa21688b7689d7007d7272dd4cbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Diagonal kesim",
+          "problem": "To‘g‘ri burchakli parallelepiped asosining tomonlari $7$ va $24$ cm, balandligi $8$ cm. Diagonal kesim yuzini toping.",
+          "answer": "$200$ cm²",
+          "steps": [
+            "Asos diagonali $\\sqrt{7^2+24^2}=25$ cm.",
+            "Kesimning tomonlari $25$ va $8$ cm, shuning uchun yuzi $200$ cm²."
+          ],
+          "figure": "f1",
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "diagonal kesimining yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nisbat va proyeksiyalar",
+          "problem": "Bir nuqtadan tekislikka tushirilgan ikki og‘maning nisbati $1:2$, proyeksiyalari $1$ va $7$. Og‘malar uzunligini toping.",
+          "answer": "$4$ va $8$",
+          "steps": [
+            "Og‘malar $x$ va $2x$ bo‘lsin.",
+            "Balandlik kvadrati ikkala uchburchakda teng: $x^2-1=4x^2-49$.",
+            "$3x^2=48$, demak $x=4$ va $2x=8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "og‘malarning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "7ef3fad2df2ed13903c16fd019d676173b33aa21688b7689d7007d7272dd4cbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-10-p2-22-r1:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli parallelepipedning o‘lchamlari $1,2,2$. Fazoviy diagonalni toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $d=\\sqrt{1+4+4}=3$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$d=\\sqrt{1+4+4}=3$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "uning diagonali uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-22-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ikki turli chiziq bitta tekislikka perpendikulyar. Ular qanday joylashgan?",
+          "options": [
+            {
+              "label": "Kesishadi",
+              "id": "o1"
+            },
+            {
+              "label": "Ayqash",
+              "id": "o2"
+            },
+            {
+              "label": "Parallel",
+              "id": "o3"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir tekislikka tik chiziqlarning yo‘nalishi bir xil.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Bir tekislikka tik chiziqlarning yo‘nalishi bir xil."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 156,
+              "quote": "Qaysi mulohaza to‘g‘ri"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                156
+              ],
+              "page_text_sha256": [
+                "f6a2c03a28e21065958a5fea819c17c2cf5da4b2597e384dda593dfe6e9bccd7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-22-r1:q3",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli parallelepiped o‘lchamlari $2,3,6$. Fazoviy diagonalni toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $d=\\sqrt{4+9+36}=7$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$d=\\sqrt{4+9+36}=7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "uning diagonali uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-22-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli parallelepiped o‘lchamlari $6,6,7$. Fazoviy diagonalni toping.",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $d=\\sqrt{36+36+49}=11$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "$d=\\sqrt{36+36+49}=11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "uning diagonali uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-22-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘g‘ri burchakli parallelepiped o‘lchamlari $10,22,16$ cm. To‘la sirt yuzi necha kvadrat santimetr?",
+          "figure": "f1",
+          "answer": {
+            "type": "number",
+            "value": "1464"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har biridan ikkitadan bor: $2(220+352+160)=1464$ cm².",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Uch xil yoq yuzlari $220,352,160$ cm².",
+            "Har biridan ikkitadan bor: $2(220+352+160)=1464$ cm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 152,
+              "quote": "to‘la sirti yuzini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                152
+              ],
+              "page_text_sha256": [
+                "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-22-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Og‘ma bilan tekislikka tik perpendikulyar orasidagi burchak $60^\\circ$. Perpendikulyar uzunligi $20$. Og‘ma uzunligi qancha?",
+          "answer": {
+            "type": "number",
+            "value": "40"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Og‘ma $20/(1/2)=40$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Perpendikulyar og‘maning $\\cos60^\\circ$ qismiga teng.",
+            "Og‘ma $20/(1/2)=40$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "Og‘maning uzunligini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "7ef3fad2df2ed13903c16fd019d676173b33aa21688b7689d7007d7272dd4cbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-10-p2-22-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$ABC$ uchburchak $B$ da to‘g‘ri burchakli, $AB=3$ va $BC=4$. $b$ chiziq $B$ dan o‘tib, uchburchak tekisligiga tik. $b$ va $AC$ orasidagi masofani toping.",
+          "answer": {
+            "type": "number",
+            "value": "12/5"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $AC=5$, demak balandlik $AB\\cdot BC/AC=12/5$.",
+            "incorrect": "Berilgan qiymatlardan foydalanib hisobni qadam-baqadam bajaring."
+          },
+          "solution": [
+            "Umumiy perpendikulyar $B$ dan $AC$ ga tushirilgan balandlikdir.",
+            "$AC=5$, demak balandlik $AB\\cdot BC/AC=12/5$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 153,
+              "quote": "orasidagi masofani toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g10-p2",
+              "file_name": "geometriya-10-sinf-infoedu.pdf",
+              "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+              "pdf_pages": [
+                153
+              ],
+              "page_text_sha256": [
+                "7ef3fad2df2ed13903c16fd019d676173b33aa21688b7689d7007d7272dd4cbe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g10-p2",
+          "file_name": "geometriya-10-sinf-infoedu.pdf",
+          "sha256": "8fe8ac8c15139d180c487ea60a97c2e60bfe896ab5b0fd582f7ec5c0c3208d65",
+          "pdf_pages": [
+            152,
+            153,
+            156
+          ],
+          "page_text_sha256": [
+            "1e0d1e793bd73257d672774242e2993376201c9f7690a80d09fc03a1d9dd63d2",
+            "7ef3fad2df2ed13903c16fd019d676173b33aa21688b7689d7007d7272dd4cbe",
+            "f6a2c03a28e21065958a5fea819c17c2cf5da4b2597e384dda593dfe6e9bccd7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

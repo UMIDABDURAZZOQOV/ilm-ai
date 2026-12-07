@@ -1,0 +1,2997 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "math-uz-g1-p4",
+  "chapter": {
+    "id": "math-1-p4-ch02",
+    "order": 2,
+    "title": "Ko‘pburchaklar, perimetr va burchak"
+  },
+  "lessons": [
+    {
+      "key": "math-1-p4-05-r2",
+      "sequence": 5,
+      "title": "Ko‘pburchak",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p013-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p013-1-b.webp",
+          "width": 820,
+          "height": 239
+        },
+        {
+          "id": "p013-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p013-2.webp",
+          "width": 690,
+          "height": 223
+        },
+        {
+          "id": "p013-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p013-3.webp",
+          "width": 907,
+          "height": 212
+        },
+        {
+          "id": "p014-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p014-1-b.webp",
+          "width": 199,
+          "height": 159
+        },
+        {
+          "id": "p014-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p014-2.webp",
+          "width": 979,
+          "height": 201
+        },
+        {
+          "id": "p014-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p014-3.webp",
+          "width": 990,
+          "height": 329
+        },
+        {
+          "id": "p014-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p014-4.webp",
+          "width": 556,
+          "height": 173
+        }
+      ],
+      "cards": [
+        {
+          "title": "Ochiq va yopiq siniq chiziq",
+          "body": "Siniq chiziqning boshi va oxiri tutashmasa — **ochiq**, tutashsa — **yopiq** siniq chiziq.\n\nYopiq siniq chiziq bilan chegaralangan shakl — **ko‘pburchak**.",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Yopiq siniq chiziqlarni havorang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "aa8a639b431c58b0d567062450c0fadb342e9d068f03d9726aee7ccc4a480003"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p013-1",
+            "p013-3",
+            "p013-2"
+          ]
+        },
+        {
+          "title": "Ko‘pburchakning nomi",
+          "body": "Ko‘pburchakning nomi uchlari soniga bog‘liq:\n\n3 ta uchi — **uchburchak**, 4 ta uchi — **to‘rtburchak**, 5 ta uchi — **beshburchak**.\n\nKo‘pburchakda uchlar soni tomonlar soniga teng.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Ko‘pburchakning nomi uchlarining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "611200f32039fc7f6277aac88006788d267e304b5e64977b530a87319249a3b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p014-1",
+            "p014-2",
+            "p014-4"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki bo‘g‘in",
+          "problem": "Siniq chiziqda ikkita bo‘g‘in bor. Birinchi bo‘g‘in 45 cm, ikkinchisi 12 cm kaltaroq. Butun siniq chiziqning uzunligi qancha?",
+          "steps": [
+            "Ikkinchi bo‘g‘in: $45 - 12 = 33$ cm.",
+            "Uzunlik: $45 + 33 = 78$ cm."
+          ],
+          "answer": "78 cm",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Siniq chiziqda ikkita bo‘g‘in mavjud"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "aa8a639b431c58b0d567062450c0fadb342e9d068f03d9726aee7ccc4a480003"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-05-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uchta pushti silindr birga 30 ga teng. Bitta silindr nechaga teng?",
+          "figure": "p013-1",
+          "answer": {
+            "type": "number",
+            "value": "10"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 + 10 + 10 = 30$.",
+            "incorrect": "Yana bir bor qarang: $10 + 10 + 10 = 30$."
+          },
+          "solution": [
+            "$10 + 10 + 10 = 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Hayvonlarga ikkita bir xil qo‘ra qurilgan edi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "aa8a639b431c58b0d567062450c0fadb342e9d068f03d9726aee7ccc4a480003"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-05-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Silindr 10 ga teng. Silindr + kub + silindr = 22. Kub nechaga teng?",
+          "figure": "p013-1",
+          "answer": {
+            "type": "number",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22 - 20 = 2$.",
+            "incorrect": "Yana bir bor qarang: $10 + 10 = 20$."
+          },
+          "solution": [
+            "$10 + 10 = 20$.",
+            "$22 - 20 = 2$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Hayvonlarga ikkita bir xil qo‘ra qurilgan edi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "aa8a639b431c58b0d567062450c0fadb342e9d068f03d9726aee7ccc4a480003"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-05-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Silindr = 10, kub = 2. Silindr + kub + kub = ?",
+          "figure": "p013-1",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 + 2 + 2 = 14$.",
+            "incorrect": "Yana bir bor qarang: $10 + 2 + 2 = 14$."
+          },
+          "solution": [
+            "$10 + 2 + 2 = 14$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Hayvonlarga ikkita bir xil qo‘ra qurilgan edi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "aa8a639b431c58b0d567062450c0fadb342e9d068f03d9726aee7ccc4a480003"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-05-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Oltiburchakning nechta uchi bor?",
+          "figure": "p014-2",
+          "answer": {
+            "type": "number",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olti — 6 ta uch va 6 ta tomon.",
+            "incorrect": "Yana bir bor qarang: Olti — 6 ta uch va 6 ta tomon."
+          },
+          "solution": [
+            "Olti — 6 ta uch va 6 ta tomon."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Hisoblang va yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "611200f32039fc7f6277aac88006788d267e304b5e64977b530a87319249a3b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-05-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Oltiburchak bo‘ylab: $8 + 3 = 11$, keyin $\\square - 4$. Natija nechaga teng?",
+          "figure": "p014-3",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $11 - 4 = 7$.",
+            "incorrect": "Yana bir bor qarang: $11 - 4 = 7$."
+          },
+          "solution": [
+            "$11 - 4 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Ko‘pburchak tomonlari bo‘ylab harakatlanib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "611200f32039fc7f6277aac88006788d267e304b5e64977b530a87319249a3b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-05-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yulduz bo‘ylab: $43 + 16 = 59$, keyin $\\square - 21$. Natija nechaga teng?",
+          "figure": "p014-3",
+          "answer": {
+            "type": "number",
+            "value": "38"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $59 - 21 = 38$.",
+            "incorrect": "Yana bir bor qarang: $59 - 21 = 38$."
+          },
+          "solution": [
+            "$59 - 21 = 38$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Ko‘pburchak tomonlari bo‘ylab harakatlanib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "611200f32039fc7f6277aac88006788d267e304b5e64977b530a87319249a3b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-05-r2:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Uchburchakning nechta tomoni bor?",
+          "figure": "p014-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4"
+            },
+            {
+              "id": "o2",
+              "label": "3"
+            },
+            {
+              "id": "o3",
+              "label": "5"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchburchakning 3 ta uchi va 3 ta tomoni bor.",
+            "incorrect": "Yana bir bor qarang: Uchburchakning 3 ta uchi va 3 ta tomoni bor."
+          },
+          "solution": [
+            "Uchburchakning 3 ta uchi va 3 ta tomoni bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Ko‘pburchakning nomi uchlarining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "611200f32039fc7f6277aac88006788d267e304b5e64977b530a87319249a3b8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            13,
+            14
+          ],
+          "page_text_sha256": [
+            "aa8a639b431c58b0d567062450c0fadb342e9d068f03d9726aee7ccc4a480003",
+            "611200f32039fc7f6277aac88006788d267e304b5e64977b530a87319249a3b8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-06-r2",
+      "sequence": 6,
+      "title": "Ko‘pburchakning perimetri",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p015-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p015-1-b.webp",
+          "width": 818,
+          "height": 234
+        },
+        {
+          "id": "p015-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p015-2.webp",
+          "width": 923,
+          "height": 140
+        },
+        {
+          "id": "p015-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p015-3.webp",
+          "width": 923,
+          "height": 279
+        },
+        {
+          "id": "p015-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p015-4.webp",
+          "width": 896,
+          "height": 117
+        },
+        {
+          "id": "p016-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p016-1.webp",
+          "width": 918,
+          "height": 190
+        },
+        {
+          "id": "p016-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p016-2.webp",
+          "width": 945,
+          "height": 223
+        },
+        {
+          "id": "p016-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p016-3.webp",
+          "width": 423,
+          "height": 318
+        },
+        {
+          "id": "p016-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p016-4.webp",
+          "width": 384,
+          "height": 179
+        }
+      ],
+      "cards": [
+        {
+          "title": "Muntazam ko‘pburchak",
+          "body": "**Muntazam** ko‘pburchakning hamma tomonlari teng.\n\nKvadrat — muntazam to‘rtburchak, teng tomonli uchburchak — muntazam uchburchak.",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Muntazam ko‘pburchaklarning hamma"
+            }
+          ],
+          "figures": [
+            "p015-1",
+            "p015-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "97a041b4229e0ff55432e552ce1b0dff24ec42e4caac89e5a1eab7de785e7596"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Perimetr",
+          "body": "Ko‘pburchakning barcha tomonlari uzunliklari yig‘indisi **perimetr** deyiladi.\n\nMasalan, tomonlari 10 dm, 10 dm va 11 dm bo‘lgan uchburchakning perimetri: $10 + 10 + 11 = 31$ dm.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "yig‘indisi perimetr deyiladi"
+            }
+          ],
+          "figures": [
+            "p016-1",
+            "p016-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "3e1c84c09cd7d15fcad9ccb8e878ac912e8d6f035b8b1d617e1ac3d6e1be465d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qo‘g‘irchoq uyi",
+          "problem": "Qo‘g‘irchoq uyining tomonlari 10 dm, 10 dm va 11 dm. Uning perimetrini toping.",
+          "steps": [
+            "Hamma tomonlarni qo‘shamiz.",
+            "$10 + 10 = 20$, $20 + 11 = 31$."
+          ],
+          "answer": "31 dm",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Qo'g'irchoq uyining"
+            }
+          ],
+          "figure": "p016-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "3e1c84c09cd7d15fcad9ccb8e878ac912e8d6f035b8b1d617e1ac3d6e1be465d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-06-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi shakl ortiqcha: trapetsiya, romb, beshburchak, uchburchak, kvadrat, doira?",
+          "figure": "p015-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Doira"
+            },
+            {
+              "id": "o2",
+              "label": "Kvadrat"
+            },
+            {
+              "id": "o3",
+              "label": "Romb"
+            },
+            {
+              "id": "o4",
+              "label": "Uchburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolganlari ko‘pburchak, doira esa ko‘pburchak emas — uning uchlari yo‘q.",
+            "incorrect": "Yana bir bor qarang: Qolganlari ko‘pburchak, doira esa ko‘pburchak emas — uning uchlari yo‘q."
+          },
+          "solution": [
+            "Qolganlari ko‘pburchak, doira esa ko‘pburchak emas — uning uchlari yo‘q."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Shakllarni ayting. Ortiqcha shaklni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "97a041b4229e0ff55432e552ce1b0dff24ec42e4caac89e5a1eab7de785e7596"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-06-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$30\\text{ cm} = \\square\\text{ dm}$",
+          "figure": "p015-4",
+          "answer": {
+            "type": "number",
+            "value": "3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10\\text{ cm} = 1\\text{ dm}$, demak $30\\text{ cm} = 3\\text{ dm}$.",
+            "incorrect": "Yana bir bor qarang: $10\\text{ cm} = 1\\text{ dm}$, demak $30\\text{ cm} = 3\\text{ dm}$."
+          },
+          "solution": [
+            "$10\\text{ cm} = 1\\text{ dm}$, demak $30\\text{ cm} = 3\\text{ dm}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Detsimetrlarda ifodalang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "97a041b4229e0ff55432e552ce1b0dff24ec42e4caac89e5a1eab7de785e7596"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-06-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$90\\text{ cm} = \\square\\text{ dm}$",
+          "figure": "p015-4",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 9 ta o‘n santimetr — 9 dm.",
+            "incorrect": "Yana bir bor qarang: 9 ta o‘n santimetr — 9 dm."
+          },
+          "solution": [
+            "9 ta o‘n santimetr — 9 dm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Detsimetrlarda ifodalang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "97a041b4229e0ff55432e552ce1b0dff24ec42e4caac89e5a1eab7de785e7596"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-06-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$79 - \\square = 31$",
+          "figure": "p016-2",
+          "answer": {
+            "type": "number",
+            "value": "48"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $79 - 31 = 48$.",
+            "incorrect": "Yana bir bor qarang: $79 - 31 = 48$."
+          },
+          "solution": [
+            "$79 - 31 = 48$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Javoblarni o'sish tartibida qo'ying"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "3e1c84c09cd7d15fcad9ccb8e878ac912e8d6f035b8b1d617e1ac3d6e1be465d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-06-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$22 + \\square = 67$",
+          "figure": "p016-2",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $67 - 22 = 45$.",
+            "incorrect": "Yana bir bor qarang: $67 - 22 = 45$."
+          },
+          "solution": [
+            "$67 - 22 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Javoblarni o'sish tartibida qo'ying"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "3e1c84c09cd7d15fcad9ccb8e878ac912e8d6f035b8b1d617e1ac3d6e1be465d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-06-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qutiga 8 ta qo‘g‘irchoq 2 qator, har qatorda 4 tadan joylashadi. Har biri tomoni 20 cm li kvadratni egallasa, quti o‘lchamlari qanday?",
+          "figure": "p016-4",
+          "options": [
+            {
+              "id": "o1",
+              "label": "40 cm va 40 cm"
+            },
+            {
+              "id": "o2",
+              "label": "80 cm va 40 cm"
+            },
+            {
+              "id": "o3",
+              "label": "160 cm va 20 cm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eni: 2 ta kvadrat — $20 + 20 = 40$ cm.",
+            "incorrect": "Yana bir bor qarang: Uzunligi: 4 ta kvadrat — $20 + 20 + 20 + 20 = 80$ cm."
+          },
+          "solution": [
+            "Uzunligi: 4 ta kvadrat — $20 + 20 + 20 + 20 = 80$ cm.",
+            "Eni: 2 ta kvadrat — $20 + 20 = 40$ cm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Qo'g'irchoq qutining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "3e1c84c09cd7d15fcad9ccb8e878ac912e8d6f035b8b1d617e1ac3d6e1be465d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            15,
+            16
+          ],
+          "page_text_sha256": [
+            "97a041b4229e0ff55432e552ce1b0dff24ec42e4caac89e5a1eab7de785e7596",
+            "3e1c84c09cd7d15fcad9ccb8e878ac912e8d6f035b8b1d617e1ac3d6e1be465d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-07-r2",
+      "sequence": 7,
+      "title": "Ko‘pburchakning perimetri: masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p017-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p017-1-b.webp",
+          "width": 818,
+          "height": 234
+        },
+        {
+          "id": "p017-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p017-2.webp",
+          "width": 834,
+          "height": 251
+        },
+        {
+          "id": "p017-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p017-3.webp",
+          "width": 451,
+          "height": 351
+        },
+        {
+          "id": "p017-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p017-4.webp",
+          "width": 428,
+          "height": 312
+        },
+        {
+          "id": "p018-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p018-1.webp",
+          "width": 940,
+          "height": 278
+        },
+        {
+          "id": "p018-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p018-2.webp",
+          "width": 918,
+          "height": 445
+        },
+        {
+          "id": "p018-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p018-3.webp",
+          "width": 162,
+          "height": 101
+        }
+      ],
+      "cards": [
+        {
+          "title": "P harfi",
+          "body": "Perimetr **P** harfi bilan belgilanadi.\n\nMuntazam ko‘pburchakda bir tomonni tomonlar soniga qadar qayta-qayta qo‘shamiz: tomoni 2 cm li oltiburchakda $P = 2 + 2 + 2 + 2 + 2 + 2 = 12$ cm.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Perimetr P harfi bilan belgilanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "ad415a66c0b8daddcc3e144a1d0e36cdad9a1133cdd12a7bd6509c1ba5f29101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p017-1",
+            "p017-2",
+            "p018-3"
+          ]
+        },
+        {
+          "title": "Noma’lum tomon",
+          "body": "Perimetr va boshqa tomonlar ma’lum bo‘lsa, noma’lum tomonni ayirish bilan topamiz.\n\n$P = 12$ cm, tomonlar 5 cm va 3 cm: uchinchi tomon $12 - 5 - 3 = 4$ cm.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Uchburchakning"
+            }
+          ],
+          "figures": [
+            "p017-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "ad415a66c0b8daddcc3e144a1d0e36cdad9a1133cdd12a7bd6509c1ba5f29101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Stol chetiga tasma",
+          "problem": "Stolning chetlari: 14 dm, 2 dm, 1 dm, 2 dm, 12 dm, 2 dm, 1 dm, 2 dm. Tasma qanday uzunlikda bo‘lishi kerak?",
+          "steps": [
+            "Uzun tomonlar: $14 + 12 = 26$.",
+            "Kichik bo‘laklar: $2 + 1 + 2 + 2 + 1 + 2 = 10$.",
+            "$26 + 10 = 36$."
+          ],
+          "answer": "36 dm",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Qo‘g‘irchoqlar ko'rgazmasi uchun mo'ljallangan stol"
+            }
+          ],
+          "figure": "p018-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "b9fbcc93f7756efcb51a70214ed87ce79f8a45f6f405aa07186d0b21039090e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-07-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Muntazam beshburchakning tomoni 5 cm. Perimetri necha santimetr?",
+          "figure": "p017-2",
+          "answer": {
+            "type": "number",
+            "value": "25"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 + 5 + 5 + 5 + 5 = 25$.",
+            "incorrect": "Yana bir bor qarang: $5 + 5 + 5 + 5 + 5 = 25$."
+          },
+          "solution": [
+            "$5 + 5 + 5 + 5 + 5 = 25$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "ko'pburchaklarning perimetrlarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "ad415a66c0b8daddcc3e144a1d0e36cdad9a1133cdd12a7bd6509c1ba5f29101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-07-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Tomoni 3 cm li teng tomonli uchburchakning perimetri?",
+          "figure": "p017-2",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 + 3 + 3 = 9$.",
+            "incorrect": "Yana bir bor qarang: $3 + 3 + 3 = 9$."
+          },
+          "solution": [
+            "$3 + 3 + 3 = 9$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "ko'pburchaklarning perimetrlarini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "ad415a66c0b8daddcc3e144a1d0e36cdad9a1133cdd12a7bd6509c1ba5f29101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-07-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Yulduzning 10 ta tomoni bor, har biri 3 cm. Yulduzning perimetri?",
+          "figure": "p017-3",
+          "answer": {
+            "type": "number",
+            "value": "30"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 10 marta 3 ni qo‘shamiz: 3, 6, 9, …, 30.",
+            "incorrect": "Yana bir bor qarang: 10 marta 3 ni qo‘shamiz: 3, 6, 9, …, 30."
+          },
+          "solution": [
+            "10 marta 3 ni qo‘shamiz: 3, 6, 9, …, 30."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Yulduzning perimetrini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "ad415a66c0b8daddcc3e144a1d0e36cdad9a1133cdd12a7bd6509c1ba5f29101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-07-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchakda $P = 12$ cm, ikki tomoni 5 cm va 3 cm. Uchinchi tomon?",
+          "figure": "p017-4",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $12 - 8 = 4$.",
+            "incorrect": "Yana bir bor qarang: $5 + 3 = 8$."
+          },
+          "solution": [
+            "$5 + 3 = 8$.",
+            "$12 - 8 = 4$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Uchburchakning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "ad415a66c0b8daddcc3e144a1d0e36cdad9a1133cdd12a7bd6509c1ba5f29101"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-07-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "$22 + (34 + 33) = ?$",
+          "figure": "p018-1",
+          "answer": {
+            "type": "number",
+            "value": "89"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22 + 67 = 89$.",
+            "incorrect": "Yana bir bor qarang: $34 + 33 = 67$."
+          },
+          "solution": [
+            "$34 + 33 = 67$.",
+            "$22 + 67 = 89$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Misollarni yeching va javoblarini kamayish tartibida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "b9fbcc93f7756efcb51a70214ed87ce79f8a45f6f405aa07186d0b21039090e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-07-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Javoblarni kamayish tartibida qo‘ying: P 89, A 72, P 70, Y 65, E 55, «–» 54, M 52, A 41, SH 38, E 34. Qanday so‘z chiqdi?",
+          "figure": "p018-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "PAPYE-MASHE"
+            },
+            {
+              "id": "o2",
+              "label": "PAPYE-SHEMA"
+            },
+            {
+              "id": "o3",
+              "label": "MASHE-PAPYE"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 89 P, 72 A, 70 P, 65 Y, 55 E, 54 –, 52 M, 41 A, 38 SH, 34 E.",
+            "incorrect": "Yana bir bor qarang: 89 P, 72 A, 70 P, 65 Y, 55 E, 54 –, 52 M, 41 A, 38 SH, 34 E."
+          },
+          "solution": [
+            "89 P, 72 A, 70 P, 65 Y, 55 E, 54 –, 52 M, 41 A, 38 SH, 34 E."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Misollarni yeching va javoblarini kamayish tartibida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "b9fbcc93f7756efcb51a70214ed87ce79f8a45f6f405aa07186d0b21039090e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            17,
+            18
+          ],
+          "page_text_sha256": [
+            "ad415a66c0b8daddcc3e144a1d0e36cdad9a1133cdd12a7bd6509c1ba5f29101",
+            "b9fbcc93f7756efcb51a70214ed87ce79f8a45f6f405aa07186d0b21039090e4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-08-r2",
+      "sequence": 8,
+      "title": "To‘g‘ri to‘rtburchak va kvadrat",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p019-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p019-1-b.webp",
+          "width": 832,
+          "height": 229
+        },
+        {
+          "id": "p019-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p019-2.webp",
+          "width": 940,
+          "height": 356
+        },
+        {
+          "id": "p019-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p019-3.webp",
+          "width": 934,
+          "height": 401
+        },
+        {
+          "id": "p020-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p020-1.webp",
+          "width": 906,
+          "height": 250
+        },
+        {
+          "id": "p020-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p020-2.webp",
+          "width": 907,
+          "height": 323
+        },
+        {
+          "id": "p020-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p020-3.webp",
+          "width": 690,
+          "height": 257
+        }
+      ],
+      "cards": [
+        {
+          "title": "Tomonlari",
+          "body": "**Kvadrat**ning barcha tomonlari teng.\n\n**To‘g‘ri to‘rtburchak**ning qarama-qarshi tomonlari teng.",
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "qarama-qarshi tomonlari teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "76857082a9f0310c43af8abd9ec3a84701dc078e4dbd8244008cda5644bb842e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p019-1",
+            "p020-1"
+          ]
+        },
+        {
+          "title": "Perimetrni hisoblash",
+          "body": "Kvadrat: bir tomonni 4 marta qo‘shamiz. Tomoni 12 dm: $12 + 12 + 12 + 12 = 48$ dm.\n\nTo‘g‘ri to‘rtburchak: ikki uzun va ikki qisqa tomon. 20 dm va 4 dm: $20 + 4 + 20 + 4 = 48$ dm.",
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Jadvaldagi bo‘shliqlarni toldiring"
+            }
+          ],
+          "figures": [
+            "p019-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "76857082a9f0310c43af8abd9ec3a84701dc078e4dbd8244008cda5644bb842e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki gilam",
+          "problem": "To‘g‘ri to‘rtburchak gilamning tomonlari 22 dm va 12 dm. Kvadrat gilamning tomoni uning kichik tomoniga teng. Ikkala gilamning perimetri qancha?",
+          "steps": [
+            "To‘g‘ri to‘rtburchak: $22 + 12 + 22 + 12 = 68$ dm.",
+            "Kvadrat tomoni 12 dm: $12 + 12 + 12 + 12 = 48$ dm."
+          ],
+          "answer": "68 dm va 48 dm",
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Gilamlar perimetrini toping"
+            }
+          ],
+          "figure": "p019-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "76857082a9f0310c43af8abd9ec3a84701dc078e4dbd8244008cda5644bb842e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-08-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Kvadratning tomoni 5 dm. Perimetri?",
+          "figure": "p019-3",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $5 + 5 + 5 + 5 = 20$.",
+            "incorrect": "Yana bir bor qarang: $5 + 5 + 5 + 5 = 20$."
+          },
+          "solution": [
+            "$5 + 5 + 5 + 5 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Jadvaldagi bo‘shliqlarni toldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "76857082a9f0310c43af8abd9ec3a84701dc078e4dbd8244008cda5644bb842e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-08-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning tomonlari 8 dm va 2 dm. Perimetri?",
+          "figure": "p019-3",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $8 + 2 + 8 + 2 = 20$.",
+            "incorrect": "Yana bir bor qarang: $8 + 2 + 8 + 2 = 20$."
+          },
+          "solution": [
+            "$8 + 2 + 8 + 2 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Jadvaldagi bo‘shliqlarni toldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "76857082a9f0310c43af8abd9ec3a84701dc078e4dbd8244008cda5644bb842e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-08-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchak gilam: 22 dm va 12 dm. Perimetri?",
+          "figure": "p019-2",
+          "answer": {
+            "type": "number",
+            "value": "68"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $34 + 34 = 68$.",
+            "incorrect": "Yana bir bor qarang: $22 + 12 = 34$."
+          },
+          "solution": [
+            "$22 + 12 = 34$.",
+            "$34 + 34 = 68$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Gilamlar perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "76857082a9f0310c43af8abd9ec3a84701dc078e4dbd8244008cda5644bb842e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-08-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Teng tomonli uchburchak (3, 3, 3 cm), kvadrat (3 cm) va uchburchak (3, 3, 1 cm). Qaysi shakl ortiqcha?",
+          "figure": "p020-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kvadrat"
+            },
+            {
+              "id": "o2",
+              "label": "Teng tomonli uchburchak"
+            },
+            {
+              "id": "o3",
+              "label": "3, 3 va 1 cm li uchburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 3, 3, 1 cm li uchburchakning tomonlari teng emas.",
+            "incorrect": "Yana bir bor qarang: Qolgan ikkitasining hamma tomonlari 3 cm."
+          },
+          "solution": [
+            "Qolgan ikkitasining hamma tomonlari 3 cm.",
+            "3, 3, 1 cm li uchburchakning tomonlari teng emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Qaysi shakl ortiqcha? Tanlovingizni tushuntiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "c88ea7ac8819f00cf72056e5b3a0bd1638188262d2c30aadacd577e93f93a4e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-08-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ortiqcha uchburchakning tomonlari 3 cm, 3 cm va 1 cm. Perimetri?",
+          "figure": "p020-2",
+          "answer": {
+            "type": "number",
+            "value": "7"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3 + 3 + 1 = 7$.",
+            "incorrect": "Yana bir bor qarang: $3 + 3 + 1 = 7$."
+          },
+          "solution": [
+            "$3 + 3 + 1 = 7$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Ortiqcha shaklning perimetrini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "c88ea7ac8819f00cf72056e5b3a0bd1638188262d2c30aadacd577e93f93a4e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-08-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchak $P = 6$ cm, kvadrat $P = 8$ cm, beshburchak $P = 10$ cm (har tomoni 2 cm). Keyingi shakl — oltiburchak. Uning perimetri?",
+          "figure": "p020-3",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $10 + 2 = 12$.",
+            "incorrect": "Yana bir bor qarang: Har safar bitta tomon (2 cm) qo‘shiladi."
+          },
+          "solution": [
+            "Har safar bitta tomon (2 cm) qo‘shiladi.",
+            "$10 + 2 = 12$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "keyingi shakl qanday bo'lishi kerak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "c88ea7ac8819f00cf72056e5b3a0bd1638188262d2c30aadacd577e93f93a4e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            19,
+            20
+          ],
+          "page_text_sha256": [
+            "76857082a9f0310c43af8abd9ec3a84701dc078e4dbd8244008cda5644bb842e",
+            "c88ea7ac8819f00cf72056e5b3a0bd1638188262d2c30aadacd577e93f93a4e9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-09-r2",
+      "sequence": 9,
+      "title": "To‘g‘ri to‘rtburchak va kvadrat: masalalar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p021-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p021-1-b.webp",
+          "width": 816,
+          "height": 234
+        },
+        {
+          "id": "p021-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p021-2.webp",
+          "width": 912,
+          "height": 140
+        },
+        {
+          "id": "p021-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p021-3.webp",
+          "width": 934,
+          "height": 287
+        },
+        {
+          "id": "p021-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p021-4.webp",
+          "width": 512,
+          "height": 228
+        },
+        {
+          "id": "p022-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p022-1.webp",
+          "width": 617,
+          "height": 206
+        },
+        {
+          "id": "p022-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p022-2.webp",
+          "width": 934,
+          "height": 279
+        },
+        {
+          "id": "p022-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p022-3.webp",
+          "width": 923,
+          "height": 273
+        }
+      ],
+      "cards": [
+        {
+          "title": "Hayotdagi to‘rtburchaklar",
+          "body": "Bozor maydoni, gilam, xalta, quticha — to‘g‘ri to‘rtburchak yoki kvadrat shaklida bo‘lishi mumkin.\n\nPerimetr — shaklning chegarasi bo‘ylab yurgandagi butun yo‘l.",
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Xaritada bozor maydoni"
+            }
+          ],
+          "figures": [
+            "p021-1",
+            "p021-2"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "ee9275b73d638fd6cad2e67204d6148c195fed048f5b763d4647e4ba4345fe6c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sig‘adimi?",
+          "body": "Kvadrat quticha to‘g‘ri to‘rtburchak xaltaga sig‘ishi uchun uning tomoni xaltaning **kichik** tomonidan katta bo‘lmasligi kerak.\n\nQuticha 18 cm, xalta 20 cm va 30 cm: $18 < 20$ — sig‘adi.",
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Quticha xaltaga sig‘adimi"
+            }
+          ],
+          "figures": [
+            "p022-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "323ffd47f5bd1ed25bbf81effd82e3fa6e415411c05cad599b75764823207b76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sovg‘alar",
+          "problem": "Sayyohlar bozordan 6 ta, 8 ta, 4 ta va 9 ta sovg‘a sotib olishdi. Hammasi bo‘lib nechta sovg‘a?",
+          "steps": [
+            "$6 + 8 = 14$.",
+            "$14 + 4 = 18$.",
+            "$18 + 9 = 27$."
+          ],
+          "answer": "27 ta",
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Sayyohlar Samarqand shahrining bozorini"
+            }
+          ],
+          "figure": "p021-3",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "ee9275b73d638fd6cad2e67204d6148c195fed048f5b763d4647e4ba4345fe6c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-09-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "To‘g‘ri to‘rtburchakning tomonlari 7 cm va 3 cm. Perimetri?",
+          "figure": "p021-4",
+          "answer": {
+            "type": "number",
+            "value": "20"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7 + 3 + 7 + 3 = 20$.",
+            "incorrect": "Yana bir bor qarang: $7 + 3 + 7 + 3 = 20$."
+          },
+          "solution": [
+            "$7 + 3 + 7 + 3 = 20$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "kvadratning tomonlari to‘g‘ri to'rtburchakning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "ee9275b73d638fd6cad2e67204d6148c195fed048f5b763d4647e4ba4345fe6c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-09-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Qonuniyat: 1, 2, 4, 7, … (har safar 1, 2, 3 ga ortadi). Keyingi son?",
+          "figure": "p021-1",
+          "answer": {
+            "type": "number",
+            "value": "11"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Endi 4 ga ortadi: $7 + 4 = 11$.",
+            "incorrect": "Yana bir bor qarang: Endi 4 ga ortadi: $7 + 4 = 11$."
+          },
+          "solution": [
+            "Endi 4 ga ortadi: $7 + 4 = 11$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "kvadratning tomonlari to‘g‘ri to'rtburchakning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "ee9275b73d638fd6cad2e67204d6148c195fed048f5b763d4647e4ba4345fe6c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-09-r2:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Xalta 20 cm va 30 cm, kvadrat quticha tomoni 18 cm. Quticha xaltaga sig‘adimi?",
+          "figure": "p022-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ha, sig‘adi"
+            },
+            {
+              "id": "o2",
+              "label": "Yo‘q, sig‘maydi"
+            },
+            {
+              "id": "o3",
+              "label": "Faqat yotqizilsa sig‘adi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18 < 20$ va $18 < 30$.",
+            "incorrect": "Yana bir bor qarang: $18 < 20$ va $18 < 30$."
+          },
+          "solution": [
+            "$18 < 20$ va $18 < 30$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Quticha xaltaga sig‘adimi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "323ffd47f5bd1ed25bbf81effd82e3fa6e415411c05cad599b75764823207b76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-09-r2:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: $5\\text{ dm }2\\text{ cm} \\;\\square\\; 53\\text{ cm}$",
+          "figure": "p022-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": ">"
+            },
+            {
+              "id": "o2",
+              "label": "="
+            },
+            {
+              "id": "o3",
+              "label": "<"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $52 < 53$.",
+            "incorrect": "Yana bir bor qarang: $5\\text{ dm }2\\text{ cm} = 52$ cm."
+          },
+          "solution": [
+            "$5\\text{ dm }2\\text{ cm} = 52$ cm.",
+            "$52 < 53$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Imkoni boricha taqqoslang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "323ffd47f5bd1ed25bbf81effd82e3fa6e415411c05cad599b75764823207b76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-09-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Taqqoslang: $3\\text{ dm} \\;\\square\\; 30\\text{ cm}$",
+          "figure": "p022-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "<"
+            },
+            {
+              "id": "o2",
+              "label": ">"
+            },
+            {
+              "id": "o3",
+              "label": "="
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $3\\text{ dm} = 30\\text{ cm}$.",
+            "incorrect": "Yana bir bor qarang: $3\\text{ dm} = 30\\text{ cm}$."
+          },
+          "solution": [
+            "$3\\text{ dm} = 30\\text{ cm}$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Imkoni boricha taqqoslang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "323ffd47f5bd1ed25bbf81effd82e3fa6e415411c05cad599b75764823207b76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-09-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "To‘rtburchak uchlarida: 11 dan yuqoriga $+44$, so‘ng chapdan o‘ngga qarab yuqori o‘ng uchdan $+23$ bilan 55 ga kelinadi. Yuqori o‘ng uchdagi son?",
+          "figure": "p022-3",
+          "answer": {
+            "type": "number",
+            "value": "32"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $\\square + 23 = 55$, demak $55 - 23 = 32$.",
+            "incorrect": "Yana bir bor qarang: $11 + 44 = 55$."
+          },
+          "solution": [
+            "$11 + 44 = 55$.",
+            "$\\square + 23 = 55$, demak $55 - 23 = 32$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Tushirib qoldirilgan amallarni strelkalar ustiga yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "323ffd47f5bd1ed25bbf81effd82e3fa6e415411c05cad599b75764823207b76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-09-r2:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Uchburchak: 30 dan $+60$ va $+20$. Yuqori uchdagi son?",
+          "figure": "p022-3",
+          "answer": {
+            "type": "number",
+            "value": "90"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $30 + 60 = 90$.",
+            "incorrect": "Yana bir bor qarang: $30 + 60 = 90$."
+          },
+          "solution": [
+            "$30 + 60 = 90$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Tushirib qoldirilgan amallarni strelkalar ustiga yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "323ffd47f5bd1ed25bbf81effd82e3fa6e415411c05cad599b75764823207b76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            21,
+            22
+          ],
+          "page_text_sha256": [
+            "ee9275b73d638fd6cad2e67204d6148c195fed048f5b763d4647e4ba4345fe6c",
+            "323ffd47f5bd1ed25bbf81effd82e3fa6e415411c05cad599b75764823207b76"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-10-r2",
+      "sequence": 10,
+      "title": "Burchak",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p023-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p023-1-b.webp",
+          "width": 830,
+          "height": 234
+        },
+        {
+          "id": "p023-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p023-2.webp",
+          "width": 995,
+          "height": 351
+        },
+        {
+          "id": "p023-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p023-3.webp",
+          "width": 868,
+          "height": 79
+        },
+        {
+          "id": "p023-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p023-4-b.webp",
+          "width": 221,
+          "height": 163
+        },
+        {
+          "id": "p024-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p024-1.webp",
+          "width": 139,
+          "height": 162
+        },
+        {
+          "id": "p024-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p024-2.webp",
+          "width": 573,
+          "height": 262
+        },
+        {
+          "id": "p024-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p024-3.webp",
+          "width": 895,
+          "height": 251
+        },
+        {
+          "id": "p024-4",
+          "kind": "image",
+          "src": "matematika-1-p4/p024-4.webp",
+          "width": 206,
+          "height": 229
+        }
+      ],
+      "cards": [
+        {
+          "title": "Nur",
+          "body": "To‘g‘ri chiziqning boshi bor, oxiri yo‘q qismi **nur** deyiladi.\n\nTo‘g‘ri chiziqdagi A nuqta uni ikki nurga ajratadi.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "To‘g‘ri chiziqning boshi bor, oxiri yo‘q"
+            }
+          ],
+          "figures": [
+            "p023-3",
+            "p023-4"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "00e42f29e18bfbbbafd88183d82b53ac9e63fd9dc823e90275e2c339a6fbc2c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Burchak turlari",
+          "body": "Bir nuqtadan chiquvchi ikki nurdan hosil bo‘lgan shakl **burchak** deyiladi.\n\nBurchaklar: **to‘g‘ri**, **o‘tkir** (to‘g‘ridan kichik) va **o‘tmas** (to‘g‘ridan katta). Ularni uchburchakli chizg‘ich bilan aniqlaymiz.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bir nuqtadan chiquvchi ikki nurdan hosil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "a18b53616f9d8b373cf0e661b2de1e6692892009a92afe11c28dccdad215d49c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ],
+          "figures": [
+            "p023-1",
+            "p024-1",
+            "p024-2",
+            "p024-4"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘zachalar ortidagi so‘z",
+          "problem": "Ko‘zachalar: $98 - (43 + 34)$, $(99 - 78) + 5$, $(69 - 51) - 10$, $29 - 13 - 0$, $97 - 56 + 2$, $(87 + 12) - 60$. Jadval: 8 R, 16 CH, 21 B, 23 V, 26 U, 39 K, 43 A, 45 N, 46 P. Qanday so‘z hosil bo‘ladi?",
+          "steps": [
+            "21 — B, 26 — U, 8 — R, 16 — CH, 43 — A, 39 — K."
+          ],
+          "answer": "BURCHAK",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Ko'zachalar ortida yashiringan sonlarni toping"
+            }
+          ],
+          "figure": "p023-2",
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "00e42f29e18bfbbbafd88183d82b53ac9e63fd9dc823e90275e2c339a6fbc2c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-10-r2:q1",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$98 - (43 + 34) = ?$",
+          "figure": "p023-2",
+          "answer": {
+            "type": "number",
+            "value": "21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $98 - 77 = 21$.",
+            "incorrect": "Yana bir bor qarang: $43 + 34 = 77$."
+          },
+          "solution": [
+            "$43 + 34 = 77$.",
+            "$98 - 77 = 21$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Ko'zachalar ortida yashiringan sonlarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "00e42f29e18bfbbbafd88183d82b53ac9e63fd9dc823e90275e2c339a6fbc2c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-10-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$(69 - 51) - 10 = ?$",
+          "figure": "p023-2",
+          "answer": {
+            "type": "number",
+            "value": "8"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $18 - 10 = 8$.",
+            "incorrect": "Yana bir bor qarang: $69 - 51 = 18$."
+          },
+          "solution": [
+            "$69 - 51 = 18$.",
+            "$18 - 10 = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Ko'zachalar ortida yashiringan sonlarni toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "00e42f29e18bfbbbafd88183d82b53ac9e63fd9dc823e90275e2c339a6fbc2c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-10-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "$\\square + 4 = 27$. Kvadratcha nechaga teng?",
+          "figure": "p023-1",
+          "answer": {
+            "type": "number",
+            "value": "23"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $27 - 4 = 23$.",
+            "incorrect": "Yana bir bor qarang: $27 - 4 = 23$."
+          },
+          "solution": [
+            "$27 - 4 = 23$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "to‘g‘ri burchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "00e42f29e18bfbbbafd88183d82b53ac9e63fd9dc823e90275e2c339a6fbc2c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-10-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "4 + doira = uchburchak, uchburchak − 3 = kvadrat, kvadrat + 4 = 27. Doira + kvadrat = ?",
+          "figure": "p023-1",
+          "answer": {
+            "type": "number",
+            "value": "45"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $22 + 23 = 45$.",
+            "incorrect": "Yana bir bor qarang: Kvadrat: $27 - 4 = 23$."
+          },
+          "solution": [
+            "Kvadrat: $27 - 4 = 23$.",
+            "Uchburchak: $23 + 3 = 26$.",
+            "Doira: $26 - 4 = 22$.",
+            "$22 + 23 = 45$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "to‘g‘ri burchak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "00e42f29e18bfbbbafd88183d82b53ac9e63fd9dc823e90275e2c339a6fbc2c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-10-r2:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "To‘g‘ri burchakdan kichik burchak qanday ataladi?",
+          "figure": "p024-3",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘tmas"
+            },
+            {
+              "id": "o2",
+              "label": "To‘g‘ri"
+            },
+            {
+              "id": "o3",
+              "label": "O‘tkir"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘g‘ri burchakdan kichigi — o‘tkir, kattasi — o‘tmas.",
+            "incorrect": "Yana bir bor qarang: To‘g‘ri burchakdan kichigi — o‘tkir, kattasi — o‘tmas."
+          },
+          "solution": [
+            "To‘g‘ri burchakdan kichigi — o‘tkir, kattasi — o‘tmas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Ustaxonada naqsh yaratishda ishlatiladigan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "a18b53616f9d8b373cf0e661b2de1e6692892009a92afe11c28dccdad215d49c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-10-r2:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Burchak nechta nurdan hosil bo‘ladi?",
+          "figure": "p024-1",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ikkita"
+            },
+            {
+              "id": "o2",
+              "label": "Bitta"
+            },
+            {
+              "id": "o3",
+              "label": "Uchta"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir nuqtadan chiquvchi ikki nur burchak hosil qiladi.",
+            "incorrect": "Yana bir bor qarang: Bir nuqtadan chiquvchi ikki nur burchak hosil qiladi."
+          },
+          "solution": [
+            "Bir nuqtadan chiquvchi ikki nur burchak hosil qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Bir nuqtadan chiquvchi ikki nurdan hosil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "a18b53616f9d8b373cf0e661b2de1e6692892009a92afe11c28dccdad215d49c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            23,
+            24
+          ],
+          "page_text_sha256": [
+            "00e42f29e18bfbbbafd88183d82b53ac9e63fd9dc823e90275e2c339a6fbc2c2",
+            "a18b53616f9d8b373cf0e661b2de1e6692892009a92afe11c28dccdad215d49c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "math-1-p4-11-r2",
+      "sequence": 11,
+      "title": "To‘rtburchaklar",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p025-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p025-1-b.webp",
+          "width": 815,
+          "height": 234
+        },
+        {
+          "id": "p025-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p025-2.webp",
+          "width": 895,
+          "height": 195
+        },
+        {
+          "id": "p025-3",
+          "kind": "image",
+          "src": "matematika-1-p4/p025-3.webp",
+          "width": 701,
+          "height": 173
+        },
+        {
+          "id": "p026-1",
+          "kind": "image",
+          "src": "matematika-1-p4/p026-1.webp",
+          "width": 801,
+          "height": 193
+        },
+        {
+          "id": "p026-2",
+          "kind": "image",
+          "src": "matematika-1-p4/p026-2.webp",
+          "width": 934,
+          "height": 301
+        }
+      ],
+      "cards": [
+        {
+          "title": "To‘rtburchak",
+          "body": "O‘zaro tutashtirilgan 4 ta kesma (tomonlar) va 4 ta nuqta (uchlar)dan iborat shakl **to‘rtburchak** deyiladi.\n\nTo‘g‘ri to‘rtburchak, kvadrat va romb — to‘rtburchaklar.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "4 ta kesma (tomonlar) va 4 ta nuqta"
+            }
+          ],
+          "figures": [
+            "p025-1",
+            "p025-3"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "6acccf71c039b3e4535b69b5474f9cb3a48d8618aeca384dae8fe7e1c9624299"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Burchaklarni ajratish",
+          "body": "Shakllardagi burchaklarni ko‘zdan kechiramiz: to‘g‘ri, o‘tkir va o‘tmas.\n\nTo‘g‘ri to‘rtburchak va kvadratning hamma burchaklari to‘g‘ri.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Teatr sahnasi qanday shaklda"
+            }
+          ],
+          "figures": [
+            "p026-1"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "6acccf71c039b3e4535b69b5474f9cb3a48d8618aeca384dae8fe7e1c9624299"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ifoda tuzamiz",
+          "problem": "45 dan 12 va 13 sonlari yig‘indisini ayiring.",
+          "steps": [
+            "Ifoda: $45 - (12 + 13)$.",
+            "$12 + 13 = 25$.",
+            "$45 - 25 = 20$."
+          ],
+          "answer": "20",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "45 dan 12 va 13 sonlari yig'indisini ayiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "1a4fd0ff244fc7a91ba70d14f9856c45ca59bce38b4da6070b75aa10737a6688"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-1-p4-11-r2:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "To‘g‘ri to‘rtburchak, romb, beshburchak va to‘rtburchak berilgan. Qaysi shakl ortiqcha?",
+          "figure": "p025-2",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Romb"
+            },
+            {
+              "id": "o2",
+              "label": "To‘g‘ri to‘rtburchak"
+            },
+            {
+              "id": "o3",
+              "label": "Beshburchak"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Beshburchakning uchi 5 ta.",
+            "incorrect": "Yana bir bor qarang: Qolganlarining 4 tadan uchi bor."
+          },
+          "solution": [
+            "Qolganlarining 4 tadan uchi bor.",
+            "Beshburchakning uchi 5 ta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Teatr sahnasi qanday shaklda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "6acccf71c039b3e4535b69b5474f9cb3a48d8618aeca384dae8fe7e1c9624299"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-11-r2:q2",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "Uzunligi 6 cm, eni 3 cm bo‘lgan to‘g‘ri to‘rtburchakning perimetri?",
+          "answer": {
+            "type": "number",
+            "value": "18"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $6 + 3 + 6 + 3 = 18$.",
+            "incorrect": "Yana bir bor qarang: $6 + 3 + 6 + 3 = 18$."
+          },
+          "solution": [
+            "$6 + 3 + 6 + 3 = 18$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "uzunligi 6 cm ga va eni 3 cm ga teng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "6acccf71c039b3e4535b69b5474f9cb3a48d8618aeca384dae8fe7e1c9624299"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-11-r2:q3",
+          "phase": "guided",
+          "kind": "number",
+          "prompt": "23 ga 15 va 21 sonlari yig‘indisini qo‘shing.",
+          "answer": {
+            "type": "number",
+            "value": "59"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $23 + 36 = 59$.",
+            "incorrect": "Yana bir bor qarang: $15 + 21 = 36$."
+          },
+          "solution": [
+            "$15 + 21 = 36$.",
+            "$23 + 36 = 59$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "23 ga 15 va 21 sonlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "1a4fd0ff244fc7a91ba70d14f9856c45ca59bce38b4da6070b75aa10737a6688"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-11-r2:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "66 dan 54 va 42 sonlari ayirmasini ayiring.",
+          "answer": {
+            "type": "number",
+            "value": "54"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $66 - 12 = 54$.",
+            "incorrect": "Yana bir bor qarang: $54 - 42 = 12$."
+          },
+          "solution": [
+            "$54 - 42 = 12$.",
+            "$66 - 12 = 54$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "66 dan 54 va 42 sonlari ayirmasini ayiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "1a4fd0ff244fc7a91ba70d14f9856c45ca59bce38b4da6070b75aa10737a6688"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-11-r2:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "72 ga 23 va 12 sonlari ayirmasini qo‘shing.",
+          "answer": {
+            "type": "number",
+            "value": "83"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $72 + 11 = 83$.",
+            "incorrect": "Yana bir bor qarang: $23 - 12 = 11$."
+          },
+          "solution": [
+            "$23 - 12 = 11$.",
+            "$72 + 11 = 83$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "72 ga 23 va 12 sonlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "1a4fd0ff244fc7a91ba70d14f9856c45ca59bce38b4da6070b75aa10737a6688"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-1-p4-11-r2:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "8 ta sozanda kvadrat xonada har devor bo‘ylab 3 tadan o‘tirishi kerak. Burchaklarga nechta sozanda o‘tiradi?",
+          "figure": "p026-2",
+          "answer": {
+            "type": "number",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 4 ta burchak va har devor o‘rtasida 1 tadan: $4 + 4 = 8$.",
+            "incorrect": "Yana bir bor qarang: Burchakdagi sozanda ikki devorga tegishli."
+          },
+          "solution": [
+            "Burchakdagi sozanda ikki devorga tegishli.",
+            "4 ta burchak va har devor o‘rtasida 1 tadan: $4 + 4 = 8$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Sozandalarni kvadrat shaklidagi xonaga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g1-p4",
+              "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+              "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "1a4fd0ff244fc7a91ba70d14f9856c45ca59bce38b4da6070b75aa10737a6688"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g1-p4",
+          "file_name": "matematika-1-sinf-4-qism-infoedu.pdf",
+          "sha256": "ad74352212d1b91604b14b9f24307a37d0181ccab5f1fc2b38ad61c12fe52fb3",
+          "pdf_pages": [
+            25,
+            26
+          ],
+          "page_text_sha256": [
+            "6acccf71c039b3e4535b69b5474f9cb3a48d8618aeca384dae8fe7e1c9624299",
+            "1a4fd0ff244fc7a91ba70d14f9856c45ca59bce38b4da6070b75aa10737a6688"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

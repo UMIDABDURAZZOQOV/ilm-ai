@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "math-uz-g4-p4",
+  "chapter": {
+    "id": "math-4-p4-ch04",
+    "order": 4,
+    "title": "To‘g‘ri burchakli parallelepiped"
+  },
+  "lessons": [
+    {
+      "key": "math-4-p4-07-r1",
+      "sequence": 7,
+      "title": "To‘g‘ri burchakli parallelepiped (kuboid)",
+      "xp_reward": 20,
+      "figures": [
+        {
+          "id": "p023-xona-interyeri",
+          "kind": "image",
+          "src": "matematika-4-p4/p023-xona-interyeri.webp",
+          "width": 431,
+          "height": 295
+        },
+        {
+          "id": "p023-interyer-kodi",
+          "kind": "image",
+          "src": "matematika-4-p4/p023-interyer-kodi.webp",
+          "width": 950,
+          "height": 277
+        },
+        {
+          "id": "p023-buyumlar-va-izlar",
+          "kind": "image",
+          "src": "matematika-4-p4/p023-buyumlar-va-izlar.webp",
+          "width": 960,
+          "height": 201
+        },
+        {
+          "id": "p023-kvadrat",
+          "kind": "image",
+          "src": "matematika-4-p4/p023-kvadrat.webp",
+          "width": 109,
+          "height": 109
+        },
+        {
+          "id": "p023-kub",
+          "kind": "image",
+          "src": "matematika-4-p4/p023-kub.webp",
+          "width": 152,
+          "height": 153
+        },
+        {
+          "id": "p024-kub-yoyilmasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p024-kub-yoyilmasi.webp",
+          "width": 354,
+          "height": 162
+        },
+        {
+          "id": "p024-kuboid-yoyilmasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p024-kuboid-yoyilmasi.webp",
+          "width": 366,
+          "height": 194
+        },
+        {
+          "id": "p024-katakli-kub-yoyilmasi",
+          "kind": "image",
+          "src": "matematika-4-p4/p024-katakli-kub-yoyilmasi.webp",
+          "width": 426,
+          "height": 337
+        },
+        {
+          "id": "p024-kuboid-yoqlari",
+          "kind": "image",
+          "src": "matematika-4-p4/p024-kuboid-yoqlari.webp",
+          "width": 253,
+          "height": 186
+        },
+        {
+          "id": "p025-boyoqchilar-jadvali",
+          "kind": "image",
+          "src": "matematika-4-p4/p025-boyoqchilar-jadvali.webp",
+          "width": 831,
+          "height": 204
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kubning yoqlari",
+          "body": "Kubning 6 ta yog‘i kvadrat. Uning 12 ta qirrasi va 8 ta uchi bor.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Matndagi xatoni toping."
+            }
+          ],
+          "figures": [
+            "p023-kvadrat",
+            "p023-kub",
+            "p023-xona-interyeri"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "99f7eeb54ac97bc98fc9ca37a4fa6d7c9b81e0b8f8483b57f85590fe3b47babe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yoyilma",
+          "body": "Yoyilma — hajmli shaklning tekislikka ochilgan barcha yoqlari. Uning yuzi shaklning to‘la sirti yuziga teng.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Yoyilmaning yuzi shaklning to‘la sirti yuziga teng."
+            }
+          ],
+          "figures": [
+            "p024-kub-yoyilmasi",
+            "p024-kuboid-yoyilmasi",
+            "p024-katakli-kub-yoyilmasi"
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "b0ffa3be1ce3e59bf746092299d28f5474a66d6aa13d71bee2162e0058cea3d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kulrang devorlar",
+          "problem": "Xonaning uzun devori 5,4 m, balandligi 2,8 m. Bir uzun devor va ikkinchisining uchdan biri kulrangga bo‘yaldi. Kulrang yuza qancha?",
+          "steps": [
+            "Bitta devorning yuzi $5{,}4\\times2{,}8=15{,}12$ m².",
+            "Ikkinchining uchdan biri $15{,}12\\div3=5{,}04$ m². Jami $15{,}12+5{,}04=20{,}16$ m²."
+          ],
+          "answer": "20,16 m²",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Kulrang bo‘yoq bilan bo‘yalgan devorlar yuzini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "f648891ab2d3567cf54ba25aa1c74b4cc5a16e4313f05d95f1f57d2f8f9585c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "math-4-p4-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kodni yeching. Ifodalarning natijalariga mos harflarni pastki qatordagi sonlar tartibida o‘qing. Qaysi so‘z chiqadi?",
+          "figure": "p023-interyer-kodi",
+          "options": [
+            {
+              "id": "o1",
+              "label": "INTERER"
+            },
+            {
+              "id": "o2",
+              "label": "INTERYER"
+            },
+            {
+              "id": "o3",
+              "label": "INTREYER"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! I 100, N 1 800, T 360, E 2 000, R 34, Y 4 800. Qator I, N, T, E, R, Y, E, R.",
+            "incorrect": "Yana bir bor qarang: I 100, N 1 800, T 360, E 2 000, R 34, Y 4 800. Qator I, N, T, E, R, Y, E, R."
+          },
+          "solution": [
+            "I 100, N 1 800, T 360, E 2 000, R 34, Y 4 800. Qator I, N, T, E, R, Y, E, R."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Binoning ichki ko‘rinishi nima deb atalishini toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "99f7eeb54ac97bc98fc9ca37a4fa6d7c9b81e0b8f8483b57f85590fe3b47babe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Oltita yashil kvadrat iz qaysi buyumdan tushgan?",
+          "figure": "p023-buyumlar-va-izlar",
+          "options": [
+            {
+              "id": "o1",
+              "label": "G‘isht"
+            },
+            {
+              "id": "o2",
+              "label": "Harfli kub"
+            },
+            {
+              "id": "o3",
+              "label": "Kitob"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kubning oltita yog‘i bir xil kvadrat. G‘isht va kitobning yoqlari bir xil kvadrat emas.",
+            "incorrect": "Yana bir bor qarang: Kubning oltita yog‘i bir xil kvadrat. G‘isht va kitobning yoqlari bir xil kvadrat emas."
+          },
+          "solution": [
+            "Kubning oltita yog‘i bir xil kvadrat. G‘isht va kitobning yoqlari bir xil kvadrat emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Bu izlar qaysi buyumga tegishli?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "99f7eeb54ac97bc98fc9ca37a4fa6d7c9b81e0b8f8483b57f85590fe3b47babe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kub haqidagi to‘g‘ri javobni tanlang.",
+          "figure": "p023-kub",
+          "options": [
+            {
+              "id": "o1",
+              "label": "6 qirra, 4 yoq, 8 uch"
+            },
+            {
+              "id": "o2",
+              "label": "12 qirra, 6 yoq, 8 uch"
+            },
+            {
+              "id": "o3",
+              "label": "8 qirra, 6 yoq, 12 uch"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kubning 6 ta kvadrat yog‘i, 12 ta qirrasi va 8 ta uchi bor.",
+            "incorrect": "Yana bir bor qarang: Kubning 6 ta kvadrat yog‘i, 12 ta qirrasi va 8 ta uchi bor."
+          },
+          "solution": [
+            "Kubning 6 ta kvadrat yog‘i, 12 ta qirrasi va 8 ta uchi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Matndagi xatoni toping."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "99f7eeb54ac97bc98fc9ca37a4fa6d7c9b81e0b8f8483b57f85590fe3b47babe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q4",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Katakli yoyilmadagi bitta kvadratning yuzi nechta katak?",
+          "figure": "p024-katakli-kub-yoyilmasi",
+          "answer": {
+            "type": "number",
+            "value": "16"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har tomonda 4 tadan katak bor. $4\\times4=16$.",
+            "incorrect": "Yana bir bor qarang: Har tomonda 4 tadan katak bor. $4\\times4=16$."
+          },
+          "solution": [
+            "Har tomonda 4 tadan katak bor. $4\\times4=16$."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "kubning bitta yog‘i yuzini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "b0ffa3be1ce3e59bf746092299d28f5474a66d6aa13d71bee2162e0058cea3d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q5",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Katakli yoyilmadagi kubning to‘la sirti nechta katak?",
+          "figure": "p024-katakli-kub-yoyilmasi",
+          "answer": {
+            "type": "number",
+            "value": "96"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta yoq 16 katak. Olti yoq $6\\times16=96$ katak.",
+            "incorrect": "Yana bir bor qarang: Bitta yoq 16 katak. Olti yoq $6\\times16=96$ katak."
+          },
+          "solution": [
+            "Bitta yoq 16 katak. Olti yoq $6\\times16=96$ katak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "kubning to‘la sirti yuzini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "b0ffa3be1ce3e59bf746092299d28f5474a66d6aa13d71bee2162e0058cea3d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q6",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Ko‘k yoqning bo‘yi 7 dm, eni 3 dm. Uning yuzi necha kvadrat detsimetr?",
+          "figure": "p024-kuboid-yoqlari",
+          "answer": {
+            "type": "number",
+            "value": "21"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\times3=21$ dm².",
+            "incorrect": "Yana bir bor qarang: $7\\times3=21$ dm²."
+          },
+          "solution": [
+            "$7\\times3=21$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Ko‘k yog‘ining bo‘yi 7 dm, eni 3 dm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "b0ffa3be1ce3e59bf746092299d28f5474a66d6aa13d71bee2162e0058cea3d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q7",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Yashil yoqning bo‘yi 7 dm, eni 2 dm. Uning yuzi necha kvadrat detsimetr?",
+          "figure": "p024-kuboid-yoqlari",
+          "answer": {
+            "type": "number",
+            "value": "14"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $7\\times2=14$ dm².",
+            "incorrect": "Yana bir bor qarang: $7\\times2=14$ dm²."
+          },
+          "solution": [
+            "$7\\times2=14$ dm²."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Yashil yog‘ining bo‘yi 7 dm, eni 2 dm."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "b0ffa3be1ce3e59bf746092299d28f5474a66d6aa13d71bee2162e0058cea3d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ko‘k yoq 7 dm ga 3 dm, yashil yoq 7 dm ga 2 dm. Qizil yoqning o‘lchamlari qaysi?",
+          "figure": "p024-kuboid-yoqlari",
+          "options": [
+            {
+              "id": "o1",
+              "label": "7 dm va 3 dm"
+            },
+            {
+              "id": "o2",
+              "label": "3 dm va 2 dm"
+            },
+            {
+              "id": "o3",
+              "label": "7 dm va 2 dm"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qizil yoqning bir tomoni ko‘k yoqning eniga, ikkinchisi yashil yoqning eniga teng.",
+            "incorrect": "Yana bir bor qarang: Qizil yoqning bir tomoni ko‘k yoqning eniga, ikkinchisi yashil yoqning eniga teng."
+          },
+          "solution": [
+            "Qizil yoqning bir tomoni ko‘k yoqning eniga, ikkinchisi yashil yoqning eniga teng."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Har bir qizil yog‘ining eni va bo‘yini topa olasizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "b0ffa3be1ce3e59bf746092299d28f5474a66d6aa13d71bee2162e0058cea3d2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q9",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Jadvaldagi ikki bo‘yoqchi 432 m² devorni necha soatda bo‘yaydi?",
+          "figure": "p025-boyoqchilar-jadvali",
+          "answer": {
+            "type": "number",
+            "value": "9"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! $432\\div48=9$ soat.",
+            "incorrect": "Yana bir bor qarang: Ikkinchisi soatiga $28\\div7\\times5=20$ m². Ikkalasi soatiga $28+20=48$ m²."
+          },
+          "solution": [
+            "Ikkinchisi soatiga $28\\div7\\times5=20$ m². Ikkalasi soatiga $28+20=48$ m².",
+            "$432\\div48=9$ soat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "barcha devorlarni qancha vaqtda bo‘yaydi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "f648891ab2d3567cf54ba25aa1c74b4cc5a16e4313f05d95f1f57d2f8f9585c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "math-4-p4-07-r1:q10",
+          "phase": "independent",
+          "kind": "number",
+          "prompt": "Birinchi qavatda 2 ta xonadon bor. Keyingi har qavatda 6 tadan. 65-xonadon nechanchi qavatda?",
+          "answer": {
+            "type": "number",
+            "value": "12"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 63–68-xonadonlar 12-qavatda.",
+            "incorrect": "Yana bir bor qarang: 11-qavatgacha $2+10\\times6=62$ ta xonadon bor."
+          },
+          "solution": [
+            "11-qavatgacha $2+10\\times6=62$ ta xonadon bor.",
+            "63–68-xonadonlar 12-qavatda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "65-xonadon nechanchi qavatda joylashgan?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "math-uz-g4-p4",
+              "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+              "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "f648891ab2d3567cf54ba25aa1c74b4cc5a16e4313f05d95f1f57d2f8f9585c2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "math-uz-g4-p4",
+          "file_name": "matematika-4-sinf-4-qism-infoedu.pdf",
+          "sha256": "868d265ced5ffa6737f92ea0fe42d4fc2208611e94457d64c44116bae549b4d0",
+          "pdf_pages": [
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "99f7eeb54ac97bc98fc9ca37a4fa6d7c9b81e0b8f8483b57f85590fe3b47babe",
+            "b0ffa3be1ce3e59bf746092299d28f5474a66d6aa13d71bee2162e0058cea3d2",
+            "f648891ab2d3567cf54ba25aa1c74b4cc5a16e4313f05d95f1f57d2f8f9585c2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
