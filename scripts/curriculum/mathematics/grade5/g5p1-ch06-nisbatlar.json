@@ -11,7 +11,7 @@
   },
   "lessons": [
     {
-      "key": "math-5-p1-36-r1",
+      "key": "math-5-p1-36-r2",
       "sequence": 36,
       "title": "Nisbat tushunchasi",
       "xp_reward": 20,
@@ -30,13 +30,103 @@
             }
           ],
           "y_label": "Kepkalar soni"
+        },
+        {
+          "id": "p144-kok-va-qizil-kepkalar",
+          "kind": "image",
+          "src": "matematika-5-p1/p144-kok-va-qizil-kepkalar.webp",
+          "width": 778,
+          "height": 293
+        },
+        {
+          "id": "p144-qalam-va-ruchkalar",
+          "kind": "image",
+          "src": "matematika-5-p1/p144-qalam-va-ruchkalar.webp",
+          "width": 612,
+          "height": 390
+        },
+        {
+          "id": "p145-piyoz-va-kartoshka-tarozida",
+          "kind": "image",
+          "src": "matematika-5-p1/p145-piyoz-va-kartoshka-tarozida.webp",
+          "width": 637,
+          "height": 422
+        },
+        {
+          "id": "p149-nok-va-olma-qutilari",
+          "kind": "image",
+          "src": "matematika-5-p1/p149-nok-va-olma-qutilari.webp",
+          "width": 1266,
+          "height": 355
+        },
+        {
+          "id": "p146-olma-va-apelsin-paketlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p146-olma-va-apelsin-paketlari.webp",
+          "width": 1223,
+          "height": 609
+        },
+        {
+          "id": "p146-yeryongoq-moyi-va-murabbo",
+          "kind": "image",
+          "src": "matematika-5-p1/p146-yeryongoq-moyi-va-murabbo.webp",
+          "width": 1252,
+          "height": 318
+        },
+        {
+          "id": "p149-yashil-va-oq-kataklar",
+          "kind": "image",
+          "src": "matematika-5-p1/p149-yashil-va-oq-kataklar.webp",
+          "width": 586,
+          "height": 232
+        },
+        {
+          "id": "p145-qizil-va-yashil-sharlar",
+          "kind": "image",
+          "src": "matematika-5-p1/p145-qizil-va-yashil-sharlar.webp",
+          "width": 651,
+          "height": 290
+        },
+        {
+          "id": "p145-olma-va-apelsin-sharbatlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p145-olma-va-apelsin-sharbatlari.webp",
+          "width": 652,
+          "height": 311
+        },
+        {
+          "id": "p148-doira-va-uchburchaklar-nisbati",
+          "kind": "image",
+          "src": "matematika-5-p1/p148-doira-va-uchburchaklar-nisbati.webp",
+          "width": 631,
+          "height": 248
+        },
+        {
+          "id": "p148-ikki-turdagi-burgerlar",
+          "kind": "image",
+          "src": "matematika-5-p1/p148-ikki-turdagi-burgerlar.webp",
+          "width": 1126,
+          "height": 214
+        },
+        {
+          "id": "p148-yashil-va-qizil-tugmalar",
+          "kind": "image",
+          "src": "matematika-5-p1/p148-yashil-va-qizil-tugmalar.webp",
+          "width": 1005,
+          "height": 120
+        },
+        {
+          "id": "p149-13-8-tortburchak",
+          "kind": "image",
+          "src": "matematika-5-p1/p149-13-8-tortburchak.webp",
+          "width": 459,
+          "height": 274
         }
       ],
       "cards": [
         {
           "title": "Nisbatni o‘qing",
           "body": "To‘rtta ko‘k kepkaga bitta qizil kepka to‘g‘ri keladi. $4:1$ ni «4 ga 1» deb o‘qing. Nisbatning hadlariga o‘lchov birligi yozilmaydi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 144,
@@ -56,6 +146,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p144-kok-va-qizil-kepkalar"
           ]
         },
         {
@@ -80,6 +174,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p144-qalam-va-ruchkalar",
+            "p145-piyoz-va-kartoshka-tarozida",
+            "p149-nok-va-olma-qutilari"
           ]
         },
         {
@@ -104,6 +203,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p146-olma-va-apelsin-paketlari",
+            "p146-yeryongoq-moyi-va-murabbo",
+            "p149-yashil-va-oq-kataklar"
           ]
         }
       ],
@@ -135,7 +239,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p145-qizil-va-yashil-sharlar"
         },
         {
           "title": "Hajmlarni solishtirish",
@@ -163,12 +268,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p145-olma-va-apelsin-sharbatlari"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-36-r1:q1",
+          "key": "math-5-p1-36-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "3 ta doira va 5 ta uchburchak bor. Doiralarning uchburchaklarga nisbatini to‘ldiring. $\\square:5$",
@@ -202,10 +308,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p148-doira-va-uchburchaklar-nisbati"
         },
         {
-          "key": "math-5-p1-36-r1:q2",
+          "key": "math-5-p1-36-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "10 ta mol go‘shtli va 7 ta tovuq go‘shtli burger bor. Tovuq go‘shtli burgerlarning mol go‘shtli burgerlarga nisbati $\\square:10$. Bo‘sh joyga qaysi son yoziladi?",
@@ -239,10 +346,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p148-ikki-turdagi-burgerlar"
         },
         {
-          "key": "math-5-p1-36-r1:q3",
+          "key": "math-5-p1-36-r2:q3",
           "phase": "independent",
           "kind": "choice",
           "prompt": "4 ta yashil va 5 ta qizil tugma bor. Yashil tugmalarning qizil tugmalarga nisbati qanday?",
@@ -289,10 +397,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p148-yashil-va-qizil-tugmalar"
         },
         {
-          "key": "math-5-p1-36-r1:q4",
+          "key": "math-5-p1-36-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "4 ta yashil va 5 ta qizil tugma bor. Qizil tugmalarning jami tugmalarga nisbati $5:\\square$. Bo‘sh joyga qaysi son yoziladi?",
@@ -327,10 +436,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p148-yashil-va-qizil-tugmalar"
         },
         {
-          "key": "math-5-p1-36-r1:q5",
+          "key": "math-5-p1-36-r2:q5",
           "phase": "independent",
           "kind": "choice",
           "prompt": "To‘g‘ri to‘rtburchakning bo‘yi 13 cm, eni 8 cm. Bo‘yining eniga nisbati qanday?",
@@ -377,10 +487,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p149-13-8-tortburchak"
         },
         {
-          "key": "math-5-p1-36-r1:q6",
+          "key": "math-5-p1-36-r2:q6",
           "phase": "independent",
           "kind": "number",
           "prompt": "3 paket olma va 4 paket apelsin bor. Apelsin paketlarining jami paketlarga nisbati $4:\\square$ bo‘lsa, bo‘sh joyga qaysi son yoziladi?",
@@ -417,7 +528,7 @@
           ]
         },
         {
-          "key": "math-5-p1-36-r1:q7",
+          "key": "math-5-p1-36-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "To‘g‘ri to‘rtburchakning bo‘yi 13 cm, eni 8 cm. Bo‘yining perimetriga nisbati $13:\\square$. Bo‘sh joyga qaysi son yoziladi?",
@@ -452,7 +563,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p149-13-8-tortburchak"
         }
       ],
       "source_refs": [
@@ -479,7 +591,7 @@
       ]
     },
     {
-      "key": "math-5-p1-37-r1",
+      "key": "math-5-p1-37-r2",
       "sequence": 37,
       "title": "Teng kuchli nisbatlar",
       "xp_reward": 20,
@@ -510,13 +622,117 @@
             ]
           ],
           "caption": "Teng kuchli nisbatlar"
+        },
+        {
+          "id": "p150-uchburchak-va-kvadratlar",
+          "kind": "image",
+          "src": "matematika-5-p1/p150-uchburchak-va-kvadratlar.webp",
+          "width": 1017,
+          "height": 158
+        },
+        {
+          "id": "p150-ikkitadan-guruhlash",
+          "kind": "image",
+          "src": "matematika-5-p1/p150-ikkitadan-guruhlash.webp",
+          "width": 1007,
+          "height": 250
+        },
+        {
+          "id": "p150-torttadan-guruhlash",
+          "kind": "image",
+          "src": "matematika-5-p1/p150-torttadan-guruhlash.webp",
+          "width": 1007,
+          "height": 250
+        },
+        {
+          "id": "p152-4-8-nisbatni-tortga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p152-4-8-nisbatni-tortga-bolish.webp",
+          "width": 1061,
+          "height": 465
+        },
+        {
+          "id": "p152-4-12-nisbatni-qisqartirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p152-4-12-nisbatni-qisqartirish.webp",
+          "width": 307,
+          "height": 233
+        },
+        {
+          "id": "p155-12-27-teng-kuchli-nisbat",
+          "kind": "image",
+          "src": "matematika-5-p1/p155-12-27-teng-kuchli-nisbat.webp",
+          "width": 314,
+          "height": 272
+        },
+        {
+          "id": "p156-2-3-nomalum-had",
+          "kind": "image",
+          "src": "matematika-5-p1/p156-2-3-nomalum-had.webp",
+          "width": 308,
+          "height": 218
+        },
+        {
+          "id": "p156-20-15-nomalum-had",
+          "kind": "image",
+          "src": "matematika-5-p1/p156-20-15-nomalum-had.webp",
+          "width": 313,
+          "height": 217
+        },
+        {
+          "id": "p156-5-20-nomalum-had",
+          "kind": "image",
+          "src": "matematika-5-p1/p156-5-20-nomalum-had.webp",
+          "width": 304,
+          "height": 222
+        },
+        {
+          "id": "p156-kasr-va-nisbat",
+          "kind": "image",
+          "src": "matematika-5-p1/p156-kasr-va-nisbat.webp",
+          "width": 152,
+          "height": 135
+        },
+        {
+          "id": "p158-un-va-sariyog",
+          "kind": "image",
+          "src": "matematika-5-p1/p158-un-va-sariyog.webp",
+          "width": 877,
+          "height": 95
+        },
+        {
+          "id": "p152-15-6-nisbatni-qisqartirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p152-15-6-nisbatni-qisqartirish.webp",
+          "width": 307,
+          "height": 233
+        },
+        {
+          "id": "p151-4-8-nisbatni-guruhlash",
+          "kind": "image",
+          "src": "matematika-5-p1/p151-4-8-nisbatni-guruhlash.webp",
+          "width": 805,
+          "height": 904
+        },
+        {
+          "id": "p151-ikki-marta-ikkiga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p151-ikki-marta-ikkiga-bolish.webp",
+          "width": 313,
+          "height": 795
+        },
+        {
+          "id": "p155-10-15-teng-kuchli-nisbat",
+          "kind": "image",
+          "src": "matematika-5-p1/p155-10-15-teng-kuchli-nisbat.webp",
+          "width": 313,
+          "height": 278
         }
       ],
       "cards": [
         {
           "title": "Teng kuchli nisbatlar",
           "body": "$12:8$, $6:4$ va $3:2$ bir xil taqqoslashni ifodalaydi. Ikkala hadni bir xil songa bo‘lib teng kuchli nisbat olasiz.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 150,
@@ -536,6 +752,12 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p150-uchburchak-va-kvadratlar",
+            "p150-ikkitadan-guruhlash",
+            "p150-torttadan-guruhlash"
           ]
         },
         {
@@ -560,6 +782,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p152-4-8-nisbatni-tortga-bolish",
+            "p152-4-12-nisbatni-qisqartirish",
+            "p155-12-27-teng-kuchli-nisbat"
           ]
         },
         {
@@ -584,6 +811,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p156-2-3-nomalum-had",
+            "p156-20-15-nomalum-had",
+            "p156-5-20-nomalum-had",
+            "p156-kasr-va-nisbat",
+            "p158-un-va-sariyog"
           ]
         }
       ],
@@ -615,7 +849,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p152-15-6-nisbatni-qisqartirish"
         },
         {
           "title": "Bosqichma-bosqich qisqartirish",
@@ -644,12 +879,16 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p151-4-8-nisbatni-guruhlash",
+            "p151-ikki-marta-ikkiga-bolish"
           ]
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-37-r1:q1",
+          "key": "math-5-p1-37-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $10:15=\\square:3$",
@@ -684,10 +923,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p155-10-15-teng-kuchli-nisbat"
         },
         {
-          "key": "math-5-p1-37-r1:q2",
+          "key": "math-5-p1-37-r2:q2",
           "phase": "guided",
           "kind": "choice",
           "prompt": "$24:36$ ning qisqarmas shaklini tanlang.",
@@ -737,7 +977,7 @@
           ]
         },
         {
-          "key": "math-5-p1-37-r1:q3",
+          "key": "math-5-p1-37-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $2:7=\\square:28$",
@@ -775,7 +1015,7 @@
           ]
         },
         {
-          "key": "math-5-p1-37-r1:q4",
+          "key": "math-5-p1-37-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $4:9=20:\\square$",
@@ -813,7 +1053,7 @@
           ]
         },
         {
-          "key": "math-5-p1-37-r1:q5",
+          "key": "math-5-p1-37-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $6:\\square=24:40$",
@@ -851,7 +1091,7 @@
           ]
         },
         {
-          "key": "math-5-p1-37-r1:q6",
+          "key": "math-5-p1-37-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "$15:18$ ning qisqarmas shaklini tanlang.",
@@ -902,7 +1142,7 @@
           ]
         },
         {
-          "key": "math-5-p1-37-r1:q7",
+          "key": "math-5-p1-37-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $5:4=35:\\square$",
@@ -966,7 +1206,7 @@
       ]
     },
     {
-      "key": "math-5-p1-38-r1",
+      "key": "math-5-p1-38-r2",
       "sequence": 38,
       "title": "Berilgan miqdor va nisbatga ko‘ra boshqa miqdorni topish",
       "xp_reward": 20,
@@ -992,6 +1232,55 @@
             ]
           ],
           "caption": "Suv hajmlarining nisbati"
+        },
+        {
+          "id": "p160-aziza-va-salima-puli-jadvali",
+          "kind": "image",
+          "src": "matematika-5-p1/p160-aziza-va-salima-puli-jadvali.webp",
+          "width": 1400,
+          "height": 409
+        },
+        {
+          "id": "p160-ikki-tasma-uzunligi",
+          "kind": "image",
+          "src": "matematika-5-p1/p160-ikki-tasma-uzunligi.webp",
+          "width": 618,
+          "height": 299
+        },
+        {
+          "id": "p160-jonatmalar-massasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p160-jonatmalar-massasi.webp",
+          "width": 496,
+          "height": 306
+        },
+        {
+          "id": "p159-markalar-nisbatini-kopaytirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p159-markalar-nisbatini-kopaytirish.webp",
+          "width": 404,
+          "height": 365
+        },
+        {
+          "id": "p159-800-ml-suv-sxemasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p159-800-ml-suv-sxemasi.webp",
+          "width": 741,
+          "height": 208
+        },
+        {
+          "id": "p159-800-ni-4-5-nisbatda",
+          "kind": "image",
+          "src": "matematika-5-p1/p159-800-ni-4-5-nisbatda.webp",
+          "width": 347,
+          "height": 259
+        },
+        {
+          "id": "p159-markalar-nisbati-sxemasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p159-markalar-nisbati-sxemasi.webp",
+          "width": 643,
+          "height": 209
         }
       ],
       "cards": [
@@ -1042,6 +1331,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p160-aziza-va-salima-puli-jadvali",
+            "p160-ikki-tasma-uzunligi",
+            "p160-jonatmalar-massasi"
           ]
         },
         {
@@ -1066,7 +1360,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p159-markalar-nisbatini-kopaytirish"
         }
       ],
       "examples": [
@@ -1078,7 +1373,6 @@
             "$5 \\times 200 = 1000$ ml ikkinchi idishda."
           ],
           "answer": "1000 ml",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 159,
@@ -1098,6 +1392,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p159-800-ml-suv-sxemasi",
+            "p159-800-ni-4-5-nisbatda"
           ]
         },
         {
@@ -1133,7 +1432,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-38-r1:q1",
+          "key": "math-5-p1-38-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Adham va Bahrom olgan pul nisbati $4:5$. Bahrom 4000 so‘m oldi. Adham necha so‘m oldi?",
@@ -1171,7 +1470,7 @@
           ]
         },
         {
-          "key": "math-5-p1-38-r1:q2",
+          "key": "math-5-p1-38-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "O‘g‘il bolalar va qizlar soni nisbati $5:7$. 455 nafar qiz bo‘lsa, nechta o‘g‘il bola bor?",
@@ -1209,7 +1508,7 @@
           ]
         },
         {
-          "key": "math-5-p1-38-r1:q3",
+          "key": "math-5-p1-38-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Sitora va Jamilaning markalari nisbati $3:4$. Sitorada 18 ta marka bo‘lsa, ikkalasida jami nechta marka bor?",
@@ -1245,10 +1544,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p159-markalar-nisbati-sxemasi"
         },
         {
-          "key": "math-5-p1-38-r1:q4",
+          "key": "math-5-p1-38-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Adham va Bahrom olgan pul nisbati $4:5$. Bahrom 6000 so‘m oldi. Adham necha so‘m oldi?",
@@ -1287,7 +1587,7 @@
           ]
         },
         {
-          "key": "math-5-p1-38-r1:q5",
+          "key": "math-5-p1-38-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "O‘g‘il bolalar va qizlar soni nisbati $5:7$. 350 nafar qiz bo‘lsa, nechta o‘g‘il bola bor?",
@@ -1326,7 +1626,7 @@
           ]
         },
         {
-          "key": "math-5-p1-38-r1:q6",
+          "key": "math-5-p1-38-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Sitora va Jamiladagi markalar soni nisbati $3:4$. Sitorada 21 ta marka bor. Jamilada nechta marka bor?",
@@ -1378,7 +1678,7 @@
           ]
         },
         {
-          "key": "math-5-p1-38-r1:q7",
+          "key": "math-5-p1-38-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Adham va Bahrom olgan pullar nisbati $4:5$. Bahrom 7500 so‘m oldi. Ikkalasi jami necha so‘m oldi?",
@@ -1436,7 +1736,7 @@
       ]
     },
     {
-      "key": "math-5-p1-39-r1",
+      "key": "math-5-p1-39-r2",
       "sequence": 39,
       "title": "Berilgan jami miqdor va nisbatga ko‘ra uning qismlarini topish",
       "xp_reward": 20,
@@ -1463,13 +1763,54 @@
             ]
           ],
           "caption": "24 ta pishiriqni bo‘lish"
+        },
+        {
+          "id": "p161-24-ta-pishiriq-sxemasi",
+          "kind": "image",
+          "src": "matematika-5-p1/p161-24-ta-pishiriq-sxemasi.webp",
+          "width": 366,
+          "height": 146
+        },
+        {
+          "id": "p161-ikki-xaltadagi-olmalar",
+          "kind": "image",
+          "src": "matematika-5-p1/p161-ikki-xaltadagi-olmalar.webp",
+          "width": 520,
+          "height": 168
+        },
+        {
+          "id": "p161-olma-nisbatini-tekshirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p161-olma-nisbatini-tekshirish.webp",
+          "width": 240,
+          "height": 188
+        },
+        {
+          "id": "p161-pishiriqlarni-3-5-nisbatda-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p161-pishiriqlarni-3-5-nisbatda-bolish.webp",
+          "width": 716,
+          "height": 351
+        },
+        {
+          "id": "p163-jasur-va-botir-ulushi",
+          "kind": "image",
+          "src": "matematika-5-p1/p163-jasur-va-botir-ulushi.webp",
+          "width": 1133,
+          "height": 305
+        },
+        {
+          "id": "p163-600-ml-sharbat-ulushlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p163-600-ml-sharbat-ulushlari.webp",
+          "width": 1088,
+          "height": 307
         }
       ],
       "cards": [
         {
           "title": "Nisbat hadlarini qo‘shing",
           "body": "Pishiriqlar $3:5$ nisbatda bo‘linsa, jami 8 ta teng guruh hosil bo‘ladi. Jami pishiriqlar sonini 8 ga bo‘lib, bir guruhdagi sonni toping.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 161,
@@ -1489,6 +1830,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p161-24-ta-pishiriq-sxemasi"
           ]
         },
         {
@@ -1569,6 +1914,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p161-ikki-xaltadagi-olmalar",
+            "p161-olma-nisbatini-tekshirish"
           ]
         },
         {
@@ -1599,12 +1948,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p161-pishiriqlarni-3-5-nisbatda-bolish"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-39-r1:q1",
+          "key": "math-5-p1-39-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Jasur va Botir 10 000 so‘mni $3:7$ nisbatda bo‘lishdi. Jasur necha so‘m oldi?",
@@ -1640,10 +1990,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p163-jasur-va-botir-ulushi"
         },
         {
-          "key": "math-5-p1-39-r1:q2",
+          "key": "math-5-p1-39-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "600 ml sharbat $8:4$ nisbatda bo‘lindi. Kattaroq ulush necha millilitr?",
@@ -1679,10 +2030,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p163-600-ml-sharbat-ulushlari"
         },
         {
-          "key": "math-5-p1-39-r1:q3",
+          "key": "math-5-p1-39-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "90 o‘quvchining o‘g‘il bolalar va qizlar soni nisbati $3:7$. O‘g‘il bolalar nechta?",
@@ -1720,7 +2072,7 @@
           ]
         },
         {
-          "key": "math-5-p1-39-r1:q4",
+          "key": "math-5-p1-39-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "90 o‘quvchining o‘g‘il bolalar va qizlar soni nisbati $3:7$. Qizlar nechta?",
@@ -1758,7 +2110,7 @@
           ]
         },
         {
-          "key": "math-5-p1-39-r1:q5",
+          "key": "math-5-p1-39-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Do‘kondagi 156 ta sutli va shokoladli pechenye sonining nisbati $8:5$. Sutli pechenyelar nechta?",
@@ -1797,7 +2149,7 @@
           ]
         },
         {
-          "key": "math-5-p1-39-r1:q6",
+          "key": "math-5-p1-39-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "600 ml sharbat $8:4$ nisbatda bo‘lindi. Kichik ulush necha millilitr?",
@@ -1846,10 +2198,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p163-600-ml-sharbat-ulushlari"
         },
         {
-          "key": "math-5-p1-39-r1:q7",
+          "key": "math-5-p1-39-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "156 ta pechenyening sutli va shokoladli turlari $8:5$ nisbatda. Shokoladli pechenye nechta?",
@@ -1905,7 +2258,7 @@
       ]
     },
     {
-      "key": "math-5-p1-40-r1",
+      "key": "math-5-p1-40-r2",
       "sequence": 40,
       "title": "Ikkita miqdorning nisbatiga doir matnli masalalar",
       "xp_reward": 20,
@@ -1932,6 +2285,27 @@
             ]
           ],
           "caption": "Zaldagi o‘g‘il bolalar va qizlar"
+        },
+        {
+          "id": "p164-tovuq-va-ordak-nisbati",
+          "kind": "image",
+          "src": "matematika-5-p1/p164-tovuq-va-ordak-nisbati.webp",
+          "width": 309,
+          "height": 163
+        },
+        {
+          "id": "p165-sarvar-va-farhod-ulushlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p165-sarvar-va-farhod-ulushlari.webp",
+          "width": 938,
+          "height": 225
+        },
+        {
+          "id": "p165-ogil-va-qizlar-ulushlari",
+          "kind": "image",
+          "src": "matematika-5-p1/p165-ogil-va-qizlar-ulushlari.webp",
+          "width": 798,
+          "height": 249
         }
       ],
       "cards": [
@@ -1957,7 +2331,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p164-tovuq-va-ordak-nisbati"
         },
         {
           "title": "Farqni bo‘laklarda ifodalang",
@@ -2039,7 +2414,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p165-sarvar-va-farhod-ulushlari"
         },
         {
           "title": "Farqdan miqdorni topish",
@@ -2069,12 +2445,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p165-ogil-va-qizlar-ulushlari"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-40-r1:q1",
+          "key": "math-5-p1-40-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Ichimlikda har 5 litr suvga 2 litr sharbat qo‘shiladi. 40 litr suvga necha litr sharbat kerak?",
@@ -2112,7 +2489,7 @@
           ]
         },
         {
-          "key": "math-5-p1-40-r1:q2",
+          "key": "math-5-p1-40-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Maktabda 160 nafar o‘g‘il bola bor. O‘g‘il bolalarning qizlarga nisbati $2:3$. Qizlar necha nafar?",
@@ -2150,7 +2527,7 @@
           ]
         },
         {
-          "key": "math-5-p1-40-r1:q3",
+          "key": "math-5-p1-40-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ota va o‘g‘il yoshlarining nisbati $7:3$. O‘g‘il otasidan 24 yosh kichik. Ota necha yoshda?",
@@ -2189,7 +2566,7 @@
           ]
         },
         {
-          "key": "math-5-p1-40-r1:q4",
+          "key": "math-5-p1-40-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Tadbirda 125 bola bor. O‘g‘il bolalarning qizlarga nisbati $3:2$. Nechta qiz bor?",
@@ -2227,7 +2604,7 @@
           ]
         },
         {
-          "key": "math-5-p1-40-r1:q5",
+          "key": "math-5-p1-40-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "42 cm li tasma $3:4$ nisbatda bo‘lindi. Uzunroq qismi necha santimetr?",
@@ -2265,7 +2642,7 @@
           ]
         },
         {
-          "key": "math-5-p1-40-r1:q6",
+          "key": "math-5-p1-40-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Guldastada 15 ta atirgul va 12 ta lola bor. Atirgullar sonining lolalar soniga qisqarmas nisbati qanday?",
@@ -2316,7 +2693,7 @@
           ]
         },
         {
-          "key": "math-5-p1-40-r1:q7",
+          "key": "math-5-p1-40-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Aziz va Rahim pulni $4:7$ nisbatda bo‘lishdi. Rahim 6000 so‘m ko‘proq oldi. Rahim necha so‘m oldi?",
@@ -2375,7 +2752,7 @@
       ]
     },
     {
-      "key": "math-5-p1-41-r1",
+      "key": "math-5-p1-41-r2",
       "sequence": 41,
       "title": "Uchta miqdorning nisbati",
       "xp_reward": 20,
@@ -2398,13 +2775,75 @@
             }
           ],
           "y_label": "Qisqichlar soni"
+        },
+        {
+          "id": "p169-uch-rangdagi-qisqichlar",
+          "kind": "image",
+          "src": "matematika-5-p1/p169-uch-rangdagi-qisqichlar.webp",
+          "width": 1030,
+          "height": 283
+        },
+        {
+          "id": "p169-4-6-12-nisbatni-qisqartirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p169-4-6-12-nisbatni-qisqartirish.webp",
+          "width": 371,
+          "height": 220
+        },
+        {
+          "id": "p169-qisqichlarni-ikkitalab-guruhlash",
+          "kind": "image",
+          "src": "matematika-5-p1/p169-qisqichlarni-ikkitalab-guruhlash.webp",
+          "width": 1261,
+          "height": 341
+        },
+        {
+          "id": "p169-qisqich-guruhlarining-nisbati",
+          "kind": "image",
+          "src": "matematika-5-p1/p169-qisqich-guruhlarining-nisbati.webp",
+          "width": 274,
+          "height": 153
+        },
+        {
+          "id": "p170-uch-hadli-nisbat-boshida-bosh-joy",
+          "kind": "image",
+          "src": "matematika-5-p1/p170-uch-hadli-nisbat-boshida-bosh-joy.webp",
+          "width": 384,
+          "height": 234
+        },
+        {
+          "id": "p170-uch-hadni-tortga-bolish",
+          "kind": "image",
+          "src": "matematika-5-p1/p170-uch-hadni-tortga-bolish.webp",
+          "width": 326,
+          "height": 154
+        },
+        {
+          "id": "p170-uch-hadni-tortga-kopaytirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p170-uch-hadni-tortga-kopaytirish.webp",
+          "width": 377,
+          "height": 240
+        },
+        {
+          "id": "p170-15-24-18-nisbatni-qisqartirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p170-15-24-18-nisbatni-qisqartirish.webp",
+          "width": 371,
+          "height": 214
+        },
+        {
+          "id": "p170-uch-hadni-yettiga-kopaytirish",
+          "kind": "image",
+          "src": "matematika-5-p1/p170-uch-hadni-yettiga-kopaytirish.webp",
+          "width": 389,
+          "height": 237
         }
       ],
       "cards": [
         {
           "title": "Uchta hadni tartibda yozing",
           "body": "4 ta ko‘k, 6 ta qizil va 12 ta yashil qisqich bo‘lsa, shu tartibdagi nisbat $4:6:12$ bo‘ladi.",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 169,
@@ -2424,6 +2863,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p169-uch-rangdagi-qisqichlar"
           ]
         },
         {
@@ -2448,6 +2891,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p169-4-6-12-nisbatni-qisqartirish",
+            "p169-qisqichlarni-ikkitalab-guruhlash",
+            "p169-qisqich-guruhlarining-nisbati"
           ]
         },
         {
@@ -2472,6 +2920,11 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "p170-uch-hadli-nisbat-boshida-bosh-joy",
+            "p170-uch-hadni-tortga-bolish",
+            "p170-uch-hadni-tortga-kopaytirish"
           ]
         }
       ],
@@ -2503,7 +2956,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p170-15-24-18-nisbatni-qisqartirish"
         },
         {
           "title": "Nisbatni kattalashtirish",
@@ -2533,12 +2987,13 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p170-uch-hadni-yettiga-kopaytirish"
         }
       ],
       "assessments": [
         {
-          "key": "math-5-p1-41-r1:q1",
+          "key": "math-5-p1-41-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $4:6:30=2:\\square:15$",
@@ -2577,7 +3032,7 @@
           ]
         },
         {
-          "key": "math-5-p1-41-r1:q2",
+          "key": "math-5-p1-41-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $10:25:40=2:5:\\square$",
@@ -2616,7 +3071,7 @@
           ]
         },
         {
-          "key": "math-5-p1-41-r1:q3",
+          "key": "math-5-p1-41-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $28:16:32=\\square:4:8$",
@@ -2655,7 +3110,7 @@
           ]
         },
         {
-          "key": "math-5-p1-41-r1:q4",
+          "key": "math-5-p1-41-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $4:2:3=32:\\square:24$",
@@ -2693,7 +3148,7 @@
           ]
         },
         {
-          "key": "math-5-p1-41-r1:q5",
+          "key": "math-5-p1-41-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $8:9:15=16:\\square:30$",
@@ -2731,7 +3186,7 @@
           ]
         },
         {
-          "key": "math-5-p1-41-r1:q6",
+          "key": "math-5-p1-41-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "$12:36:18$ nisbatining qisqarmas shaklini tanlang.",
@@ -2782,7 +3237,7 @@
           ]
         },
         {
-          "key": "math-5-p1-41-r1:q7",
+          "key": "math-5-p1-41-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Bo‘sh joyni to‘ldiring. $8:9:\\square=24:27:33$",
@@ -2840,7 +3295,7 @@
       ]
     },
     {
-      "key": "math-5-p1-42-r1",
+      "key": "math-5-p1-42-r2",
       "sequence": 42,
       "title": "Uchta miqdorning nisbatiga doir matnli masalalar",
       "xp_reward": 20,
@@ -2867,6 +3322,20 @@
             ]
           ],
           "caption": "Arqonning uch bo‘lagi"
+        },
+        {
+          "id": "p172-arqonning-uch-bolagi",
+          "kind": "image",
+          "src": "matematika-5-p1/p172-arqonning-uch-bolagi.webp",
+          "width": 658,
+          "height": 399
+        },
+        {
+          "id": "p175-uch-qismli-kvadrat",
+          "kind": "image",
+          "src": "matematika-5-p1/p175-uch-qismli-kvadrat.webp",
+          "width": 175,
+          "height": 177
         }
       ],
       "cards": [
@@ -2941,7 +3410,8 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
-          ]
+          ],
+          "figure": "p175-uch-qismli-kvadrat"
         }
       ],
       "examples": [
@@ -2954,7 +3424,6 @@
             "$3 \\times 7 = 21$ m."
           ],
           "answer": "21 m",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 172,
@@ -2974,6 +3443,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p172-arqonning-uch-bolagi"
           ]
         },
         {
@@ -3008,7 +3481,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-42-r1:q1",
+          "key": "math-5-p1-42-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Savatlardagi mevalar massasi nisbati $6:5:4$. Jami massa 75 kg. Eng og‘ir savatda necha kilogramm meva bor?",
@@ -3047,7 +3520,7 @@
           ]
         },
         {
-          "key": "math-5-p1-42-r1:q2",
+          "key": "math-5-p1-42-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Kinoteatrda kattalar, o‘g‘il bolalar va qizlar soni nisbati $3:4:6$. Kattalar 54 nafar. Qizlar o‘g‘il bolalardan nechta ko‘p?",
@@ -3086,7 +3559,7 @@
           ]
         },
         {
-          "key": "math-5-p1-42-r1:q3",
+          "key": "math-5-p1-42-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Arqon $5:2:9$ nisbatda kesildi. Eng qisqa bo‘lak 18 cm. Butun arqon necha santimetr bo‘lgan?",
@@ -3125,7 +3598,7 @@
           ]
         },
         {
-          "key": "math-5-p1-42-r1:q4",
+          "key": "math-5-p1-42-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uchburchak tomonlari nisbati $5:4:7$. Eng uzun tomoni 77 cm. Eng qisqa tomoni necha santimetr?",
@@ -3163,7 +3636,7 @@
           ]
         },
         {
-          "key": "math-5-p1-42-r1:q5",
+          "key": "math-5-p1-42-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Ali, Bahrom va Sarvarning stikerlari soni nisbati $4:6:3$. Sarvarda 15 ta stiker bo‘lsa, uchalasida jami nechta stiker bor?",
@@ -3202,7 +3675,7 @@
           ]
         },
         {
-          "key": "math-5-p1-42-r1:q6",
+          "key": "math-5-p1-42-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Azizda 80 so‘m bor. Rahimda Azizdan 50 so‘m ko‘p, Jasurda Rahimdan 100 so‘m ko‘p. Aziz, Rahim va Jasur pullarining qisqarmas nisbati qanday?",
@@ -3254,7 +3727,7 @@
           ]
         },
         {
-          "key": "math-5-p1-42-r1:q7",
+          "key": "math-5-p1-42-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Uch savatdagi mevalar massasi $6:5:4$ nisbatda. Jami massa 75 kg. Eng yengil savatda necha kilogramm meva bor?",
@@ -3312,7 +3785,7 @@
       ]
     },
     {
-      "key": "math-5-p1-43-r1",
+      "key": "math-5-p1-43-r2",
       "sequence": 43,
       "title": "O‘ylab ko‘ring. Muammoli topshiriq",
       "xp_reward": 20,
@@ -3339,6 +3812,13 @@
             ]
           ],
           "caption": "Sohibning kitoblari"
+        },
+        {
+          "id": "p176-ikki-tildagi-kitoblar-nisbati",
+          "kind": "image",
+          "src": "matematika-5-p1/p176-ikki-tildagi-kitoblar-nisbati.webp",
+          "width": 796,
+          "height": 226
         }
       ],
       "cards": [
@@ -3426,7 +3906,6 @@
             "$(2+5) \\times 5 = 35$ ta kitob jami."
           ],
           "answer": "35 ta",
-          "figure": "f1",
           "evidence": [
             {
               "pdf_page": 176,
@@ -3446,6 +3925,10 @@
               ],
               "verification": "pdf_text_quote_checked"
             }
+          ],
+          "figures": [
+            "f1",
+            "p176-ikki-tildagi-kitoblar-nisbati"
           ]
         },
         {
@@ -3481,7 +3964,7 @@
       ],
       "assessments": [
         {
-          "key": "math-5-p1-43-r1:q1",
+          "key": "math-5-p1-43-r2:q1",
           "phase": "guided",
           "kind": "number",
           "prompt": "Darslikdagi masalada o‘zbekcha kitoblar 15 ta ko‘p va nisbat $2:5$. Bitta bo‘lakka nechta kitob to‘g‘ri keladi?",
@@ -3519,7 +4002,7 @@
           ]
         },
         {
-          "key": "math-5-p1-43-r1:q2",
+          "key": "math-5-p1-43-r2:q2",
           "phase": "guided",
           "kind": "number",
           "prompt": "Inglizcha va o‘zbekcha kitoblar soni nisbati $2:5$. O‘zbekcha kitoblar 15 ta ko‘p. Jami nechta kitob bor?",
@@ -3557,7 +4040,7 @@
           ]
         },
         {
-          "key": "math-5-p1-43-r1:q3",
+          "key": "math-5-p1-43-r2:q3",
           "phase": "independent",
           "kind": "number",
           "prompt": "Inglizcha va o‘zbekcha kitoblar soni nisbati $2:5$. O‘zbekcha kitoblar 24 ta ko‘p. Jami nechta kitob bor?",
@@ -3597,7 +4080,7 @@
           ]
         },
         {
-          "key": "math-5-p1-43-r1:q4",
+          "key": "math-5-p1-43-r2:q4",
           "phase": "independent",
           "kind": "number",
           "prompt": "Inglizcha va o‘zbekcha kitoblar soni nisbati $3:7$. O‘zbekcha kitoblar 20 ta ko‘p. Jami nechta kitob bor?",
@@ -3637,7 +4120,7 @@
           ]
         },
         {
-          "key": "math-5-p1-43-r1:q5",
+          "key": "math-5-p1-43-r2:q5",
           "phase": "independent",
           "kind": "number",
           "prompt": "Inglizcha va o‘zbekcha kitoblar soni nisbati $2:7$. O‘zbekcha kitoblar 30 ta ko‘p. Jami nechta kitob bor?",
@@ -3677,7 +4160,7 @@
           ]
         },
         {
-          "key": "math-5-p1-43-r1:q6",
+          "key": "math-5-p1-43-r2:q6",
           "phase": "independent",
           "kind": "choice",
           "prompt": "Inglizcha va o‘zbekcha kitoblar nisbati $3:5$. O‘zbekcha kitoblar 12 ta ko‘p. Bitta bo‘lakka nechta kitob to‘g‘ri keladi?",
@@ -3729,7 +4212,7 @@
           ]
         },
         {
-          "key": "math-5-p1-43-r1:q7",
+          "key": "math-5-p1-43-r2:q7",
           "phase": "independent",
           "kind": "number",
           "prompt": "Inglizcha va o‘zbekcha kitoblar nisbati $4:7$. O‘zbekcha kitoblar 18 ta ko‘p. Ikkala tilda jami nechta kitob bor?",
