@@ -177,7 +177,8 @@ class NvidiaExplanationProvider(EvidenceSelector):
             if not trial_allowed():
                 raise SelectorUnavailable
         body = self.prepare_payload(context)
-        if not self._slots.acquire(blocking=False):
+        slots = self.slots_for(context)
+        if not slots.acquire(blocking=False):
             raise SelectorUnavailable
         probe = False
         try:
@@ -205,7 +206,7 @@ class NvidiaExplanationProvider(EvidenceSelector):
             if probe:
                 with self._lock:
                     self._half_open = False
-            self._slots.release()
+            slots.release()
 
     def prepare_payload(self, context):
         return reviewed_payload(context)
@@ -257,13 +258,30 @@ class NvidiaExplanationProvider(EvidenceSelector):
     def generation_options(self, context):
         return self.request_options
 
-    def _generate(self, body, context):
+    # Per-mode admission and timing. Quota, key and circuit stay shared.
+    def slots_for(self, context):
+        return self._slots
+
+    def deadline_seconds(self, context):
+        return 16
+
+    def read_timeout_for(self, context):
+        return self.read_timeout_seconds
+
+    def system_message(self, context):
         from services.math_curriculum import ai_style
+        return self.system_prompt(context) + self.system_suffix + ai_style(context)
+
+    def user_content(self, body, context):
+        """The user turn; a mode may attach images after the text body."""
+        return body
+
+    def _generate(self, body, context):
         payload = {"model": self.explanation_model, "messages": [
-            {"role": "system", "content": self.system_prompt(context) + self.system_suffix + ai_style(context)},
-            {"role": "user", "content": body}],
+            {"role": "system", "content": self.system_message(context)},
+            {"role": "user", "content": self.user_content(body, context)}],
             **self.generation_options(context)}
-        deadline = time.monotonic() + 16
+        deadline = time.monotonic() + self.deadline_seconds(context)
         fallback = False
         fallbacks = self.fallback_models_for(context)
         for attempt in range(2):
@@ -276,7 +294,7 @@ class NvidiaExplanationProvider(EvidenceSelector):
             if remaining <= 0:
                 raise SelectorUnavailable
             connect_timeout = min(3, remaining / 2)
-            read_timeout = min(self.read_timeout_seconds, remaining - connect_timeout)
+            read_timeout = min(self.read_timeout_for(context), remaining - connect_timeout)
             if attempt == 0:
                 # Reserve a real second-attempt window rather than letting the
                 # first read consume almost the entire 16-second budget.

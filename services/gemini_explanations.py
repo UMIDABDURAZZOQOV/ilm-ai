@@ -59,13 +59,50 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
         return self.explain(dict(context, mode='subject_chat'))
 
     def generation_options(self, context):
+        if context.get('mode') == 'certificate':
+            # A certificate answer is a calculation. Live trial 2026-12-14:
+            # "low" fudged algebra to reach the key, "high" spent ~7.7k thinking
+            # tokens and stopped on length; "medium" solved in 6-8 s.
+            return dict(self.request_options, reasoning_effort='medium', max_tokens=12000)
         if context.get('mode') == 'subject_chat':
             # Short conversational turns leave time for a bounded format repair.
             # Truncated output still fails closed; no deadline is extended.
             return dict(self.request_options, max_tokens=1200)
         return super().generation_options(context)
 
+    def slots_for(self, context):
+        if context.get('mode') == 'certificate':
+            # Slow solving turns must not fill the chat's two slots.
+            with self._lock:
+                if not hasattr(self, '_certificate_slots'):
+                    import threading
+                    self._certificate_slots = threading.BoundedSemaphore(2)
+            return self._certificate_slots
+        return super().slots_for(context)
+
+    def deadline_seconds(self, context):
+        return 55 if context.get('mode') == 'certificate' else super().deadline_seconds(context)
+
+    def read_timeout_for(self, context):
+        return 45 if context.get('mode') == 'certificate' else super().read_timeout_for(context)
+
+    # Milliy sertifikat solutions (services.certificate_tutor): the question,
+    # its figure and the checked key come from the server bank, not the client.
+    def system_message(self, context):
+        if context.get('mode') == 'certificate':
+            from services.certificate_tutor import system_prompt
+            return system_prompt(context)
+        return super().system_message(context)
+
+    def user_content(self, body, context):
+        if context.get('mode') == 'certificate':
+            from services.certificate_tutor import user_content
+            return user_content(body, context)
+        return super().user_content(body, context)
+
     def prepare_payload(self, context):
+        if context.get('mode') == 'certificate':
+            return context['body']
         if context.get('mode') == 'subject_chat':
             from services.subject_tutor import provider_payload
             return provider_payload(context)
@@ -85,12 +122,18 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
         return super().system_prompt(context)
 
     def validate_content(self, raw, context):
+        if context.get('mode') == 'certificate':
+            from services.certificate_tutor import validate
+            return validate(raw, context)
         if context.get('mode') == 'subject_chat':
             from services.subject_tutor import validate_reply
             return validate_reply(raw, context)
         return super().validate_content(raw, context)
 
     def format_retry_instruction(self, raw, context):
+        if context.get('mode') == 'certificate':
+            from services.certificate_tutor import retry_instruction
+            return retry_instruction(context)
         if context.get('mode') == 'subject_chat':
             from services.subject_tutor import grounding_reason
             reason = grounding_reason(raw, context)
@@ -124,6 +167,9 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
         return None
 
     def content_fields(self, content, context):
+        if context.get('mode') == 'certificate':
+            return dict(language='uz', grounding='checked_key_not_semantic_verification',
+                        paragraphs=content)
         if context.get('mode') == 'subject_chat':
             return dict(language='uz', status=content['status'],
                         grounding='citations_and_quotes_checked_not_semantic_verification',

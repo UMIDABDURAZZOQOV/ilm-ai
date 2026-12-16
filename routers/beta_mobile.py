@@ -23,12 +23,15 @@ from routers import skills, physics_preview, chemistry_preview, world_history_pr
 
 from services.study_help import HelpRequest
 from services.subject_tutor import ChatRequest
+from services.certificate_tutor import ExplainRequest as CertificateExplain
 from services.ai_answer_reports import AnswerReport, reportable, save as save_answer_report
 
 UID = Annotated[int, Depends(get_authenticated_user_id)]
 OWNER = Annotated[int, Depends(verify_user_access)]
 bio_scope = asynccontextmanager(mobile_publication)
 EXPLANATION_RESPONSE_DEADLINE_SECONDS = 18
+# Certificate solving thinks longer (provider deadline 55 s); answers are cached.
+CERTIFICATE_RESPONSE_DEADLINE_SECONDS = 58
 
 # The subject catalogue and grade lists are the same for every learner and
 # change only when content is imported, yet each request recomputed them with
@@ -160,6 +163,26 @@ def create_router(prefix, db_dependency):
             return reportable(reply, uid, report_capability)
         except TimeoutError:
             raise HTTPException(503, 'tutor_timeout') from None
+
+    @router.post('/certificate-explain')
+    async def certificate_explain(data: CertificateExplain, request: Request, db: DB, uid: UID):
+        """Ilmo solves one Milliy sertifikat question; signed-in learners only."""
+        from services import certificate_tutor, study_help as help_service
+        import anyio
+        from functools import partial
+        help_service.throttle(uid)
+        await _require_signed_in(db, uid)
+        context = certificate_tutor.context_for(data)
+        await _thread(help_service.attach_provider_eligibility, db, uid, context)
+        context['any_gemini_model'] = accepts_any_gemini(request)
+        try:
+            with anyio.fail_after(CERTIFICATE_RESPONSE_DEADLINE_SECONDS):
+                reply = await anyio.to_thread.run_sync(
+                    partial(certificate_tutor.explain, context, help_service._provider),
+                    abandon_on_cancel=True)
+        except TimeoutError:
+            raise HTTPException(503, 'tutor_timeout') from None
+        return reportable(reply, uid, request.headers.get('x-ilm-ai-report'))
 
     @router.post('/study-help')
     async def study_help(data: HelpRequest, request: Request, db: DB, uid: UID):
