@@ -7,6 +7,8 @@ The activation reference records operator provenance, not an expert signoff.
 
 from copy import deepcopy
 from functools import lru_cache
+import hashlib
+import json
 import os
 import threading
 import time
@@ -27,6 +29,11 @@ class _CoverageFresh(Exception):
 
 @lru_cache(maxsize=1)
 def expected_rows():
+    """Every reviewed row exactly as the committed files define them (imports)."""
+    return _build_rows(lambda row: row)
+
+
+def _build_rows(keep):
     from services import physics_curriculum as physics
     from services.chemistry_validation import (
         load_lessons as chemistry,
@@ -67,7 +74,7 @@ def expected_rows():
 
     def add(slug, document, grade, content, digest, phase=False):
         _, lesson_type, assessment_type = specs[slug]
-        lessons.setdefault(lesson_type, {})[document["key"]] = dict(
+        lessons.setdefault(lesson_type, {})[document["key"]] = keep(dict(
             key=document["key"],
             subject=slug,
             grade=grade,
@@ -77,9 +84,9 @@ def expected_rows():
             content_sha256=digest,
             title=document["title"],
             content=content,
-        )
+        ))
         for number, q in enumerate(document["assessments"], 0 if phase else 1):
-            questions.setdefault(assessment_type, {})[q["key"]] = dict(
+            questions.setdefault(assessment_type, {})[q["key"]] = keep(dict(
                 key=q["key"],
                 lesson_key=document["key"],
                 order_index=number,
@@ -89,7 +96,7 @@ def expected_rows():
                 ),
                 grading_spec=q["grading_spec"],
                 source_refs=q["source_refs"],
-            )
+            ))
 
     for batch in physics.load_course():
         for row in batch["lessons"]:
@@ -142,9 +149,72 @@ def expected_rows():
 
         specs["matematika"] = (MathBase, MathLesson, MathAssessment)
         math_lessons, math_questions = math_runtime.expected_rows()
-        lessons[MathLesson] = math_lessons
-        questions[MathAssessment] = math_questions
+        lessons[MathLesson] = {k: keep(v) for k, v in math_lessons.items()}
+        del math_lessons
+        questions[MathAssessment] = {k: keep(v) for k, v in math_questions.items()}
     return specs, lessons, questions
+
+
+# Large JSON fields are held as a digest, not as the parsed documents: the
+# full catalogue (every lesson's cards and every grading spec of five subjects)
+# kept ~150 MB resident on a 512 MB instance and got it OOM-killed under load.
+# validate_object still compares every field of every loaded row.
+_DIGEST_FIELDS = frozenset({"content", "public_prompt", "grading_spec", "source_refs"})
+
+
+class _Digest(bytes):
+    """SHA-256 of a JSON value, compared via content_digest()."""
+
+
+def _canonical(value):
+    # Same equality as the old `!=` on parsed JSON: 1 == 1.0, key order ignored.
+    if isinstance(value, dict):
+        return {str(k): _canonical(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_canonical(v) for v in value]
+    if isinstance(value, float) and value.is_integer():
+        return int(value)
+    return value
+
+
+def content_digest(value):
+    text = json.dumps(_canonical(value), sort_keys=True, ensure_ascii=False,
+                      separators=(",", ":"))
+    return _Digest(hashlib.sha256(text.encode("utf-8")).digest())
+
+
+def _compact(row):
+    return {field: content_digest(value) if field in _DIGEST_FIELDS else value
+            for field, value in row.items()}
+
+
+def _return_freed_memory():
+    # glibc keeps freed heap pages; hand the build's transient peak back.
+    try:
+        import ctypes
+        ctypes.CDLL("libc.so.6").malloc_trim(0)
+    except (OSError, AttributeError):
+        pass
+
+
+@lru_cache(maxsize=1)
+def expected_checks():
+    """expected_rows() with large fields digested row by row (never all in memory)."""
+    import gc
+    result = _build_rows(_compact)
+    gc.collect()
+    _return_freed_memory()
+    return result
+
+
+def _matches(instance, row):
+    for field, value in row.items():
+        actual = getattr(instance, field)
+        if isinstance(value, _Digest):
+            actual = content_digest(actual)
+        if actual != value:
+            return False
+    return True
 
 
 def additive_models():
@@ -159,18 +229,16 @@ def additive_models():
 
 
 def authorized(db, slug):
-    return db.info.get(_SCOPE) is _AUTHORIZATION and slug in expected_rows()[0]
+    return db.info.get(_SCOPE) is _AUTHORIZATION and slug in expected_checks()[0]
 
 
 def validate_object(instance):
-    _, lessons, questions = expected_rows()
+    _, lessons, questions = expected_checks()
     expected = lessons.get(type(instance), questions.get(type(instance)))
     if expected is None:
         return
     row = expected.get(instance.key)
-    if row is None or any(
-        getattr(instance, field) != value for field, value in row.items()
-    ):
+    if row is None or not _matches(instance, row):
         raise HTTPException(503, "mobile_release_content_not_reviewed")
 
 
@@ -203,7 +271,7 @@ def publication_db(db=Depends(get_db)):
         raise HTTPException(503, "persistent_release_database_required")
     global _coverage_verified_until
     try:
-        specs, lessons, questions = expected_rows()
+        specs, lessons, questions = expected_checks()
         with _coverage_lock:
             fresh = _coverage_ttl() and time.monotonic() < _coverage_verified_until
         if fresh:

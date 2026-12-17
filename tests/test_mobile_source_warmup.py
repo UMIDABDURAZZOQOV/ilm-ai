@@ -10,7 +10,7 @@ from services.mobile_source_warmup import prepare_reviewed_mobile, warm_reviewed
 def test_only_reviewed_release_prepares_both_existing_caches(monkeypatch, flag):
     calls = []
     monkeypatch.setitem(sys.modules, "services.reviewed_mobile_release", SimpleNamespace(
-        expected_rows=lambda: calls.append("reviewed")))
+        expected_checks=lambda: calls.append("reviewed")))
     monkeypatch.setitem(sys.modules, "services.mobile_publication", SimpleNamespace(
         reviewed_content=lambda: calls.append("biology")))
     monkeypatch.delenv("MOBILE_REVIEWED_RELEASE", raising=False)

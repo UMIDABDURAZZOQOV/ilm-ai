@@ -29,7 +29,8 @@ from services.ai_answer_reports import AnswerReport, reportable, save as save_an
 UID = Annotated[int, Depends(get_authenticated_user_id)]
 OWNER = Annotated[int, Depends(verify_user_access)]
 bio_scope = asynccontextmanager(mobile_publication)
-EXPLANATION_RESPONSE_DEADLINE_SECONDS = 18
+# Provider budget is 34 s for Gemini (two tries); the app waits 60 s.
+EXPLANATION_RESPONSE_DEADLINE_SECONDS = 37
 # Certificate solving thinks longer (provider deadline 55 s); answers are cached.
 CERTIFICATE_RESPONSE_DEADLINE_SECONDS = 58
 
@@ -175,6 +176,10 @@ def create_router(prefix, db_dependency):
         context = certificate_tutor.context_for(data)
         await _thread(help_service.attach_provider_eligibility, db, uid, context)
         context['any_gemini_model'] = accepts_any_gemini(request)
+        # Return the pooled connection before a slow (up to 58 s) Gemini call,
+        # as study-help and subject-chat do; otherwise 5 waits drain the pool.
+        from services.reliability import release_read_transaction
+        await _thread(release_read_transaction, db)
         try:
             with anyio.fail_after(CERTIFICATE_RESPONSE_DEADLINE_SECONDS):
                 reply = await anyio.to_thread.run_sync(

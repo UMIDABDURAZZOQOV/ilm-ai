@@ -176,12 +176,12 @@ def test_released_api_lists_and_runs_math_and_fails_closed_without_rows(released
 
     monkeypatch.setenv("MATH_RELEASE", "true")
     beta_curriculum.sync_math_release()
-    reviewed_mobile_release.expected_rows.cache_clear()
+    reviewed_mobile_release.expected_checks.cache_clear()
 
     def restore():
         monkeypatch.delenv("MATH_RELEASE", raising=False)
         beta_curriculum.sync_math_release()
-        reviewed_mobile_release.expected_rows.cache_clear()
+        reviewed_mobile_release.expected_checks.cache_clear()
         beta_curriculum.book.cache_clear()
 
     request.addfinalizer(restore)

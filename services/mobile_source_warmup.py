@@ -5,10 +5,10 @@ import os
 def warm_reviewed_sources():
     if os.getenv("MOBILE_REVIEWED_RELEASE") != "true":
         return
-    from services.reviewed_mobile_release import expected_rows
+    from services.reviewed_mobile_release import expected_checks
     from services.mobile_publication import reviewed_content
     # Same validators and process-local caches used by request guards.
-    expected_rows()
+    expected_checks()
     reviewed_content()
 
 

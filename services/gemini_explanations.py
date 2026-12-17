@@ -80,11 +80,17 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
             return self._certificate_slots
         return super().slots_for(context)
 
+    # The app waits 60 s for an answer. Gemini sometimes needs 10-15 s, so the
+    # old 16 s budget (8 s for the first try) showed learners "try again" on
+    # answers that were only slow. Two tries of up to 16 s each now fit.
+    CHAT_DEADLINE_SECONDS = 34
+    CHAT_READ_TIMEOUT_SECONDS = 16
+
     def deadline_seconds(self, context):
-        return 55 if context.get('mode') == 'certificate' else super().deadline_seconds(context)
+        return 55 if context.get('mode') == 'certificate' else self.CHAT_DEADLINE_SECONDS
 
     def read_timeout_for(self, context):
-        return 45 if context.get('mode') == 'certificate' else super().read_timeout_for(context)
+        return 45 if context.get('mode') == 'certificate' else self.CHAT_READ_TIMEOUT_SECONDS
 
     # Milliy sertifikat solutions (services.certificate_tutor): the question,
     # its figure and the checked key come from the server bank, not the client.

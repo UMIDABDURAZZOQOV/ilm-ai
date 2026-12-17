@@ -41,8 +41,8 @@ def test_google_only_minimized_post_answer_request(google_transport, subject, co
     assert request['json']['reasoning_effort'] == 'minimal'
     assert request['json']['response_format'] == {'type': 'json_object'}
     assert request['json']['max_tokens'] == 2000
-    assert request['timeout'][1] <= 12
-    assert request['timeout'][1] <= 8
+    # 34 s chat budget: first read is capped at 16 s, leaving a real retry window.
+    assert request['timeout'][1] <= 16
     assert 'quotes[].text' in request['json']['messages'][0]['content']
     assert 'tools' not in request['json']
     assert 'PRIVATE-' not in json.dumps(request['json'])
@@ -182,7 +182,7 @@ def test_timeout_does_not_retry_without_remaining_budget(google_transport, monke
     clock = [100.0]
     monkeypatch.setattr(nvidia_explanations.time, 'monotonic', lambda: clock[0])
     def expired():
-        clock[0] = 114.0
+        clock[0] = 133.0
         google_transport.exception = requests.Timeout('synthetic')
     google_transport.observe = expired
     with pytest.raises(SelectorUnavailable):
@@ -195,7 +195,7 @@ def test_retry_connect_and_read_fit_remaining_deadline(google_transport, monkeyp
     clock = [100.0]
     monkeypatch.setattr(nvidia_explanations.time, 'monotonic', lambda: clock[0])
     google_transport.statuses = [503, 200]
-    google_transport.observe = lambda: clock.__setitem__(0, 113.0)
+    google_transport.observe = lambda: clock.__setitem__(0, 131.0)
     assert GeminiExplanationProvider(KEY).explain(context())['http_status'] == 200
     connect, read = google_transport.calls[1][1]['timeout']
     assert connect > 0 and read > 0 and connect + read <= 3
