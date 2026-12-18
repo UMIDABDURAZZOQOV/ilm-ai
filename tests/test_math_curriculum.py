@@ -74,6 +74,18 @@ def test_expression_and_format_codes():
     assert math_runtime.grade(number, {"value": "o‘n ikki"}) == "not_a_number"
 
 
+@pytest.mark.parametrize("given,expected", [
+    ("к/7", "correct"),   # Cyrillic k on a Russian keyboard
+    ("k:7=", "correct"),  # notebook style with a trailing equals sign
+    ("k ÷ 7 =", "correct"),
+    ("7/к", "incorrect"),
+    ("к/7=8", "invalid_expression"),
+])
+def test_expression_accepts_cyrillic_letters_and_trailing_equals(given, expected):
+    spec = {"kind": "math_value", "answer": {"type": "expression", "value": "k/7", "variables": ["k"]}}
+    assert math_runtime.grade(spec, {"value": given}) == expected
+
+
 def test_lessons_unlock_in_order_and_xp_is_awarded_once(math_db):
     first, second = first_keys()
     with math_db() as db:

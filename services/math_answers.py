@@ -73,6 +73,9 @@ def numbers_equal(given: str, expected: str, *, unit: str | None = None) -> bool
 _EXPR_CHARS = re.compile(r"[0-9a-z+\-*/^(). ]+")
 
 
+_CYRILLIC_LOOKALIKES = str.maketrans("авекмнорстух", "abekmhopctyx")
+
+
 def parse_expression(text: str, variables: list[str]):
     """Parse a school algebra expression in the given single-letter variables."""
     import sympy
@@ -84,6 +87,9 @@ def parse_expression(text: str, variables: list[str]):
     )
 
     value = _clean(text).lower().replace("·", "*").replace("×", "*")
+    # Many phones here type Cyrillic; "к/7" means k/7. A trailing "=" ("k:7=")
+    # is how the school notebook writes it, not part of the expression.
+    value = value.translate(_CYRILLIC_LOOKALIKES).rstrip(" =")
     value = re.sub(r"(\d),(\d)", r"\1.\2", value)
     if not value or not _EXPR_CHARS.fullmatch(value):
         raise AnswerError("invalid_expression")
