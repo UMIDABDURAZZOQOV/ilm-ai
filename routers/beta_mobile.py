@@ -358,7 +358,9 @@ def create_router(prefix, db_dependency):
             result = dict(result, result=completion_presentation(db, result['result']))
         # Textbook pictures name a path in the media repository; serve full URLs.
         from services.lesson_media import with_media_urls
-        result = dict(result, content=with_media_urls(result['content']))
+        from services.lesson_pictures import with_pictures
+        result = dict(result, content=with_media_urls(dict(
+            result['content'], cards=with_pictures(key, result['content']['cards']))))
         if 'questions' in result:
             result['questions'] = with_media_urls(result['questions'])
         return result
@@ -395,13 +397,17 @@ def create_router(prefix, db_dependency):
     def bio_lesson_start(lesson_id: int, data: skills.StartLessonRequest, db: DB,
                          auth_user_id: int = Depends(get_authenticated_user_id)):
         from services import intro_policy
+        from services.lesson_pictures import with_biology_pictures
         content_key = intro_policy.bio_content_key(db, abs(lesson_id))
         if lesson_id >= 0:
             result = skills.start_lesson(lesson_id, data, auth_user_id, db)
-            return result if content_key is None else _bio_main_part(db, lesson_id, content_key, result)
-        if content_key is None:
+            if content_key is not None:
+                result = _bio_main_part(db, lesson_id, content_key, result)
+        elif content_key is None:
             raise HTTPException(404, 'Lesson not found')
-        return _bio_start_part(db, data, auth_user_id, -lesson_id, content_key)
+        else:
+            result = _bio_start_part(db, data, auth_user_id, -lesson_id, content_key)
+        return dict(result, theory=with_biology_pictures(db, abs(lesson_id), result['theory']))
 
     @router.post('/skills/lessons/{lesson_id}/complete', dependencies=[Depends(mobile_publication)])
     def bio_lesson_complete(lesson_id: int, data: skills.CompleteLessonRequest, db: DB,
