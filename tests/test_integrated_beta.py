@@ -255,6 +255,8 @@ def test_beta_callback_only_rewrites_the_existing_safe_mobile_return_uri(beta_ap
 
 def test_public_attempt_keeps_every_verified_teaching_section(beta_api):
     from services import beta_curriculum as beta
+    from services.lesson_media import with_media_urls
+    from services.lesson_pictures import with_pictures
     from services.models import StudySession
     client,factory,_,_=beta_api
     for subject,(runtime,model,_,_) in beta.ADAPTERS.items():
@@ -268,7 +270,13 @@ def test_public_attempt_keeps_every_verified_teaching_section(beta_api):
         with factory() as db:
             snapshot=db.get(StudySession,attempt['attempt_id']).questions['content']
         for section in ('cards','formulas','examples','reflections'):
-            assert attempt['content'][section]==snapshot.get(section,[])
+            expected=snapshot.get(section,[])
+            if section=='cards':
+                # Pictures are added to the served cards, never to the snapshot.
+                expected=with_media_urls(with_pictures(key,expected))
+                bare=lambda cards:[{k:v for k,v in card.items() if k!='figures'} for card in cards]
+                assert bare(expected)==bare(snapshot['cards'])
+            assert attempt['content'][section]==expected
         assert 'grading_spec' not in response.text and '"expected"' not in response.text
 
 
