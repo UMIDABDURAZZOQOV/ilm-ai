@@ -152,6 +152,13 @@ def _build_rows(keep):
         lessons[MathLesson] = {k: keep(v) for k, v in math_lessons.items()}
         del math_lessons
         questions[MathAssessment] = {k: keep(v) for k, v in math_questions.items()}
+    # Ona tili likewise (ONA_TILI_RELEASE=true after its rows are imported).
+    from services import ona_tili_runtime
+    if ona_tili_runtime.release_enabled():
+        from services.ona_tili_models import OnaTiliAssessment, OnaTiliBase, OnaTiliLesson
+
+        specs["ona_tili"] = (OnaTiliBase, OnaTiliLesson, OnaTiliAssessment)
+        lessons[OnaTiliLesson], questions[OnaTiliAssessment] = ona_tili_runtime.expected_rows(keep)
     return specs, lessons, questions
 
 
@@ -219,13 +226,18 @@ def _matches(instance, row):
 
 def additive_models():
     """Tables whose newer reviewed rows may be imported ahead of their code."""
-    from services import math_runtime
+    from services import math_runtime, ona_tili_runtime
 
-    if not math_runtime.release_enabled():
-        return frozenset()
-    from services.math_models import MathAssessment, MathLesson
+    models = set()
+    if math_runtime.release_enabled():
+        from services.math_models import MathAssessment, MathLesson
 
-    return frozenset({MathLesson, MathAssessment})
+        models |= {MathLesson, MathAssessment}
+    if ona_tili_runtime.release_enabled():
+        from services.ona_tili_models import OnaTiliAssessment, OnaTiliLesson
+
+        models |= {OnaTiliLesson, OnaTiliAssessment}
+    return frozenset(models)
 
 
 def authorized(db, slug):

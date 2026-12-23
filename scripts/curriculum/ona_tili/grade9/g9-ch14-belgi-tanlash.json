@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 9,
+  "book_id": "ona-uz-g9-p1",
+  "chapter": {
+    "id": "ona-9-p1-ch14",
+    "order": 14,
+    "title": "Bog‘lovchisiz gapda belgi tanlash"
+  },
+  "lessons": [
+    {
+      "key": "ona-9-p1-36-r1",
+      "sequence": 36,
+      "title": "Ohang, izoh va natijaga mos tinish belgisi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Izohni ajrating",
+          "body": "Keyingi qism oldingi gapdagi umumiy so‘zning ma’nosini ochsa, ikki nuqta qo‘yiladi. Bir voqeadan ikkinchisi tez kelib chiqsa, natijani tire bilan ta’kidlash mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Orzum shul: o‘chmasin"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "ad5915a62588e14fca7117fc4781996b91cb3466f3d60eb14dee3fd298fd1828"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maqolni tinglang",
+          "body": "Yaxshi va yomon so‘z haqidagi maqolni o‘qing. Ikki kesimni toping. Qismlar orasidagi vergulni saqlab o‘qing, keyin zidlikni tire bilan ta’kidlab qayta o‘qing.",
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Yaxshi so‘z qand yedirar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "cc617486d922148ac3d2ff091d869e5c9836c3f2ba59ff4c9be94d7ad7c3bc8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Natijani ta’kidlash",
+          "problem": "«Suv keldi ... nur keldi»da natijani keskin ta’kidlang.",
+          "steps": [
+            "Birinchi voqeani ajrating.",
+            "Ikkinchi voqeaga o‘tishda pauza qiling."
+          ],
+          "answer": "Suv keldi — nur keldi.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Suv keldi – nur keldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "ad5915a62588e14fca7117fc4781996b91cb3466f3d60eb14dee3fd298fd1828"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-9-p1-36-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Orzum shul: yurtim obod bo‘lsin»da qaysi so‘z izohlanadi?",
+          "answer": {
+            "type": "text",
+            "value": "shul"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olmosh orzuning mazmuniga ishora qiladi.",
+            "incorrect": "Yana bir bor qarang: Olmosh orzuning mazmuniga ishora qiladi."
+          },
+          "solution": [
+            "Olmosh orzuning mazmuniga ishora qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Orzum shul: o‘chmasin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "ad5915a62588e14fca7117fc4781996b91cb3466f3d60eb14dee3fd298fd1828"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-36-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Tilagim bitta ... do‘stlarim sog‘ bo‘lsin»da izoh oldidan qaysi belgi kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ikki nuqta"
+            },
+            {
+              "id": "o2",
+              "label": "so‘roq"
+            },
+            {
+              "id": "o3",
+              "label": "nuqta"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingi qism tilakni ochadi.",
+            "incorrect": "Yana bir bor qarang: Keyingi qism tilakni ochadi."
+          },
+          "solution": [
+            "Keyingi qism tilakni ochadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Orzum shul: o‘chmasin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "ad5915a62588e14fca7117fc4781996b91cb3466f3d60eb14dee3fd298fd1828"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-36-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Suv va nur haqidagi maqolda qaysi belgi natijani kuchaytirgan?",
+          "answer": {
+            "type": "text",
+            "value": "tire"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki voqea orasidagi tez bog‘lanish ta’kidlangan.",
+            "incorrect": "Yana bir bor qarang: Ikki voqea orasidagi tez bog‘lanish ta’kidlangan."
+          },
+          "solution": [
+            "Ikki voqea orasidagi tez bog‘lanish ta’kidlangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Suv keldi – nur keldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "ad5915a62588e14fca7117fc4781996b91cb3466f3d60eb14dee3fd298fd1828"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-36-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Yaxshi so‘z qand yedirar, yomon so‘z pand yedirar»da nechta asos bor? Raqam yozing.",
+          "answer": {
+            "type": "text",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har qism o‘z ega va kesimiga ega.",
+            "incorrect": "Yana bir bor qarang: Har qism o‘z ega va kesimiga ega."
+          },
+          "solution": [
+            "Har qism o‘z ega va kesimiga ega."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Yaxshi so‘z qand yedirar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "cc617486d922148ac3d2ff091d869e5c9836c3f2ba59ff4c9be94d7ad7c3bc8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-36-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qand va pand haqidagi maqol qismlarini nima bog‘laydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "va"
+            },
+            {
+              "id": "o2",
+              "label": "ohang"
+            },
+            {
+              "id": "o3",
+              "label": "lekin"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bog‘lovchi ishlatilmagan.",
+            "incorrect": "Yana bir bor qarang: Bog‘lovchi ishlatilmagan."
+          },
+          "solution": [
+            "Bog‘lovchi ishlatilmagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 70,
+              "quote": "Yaxshi so‘z qand yedirar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                70
+              ],
+              "page_text_sha256": [
+                "cc617486d922148ac3d2ff091d869e5c9836c3f2ba59ff4c9be94d7ad7c3bc8c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g9-p1",
+          "file_name": "9-sinf-ona-tili.pdf",
+          "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+          "pdf_pages": [
+            69,
+            70
+          ],
+          "page_text_sha256": [
+            "ad5915a62588e14fca7117fc4781996b91cb3466f3d60eb14dee3fd298fd1828",
+            "cc617486d922148ac3d2ff091d869e5c9836c3f2ba59ff4c9be94d7ad7c3bc8c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1030 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 11,
+  "book_id": "ona-uz-g11-p2",
+  "chapter": {
+    "id": "ona-11-p2-ch03",
+    "order": 3,
+    "title": "Barqaror birikmalar — nutqimiz ko‘rki"
+  },
+  "lessons": [
+    {
+      "key": "ona-11-p2-05-r1",
+      "sequence": 5,
+      "title": "So‘z va ibora teng emas",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ibora doim bo‘yoqdor",
+          "body": "So‘z bo‘yoqli yoki bo‘yoqsiz bo‘ladi, **ibora esa doim bo‘yoqdor**. Ma’nosi so‘zga teng, lekin bo‘yoqdorligi sababli bu tenglik buziladi — iborani so‘z bilan **har doim almashtirib bo‘lmaydi**.",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Shuning uchun iborani"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Iboraning xususiyatlari",
+          "body": "Ibora boshqa tilda **aynan muqobilga ega emas**; **o‘zlashma ibora bo‘lmaydi**. Iboralarni ko‘p qo‘llash — til bilimi va **nutqiy salohiyat** yuqoriligi belgisi.",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Ibora boshqa tilda aynan muqobilga ega emas"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Misollar",
+          "body": "*xursand bo‘lmoq* → *bahri dili ochilmoq*, *ko‘ngli ko‘tarilmoq*; *tez* → *ko‘z ochib yumguncha*, *hash-pash deguncha*.",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "ko‘z ochib yumguncha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "So‘zni ibora bilan almashtirish",
+          "problem": "«Juda tez qaytdi» gapidagi «juda tez» o‘rniga ibora qo‘ying.",
+          "steps": [
+            "Tezlikni bildiruvchi ibora.",
+            "ko‘z ochib yumguncha."
+          ],
+          "answer": "ko‘z ochib yumguncha qaytdi",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "ko‘z ochib yumguncha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-11-p2-05-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Iboralar uslubiy jihatdan qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "har doim bo‘yoqdor"
+            },
+            {
+              "id": "o2",
+              "label": "har doim bo‘yoqsiz"
+            },
+            {
+              "id": "o3",
+              "label": "faqat rasmiy"
+            },
+            {
+              "id": "o4",
+              "label": "faqat ilmiy"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Doim bo‘yoqdor.",
+            "incorrect": "Yana bir bor qarang: Doim bo‘yoqdor."
+          },
+          "solution": [
+            "Doim bo‘yoqdor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Shuning uchun iborani"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-05-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Nega iborani so‘z bilan har doim almashtirib bo‘lmaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ibora uzun"
+            },
+            {
+              "id": "o2",
+              "label": "bo‘yoqdorligi sababli tenglik buziladi"
+            },
+            {
+              "id": "o3",
+              "label": "ibora eskirgan"
+            },
+            {
+              "id": "o4",
+              "label": "ibora chet tildan"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘yoqdorlik.",
+            "incorrect": "Yana bir bor qarang: Bo‘yoqdorlik."
+          },
+          "solution": [
+            "Bo‘yoqdorlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Shuning uchun iborani"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-05-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ibora boshqa tilda aynan muqobilga egami?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ha, doim"
+            },
+            {
+              "id": "o2",
+              "label": "faqat rus tilida"
+            },
+            {
+              "id": "o3",
+              "label": "yo‘q"
+            },
+            {
+              "id": "o4",
+              "label": "faqat ingliz tilida"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ega emas.",
+            "incorrect": "Yana bir bor qarang: Ega emas."
+          },
+          "solution": [
+            "Ega emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Ibora boshqa tilda aynan muqobilga ega emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-05-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "O‘zlashma ibora bo‘ladimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ha"
+            },
+            {
+              "id": "o2",
+              "label": "yo‘q"
+            },
+            {
+              "id": "o3",
+              "label": "faqat arabcha"
+            },
+            {
+              "id": "o4",
+              "label": "faqat forscha"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘lmaydi.",
+            "incorrect": "Yana bir bor qarang: Bo‘lmaydi."
+          },
+          "solution": [
+            "Bo‘lmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Ibora boshqa tilda aynan muqobilga ega emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-05-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Iboralarni ko‘p qo‘llash nimadan dalolat beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "til bilimi va nutqiy salohiyat yuqoriligidan"
+            },
+            {
+              "id": "o2",
+              "label": "savodsizlikdan"
+            },
+            {
+              "id": "o3",
+              "label": "shoshqaloqlikdan"
+            },
+            {
+              "id": "o4",
+              "label": "hech nimadan"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Salohiyat.",
+            "incorrect": "Yana bir bor qarang: Salohiyat."
+          },
+          "solution": [
+            "Salohiyat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "nutqiy salohiyat yuqoriligidan dalolat beradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-05-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«xursand bo‘lmoq» ma’nosidagi ibora qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bahri dili ochilmoq"
+            },
+            {
+              "id": "o2",
+              "label": "ko‘z ochib yumguncha"
+            },
+            {
+              "id": "o3",
+              "label": "hash-pash deguncha"
+            },
+            {
+              "id": "o4",
+              "label": "qulog‘i ding"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! bahri dili ochilmoq.",
+            "incorrect": "Yana bir bor qarang: bahri dili ochilmoq."
+          },
+          "solution": [
+            "bahri dili ochilmoq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "ko‘nglingiz ko‘tariladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g11-p2",
+          "file_name": "ona_tili_2qism_11_uzb.pdf",
+          "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+          "pdf_pages": [
+            49
+          ],
+          "page_text_sha256": [
+            "f408dd9ddede84d0b0976fd74fcd9f5b46f05224fe98487e42307648bcae929d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-11-p2-06-r1",
+      "sequence": 6,
+      "title": "Maqolni o‘rinli qo‘llash; tasviriy ifoda",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Maqol",
+          "body": "Maqol — **xalq og‘zaki ijodi janri** va **til birligi**; ixcham, mazmunli, ta’sirchan ifoda. Biror **nutq vaziyatiga xos**, shuning uchun ba’zan bir-birini **inkor etadi**: *Yaxshilik qil, umidvor bo‘l* — *Yaxshilik qil — unut*. Maqol **evfemizm** vazifasini ham bajaradi.",
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "ixcham, mazmuniy va ta‘sirchanlik"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "7e2ca02676a65644b50590452def8dcbacf47db1450b9d2c9b7bcff33c914c2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tasviriy ifoda",
+          "body": "Narsa nomining **bo‘yoqdor muqobili** bo‘lgan birikma: *oltin qanot qushlar* (samolyot), *aql gimnastikasi* (shaxmat). Ko‘proq **publitsistikaga** xos. Ma’nosi so‘zga teng, lekin bo‘yoqdorligi bilan farqlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "narsalar nomining bo‘yoqdor muqobili"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bitta va ikki narsa",
+          "body": "Bir narsaga bir necha tasviriy ifoda: *maqol — so‘z ko‘rki, otalar so‘zi, fikr qaymog‘i*. Ikki narsaga bitta ifoda (**omonimlik**): *bahor elchisi — qaldirg‘och, boychechak*.",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Tasviriy ifodaga ham omonimlik xos"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tasviriy ifoda",
+          "problem": "«bahor elchisi» qaysi narsalarni bildirishi mumkin?",
+          "steps": [
+            "Ikki narsaga bitta ifoda — omonimlik.",
+            "Qaldirg‘och va boychechak."
+          ],
+          "answer": "qaldirg‘och, boychechak",
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Bahor elchisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-11-p2-06-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Maqol nima?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "faqat she’r"
+            },
+            {
+              "id": "o2",
+              "label": "faqat ilmiy atama"
+            },
+            {
+              "id": "o3",
+              "label": "xalq og‘zaki ijodi janri va til birligi"
+            },
+            {
+              "id": "o4",
+              "label": "chet so‘z"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Janr va til birligi.",
+            "incorrect": "Yana bir bor qarang: Janr va til birligi."
+          },
+          "solution": [
+            "Janr va til birligi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "ixcham, mazmuniy va ta‘sirchanlik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "7e2ca02676a65644b50590452def8dcbacf47db1450b9d2c9b7bcff33c914c2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-06-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Nega maqollar ba’zan bir-birini inkor etadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "xato tuzilgan"
+            },
+            {
+              "id": "o2",
+              "label": "turli tillardan"
+            },
+            {
+              "id": "o3",
+              "label": "eskirgan"
+            },
+            {
+              "id": "o4",
+              "label": "har biri biror nutq vaziyatiga xos"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vaziyatga xos.",
+            "incorrect": "Yana bir bor qarang: Vaziyatga xos."
+          },
+          "solution": [
+            "Vaziyatga xos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "bir-birini inkor etadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "7e2ca02676a65644b50590452def8dcbacf47db1450b9d2c9b7bcff33c914c2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-06-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Maqollar qaysi vazifani ham bajaradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "disfemizm"
+            },
+            {
+              "id": "o2",
+              "label": "evfemizm"
+            },
+            {
+              "id": "o3",
+              "label": "atama"
+            },
+            {
+              "id": "o4",
+              "label": "qisqartma"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Evfemizm.",
+            "incorrect": "Yana bir bor qarang: Evfemizm."
+          },
+          "solution": [
+            "Evfemizm."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 52,
+              "quote": "Maqollar evfemizm vazifasini ham bajaradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                52
+              ],
+              "page_text_sha256": [
+                "7e2ca02676a65644b50590452def8dcbacf47db1450b9d2c9b7bcff33c914c2f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-06-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tasviriy ifoda nima?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qo‘shma so‘z"
+            },
+            {
+              "id": "o2",
+              "label": "maqol"
+            },
+            {
+              "id": "o3",
+              "label": "olmosh"
+            },
+            {
+              "id": "o4",
+              "label": "narsa nomining bo‘yoqdor muqobili bo‘lgan birikma"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘yoqdor muqobil.",
+            "incorrect": "Yana bir bor qarang: Bo‘yoqdor muqobil."
+          },
+          "solution": [
+            "Bo‘yoqdor muqobil."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "narsalar nomining bo‘yoqdor muqobili"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-06-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tasviriy ifoda ko‘proq qaysi uslubga xos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "rasmiy"
+            },
+            {
+              "id": "o2",
+              "label": "ilmiy"
+            },
+            {
+              "id": "o3",
+              "label": "so‘zlashuv"
+            },
+            {
+              "id": "o4",
+              "label": "publitsistik"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Publitsistika.",
+            "incorrect": "Yana bir bor qarang: Publitsistika."
+          },
+          "solution": [
+            "Publitsistika."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "ko‘proq publitsistikaga xos"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-06-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Oltin qanot qushlar uchsin» gapidagi tasviriy ifoda nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "burgutlarni"
+            },
+            {
+              "id": "o2",
+              "label": "samolyotlarni"
+            },
+            {
+              "id": "o3",
+              "label": "kapalaklarni"
+            },
+            {
+              "id": "o4",
+              "label": "bulutlarni"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Samolyot.",
+            "incorrect": "Yana bir bor qarang: Samolyot."
+          },
+          "solution": [
+            "Samolyot."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Oltin qanot qushlar uchsin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-06-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«fikr qaymog‘i» nimaning tasviriy ifodasi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kitobning"
+            },
+            {
+              "id": "o2",
+              "label": "qalamning"
+            },
+            {
+              "id": "o3",
+              "label": "maktabning"
+            },
+            {
+              "id": "o4",
+              "label": "maqolning"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maqol.",
+            "incorrect": "Yana bir bor qarang: Maqol."
+          },
+          "solution": [
+            "Maqol."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "fikr qaymog‘i"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-06-r1:q8",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tasviriy ifodaga omonimlik xosmi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ha"
+            },
+            {
+              "id": "o2",
+              "label": "yo‘q"
+            },
+            {
+              "id": "o3",
+              "label": "faqat she’rda"
+            },
+            {
+              "id": "o4",
+              "label": "faqat ilmiy matnda"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xos.",
+            "incorrect": "Yana bir bor qarang: Xos."
+          },
+          "solution": [
+            "Xos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "Tasviriy ifodaga ham omonimlik xos"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g11-p2",
+          "file_name": "ona_tili_2qism_11_uzb.pdf",
+          "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+          "pdf_pages": [
+            52,
+            56
+          ],
+          "page_text_sha256": [
+            "7e2ca02676a65644b50590452def8dcbacf47db1450b9d2c9b7bcff33c914c2f",
+            "5b2faf075e217ba0f8dac9bcec8a9c8f1e4d04b7877bf6cc8adaf5a09f14353b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

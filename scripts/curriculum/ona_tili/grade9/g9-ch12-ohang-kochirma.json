@@ -1,0 +1,1382 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 9,
+  "book_id": "ona-uz-g9-p1",
+  "chapter": {
+    "id": "ona-9-p1-ch12",
+    "order": 12,
+    "title": "Bog‘lovchisiz gap va ko‘chirma"
+  },
+  "lessons": [
+    {
+      "key": "ona-9-p1-28-r1",
+      "sequence": 28,
+      "title": "Uch xil bog‘lanishni ajratish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ohang va munosabat",
+          "body": "Bog‘lovchisiz qo‘shma gapda qismlar mazmun va ohang orqali birikadi. Ketma-ket voqealarda vergul, ikkinchi qism birinchining sababini ochganda ikki nuqta qo‘yilishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Bog‘lovchisiz qo‘shma gaplarga to‘rtta"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "57bfd1d24ec067ab784d45cc231d94ddc3e8cf96b9b166cb094497f30ed2bc9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Belgini himoya qiling",
+          "body": "Ketma-ketlik va sababga ikkitadan misol yozing. Sabab bildirgan gaplarga chunki qo‘yib, tanlagan belgingizni tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "tinish belgilarining qo‘yilishini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "57bfd1d24ec067ab784d45cc231d94ddc3e8cf96b9b166cb094497f30ed2bc9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sababni sinash",
+          "problem": "«Sayr bekor bo‘ldi ... yomg‘ir yog‘di»da ikkinchi qism sabab. Belgini qo‘ying.",
+          "steps": [
+            "Nega bekor bo‘lganini so‘rang.",
+            "Chunki bilan sinang."
+          ],
+          "answer": "Sayr bekor bo‘ldi: yomg‘ir yog‘di.",
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Qo‘shma gaplarni topib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "71dc67c6cf44173c774d0268b00a7cd6c08a3318dee0fa3a7e75f1365630dc1e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-9-p1-28-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bog‘lovchisiz gapni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tun ketdi, kun chiqdi"
+            },
+            {
+              "id": "o2",
+              "label": "Tun ketdi va kun chiqdi"
+            },
+            {
+              "id": "o3",
+              "label": "Tun ketsa, kun chiqadi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qismlar faqat ohang bilan bog‘langan.",
+            "incorrect": "Yana bir bor qarang: Qismlar faqat ohang bilan bog‘langan."
+          },
+          "solution": [
+            "Qismlar faqat ohang bilan bog‘langan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Bog‘lovchisiz qo‘shma gaplarga to‘rtta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "57bfd1d24ec067ab784d45cc231d94ddc3e8cf96b9b166cb094497f30ed2bc9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-28-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Yo‘l berk: ko‘prik buzilgan»da ikkinchi qism nima beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "maqsad"
+            },
+            {
+              "id": "o2",
+              "label": "sanoq"
+            },
+            {
+              "id": "o3",
+              "label": "sabab"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Berk bo‘lish sababi ochilgan.",
+            "incorrect": "Yana bir bor qarang: Berk bo‘lish sababi ochilgan."
+          },
+          "solution": [
+            "Berk bo‘lish sababi ochilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "tinish belgilarining qo‘yilishini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "57bfd1d24ec067ab784d45cc231d94ddc3e8cf96b9b166cb094497f30ed2bc9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-28-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Qor yog‘di va dala oqardi» qanday gap?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ergashgan"
+            },
+            {
+              "id": "o2",
+              "label": "bog‘langan"
+            },
+            {
+              "id": "o3",
+              "label": "bog‘lovchisiz"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Va teng bog‘lovchi.",
+            "incorrect": "Yana bir bor qarang: Va teng bog‘lovchi."
+          },
+          "solution": [
+            "Va teng bog‘lovchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Bog‘lovchisiz qo‘shma gaplarga to‘rtta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "57bfd1d24ec067ab784d45cc231d94ddc3e8cf96b9b166cb094497f30ed2bc9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-28-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«U gapirsa, men tinglayman»da nima bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ayiruv"
+            },
+            {
+              "id": "o2",
+              "label": "shart mayli"
+            },
+            {
+              "id": "o3",
+              "label": "inkor"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gapirsa -sa bilan shakllangan.",
+            "incorrect": "Yana bir bor qarang: Gapirsa -sa bilan shakllangan."
+          },
+          "solution": [
+            "Gapirsa -sa bilan shakllangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 72,
+              "quote": "Qo‘shma gaplarni topib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                72
+              ],
+              "page_text_sha256": [
+                "71dc67c6cf44173c774d0268b00a7cd6c08a3318dee0fa3a7e75f1365630dc1e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-28-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sababni tekshirish uchun qaysi bog‘lovchi mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yoki"
+            },
+            {
+              "id": "o2",
+              "label": "chunki"
+            },
+            {
+              "id": "o3",
+              "label": "va"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chunki sababni aniq bildiradi.",
+            "incorrect": "Yana bir bor qarang: Chunki sababni aniq bildiradi."
+          },
+          "solution": [
+            "Chunki sababni aniq bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "tinish belgilarining qo‘yilishini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "57bfd1d24ec067ab784d45cc231d94ddc3e8cf96b9b166cb094497f30ed2bc9a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g9-p1",
+          "file_name": "9-sinf-ona-tili.pdf",
+          "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+          "pdf_pages": [
+            72,
+            73
+          ],
+          "page_text_sha256": [
+            "71dc67c6cf44173c774d0268b00a7cd6c08a3318dee0fa3a7e75f1365630dc1e",
+            "57bfd1d24ec067ab784d45cc231d94ddc3e8cf96b9b166cb094497f30ed2bc9a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-9-p1-29-r1",
+      "sequence": 29,
+      "title": "Maqolni bog‘lovchi bilan qayta aytish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ma’noni saqlash",
+          "body": "Avval qismlardagi munosabatni aniqlang. Qiyosda esa, qarshilantirishda lekin, shart munosabatida -sa mos kelishi mumkin. Natijani asl fikr bilan qiyoslang.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Gaplarni bog‘langan va ergashgan"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maqolni tahrirlang",
+          "body": "Yaxshi va yomon so‘z haqidagi maqolni avval esa yordamida qiyoslang. So‘ng yaxshi gapirishni shart qilib yangi gap yarating.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Yomon til boshga balo"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tushgan kesim",
+          "problem": "«Donning achchig‘i yaxshi, so‘zning — shirini»ni to‘ldiring.",
+          "steps": [
+            "Ikkinchi qismda tushgan kesimni tiklang.",
+            "Qiyos vositasini kiriting."
+          ],
+          "answer": "Donning achchig‘i yaxshi, so‘zning esa shirini yaxshi.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Donning achchig‘i yaxshi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-9-p1-29-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Tushgan kesimni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "yaxshi"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkinchi qismga ham shu hukm tegishli.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi qismga ham shu hukm tegishli."
+          },
+          "solution": [
+            "Ikkinchi qismga ham shu hukm tegishli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Donning achchig‘i yaxshi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-29-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qiyos uchun qaysi vosita mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chunki"
+            },
+            {
+              "id": "o2",
+              "label": "esa"
+            },
+            {
+              "id": "o3",
+              "label": "deb"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Esa ikki belgini qiyoslaydi.",
+            "incorrect": "Yana bir bor qarang: Esa ikki belgini qiyoslaydi."
+          },
+          "solution": [
+            "Esa ikki belgini qiyoslaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Donning achchig‘i yaxshi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-29-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Yaxshi tilga qarshi qo‘yilgan sifatni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "yomon"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Antonimlar zidlikni ochadi.",
+            "incorrect": "Yana bir bor qarang: Antonimlar zidlikni ochadi."
+          },
+          "solution": [
+            "Antonimlar zidlikni ochadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Yomon til boshga balo"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-29-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Yaxshi so‘zlasang, hurmat topasan»da birinchi qism nima?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "shart"
+            },
+            {
+              "id": "o2",
+              "label": "sabab"
+            },
+            {
+              "id": "o3",
+              "label": "izoh"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hurmat topish sharti berilgan.",
+            "incorrect": "Yana bir bor qarang: Hurmat topish sharti berilgan."
+          },
+          "solution": [
+            "Hurmat topish sharti berilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Gaplarni bog‘langan va ergashgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-29-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "O‘zgartirishni tekshirish mezoni qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harflar soni"
+            },
+            {
+              "id": "o2",
+              "label": "qator uzunligi"
+            },
+            {
+              "id": "o3",
+              "label": "mazmuniy aloqa"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bog‘lovchi munosabatni saqlashi kerak.",
+            "incorrect": "Yana bir bor qarang: Bog‘lovchi munosabatni saqlashi kerak."
+          },
+          "solution": [
+            "Bog‘lovchi munosabatni saqlashi kerak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Gaplarni bog‘langan va ergashgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g9-p1",
+          "file_name": "9-sinf-ona-tili.pdf",
+          "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+          "pdf_pages": [
+            74
+          ],
+          "page_text_sha256": [
+            "4f3b3384270207692a965a582a9f41c5169c889101bc2d554671d30af03795d0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-9-p1-30-r1",
+      "sequence": 30,
+      "title": "Oripov she’ridan bog‘lovchisiz bayonga",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "She’r va nasr",
+          "body": "She’riy misralardagi qismlarni avval oddiy tartibda o‘qing. Ular orasiga mazmunga mos bog‘lovchi qo‘shing. Ohang o‘zgarsa ham fikrni saqlang.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Vatan bag‘rin go‘zal bo‘ston"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "9993c9c3a207e9e2617b3f82ed91f7b85b8027e76a2f58c23994978a60bcd13f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Lug‘atli mashq",
+          "body": "Muruvvatga mehr-shafqat, ma’rifatga bilim va ong izohini qo‘ying. Shu so‘zlar bilan yurtga foyda keltirish haqida ikki asosli gap yozing.",
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "Muruvvat-u ma‘rifatdir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "72057dfb9f3d07526e29298cf1b6b240edcbc70a376c4de0caf3760102275b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sababni ixchamlash",
+          "problem": "«Suhbatga to‘ymayman, chunki so‘zlaringiz samimiy»ni bog‘lovchisiz ayting.",
+          "steps": [
+            "Sababni ikkinchi qismda saqlang.",
+            "Chunki o‘rnida ikki nuqta ishlating."
+          ],
+          "answer": "Suhbatga to‘ymayman: so‘zlaringiz samimiy.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Suhbatingizga sira to‘ymayman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "9993c9c3a207e9e2617b3f82ed91f7b85b8027e76a2f58c23994978a60bcd13f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-9-p1-30-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Muruvvatga mos izoh qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "mehr-shafqat"
+            },
+            {
+              "id": "o2",
+              "label": "befarqlik"
+            },
+            {
+              "id": "o3",
+              "label": "shoshilish"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Muruvvat yaxshilik qilishga moyillikdir.",
+            "incorrect": "Yana bir bor qarang: Muruvvat yaxshilik qilishga moyillikdir."
+          },
+          "solution": [
+            "Muruvvat yaxshilik qilishga moyillikdir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 75,
+              "quote": "Muruvvat-u ma‘rifatdir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                75
+              ],
+              "page_text_sha256": [
+                "72057dfb9f3d07526e29298cf1b6b240edcbc70a376c4de0caf3760102275b82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-30-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bo‘ston qanday joy?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "quruq dasht"
+            },
+            {
+              "id": "o2",
+              "label": "tog‘ cho‘qqisi"
+            },
+            {
+              "id": "o3",
+              "label": "obod bog‘"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yurt obodligi tasvirlanadi.",
+            "incorrect": "Yana bir bor qarang: Yurt obodligi tasvirlanadi."
+          },
+          "solution": [
+            "Yurt obodligi tasvirlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Vatan bag‘rin go‘zal bo‘ston"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "9993c9c3a207e9e2617b3f82ed91f7b85b8027e76a2f58c23994978a60bcd13f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-30-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Misolda olib tashlangan bog‘lovchini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "chunki"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U sababni bildiradi.",
+            "incorrect": "Yana bir bor qarang: U sababni bildiradi."
+          },
+          "solution": [
+            "U sababni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Suhbatingizga sira to‘ymayman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "9993c9c3a207e9e2617b3f82ed91f7b85b8027e76a2f58c23994978a60bcd13f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-30-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sababni ajratgan belgi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘roq"
+            },
+            {
+              "id": "o2",
+              "label": "qavs"
+            },
+            {
+              "id": "o3",
+              "label": "ikki nuqta"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyingi qism sababni ochadi.",
+            "incorrect": "Yana bir bor qarang: Keyingi qism sababni ochadi."
+          },
+          "solution": [
+            "Keyingi qism sababni ochadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Suhbatingizga sira to‘ymayman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "9993c9c3a207e9e2617b3f82ed91f7b85b8027e76a2f58c23994978a60bcd13f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-30-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Zamon keldi, biz yurtni obod qilaylik»da ikkinchi qism qanday maqsadda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "undash"
+            },
+            {
+              "id": "o2",
+              "label": "xabarni inkor qilish"
+            },
+            {
+              "id": "o3",
+              "label": "so‘rash"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qilaylik birgalikdagi ishga chorlaydi.",
+            "incorrect": "Yana bir bor qarang: Qilaylik birgalikdagi ishga chorlaydi."
+          },
+          "solution": [
+            "Qilaylik birgalikdagi ishga chorlaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Vatan bag‘rin go‘zal bo‘ston"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "9993c9c3a207e9e2617b3f82ed91f7b85b8027e76a2f58c23994978a60bcd13f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g9-p1",
+          "file_name": "9-sinf-ona-tili.pdf",
+          "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+          "pdf_pages": [
+            75,
+            76
+          ],
+          "page_text_sha256": [
+            "72057dfb9f3d07526e29298cf1b6b240edcbc70a376c4de0caf3760102275b82",
+            "9993c9c3a207e9e2617b3f82ed91f7b85b8027e76a2f58c23994978a60bcd13f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-9-p1-31-r1",
+      "sequence": 31,
+      "title": "Guliston suhbatida muallif va qahramon",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ko‘chirma savol",
+          "body": "Muallif gapi so‘zlovchini ko‘rsatadi. U avval kelsa, undan keyin ikki nuqta qo‘yiladi. Ko‘chirma savolning so‘roq belgisi yopuvchi qo‘shtirnoqdan oldin yoziladi.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Muallif gapi va ko‘chirma gaplarni"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Dialogdan bayonga",
+          "body": "Do‘stning savoli va yozuvchining kitob haqidagi javobini ajrating. Ularni ikki ko‘chirma gap shaklida yozing. Keyin do‘st nima so‘raganini o‘z so‘zingiz bilan ayting.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Guliston» nomli kitob"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Savol chegarasi",
+          "problem": "«Do‘stim so‘radi» va «Qanday tadbir ko‘riladi?»ni birlashtiring.",
+          "steps": [
+            "Muallif gapini oldin yozing.",
+            "Savolni qo‘shtirnoqqa oling."
+          ],
+          "answer": "Do‘stim so‘radi: «Qanday tadbir ko‘riladi?»",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Xo‘sh, u holda qanday tadbir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-9-p1-31-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kim gapirganini qaysi qism bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "muallif gapi"
+            },
+            {
+              "id": "o2",
+              "label": "epigraf"
+            },
+            {
+              "id": "o3",
+              "label": "sarlavha"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nutq egasi shu qismda.",
+            "incorrect": "Yana bir bor qarang: Nutq egasi shu qismda."
+          },
+          "solution": [
+            "Nutq egasi shu qismda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Muallif gapi va ko‘chirma gaplarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-31-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Savol oxiridagi belgi qayerda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yopuvchi qo‘shtirnoqdan oldin"
+            },
+            {
+              "id": "o2",
+              "label": "qo‘shtirnoqdan keyin"
+            },
+            {
+              "id": "o3",
+              "label": "gap boshida"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Belgi savolning o‘ziga tegishli.",
+            "incorrect": "Yana bir bor qarang: Belgi savolning o‘ziga tegishli."
+          },
+          "solution": [
+            "Belgi savolning o‘ziga tegishli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Xo‘sh, u holda qanday tadbir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-31-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Do‘stim so‘radi»dan keyin nima qo‘yiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ikki nuqta"
+            },
+            {
+              "id": "o2",
+              "label": "nuqta"
+            },
+            {
+              "id": "o3",
+              "label": "qavs"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keyin aynan nutq keladi.",
+            "incorrect": "Yana bir bor qarang: Keyin aynan nutq keladi."
+          },
+          "solution": [
+            "Keyin aynan nutq keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Muallif gapi va ko‘chirma gaplarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-31-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Kitob nomini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "Guliston"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Javobda kitob nomi aytilgan.",
+            "incorrect": "Yana bir bor qarang: Javobda kitob nomi aytilgan."
+          },
+          "solution": [
+            "Javobda kitob nomi aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Guliston» nomli kitob"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-9-p1-31-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Do‘stim qanday tadbir ko‘rilishini so‘radi» qanday bayon?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ko‘chirma"
+            },
+            {
+              "id": "o2",
+              "label": "undalma"
+            },
+            {
+              "id": "o3",
+              "label": "o‘zlashtirma"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nutq mazmuni qayta berilgan.",
+            "incorrect": "Yana bir bor qarang: Nutq mazmuni qayta berilgan."
+          },
+          "solution": [
+            "Nutq mazmuni qayta berilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Xo‘sh, u holda qanday tadbir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g9-p1",
+              "file_name": "9-sinf-ona-tili.pdf",
+              "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g9-p1",
+          "file_name": "9-sinf-ona-tili.pdf",
+          "sha256": "0c6699afba20ee917f82852e156bc579bf3962bbd616e0fc3751e1174e0630f8",
+          "pdf_pages": [
+            87
+          ],
+          "page_text_sha256": [
+            "75670f7bed10eb8baa9f1fb9d26ea64d17fb8a54adf49fd15875c58d03cefaa8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

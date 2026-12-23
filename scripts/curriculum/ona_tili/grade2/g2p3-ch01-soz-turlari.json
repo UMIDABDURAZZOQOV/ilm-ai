@@ -1,0 +1,990 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 2,
+  "book_id": "ona-uz-g2-p3",
+  "chapter": {
+    "id": "ona-2-p3-ch01",
+    "order": 1,
+    "title": "So‘z turlari va bosh harf"
+  },
+  "lessons": [
+    {
+      "key": "ona-2-p3-01-r1",
+      "sequence": 1,
+      "title": "So‘z yasalishi. Kim? Nima? Bosh harf",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘z yasalishi",
+          "body": "Mustaqil so‘zlardan **yangi so‘z** yasash mumkin: *atir + gul = atirgul*. Bu — **so‘z yasalishi**.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Bir nechta mustaqil so‘zlardan yangi so‘z yasash mumkin"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "17c2172c8b3ac792dfa39b923964c0a5b5512fed93852c5e6c4384288b16da76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kim? Nima?",
+          "body": "**Kasb-hunar** bildirgan so‘zlar ham **Kim?** so‘rog‘iga javob: *haydovchi, dehqon*. Narsa nomi — **Nima?**: *ayiq, tosh, daftar*. Ko‘pligi — **Kimlar? Nimalar?**",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Insonlarning kasb-hunarini bildirgan so‘zlar ham Kim? so‘rog‘iga javob boladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "089c294a60cf989d016f91ed9045a54e6517471af1dc3cb19f54ddd3350323ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bosh harf",
+          "body": "**Ism, familiya**, **shahar, qishloq, ko‘cha, daryo** nomlari va hayvon **laqablari** (*Boychibor, Olapar, Momiq*) bosh harf bilan yoziladi.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Shahar, qishloq, ko‘cha va daryo nomlari bosh harf bilan yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "1f09805f961ba6bc0688d6d40acf224e8b573dbd7d8294bc42d4a080686eddfe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yangi so‘z",
+          "problem": "«atir» va «gul» so‘zlaridan qanday yangi so‘z yasaladi?",
+          "steps": [
+            "Ikki so‘z qo‘shiladi.",
+            "Bitta yangi so‘z."
+          ],
+          "answer": "atirgul",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Buni so‘z yasalishi deb ataymiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "17c2172c8b3ac792dfa39b923964c0a5b5512fed93852c5e6c4384288b16da76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p3-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«atirgul» so‘zi qanday hosil bo‘lgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "atirg + ul"
+            },
+            {
+              "id": "o2",
+              "label": "atir + gul"
+            },
+            {
+              "id": "o3",
+              "label": "a + tirgul"
+            },
+            {
+              "id": "o4",
+              "label": "atirgu + l"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘z yasalishi.",
+            "incorrect": "Yana bir bor qarang: So‘z yasalishi."
+          },
+          "solution": [
+            "So‘z yasalishi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Bir nechta mustaqil so‘zlardan yangi so‘z yasash mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "17c2172c8b3ac792dfa39b923964c0a5b5512fed93852c5e6c4384288b16da76"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«dehqon» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nima?"
+            },
+            {
+              "id": "o2",
+              "label": "Kim?"
+            },
+            {
+              "id": "o3",
+              "label": "Qanday?"
+            },
+            {
+              "id": "o4",
+              "label": "Nechta?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kasb — Kim?",
+            "incorrect": "Yana bir bor qarang: Kasb — Kim?"
+          },
+          "solution": [
+            "Kasb — Kim?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Insonlarning kasb-hunarini bildirgan so‘zlar ham Kim? so‘rog‘iga javob boladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "089c294a60cf989d016f91ed9045a54e6517471af1dc3cb19f54ddd3350323ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«daftar» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nima?"
+            },
+            {
+              "id": "o2",
+              "label": "Kim?"
+            },
+            {
+              "id": "o3",
+              "label": "Kimlar?"
+            },
+            {
+              "id": "o4",
+              "label": "Nima qildi?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Narsa — Nima?",
+            "incorrect": "Yana bir bor qarang: Narsa — Nima?"
+          },
+          "solution": [
+            "Narsa — Nima?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Narsalarning nomini bildirgan so‘zlar Nima?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "089c294a60cf989d016f91ed9045a54e6517471af1dc3cb19f54ddd3350323ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«toshlar» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kimlar?"
+            },
+            {
+              "id": "o2",
+              "label": "Nimalar?"
+            },
+            {
+              "id": "o3",
+              "label": "Kim?"
+            },
+            {
+              "id": "o4",
+              "label": "Nima?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘p narsa.",
+            "incorrect": "Yana bir bor qarang: Ko‘p narsa."
+          },
+          "solution": [
+            "Ko‘p narsa."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Birdan ortiq narsani bildirgan so‘zlar Nimalar? so‘rog‘iga javob bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "d0a30a910172375c0641911b7e1b5bb4af4fa9601e853031696650e07513f9fb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-01-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z bosh harf bilan yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "it"
+            },
+            {
+              "id": "o2",
+              "label": "mushuk"
+            },
+            {
+              "id": "o3",
+              "label": "ot"
+            },
+            {
+              "id": "o4",
+              "label": "Olapar (itning laqabi)"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Laqab — bosh harf.",
+            "incorrect": "Yana bir bor qarang: Laqab — bosh harf."
+          },
+          "solution": [
+            "Laqab — bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Boychibor G‘irko‘k Momiq Mosh Qoplon Olapar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "8ed4fbac798d63b3eba2ffd631132662b40fe9659a5d756809cb14248b38bd1b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-01-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Biz amudaryo bo‘yida yashaymiz."
+            },
+            {
+              "id": "o2",
+              "label": "biz Amudaryo bo‘yida yashaymiz."
+            },
+            {
+              "id": "o3",
+              "label": "Biz Amudaryo Bo‘yida yashaymiz."
+            },
+            {
+              "id": "o4",
+              "label": "Biz Amudaryo bo‘yida yashaymiz."
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Daryo nomi — bosh harf.",
+            "incorrect": "Yana bir bor qarang: Daryo nomi — bosh harf."
+          },
+          "solution": [
+            "Daryo nomi — bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Shahar, qishloq, ko‘cha va daryo nomlari bosh harf bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "1f09805f961ba6bc0688d6d40acf224e8b573dbd7d8294bc42d4a080686eddfe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-01-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kishining familiyasi qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kichik harf bilan"
+            },
+            {
+              "id": "o2",
+              "label": "bosh harf bilan"
+            },
+            {
+              "id": "o3",
+              "label": "qavs ichida"
+            },
+            {
+              "id": "o4",
+              "label": "qo‘shtirnoqda"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bosh harf.",
+            "incorrect": "Yana bir bor qarang: Bosh harf."
+          },
+          "solution": [
+            "Bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Kishilarning ismi va familiyasi bosh harf bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "d0b644f2f803bf7df0cbcab48a6e62faa7c481ab36d18c84148461d04dc78cfc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p3",
+          "file_name": "2-sinf-ona-tili-3-qism.pdf",
+          "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+          "pdf_pages": [
+            10,
+            25,
+            29,
+            37,
+            47,
+            59
+          ],
+          "page_text_sha256": [
+            "17c2172c8b3ac792dfa39b923964c0a5b5512fed93852c5e6c4384288b16da76",
+            "089c294a60cf989d016f91ed9045a54e6517471af1dc3cb19f54ddd3350323ad",
+            "d0a30a910172375c0641911b7e1b5bb4af4fa9601e853031696650e07513f9fb",
+            "d0b644f2f803bf7df0cbcab48a6e62faa7c481ab36d18c84148461d04dc78cfc",
+            "8ed4fbac798d63b3eba2ffd631132662b40fe9659a5d756809cb14248b38bd1b",
+            "1f09805f961ba6bc0688d6d40acf224e8b573dbd7d8294bc42d4a080686eddfe"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p3-02-r1",
+      "sequence": 2,
+      "title": "Harakat, belgi, sanoq va tartib",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Harakat — uch zamon",
+          "body": "**Nima qildi?** — *yozdi, uchdi*; **Nima qilyapti?** — *yozyapti, uchyapti*; **Nima qiladi?** — *yozadi, uchadi*.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Nima qildi? - Yozdi, uchdi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "a74d25bd3f4ed3a93e334ba7a53700ec3d3b9ce9802015db9ce610ae6b5a1f98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qarama-qarshi belgilar",
+          "body": "Belgi so‘zlari orasida **qarama-qarshi** ma’nolilari bor: *novvot — shirin*, *garmdori — achchiq*.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "novvot - shirin, garmdori esa achchiq"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "7018a0fa180443aab95a02c21012bc382cee9dd6a0b9e30be40b48d73f0b0c69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sanoq va tartib",
+          "body": "**Nechta? Qancha?** — sanoq: *o‘nta nok, bir qop un*. **Nechanchi?** — tartib: *to‘qqizinchi may*.",
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Shaxs va narsaning tartibini bildirgan so‘zlar Nechanchi?"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "e02d57ff4eb8ea15a7e6b243108e15fb73f21616cb1461c4fa0b75728a59f768"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "So‘roq berish",
+          "problem": "«Qush uchyapti» — «uchyapti» qaysi so‘roqqa javob?",
+          "steps": [
+            "Harakat hozir bo‘lyapti.",
+            "Nima qilyapti?"
+          ],
+          "answer": "Nima qilyapti?",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Nima qilyapti? - Yozyapti, uchyapti"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "a74d25bd3f4ed3a93e334ba7a53700ec3d3b9ce9802015db9ce610ae6b5a1f98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p3-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«yozdi» qaysi so‘roqqa javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nima qildi?"
+            },
+            {
+              "id": "o2",
+              "label": "Nima qilyapti?"
+            },
+            {
+              "id": "o3",
+              "label": "Nima qiladi?"
+            },
+            {
+              "id": "o4",
+              "label": "Qanday?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘tgan ish.",
+            "incorrect": "Yana bir bor qarang: O‘tgan ish."
+          },
+          "solution": [
+            "O‘tgan ish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Nima qildi? - Yozdi, uchdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "a74d25bd3f4ed3a93e334ba7a53700ec3d3b9ce9802015db9ce610ae6b5a1f98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-02-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«uchadi» qaysi so‘roqqa javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nima qildi?"
+            },
+            {
+              "id": "o2",
+              "label": "Nima qilyapti?"
+            },
+            {
+              "id": "o3",
+              "label": "Kim?"
+            },
+            {
+              "id": "o4",
+              "label": "Nima qiladi?"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima qiladi?",
+            "incorrect": "Yana bir bor qarang: Nima qiladi?"
+          },
+          "solution": [
+            "Nima qiladi?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Nima qiladi? - Yozadi, uchadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "a74d25bd3f4ed3a93e334ba7a53700ec3d3b9ce9802015db9ce610ae6b5a1f98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-02-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«yozyapti» qaysi so‘roqqa javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nima qildi?"
+            },
+            {
+              "id": "o2",
+              "label": "Nima?"
+            },
+            {
+              "id": "o3",
+              "label": "Nechanchi?"
+            },
+            {
+              "id": "o4",
+              "label": "Nima qilyapti?"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hozir bo‘layotgan ish.",
+            "incorrect": "Yana bir bor qarang: Hozir bo‘layotgan ish."
+          },
+          "solution": [
+            "Hozir bo‘layotgan ish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "Nima qilyapti? - Yozyapti, uchyapti"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "a74d25bd3f4ed3a93e334ba7a53700ec3d3b9ce9802015db9ce610ae6b5a1f98"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-02-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«shirin» so‘zining qarama-qarshisi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "novvot"
+            },
+            {
+              "id": "o2",
+              "label": "mazali"
+            },
+            {
+              "id": "o3",
+              "label": "achchiq"
+            },
+            {
+              "id": "o4",
+              "label": "issiq"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! shirin — achchiq.",
+            "incorrect": "Yana bir bor qarang: shirin — achchiq."
+          },
+          "solution": [
+            "shirin — achchiq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "novvot - shirin, garmdori esa achchiq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "7018a0fa180443aab95a02c21012bc382cee9dd6a0b9e30be40b48d73f0b0c69"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«o‘nta» so‘zi qaysi so‘roqqa javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nechanchi?"
+            },
+            {
+              "id": "o2",
+              "label": "Qanday?"
+            },
+            {
+              "id": "o3",
+              "label": "Nechta?"
+            },
+            {
+              "id": "o4",
+              "label": "Kim?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sanoq.",
+            "incorrect": "Yana bir bor qarang: Sanoq."
+          },
+          "solution": [
+            "Sanoq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Shaxs va narsaning sanog‘ini bildirgan so‘zlar Nechta? Qancha? so‘roqlariga javob bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "e02d57ff4eb8ea15a7e6b243108e15fb73f21616cb1461c4fa0b75728a59f768"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p3-02-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«to‘qqizinchi» so‘zi qaysi so‘roqqa javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nechta?"
+            },
+            {
+              "id": "o2",
+              "label": "Qancha?"
+            },
+            {
+              "id": "o3",
+              "label": "Nechanchi?"
+            },
+            {
+              "id": "o4",
+              "label": "Nima?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tartib.",
+            "incorrect": "Yana bir bor qarang: Tartib."
+          },
+          "solution": [
+            "Tartib."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 82,
+              "quote": "Shaxs va narsaning tartibini bildirgan so‘zlar Nechanchi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p3",
+              "file_name": "2-sinf-ona-tili-3-qism.pdf",
+              "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+              "pdf_pages": [
+                82
+              ],
+              "page_text_sha256": [
+                "e02d57ff4eb8ea15a7e6b243108e15fb73f21616cb1461c4fa0b75728a59f768"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p3",
+          "file_name": "2-sinf-ona-tili-3-qism.pdf",
+          "sha256": "37e4a6321b91354f2c14aba6bf4592c8840fbc5ba962d009794c20f9778f58c5",
+          "pdf_pages": [
+            67,
+            77,
+            82
+          ],
+          "page_text_sha256": [
+            "a74d25bd3f4ed3a93e334ba7a53700ec3d3b9ce9802015db9ce610ae6b5a1f98",
+            "7018a0fa180443aab95a02c21012bc382cee9dd6a0b9e30be40b48d73f0b0c69",
+            "e02d57ff4eb8ea15a7e6b243108e15fb73f21616cb1461c4fa0b75728a59f768"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

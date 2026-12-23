@@ -1,0 +1,470 @@
+"""Ona tili 8-sinf, 7-bo‘lim: Uyushiq va ajratilgan bo‘lakli gaplar, kiritma va undalma (PDF 108–139).
+
+Rasm yo‘q: owner 2026-12-08 — Ona tiliga faqat dars uchun kerakli rasmlar.
+Kitob skanida ba’zi «e» harflari «å» bo‘lib chiqqan — iqtiboslarda bunday joylar tanlanmadi.
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from lessonspec import ch, card, ex, finish, lesson, rule, start, txt  # noqa: E402
+
+start("ona-uz-g8-p1", 7, "Uyushiq va ajratilgan bo‘lakli gaplar", "grade8/g8-ch07-uyushiq-ajratilgan.json",
+      first=20)
+
+# 20 ─ Uyushiq bo‘laklar
+lesson(
+    "Gapning uyushiq bo‘laklari",
+    cards=[
+        rule("Uyushiq bo‘lak",
+             "Bir xil shakllangan, ko‘pincha **bir xil so‘roqqa** javob bo‘ladigan, o‘zaro **teng bog‘langan** va "
+             "barchasi gapning **bitta bo‘lagiga** tobelanadigan bo‘laklar — **uyushiq bo‘laklar**. Gapning barcha "
+             "bo‘lagi uyushadi: ega, kesim, to‘ldiruvchi, aniqlovchi, hol.",
+             109, "Gapning barcha bo‘lagi uyushadi"),
+        rule("Uyushiq kesim",
+             "Kesim uyushganda uni shakllantiruvchi vositalar (zamon, shaxs-son, mayl, bog‘lama) **oxirgi bo‘lakka** "
+             "qo‘shiladi: «yashab, o‘qib, ishlab kelyapman». Agar har bir kesimga qo‘shilsa — bu **qo‘shma gap**: «u "
+             "ishontiradi, undaydi, majbur etadi».",
+             110, "Agar ushbu vositalar har bir kesimga qo‘shilsa"),
+        rule("Bog‘lanishi va tinish belgisi",
+             "Uyushiq bo‘laklar **sanash ohangi** va **teng bog‘lovchilar** bilan bog‘lanadi. Uyushiq bo‘laklar "
+             "**guruh-guruh** bo‘lsa, guruhlar **nuqtali vergul** bilan ajratiladi.",
+             111, "Gapda uyushiq bo‘lak sanash ohangi va teng"),
+        card("Qo‘shimchalar",
+             "Ko‘plik, egalik, kelishik qo‘shimchasi **oxirgi** uyushiq bo‘lakka qo‘shilib, barchasiga tegishli bo‘lishi "
+             "mumkin: «Noma va arizalarning...». Yoki **har biriga** qo‘shiladi: «qo‘llarimni va oyoqlarimni».",
+             110, "Noma va ariza larning ba‘zisi"),
+        card("Donishmand ustoz",
+             "Ibn Sino ikki bolani sinadi. Birinchisi dorivor o‘t tersa-da, qabariqqa davo bilmadi — «olibsotar». "
+             "Ikkinchisi davoni aytdi: **yalpiz va tosh tuz**, chanqoqqa **yantoq suvi**. Ibn Sino: «Sen menga **farzand** "
+             "ham bo‘lding!»",
+             112, "Yantoqning suvi chanqoqni qondiradi"),
+    ],
+    examples=[
+        ex("Uyushiq bo‘lakni topamiz",
+           "«Bugun Anvar yoki Sobir navbatchilik qiladi.» Qaysi bo‘laklar uyushgan?",
+           ["Kim navbatchilik qiladi? — Anvar yoki Sobir.", "Ikkalasi ega, «yoki» bilan bog‘langan."],
+           "uyushiq ega: Anvar, Sobir", 109, "Bugun Anvar yoki Sobir navbatchilik qiladi"),
+        ex("Sodda yoki qo‘shma?",
+           "«Nutq qudratli kuch: u ishontiradi, undaydi, majbur etadi.» Kesimlar uyushiqmi?",
+           ["Har bir kesimda shaxs-zamon qo‘shimchasi bor.", "Bunda gap qo‘shma sanaladi."],
+           "qo‘shma gap", 110, "u ishontiradi, undaydi, majbur etadi"),
+    ],
+    qs=[
+        ch("Uyushiq bo‘laklar o‘zaro qanday bog‘lanadi?",
+           ["teng bog‘lanish bilan", "tobe bog‘lanish bilan", "boshqaruv bilan", "moslashuv bilan"],
+           ["Teng bog‘lanadi."],
+           109, "o‘zaro tång bog‘lan"),
+        ch("Gapning qaysi bo‘laklari uyushishi mumkin?",
+           ["barcha bo‘laklari", "faqat ega", "faqat kesim", "faqat hol"],
+           ["Gapning barcha bo‘lagi uyushadi."],
+           109, "Gapning barcha bo‘lagi uyushadi"),
+        ch("Kesim uyushganda zamon, shaxs-son qo‘shimchasi qayerga qo‘shiladi?",
+           ["oxirgi bo‘lakka", "birinchi bo‘lakka", "egaga", "hech qayerga"],
+           ["Oxirgi bo‘lakka."],
+           110, "oxirgi bo‘lakka qo‘shi"),
+        ch("Vositalar har bir kesimga qo‘shilsa, gap qanday hisoblanadi?",
+           ["qo‘shma gap", "uyushiq kesimli sodda gap", "atov gap", "to‘liqsiz gap"],
+           ["Qo‘shma gap."],
+           110, "uyushiq kesimli sodda gap emas, qo‘shma gap"),
+        ch("Guruh-guruh uyushiq bo‘laklar bir-biridan qaysi belgi bilan ajratiladi?",
+           ["nuqtali vergul", "ikki nuqta", "tire", "qavs"],
+           ["Nuqtali vergul."],
+           111, "Gapning uyushiq bo‘lagi guruh-guruh bo‘lsa"),
+        ch("Uyushiq bo‘laklar qanday vositalar bilan bog‘lanadi?",
+           ["sanash ohangi va teng bog‘lovchilar", "ergashtiruvchi bog‘lovchilar", "ko‘makchilar", "bog‘lamalar"],
+           ["Sanash ohangi va teng bog‘lovchilar."],
+           111, "Gapda uyushiq bo‘lak sanash ohangi va teng"),
+        ch("«Topshiriqni tez va puxta bajardik» gapida qaysi bo‘lak uyushgan?",
+           ["hol", "ega", "to‘ldiruvchi", "kesim"],
+           ["Qanday bajardik? — tez va puxta: uyushiq hol."],
+           109, "uyushiq hol: Topshiriqni"),
+        ch("Ibn Sino birinchi bolaga nega javob berdi?",
+           ["tabiblikdan hech narsa o‘rganmagani uchun", "kech kelgani uchun", "giyoh termagani uchun",
+            "yolg‘on gapirgani uchun"],
+           ["Alifni ham o‘rganmagan — olibsotar chiqadi."],
+           112, "sendan tabib emas, olibsotar chiqadi"),
+        ch("Ikkinchi bola chanqoqni nima qondiradi dedi?",
+           ["yantoqning suvi", "yalpiz", "tosh tuz", "rayhon"],
+           ["Yantoq suvi."],
+           112, "Yantoqning suvi chanqoqni qondiradi"),
+        txt("«Islom dini olimlari» qanday ataladi? (bir so‘z)",
+            "ulamo", ["Ulamo."],
+            111, "islom dini olimlari"),
+    ],
+)
+
+# 21 ─ Umumlashtiruvchi so‘z; uyushmagan bo‘laklar
+lesson(
+    "Umumlashtiruvchi so‘z va tinish belgilari",
+    cards=[
+        rule("Umumlashtiruvchi so‘z",
+             "Uyushiq bo‘laklarni **jamlovchi** so‘z — **umumlashtiruvchi so‘z**: ko‘pincha belgilash, bo‘lishsizlik "
+             "olmoshi (hammasi, hech kim), jamlovchi ot yoki son. U uyushiq bo‘lak bilan **bir xil** sintaktik vazifani "
+             "bajaradi.",
+             114, "Umumlashtiruvchi so‘z bilan uyushiq bo‘lak bir xil"),
+        rule("Ikki nuqta va tire",
+             "Umumlashtiruvchi so‘z uyushiq bo‘laklardan **oldin** kelsa — undan keyin **ikki nuqta**: «ikki o‘rtoq: "
+             "Ilhom va Rustam». **Keyin** kelsa — undan oldin **tire**: «Uylar, daraxtlar, ko‘chalar — hammasi...».",
+             114, "Uylar, daraxtlar, ko‘- chalar – hammasi"),
+        rule("Uyushmagan aniqlovchi va hol",
+             "Ketma-ket kelgan, lekin **sanash ohangisiz** aytiladigan, orasiga **vergul qo‘yilmaydigan** aniqlovchi "
+             "va hol **uyushmagan** hisoblanadi: «Qop-qora shirin uzum», «Kecha kechqurun yomg‘ir yog‘di».",
+             115, "Kecha kechqurun (uyushmagan hol) yomg‘ir yog‘di"),
+        card("Qil ustida turgan taqdirlar",
+             "P. Qodirov: me’mor **mulla Fazliddin** hamyoni o‘g‘irlangani haqida dorug‘aga arz qildi va **Ahmad "
+             "Tanbaldan** gumon qildi.",
+             116, "Mulla Fazliddin ertalab podshoh in‘om qilgan"),
+    ],
+    examples=[
+        ex("Tinish belgisini qo‘yamiz",
+           "«Najot ikki narsada ... taqvo bilan niyatdadir.» Nuqtalar o‘rniga nima qo‘yiladi?",
+           ["«ikki narsada» — umumlashtiruvchi.", "U uyushiq bo‘laklardan oldin keldi."],
+           "ikki nuqta", 113, "Najot ikki narsada: taqvo bilan niyatdadir"),
+        ex("Tire qayerda?",
+           "«Shu hovli-joy, daraxtlar, kursi, so‘ri ... hammasi mening.» Nuqtalar o‘rniga nima?",
+           ["«hammasi» — umumlashtiruvchi.", "U uyushiq bo‘laklardan keyin keldi."],
+           "tire", 114, "Umumlashtiruvchi bo‘lak uyushiq bo‘lakdan"),
+    ],
+    qs=[
+        ch("Umumlashtiruvchi so‘z uyushiq bo‘laklardan oldin kelsa, undan keyin qaysi belgi qo‘yiladi?",
+           ["ikki nuqta", "tire", "vergul", "nuqtali vergul"],
+           ["Ikki nuqta."],
+           114, "Ilhom va Rustam chiqib"),
+        ch("Umumlashtiruvchi so‘z uyushiq bo‘laklardan keyin kelsa, undan oldin qaysi belgi qo‘yiladi?",
+           ["tire", "ikki nuqta", "vergul", "qavs"],
+           ["Tire."],
+           114, "Shu hovli-joy, mana shu daraxtlar"),
+        ch("«Uylar, daraxtlar, ko‘chalar — hammasi qorong‘ilik qa’riga cho‘mdi» gapida umumlashtiruvchi so‘z qaysi?",
+           ["hammasi", "uylar", "ko‘chalar", "qorong‘ilik"],
+           ["Hammasi — belgilash olmoshi."],
+           114, "hammasi qorong‘ilik qa‘riga cho‘mdi"),
+        ch("Umumlashtiruvchi so‘z uyushiq bo‘lak bilan qanday vazifa bajaradi?",
+           ["bir xil sintaktik vazifa", "boshqa vazifa", "faqat kesim", "faqat undalma"],
+           ["Bir xil vazifa."],
+           114, "Umumlashtiruvchi so‘z bilan uyushiq bo‘lak bir xil"),
+        ch("Ko‘pincha qaysi so‘zlar umumlashtiruvchi so‘z bo‘lib keladi?",
+           ["belgilash va bo‘lishsizlik olmoshlari", "undovlar", "ko‘makchilar", "modal so‘zlar"],
+           ["Belgilash, bo‘lishsizlik olmoshi, jamlovchi ot, son."],
+           114, "bo‘lishsizlik olmoshi va jamlovchi ot"),
+        ch("«Kecha kechqurun yomg‘ir yog‘di» gapida «kecha kechqurun» qanday bo‘lak?",
+           ["uyushmagan hol", "uyushiq hol", "uyushiq ega", "ajratilgan to‘ldiruvchi"],
+           ["Sanash ohangisiz — uyushmagan hol."],
+           115, "Kecha kechqurun (uyushmagan hol) yomg‘ir yog‘di"),
+        ch("Uyushmagan aniqlovchilar orasiga vergul qo‘yiladimi?",
+           ["yo‘q", "ha", "faqat she’rda", "faqat ikki nuqta"],
+           ["Vergul qo‘yilmaydi."],
+           115, "aniqlovchi va hol uyushmagan aniqlovchi"),
+        ch("«Ish bizni uch xil illatdan ... zerikish, qusur, muhtojlikdan xalos etadi» — nuqtalar o‘rniga nima?",
+           ["ikki nuqta", "tire", "vergul", "undov"],
+           ["Umumlashtiruvchi oldin — ikki nuqta."],
+           113, "zerikish, qusur, muhtojlikdan xalos etadi"),
+        ch("Mulla Fazliddin hamyoni o‘g‘irlanishida kimdan gumon qildi?",
+           ["Ahmad Tanbaldan", "dorug‘adan", "Uzun Hasandan", "podshohdan"],
+           ["Ahmad Tanbaldan."],
+           116, "Ahmad Tanbalning surat chizdirmoqchi"),
+        txt("«Shahar posbonlari sardori» qanday ataladi? (bir so‘z)",
+            "dorug‘a", ["Dorug‘a."],
+            117, "shahar posbonlari sardori", accept=["doruga"]),
+    ],
+)
+
+# 22 ─ Ajratilgan bo‘laklar
+lesson(
+    "Ajratilgan bo‘lakli gaplar va tinish belgilari",
+    cards=[
+        rule("Ajratilgan bo‘lak",
+             "Bir bo‘lakning ma’nosi noaniq bo‘lsa, uni izohlash uchun shunday boshqa bo‘lak kiritiladi: «Ishni mana "
+             "shundan, **ya’ni tushuntirishdan**, boshladim». Oldingi bo‘lakni izohlagan bo‘lak — **ajratilgan izoh "
+             "bo‘lak**.",
+             118, "O‘zidan oldingi bo‘lakni izohlagan bunday bo‘lak"),
+        card("Turlari",
+             "**Ajratilgan to‘ldiruvchi**: «Oyimni, ya’ni Xosiyat Suvonovani, mukofotlashdi». **Ajratilgan aniqlovchi**: "
+             "«Qobil bobo, yalangbosh, yalangoyoq, ...». **Ajratilgan hol**. **Ajratilgan izohlovchi** — ko‘pincha egaga "
+             "taalluqli: «Hasan oka, fizika o‘qituvchisi, kirib keldi».",
+             119, "Oyimni, ya‘ni Xosiyat Suvonovani"),
+        rule("Tinish belgilari",
+             "Izoh bo‘lak **vergul, tire, qavs** bilan ajratiladi: 1) ikki tomondan **vergul**; 2) ichida vergul bo‘lsa, "
+             "ikki tomoniga **tire**; 3) uyushib gap oxirida kelsa, undan oldin **tire**.",
+             121, "Yozma nutqda izoh bo‘lak, ko‘pincha"),
+    ],
+    examples=[
+        ex("Izoh bo‘lakni topamiz",
+           "«Hasan oka, fizika o‘qituvchisi, kirib keldi.» Qaysi bo‘lak ajratilgan?",
+           ["Hasan oka kimligini izohlaydi.", "Ikki tomondan vergul."],
+           "fizika o‘qituvchisi — ajratilgan izohlovchi", 119, "fizika o‘qituvchisi"),
+        ex("Tire qachon?",
+           "Ajratilgan bo‘lak ichida vergul bo‘lsa, uning ikki tomoniga qaysi belgi qo‘yiladi?",
+           ["Vergul ichida bor.", "Chalkashmaslik uchun boshqa belgi kerak."],
+           "tire", 121, "Yozma nutqda izoh bo‘lak, ko‘pincha"),
+    ],
+    qs=[
+        ch("Oldingi bo‘lakni izohlagan bo‘lak nima deyiladi?",
+           ["ajratilgan izoh bo‘lak", "uyushiq bo‘lak", "undalma", "kiritma"],
+           ["Ajratilgan izoh bo‘lak."],
+           118, "O‘zidan oldingi bo‘lakni izohlagan bunday bo‘lak"),
+        ch("«Oyimni, ya’ni Xosiyat Suvonovani, mukofotlashdi» gapida qaysi bo‘lak ajratilgan?",
+           ["to‘ldiruvchi", "ega", "hol", "kesim"],
+           ["Kimni? — ajratilgan to‘ldiruvchi."],
+           119, "ajratilgan to‘ldiruvchi: Oyimni"),
+        ch("«Qobil bobo, yalangbosh, yalangoyoq, eshik yonida titraydi» gapida ajratilgan bo‘lak qaysi?",
+           ["aniqlovchi", "to‘ldiruvchi", "kesim", "undalma"],
+           ["Ajratilgan aniqlovchi."],
+           119, "ajratilgan aniqlovchi: Qobil bobo"),
+        ch("Ajratilgan izohlovchilar ko‘pincha qaysi bo‘lakka taalluqli?",
+           ["egaga", "kesimga", "holga", "to‘ldiruvchiga"],
+           ["Ko‘pincha egaga."],
+           119, "Ajratilgan izohlovchilar, ko‘pincha, egaga taalluqli"),
+        ch("Ajratilgan bo‘lak gap o‘rtasida bo‘lsa, odatda qanday ajratiladi?",
+           ["ikki tomondan vergul bilan", "ikki nuqta bilan", "faqat nuqta bilan", "ajratilmaydi"],
+           ["Ikki tomondan vergul."],
+           121, "bo‘lak ikki tomondan"),
+        ch("Ajratilgan bo‘lak uyushib gap oxirida kelsa, undan oldin nima qo‘yiladi?",
+           ["tire", "vergul", "ikki nuqta", "qavs"],
+           ["Tire: «bor — toza va musaffo!»"],
+           121, "toza va musaffo"),
+        ch("Izoh bo‘lakni ajratish uchun qaysi belgilar ishlatiladi?",
+           ["vergul, tire, qavs", "nuqta va undov", "faqat so‘roq", "ikki nuqta va nuqta"],
+           ["Vergul, tire, qavs."],
+           121, "Yozma nutqda izoh bo‘lak, ko‘pincha"),
+        ch("Izoh bo‘lak ko‘pincha qaysi so‘z bilan boshlanadi?",
+           ["ya’ni", "chunki", "agar", "lekin"],
+           ["«ya’ni» — izohlash so‘zi."],
+           118, "ya‘ni tushuntirishdan"),
+        ch("«Munshiy» so‘zining ma’nosi qaysi?",
+           ["kotib, ish yurituvchi", "boy", "boshlanish", "tug‘ma sezgi"],
+           ["Munshiy — kotib."],
+           120, "kotib, ish yurituvchi"),
+        txt("«Tug‘ma sezgi» qanday ataladi? (bir so‘z)",
+            "instinkt", ["Instinkt."],
+            120, "nafsini tiygan; 4) tug‘ma sezgi"),
+    ],
+)
+
+# 23 ─ Kiritmalar
+lesson(
+    "Kiritmalar (kirish so‘zlar)",
+    cards=[
+        rule("Kiritma",
+             "Gapning umumiy mazmuniga daxldor bo‘lsa-da, gapdagi **biror bo‘lak bilan hokim-tobelik aloqasiga "
+             "kirmaydigan** so‘z, birikma yoki gap — **kiritma**. Yozuvda **vergul, tire, ba’zan qavs** bilan, "
+             "talaffuzda **kichik to‘xtam** bilan ajratiladi.",
+             125, "Kiritma gapning, xususan, matnning umumiy mazmuniga daxldor"),
+        rule("Kiritmaning ma’nolari",
+             "Kiritma ifodalaydi: so‘zlovchining fikriga **munosabatini** (ishonch — *albatta*, gumon — *ehtimol*, "
+             "tasdiq, inkor); fikrning **birovga nisbatlanishini** (*ta’kidlanishicha*); fikr qismlarining "
+             "**tartibi va ahamiyatini** (*birinchidan, ikkinchidan*); **qo‘shimcha izoh** yoki axborotni.",
+             126, "so‘zlovchining o‘zi bayon etayotgan fikriga munosabati"),
+        rule("Sodda va murakkab kiritma",
+             "**Sodda kiritma** so‘z va so‘z-gap bilan ifodalanadi: *demak, albatta, aksincha*. "
+             "**Murakkab kiritma** so‘z birikmasi, kengaygan birikma va gap bilan ifodalanadi: "
+             "*(hozirgi til bilan aytganda, sinf boshlig‘i)*.",
+             127, "Sodda kiritmalar so‘zlar va so‘z-gaplar bilan"),
+    ],
+    examples=[
+        ex("Kiritmani topamiz",
+           "«Mehnat ijodga aylangan joyda, tabiiyki, o‘lim dahshati yo‘q bo‘lib ketadi.» Kiritma qaysi?",
+           ["«tabiiyki» hech bir bo‘lakka tobelanmaydi.", "U so‘zlovchining fikrga ishonchini bildiradi.",
+            "Ikki tomondan vergul bilan ajratilgan."],
+           "tabiiyki — sodda kiritma", 125, "Mehnat ijodga aylangan joyda, tabiiyki"),
+        ex("Murakkab kiritma",
+           "«Darsda, asosan, xalifa (hozirgi til bilan aytganda, sinf boshlig‘i) rahbarlik qilar edi.» "
+           "Qavsdagi qism nima?",
+           ["Qavsdagi qism «xalifa» so‘zini izohlaydi.", "U birikma bilan ifodalangan — murakkab kiritma."],
+           "murakkab kiritma (izoh)", 127, "hozirgi til bilan aytganda, sinf boshlig‘i"),
+    ],
+    qs=[
+        ch("Kiritma gapdagi bo‘laklar bilan qanday aloqaga kirmaydi?",
+           ["hokim-tobelik aloqasiga", "ohang aloqasiga", "mazmun aloqasiga", "hech qanday cheklov yo‘q"],
+           ["Kiritma hokim-tobelik aloqasiga kirmaydi."],
+           125, "hokim-tobelik aloqasiga kirmaydi"),
+        ch("Yozuvda kiritma qanday belgilar bilan ajratiladi?",
+           ["vergul, tire, ba’zan qavs", "faqat nuqta", "ikki nuqta", "so‘roq belgisi"],
+           ["Vergul, tire, ba’zan qavslar bilan."],
+           125, "yozuvda vergul, tire, ba‘zan qavslar bilan"),
+        ch("Talaffuzda kiritma qanday ajratiladi?",
+           ["kichik to‘xtamlar bilan", "baland ovoz bilan", "urg‘usiz qo‘shib aytiladi", "ajratilmaydi"],
+           ["Kichik to‘xtamlar bilan."],
+           125, "talaffuzda esa kichik"),
+        ch("«Ehtimol», «albatta», «shubhasiz» kiritmalari nimani bildiradi?",
+           ["so‘zlovchining fikrga munosabatini", "fikr tartibini", "ish-harakat joyini", "fikr manbasini"],
+           ["Ishonch, gumon kabi munosabatni."],
+           126, "fikriga munosabati (ishonchi, gumoni, tasdig‘i, inkori"),
+        ch("«Birinchidan, ikkinchidan» kiritmalari nimani bildiradi?",
+           ["fikr qismlarining tartibi va ahamiyatini", "gumonni", "fikr kimga tegishliligini", "inkorni"],
+           ["Fikr qismlarining ahamiyatlilik darajasini."],
+           126, "birinchidan, ikkinchidan va h."),
+        ch("«Ta’kidlanishicha, kuch-qudratdan ko‘ra e’tiqod salmoqli samara berarkan.» Kiritma nimani bildiradi?",
+           ["fikrning birovga nisbatlanishini", "so‘zlovchining gumonini", "fikr tartibini", "inkorni"],
+           ["Fikr boshqalarga nisbat beriladi."],
+           126, "fikrning birovga nisbatlanishi"),
+        ch("Sodda kiritma nima bilan ifodalanadi?",
+           ["so‘z va so‘z-gap bilan", "qo‘shma gap bilan", "faqat birikma bilan", "faqat qavs ichidagi gap bilan"],
+           ["So‘zlar va so‘z-gaplar bilan."],
+           127, "Sodda kiritmalar so‘zlar va so‘z-gaplar bilan"),
+        ch("Murakkab kiritma nima bilan ifodalanadi?",
+           ["so‘z birikmasi, kengaygan birikma va gap bilan", "faqat bitta so‘z bilan", "undov so‘z bilan",
+            "faqat ko‘makchi bilan"],
+           ["Birikma va gaplar bilan."],
+           127, "murakkab kiritmalar esa so‘z birikmasi"),
+        ch("«Qaysi ishni qilmoqchi bo‘lsang, eng avvalo, o‘z ko‘ngling bilan kengashib ko‘rgin.» Kiritma qaysi?",
+           ["eng avvalo", "qaysi ishni", "o‘z ko‘ngling bilan", "kengashib ko‘rgin"],
+           ["«eng avvalo» — ikki tomondan vergul bilan ajratilgan."],
+           126, "Qaysi ishni qilmoqchi bo‘lsang, eng avvalo"),
+        txt("«Demak agar odam bir-biriga zid ikki ishga kirishsa...» — «Demak» so‘zidan keyin qanday belgi "
+            "qo‘yiladi? (bir so‘z)",
+            "vergul", ["«Demak» — kiritma, vergul bilan ajratiladi."],
+            127, "Demak agar odam bir-biriga zid"),
+    ],
+)
+
+# 24 ─ Undalma va undalmalarda tinish belgilari
+lesson(
+    "Undalma va undalmada tinish belgilari",
+    cards=[
+        rule("Undalma",
+             "So‘zlovchining nutqi **qaratilgan shaxs yoki narsani** bildiradigan so‘z yoki birikma — **undalma**. "
+             "Undalma jonivor va jonsiz narsaga ham qaratiladi: «**Qarg‘avoy**, men seni yeyman».",
+             129, "So‘zlovchining nutqi qaratilgan shaxs yoki narsani"),
+        rule("Undalmaning xususiyatlari",
+             "Undalma grammatik jihatdan **hech bir bo‘lakka bog‘lanmaydi**, **alohida ohang** bilan aytiladi. "
+             "O‘rni erkin: gap **boshida, o‘rtasida, oxirida** keladi. Undalma **uyushib** ham keladi: "
+             "«Muhtaram otalar, onalar, kelinlar...».",
+             129, "Undalma grammatik jihatdan hech bir bo‘lakka"),
+        rule("Undalmada tinish belgilari",
+             "Undalma gap **boshida yoki oxirida** kelsa — **bir tomondan**, gap **o‘rtasida** kelsa — **ikki "
+             "tomondan** vergul bilan ajratiladi.",
+             131, "gap o‘rtasida kelsa, ikki tomonidan vergul bilan ajratiladi"),
+        card("Undov va undalma",
+             "Kitobdagi misollarda **ey, yo, ayo** undovlari undalma bilan birga yoziladi, vergul esa butun "
+             "undalmadan keyin qo‘yiladi: «**Ey farzand,** o‘zingni bilganlardan pastroq tutgil».",
+             131, "Ey farzand, agar sen har qancha notiq"),
+    ],
+    examples=[
+        ex("Gap oxiridagi undalma",
+           "«Asabga so‘z bermang, odamlar!» Undalma qayerda va qanday ajratilgan?",
+           ["Nutq «odamlar»ga qaratilgan — undalma.", "Gap oxirida — bir tomondan vergul."],
+           "odamlar — gap oxirida, oldidan vergul", 128, "Asabga so‘z bermang, odamlar!"),
+        ex("Gap o‘rtasidagi undalma",
+           "«Yuring, maxdum, bizni olib boring.» Undalmani toping.",
+           ["Nutq «maxdum»ga qaratilgan.", "Gap o‘rtasida — ikki tomondan vergul."],
+           "maxdum — ikki tomondan vergul", 132, "Yuring, maxdum, bizni olib boring"),
+    ],
+    qs=[
+        ch("Undalma nima?",
+           ["nutq qaratilgan shaxs yoki narsani bildiruvchi so‘z", "gapning bosh bo‘lagi",
+            "his-hayajon bildiruvchi so‘z", "ish-harakat belgisini bildiruvchi so‘z"],
+           ["Nutq qaratilgan shaxs yoki narsa."],
+           129, "nutqi qaratilgan shaxs yoki narsani"),
+        ch("Undalma gapning qaysi bo‘lagiga grammatik bog‘lanadi?",
+           ["hech biriga bog‘lanmaydi", "egaga", "kesimga", "to‘ldiruvchiga"],
+           ["Hech bir bo‘lakka bog‘lanmaydi."],
+           129, "Undalma grammatik jihatdan hech bir bo‘lakka"),
+        ch("Undalma gapning qayerida kela oladi?",
+           ["boshida, o‘rtasida va oxirida", "faqat boshida", "faqat oxirida", "faqat kesimdan oldin"],
+           ["O‘rni erkin."],
+           129, "gap boshida ham, o‘rtasida ham, oxirida ham"),
+        ch("«Qarg‘avoy, men seni yeyman.» Undalma kimga qaratilgan?",
+           ["jonivorga", "shaxsga", "jonsiz narsaga", "hech kimga"],
+           ["Qarg‘a — jonivor."],
+           129, "Qarg‘avoy, men seni yeyman"),
+        ch("Gap o‘rtasidagi undalma qanday ajratiladi?",
+           ["ikki tomondan vergul bilan", "bir tomondan vergul bilan", "tire bilan", "ajratilmaydi"],
+           ["Ikki tomondan vergul."],
+           131, "ikki tomonidan vergul bilan ajratiladi"),
+        ch("Gap boshida kelgan undalma qanday ajratiladi?",
+           ["bir tomondan vergul bilan", "ikki tomondan vergul bilan", "qavs bilan", "ikki nuqta bilan"],
+           ["Boshida yoki oxirida — bir tomondan."],
+           131, "Undalmalar gap boshi va oxirida kelsa, bir tomon"),
+        ch("«Muhtaram otalar, onalar, kelinlar, sizga oila tinchligi muhim.» Bu qanday undalma?",
+           ["uyushiq undalma", "ajratilgan hol", "kiritma", "atov gap"],
+           ["Undalma uyushib kelgan."],
+           129, "Undalma uyushib kelishi ham mumkin"),
+        ch("«Yuring, maxdum, bizni olib boring.» Undalma qaysi?",
+           ["maxdum", "yuring", "bizni", "olib boring"],
+           ["Nutq «maxdum»ga qaratilgan."],
+           132, "Yuring, maxdum, bizni olib boring"),
+        ch("Undalma talaffuzda qanday ajralib turadi?",
+           ["alohida ohang bilan", "urg‘usiz aytiladi", "pichirlab aytiladi", "ajralmaydi"],
+           ["Alohida ohang bilan."],
+           129, "Undalma alohida ohang bilan ajratilib aytiladi"),
+        txt("«Azizim payt keldi» gapida «Azizim» so‘zidan keyin qanday belgi qo‘yiladi? (bir so‘z)",
+            "vergul", ["«Azizim» — gap boshidagi undalma."],
+            128, "Azizim payt keldi, ko‘nglim yoraman"),
+    ],
+)
+
+# 25 ─ Ish qog‘ozlari va asosiy atamalar
+lesson(
+    "Ish qog‘ozlari va asosiy atamalar",
+    cards=[
+        card("Tushuntirish xati",
+             "Kimga (rahbar), kimdan, hujjat nomi — **tushuntirish xati**, sababning bayoni, **ilova**, imzo va sana. "
+             "Masalan, o‘quvchi darsga kelmagani sababini maktab direktoriga yozadi.",
+             137, "Rustamovadan tushuntirish xati"),
+        card("Taklifnoma va ma’lumotnoma",
+             "**Taklifnoma** murojaat bilan boshlanadi («Hurmatli ...!»), tadbir, vaqt va joyni aytadi. "
+             "**Ma’lumotnoma** tashkilot tomonidan beriladi, imzo va **muhr** bilan tasdiqlanadi.",
+             137, "Uchrashuv 15-may kuni soat 18:00 da"),
+        rule("Asosiy atamalar (1)",
+             "**Ajratilgan bo‘lak** — mazmun va ohang jihatdan ajratilgan bo‘lak. **Aniqlanmish** — aniqlovchi tobe "
+             "bo‘lgan hokim bo‘lak. **Darak gap** — tasdiq yoki inkor yo‘li bilan xabar beruvchi gap. "
+             "**Mantiqiy urg‘u** — biror so‘zni ta’kidlab ajratuvchi urg‘u.",
+             138, "Gapning mazmun va ohang jihatdan ajratilgan bo‘lagi"),
+        rule("Asosiy atamalar (2)",
+             "**Murakkab kesim** — birdan ortiq so‘z bilan ifodalangan kesim. **Ot kesim** — fe’ldan boshqa "
+             "turkumlar bilan ifodalangan kesim. **Atov gap** — bosh kelishikdagi so‘z bilan ifodalangan bir tarkibli "
+             "gap. **Bitishuv** — tobe so‘zning hokimga tartib va ohang orqali bog‘lanishi.",
+             139, "Birdan ortiq so‘z bilan ifodalangan kesim"),
+    ],
+    examples=[
+        ex("Tushuntirish xatining qismlari",
+           "V. Rustamovaning tushuntirish xatida hujjat matnidan keyin nima keladi?",
+           ["Matndan so‘ng ilova ko‘rsatiladi: tibbiy ma’lumotnoma.", "Keyin imzo, ism va sana."],
+           "ilova, imzo, sana", 137, "Ilova: Onamning kasalligi haqidagi tibbiy"),
+    ],
+    qs=[
+        ch("Namunadagi tushuntirish xati kimga yozilgan?",
+           ["maktab direktoriga", "sinfdoshiga", "ota-onasiga", "kotibaga"],
+           ["Maktab direktori Sh. Abdullayevaga."],
+           137, "maktabi direktori Sh. Abdullayevaga"),
+        ch("Tushuntirish xatiga qo‘shilgan hujjat qanday belgilanadi?",
+           ["Ilova", "Taklif", "Sarlavha", "Muhr"],
+           ["«Ilova:» deb yoziladi."],
+           137, "Ilova: Onamning kasalligi"),
+        ch("Qaysi ish qog‘ozi tashkilot tomonidan beriladi va muhr bilan tasdiqlanadi?",
+           ["ma’lumotnoma", "tushuntirish xati", "taklifnoma", "insho"],
+           ["Ma’lumotnomada imzo va muhr bor."],
+           137, "Kotiba: (imzo) (muhr)"),
+        ch("Taklifnoma qanday boshlanadi?",
+           ["hurmatli murojaat bilan", "sana bilan", "muhr bilan", "ilova bilan"],
+           ["«Hurmatli Abdufattoh Nazarov!»"],
+           137, "Taklifnoma Hurmatli Abdufattoh Nazarov!"),
+        ch("Aniqlovchi tobe bo‘lgan hokim bo‘lak qanday ataladi?",
+           ["aniqlanmish", "aniqlovchi", "hol", "kesim"],
+           ["Aniqlanmish."],
+           138, "Aniqlovchi tobe bo‘lgan hokim bo‘lak"),
+        ch("Voqea haqida tasdiq yoki inkor yo‘li bilan xabar beruvchi gap qanday ataladi?",
+           ["darak gap", "so‘roq gap", "buyruq gap", "undov gap"],
+           ["Darak gap."],
+           138, "tasdiq yoki inkor yo‘li bilan xabar beruvchi gap"),
+        ch("Birdan ortiq so‘z bilan ifodalangan kesim qanday ataladi?",
+           ["murakkab kesim", "sodda kesim", "ot kesim", "uyushiq kesim"],
+           ["Murakkab kesim."],
+           139, "Birdan ortiq so‘z bilan ifodalangan kesim"),
+        ch("Bosh kelishikdagi so‘z bilan ifodalanadigan bir tarkibli gap qanday ataladi?",
+           ["atov gap", "so‘z-gap", "to‘liqsiz gap", "darak gap"],
+           ["Atov gap."],
+           139, "Bosh kelishikdagi so‘z yoki otli birikma bilan ifodalanadigan"),
+        ch("Tobe so‘zning hokimga qo‘shimcha bilan emas, tartib va ohang orqali bog‘lanishi qanday ataladi?",
+           ["bitishuv", "boshqaruv", "moslashuv", "teng bog‘lanish"],
+           ["Bitishuv."],
+           139, "balki tartib va ohang orqali bog‘lanishi"),
+        ch("Gapdagi biror so‘zning ma’nosini ta’kidlab ajratuvchi urg‘u qanday ataladi?",
+           ["mantiqiy urg‘u", "so‘z urg‘usi", "bo‘g‘in urg‘usi", "his-hayajon"],
+           ["Mantiqiy urg‘u — gap urg‘usi."],
+           138, "ta‘kidlab ajratuvchi urg‘u"),
+    ],
+)
+
+sys.exit(finish())

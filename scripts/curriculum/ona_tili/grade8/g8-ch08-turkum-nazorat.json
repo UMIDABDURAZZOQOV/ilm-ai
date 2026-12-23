@@ -1,0 +1,710 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 8,
+  "book_id": "ona-uz-g8-p1",
+  "chapter": {
+    "id": "ona-8-p1-ch08",
+    "order": 8,
+    "title": "So‘z turkumlari bo‘yicha nazorat"
+  },
+  "lessons": [
+    {
+      "key": "ona-8-p1-26-r1",
+      "sequence": 26,
+      "title": "So‘zning gapdagi vazifasini aniqlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ma’no va vazifa",
+          "body": "Mustaqil so‘zga so‘roq berish mumkin. Yordamchi so‘zlar birliklarni bog‘laydi yoki ularga qo‘shimcha ma’no yuklaydi. Modal so‘z esa so‘zlovchining munosabatini bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Yordamchi so‘z turkumlari"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "d8b8eca1c63676093e9ef1a810a6030fcbeb5b6af457aa668136f16f88217a85"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kichik nazorat",
+          "body": "«Ehtimol, ular ertaga kelar va bizga yordam berar» gapini yozing. Gumonni, shaxsni va paytni bildirgan so‘zlarni tagiga chizing. Bog‘lovchini doiraga oling.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "NAZORAT ISHI VA TAHLILI"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "0cbedd759cbd6346f0cc0a88a9f4bef0685f81851c51ed8feb2626f34ed96b4f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uch belgi",
+          "problem": "«Chamasi, u kecha ketgan» gapini tahlil qiling.",
+          "steps": [
+            "Gumonni ifodalovchi so‘zni ajrating.",
+            "Kim va qachon so‘roqlarini bering."
+          ],
+          "answer": "Chamasi — modal so‘z, u — kishilik olmoshi, kecha — payt ravishi.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "So‘zlovchining o‘z fikriga munosabati"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-8-p1-26-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z gumonni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kecha"
+            },
+            {
+              "id": "o2",
+              "label": "ehtimol"
+            },
+            {
+              "id": "o3",
+              "label": "ular"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ehtimol so‘zlovchi fikrining qat’iy emasligini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Ehtimol so‘zlovchi fikrining qat’iy emasligini ko‘rsatadi."
+          },
+          "solution": [
+            "Ehtimol so‘zlovchi fikrining qat’iy emasligini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "So‘zlovchining o‘z fikriga munosabati"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-26-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Ular keldi» gapida kishilik olmoshini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "ular"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ular shaxslar nomi o‘rnida kelgan.",
+            "incorrect": "Yana bir bor qarang: Ular shaxslar nomi o‘rnida kelgan."
+          },
+          "solution": [
+            "Ular shaxslar nomi o‘rnida kelgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "tegishli olmoshlarni qo‘yib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0342a4bf7fcf41ef5716b42f67e5aa47df05ee78181dd3b0bda3f9f6245f22ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-26-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Biz ertaga uchrashamiz» gapidagi payt ravishini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "ertaga"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qachon uchrashamiz? Ertaga.",
+            "incorrect": "Yana bir bor qarang: Qachon uchrashamiz? Ertaga."
+          },
+          "solution": [
+            "Qachon uchrashamiz? Ertaga."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "tegishli ravishlarni qo‘yib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "7f7ebfafa36ca7438f9fb817e60cb167e6bf924016cc2704ec6f2be0d09d7ce2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-26-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Oldi va o‘qidi»da va qanday so‘z?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yuklama"
+            },
+            {
+              "id": "o2",
+              "label": "bog‘lovchi"
+            },
+            {
+              "id": "o3",
+              "label": "ko‘makchi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Va ikki fe’lni teng bog‘laydi.",
+            "incorrect": "Yana bir bor qarang: Va ikki fe’lni teng bog‘laydi."
+          },
+          "solution": [
+            "Va ikki fe’lni teng bog‘laydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Yordamchi so‘z turkumlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "d8b8eca1c63676093e9ef1a810a6030fcbeb5b6af457aa668136f16f88217a85"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-26-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sen ham borasanmi?» gapida so‘roqni nima ifodalagan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-mi"
+            },
+            {
+              "id": "o2",
+              "label": "ham"
+            },
+            {
+              "id": "o3",
+              "label": "sen"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -mi so‘roq yuklamasidir.",
+            "incorrect": "Yana bir bor qarang: -mi so‘roq yuklamasidir."
+          },
+          "solution": [
+            "-mi so‘roq yuklamasidir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Yordamchi so‘z turkumlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "d8b8eca1c63676093e9ef1a810a6030fcbeb5b6af457aa668136f16f88217a85"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g8-p1",
+          "file_name": "ona_tili_8_uzb.pdf",
+          "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+          "pdf_pages": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "page_text_sha256": [
+            "d8b8eca1c63676093e9ef1a810a6030fcbeb5b6af457aa668136f16f88217a85",
+            "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656",
+            "0342a4bf7fcf41ef5716b42f67e5aa47df05ee78181dd3b0bda3f9f6245f22ad",
+            "7f7ebfafa36ca7438f9fb817e60cb167e6bf924016cc2704ec6f2be0d09d7ce2",
+            "0cbedd759cbd6346f0cc0a88a9f4bef0685f81851c51ed8feb2626f34ed96b4f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-8-p1-27-r1",
+      "sequence": 27,
+      "title": "Adashgan turkumni dalil bilan tuzatish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tovushmi yoki hismi?",
+          "body": "Taqlid so‘z tovush yoki holatni aks ettiradi. Undov his-hayajonni bildirishi mumkin. So‘zning takrorlanishi uning turkumini aniqlash uchun yetarli emas.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Undov, taqlid va modallar"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xatolar daftari",
+          "body": "Nazorat ishidan ikkita xatoni ko‘chiring. Har biri yoniga oldingi javobni, tuzatilgan javobni va uni isbotlovchi so‘roq yoki ma’no belgisini yozing.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "NAZORAT ISHI VA TAHLILI"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "0cbedd759cbd6346f0cc0a88a9f4bef0685f81851c51ed8feb2626f34ed96b4f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Taqillagan eshik",
+          "problem": "«Voy, eshik taq-taq etdi!» gapida ikkala ajratiladigan birlik ham undovmi?",
+          "steps": [
+            "So‘zlovchining hissini toping.",
+            "Eshitilgan tovushni ajrating."
+          ],
+          "answer": "Voy — undov. Taq-taq — tovushga taqlid.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Undov, taqlid va modallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-8-p1-27-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Eh, afsus!» gapidagi eh qaysi turkumga kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "undov"
+            },
+            {
+              "id": "o2",
+              "label": "taqlid"
+            },
+            {
+              "id": "o3",
+              "label": "olmosh"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Eh afsuslanishni ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Eh afsuslanishni ifodalaydi."
+          },
+          "solution": [
+            "Eh afsuslanishni ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Undov, taqlid va modallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-27-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Qo‘ng‘iroq jiring-jiring etdi»da nimaga taqlid bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tovushga"
+            },
+            {
+              "id": "o2",
+              "label": "harakat tezligiga"
+            },
+            {
+              "id": "o3",
+              "label": "rangga"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Jiringlash quloq bilan eshitiladi.",
+            "incorrect": "Yana bir bor qarang: Jiringlash quloq bilan eshitiladi."
+          },
+          "solution": [
+            "Jiringlash quloq bilan eshitiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Undov, taqlid va modallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-27-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Kim keldi?»dagi kim kishilik olmoshi deb belgilandi. To‘g‘ri turini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ko‘rsatish"
+            },
+            {
+              "id": "o2",
+              "label": "so‘roq"
+            },
+            {
+              "id": "o3",
+              "label": "bo‘lishsizlik"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kim so‘zi shaxsni so‘rashga xizmat qiladi.",
+            "incorrect": "Yana bir bor qarang: Kim so‘zi shaxsni so‘rashga xizmat qiladi."
+          },
+          "solution": [
+            "Kim so‘zi shaxsni so‘rashga xizmat qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "qaysi ma‘no turiga mansubligini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0342a4bf7fcf41ef5716b42f67e5aa47df05ee78181dd3b0bda3f9f6245f22ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-27-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«U sekin yurdi»dagi sekin paytni bildiradimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yo‘q, holatni"
+            },
+            {
+              "id": "o2",
+              "label": "ha, paytni"
+            },
+            {
+              "id": "o3",
+              "label": "yo‘q, o‘rinni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday yurdi? Sekin.",
+            "incorrect": "Yana bir bor qarang: Qanday yurdi? Sekin."
+          },
+          "solution": [
+            "Qanday yurdi? Sekin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "qanday vazifada kelganini ayting"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "7f7ebfafa36ca7438f9fb817e60cb167e6bf924016cc2704ec6f2be0d09d7ce2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-27-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Chamasi»ni undov degan javobni tuzating. Qaysi turkum?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "taqlid"
+            },
+            {
+              "id": "o2",
+              "label": "bog‘lovchi"
+            },
+            {
+              "id": "o3",
+              "label": "modal so‘z"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chamasi taxmin bildiradi.",
+            "incorrect": "Yana bir bor qarang: Chamasi taxmin bildiradi."
+          },
+          "solution": [
+            "Chamasi taxmin bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Undov, taqlid va modallar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g8-p1",
+          "file_name": "ona_tili_8_uzb.pdf",
+          "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "page_text_sha256": [
+            "b02c9352fc70e2af1aba22e3b5ed12530a5f136d6e20f51baa6a0d3d5b8ca656",
+            "0342a4bf7fcf41ef5716b42f67e5aa47df05ee78181dd3b0bda3f9f6245f22ad",
+            "7f7ebfafa36ca7438f9fb817e60cb167e6bf924016cc2704ec6f2be0d09d7ce2",
+            "0cbedd759cbd6346f0cc0a88a9f4bef0685f81851c51ed8feb2626f34ed96b4f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

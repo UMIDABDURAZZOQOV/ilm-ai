@@ -1,0 +1,1375 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "ona-uz-g10-p1",
+  "chapter": {
+    "id": "ona-10-p1-ch14",
+    "order": 14,
+    "title": "Til tarixi va til ekologiyasi"
+  },
+  "lessons": [
+    {
+      "key": "ona-10-p1-40-r1",
+      "sequence": 40,
+      "title": "So‘zning qadri va kelib chiqishi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘z va mas’uliyat",
+          "body": "So‘zshunos so‘zni o‘rganadi, so‘zchi so‘zlaydi. Umumiy asosga turli qo‘shimchalar qo‘shilishi boshqa-boshqa ma’no beradi. Tarixiy kelib chiqish haqidagi taxmin esa alohida dalil talab qiladi.",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "So‘zshunos va so‘zchi so‘zlarini"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "90e71bfc7a24d40a4b1d13b07411bb610b313cb877b67f66e7ea8adc67b182ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kuzatuv daftari",
+          "body": "Erkin Vohidovning so‘z tarixi haqidagi kuzatuvini o‘qing. Uchta yasama so‘z topib asosini ajrating. So‘zlovchi nega ifodasiga mas’ul ekanini yozing.",
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "yasama so‘zlar ro‘yxatini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "7627dddc3d300ced66a2533af6aa24b7b1fe0dc7b9393f62f49bd8d4c6eb56dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qadr va qiymat",
+          "problem": "«So‘zning qadrini biling»da qadr pul miqdorimi?",
+          "steps": [
+            "Oltin bilan qiyosni toping.",
+            "Ma’naviy ahamiyatni ajrating."
+          ],
+          "answer": "Bu yerda qadr so‘zning inson uchun ahamiyatini bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "So‘z qiymatiga emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "90e71bfc7a24d40a4b1d13b07411bb610b313cb877b67f66e7ea8adc67b182ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-40-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Ikki nomning umumiy asosi nima?",
+          "answer": {
+            "type": "text",
+            "value": "so‘z"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘zchi va so‘zshunos bir asosdan.",
+            "incorrect": "Yana bir bor qarang: So‘zchi va so‘zshunos bir asosdan."
+          },
+          "solution": [
+            "So‘zchi va so‘zshunos bir asosdan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "So‘zshunos va so‘zchi so‘zlarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "90e71bfc7a24d40a4b1d13b07411bb610b313cb877b67f66e7ea8adc67b182ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-40-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "So‘zni tadqiq qiluvchiga mos nom qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tinglovchi"
+            },
+            {
+              "id": "o2",
+              "label": "xattot"
+            },
+            {
+              "id": "o3",
+              "label": "so‘zshunos"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -shunos bilim sohasini bildiradi.",
+            "incorrect": "Yana bir bor qarang: -shunos bilim sohasini bildiradi."
+          },
+          "solution": [
+            "-shunos bilim sohasini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "So‘zshunos va so‘zchi so‘zlarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "90e71bfc7a24d40a4b1d13b07411bb610b313cb877b67f66e7ea8adc67b182ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-40-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Nima pul bilan o‘lchanmaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qog‘oz narxi"
+            },
+            {
+              "id": "o2",
+              "label": "kitob bahosi"
+            },
+            {
+              "id": "o3",
+              "label": "so‘zning qadri"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Muallif ma’naviy qadr haqida gapiradi.",
+            "incorrect": "Yana bir bor qarang: Muallif ma’naviy qadr haqida gapiradi."
+          },
+          "solution": [
+            "Muallif ma’naviy qadr haqida gapiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 92,
+              "quote": "So‘z qiymatiga emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                92
+              ],
+              "page_text_sha256": [
+                "90e71bfc7a24d40a4b1d13b07411bb610b313cb877b67f66e7ea8adc67b182ad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-40-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Gulchi»da asosni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "gul"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -chi shaxs otini yasagan.",
+            "incorrect": "Yana bir bor qarang: -chi shaxs otini yasagan."
+          },
+          "solution": [
+            "-chi shaxs otini yasagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "yasama so‘zlar ro‘yxatini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "7627dddc3d300ced66a2533af6aa24b7b1fe0dc7b9393f62f49bd8d4c6eb56dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-40-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "So‘zlar ohangdosh bo‘lsa, kelib chiqishi birligi isbotlanadimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ha"
+            },
+            {
+              "id": "o2",
+              "label": "har doim"
+            },
+            {
+              "id": "o3",
+              "label": "yo‘q"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tarixiy dalil ham zarur.",
+            "incorrect": "Yana bir bor qarang: Tarixiy dalil ham zarur."
+          },
+          "solution": [
+            "Tarixiy dalil ham zarur."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 93,
+              "quote": "yasama so‘zlar ro‘yxatini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                93
+              ],
+              "page_text_sha256": [
+                "7627dddc3d300ced66a2533af6aa24b7b1fe0dc7b9393f62f49bd8d4c6eb56dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            92,
+            93
+          ],
+          "page_text_sha256": [
+            "90e71bfc7a24d40a4b1d13b07411bb610b313cb877b67f66e7ea8adc67b182ad",
+            "7627dddc3d300ced66a2533af6aa24b7b1fe0dc7b9393f62f49bd8d4c6eb56dd"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-10-p1-41-r1",
+      "sequence": 41,
+      "title": "Yumshoq ifoda va tagma’no",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Vaziyat va ma’no",
+          "body": "Og‘ir xabarni tinglovchiga yumshoqroq yetkazish uchun ma’nodosh ifoda tanlanadi. Tagma’noni bilish uchun kim gapirayotgani va vaziyatni hisobga oling.",
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "tagma‘nolarni izohlang"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "019ae222debed83f2c8b18cc61e6421601e2ac23fed2afe8b7fab412cc71e36c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki uslub",
+          "body": "Vafot haqida xabar beruvchi ikki ifodani qiyoslang. Qaysi biri ta’ziya vaziyatiga mosligini asoslang. So‘ng she’rdagi birlikni aniqlang.",
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "ifodalarni aniqlab, ularga izoh"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "d965ebdf0e471db73ec09585e44dd7c97998a7a155eb9fbfa46336010742ca67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ehtiyotkor so‘z",
+          "problem": "«O‘lmoq» o‘rniga muloyim ifoda tanlang.",
+          "steps": [
+            "Mazmunni saqlang.",
+            "Hurmatni bildiruvchi birlik toping."
+          ],
+          "answer": "Vafot etmoq.",
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "She‘rni o‘qing. Shoirning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "d67518ded550162004251fc0794e89d7bd1a6c1be3c83581ab3981fa5e347d88"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-41-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "So‘z ortida anglashiladigan ma’no qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "urg‘u"
+            },
+            {
+              "id": "o2",
+              "label": "tagma’no"
+            },
+            {
+              "id": "o3",
+              "label": "bo‘g‘in"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U vaziyatdan bilinadi.",
+            "incorrect": "Yana bir bor qarang: U vaziyatdan bilinadi."
+          },
+          "solution": [
+            "U vaziyatdan bilinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "tagma‘nolarni izohlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "019ae222debed83f2c8b18cc61e6421601e2ac23fed2afe8b7fab412cc71e36c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-41-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yumshoq ifoda qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ketib qolmoq"
+            },
+            {
+              "id": "o2",
+              "label": "olamdan o‘tmoq"
+            },
+            {
+              "id": "o3",
+              "label": "yugurmoq"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olamdan o‘tmoq vafot ma’nosini yumshatadi.",
+            "incorrect": "Yana bir bor qarang: Olamdan o‘tmoq vafot ma’nosini yumshatadi."
+          },
+          "solution": [
+            "Olamdan o‘tmoq vafot ma’nosini yumshatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 100,
+              "quote": "She‘rni o‘qing. Shoirning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                100
+              ],
+              "page_text_sha256": [
+                "d67518ded550162004251fc0794e89d7bd1a6c1be3c83581ab3981fa5e347d88"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-41-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "So‘z tanlashda nima muhim?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "suhbat vaziyati"
+            },
+            {
+              "id": "o2",
+              "label": "satr soni"
+            },
+            {
+              "id": "o3",
+              "label": "harf rangi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vaziyat ohangni belgilaydi.",
+            "incorrect": "Yana bir bor qarang: Vaziyat ohangni belgilaydi."
+          },
+          "solution": [
+            "Vaziyat ohangni belgilaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "ifodalarni aniqlab, ularga izoh"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "d965ebdf0e471db73ec09585e44dd7c97998a7a155eb9fbfa46336010742ca67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-41-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bedarak ketdi» har doim vafotni bildiradimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ha"
+            },
+            {
+              "id": "o2",
+              "label": "yo‘q"
+            },
+            {
+              "id": "o3",
+              "label": "albatta"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xabar yo‘qligi o‘lim tasdig‘i emas.",
+            "incorrect": "Yana bir bor qarang: Xabar yo‘qligi o‘lim tasdig‘i emas."
+          },
+          "solution": [
+            "Xabar yo‘qligi o‘lim tasdig‘i emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 96,
+              "quote": "tagma‘nolarni izohlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                96
+              ],
+              "page_text_sha256": [
+                "019ae222debed83f2c8b18cc61e6421601e2ac23fed2afe8b7fab412cc71e36c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-41-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Xabar yumshatilganda nima saqlanadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "barcha so‘zlar"
+            },
+            {
+              "id": "o2",
+              "label": "asosiy mazmun"
+            },
+            {
+              "id": "o3",
+              "label": "harf soni"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ifoda o‘zgaradi.",
+            "incorrect": "Yana bir bor qarang: Ifoda o‘zgaradi."
+          },
+          "solution": [
+            "Ifoda o‘zgaradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 97,
+              "quote": "ifodalarni aniqlab, ularga izoh"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                97
+              ],
+              "page_text_sha256": [
+                "d965ebdf0e471db73ec09585e44dd7c97998a7a155eb9fbfa46336010742ca67"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            96,
+            97,
+            100
+          ],
+          "page_text_sha256": [
+            "019ae222debed83f2c8b18cc61e6421601e2ac23fed2afe8b7fab412cc71e36c",
+            "d965ebdf0e471db73ec09585e44dd7c97998a7a155eb9fbfa46336010742ca67",
+            "d67518ded550162004251fc0794e89d7bd1a6c1be3c83581ab3981fa5e347d88"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-10-p1-42-r1",
+      "sequence": 42,
+      "title": "Tillar taraqqiyoti va yangi so‘z loyihasi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Muqobil mezoni",
+          "body": "Neologizm yangi so‘zdir. Uning muqobili tushunchaning asosiy belgilarini qamrashi, gapda tabiiy ishlatilishi va boshqa tushuncha bilan chalkashmasligi kerak.",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "o‘zbekcha muqobil topishingiz"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "9aef9f7e1d145e8fb35e6b217bf26403937e61bbad10d68915c87b08c166a998"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Til rivoji",
+          "body": "Tillar soni haqidagi matnda qayd etilgan vaqtni belgilang. Tilning rivojlanishida yangi tushunchalarni nomlash qanday ahamiyatga ega ekanini muhokama qiling.",
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "savodxonlik darajasi borasida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "d13cb9d8d76e2c8757700ab74e5b9f1c106d1cc9f5f1a562d93563bc4d37e330"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Loyiha namunasi",
+          "problem": "Skrinshot uchun muqobil taklif qiling.",
+          "steps": [
+            "Ekranda ko‘ringan holat saqlanishini ayting.",
+            "Taklifni gapda sinang."
+          ],
+          "answer": "Ekran tasviri. Men ekran tasvirini saqladim.",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "lokatsiya fleshka onlayn"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "9aef9f7e1d145e8fb35e6b217bf26403937e61bbad10d68915c87b08c166a998"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-42-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Yangi so‘z qanday ataladi?",
+          "answer": {
+            "type": "text",
+            "value": "neologizm"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu tilga yangi kirgan birlik.",
+            "incorrect": "Yana bir bor qarang: Bu tilga yangi kirgan birlik."
+          },
+          "solution": [
+            "Bu tilga yangi kirgan birlik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "o‘zbekcha muqobil topishingiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "9aef9f7e1d145e8fb35e6b217bf26403937e61bbad10d68915c87b08c166a998"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-42-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Lokatsiya uchun joy ma’nosidagi muqobil qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "joylashuv"
+            },
+            {
+              "id": "o2",
+              "label": "tezlik"
+            },
+            {
+              "id": "o3",
+              "label": "yo‘nalish"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Obyektning o‘rni bildiriladi.",
+            "incorrect": "Yana bir bor qarang: Obyektning o‘rni bildiriladi."
+          },
+          "solution": [
+            "Obyektning o‘rni bildiriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "lokatsiya fleshka onlayn"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "9aef9f7e1d145e8fb35e6b217bf26403937e61bbad10d68915c87b08c166a998"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-42-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Muqobilni qanday sinaysiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gapda qo‘llab"
+            },
+            {
+              "id": "o2",
+              "label": "harf sanab"
+            },
+            {
+              "id": "o3",
+              "label": "nusxa olib"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tabiiy qo‘llanish tekshiriladi.",
+            "incorrect": "Yana bir bor qarang: Tabiiy qo‘llanish tekshiriladi."
+          },
+          "solution": [
+            "Tabiiy qo‘llanish tekshiriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "o‘zbekcha muqobil topishingiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "9aef9f7e1d145e8fb35e6b217bf26403937e61bbad10d68915c87b08c166a998"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-42-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tillar sonini qiyoslashdan avval nimani tekshirish kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "hisob davrini"
+            },
+            {
+              "id": "o2",
+              "label": "sahifa rangini"
+            },
+            {
+              "id": "o3",
+              "label": "shriftni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Turli davr ko‘rsatkichlari farqlanadi.",
+            "incorrect": "Yana bir bor qarang: Turli davr ko‘rsatkichlari farqlanadi."
+          },
+          "solution": [
+            "Turli davr ko‘rsatkichlari farqlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 101,
+              "quote": "savodxonlik darajasi borasida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                101
+              ],
+              "page_text_sha256": [
+                "d13cb9d8d76e2c8757700ab74e5b9f1c106d1cc9f5f1a562d93563bc4d37e330"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-42-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yuzerga mos nom qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kuzatuv joyi"
+            },
+            {
+              "id": "o2",
+              "label": "ekran"
+            },
+            {
+              "id": "o3",
+              "label": "foydalanuvchi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Dasturdan foydalangan shaxs aytiladi.",
+            "incorrect": "Yana bir bor qarang: Dasturdan foydalangan shaxs aytiladi."
+          },
+          "solution": [
+            "Dasturdan foydalangan shaxs aytiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "lokatsiya fleshka onlayn"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "9aef9f7e1d145e8fb35e6b217bf26403937e61bbad10d68915c87b08c166a998"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            101,
+            106
+          ],
+          "page_text_sha256": [
+            "d13cb9d8d76e2c8757700ab74e5b9f1c106d1cc9f5f1a562d93563bc4d37e330",
+            "9aef9f7e1d145e8fb35e6b217bf26403937e61bbad10d68915c87b08c166a998"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-10-p1-43-r1",
+      "sequence": 43,
+      "title": "Til ekologiyasi va xabar tahriri",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Yozma me’yor",
+          "body": "Tez yozilgan xabarda tushgan tovushlarni tiklang, norasmiy belgilarni adabiy yozuvga almashtiring. Savol bilan iltimosni alohida gaplarga ajrating.",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Quyidagi SMS xabarni"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xabarni yangilang",
+          "body": "Tanishingizga muloyim salom, aniq savol va iltimos bor xabar yozing. Matndagi sonli da’voni fikrdan ajrating va manbasini so‘rang.",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Yozish madaniyati xususida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qisqartmani ochish",
+          "problem": "«bugn oqwga borasami»ni tuzating.",
+          "steps": [
+            "Bugun va o‘qishga so‘zlarini tiklang.",
+            "So‘roq shaklini to‘liq yozing."
+          ],
+          "answer": "Bugun o‘qishga borasanmi?",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Quyidagi SMS xabarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-43-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Bugn»ni tuzating.",
+          "answer": {
+            "type": "text",
+            "value": "bugun"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkinchi u tiklandi.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi u tiklandi."
+          },
+          "solution": [
+            "Ikkinchi u tiklandi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Quyidagi SMS xabarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-43-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Javop»ni tuzating.",
+          "answer": {
+            "type": "text",
+            "value": "javob"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirida b yoziladi.",
+            "incorrect": "Yana bir bor qarang: Oxirida b yoziladi."
+          },
+          "solution": [
+            "Oxirida b yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Quyidagi SMS xabarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-43-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Borasizmi» oxirida qaysi belgi kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "vergul"
+            },
+            {
+              "id": "o2",
+              "label": "so‘roq"
+            },
+            {
+              "id": "o3",
+              "label": "tire"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Savol berilmoqda.",
+            "incorrect": "Yana bir bor qarang: Savol berilmoqda."
+          },
+          "solution": [
+            "Savol berilmoqda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Yozish madaniyati xususida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-43-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Muloyim iltimos qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tez bo‘l"
+            },
+            {
+              "id": "o2",
+              "label": "Hech gapirma"
+            },
+            {
+              "id": "o3",
+              "label": "Iltimos, javob yozing"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Iltimos va hurmat shakli bor.",
+            "incorrect": "Yana bir bor qarang: Iltimos va hurmat shakli bor."
+          },
+          "solution": [
+            "Iltimos va hurmat shakli bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Yozish madaniyati xususida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-43-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sonli da’voni tekshirish uchun nima zarur?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ohang"
+            },
+            {
+              "id": "o2",
+              "label": "manba va sana"
+            },
+            {
+              "id": "o3",
+              "label": "qofiya"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ma’lumotning asosi va davri muhim.",
+            "incorrect": "Yana bir bor qarang: Ma’lumotning asosi va davri muhim."
+          },
+          "solution": [
+            "Ma’lumotning asosi va davri muhim."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Undagi faktlarni aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "2f9d6fd39a60eb03596737d34a49a50069369609ab30b25101da66612a3710e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            107,
+            108
+          ],
+          "page_text_sha256": [
+            "2f9d6fd39a60eb03596737d34a49a50069369609ab30b25101da66612a3710e4",
+            "e5a0d0efc83918afa265fbc39e706842d585fc36e183951812908a4ace35ab27"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

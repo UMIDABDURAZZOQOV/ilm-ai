@@ -1,0 +1,161 @@
+"""Ona tili 11-sinf, 1-qism: Nutqning ifodaliligi (PDF 73–92)."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from lessonspec import ch, card, ex, finish, lesson, rule, start, txt  # noqa: E402
+
+start("ona-uz-g11-p1", 5, "Nutqning ifodaliligi", "grade11/g11p1-ch05-ifodalilik.json", first=9)
+
+# 9 ─ Ifodalilik, iboralar, ko‘chimlar
+lesson(
+    "Ifodalilik, iboralar va ko‘chimlar",
+    cards=[
+        rule("Ifodalilik",
+             "Til vositalarini **ifoda maqsadiga** to‘la mos tanlashdan yuzaga keladi. Ayniqsa **badiiy** nutqning "
+             "zaruriy sifati; rasmiy hujjatda kam e’tibor beriladi. Manbalar: tovush, so‘z, shakl, gap, **intonatsiya**.",
+             74, "Bu kommunikativ sifat til vositalarini ifoda maqsadiga to‘la muvofiq tarzda tanlash asosida yuzaga keladi"),
+        rule("Iboralar",
+             "Iboralar so‘zdan **kuchliroq** va **obrazli**: *kutmagan* ↔ *yetti uxlab tushiga kirmagan*. Asosiy o‘rni — "
+             "**badiiy uslub**; ilmiy va rasmiy uslubda deyarli qo‘llanmaydi.",
+             77, "kutmagan so‘zi yetti uxlab tushiga kirmagan iborasi bilan ma‘nodosh"),
+        rule("Ko‘chimlar",
+             "So‘zni **ko‘chma ma’noda** ishlatish turlari: **metafora** — o‘xshashlik asosida (*choynak qulog‘i*); "
+             "**metonimiya** — aloqadorlik asosida (*Dasturxonga qarang!*); **sinekdoxa** — butun-bo‘lak asosida "
+             "(*tirnoqqa zor* = farzandga).",
+             80, "Sinekdoxa narsa yoki tushunchalar o‘rtasidagi butun-bo‘lak"),
+        rule("Yangi metafora",
+             "Metafora qancha **yangi, ishlatilmagan** bo‘lsa, shuncha ifodali. Tilda turg‘unlashgani — **doimiy metafora**.",
+             80, "Metafora qanchalik yangi, tutilmagan bo‘lsa, shunchalik ifoda"),
+    ],
+    examples=[
+        ex("Ko‘chim turini aniqlash",
+           "«Bu kishi tirnoqqa zor» — tirnoq qaysi ko‘chim?",
+           ["Tirnoq — inson tanasining bo‘lagi.", "Bo‘lak nomi butunga (farzand) ko‘chgan."],
+           "sinekdoxa", 80, "Bu kishi tirnoqqa zor jumlasidagi tirnoq so‘zi sinekdoxa yo‘li bilan «farzand» ma‘nosida qo‘llangan"),
+        ex("Metonimiya",
+           "«Dasturxonga qarang!» deganda nima nazarda tutiladi?",
+           ["Dasturxon va taom aloqador.", "Taom dasturxon nomi bilan atalgan."],
+           "taomga qarang — metonimiya", 80, "Dasturxonga qarang! jumlasidagi dasturxon so‘zi metonimik qo‘llangan"),
+    ],
+    qs=[
+        ch("Ifodalilik qanday yuzaga keladi?",
+           ["til vositalarini ifoda maqsadiga mos tanlash bilan", "ko‘p gapirish bilan", "baqirish bilan",
+            "chet so‘z bilan"],
+           ["Mos tanlash."],
+           74, "til vositalarini ifoda maqsadiga to‘la muvofiq tarzda tanlash asosida yuzaga keladi"),
+        ch("Ifodalilik ayniqsa qaysi nutqning zaruriy sifati?",
+           ["badiiy", "rasmiy", "idoraviy", "statistik"],
+           ["Badiiy nutq."],
+           74, "Ifodalilik, ayniqsa, badiiy nutqning zaruriy sifatlaridandir"),
+        ch("«Kutmagan» so‘zining ifodaliroq ibora muqobili?",
+           ["yetti uxlab tushiga kirmagan", "boshi osmonga yetmoq", "qo‘y og‘zidan cho‘p olmagan", "igna ustida o‘tirmoq"],
+           ["Yetti uxlab tushiga kirmagan."],
+           77, "kutmagan so‘zi yetti uxlab tushiga kirmagan iborasi bilan ma‘nodosh"),
+        ch("Iboralar qaysi uslublarda deyarli qo‘llanmaydi?",
+           ["ilmiy va rasmiy", "badiiy", "so‘zlashuv", "publitsistik"],
+           ["Ilmiy va rasmiy."],
+           77, "Ilmiy va rasmiy uslublarda esa iboralar deyarli qo‘llanmaydi"),
+        ch("So‘zni ko‘chma ma’noda ishlatish turlari umumiy qanday ataladi?",
+           ["ko‘chimlar", "iboralar", "atamalar", "qo‘shimchalar"],
+           ["Ko‘chimlar."],
+           79, "ular ko‘chimlar nomi bilan umumlashtiriladi"),
+        ch("Metonimiya qanday asosda yuzaga keladi?",
+           ["narsalar aloqadorligi asosida", "o‘xshashlik asosida", "butun-bo‘lak asosida", "zidlik asosida"],
+           ["Aloqadorlik."],
+           80, "Metonimiya narsa yoki tushunchalar o‘rtasidagi muayyan"),
+        ch("Sinekdoxa qanday asosda yuzaga keladi?",
+           ["butun-bo‘lak munosabati asosida", "o‘xshashlik asosida", "zidlik asosida", "tovush asosida"],
+           ["Butun-bo‘lak."],
+           80, "Sinekdoxa narsa yoki tushunchalar o‘rtasidagi butun-bo‘lak"),
+        ch("«Choynakning qulog‘i»dagi «quloq» qanday ma’no?",
+           ["metaforik (o‘xshashlik asosida)", "metonimik", "kinoyaviy", "to‘g‘ri ma’no"],
+           ["O‘xshashlik."],
+           80, "u odamning qulog‘iga o‘xshashligi asosida yuzaga kelgan"),
+        ch("Qanday metafora ifodaliroq?",
+           ["yangi, ishlatilmagan", "eski, ko‘p ishlatilgan", "rasmiy", "ilmiy"],
+           ["Yangi metafora."],
+           80, "Metafora qanchalik yangi, tutilmagan bo‘lsa, shunchalik ifoda"),
+        ch("«Dasturxonga qarang!» gapida qaysi ko‘chim bor?",
+           ["metonimiya", "metafora", "sinekdoxa", "kinoya"],
+           ["Metonimiya."],
+           80, "Dasturxonga qarang! jumlasidagi dasturxon so‘zi metonimik qo‘llangan"),
+    ],
+)
+
+# 10 ─ Kinoya va o‘xshatishlar
+lesson(
+    "Kinoya va o‘xshatishlar",
+    cards=[
+        rule("Kinoya",
+             "So‘z yoki ibora **o‘z ma’nosiga zid** ko‘chma ma’noda ishlatiladi: kesatiq, piching, istehzo. *Ajoyib "
+             "«xushxabar»dan keyin sinf bo‘shadi* — «shumxabar». Vaziyat, kontekst, **intonatsiya** muhim.",
+             83, "Bunda so‘z yoki ibora o‘z ma‘nosiga tamomila qarama-qarshi bo‘lgan ko‘chma ma‘noda ishlatiladi"),
+        rule("Kinoya yozuvda",
+             "Og‘zaki nutqda **farqli ohang** bilan aytiladi, yozuvda ko‘pincha **qo‘shtirnoq** bilan ajratiladi.",
+             84, "yozuvda ko‘pincha qo‘shtirnoq bilan ajratiladi"),
+        rule("O‘xshatish unsurlari",
+             "To‘rt unsur: 1) **o‘xshatiladigan** narsa; 2) **etalon**; 3) **asos**; 4) **shakliy ko‘rsatkich**. "
+             "*Yigit musichadek beozor*: yigit — narsa, musicha — etalon, beozor — asos, -dek — ko‘rsatkich.",
+             87, "O‘xshatishlar to‘rt unsurdan tarkib topadi"),
+        rule("Erkin va turg‘un o‘xshatish",
+             "**Erkin** — yozuvchining o‘z ijodi, kutilmagan (*yuragi objuvoz likopiday ura boshladi*). **Turg‘un** — "
+             "xalq tilida barqarorlashgan, tayyor ibora kabi ishlatiladi.",
+             88, "O‘xshatishlarning ikki turi farqlanadi: 1) erkin o‘xshatishlar"),
+    ],
+    examples=[
+        ex("Unsurlarni ajratish",
+           "«Yigit musichadek beozor ekan» — o‘xshatish asosi qaysi?",
+           ["Narsa — yigit, etalon — musicha.", "Umumiy belgi — beozor."],
+           "beozor", 87, "musicha o‘xshatish etaloni, beozor o‘xshatish asosi"),
+        ex("Kinoyani tanish",
+           "«Ajoyib "+"«xushxabar»dan keyin sinf bo‘shadi» — xushxabar qanday ma’noda?",
+           ["Sinf tarqab ketdi — xabar yoqimsiz.", "Ma’no teskari: shumxabar."],
+           "kinoya: shumxabar", 83, "parchasida xushxabar so‘zi «shumxabar» tarzidagi kinoyaviy ma‘noda qo‘llangan"),
+    ],
+    qs=[
+        ch("Kinoyada so‘z qanday ma’noda ishlatiladi?",
+           ["o‘z ma’nosiga zid ko‘chma ma’noda", "to‘g‘ri ma’noda", "ilmiy ma’noda", "eskirgan ma’noda"],
+           ["Zid ma’noda."],
+           83, "o‘z ma‘nosiga tamomila qarama-qarshi bo‘lgan ko‘chma ma‘noda ishlatiladi"),
+        ch("Kinoyaviy ma’no voqelanishida nima muhim rol o‘ynaydi?",
+           ["nutq vaziyati, kontekst, intonatsiya", "qog‘oz sifati", "so‘z uzunligi", "harf shakli"],
+           ["Vaziyat va ohang."],
+           83, "Bunday kinoyaviy ma‘noning voqelanishida nutq vaziyati"),
+        ch("Kinoyaviy so‘z yozuvda qanday ajratiladi?",
+           ["qo‘shtirnoq bilan", "qavs bilan", "tire bilan", "ajratilmaydi"],
+           ["Qo‘shtirnoq."],
+           84, "yozuvda ko‘pincha qo‘shtirnoq bilan ajratiladi"),
+        ch("O‘xshatish nechta unsurdan tarkib topadi?",
+           ["to‘rt", "ikki", "uch", "besh"],
+           ["To‘rt unsur."],
+           87, "O‘xshatishlar to‘rt unsurdan tarkib topadi"),
+        ch("«Yigit musichadek beozor» o‘xshatishida etalon qaysi?",
+           ["musicha", "yigit", "beozor", "-dek"],
+           ["Musicha."],
+           87, "musicha o‘xshatish etaloni"),
+        ch("«-dek» qo‘shimchasi o‘xshatishda nima?",
+           ["shakliy ko‘rsatkich", "etalon", "asos", "o‘xshatiladigan narsa"],
+           ["Shakliy ko‘rsatkich."],
+           87, "-dek qo‘shimchasi esa o‘xshatishning shakliy ko‘rsatkichidir"),
+        ch("O‘xshatishning qanday ikki turi bor?",
+           ["erkin va turg‘un", "ochiq va yopiq", "katta va kichik", "eski va yangi"],
+           ["Erkin va turg‘un."],
+           88, "O‘xshatishlarning ikki turi farqlanadi: 1) erkin o‘xshatishlar"),
+        ch("Erkin o‘xshatish nimani namoyon etadi?",
+           ["yozuvchining mahoratini", "xalq tilidagi tayyor iborani", "imlo qoidasini", "rasmiy uslubni"],
+           ["Yozuvchi mahorati."],
+           88, "er kin o‘xshatishlar yozuvchining mahoratini namoyon etuvchi"),
+        ch("«Yuragi objuvoz likopiday ura boshladi» (Cho‘lpon) qanday o‘xshatish?",
+           ["erkin (yozuvchi ijodi)", "turg‘un", "kinoya", "metonimiya"],
+           ["Erkin."],
+           88, "yuragi objuvoz likopiday ura boshladi"),
+        ch("Turg‘un o‘xshatishlar nutqqa qanday olib kiriladi?",
+           ["tayyor frazeologik birliklar kabi", "har safar yangidan yaratiladi", "faqat ilmiy matnda",
+            "qo‘llanmaydi"],
+           ["Tayyor birlik sifatida."],
+           88, "Bunday o‘xshatishlar xuddi tildagi tayyor frazeologik birliklar kabi nutqqa olib kirila"),
+    ],
+)
+
+sys.exit(finish())

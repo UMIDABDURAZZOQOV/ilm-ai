@@ -1,0 +1,1086 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p4",
+  "chapter": {
+    "id": "ona-3-p4-ch02",
+    "order": 2,
+    "title": "Chorak takrori, son va do‘stlik"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p4-03-r1",
+      "sequence": 3,
+      "title": "Chorakni takrorlash: so‘z turkumlari va yasovchilar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘roq bilan topish",
+          "body": "Ot shaxs va narsa nomini, sifat belgini, son miqdor yoki tartibni, fe’l harakatni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "So‘rog‘idir Kim? Nima? Kitob, daftar, gul, olma"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "593bd3aa8e2837bea1e65ef1b165ffe16679d1022741bc7590ed7d5b788e7588"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Asosdan yangi so‘z",
+          "body": "Asosga tegishli yasovchini qo‘shing: gul + -la — gulla; gul + -chi — gulchi; gul + -li — gulli. Hosil bo‘lgan so‘zga so‘roq bering.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "qo‘shimchalarini qo‘shib, yangi so‘zlar hosil qiling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "977ba3489cbd55be78d8c4af0a19e37287a438f0bb43fb5f8336c3e8fc6d18b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "So‘z turkumini almashtirish",
+          "problem": "«Gul» so‘zidan ot, sifat va fe’lga misol yasang.",
+          "steps": [
+            "Gulchi shaxs nomi.",
+            "Gulli belgi, gulla harakatni bildiradi."
+          ],
+          "answer": "gulchi — ot; gulli — sifat; gulla — fe’l.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "qaysi so‘z turkumiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "977ba3489cbd55be78d8c4af0a19e37287a438f0bb43fb5f8336c3e8fc6d18b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-03-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Gulchi»ga qaysi so‘roq mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kim?"
+            },
+            {
+              "id": "o2",
+              "label": "qanday?"
+            },
+            {
+              "id": "o3",
+              "label": "nechta?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gulchi ot turkumiga kiradi.",
+            "incorrect": "Yana bir bor qarang: Gulchi ot turkumiga kiradi."
+          },
+          "solution": [
+            "Gulchi ot turkumiga kiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "So‘rog‘idir Kim? Nima? Kitob, daftar, gul, olma"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "593bd3aa8e2837bea1e65ef1b165ffe16679d1022741bc7590ed7d5b788e7588"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-03-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Gulli mato»da qaysi so‘z sifat?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "mato"
+            },
+            {
+              "id": "o2",
+              "label": "gulli"
+            },
+            {
+              "id": "o3",
+              "label": "ikkalasi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gulli matoning belgisini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Gulli matoning belgisini bildiradi."
+          },
+          "solution": [
+            "Gulli matoning belgisini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "yangi so‘zlar hosil qiling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "977ba3489cbd55be78d8c4af0a19e37287a438f0bb43fb5f8336c3e8fc6d18b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-03-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Daraxt gulladi» gapida nima qildi? so‘rog‘iga javob qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "daraxt"
+            },
+            {
+              "id": "o2",
+              "label": "ikkalasi"
+            },
+            {
+              "id": "o3",
+              "label": "gulladi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gulladi harakatni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Gulladi harakatni bildiradi."
+          },
+          "solution": [
+            "Gulladi harakatni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "So‘z turkumtari haqidagi topishmoqlarni o‘qing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "593bd3aa8e2837bea1e65ef1b165ffe16679d1022741bc7590ed7d5b788e7588"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-03-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kasb nomi berilgan qatorni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "rassom"
+            },
+            {
+              "id": "o2",
+              "label": "qizil"
+            },
+            {
+              "id": "o3",
+              "label": "ikkita"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rassom shaxsning kasbini bildirgan ot.",
+            "incorrect": "Yana bir bor qarang: Rassom shaxsning kasbini bildirgan ot."
+          },
+          "solution": [
+            "Rassom shaxsning kasbini bildirgan ot."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "o‘qituvchi, shifokor, rassom, arxitektor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "977ba3489cbd55be78d8c4af0a19e37287a438f0bb43fb5f8336c3e8fc6d18b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-03-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Ikkita daftar» birikmasida son qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "daftar"
+            },
+            {
+              "id": "o2",
+              "label": "ikkita"
+            },
+            {
+              "id": "o3",
+              "label": "ikkalasi ham son emas"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkita daftar sonini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Ikkita daftar sonini bildiradi."
+          },
+          "solution": [
+            "Ikkita daftar sonini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Kitob, daftar, gul, olma"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "593bd3aa8e2837bea1e65ef1b165ffe16679d1022741bc7590ed7d5b788e7588"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            8,
+            9
+          ],
+          "page_text_sha256": [
+            "977ba3489cbd55be78d8c4af0a19e37287a438f0bb43fb5f8336c3e8fc6d18b2",
+            "593bd3aa8e2837bea1e65ef1b165ffe16679d1022741bc7590ed7d5b788e7588"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-04-r1",
+      "sequence": 4,
+      "title": "She’r, maqol va gapdagi sanoq sonlar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Son va otni birga o‘qing",
+          "body": "Sanoq son nechta? yoki qancha? so‘rog‘iga javob beradi. Son odatda sanalayotgan otning oldida keladi.",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Uchta echki, to‘rtta qo‘y"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "15abfa6b6ecb02b1b393520c21837109066ba5426f7e2c94622abcad0e30a2f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maqolni izohlang",
+          "body": "Maqoldagi sonlarni toping. So‘ng maqol nimaga o‘rgatishini ayting. Ba’zan son fikrni ta’kidlash uchun ishlatiladi.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Maqollarni o‘qing. Ma‘nosini izohlab, sonlarning tagiga chizing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "72975d3c1e9aabd1a06f9982a4d112d9a0ef56f813547e74b6d5534253a3a757"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Maqoldagi sonlar",
+          "problem": "«Birni kessang, o‘nni ek» maqolidagi sonlarni toping va fikrini ayting.",
+          "steps": [
+            "Bir va o‘n — sanoq sonlari.",
+            "Maqol kesilgan daraxtning o‘rniga ko‘proq daraxt ekishga undaydi."
+          ],
+          "answer": "birni, o‘nni",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Birni kessang, o‘nni ek"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "72975d3c1e9aabd1a06f9982a4d112d9a0ef56f813547e74b6d5534253a3a757"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-04-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Uchta echki, to‘rtta qo‘y» to‘rtligida echkilar nechta?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "to‘rtta"
+            },
+            {
+              "id": "o2",
+              "label": "uchta"
+            },
+            {
+              "id": "o3",
+              "label": "yettita"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta so‘zi echki sonini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Uchta so‘zi echki sonini bildiradi."
+          },
+          "solution": [
+            "Uchta so‘zi echki sonini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Uchta echki, to‘rtta qo‘y"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "15abfa6b6ecb02b1b393520c21837109066ba5426f7e2c94622abcad0e30a2f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-04-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi birikma to‘rtlikda qo‘ylarning sanog‘ini bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uchta echki"
+            },
+            {
+              "id": "o2",
+              "label": "to‘rtta qo‘y"
+            },
+            {
+              "id": "o3",
+              "label": "nechta shox"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtta soni qo‘y oti bilan bog‘langan.",
+            "incorrect": "Yana bir bor qarang: To‘rtta soni qo‘y oti bilan bog‘langan."
+          },
+          "solution": [
+            "To‘rtta soni qo‘y oti bilan bog‘langan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "Uchta echki, to‘rtta qo‘y"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "15abfa6b6ecb02b1b393520c21837109066ba5426f7e2c94622abcad0e30a2f5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-04-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Sanamay sakkiz dema» maqolidagi son qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sakkiz"
+            },
+            {
+              "id": "o2",
+              "label": "sanamay"
+            },
+            {
+              "id": "o3",
+              "label": "dema"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sakkiz sanoq soni.",
+            "incorrect": "Yana bir bor qarang: Sakkiz sanoq soni."
+          },
+          "solution": [
+            "Sakkiz sanoq soni."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Sanamay sakkiz dema"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "72975d3c1e9aabd1a06f9982a4d112d9a0ef56f813547e74b6d5534253a3a757"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-04-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Mubina 6 ta masala yechdi» gapidagi sonni so‘z bilan yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oltita"
+            },
+            {
+              "id": "o2",
+              "label": "oltinchi"
+            },
+            {
+              "id": "o3",
+              "label": "oltilik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 6 ta — oltita, u masalalar sanog‘ini bildiradi.",
+            "incorrect": "Yana bir bor qarang: 6 ta — oltita, u masalalar sanog‘ini bildiradi."
+          },
+          "solution": [
+            "6 ta — oltita, u masalalar sanog‘ini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Mubina matematikadan 6 ta masala yechdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "437743e0ce84e219ec635315dcd4643b52c4c5b0ffc8b8d0aeabe08b38f01aa1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-04-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Uch kishi bilgan sirni yuz kishi bilar» maqoli nimaga undaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "hamma ishni yuz marta takrorlashga"
+            },
+            {
+              "id": "o2",
+              "label": "sirni kimga aytishni o‘ylashga"
+            },
+            {
+              "id": "o3",
+              "label": "raqamlarni yoddan yozishga"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maqol aytilgan sir ko‘p odamga tarqalishi mumkinligini anglatadi.",
+            "incorrect": "Yana bir bor qarang: Maqol aytilgan sir ko‘p odamga tarqalishi mumkinligini anglatadi."
+          },
+          "solution": [
+            "Maqol aytilgan sir ko‘p odamga tarqalishi mumkinligini anglatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "Uch kishi bilgan sirni yuz kishi bilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "72975d3c1e9aabd1a06f9982a4d112d9a0ef56f813547e74b6d5534253a3a757"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            13,
+            14,
+            15
+          ],
+          "page_text_sha256": [
+            "15abfa6b6ecb02b1b393520c21837109066ba5426f7e2c94622abcad0e30a2f5",
+            "72975d3c1e9aabd1a06f9982a4d112d9a0ef56f813547e74b6d5534253a3a757",
+            "437743e0ce84e219ec635315dcd4643b52c4c5b0ffc8b8d0aeabe08b38f01aa1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-05-r1",
+      "sequence": 5,
+      "title": "Ijodkorlik soati: do‘stlik va hayvonlarni asrash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Fikr va sabab",
+          "body": "Do‘stingizning bitta xislatini ayting. Bu xislat sizga nimasi bilan yoqishini bir misol bilan tushuntiring.",
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Do‘stlaringizning qaysi xislatlari sizga yoqadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "8c175d1ca55196c8c251a276e89e3352303f69897dd64ae948ec98f88a615690"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qisqa hikoya",
+          "body": "Bitta hayvonni tanlang. Unga qanday g‘amxo‘rlik qilish mumkinligini ikki gapda yozing va matnga sarlavha qo‘ying.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Ushbu hayvonlarni himoya qilish to‘g‘risida qisqa matn tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "4a593cfc76aae919d09d2d63df18c60a39fcf660d55ff0eb351b1d8e8b197547"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Do‘st haqida yozish",
+          "problem": "Do‘stingizda siz qadrlaydigan xislatni misol bilan tasvirlang.",
+          "steps": [
+            "Xislatni tanlang: e’tiborli.",
+            "Bu xislat namoyon bo‘lgan vaziyatni eslang."
+          ],
+          "answer": "Do‘stim e’tiborli. Men mavzuni tushunmaganimda u menga misol bilan tushuntiradi.",
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Fikringizni yozma bayon eting"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "8c175d1ca55196c8c251a276e89e3352303f69897dd64ae948ec98f88a615690"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-05-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi javob do‘stingizni nega qadrlashingizni tushuntiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Uning daftari ko‘k."
+            },
+            {
+              "id": "o2",
+              "label": "Bugun havo salqin."
+            },
+            {
+              "id": "o3",
+              "label": "U va’dasida turadi, shuning uchun unga ishonaman."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi gap xislatni va uning ahamiyatini aytadi.",
+            "incorrect": "Yana bir bor qarang: Birinchi gap xislatni va uning ahamiyatini aytadi."
+          },
+          "solution": [
+            "Birinchi gap xislatni va uning ahamiyatini aytadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Do‘stlaringizning qaysi xislatlari sizga yoqadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "8c175d1ca55196c8c251a276e89e3352303f69897dd64ae948ec98f88a615690"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-05-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi savol yozgan fikringizni asoslashga yordam beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Daftarda nechta varaq bor?"
+            },
+            {
+              "id": "o2",
+              "label": "Nega aynan shu inson bilan do‘stsiz?"
+            },
+            {
+              "id": "o3",
+              "label": "Ruchka qaysi rangda?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nega? savoli sababni izohlashga undaydi.",
+            "incorrect": "Yana bir bor qarang: Nega? savoli sababni izohlashga undaydi."
+          },
+          "solution": [
+            "Nega? savoli sababni izohlashga undaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Nima uchun aynan shu inson bilan do‘st tutingansiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "8c175d1ca55196c8c251a276e89e3352303f69897dd64ae948ec98f88a615690"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-05-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qushlarni asrash haqidagi matnga qaysi sarlavha mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Do‘kon peshtaxtasi"
+            },
+            {
+              "id": "o2",
+              "label": "Yangi daftarlar"
+            },
+            {
+              "id": "o3",
+              "label": "Qushlarga g‘amxo‘rlik"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sarlavha matnning mazmunini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Sarlavha matnning mazmunini bildiradi."
+          },
+          "solution": [
+            "Sarlavha matnning mazmunini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Tuzgan hikoyangizga sarlavha toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "4a593cfc76aae919d09d2d63df18c60a39fcf660d55ff0eb351b1d8e8b197547"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-05-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap hayvonni asrash haqidagi matnga mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qushlarning inini buzmaylik."
+            },
+            {
+              "id": "o2",
+              "label": "Men yangi qalam oldim."
+            },
+            {
+              "id": "o3",
+              "label": "Derazamiz katta."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Inni buzmaslik qush yashaydigan joyni asrashga yordam beradi.",
+            "incorrect": "Yana bir bor qarang: Inni buzmaslik qush yashaydigan joyni asrashga yordam beradi."
+          },
+          "solution": [
+            "Inni buzmaslik qush yashaydigan joyni asrashga yordam beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Ushbu hayvonlarni himoya qilish to‘g‘risida qisqa matn tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "4a593cfc76aae919d09d2d63df18c60a39fcf660d55ff0eb351b1d8e8b197547"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-05-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sana kun, oy, yil tartibida «XXI. IX. XXI» deb yozilgan. Bu qaysi sana?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2011-yil 21-dekabr"
+            },
+            {
+              "id": "o2",
+              "label": "2001-yil 21-noyabr"
+            },
+            {
+              "id": "o3",
+              "label": "2021-yil 21-sentabr"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! XXI — 21, IX — 9; oxirgi XXI yilning qisqa ko‘rinishi: 2021.",
+            "incorrect": "Yana bir bor qarang: XXI — 21, IX — 9; oxirgi XXI yilning qisqa ko‘rinishi: 2021."
+          },
+          "solution": [
+            "XXI — 21, IX — 9; oxirgi XXI yilning qisqa ko‘rinishi: 2021."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "XXI. IX. XXI a) 2021-yil 21-sentabr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "c4f772de5cae93af411ed9892d23c636f4091d377306cf971df02cea0154d65e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            19,
+            20,
+            21
+          ],
+          "page_text_sha256": [
+            "8c175d1ca55196c8c251a276e89e3352303f69897dd64ae948ec98f88a615690",
+            "4a593cfc76aae919d09d2d63df18c60a39fcf660d55ff0eb351b1d8e8b197547",
+            "c4f772de5cae93af411ed9892d23c636f4091d377306cf971df02cea0154d65e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

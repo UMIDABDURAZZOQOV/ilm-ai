@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "ona-uz-g1-p2",
+  "chapter": {
+    "id": "ona-1-p2-ch05",
+    "order": 5,
+    "title": "Ism va belgi bildirgan so‘zlar"
+  },
+  "lessons": [
+    {
+      "key": "ona-1-p2-10-r1",
+      "sequence": 10,
+      "title": "Lola va lola",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Kishining ismi",
+          "body": "Ismni bosh harf bilan yozamiz. Lola qizning ismi bo‘lishi mumkin. Gulni aytsak, lola deb yozamiz.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Yulduz - yulduz"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Oiladagi ismlar",
+          "body": "«Bugun Aziza va Akmal kitob o‘qidi» gapida ikki bolaning ismi bor. Ikkalasini ham bosh harf bilan yozamiz.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Aziza va Akmalning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "bbea8eccd674fe1025aeea164e8b89c15222e39d3ce0662ff4475c5344025186"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ismni topamiz",
+          "problem": "«Bog‘da Lola lola terdi» gapida qaysi so‘z qizning ismi?",
+          "steps": [
+            "Kim terdi? Lola.",
+            "Nima terdi? Lola gulini."
+          ],
+          "answer": "Bosh harf bilan yozilgan Lola qizning ismi.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Yulduz - yulduz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p2-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bugun Akmal keldi» gapida bolaning ismini toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bugun"
+            },
+            {
+              "id": "o2",
+              "label": "Akmal"
+            },
+            {
+              "id": "o3",
+              "label": "keldi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kim keldi? Akmal.",
+            "incorrect": "Yana bir bor qarang: Kim keldi? Akmal."
+          },
+          "solution": [
+            "Kim keldi? Akmal."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Aziza va Akmalning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "bbea8eccd674fe1025aeea164e8b89c15222e39d3ce0662ff4475c5344025186"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-10-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Kechasi osmonda yulduz ko‘rindi» gapida yulduz nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qizning ismini"
+            },
+            {
+              "id": "o2",
+              "label": "Osmondagi jismni"
+            },
+            {
+              "id": "o3",
+              "label": "Gulni"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu yerda osmondagi yulduz haqida gap ketgan.",
+            "incorrect": "Yana bir bor qarang: Bu yerda osmondagi yulduz haqida gap ketgan."
+          },
+          "solution": [
+            "Bu yerda osmondagi yulduz haqida gap ketgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Yulduz - yulduz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Opamning ismi …» gapiga mos yozuvni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yulduz"
+            },
+            {
+              "id": "o2",
+              "label": "Yulduz"
+            },
+            {
+              "id": "o3",
+              "label": "yulDuz"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ismning birinchi harfi katta bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Ismning birinchi harfi katta bo‘ladi."
+          },
+          "solution": [
+            "Ismning birinchi harfi katta bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Yulduz - yulduz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-10-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Aziza va Akmal o‘ynadi» gapida nechta ism bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bitta"
+            },
+            {
+              "id": "o2",
+              "label": "Uchta"
+            },
+            {
+              "id": "o3",
+              "label": "Ikkita"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Aziza ham, Akmal ham ism.",
+            "incorrect": "Yana bir bor qarang: Aziza ham, Akmal ham ism."
+          },
+          "solution": [
+            "Aziza ham, Akmal ham ism."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Aziza va Akmalning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "bbea8eccd674fe1025aeea164e8b89c15222e39d3ce0662ff4475c5344025186"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Asal asal yedi» gapida kim yedi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ari"
+            },
+            {
+              "id": "o2",
+              "label": "Lola"
+            },
+            {
+              "id": "o3",
+              "label": "Asal ismli qiz"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi so‘z qizning ismi. Ikkinchi so‘z yegulikni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Birinchi so‘z qizning ismi. Ikkinchi so‘z yegulikni bildiradi."
+          },
+          "solution": [
+            "Birinchi so‘z qizning ismi. Ikkinchi so‘z yegulikni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Yulduz - yulduz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p2",
+          "file_name": "1-sinf-ona-tili-2-qism.pdf",
+          "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+          "pdf_pages": [
+            31,
+            32
+          ],
+          "page_text_sha256": [
+            "bbea8eccd674fe1025aeea164e8b89c15222e39d3ce0662ff4475c5344025186",
+            "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-1-p2-11-r1",
+      "sequence": 11,
+      "title": "Qanday olma? Qanaqa do‘st?",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Belgini so‘raymiz",
+          "body": "Narsaning belgisini bilish uchun qanday yoki qanaqa deb so‘raymiz. Qanday osmon? Moviy osmon.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Qanday? Qanaqa? so‘rog‘iga"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "495366407931528052c191022b4ced961559c01a0ab0746a1fb45f488d21b2b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Belgilar har xil",
+          "body": "Qizil rangni, shirin ta’mni, katta hajmni bildiradi. Mehribon esa insonning xususiyatini bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "hajm va xil-xususiyatni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "649a92fe49d8afa99ad7705fb016e5d674b4158a521e28478ee847904933c63e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki belgini ajratamiz",
+          "problem": "«Katta, shirin olma» birikmasida qaysi so‘z ta’mni bildiradi?",
+          "steps": [
+            "Qanday olma? Katta va shirin.",
+            "Katta so‘zi olmaning hajmini bildiradi."
+          ],
+          "answer": "Shirin so‘zi ta’mni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "hajm va xil-xususiyatni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "649a92fe49d8afa99ad7705fb016e5d674b4158a521e28478ee847904933c63e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p2-11-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Moviy osmon» birikmasida moviy so‘ziga qanday savol beramiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qanday?"
+            },
+            {
+              "id": "o2",
+              "label": "Kim?"
+            },
+            {
+              "id": "o3",
+              "label": "Nechta?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday osmon? Moviy osmon.",
+            "incorrect": "Yana bir bor qarang: Qanday osmon? Moviy osmon."
+          },
+          "solution": [
+            "Qanday osmon? Moviy osmon."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Qanday? Qanaqa? so‘rog‘iga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "495366407931528052c191022b4ced961559c01a0ab0746a1fb45f488d21b2b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-11-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Qanaqa quyon?» savoliga mos so‘zni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Oppoq"
+            },
+            {
+              "id": "o2",
+              "label": "Sakradi"
+            },
+            {
+              "id": "o3",
+              "label": "Ikki"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oppoq quyonning rangini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Oppoq quyonning rangini bildiradi."
+          },
+          "solution": [
+            "Oppoq quyonning rangini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Qanday? Qanaqa? so‘rog‘iga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "495366407931528052c191022b4ced961559c01a0ab0746a1fb45f488d21b2b0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-11-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Kichkina sariq nok» birikmasida qaysi so‘z hajmni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kichkina"
+            },
+            {
+              "id": "o2",
+              "label": "sariq"
+            },
+            {
+              "id": "o3",
+              "label": "nok"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kichkina hajmni, sariq rangni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Kichkina hajmni, sariq rangni bildiradi."
+          },
+          "solution": [
+            "Kichkina hajmni, sariq rangni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "hajm va xil-xususiyatni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "649a92fe49d8afa99ad7705fb016e5d674b4158a521e28478ee847904933c63e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-11-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z ta’mni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nordon"
+            },
+            {
+              "id": "o2",
+              "label": "Yashil"
+            },
+            {
+              "id": "o3",
+              "label": "Ulkan"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Limonni tatib ko‘rsak, uning nordonligini bilamiz.",
+            "incorrect": "Yana bir bor qarang: Limonni tatib ko‘rsak, uning nordonligini bilamiz."
+          },
+          "solution": [
+            "Limonni tatib ko‘rsak, uning nordonligini bilamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "hajm va xil-xususiyatni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "649a92fe49d8afa99ad7705fb016e5d674b4158a521e28478ee847904933c63e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-11-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z do‘stning yaxshi xususiyatini bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Dumaloq"
+            },
+            {
+              "id": "o2",
+              "label": "G‘amxo‘r"
+            },
+            {
+              "id": "o3",
+              "label": "Sho‘r"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! G‘amxo‘r do‘st boshqalarga yordam beradi.",
+            "incorrect": "Yana bir bor qarang: G‘amxo‘r do‘st boshqalarga yordam beradi."
+          },
+          "solution": [
+            "G‘amxo‘r do‘st boshqalarga yordam beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Insonlarga xos xususiyatlardan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "51d28e953e86b44804c140bfe75ecf564131383b472bb2d117a859c33174c9c5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p2",
+          "file_name": "1-sinf-ona-tili-2-qism.pdf",
+          "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+          "pdf_pages": [
+            64,
+            67,
+            68
+          ],
+          "page_text_sha256": [
+            "495366407931528052c191022b4ced961559c01a0ab0746a1fb45f488d21b2b0",
+            "649a92fe49d8afa99ad7705fb016e5d674b4158a521e28478ee847904933c63e",
+            "51d28e953e86b44804c140bfe75ecf564131383b472bb2d117a859c33174c9c5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

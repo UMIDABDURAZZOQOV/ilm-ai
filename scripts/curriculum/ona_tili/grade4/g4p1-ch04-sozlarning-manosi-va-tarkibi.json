@@ -1,0 +1,1381 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "ona-uz-g4-p1",
+  "chapter": {
+    "id": "ona-4-p1-ch04",
+    "order": 4,
+    "title": "So‘zlarning ma’nosi va tarkibi"
+  },
+  "lessons": [
+    {
+      "key": "ona-4-p1-13-r1",
+      "sequence": 13,
+      "title": "Ma’nodosh so‘zlarni gapga mos tanlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Yaqin ma’no",
+          "body": "Ma’nodosh so‘zlar bir-biriga yaqin ma’noni bildiradi: barg va yaproq. Gapga mos ma’nodosh so‘z tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ikki ustundagi ma‘nodosh so‘zlarni toping va juftlab ko‘chiring"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "83d1f7374398b5096dc1edace21d58df21ae8230bc7ed1bf399b8c2622679c65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gapni qayta o‘qing",
+          "body": "Bitta so‘zni almashtirganda gapdagi asosiy fikr va uslubga e’tibor bering. Ma’nodoshlar har doim bir xil ta’sir bermaydi.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "ma‘nodosh so‘zlardan mosini qo‘yib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "3f76249fd6cb330f36853184d9e4d645c5aa6c4eee7682c69e61200835361537"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Barg yoki yaproq",
+          "problem": "«Kuzda daraxtning bargi sarg‘aydi» gapida «barg»ga yaqin ma’noli so‘z toping.",
+          "steps": [
+            "Barg daraxtning qismi.",
+            "Yaproq ham shu ma’noda ishlatiladi."
+          ],
+          "answer": "Kuzda daraxtning yaprog‘i sarg‘aydi.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ko‘makchi Yaproq Parvoz qilmoq Ulkan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "83d1f7374398b5096dc1edace21d58df21ae8230bc7ed1bf399b8c2622679c65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-13-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Qaysi so‘z «barg»ga ma’nodosh?",
+          "answer": {
+            "type": "text",
+            "value": "yaproq"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yaproq bargning yaqin ma’nodoshidir.",
+            "incorrect": "Yana bir bor qarang: Yaproq bargning yaqin ma’nodoshidir."
+          },
+          "solution": [
+            "Yaproq bargning yaqin ma’nodoshidir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ikki ustundagi ma‘nodosh so‘zlarni toping va juftlab ko‘chiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "83d1f7374398b5096dc1edace21d58df21ae8230bc7ed1bf399b8c2622679c65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-13-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Katta bino»dagi sifatni yaqin ma’noli so‘z bilan almashtiring.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "past bino"
+            },
+            {
+              "id": "o2",
+              "label": "ulkan bino"
+            },
+            {
+              "id": "o3",
+              "label": "kichik bino"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ulkan katta hajmni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Ulkan katta hajmni bildiradi."
+          },
+          "solution": [
+            "Ulkan katta hajmni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Parvoz qilmoq Ulkan Farqsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "83d1f7374398b5096dc1edace21d58df21ae8230bc7ed1bf399b8c2622679c65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-13-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Yorug‘»ga yaqin ma’noli so‘z qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ravshan"
+            },
+            {
+              "id": "o2",
+              "label": "qorong‘i"
+            },
+            {
+              "id": "o3",
+              "label": "uzoqlik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ravshan va yorug‘ ma’nosi yaqin.",
+            "incorrect": "Yana bir bor qarang: Ravshan va yorug‘ ma’nosi yaqin."
+          },
+          "solution": [
+            "Ravshan va yorug‘ ma’nosi yaqin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Yorug‘ Yordamchi Ravshan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "83d1f7374398b5096dc1edace21d58df21ae8230bc7ed1bf399b8c2622679c65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-13-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Osmon, samo, falak» qanday so‘zlar?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "zid ma’noli"
+            },
+            {
+              "id": "o2",
+              "label": "ma’nodosh"
+            },
+            {
+              "id": "o3",
+              "label": "shakldosh"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ularning ma’nolari bir-biriga yaqin.",
+            "incorrect": "Yana bir bor qarang: Ularning ma’nolari bir-biriga yaqin."
+          },
+          "solution": [
+            "Ularning ma’nolari bir-biriga yaqin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Osmon, samo, falak so‘zlarining ma‘no turini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "7f09e335621e4842306d2fbceae57d0b30b185db9fb818dd9e2ac4a15be59817"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-13-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi qator ma’nodosh juftlik?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yaxshi, yomon"
+            },
+            {
+              "id": "o2",
+              "label": "kuz, ko‘z"
+            },
+            {
+              "id": "o3",
+              "label": "hid, is"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hid va is bir-biriga yaqin ma’noda ishlatiladi.",
+            "incorrect": "Yana bir bor qarang: Hid va is bir-biriga yaqin ma’noda ishlatiladi."
+          },
+          "solution": [
+            "Hid va is bir-biriga yaqin ma’noda ishlatiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "hid, is E) kuz, ko‘z"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "7f09e335621e4842306d2fbceae57d0b30b185db9fb818dd9e2ac4a15be59817"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            39,
+            42,
+            43
+          ],
+          "page_text_sha256": [
+            "3f76249fd6cb330f36853184d9e4d645c5aa6c4eee7682c69e61200835361537",
+            "83d1f7374398b5096dc1edace21d58df21ae8230bc7ed1bf399b8c2622679c65",
+            "7f09e335621e4842306d2fbceae57d0b30b185db9fb818dd9e2ac4a15be59817"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p1-14-r1",
+      "sequence": 14,
+      "title": "Zid ma’noli so‘zlar: maqol va taqqoslash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Qarama-qarshi ma’no",
+          "body": "Zid ma’noli so‘zlar bir belgining qarama-qarshi tomonlarini ifodalaydi: baland va past.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Bir-biriga qarama- qarshi ma‘noli so‘zlar zid ma‘noli so‘zlar deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "d10b9edf8569f41162b01facd3ba0c8ec2ab3162b14a20cf07f7e3ab436fba82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maqolda qarama-qarshilik",
+          "body": "Maqoldagi ikki holatni solishtiring. Qarama-qarshi so‘zlar muallifning asosiy fikrini ajratib ko‘rsatadi.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Zid ma‘noli so‘zlarni topib, tagiga chizing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "91f624f248fc36c25a58e7029ebdb6858d6297528df202020601c267b8de372f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Gaplarni solishtirish",
+          "problem": "«Terak baland. Bo‘tako‘z past» gaplaridagi zid ma’noli so‘zlarni yozing.",
+          "steps": [
+            "Baland va past o‘simliklarning bo‘yiga oid.",
+            "Ular belgining ikki qarama-qarshi tomonini bildiradi."
+          ],
+          "answer": "baland — past",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Terak qayrag‘ochdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "8de4cb5a94c9d5e18242bc777a5dd73bb45d478d16bc34564c93085a19e3e94c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Novcha»ga zid ma’noli so‘z qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "baland"
+            },
+            {
+              "id": "o2",
+              "label": "uzun"
+            },
+            {
+              "id": "o3",
+              "label": "pakana"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Novcha baland bo‘yni, pakana past bo‘yni ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Novcha baland bo‘yni, pakana past bo‘yni ifodalaydi."
+          },
+          "solution": [
+            "Novcha baland bo‘yni, pakana past bo‘yni ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "baland-past, novcha-pakana"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "d10b9edf8569f41162b01facd3ba0c8ec2ab3162b14a20cf07f7e3ab436fba82"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-14-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Ilm olishning erta-kechi yo‘q» maqolidagi zid so‘zlarning ikkinchisini asos shaklida yozing.",
+          "answer": {
+            "type": "text",
+            "value": "kech"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Erta va kech vaqt bo‘yicha zid.",
+            "incorrect": "Yana bir bor qarang: Erta va kech vaqt bo‘yicha zid."
+          },
+          "solution": [
+            "Erta va kech vaqt bo‘yicha zid."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Ilm olishning erta-kechi yo‘q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "91f624f248fc36c25a58e7029ebdb6858d6297528df202020601c267b8de372f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-14-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Iliq so‘z — shakar, sovuq so‘z — zahar» maqolida qaysi sifatlar qarama-qarshi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘z, shakar"
+            },
+            {
+              "id": "o2",
+              "label": "iliq, sovuq"
+            },
+            {
+              "id": "o3",
+              "label": "shakar, so‘z"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Iliq va sovuq bu yerda gapning yoqimli yoki ranjituvchi ekanini ta’kidlaydi.",
+            "incorrect": "Yana bir bor qarang: Iliq va sovuq bu yerda gapning yoqimli yoki ranjituvchi ekanini ta’kidlaydi."
+          },
+          "solution": [
+            "Iliq va sovuq bu yerda gapning yoqimli yoki ranjituvchi ekanini ta’kidlaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Iliq so‘z - shakar, sovuq so‘z - zahar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "d1947478b37c4464165812590354b20b5f0a6bcae6581b123ef6936406e664e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-14-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Yaxshilik qilolmasang, yomonlik ham qilma» maqoli nimani tavsiya qiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "hech qachon gapirmaslikni"
+            },
+            {
+              "id": "o2",
+              "label": "hamma narsani solishtirishni"
+            },
+            {
+              "id": "o3",
+              "label": "boshqalarga ziyon yetkazmaslikni"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maqol yaxshilikni qadrlab, yomonlikdan qaytaradi.",
+            "incorrect": "Yana bir bor qarang: Maqol yaxshilikni qadrlab, yomonlikdan qaytaradi."
+          },
+          "solution": [
+            "Maqol yaxshilikni qadrlab, yomonlikdan qaytaradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Yaxshilik qilolmasang, yomonlik ham qilma"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "d1947478b37c4464165812590354b20b5f0a6bcae6581b123ef6936406e664e9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-14-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Maydon keng, yo‘lak …» gapida kengga zid sifatni qo‘ying.",
+          "answer": {
+            "type": "text",
+            "value": "tor"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Keng va tor enning zid tomonlarini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Keng va tor enning zid tomonlarini bildiradi."
+          },
+          "solution": [
+            "Keng va tor enning zid tomonlarini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "katta - ... saxiy - ... baland - ... to‘g‘ri - ... obod - ... keng"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "47b47495cda2b91b3760299c931ccd7e0591b9e968f283dfce48b3db58ba55ca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            38,
+            44,
+            45,
+            46,
+            47
+          ],
+          "page_text_sha256": [
+            "47b47495cda2b91b3760299c931ccd7e0591b9e968f283dfce48b3db58ba55ca",
+            "d10b9edf8569f41162b01facd3ba0c8ec2ab3162b14a20cf07f7e3ab436fba82",
+            "91f624f248fc36c25a58e7029ebdb6858d6297528df202020601c267b8de372f",
+            "8de4cb5a94c9d5e18242bc777a5dd73bb45d478d16bc34564c93085a19e3e94c",
+            "d1947478b37c4464165812590354b20b5f0a6bcae6581b123ef6936406e664e9"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p1-15-r1",
+      "sequence": 15,
+      "title": "Shakldosh so‘zlarni gap ichida farqlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Bir shakl, ikki ma’no",
+          "body": "Shakldosh so‘zlarning yozilishi bir xil, ma’nosi har xil bo‘ladi: yoz — fasl, yoz — yozish buyrug‘i.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "shakli bir xil, ma‘nosi esa har xil bo‘lgan so‘zlar"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "b27a2e8bdb0b10a6a55fff23fafbc4c03ea165f6c3eb2d4d2f464110e6e41b6c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Savol va gap yordam beradi",
+          "body": "So‘zning oldi-ketidagi gap bo‘laklarini o‘qing. Qanday so‘roqqa javob ekanini aniqlang.",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "shakldosh so‘zlarga savol bering"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qo‘y so‘zining ikki ma’nosi",
+          "problem": "«Qo‘y o‘tlayapti» va «Qalamni stolga qo‘y» gaplaridagi bir xil shaklni izohlang.",
+          "steps": [
+            "Birinchi qo‘y hayvon nomi.",
+            "Ikkinchi qo‘y biror narsani joyiga qo‘yish buyrug‘i."
+          ],
+          "answer": "qo‘y — ot; qo‘y — fe’l",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Soz, oq, taxt, tush, qo‘y, yoz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-15-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Yoz keldi» gapidagi yoz nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "faslni"
+            },
+            {
+              "id": "o2",
+              "label": "harakat buyrug‘ini"
+            },
+            {
+              "id": "o3",
+              "label": "ta’mni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yoz narsa yoki vaqt nomi bo‘lib kelgan.",
+            "incorrect": "Yana bir bor qarang: Yoz narsa yoki vaqt nomi bo‘lib kelgan."
+          },
+          "solution": [
+            "Yoz narsa yoki vaqt nomi bo‘lib kelgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Soz, oq, taxt, tush, qo‘y, yoz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-15-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Savolni daftarga yoz»dagi yoz qaysi turkumga kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ot"
+            },
+            {
+              "id": "o2",
+              "label": "fe’l"
+            },
+            {
+              "id": "o3",
+              "label": "son"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu yerda yoz buyruqni ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Bu yerda yoz buyruqni ifodalaydi."
+          },
+          "solution": [
+            "Bu yerda yoz buyruqni ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Soz, oq, taxt, tush, qo‘y, yoz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-15-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gapda qo‘y hayvon nomi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Daftarni joyiga qo‘y."
+            },
+            {
+              "id": "o2",
+              "label": "Qo‘y dalada yuribdi."
+            },
+            {
+              "id": "o3",
+              "label": "Qalamni shu yerga qo‘y."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi gapda qo‘y nima? so‘rog‘iga javob beradi.",
+            "incorrect": "Yana bir bor qarang: Birinchi gapda qo‘y nima? so‘rog‘iga javob beradi."
+          },
+          "solution": [
+            "Birinchi gapda qo‘y nima? so‘rog‘iga javob beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Soz, oq, taxt, tush, qo‘y, yoz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-15-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Oq qog‘oz» birikmasida oq nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oqish harakatini"
+            },
+            {
+              "id": "o2",
+              "label": "miqdorni"
+            },
+            {
+              "id": "o3",
+              "label": "rangni"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oq qog‘ozning rangini bildirgan sifat.",
+            "incorrect": "Yana bir bor qarang: Oq qog‘ozning rangini bildirgan sifat."
+          },
+          "solution": [
+            "Oq qog‘ozning rangini bildirgan sifat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "Soz, oq, taxt, tush, qo‘y, yoz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-15-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Shakldosh so‘zning qaysi ma’noda kelganini qanday bilamiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gapni o‘qib, so‘roq beramiz"
+            },
+            {
+              "id": "o2",
+              "label": "faqat harflarini sanaymiz"
+            },
+            {
+              "id": "o3",
+              "label": "faqat birinchi harfga qaraymiz"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gapdagi boshqa so‘zlar qaysi ma’no tanlanganini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Gapdagi boshqa so‘zlar qaysi ma’no tanlanganini ko‘rsatadi."
+          },
+          "solution": [
+            "Gapdagi boshqa so‘zlar qaysi ma’no tanlanganini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "shakldosh so‘zlarga savol bering"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            48,
+            49
+          ],
+          "page_text_sha256": [
+            "b27a2e8bdb0b10a6a55fff23fafbc4c03ea165f6c3eb2d4d2f464110e6e41b6c",
+            "7dfcb1ad7deb88270d2ce0243e85c4e03ac0e959e423a0da6e5bfde6c7f67118"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p1-16-r1",
+      "sequence": 16,
+      "title": "So‘z tarkibi: asosdan yangi so‘z yasash va uni gapda ishlatish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Asos va yasovchi",
+          "body": "Asos so‘zning asosiy ma’nosini ifodalaydi. Yasovchi qo‘shimcha ma’noni o‘zgartirib yangi so‘z hosil qiladi: hid — hidli.",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "kimyoviy modda ajratib chiqarib, hidli iz qoldiradi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "0571e8c7782578e4301711a8c7029d10e8c6dc3d34b7b5b8b7cf7635c1bc7cec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gapga joylashtiring",
+          "body": "Asosdan yangi so‘z yasang, unga savol bering va mazmuni mos gapda ishlating.",
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Berilgan so‘zlar yordamida so‘zlar hosil qiling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "0052a5da58af14ec03abcbee124c9f57e59011776fc6f6cb8314097061fa6e2c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Hid va hidli",
+          "problem": "«Hid» va «hidli iz»dagi har bir so‘zga savol bering.",
+          "steps": [
+            "Hid — nima? savoliga javob beradi.",
+            "Hidli — qanday? savoliga javob beradi."
+          ],
+          "answer": "hid — ot; hid + -li — sifat",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "hidli iz qoldiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "0571e8c7782578e4301711a8c7029d10e8c6dc3d34b7b5b8b7cf7635c1bc7cec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Hidli» so‘zining asosi qaysi?",
+          "answer": {
+            "type": "text",
+            "value": "hid"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hidli — hid asosidan yasalgan.",
+            "incorrect": "Yana bir bor qarang: Hidli — hid asosidan yasalgan."
+          },
+          "solution": [
+            "Hidli — hid asosidan yasalgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "hidli iz qoldiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "0571e8c7782578e4301711a8c7029d10e8c6dc3d34b7b5b8b7cf7635c1bc7cec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Gul» so‘zidan -chi bilan qaysi so‘z yasaladi?",
+          "answer": {
+            "type": "text",
+            "value": "gulchi"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gul + -chi gul bilan shug‘ullanuvchi shaxsni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Gul + -chi gul bilan shug‘ullanuvchi shaxsni bildiradi."
+          },
+          "solution": [
+            "Gul + -chi gul bilan shug‘ullanuvchi shaxsni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Berilgan so‘zlar yordamida so‘zlar hosil qiling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "0052a5da58af14ec03abcbee124c9f57e59011776fc6f6cb8314097061fa6e2c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-16-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Atlas ko‘ylak tikdi» gapiga mos yasama shaxs oti qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tikuvchidan"
+            },
+            {
+              "id": "o2",
+              "label": "atlasni"
+            },
+            {
+              "id": "o3",
+              "label": "tikuvchi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tikuvchi — ishni bajaruvchi shaxs.",
+            "incorrect": "Yana bir bor qarang: Tikuvchi — ishni bajaruvchi shaxs."
+          },
+          "solution": [
+            "Tikuvchi — ishni bajaruvchi shaxs."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Tikdi, yangi, tikuvchi, ko‘ylak, atlas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "0052a5da58af14ec03abcbee124c9f57e59011776fc6f6cb8314097061fa6e2c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Hidli iz»dagi sifatni qaysi qo‘shimcha yasagan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-ni"
+            },
+            {
+              "id": "o2",
+              "label": "-li"
+            },
+            {
+              "id": "o3",
+              "label": "-da"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -li hid borligini bildirgan sifat yasagan.",
+            "incorrect": "Yana bir bor qarang: -li hid borligini bildirgan sifat yasagan."
+          },
+          "solution": [
+            "-li hid borligini bildirgan sifat yasagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "hidli iz qoldiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "0571e8c7782578e4301711a8c7029d10e8c6dc3d34b7b5b8b7cf7635c1bc7cec"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Aralash berilgan so‘zlardan tuzilgan to‘liq gapni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Halol qadrlaydi xalqimiz mehnatni."
+            },
+            {
+              "id": "o2",
+              "label": "Mehnat xalqimiz halol."
+            },
+            {
+              "id": "o3",
+              "label": "Xalqimiz halol mehnatni qadrlaydi."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xalqimiz — ega, qadrlaydi — kesim. Halol so‘zi mehnatga bog‘langan.",
+            "incorrect": "Yana bir bor qarang: Xalqimiz — ega, qadrlaydi — kesim. Halol so‘zi mehnatga bog‘langan."
+          },
+          "solution": [
+            "Xalqimiz — ega, qadrlaydi — kesim. Halol so‘zi mehnatga bog‘langan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Halol, xalqimiz, mehnatni, qadrlaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "0052a5da58af14ec03abcbee124c9f57e59011776fc6f6cb8314097061fa6e2c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            50,
+            51
+          ],
+          "page_text_sha256": [
+            "0571e8c7782578e4301711a8c7029d10e8c6dc3d34b7b5b8b7cf7635c1bc7cec",
+            "0052a5da58af14ec03abcbee124c9f57e59011776fc6f6cb8314097061fa6e2c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

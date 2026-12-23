@@ -1,0 +1,1388 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 10,
+  "book_id": "ona-uz-g10-p1",
+  "chapter": {
+    "id": "ona-10-p1-ch11",
+    "order": 11,
+    "title": "Ibora, xotira va jamiyat"
+  },
+  "lessons": [
+    {
+      "key": "ona-10-p1-23-r1",
+      "sequence": 23,
+      "title": "Iborani uslubga moslash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ibora va so‘z",
+          "body": "Ibora yaxlit ma’no beradi. «Bag‘ri tosh» shafqatsiz kishini obrazli baholaydi. Xolis axborot berishda hissiy ifoda o‘rniga aniq so‘z tanlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "xamirdan qil sug‘urgandek"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4166db358c6b053c370b4f9f0dd007b108e732303c8b6c8bd388c4a0f839517d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ijodiy sinov",
+          "body": "«Tirik murda» birikmasidagi zidlikni tushuntiring. O‘zingiz ham zid tushunchalarni qo‘shib ifoda yarating va bitta gapda uning ma’nosini oching.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "bir-biriga zid tushunchalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4166db358c6b053c370b4f9f0dd007b108e732303c8b6c8bd388c4a0f839517d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uslubni o‘zgartirish",
+          "problem": "«Almisoqdan qolgan bino»ni betaraf ifodalang.",
+          "steps": [
+            "Ibora binoning yoshiga ishora qiladi.",
+            "Obrazni oddiy belgi bilan almashtiring."
+          ],
+          "answer": "Juda eski bino.",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Almisoqdan qolgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d346ad1037cba43c70e9f4e7258d38026068b9efe4e52fbeed15ea9c916a3994"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-23-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bag‘ri tosh»ga mos so‘z qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "shafqatsiz"
+            },
+            {
+              "id": "o2",
+              "label": "bardoshli"
+            },
+            {
+              "id": "o3",
+              "label": "chaqqon"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hissiz munosabat ifodalangan.",
+            "incorrect": "Yana bir bor qarang: Hissiz munosabat ifodalangan."
+          },
+          "solution": [
+            "Hissiz munosabat ifodalangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "xamirdan qil sug‘urgandek"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4166db358c6b053c370b4f9f0dd007b108e732303c8b6c8bd388c4a0f839517d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-23-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Almisoqdan qolgan nimani anglatadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yangi"
+            },
+            {
+              "id": "o2",
+              "label": "juda eski"
+            },
+            {
+              "id": "o3",
+              "label": "og‘ir"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uzoq o‘tmish nazarda tutiladi.",
+            "incorrect": "Yana bir bor qarang: Uzoq o‘tmish nazarda tutiladi."
+          },
+          "solution": [
+            "Uzoq o‘tmish nazarda tutiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Almisoqdan qolgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "d346ad1037cba43c70e9f4e7258d38026068b9efe4e52fbeed15ea9c916a3994"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-23-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Zid tushunchalar juftini toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yolg‘on haqiqat"
+            },
+            {
+              "id": "o2",
+              "label": "baland bino"
+            },
+            {
+              "id": "o3",
+              "label": "eski daftar"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yolg‘on va haqiqat zid.",
+            "incorrect": "Yana bir bor qarang: Yolg‘on va haqiqat zid."
+          },
+          "solution": [
+            "Yolg‘on va haqiqat zid."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "bir-biriga zid tushunchalar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4166db358c6b053c370b4f9f0dd007b108e732303c8b6c8bd388c4a0f839517d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-23-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Yodga olmoq»ni e bilan boshlangan bitta fe’lga almashtiring.",
+          "answer": {
+            "type": "text",
+            "value": "eslamoq"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xotiraga qaytarish nazarda tutiladi.",
+            "incorrect": "Yana bir bor qarang: Xotiraga qaytarish nazarda tutiladi."
+          },
+          "solution": [
+            "Xotiraga qaytarish nazarda tutiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "xamirdan qil sug‘urgandek"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4166db358c6b053c370b4f9f0dd007b108e732303c8b6c8bd388c4a0f839517d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-23-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hisga boy bahoni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uch o‘quvchi"
+            },
+            {
+              "id": "o2",
+              "label": "bag‘ri tosh"
+            },
+            {
+              "id": "o3",
+              "label": "bir kun"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ibora kishining xulqiga munosabat bildiradi.",
+            "incorrect": "Yana bir bor qarang: Ibora kishining xulqiga munosabat bildiradi."
+          },
+          "solution": [
+            "Ibora kishining xulqiga munosabat bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "xamirdan qil sug‘urgandek"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "4166db358c6b053c370b4f9f0dd007b108e732303c8b6c8bd388c4a0f839517d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            10,
+            12
+          ],
+          "page_text_sha256": [
+            "4166db358c6b053c370b4f9f0dd007b108e732303c8b6c8bd388c4a0f839517d",
+            "d346ad1037cba43c70e9f4e7258d38026068b9efe4e52fbeed15ea9c916a3994"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-10-p1-24-r1",
+      "sequence": 24,
+      "title": "Ota-onaga muhabbatni qiyos va zidlik bilan ifodalash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Badiiy zidlik",
+          "body": "Antonimlar qarama-qarshi belgilarni yonma-yon keltiradi. O‘xshatish esa ikki narsa orasidagi umumiy belgiga tayanadi.",
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "o‘zaro zid ma‘noli birliklar"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "ca810995aea29ab4a6dd09b5265c891396033ea9037f7e1c1cac77d13912ab6a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xotira yozing",
+          "body": "Ota-ona yoki sizga g‘amxo‘rlik qilgan inson haqida kichik xotira yozing. Bir ishni tasvirlang, so‘ng uni obrazga qiyoslab, ikki zid so‘zni kiriting.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Ota-onaning inson hayotidagi o‘rni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "3e71517cc8604c1b647dc9af434f67b7347e8bdb30f347033dbcc73c8796ee5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir fikr, ikki vosita",
+          "problem": "Mehr yo‘l ko‘rsatganini qanday aytish mumkin?",
+          "steps": [
+            "Yo‘lni yoritadigan chiroqni tanlang.",
+            "Yorug‘ va qorong‘i so‘zlarini qo‘shing."
+          ],
+          "answer": "Onamning mehri chiroqdek, qorong‘i yo‘limni yorug‘ qildi.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Nutqingizda antonimlarni qo‘llang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "3e71517cc8604c1b647dc9af434f67b7347e8bdb30f347033dbcc73c8796ee5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-24-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Namuna nimaga qiyoslaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tog‘ga"
+            },
+            {
+              "id": "o2",
+              "label": "bulutga"
+            },
+            {
+              "id": "o3",
+              "label": "toshga"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yog‘in va o‘sish qiyosga asos bo‘lgan.",
+            "incorrect": "Yana bir bor qarang: Yog‘in va o‘sish qiyosga asos bo‘lgan."
+          },
+          "solution": [
+            "Yog‘in va o‘sish qiyosga asos bo‘lgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Ota-onaning inson hayotidagi o‘rni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "3e71517cc8604c1b647dc9af434f67b7347e8bdb30f347033dbcc73c8796ee5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-24-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yorug‘ so‘ziga qarama-qarshi so‘zni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ravshan"
+            },
+            {
+              "id": "o2",
+              "label": "nurli"
+            },
+            {
+              "id": "o3",
+              "label": "qorong‘i"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yorug‘lik yo‘qligi anglashiladi.",
+            "incorrect": "Yana bir bor qarang: Yorug‘lik yo‘qligi anglashiladi."
+          },
+          "solution": [
+            "Yorug‘lik yo‘qligi anglashiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Nutqingizda antonimlarni qo‘llang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "3e71517cc8604c1b647dc9af434f67b7347e8bdb30f347033dbcc73c8796ee5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-24-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi juftlik antonim?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uzoq va yaqin"
+            },
+            {
+              "id": "o2",
+              "label": "mehr va muhabbat"
+            },
+            {
+              "id": "o3",
+              "label": "ota va ona"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Masofa qarama-qarshi ifodalangan.",
+            "incorrect": "Yana bir bor qarang: Masofa qarama-qarshi ifodalangan."
+          },
+          "solution": [
+            "Masofa qarama-qarshi ifodalangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "o‘zaro zid ma‘noli birliklar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "ca810995aea29ab4a6dd09b5265c891396033ea9037f7e1c1cac77d13912ab6a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-24-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Chiroqdek»da qiyos vositasi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-dek"
+            },
+            {
+              "id": "o2",
+              "label": "-dan"
+            },
+            {
+              "id": "o3",
+              "label": "-ni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘xshashlik bildiradi.",
+            "incorrect": "Yana bir bor qarang: O‘xshashlik bildiradi."
+          },
+          "solution": [
+            "O‘xshashlik bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Nutqingizda antonimlarni qo‘llang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "3e71517cc8604c1b647dc9af434f67b7347e8bdb30f347033dbcc73c8796ee5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-24-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap g‘amxo‘rlikni voqea bilan ochadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Xona yorug‘"
+            },
+            {
+              "id": "o2",
+              "label": "Dadam darsimni tushuntirdi"
+            },
+            {
+              "id": "o3",
+              "label": "Kuz keldi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yordam aniq harakat bilan tasvirlangan.",
+            "incorrect": "Yana bir bor qarang: Yordam aniq harakat bilan tasvirlangan."
+          },
+          "solution": [
+            "Yordam aniq harakat bilan tasvirlangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "Ota-onaning inson hayotidagi o‘rni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "3e71517cc8604c1b647dc9af434f67b7347e8bdb30f347033dbcc73c8796ee5e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            20,
+            22
+          ],
+          "page_text_sha256": [
+            "3e71517cc8604c1b647dc9af434f67b7347e8bdb30f347033dbcc73c8796ee5e",
+            "ca810995aea29ab4a6dd09b5265c891396033ea9037f7e1c1cac77d13912ab6a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-10-p1-25-r1",
+      "sequence": 25,
+      "title": "Jamiyatdan ayro inson haqida nutq va paronimlar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Paronimni tekshirish",
+          "body": "Talaffuzi yaqin so‘zlarning ma’nosi boshqa bo‘lishi mumkin. Yoqlamoq fikrni himoya qilish, yo‘qlamoq hol so‘rash uchun borish ma’nosida ishlatiladi.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "paronimlarni yanglish qo‘llash"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "52823772bd449802f4b07477d0390aa15ffbfd6b0de05cfc8b92b6dbe1f66f81"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Nutq tayyorlang",
+          "body": "Jamiyatdan chetda qolgan kishiga muloqot nega kerakligini ayting. Savol bilan boshlang, matndan bir dalil keltiring, tinglovchilarga minnatdorlik bildirib yakunlang.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Jamiyatdan ayro yashashning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "f5e8511a31e5851c3bea1697c7cfa88202d118182be394674cd47ddbd49338af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir tovush farqi",
+          "problem": "«Bobomning holidan xabar olgani uni yoqlashga bordim»ni tahrirlang.",
+          "steps": [
+            "Maqsad himoya qilish emas, ko‘rib kelish.",
+            "Yo‘qlamoqni tanlang."
+          ],
+          "answer": "Bobomni yo‘qlashga bordim.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "paronimlarni yanglish qo‘llash"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "52823772bd449802f4b07477d0390aa15ffbfd6b0de05cfc8b92b6dbe1f66f81"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-25-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Taklifni ...» birikmasiga qo‘llab-quvvatlash ma’nosida nima mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yo‘qladim"
+            },
+            {
+              "id": "o2",
+              "label": "yoqladim"
+            },
+            {
+              "id": "o3",
+              "label": "yodladim"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Taklif himoya qilinadi.",
+            "incorrect": "Yana bir bor qarang: Taklif himoya qilinadi."
+          },
+          "solution": [
+            "Taklif himoya qilinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "paronimlarni yanglish qo‘llash"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "52823772bd449802f4b07477d0390aa15ffbfd6b0de05cfc8b92b6dbe1f66f81"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-25-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Hol so‘rash uchun borishni bildiruvchi fe’lni -moq shaklida yozing.",
+          "answer": {
+            "type": "text",
+            "value": "yo‘qlamoq"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yo‘qlash xabar olishdir.",
+            "incorrect": "Yana bir bor qarang: Yo‘qlash xabar olishdir."
+          },
+          "solution": [
+            "Yo‘qlash xabar olishdir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "paronimlarni yanglish qo‘llash"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "52823772bd449802f4b07477d0390aa15ffbfd6b0de05cfc8b92b6dbe1f66f81"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-25-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Ayro»ga yaqin so‘z qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "birgalikda"
+            },
+            {
+              "id": "o2",
+              "label": "doimo"
+            },
+            {
+              "id": "o3",
+              "label": "alohida"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ajralganlik ifodalangan.",
+            "incorrect": "Yana bir bor qarang: Ajralganlik ifodalangan."
+          },
+          "solution": [
+            "Ajralganlik ifodalangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Jamiyatdan ayro yashashning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "f5e8511a31e5851c3bea1697c7cfa88202d118182be394674cd47ddbd49338af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-25-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Jamiyat mavzusiga daxldor savol qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Suhbatdosh nega kerak?"
+            },
+            {
+              "id": "o2",
+              "label": "Daraxt qachon gullaydi?"
+            },
+            {
+              "id": "o3",
+              "label": "Kun necha soat?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Savol muloqotga qaratilgan.",
+            "incorrect": "Yana bir bor qarang: Savol muloqotga qaratilgan."
+          },
+          "solution": [
+            "Savol muloqotga qaratilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Jamiyatdan ayro yashashning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "f5e8511a31e5851c3bea1697c7cfa88202d118182be394674cd47ddbd49338af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-25-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Nutq so‘ngida tinglovchilarga nima bildiriladi?",
+          "answer": {
+            "type": "text",
+            "value": "tashakkur"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tinglagani uchun rahmat aytiladi.",
+            "incorrect": "Yana bir bor qarang: Tinglagani uchun rahmat aytiladi."
+          },
+          "solution": [
+            "Tinglagani uchun rahmat aytiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "tinglovchilarga tashakkur"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "4577d64dac21ef7871087a4141e6a10cfe5f02c54eac62e3756a6b26eb0e8ebd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            23,
+            25,
+            26
+          ],
+          "page_text_sha256": [
+            "f5e8511a31e5851c3bea1697c7cfa88202d118182be394674cd47ddbd49338af",
+            "52823772bd449802f4b07477d0390aa15ffbfd6b0de05cfc8b92b6dbe1f66f81",
+            "4577d64dac21ef7871087a4141e6a10cfe5f02c54eac62e3756a6b26eb0e8ebd"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-10-p1-26-r1",
+      "sequence": 26,
+      "title": "Odatlarni taqqoslash va ma’nodosh tanlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ma’no va munosabat",
+          "body": "Sinonimlar yaqin ma’no bildirsa ham, bahosi yoki qo‘llanadigan uslubi farqlanishi mumkin. Xolis tasvirda salbiy bahoni asossiz qo‘shmang.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Sinonimlarning ma‘nosi yaqin"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "87cfdb0d377f3fb4024695ca86496050597e0d9bf4f9ce0bc4792eb58a983caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Odat haqida fikr",
+          "body": "Matndagi yomg‘irli kunda yo‘lovchiga yordam berish odatini mahallangizdagi bir odatga qiyoslang. Avval faktni, keyin o‘z bahongizni yozing.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Turli jamiyatlarga xos odat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "e9d3841f81d8b5311aa01102f05db7d92fec127f8c1a3870dae9de07269e727a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ohangni tekshirish",
+          "problem": "«Haydovchi odob bilan tirjaydi»ni tahrirlang.",
+          "steps": [
+            "Odob bilan ijobiy munosabat berilgan.",
+            "Salbiy bo‘yoqli fe’lni almashtiring."
+          ],
+          "answer": "Haydovchi odob bilan jilmaydi.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Jilmaymoq – tirjaymoq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "87cfdb0d377f3fb4024695ca86496050597e0d9bf4f9ce0bc4792eb58a983caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-10-p1-26-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi fe’lda salbiy bo‘yoq kuchli?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tirjaymoq"
+            },
+            {
+              "id": "o2",
+              "label": "jilmaymoq"
+            },
+            {
+              "id": "o3",
+              "label": "kulimsiramoq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tirjaymoq ko‘pincha salbiy baho beradi.",
+            "incorrect": "Yana bir bor qarang: Tirjaymoq ko‘pincha salbiy baho beradi."
+          },
+          "solution": [
+            "Tirjaymoq ko‘pincha salbiy baho beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Jilmaymoq – tirjaymoq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "87cfdb0d377f3fb4024695ca86496050597e0d9bf4f9ce0bc4792eb58a983caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-26-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yordam qaysi vaziyatda berilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qorda"
+            },
+            {
+              "id": "o2",
+              "label": "yomg‘irda"
+            },
+            {
+              "id": "o3",
+              "label": "jaziramada"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yo‘lovchini ivishdan asrash ko‘zlangan.",
+            "incorrect": "Yana bir bor qarang: Yo‘lovchini ivishdan asrash ko‘zlangan."
+          },
+          "solution": [
+            "Yo‘lovchini ivishdan asrash ko‘zlangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Turli jamiyatlarga xos odat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "e9d3841f81d8b5311aa01102f05db7d92fec127f8c1a3870dae9de07269e727a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-26-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bermoq»ning tantanali muqobili qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "taqdim qilmoq"
+            },
+            {
+              "id": "o2",
+              "label": "olmoq"
+            },
+            {
+              "id": "o3",
+              "label": "kutmoq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Taqdim qilmoq uslubiy xoslangan.",
+            "incorrect": "Yana bir bor qarang: Taqdim qilmoq uslubiy xoslangan."
+          },
+          "solution": [
+            "Taqdim qilmoq uslubiy xoslangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Sinonimlarning ma‘nosi yaqin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "87cfdb0d377f3fb4024695ca86496050597e0d9bf4f9ce0bc4792eb58a983caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-26-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Izn so‘zining r bilan boshlanuvchi ma’nodoshini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "ruxsat"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Izn rozilikni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Izn rozilikni bildiradi."
+          },
+          "solution": [
+            "Izn rozilikni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Sinonimlarning ma‘nosi yaqin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "87cfdb0d377f3fb4024695ca86496050597e0d9bf4f9ce0bc4792eb58a983caf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-10-p1-26-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi jumlada muallif bahosi bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Avtobus to‘xtadi"
+            },
+            {
+              "id": "o2",
+              "label": "Yomg‘ir yog‘di"
+            },
+            {
+              "id": "o3",
+              "label": "Bu ajoyib odat"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ajoyib ijobiy munosabat bildiradi.",
+            "incorrect": "Yana bir bor qarang: Ajoyib ijobiy munosabat bildiradi."
+          },
+          "solution": [
+            "Ajoyib ijobiy munosabat bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Turli jamiyatlarga xos odat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g10-p1",
+              "file_name": "10-sinf-ona-tili.pdf",
+              "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "e9d3841f81d8b5311aa01102f05db7d92fec127f8c1a3870dae9de07269e727a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g10-p1",
+          "file_name": "10-sinf-ona-tili.pdf",
+          "sha256": "af4fdaec3b5c57dc8298e55ad9dbf3232ae8502a3a653c673d14f4eef6846871",
+          "pdf_pages": [
+            28,
+            29
+          ],
+          "page_text_sha256": [
+            "e9d3841f81d8b5311aa01102f05db7d92fec127f8c1a3870dae9de07269e727a",
+            "87cfdb0d377f3fb4024695ca86496050597e0d9bf4f9ce0bc4792eb58a983caf"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

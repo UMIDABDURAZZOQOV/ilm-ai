@@ -1,0 +1,1440 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p2",
+  "chapter": {
+    "id": "ona-3-p2-ch03",
+    "order": 3,
+    "title": "Ikkinchi darajali bo‘laklar va gapda so‘zlarning bog‘lanishi"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p2-08-r1",
+      "sequence": 8,
+      "title": "Ikkinchi darajali bo‘laklar: gapni kengaytirish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Bo‘laklarning vazifasi",
+          "body": "Ega va kesim gapning asosini hosil qiladi. Ikkinchi darajali bo‘laklar bu asosga tafsilot qo‘shadi.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Ikkinchi darajali bo‘iaklarning tagiga"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tafsilot qo‘shish",
+          "body": "Gapni davom ettirishda qachon?, nima bilan?, qanday? kabi so‘roqlarga javob bo‘ladigan so‘zlarni tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Oila a‘zolari birgalikda issiq non bilan tushlik qilishdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Oddiy gapni kengaytirish",
+          "problem": "«Onasi non yopdi.» gapiga nonning belgisini qo‘shing.",
+          "steps": [
+            "Nima yopdi? Non.",
+            "Qanday non? Issiq non."
+          ],
+          "answer": "Onasi issiq non yopdi.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Onasi non yopdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Onasi non yopdi» gapining asosini toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "onasi — non"
+            },
+            {
+              "id": "o2",
+              "label": "non — yopdi"
+            },
+            {
+              "id": "o3",
+              "label": "onasi — yopdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kim? Onasi. Nima qildi? Yopdi.",
+            "incorrect": "Yana bir bor qarang: Kim? Onasi. Nima qildi? Yopdi."
+          },
+          "solution": [
+            "Kim? Onasi. Nima qildi? Yopdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Onasi non yopdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-08-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Onasi issiq non yopdi» gapida «issiq» qaysi so‘zga bog‘langan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "onasi"
+            },
+            {
+              "id": "o2",
+              "label": "yopdi"
+            },
+            {
+              "id": "o3",
+              "label": "non"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday non? Issiq non.",
+            "incorrect": "Yana bir bor qarang: Qanday non? Issiq non."
+          },
+          "solution": [
+            "Qanday non? Issiq non."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "issiq non bilan tushlik qilishdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-08-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Onasi ertalab non yopdi» gapida vaqtni nima bildirgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ertalab"
+            },
+            {
+              "id": "o2",
+              "label": "non"
+            },
+            {
+              "id": "o3",
+              "label": "onasi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ertalab — qachon? so‘rog‘iga javob.",
+            "incorrect": "Yana bir bor qarang: Ertalab — qachon? so‘rog‘iga javob."
+          },
+          "solution": [
+            "Ertalab — qachon? so‘rog‘iga javob."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Matnni davom ettirib yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-08-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Peshonadan to‘kamiz dur» jumlasida qaysi so‘z qayerdan? savoliga javob beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "peshonadan"
+            },
+            {
+              "id": "o2",
+              "label": "dur"
+            },
+            {
+              "id": "o3",
+              "label": "to‘kamiz"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qayerdan to‘kamiz? Peshonadan.",
+            "incorrect": "Yana bir bor qarang: Qayerdan to‘kamiz? Peshonadan."
+          },
+          "solution": [
+            "Qayerdan to‘kamiz? Peshonadan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Peshonadan to‘kamiz dur"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "d871283e2c5085b05aa4412e305e016986aa27e7d3976af0e10a559640226879"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-08-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bolalar issiq non yedilar» gapidagi tafsilot bildirgan juftlik qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bolalar yedilar"
+            },
+            {
+              "id": "o2",
+              "label": "bolalar issiq"
+            },
+            {
+              "id": "o3",
+              "label": "issiq non"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nimani yedilar? Issiq non. Bolalar yedilar — gapning asosi.",
+            "incorrect": "Yana bir bor qarang: Nimani yedilar? Issiq non. Bolalar yedilar — gapning asosi."
+          },
+          "solution": [
+            "Nimani yedilar? Issiq non. Bolalar yedilar — gapning asosi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "issiq non bilan tushlik qilishdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "f9d9d11d85c6713e544faf025f10b22269f83263b65a4b62f8df3e119a6ff952",
+            "d871283e2c5085b05aa4412e305e016986aa27e7d3976af0e10a559640226879"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p2-09-r1",
+      "sequence": 9,
+      "title": "Ikkinchi darajali bo‘laklarni so‘roqlar yordamida aniqlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Avval ega va kesim",
+          "body": "Gapning asosini topgach, unga bog‘langan so‘zlarga savol bering. Bir tafsilot boshqa tafsilotga ham bog‘lanishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Savollar yordamida gap bo‘laklarini namunadagidek tahlil"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "7e60288521154e6adfa2cd3fd479ab28a24fee758324a6fd0e46eff7a5c7f6eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘lakni to‘ldirish",
+          "body": "So‘roq bilan kerakli tafsilotni aniqlang. Qayerga? harakatning yo‘nalishini, qachon? vaqtini so‘raydi.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Gaplarni mazmuniga mos so‘zlar bilan to‘ldirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "962aa7da191aaac42cb6142bb11ea908d9beee6449dfe479341918841a410a3b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki xil bog‘lanish",
+          "problem": "«Osmonda chiroyli kamalak paydo bo‘ldi» gapini tahlil qiling.",
+          "steps": [
+            "Kamalak paydo bo‘ldi — gapning asosi.",
+            "Qayerda paydo bo‘ldi? Osmonda. Qanday kamalak? Chiroyli."
+          ],
+          "answer": "Osmonda kesimga, chiroyli egaga bog‘langan.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Osmonda chiroyli kamalak paydo bo‘ldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "7e60288521154e6adfa2cd3fd479ab28a24fee758324a6fd0e46eff7a5c7f6eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bugun yomg‘ir yog‘di» gapida «bugun»ga qaysi savol mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qachon?"
+            },
+            {
+              "id": "o2",
+              "label": "nima?"
+            },
+            {
+              "id": "o3",
+              "label": "nima qildi?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bugun yog‘ish vaqtini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Bugun yog‘ish vaqtini bildiradi."
+          },
+          "solution": [
+            "Bugun yog‘ish vaqtini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Bugun yomg‘ir yog‘di"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "7e60288521154e6adfa2cd3fd479ab28a24fee758324a6fd0e46eff7a5c7f6eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Osmonda chiroyli kamalak paydo bo‘ldi» gapida «osmonda» nimaga bog‘langan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "paydo bo‘ldi"
+            },
+            {
+              "id": "o2",
+              "label": "chiroyli"
+            },
+            {
+              "id": "o3",
+              "label": "kamalak"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qayerda paydo bo‘ldi? Osmonda.",
+            "incorrect": "Yana bir bor qarang: Qayerda paydo bo‘ldi? Osmonda."
+          },
+          "solution": [
+            "Qayerda paydo bo‘ldi? Osmonda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Osmonda chiroyli kamalak paydo bo‘ldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "7e60288521154e6adfa2cd3fd479ab28a24fee758324a6fd0e46eff7a5c7f6eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Chiroyli kamalak» birikmasida so‘roq qaysi so‘zdan beriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chiroylidan"
+            },
+            {
+              "id": "o2",
+              "label": "kamalakdan"
+            },
+            {
+              "id": "o3",
+              "label": "har ikkisidan"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday kamalak? Chiroyli.",
+            "incorrect": "Yana bir bor qarang: Qanday kamalak? Chiroyli."
+          },
+          "solution": [
+            "Qanday kamalak? Chiroyli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Osmonda chiroyli kamalak paydo bo‘ldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "7e60288521154e6adfa2cd3fd479ab28a24fee758324a6fd0e46eff7a5c7f6eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-09-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Ko‘chatlarni maktab gulzoriga o‘tqazadilar.» Qayerga? savoliga javobni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "maktab gulzoriga"
+            },
+            {
+              "id": "o2",
+              "label": "ko‘chatlarni"
+            },
+            {
+              "id": "o3",
+              "label": "o‘tqazadilar"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maktab gulzoriga birikmasi yo‘nalishni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Maktab gulzoriga birikmasi yo‘nalishni bildiradi."
+          },
+          "solution": [
+            "Maktab gulzoriga birikmasi yo‘nalishni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "ko‘chatlarni maktab gulzoriga o‘tqazadilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "ebdc93eebcddc454e00a37284782c001909123c1cd36cd24b59f224411aab6c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-09-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Urug‘ni tuproqli qutilarda undiradilar» gapida «tuproqli» nimani ta’riflaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qutilarni"
+            },
+            {
+              "id": "o2",
+              "label": "urug‘ni"
+            },
+            {
+              "id": "o3",
+              "label": "harakatni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday qutilar? Tuproqli qutilar.",
+            "incorrect": "Yana bir bor qarang: Qanday qutilar? Tuproqli qutilar."
+          },
+          "solution": [
+            "Qanday qutilar? Tuproqli qutilar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "urug‘ni tuproqli qutilarda undiradilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "ebdc93eebcddc454e00a37284782c001909123c1cd36cd24b59f224411aab6c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            32,
+            33,
+            34
+          ],
+          "page_text_sha256": [
+            "7e60288521154e6adfa2cd3fd479ab28a24fee758324a6fd0e46eff7a5c7f6eb",
+            "962aa7da191aaac42cb6142bb11ea908d9beee6449dfe479341918841a410a3b",
+            "ebdc93eebcddc454e00a37284782c001909123c1cd36cd24b59f224411aab6c7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p2-10-r1",
+      "sequence": 10,
+      "title": "Ijodkorlik soati: tejamkorlik haqida bayon",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Bayon yozish",
+          "body": "Matnni o‘qing, asosiy fikrga mos sarlavha tanlang va voqealarni reja tartibida o‘z so‘zlaringiz bilan ayting.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "shu reja asosida bayon yozing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yozganingizni tekshiring",
+          "body": "Matndagi ikki gapdan ega va kesimni toping. Vaqt, joy yoki usulni bildirgan so‘zlar fikrni aniqroq qilganini tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Ikkinchi va uchinchi gapdagi bosh bo‘laklarni aniqlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bayon uchun namuna",
+          "problem": "Oilangiz suvni qanday tejashi haqida uchta gap yozing.",
+          "steps": [
+            "Sarlavha tanlang: «Suvni tejaymiz».",
+            "Reja: nima uchun tejaymiz, qanday tejaymiz, natija nima."
+          ],
+          "answer": "Biz suvni asraymiz. Buvim jo‘mrakni vaqtida yopadilar. Men ham suvni bekorga oqizmayman.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Biz isrofgarchilikka yo‘l qo‘ymaslikka harakat qilamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Suvni tejash haqidagi bayonga qaysi sarlavha mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Suvni asraymiz"
+            },
+            {
+              "id": "o2",
+              "label": "Yangi qalamlar"
+            },
+            {
+              "id": "o3",
+              "label": "Qushlarning parvozi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sarlavha matnning asosiy fikriga mos.",
+            "incorrect": "Yana bir bor qarang: Sarlavha matnning asosiy fikriga mos."
+          },
+          "solution": [
+            "Sarlavha matnning asosiy fikriga mos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Matnga sarlavha qo‘ying"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-10-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi ketma-ketlik bayon yozishga yordam beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oxirgi gapni tanlash, sarlavhani takrorlash"
+            },
+            {
+              "id": "o2",
+              "label": "sarlavha yozish, matnni o‘qimasdan yakunlash"
+            },
+            {
+              "id": "o3",
+              "label": "matnni o‘qish, asosiy fikrni topish, reja asosida yozish"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Reja voqealar tartibini saqlashga yordam beradi.",
+            "incorrect": "Yana bir bor qarang: Reja voqealar tartibini saqlashga yordam beradi."
+          },
+          "solution": [
+            "Reja voqealar tartibini saqlashga yordam beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "shu reja asosida bayon yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Biz suvni asraymiz» gapining asosi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "biz — asraymiz"
+            },
+            {
+              "id": "o2",
+              "label": "suvni — asraymiz"
+            },
+            {
+              "id": "o3",
+              "label": "biz — suvni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Biz ega, asraymiz kesim.",
+            "incorrect": "Yana bir bor qarang: Biz ega, asraymiz kesim."
+          },
+          "solution": [
+            "Biz ega, asraymiz kesim."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Ikkinchi va uchinchi gapdagi bosh bo‘laklarni aniqlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-10-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Buvim jo‘mrakni vaqtida yopadilar» gapidagi vaqtni bildiruvchi so‘zni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "jo‘mrakni"
+            },
+            {
+              "id": "o2",
+              "label": "buvim"
+            },
+            {
+              "id": "o3",
+              "label": "vaqtida"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qachon yopadilar? Vaqtida.",
+            "incorrect": "Yana bir bor qarang: Qachon yopadilar? Vaqtida."
+          },
+          "solution": [
+            "Qachon yopadilar? Vaqtida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Biz isrofgarchilikka yo‘l qo‘ymaslikka harakat qilamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Suvni tejash haqida qaysi gap bayonga mos keladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ko‘k daftarni stolga qo‘ydim."
+            },
+            {
+              "id": "o2",
+              "label": "Keraksiz paytda jo‘mrakni yopamiz."
+            },
+            {
+              "id": "o3",
+              "label": "Qishda chang‘i uchdik."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi gap tejash usulini ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Birinchi gap tejash usulini ifodalaydi."
+          },
+          "solution": [
+            "Birinchi gap tejash usulini ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Biz isrofgarchilikka yo‘l qo‘ymaslikka harakat qilamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            35
+          ],
+          "page_text_sha256": [
+            "528e5064ba898787e228515e4c262c5360186d9f27a4297c7053fa4e58bec18f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p2-11-r1",
+      "sequence": 11,
+      "title": "Gapda so‘zlarning bog‘lanishi: savolni bir so‘zdan boshqasiga berish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘z juftligini topish",
+          "body": "Bog‘langan ikki so‘zni topish uchun savolni biridan ikkinchisiga bering. Masalan, tez sezadi birikmasida qanday sezadi? deb so‘raladi.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Tulki hidni tez sezadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "abfc14a9a1da9c7e80576a99aecf4cb95b5ed0eca59b29852f9d6dc63597c886"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gaplarni avval ajrating",
+          "body": "Matnni tahlil qilishdan oldin gap chegaralarini aniqlang. Belgilarni qo‘ying, so‘ng har gapdagi bog‘langan so‘z juftlarini toping.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Matnda nechta gap bor? Tinish belgilarini qo‘yib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "c7c6b57213002930ff7710afc75a89e9525a24d9d774f916801b43c6e8cb0fc5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir kesimga ikki savol",
+          "problem": "«Tulki hidni tez sezadi» gapida «sezadi» so‘ziga bog‘langan ikki tafsilotni toping.",
+          "steps": [
+            "Nimani sezadi? Hidni.",
+            "Qanday sezadi? Tez."
+          ],
+          "answer": "hidni sezadi, tez sezadi",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Tulki hidni tez sezadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "abfc14a9a1da9c7e80576a99aecf4cb95b5ed0eca59b29852f9d6dc63597c886"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-11-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Tulki hidni tez sezadi» gapida nimani? savoliga qaysi so‘z javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tez"
+            },
+            {
+              "id": "o2",
+              "label": "hidni"
+            },
+            {
+              "id": "o3",
+              "label": "tulki"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nimani sezadi? Hidni.",
+            "incorrect": "Yana bir bor qarang: Nimani sezadi? Hidni."
+          },
+          "solution": [
+            "Nimani sezadi? Hidni."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Tulki hidni tez sezadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "abfc14a9a1da9c7e80576a99aecf4cb95b5ed0eca59b29852f9d6dc63597c886"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-11-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Gulzorda chiroyli gullar ochildi» gapida «chiroyli» qaysi so‘zga bog‘langan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ochildi"
+            },
+            {
+              "id": "o2",
+              "label": "gulzorda"
+            },
+            {
+              "id": "o3",
+              "label": "gullar"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday gullar? Chiroyli gullar.",
+            "incorrect": "Yana bir bor qarang: Qanday gullar? Chiroyli gullar."
+          },
+          "solution": [
+            "Qanday gullar? Chiroyli gullar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Gulzorda chiroyli gullar ochildi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "5b371b4a6d2022c9109a05bd7fce9d21913b25c4d540da1fb826f7d6e3292266"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-11-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«U qishda sichqon ovlaydi» gapida qachon? savolini qaysi so‘zdan berasiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ovlaydi"
+            },
+            {
+              "id": "o2",
+              "label": "sichqon"
+            },
+            {
+              "id": "o3",
+              "label": "u"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qachon ovlaydi? Qishda.",
+            "incorrect": "Yana bir bor qarang: Qachon ovlaydi? Qishda."
+          },
+          "solution": [
+            "Qachon ovlaydi? Qishda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "U qishda sichqon ovlaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "abfc14a9a1da9c7e80576a99aecf4cb95b5ed0eca59b29852f9d6dc63597c886"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-11-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Havo aynidi men uyga chopdim». Ikki gapni to‘g‘ri ajratgan yozuv qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Havo. Aynidi men uyga chopdim."
+            },
+            {
+              "id": "o2",
+              "label": "Havo aynidi men. Uyga chopdim."
+            },
+            {
+              "id": "o3",
+              "label": "Havo aynidi. Men uyga chopdim."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har bir gap tugallangan fikrni ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Har bir gap tugallangan fikrni ifodalaydi."
+          },
+          "solution": [
+            "Har bir gap tugallangan fikrni ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Tinish belgilarini qo‘yib, gaplarni ko‘chiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "c7c6b57213002930ff7710afc75a89e9525a24d9d774f916801b43c6e8cb0fc5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-11-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Men uyga chopdim» gapida «uyga» bilan nima bog‘langan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "men"
+            },
+            {
+              "id": "o2",
+              "label": "ikkalasi"
+            },
+            {
+              "id": "o3",
+              "label": "chopdim"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qayerga chopdim? Uyga.",
+            "incorrect": "Yana bir bor qarang: Qayerga chopdim? Uyga."
+          },
+          "solution": [
+            "Qayerga chopdim? Uyga."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Savollar yordamida gaplardagi so‘zlarning o‘zaro boglanganini aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "c7c6b57213002930ff7710afc75a89e9525a24d9d774f916801b43c6e8cb0fc5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            37,
+            40,
+            41
+          ],
+          "page_text_sha256": [
+            "abfc14a9a1da9c7e80576a99aecf4cb95b5ed0eca59b29852f9d6dc63597c886",
+            "5b371b4a6d2022c9109a05bd7fce9d21913b25c4d540da1fb826f7d6e3292266",
+            "c7c6b57213002930ff7710afc75a89e9525a24d9d774f916801b43c6e8cb0fc5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

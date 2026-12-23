@@ -446,8 +446,9 @@ def test_paid_record_requires_real_retention_review_and_is_not_falsely_deleted(s
 
 
 def test_pinned_ownership_inventory_and_migration_are_consistent():
-    # 0019 and 0020 add their tables with their own account guard triggers.
-    assert DIRECT_OWNERS == migration.OWNERS | {"ai_answer_reports": ("user_id",), "math_progress": ("user_id",)}
+    # 0019, 0020 and 0021 add their tables with their own account guard triggers.
+    assert DIRECT_OWNERS == migration.OWNERS | {"ai_answer_reports": ("user_id",), "math_progress": ("user_id",),
+                                                 "ona_tili_progress": ("user_id",)}
 
 
 def test_migration_rejects_unknown_ownership_before_any_new_table():

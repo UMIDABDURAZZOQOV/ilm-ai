@@ -1,0 +1,1444 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p4",
+  "chapter": {
+    "id": "ona-3-p4-ch03",
+    "order": 3,
+    "title": "Sonni qo‘llash, yozish va mustahkamlash"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p4-06-r1",
+      "sequence": 6,
+      "title": "Son va sifatni ma’nosi hamda so‘rog‘iga ko‘ra farqlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Sanoq bildirgan so‘z",
+          "body": "Son miqdorni bildirsa nechta? yoki qancha? so‘rog‘iga javob beradi. Masalan, to‘rtta daftar.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Ko‘rsatilgan sonlar ishtirokida so‘z birikmalari hosil qiling"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "05a1f58cfa92cc1a6120a1fe236c10597320875249d6f3f436832fb0b3d57617"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Son va sifat",
+          "body": "Ikkalasi ham otga bog‘lana oladi. Son nechtaligini aytadi, sifat esa belgini bildiradi: uchta katta kitob.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Son va sifat so‘z turkumini Venn diagrammasi orqali taqqoslang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "05a1f58cfa92cc1a6120a1fe236c10597320875249d6f3f436832fb0b3d57617"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir ot, ikki savol",
+          "problem": "«To‘rtta yangi qalam» birikmasida son va sifatni toping.",
+          "steps": [
+            "Nechta qalam? To‘rtta.",
+            "Qanday qalam? Yangi."
+          ],
+          "answer": "to‘rtta — son, yangi — sifat",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Ko‘rsatilgan sonlar ishtirokida so‘z birikmalari hosil qiling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "05a1f58cfa92cc1a6120a1fe236c10597320875249d6f3f436832fb0b3d57617"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-06-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Uchta qizil olma» birikmasida son qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qizil"
+            },
+            {
+              "id": "o2",
+              "label": "olma"
+            },
+            {
+              "id": "o3",
+              "label": "uchta"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta olmalarning miqdorini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Uchta olmalarning miqdorini bildiradi."
+          },
+          "solution": [
+            "Uchta olmalarning miqdorini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Ko‘rsatilgan sonlar ishtirokida so‘z birikmalari hosil qiling"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "05a1f58cfa92cc1a6120a1fe236c10597320875249d6f3f436832fb0b3d57617"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-06-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Uchta qizil olma» birikmasidagi sifat qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uchta"
+            },
+            {
+              "id": "o2",
+              "label": "qizil"
+            },
+            {
+              "id": "o3",
+              "label": "olma"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qizil olmaning rangini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Qizil olmaning rangini bildiradi."
+          },
+          "solution": [
+            "Qizil olmaning rangini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Son va sifat so‘z turkumini Venn diagrammasi orqali taqqoslang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "05a1f58cfa92cc1a6120a1fe236c10597320875249d6f3f436832fb0b3d57617"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-06-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Og‘iz bir, quloq ikki» maqolida nechta son bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bitta"
+            },
+            {
+              "id": "o2",
+              "label": "ikkita"
+            },
+            {
+              "id": "o3",
+              "label": "uchta"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir va ikki — son.",
+            "incorrect": "Yana bir bor qarang: Bir va ikki — son."
+          },
+          "solution": [
+            "Bir va ikki — son."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Og‘iz bir, quloq ikki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "9663dfac0a4ea6d3a30d8eaf6cd251fe2bb82f6fd87cd21a17cad17fca3d5c77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-06-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi birikma sifatni ham, sonni ham o‘z ichiga oladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qalin daftar"
+            },
+            {
+              "id": "o2",
+              "label": "yettita daftar"
+            },
+            {
+              "id": "o3",
+              "label": "yettita qalin daftar"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yettita — son, qalin — sifat.",
+            "incorrect": "Yana bir bor qarang: Yettita — son, qalin — sifat."
+          },
+          "solution": [
+            "Yettita — son, qalin — sifat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Son va sifat so‘z turkumini Venn diagrammasi orqali taqqoslang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "05a1f58cfa92cc1a6120a1fe236c10597320875249d6f3f436832fb0b3d57617"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-06-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Yetti o‘lchab, bir kes» maqolida necha marta kesish aytilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yetti marta"
+            },
+            {
+              "id": "o2",
+              "label": "bir marta"
+            },
+            {
+              "id": "o3",
+              "label": "ikki marta"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir kes iborasi bir marta kesish ma’nosida.",
+            "incorrect": "Yana bir bor qarang: Bir kes iborasi bir marta kesish ma’nosida."
+          },
+          "solution": [
+            "Bir kes iborasi bir marta kesish ma’nosida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Yetti o‘lchab, bir kes"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "9663dfac0a4ea6d3a30d8eaf6cd251fe2bb82f6fd87cd21a17cad17fca3d5c77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            10,
+            11
+          ],
+          "page_text_sha256": [
+            "9663dfac0a4ea6d3a30d8eaf6cd251fe2bb82f6fd87cd21a17cad17fca3d5c77",
+            "05a1f58cfa92cc1a6120a1fe236c10597320875249d6f3f436832fb0b3d57617"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-07-r1",
+      "sequence": 7,
+      "title": "Sanoq va tartib sonni matnda ajratish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tartib son",
+          "body": "Tartib son narsaning qatordagi o‘rnini bildiradi. U nechanchi? so‘rog‘iga javob beradi: yettinchi xona.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "narsalarning joylashish tartibini ham bildirib"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bir sonning ikki vazifasi",
+          "body": "Yetti xona xonalarning miqdorini, yettinchi xona ularning qaysi birini nazarda tutayotganimizni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Yettinchi xona"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sinf haqida yozish",
+          "problem": "«Uchta sinf kutubxonaga bordi. Ahmadjon to‘rtinchi sinfda o‘qiydi.» gaplaridagi sonlarni taqqoslang.",
+          "steps": [
+            "Nechta sinf? Uchta.",
+            "Nechanchi sinf? To‘rtinchi."
+          ],
+          "answer": "uchta — sanoq son, to‘rtinchi — tartib son",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Ahmadjon uch yuz ikkinchi maktabning to‘rtinchi sinfida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "57a80fed32a3e0eb85a0898be79e20ba3b492ce48ae5cdc67cfdd0bfc68b25a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Yettinchi xona»dagi son qanday savolga javob beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nechta?"
+            },
+            {
+              "id": "o2",
+              "label": "nechanchi?"
+            },
+            {
+              "id": "o3",
+              "label": "qayerda?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yettinchi xonaning tartibini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Yettinchi xonaning tartibini bildiradi."
+          },
+          "solution": [
+            "Yettinchi xonaning tartibini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "narsalarning joylashish tartibini ham bildirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-07-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi birikmada miqdor bildirilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "olti harf"
+            },
+            {
+              "id": "o2",
+              "label": "oltinchi harf"
+            },
+            {
+              "id": "o3",
+              "label": "uzun harf"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olti harf nechta harf borligini aytadi.",
+            "incorrect": "Yana bir bor qarang: Olti harf nechta harf borligini aytadi."
+          },
+          "solution": [
+            "Olti harf nechta harf borligini aytadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Alifboda nechta unli harf bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "de3562fbd8441bd0fbf58f179d5589bc1f763f99851ba00924bd57aaacd13605"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-07-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Uch yuz ikkinchi maktab»dagi son nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "maktabning tartib raqamini"
+            },
+            {
+              "id": "o2",
+              "label": "maktablar miqdorini"
+            },
+            {
+              "id": "o3",
+              "label": "o‘quvchilar sonini"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uch yuz ikkinchi maktabning raqamini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Uch yuz ikkinchi maktabning raqamini bildiradi."
+          },
+          "solution": [
+            "Uch yuz ikkinchi maktabning raqamini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Ahmadjon uch yuz ikkinchi maktabning to‘rtinchi sinfida"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "57a80fed32a3e0eb85a0898be79e20ba3b492ce48ae5cdc67cfdd0bfc68b25a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-07-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«21-asr»ni so‘z bilan yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yigirma bitta asr"
+            },
+            {
+              "id": "o2",
+              "label": "yigirma bir asr"
+            },
+            {
+              "id": "o3",
+              "label": "yigirma birinchi asr"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Asrning o‘rni tartib son bilan yoziladi.",
+            "incorrect": "Yana bir bor qarang: Asrning o‘rni tartib son bilan yoziladi."
+          },
+          "solution": [
+            "Asrning o‘rni tartib son bilan yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "yigirma birinchi asming"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "57a80fed32a3e0eb85a0898be79e20ba3b492ce48ae5cdc67cfdd0bfc68b25a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-07-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«O‘n ikkita rangli qalam»dagi son qaysi turga kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tartib son"
+            },
+            {
+              "id": "o2",
+              "label": "sanoq son"
+            },
+            {
+              "id": "o3",
+              "label": "rang sifati"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘n ikkita qalamlar miqdorini bildiradi.",
+            "incorrect": "Yana bir bor qarang: O‘n ikkita qalamlar miqdorini bildiradi."
+          },
+          "solution": [
+            "O‘n ikkita qalamlar miqdorini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "rangli qalam, o‘ninchi bino, qirq kun"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "95b3df42f435ca12ea74aa821b7d40fab2df5a11dc4218d16a37830b5ad21412"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            16,
+            17,
+            18,
+            26
+          ],
+          "page_text_sha256": [
+            "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9",
+            "de3562fbd8441bd0fbf58f179d5589bc1f763f99851ba00924bd57aaacd13605",
+            "57a80fed32a3e0eb85a0898be79e20ba3b492ce48ae5cdc67cfdd0bfc68b25a8",
+            "95b3df42f435ca12ea74aa821b7d40fab2df5a11dc4218d16a37830b5ad21412"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-08-r1",
+      "sequence": 8,
+      "title": "Son imlosi: so‘z, arab va rim raqamlari",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Uch xil yozuv",
+          "body": "Sonlar so‘z bilan, arab raqami yoki rim raqami bilan yozilishi mumkin: oltinchi uy, 1-sentabr, VI sinf.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Sonlar yozuvda uch xil ifodalanadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gapdan shaklni aniqlash",
+          "body": "Avval sonning vazifasini tushuning. Sanoq son nechta?, tartib son nechanchi? so‘rog‘iga javob beradi. Yozuv almashtirilganda ma’no saqlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Narsalarning sanog‘ini, tartibini bildirgan sonlarni aniqlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "95b3df42f435ca12ea74aa821b7d40fab2df5a11dc4218d16a37830b5ad21412"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Rim raqamini o‘qish",
+          "problem": "«VI sinf»ni so‘z bilan yozing.",
+          "steps": [
+            "V — besh, I — bir. V dan keyin I kelsa, unga bir qo‘shiladi.",
+            "Sinfning tartibi bildirilgan."
+          ],
+          "answer": "oltinchi sinf",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Rim raqamlari bilan: VI sinf, XXI asr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi birikma harfiy ifodada berilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "4-qavat"
+            },
+            {
+              "id": "o2",
+              "label": "to‘rtinchi qavat"
+            },
+            {
+              "id": "o3",
+              "label": "IV qavat"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘rtinchi harflar bilan yozilgan.",
+            "incorrect": "Yana bir bor qarang: To‘rtinchi harflar bilan yozilgan."
+          },
+          "solution": [
+            "To‘rtinchi harflar bilan yozilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Harfiy ifoda bilan: to‘rtinchi qavat, oltinchi uy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-08-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi yozuvda arab raqamlari bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "XXI asr"
+            },
+            {
+              "id": "o2",
+              "label": "2003-yil 1-sentabr"
+            },
+            {
+              "id": "o3",
+              "label": "oltinchi uy"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 2003 va 1 — arab raqamlari bilan yozilgan.",
+            "incorrect": "Yana bir bor qarang: 2003 va 1 — arab raqamlari bilan yozilgan."
+          },
+          "solution": [
+            "2003 va 1 — arab raqamlari bilan yozilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Arab raqamlari bilan: 2003-yil 1-sentabr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-08-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi yozuvda rim raqami bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "XXI asr"
+            },
+            {
+              "id": "o2",
+              "label": "21-asr"
+            },
+            {
+              "id": "o3",
+              "label": "yigirma birinchi asr"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! XXI rim raqami bilan yozilgan.",
+            "incorrect": "Yana bir bor qarang: XXI rim raqami bilan yozilgan."
+          },
+          "solution": [
+            "XXI rim raqami bilan yozilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Rim raqamlari bilan: VI sinf, XXI asr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-08-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«O‘ninchi bino»ning arab raqami bilan yozilishi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "10-bino"
+            },
+            {
+              "id": "o2",
+              "label": "10 ta bino"
+            },
+            {
+              "id": "o3",
+              "label": "1-bino"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ninchi tartibni bildiradi, shuning uchun 10-bino yoziladi.",
+            "incorrect": "Yana bir bor qarang: O‘ninchi tartibni bildiradi, shuning uchun 10-bino yoziladi."
+          },
+          "solution": [
+            "O‘ninchi tartibni bildiradi, shuning uchun 10-bino yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "o‘ninchi bino, qirq kun, ikkinchi hosil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "95b3df42f435ca12ea74aa821b7d40fab2df5a11dc4218d16a37830b5ad21412"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-08-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«To‘qqizinchi may»dagi son qanday vazifada?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oyning qaysi kuni ekanini bildiradi"
+            },
+            {
+              "id": "o2",
+              "label": "oy necha kunligini bildiradi"
+            },
+            {
+              "id": "o3",
+              "label": "may oyining yildagi tartibini bildiradi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘qqizinchi so‘zi may oyidagi kunning tartibini bildiradi.",
+            "incorrect": "Yana bir bor qarang: To‘qqizinchi so‘zi may oyidagi kunning tartibini bildiradi."
+          },
+          "solution": [
+            "To‘qqizinchi so‘zi may oyidagi kunning tartibini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "To‘qqizinchi may"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "425edfcd2a574eb5e20f548b920799be33a9ddbd3d346dc2aa66f4a24935789a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            23,
+            25,
+            26
+          ],
+          "page_text_sha256": [
+            "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021",
+            "425edfcd2a574eb5e20f548b920799be33a9ddbd3d346dc2aa66f4a24935789a",
+            "95b3df42f435ca12ea74aa821b7d40fab2df5a11dc4218d16a37830b5ad21412"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-09-r1",
+      "sequence": 9,
+      "title": "Mustahkamlash: sonli topishmoq va maqollar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Sonni oti bilan yozing",
+          "body": "Matndan sonni topganda u qaysi narsaning miqdori yoki tartibini bildirayotganini aniqlang. Masalan, ikki qanot.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Topishmoqdagi sonlarni o‘zi bog‘langan so‘z bilan birga yozing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "7693b3ac4f135543f04ef0b2fbbbe934f4760943d0f0f65539757c61462a7263"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Maqolning ikkala qismini o‘qing",
+          "body": "Ikkinchi qism birinchi fikrni tugallaydi. To‘la maqoldagi sonlarni toping va asosiy fikrni o‘z so‘zingiz bilan ayting.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Maqollarning ikkinchi qismini toping va ko‘chiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "00c3c9809fbdba0be01c661bbf6126b766305c9256d267874e1f2dddeac9b5df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikkita birikmani ajrating",
+          "problem": "«Pastakkina bo‘yi bor, yetti qavat to‘ni bor» topishmog‘ida son qaysi otga tegishli?",
+          "steps": [
+            "Necha qavat? Yetti qavat.",
+            "Pastakkina miqdorni bildirmaydi."
+          ],
+          "answer": "yetti qavat",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Yetti qavat to‘ni bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "7693b3ac4f135543f04ef0b2fbbbe934f4760943d0f0f65539757c61462a7263"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bir qushim bor ikki qanotli» topishmog‘ida miqdor bildiruvchi so‘zlar qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qushim va qanotli"
+            },
+            {
+              "id": "o2",
+              "label": "bir va ikki"
+            },
+            {
+              "id": "o3",
+              "label": "bor va ikki"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir qushning, ikki esa qanotning miqdorini aytadi.",
+            "incorrect": "Yana bir bor qarang: Bir qushning, ikki esa qanotning miqdorini aytadi."
+          },
+          "solution": [
+            "Bir qushning, ikki esa qanotning miqdorini aytadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Bir qushim bor ikki qanotli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "7693b3ac4f135543f04ef0b2fbbbe934f4760943d0f0f65539757c61462a7263"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Ikkinchi qanoti qora»da «ikkinchi» nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qanotning rangini"
+            },
+            {
+              "id": "o2",
+              "label": "qanotning tartibini"
+            },
+            {
+              "id": "o3",
+              "label": "qanotlarning umumiy sonini"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nechanchi qanot? Ikkinchi.",
+            "incorrect": "Yana bir bor qarang: Nechanchi qanot? Ikkinchi."
+          },
+          "solution": [
+            "Nechanchi qanot? Ikkinchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "ikkinchi qanoti qora"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "7693b3ac4f135543f04ef0b2fbbbe934f4760943d0f0f65539757c61462a7263"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Uch kishi bilgan sirni …» maqolini yakunlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uchta kitob yozar"
+            },
+            {
+              "id": "o2",
+              "label": "bir hunar yetar"
+            },
+            {
+              "id": "o3",
+              "label": "yuz kishi bilar"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maqol sirning tez yoyilishi mumkinligini anglatadi.",
+            "incorrect": "Yana bir bor qarang: Maqol sirning tez yoyilishi mumkinligini anglatadi."
+          },
+          "solution": [
+            "Maqol sirning tez yoyilishi mumkinligini anglatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Uch kishi bilgan sirni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "00c3c9809fbdba0be01c661bbf6126b766305c9256d267874e1f2dddeac9b5df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-09-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Yuz hunarni chala bilgandan, bir hunarni to‘la bil» maqolining fikri qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bir ishni puxta o‘rganish"
+            },
+            {
+              "id": "o2",
+              "label": "faqat yuzgacha sanash"
+            },
+            {
+              "id": "o3",
+              "label": "o‘rganishni umuman boshlamaslik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Maqol ko‘p ishni chala bilishdan ko‘ra, bitta ishni puxta bilishni qadrlaydi.",
+            "incorrect": "Yana bir bor qarang: Maqol ko‘p ishni chala bilishdan ko‘ra, bitta ishni puxta bilishni qadrlaydi."
+          },
+          "solution": [
+            "Maqol ko‘p ishni chala bilishdan ko‘ra, bitta ishni puxta bilishni qadrlaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Bir hunarni to‘la bil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "00c3c9809fbdba0be01c661bbf6126b766305c9256d267874e1f2dddeac9b5df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-09-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi birikmada topishmoqdagi son o‘z otiga bog‘langan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qavat to‘ni"
+            },
+            {
+              "id": "o2",
+              "label": "pastakkina bo‘yi"
+            },
+            {
+              "id": "o3",
+              "label": "yetti qavat"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yetti qavat miqdorini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Yetti qavat miqdorini ko‘rsatadi."
+          },
+          "solution": [
+            "Yetti qavat miqdorini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Yetti qavat to‘ni bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "7693b3ac4f135543f04ef0b2fbbbe934f4760943d0f0f65539757c61462a7263"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            27,
+            28
+          ],
+          "page_text_sha256": [
+            "7693b3ac4f135543f04ef0b2fbbbe934f4760943d0f0f65539757c61462a7263",
+            "00c3c9809fbdba0be01c661bbf6126b766305c9256d267874e1f2dddeac9b5df"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

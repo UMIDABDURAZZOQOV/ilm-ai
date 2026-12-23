@@ -1,0 +1,1407 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p4",
+  "chapter": {
+    "id": "ona-3-p4-ch06",
+    "order": 6,
+    "title": "Fe’l shakllari, yasalishi va ijodiy dialog"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p4-21-r1",
+      "sequence": 21,
+      "title": "Matndagi bo‘lishli va bo‘lishsiz fe’llarni ikki guruhga ajratish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Bajarilgan yoki bajarilmagan ish",
+          "body": "Fe’l ish bajarilganini yoki bajarilmaganini bildirishi mumkin. Keldi — bo‘lishli, kelmadi — bo‘lishsiz.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kelmadi, bormadi, aytmadi kabi fe‘llar esa harakatning bajarilmaganini bildiradi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki ustun",
+          "body": "Harakat bajarilganini aytgan fe’lni birinchi ustunga, bajarilmaganini aytgan fe’lni ikkinchi ustunga yozing.",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "ikki ustun shaklida alohida ko‘chiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "fbed8ee3a1d3e4f7fb70b0cf95069aede85c56ed6e37eaf91647cf5e9a8c6a06"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir voqeada ikki shakl",
+          "problem": "«Bahodir qushchaga yem berdi. Qushcha qutidan chiqmadi.» gaplaridagi fe’llarni ikki guruhga ajrating.",
+          "steps": [
+            "Yem berdi — ish bajarilgan.",
+            "Chiqmadi — ish bajarilmagan."
+          ],
+          "answer": "bo‘lishli: berdi; bo‘lishsiz: chiqmadi",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Bahodir pashsha tutib berdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "e4aacf4a46cc60eef3e4f1844d5d2236d424df1639f64135e33c8b9c75579d55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-21-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Kelmadi» qaysi shaklda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bo‘lishli"
+            },
+            {
+              "id": "o2",
+              "label": "bo‘lishsiz"
+            },
+            {
+              "id": "o3",
+              "label": "sanoq son"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kelish harakati bajarilmagan.",
+            "incorrect": "Yana bir bor qarang: Kelish harakati bajarilmagan."
+          },
+          "solution": [
+            "Kelish harakati bajarilmagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kelmadi, bormadi, aytmadi kabi fe‘llar esa harakatning bajarilmaganini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-21-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi fe’lni bajarilgan ishlar ustuniga yozamiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "baholamadi"
+            },
+            {
+              "id": "o2",
+              "label": "bormadi"
+            },
+            {
+              "id": "o3",
+              "label": "yuvdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yuvdi bajarilgan ishni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Yuvdi bajarilgan ishni bildiradi."
+          },
+          "solution": [
+            "Yuvdi bajarilgan ishni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 56,
+              "quote": "BAHOLAMADI QUVLADI YUVDI"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                56
+              ],
+              "page_text_sha256": [
+                "2f7b9c49f5fb1c5390c0a53209c9d422a96b8226afc834c735a04241eeec1b6b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-21-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Suvdan aslo chiqmaydi» gapidagi bo‘lishsiz fe’lni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "chiqmaydi"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiqish amalga oshmasligi aytilgan.",
+            "incorrect": "Yana bir bor qarang: Chiqish amalga oshmasligi aytilgan."
+          },
+          "solution": [
+            "Chiqish amalga oshmasligi aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Suvdan aslo chiqmaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "e044e3c63bec106b8b84732ca0f21fed6e31b781d9661a1cabe14930ac668193"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-21-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Ayt» fe’lining «qilma» ma’nosidagi shakli qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "aytdi"
+            },
+            {
+              "id": "o2",
+              "label": "aytma"
+            },
+            {
+              "id": "o3",
+              "label": "aytgan"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ayt + -ma harakatni bajarmaslikni buyuradi.",
+            "incorrect": "Yana bir bor qarang: Ayt + -ma harakatni bajarmaslikni buyuradi."
+          },
+          "solution": [
+            "Ayt + -ma harakatni bajarmaslikni buyuradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "ishla+ma=ishlama bor+ma=borma"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "bc9b62c356ee2b7de02e5b327f69cd1988ff794c88891725f8207cf7cc5ccfc5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-21-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Qushcha qutidan chiqdi» gapini bo‘lishsiz shaklga aylantiring.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qushcha qutidan chiqdi."
+            },
+            {
+              "id": "o2",
+              "label": "Qushcha qutidan chiqmadi."
+            },
+            {
+              "id": "o3",
+              "label": "Qushcha qutidan chiqarildi."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiqmadi ishlatilganda chiqish sodir bo‘lmagan.",
+            "incorrect": "Yana bir bor qarang: Chiqmadi ishlatilganda chiqish sodir bo‘lmagan."
+          },
+          "solution": [
+            "Chiqmadi ishlatilganda chiqish sodir bo‘lmagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "qutichadan chiqib, uyni aylanadigan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "e4aacf4a46cc60eef3e4f1844d5d2236d424df1639f64135e33c8b9c75579d55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            61
+          ],
+          "page_text_sha256": [
+            "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1",
+            "2f7b9c49f5fb1c5390c0a53209c9d422a96b8226afc834c735a04241eeec1b6b",
+            "e044e3c63bec106b8b84732ca0f21fed6e31b781d9661a1cabe14930ac668193",
+            "fbed8ee3a1d3e4f7fb70b0cf95069aede85c56ed6e37eaf91647cf5e9a8c6a06",
+            "bc9b62c356ee2b7de02e5b327f69cd1988ff794c88891725f8207cf7cc5ccfc5",
+            "e4aacf4a46cc60eef3e4f1844d5d2236d424df1639f64135e33c8b9c75579d55"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-22-r1",
+      "sequence": 22,
+      "title": "Fe’l yasovchi qo‘shimchalar: asosdan harakat so‘zi yasash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Yangi fe’l",
+          "body": "-la qo‘shimchasi asosdan fe’l yasay oladi. Gul + -la — gulla. Fe’l ish yoki harakatni anglatadi.",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "soz, sozlaydi; gul, gulladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "5fe6742327617c7216847319792837e412a7db6ccbbe50ae32af709bdda29897"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tovushdan yasalgan fe’l",
+          "body": "Shivir kabi tovushni bildirgan asosdan shivirla yasaladi. Taq asosiga -illa qo‘shilib taqilla fe’li yasaladi.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "taq(tuq), shivir(shivir)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "0870185be5a079f93bcc701b909d71802f9bfb5a0743c95c2dd1ec78489b8dd8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Asos va yasovchini ajratish",
+          "problem": "«Tozala» so‘zining asosi va yasovchisini toping.",
+          "steps": [
+            "Toza — belgini bildiruvchi so‘z.",
+            "-la qo‘shilgach toza qilish ma’nosidagi fe’l hosil bo‘ladi."
+          ],
+          "answer": "toza + -la",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Namuna: tozala, ta‘rifla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "0870185be5a079f93bcc701b909d71802f9bfb5a0743c95c2dd1ec78489b8dd8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-22-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Gulla» so‘zining asosi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gull"
+            },
+            {
+              "id": "o2",
+              "label": "gul"
+            },
+            {
+              "id": "o3",
+              "label": "-la"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gul + -la — gulla.",
+            "incorrect": "Yana bir bor qarang: Gul + -la — gulla."
+          },
+          "solution": [
+            "Gul + -la — gulla."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Asos va so‘z yasovchi qo‘shimchalarni namunadagidek belgilang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "5fe6742327617c7216847319792837e412a7db6ccbbe50ae32af709bdda29897"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-22-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Arra» asosidan qanday fe’l yasaladi?",
+          "answer": {
+            "type": "text",
+            "value": "arrala"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Arra + -la — arrala.",
+            "incorrect": "Yana bir bor qarang: Arra + -la — arrala."
+          },
+          "solution": [
+            "Arra + -la — arrala."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "arra, arrala; soz, sozlaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "5fe6742327617c7216847319792837e412a7db6ccbbe50ae32af709bdda29897"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-22-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi qo‘shimcha «taqilla» fe’lini yasagan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-chi"
+            },
+            {
+              "id": "o2",
+              "label": "-illa"
+            },
+            {
+              "id": "o3",
+              "label": "-ga"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Taq + -illa — taqilla.",
+            "incorrect": "Yana bir bor qarang: Taq + -illa — taqilla."
+          },
+          "solution": [
+            "Taq + -illa — taqilla."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "taq(tuq), shivir(shivir)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "0870185be5a079f93bcc701b909d71802f9bfb5a0743c95c2dd1ec78489b8dd8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-22-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sozlaydi»da qaysi qism yangi fe’l yasagan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-la"
+            },
+            {
+              "id": "o2",
+              "label": "-ydi"
+            },
+            {
+              "id": "o3",
+              "label": "-da"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval soz + -la — sozla yasalgan.",
+            "incorrect": "Yana bir bor qarang: Avval soz + -la — sozla yasalgan."
+          },
+          "solution": [
+            "Avval soz + -la — sozla yasalgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "arra, arrala; soz, sozlaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "5fe6742327617c7216847319792837e412a7db6ccbbe50ae32af709bdda29897"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-22-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi qatorda yasama fe’l bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tozala"
+            },
+            {
+              "id": "o2",
+              "label": "toza"
+            },
+            {
+              "id": "o3",
+              "label": "tozalik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tozala nima qil? so‘rog‘iga javob.",
+            "incorrect": "Yana bir bor qarang: Tozala nima qil? so‘rog‘iga javob."
+          },
+          "solution": [
+            "Tozala nima qil? so‘rog‘iga javob."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Namuna: tozala, ta‘rifla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "0870185be5a079f93bcc701b909d71802f9bfb5a0743c95c2dd1ec78489b8dd8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            63,
+            64
+          ],
+          "page_text_sha256": [
+            "5fe6742327617c7216847319792837e412a7db6ccbbe50ae32af709bdda29897",
+            "0870185be5a079f93bcc701b909d71802f9bfb5a0743c95c2dd1ec78489b8dd8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-23-r1",
+      "sequence": 23,
+      "title": "Fe’l yasovchilarni ot, sifat va bog‘lovchi qo‘shimchalardan farqlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ma’no o‘zgarishini ko‘ring",
+          "body": "Muz so‘ziga -la qo‘shilsa, muzla fe’li yasaladi. Muzga shaklidagi -ga esa muz otini gapda boshqa so‘zga bog‘laydi.",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "muz+la=muzla fikr+la=fikrla tayyor+la=tayyorla"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "bb4c44e3cbf2c1ec37e0938dd8c0d694e44acae18610bd8f4ddcd2b1ec376d65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shimchani guruhlang",
+          "body": "Hosil bo‘lgan so‘zga savol bering. -chi ot, -li sifat, -la fe’l yasashi mumkin. -da va -dan kabi qo‘shimchalar so‘zlarni bog‘laydi.",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "3. Fe‘l yasovchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8cbb96aa54a12f0b35f44c8d50d928f2d9ed124705744f3e94bf7873c0c64116"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir asos, ikki qo‘shimcha",
+          "problem": "«Fikrla» va «fikrdan»da qaysi qo‘shimcha fe’l yasaydi?",
+          "steps": [
+            "Fikr + -la harakat ma’nosini beradi.",
+            "-dan yangi fe’l yasamaydi."
+          ],
+          "answer": "fikrla — yasama fe’l",
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "muz+la=muzla fikr+la=fikrla tayyor+la=tayyorla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "bb4c44e3cbf2c1ec37e0938dd8c0d694e44acae18610bd8f4ddcd2b1ec376d65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-23-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi juftlikda -la fe’l yasagan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ish — ishchi"
+            },
+            {
+              "id": "o2",
+              "label": "gul — gulli"
+            },
+            {
+              "id": "o3",
+              "label": "muz — muzla"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Muzla fe’l, ishchi ot, gulli sifat.",
+            "incorrect": "Yana bir bor qarang: Muzla fe’l, ishchi ot, gulli sifat."
+          },
+          "solution": [
+            "Muzla fe’l, ishchi ot, gulli sifat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "muz+la=muzla fikr+la=fikrla tayyor+la=tayyorla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "bb4c44e3cbf2c1ec37e0938dd8c0d694e44acae18610bd8f4ddcd2b1ec376d65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-23-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Tayyor» asosidan yasalgan fe’lni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "tayyorla"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tayyor + -la — tayyorla.",
+            "incorrect": "Yana bir bor qarang: Tayyor + -la — tayyorla."
+          },
+          "solution": [
+            "Tayyor + -la — tayyorla."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "muz+la=muzla fikr+la=fikrla tayyor+la=tayyorla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "bb4c44e3cbf2c1ec37e0938dd8c0d694e44acae18610bd8f4ddcd2b1ec376d65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-23-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi qator fe’l yasovchilarini ko‘rsatadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-dor, -li"
+            },
+            {
+              "id": "o2",
+              "label": "-chi, -kor"
+            },
+            {
+              "id": "o3",
+              "label": "-la, -illa"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -la va -illa fe’l hosil qila oladi.",
+            "incorrect": "Yana bir bor qarang: -la va -illa fe’l hosil qila oladi."
+          },
+          "solution": [
+            "-la va -illa fe’l hosil qila oladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "9 - la 10 - zor 11 - ilia"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "8cbb96aa54a12f0b35f44c8d50d928f2d9ed124705744f3e94bf7873c0c64116"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-23-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Qadrla» so‘zida nima qil? so‘rog‘iga javob beradigan yangi ma’no nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harakat yo‘nalishini"
+            },
+            {
+              "id": "o2",
+              "label": "qadriga yetishni"
+            },
+            {
+              "id": "o3",
+              "label": "narsa sanog‘ini"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qadrla fe’li hurmat va e’tibor bilan munosabatda bo‘lishni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Qadrla fe’li hurmat va e’tibor bilan munosabatda bo‘lishni bildiradi."
+          },
+          "solution": [
+            "Qadrla fe’li hurmat va e’tibor bilan munosabatda bo‘lishni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "qadr+la=qadrla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "bb4c44e3cbf2c1ec37e0938dd8c0d694e44acae18610bd8f4ddcd2b1ec376d65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-23-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bog‘la» va «bog‘da»dan qaysi biri fe’l?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bog‘da"
+            },
+            {
+              "id": "o2",
+              "label": "bog‘la"
+            },
+            {
+              "id": "o3",
+              "label": "ikkalasi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bog‘la — harakat; bog‘da joyni bildiruvchi shakl.",
+            "incorrect": "Yana bir bor qarang: Bog‘la — harakat; bog‘da joyni bildiruvchi shakl."
+          },
+          "solution": [
+            "Bog‘la — harakat; bog‘da joyni bildiruvchi shakl."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Bog‘+la=bog‘la"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "bb4c44e3cbf2c1ec37e0938dd8c0d694e44acae18610bd8f4ddcd2b1ec376d65"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            65,
+            66
+          ],
+          "page_text_sha256": [
+            "bb4c44e3cbf2c1ec37e0938dd8c0d694e44acae18610bd8f4ddcd2b1ec376d65",
+            "8cbb96aa54a12f0b35f44c8d50d928f2d9ed124705744f3e94bf7873c0c64116"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-24-r1",
+      "sequence": 24,
+      "title": "Ijodkorlik soati: qulay buyum g‘oyasi va juftlikdagi suhbat",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Taklifni asoslash",
+          "body": "Bir buyumni qanday o‘zgartirishni va bu o‘zgarish kimga qanday qulaylik berishini ayting.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "U insonlar uchun qanday qulayliklar keltirishini xohlaysiz"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0ec418ab7a2c16a1d9279275b666dc7cce7a1fdb47f3637a2f2f17373acf489a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Dialog tuzish",
+          "body": "Sherigingiz bilan ikki savol va ikki javobdan iborat suhbat yozing. Savol bilan javobning ma’nosi bir-biriga mos kelsin.",
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Tuzgan dialogingizni daftaringizga ko‘chiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "9a6ceef64f84ae4178e603048c299e3caf4dfe12d44806c36a579ace303b0c0e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "G‘oyani suhbatda aytish",
+          "problem": "Buklanadigan stol g‘oyasini sherigingizga tushuntiring.",
+          "steps": [
+            "Birinchi qahramon qulaylik haqida savol beradi.",
+            "Ikkinchi qahramon aniq o‘zgarish va foydani aytadi."
+          ],
+          "answer": "— Yangi stolning qulayligi nimada? — U buklanadi, shuning uchun ishlatilmaganda kam joy egallaydi.",
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "U insonlar uchun qanday qulayliklar keltirishini xohlaysiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0ec418ab7a2c16a1d9279275b666dc7cce7a1fdb47f3637a2f2f17373acf489a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-24-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap g‘oyaning foydasini aniq aytadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Stol mavjud."
+            },
+            {
+              "id": "o2",
+              "label": "Menda bir fikr bor."
+            },
+            {
+              "id": "o3",
+              "label": "Buklanadigan stol yig‘ilganda kam joy egallaydi."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi gap qulaylik nimada ekanini tushuntiradi.",
+            "incorrect": "Yana bir bor qarang: Birinchi gap qulaylik nimada ekanini tushuntiradi."
+          },
+          "solution": [
+            "Birinchi gap qulaylik nimada ekanini tushuntiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "U insonlar uchun qanday qulayliklar keltirishini xohlaysiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0ec418ab7a2c16a1d9279275b666dc7cce7a1fdb47f3637a2f2f17373acf489a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-24-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Stol buklanadi» gapidagi fe’l qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "stol"
+            },
+            {
+              "id": "o2",
+              "label": "buklanadi"
+            },
+            {
+              "id": "o3",
+              "label": "ikkalasi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Buklanadi stol bilan nima qilish mumkinligini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Buklanadi stol bilan nima qilish mumkinligini bildiradi."
+          },
+          "solution": [
+            "Buklanadi stol bilan nima qilish mumkinligini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 67,
+              "quote": "sizga innovatsion ovqatlanish stoli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                67
+              ],
+              "page_text_sha256": [
+                "0ec418ab7a2c16a1d9279275b666dc7cce7a1fdb47f3637a2f2f17373acf489a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-24-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Do‘kondan nima olding?» savoliga qaysi javob mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Soat yettida."
+            },
+            {
+              "id": "o2",
+              "label": "Non oldim."
+            },
+            {
+              "id": "o3",
+              "label": "Ha, qalam ko‘k."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima? so‘rog‘iga buyum yoki mahsulot nomi bilan javob beriladi.",
+            "incorrect": "Yana bir bor qarang: Nima? so‘rog‘iga buyum yoki mahsulot nomi bilan javob beriladi."
+          },
+          "solution": [
+            "Nima? so‘rog‘iga buyum yoki mahsulot nomi bilan javob beriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "oziq-ovqatlar do‘koniga borganmisan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "9a6ceef64f84ae4178e603048c299e3caf4dfe12d44806c36a579ace303b0c0e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-24-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap bajarilmagan harakatni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Men kitobni o‘qidim."
+            },
+            {
+              "id": "o2",
+              "label": "Men kitobni o‘qimadim."
+            },
+            {
+              "id": "o3",
+              "label": "Men kitob sotib oldim."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -ma qo‘shimchasi ish bajarilmaganini bildiradi.",
+            "incorrect": "Yana bir bor qarang: -ma qo‘shimchasi ish bajarilmaganini bildiradi."
+          },
+          "solution": [
+            "-ma qo‘shimchasi ish bajarilmaganini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Kinoga bordim”, “Kitob o‘qidim"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "9a6ceef64f84ae4178e603048c299e3caf4dfe12d44806c36a579ace303b0c0e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-24-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Dialog yozgach, nimani tekshirish kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Savollar ham, javoblar ham bir xil bo‘lishini."
+            },
+            {
+              "id": "o2",
+              "label": "Hamma gap bitta so‘zdan iborat bo‘lishini."
+            },
+            {
+              "id": "o3",
+              "label": "Har bir javob undan oldingi savolga mos tushishini."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Suhbatdoshlar bir-birining fikriga javob qaytaradi.",
+            "incorrect": "Yana bir bor qarang: Suhbatdoshlar bir-birining fikriga javob qaytaradi."
+          },
+          "solution": [
+            "Suhbatdoshlar bir-birining fikriga javob qaytaradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 68,
+              "quote": "Tuzgan dialogingizni daftaringizga ko‘chiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                68
+              ],
+              "page_text_sha256": [
+                "9a6ceef64f84ae4178e603048c299e3caf4dfe12d44806c36a579ace303b0c0e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            67,
+            68
+          ],
+          "page_text_sha256": [
+            "0ec418ab7a2c16a1d9279275b666dc7cce7a1fdb47f3637a2f2f17373acf489a",
+            "9a6ceef64f84ae4178e603048c299e3caf4dfe12d44806c36a579ace303b0c0e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

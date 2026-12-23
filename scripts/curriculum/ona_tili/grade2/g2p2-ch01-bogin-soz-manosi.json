@@ -1,0 +1,1392 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 2,
+  "book_id": "ona-uz-g2-p2",
+  "chapter": {
+    "id": "ona-2-p2-ch01",
+    "order": 1,
+    "title": "Tutuq belgisi, bo‘g‘in va so‘z ma’nosi"
+  },
+  "lessons": [
+    {
+      "key": "ona-2-p2-01-r1",
+      "sequence": 1,
+      "title": "Tutuq belgisi va bo‘g‘in tuzilishi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tutuq belgisining 2 vazifasi",
+          "body": "**Unlidan keyin** — unli **cho‘zib** aytiladi: *ma’no, e’lon*. **Undoshdan keyin** — undoshdan so‘ng **biroz to‘xtaladi**: *jur’at, sur’at*.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Tutuq belgisining ikkita vazifasi bor"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "241153051648c06a794a7ba988580cf5efa043eb67640288584af1524be35135"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘g‘in tuzilishi",
+          "body": "Har bir bo‘g‘inda **unli** bor. Bo‘g‘in: bitta unlidan (*o-na, sa-o-dat*); unli va undoshdan (*bo-la, ol-ma*); unli va bir nechta undoshdan (*mak-tab, sinf, dars-lik*) tuziladi.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "mak-tab, sinf, dars-lik"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d41455dcad14dd508272601f146cf21ef092d9fbad2bd12a3585ace20d5dbe2e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘g‘inlar soni",
+          "body": "So‘zda **nechta unli** bo‘lsa, shuncha bo‘g‘in: *uy* — 1, *o‘-quv-chi* — 3.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Har bir bo‘g‘inda unli tovush qatnashadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "0e4d1d2c7b36356ccd59375fb3438476ed8fb01a447499e54fadb6bca2e41b0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bo‘g‘inlarga ajratish",
+          "problem": "«darslik» so‘zini bo‘g‘inlarga ajrating.",
+          "steps": [
+            "Unlilar: a, i — ikkita.",
+            "dars-lik."
+          ],
+          "answer": "dars-lik",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "mak-tab, sinf, dars-lik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d41455dcad14dd508272601f146cf21ef092d9fbad2bd12a3585ace20d5dbe2e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p2-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tutuq belgisining nechta vazifasi bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bitta"
+            },
+            {
+              "id": "o2",
+              "label": "uchta"
+            },
+            {
+              "id": "o3",
+              "label": "ikkita"
+            },
+            {
+              "id": "o4",
+              "label": "yo‘q"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkita.",
+            "incorrect": "Yana bir bor qarang: Ikkita."
+          },
+          "solution": [
+            "Ikkita."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Tutuq belgisining ikkita vazifasi bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "241153051648c06a794a7ba988580cf5efa043eb67640288584af1524be35135"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«e’lon» so‘zida tutuq belgisi nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "to‘xtashni"
+            },
+            {
+              "id": "o2",
+              "label": "unlini cho‘zib aytishni"
+            },
+            {
+              "id": "o3",
+              "label": "katta harfni"
+            },
+            {
+              "id": "o4",
+              "label": "savolni"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Unlidan keyin — cho‘zish.",
+            "incorrect": "Yana bir bor qarang: Unlidan keyin — cho‘zish."
+          },
+          "solution": [
+            "Unlidan keyin — cho‘zish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "shu unli tovush cho‘zib aytiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "241153051648c06a794a7ba988580cf5efa043eb67640288584af1524be35135"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«jur’at» so‘zida tutuq belgisi nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "unlini cho‘zishni"
+            },
+            {
+              "id": "o2",
+              "label": "so‘z oxirini"
+            },
+            {
+              "id": "o3",
+              "label": "hech narsani"
+            },
+            {
+              "id": "o4",
+              "label": "undoshdan keyin biroz to‘xtashni"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Undoshdan keyin — to‘xtash.",
+            "incorrect": "Yana bir bor qarang: Undoshdan keyin — to‘xtash."
+          },
+          "solution": [
+            "Undoshdan keyin — to‘xtash."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "talaffuz vaqtida shu undosh tovushdan keyin biroz to‘xtash kerak"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "241153051648c06a794a7ba988580cf5efa043eb67640288584af1524be35135"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Har bir bo‘g‘inda qaysi tovush albatta bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "undosh"
+            },
+            {
+              "id": "o2",
+              "label": "j"
+            },
+            {
+              "id": "o3",
+              "label": "unli"
+            },
+            {
+              "id": "o4",
+              "label": "ng"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Unli.",
+            "incorrect": "Yana bir bor qarang: Unli."
+          },
+          "solution": [
+            "Unli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "Har bir bo‘g‘inda unli tovush qatnashadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "0e4d1d2c7b36356ccd59375fb3438476ed8fb01a447499e54fadb6bca2e41b0d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-01-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«sinf» so‘zida nechta bo‘g‘in bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "2 ta"
+            },
+            {
+              "id": "o2",
+              "label": "3 ta"
+            },
+            {
+              "id": "o3",
+              "label": "1 ta"
+            },
+            {
+              "id": "o4",
+              "label": "4 ta"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta unli — bitta bo‘g‘in.",
+            "incorrect": "Yana bir bor qarang: Bitta unli — bitta bo‘g‘in."
+          },
+          "solution": [
+            "Bitta unli — bitta bo‘g‘in."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "mak-tab, sinf, dars-lik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d41455dcad14dd508272601f146cf21ef092d9fbad2bd12a3585ace20d5dbe2e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-01-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«saodat» qanday bo‘g‘inlarga ajraladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sao-dat"
+            },
+            {
+              "id": "o2",
+              "label": "sa-od-at"
+            },
+            {
+              "id": "o3",
+              "label": "s-ao-dat"
+            },
+            {
+              "id": "o4",
+              "label": "sa-o-dat"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchta unli.",
+            "incorrect": "Yana bir bor qarang: Uchta unli."
+          },
+          "solution": [
+            "Uchta unli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "o-na, a-ka, sa-o-dat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d41455dcad14dd508272601f146cf21ef092d9fbad2bd12a3585ace20d5dbe2e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p2",
+          "file_name": "2-sinf-ona-tili-2-qism.pdf",
+          "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+          "pdf_pages": [
+            9,
+            25,
+            27
+          ],
+          "page_text_sha256": [
+            "241153051648c06a794a7ba988580cf5efa043eb67640288584af1524be35135",
+            "d41455dcad14dd508272601f146cf21ef092d9fbad2bd12a3585ace20d5dbe2e",
+            "0e4d1d2c7b36356ccd59375fb3438476ed8fb01a447499e54fadb6bca2e41b0d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p2-02-r1",
+      "sequence": 2,
+      "title": "So‘zni qatordan qatorga ko‘chirish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Bo‘g‘inlab ko‘chirish",
+          "body": "So‘z qatordan qatorga **bo‘g‘inlab** ko‘chiriladi: *da-raxt, ol-cha, va’-da, san’-at*.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "So‘z bir qatordan ikkinchi qatorga bo‘g‘inlab ko‘chiriladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "4f1ab78da73a6b6ce49ff7ed1a85b7b709e531325c3c4cc739cd3578dcbd0ff8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘linmaydigan so‘zlar",
+          "body": "**Bir bo‘g‘inli** so‘z bo‘linmaydi (*sinf*). Bir bo‘g‘ini **bitta unli** bo‘lgan ikki bo‘g‘inli so‘z ham bo‘linmaydi: *ona, o‘rik, ahil, uzum*.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bir bo‘g‘inli so‘zlar qatordan qatorga ko‘chirish uchun bo‘g‘inlarga bo‘linmaydi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "14f0be7269c8e466db28f8a211f64a2ae744cf530a38fbea7cf2b8ce2becab68"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "sh, ch, ng va qo‘sh undosh",
+          "body": "**sh, ch, ng** keyingi qatorga **birga** ko‘chiriladi. Yonma-yon **bir xil undoshlar** ajratiladi: *chaq-qon, ar-ra, say-yora*.",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "chaq-qon, ar-ra, say-yora"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘chirish",
+          "problem": "«arra» so‘zini qanday ko‘chiramiz?",
+          "steps": [
+            "Ikki r yonma-yon.",
+            "Biri oldingi, biri keyingi bo‘g‘inda."
+          ],
+          "answer": "ar-ra",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "chaq-qon, ar-ra, say-yora"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p2-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "So‘z qatordan qatorga qanday ko‘chiriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harflab"
+            },
+            {
+              "id": "o2",
+              "label": "istalgan joydan"
+            },
+            {
+              "id": "o3",
+              "label": "ko‘chirilmaydi"
+            },
+            {
+              "id": "o4",
+              "label": "bo‘g‘inlab"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘g‘inlab.",
+            "incorrect": "Yana bir bor qarang: Bo‘g‘inlab."
+          },
+          "solution": [
+            "Bo‘g‘inlab."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "So‘z bir qatordan ikkinchi qatorga bo‘g‘inlab ko‘chiriladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "4f1ab78da73a6b6ce49ff7ed1a85b7b709e531325c3c4cc739cd3578dcbd0ff8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-02-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z bo‘linib ko‘chirilmaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "daraxt"
+            },
+            {
+              "id": "o2",
+              "label": "uzum"
+            },
+            {
+              "id": "o3",
+              "label": "olcha"
+            },
+            {
+              "id": "o4",
+              "label": "maktab"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! u-zum — bitta unli qolib ketadi.",
+            "incorrect": "Yana bir bor qarang: u-zum — bitta unli qolib ketadi."
+          },
+          "solution": [
+            "u-zum — bitta unli qolib ketadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bunday ikki bo‘g‘inli so‘zlar ham qatordan qatorga ko‘chirishda bo‘g‘inlarga bo‘linmaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "14f0be7269c8e466db28f8a211f64a2ae744cf530a38fbea7cf2b8ce2becab68"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-02-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bir bo‘g‘inli so‘z ko‘chirishda bo‘linadimi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yo‘q"
+            },
+            {
+              "id": "o2",
+              "label": "ha"
+            },
+            {
+              "id": "o3",
+              "label": "faqat oxirida"
+            },
+            {
+              "id": "o4",
+              "label": "faqat boshida"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘linmaydi.",
+            "incorrect": "Yana bir bor qarang: Bo‘linmaydi."
+          },
+          "solution": [
+            "Bo‘linmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Bir bo‘g‘inli so‘zlar qatordan qatorga ko‘chirish uchun bo‘g‘inlarga bo‘linmaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "14f0be7269c8e466db28f8a211f64a2ae744cf530a38fbea7cf2b8ce2becab68"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-02-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«chaqqon» qanday ko‘chiriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "cha-qqon"
+            },
+            {
+              "id": "o2",
+              "label": "chaq-qon"
+            },
+            {
+              "id": "o3",
+              "label": "chaqq-on"
+            },
+            {
+              "id": "o4",
+              "label": "ch-aqqon"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qo‘sh q ajratiladi.",
+            "incorrect": "Yana bir bor qarang: Qo‘sh q ajratiladi."
+          },
+          "solution": [
+            "Qo‘sh q ajratiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "chaq-qon, ar-ra, say-yora"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "sh, ch, ng ko‘chirishda qanday bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ajratiladi"
+            },
+            {
+              "id": "o2",
+              "label": "tashlab ketiladi"
+            },
+            {
+              "id": "o3",
+              "label": "ikki marta yoziladi"
+            },
+            {
+              "id": "o4",
+              "label": "birga ko‘chiriladi"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birga.",
+            "incorrect": "Yana bir bor qarang: Birga."
+          },
+          "solution": [
+            "Birga."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "keyingi qatorga birgalikda ko‘chiriladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "97b61d75fef15236445783b4526ed4ec862ff76fbb626f72f55afbd1865842e1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-02-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«olcha» qanday ko‘chiriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "olc-ha"
+            },
+            {
+              "id": "o2",
+              "label": "o-lcha"
+            },
+            {
+              "id": "o3",
+              "label": "olch-a"
+            },
+            {
+              "id": "o4",
+              "label": "ol-cha"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! ch birga.",
+            "incorrect": "Yana bir bor qarang: ch birga."
+          },
+          "solution": [
+            "ch birga."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "da-raxt, ol-cha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "4f1ab78da73a6b6ce49ff7ed1a85b7b709e531325c3c4cc739cd3578dcbd0ff8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p2",
+          "file_name": "2-sinf-ona-tili-2-qism.pdf",
+          "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+          "pdf_pages": [
+            35,
+            41,
+            43,
+            53
+          ],
+          "page_text_sha256": [
+            "4f1ab78da73a6b6ce49ff7ed1a85b7b709e531325c3c4cc739cd3578dcbd0ff8",
+            "14f0be7269c8e466db28f8a211f64a2ae744cf530a38fbea7cf2b8ce2becab68",
+            "97b61d75fef15236445783b4526ed4ec862ff76fbb626f72f55afbd1865842e1",
+            "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p2-03-r1",
+      "sequence": 3,
+      "title": "So‘z va uning ma’nosi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘zlar nimani bildiradi",
+          "body": "So‘zlar shaxs va narsa **nomini**, **harakatini**, **belgisini**, **sanog‘ini** bildiradi: *Madina, qalam; yugurdi; sariq; beshta*.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "So‘zlar shaxs va narsa nomini, uning harakatini, belgisini, sanog‘ini bildiradi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "So‘z ma’nosi",
+          "body": "So‘zni eshitganda esga tushadigan ma’lumot — **so‘zning ma’nosi**. Ma’nosiz so‘z bo‘lmaydi; ma’noni **izohli lug‘at**dan ko‘ramiz.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "So‘zlarning ma‘nosini izohli lug‘atdan ko‘rish mumkin"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "be74d306a457671b7c7c2c4fb34ea37c6afd67e71573979e1b8a00c1f4978518"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘p ma’noli so‘z",
+          "body": "Bir nechta ma’nosi bor so‘z — **ko‘p ma’noli**: *temir* — metall; yana *qattiq, chidamli*: «temir odam».",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ko‘p ma‘noli so‘zlar deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "c0f40340e24894f392a811606703ae0bbe140833ce4b73e03ac901170c47f0c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ko‘p ma’no",
+          "problem": "«temir odam» birikmasida «temir» qanday ma’noda?",
+          "steps": [
+            "Odam metalldan emas.",
+            "Kuchli, chidamli."
+          ],
+          "answer": "chidamli, kuchli",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "kuchli va chidamli kishilarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "c0f40340e24894f392a811606703ae0bbe140833ce4b73e03ac901170c47f0c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p2-03-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«yugurdi» so‘zi nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nomni"
+            },
+            {
+              "id": "o2",
+              "label": "belgini"
+            },
+            {
+              "id": "o3",
+              "label": "sanoqni"
+            },
+            {
+              "id": "o4",
+              "label": "harakatni"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harakat.",
+            "incorrect": "Yana bir bor qarang: Harakat."
+          },
+          "solution": [
+            "Harakat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "So‘zlar shaxs va narsa nomini, uning harakatini, belgisini, sanog‘ini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-03-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«sariq» so‘zi nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harakatni"
+            },
+            {
+              "id": "o2",
+              "label": "nomni"
+            },
+            {
+              "id": "o3",
+              "label": "sanoqni"
+            },
+            {
+              "id": "o4",
+              "label": "belgini"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Belgi.",
+            "incorrect": "Yana bir bor qarang: Belgi."
+          },
+          "solution": [
+            "Belgi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "So‘zlar shaxs va narsa nomini, uning harakatini, belgisini, sanog‘ini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-03-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "So‘zning ma’nosini qayerdan ko‘rish mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "xaritadan"
+            },
+            {
+              "id": "o2",
+              "label": "izohli lug‘atdan"
+            },
+            {
+              "id": "o3",
+              "label": "soatdan"
+            },
+            {
+              "id": "o4",
+              "label": "kalendardan"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Izohli lug‘at.",
+            "incorrect": "Yana bir bor qarang: Izohli lug‘at."
+          },
+          "solution": [
+            "Izohli lug‘at."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "So‘zlarning ma‘nosini izohli lug‘atdan ko‘rish mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "be74d306a457671b7c7c2c4fb34ea37c6afd67e71573979e1b8a00c1f4978518"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-03-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hech qanday ma’no anglatmaydigan so‘z bormi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ha, ko‘p"
+            },
+            {
+              "id": "o2",
+              "label": "faqat qisqa so‘zlar"
+            },
+            {
+              "id": "o3",
+              "label": "faqat uzun so‘zlar"
+            },
+            {
+              "id": "o4",
+              "label": "yo‘q"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘lmaydi.",
+            "incorrect": "Yana bir bor qarang: Bo‘lmaydi."
+          },
+          "solution": [
+            "Bo‘lmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "hech qanday ma‘no anglatmaydigan so‘zlar bo‘lmaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "be74d306a457671b7c7c2c4fb34ea37c6afd67e71573979e1b8a00c1f4978518"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-03-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bir nechta ma’nosi bor so‘z qanday ataladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ma’nosiz so‘z"
+            },
+            {
+              "id": "o2",
+              "label": "ko‘p ma’noli so‘z"
+            },
+            {
+              "id": "o3",
+              "label": "qisqa so‘z"
+            },
+            {
+              "id": "o4",
+              "label": "yangi so‘z"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘p ma’noli.",
+            "incorrect": "Yana bir bor qarang: Ko‘p ma’noli."
+          },
+          "solution": [
+            "Ko‘p ma’noli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "ko‘p ma‘noli so‘zlar deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "c0f40340e24894f392a811606703ae0bbe140833ce4b73e03ac901170c47f0c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-03-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "So‘zni eshitganda esga tushadigan ma’lumot nima?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘zning ma’nosi"
+            },
+            {
+              "id": "o2",
+              "label": "so‘zning harfi"
+            },
+            {
+              "id": "o3",
+              "label": "bo‘g‘in"
+            },
+            {
+              "id": "o4",
+              "label": "tovush"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ma’no.",
+            "incorrect": "Yana bir bor qarang: Ma’no."
+          },
+          "solution": [
+            "Ma’no."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Mana shu ma‘lumotlar so‘zning ma‘nosi hisoblanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "06de954cb08a2b3cda0ffbb87c5df433365a82c4b65bfa587a2ea14a3d7104ed"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p2",
+          "file_name": "2-sinf-ona-tili-2-qism.pdf",
+          "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+          "pdf_pages": [
+            64,
+            77,
+            79,
+            80
+          ],
+          "page_text_sha256": [
+            "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917",
+            "06de954cb08a2b3cda0ffbb87c5df433365a82c4b65bfa587a2ea14a3d7104ed",
+            "be74d306a457671b7c7c2c4fb34ea37c6afd67e71573979e1b8a00c1f4978518",
+            "c0f40340e24894f392a811606703ae0bbe140833ce4b73e03ac901170c47f0c0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
