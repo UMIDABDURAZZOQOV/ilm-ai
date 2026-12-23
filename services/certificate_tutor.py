@@ -27,7 +27,8 @@ from services.study_help_provider import SelectorUnavailable
 DIRECTORY = Path(__file__).resolve().parents[1] / 'scripts/curriculum/certificate'
 LETTERS = 'ABCDEF'
 SLUGS = {'Matematika': 'matematika', 'Fizika': 'fizika', 'Biologiya': 'biologiya',
-         'Kimyo': 'kimyo', 'Tarix': 'tarix', 'Geografiya': 'geografiya'}
+         'Kimyo': 'kimyo', 'Tarix': 'tarix', 'Geografiya': 'geografiya',
+         'Ona tili va adabiyot': 'ona_tili'}
 PART = 'abcdefgh'
 # How the solution is written: calculations for the sciences, facts for history.
 STYLE = {
@@ -35,6 +36,8 @@ STYLE = {
               "orqali nega aynan berilgan to'g'ri javob ekanini ko'rsating"),
     'Geografiya': ("savolni bosqichma-bosqich tahlil qilib, xarita, jadval, hisob-kitob va geografik "
                    "qonuniyatlar orqali nega aynan berilgan to'g'ri javob ekanini ko'rsating"),
+    'Ona tili va adabiyot': ("savolni bosqichma-bosqich tahlil qilib, til qoidasi, misol, berilgan matn yoki "
+                             "asar mazmuni orqali nega aynan berilgan to'g'ri javob ekanini ko'rsating"),
 }
 DEFAULT_STYLE = "savolni bosqichma-bosqich yechib, nega aynan berilgan to'g'ri javob chiqishini ko'rsating"
 MAX_FIGURES = 2
@@ -64,12 +67,15 @@ RETRY = ("\nFORMAT CORRECTION: Generate a fresh answer as the single JSON object
          'and answer equal to the checked key.')
 
 def retry_instruction(context):
+    if 'essay' in context:
+        from services import certificate_essay
+        return certificate_essay.RETRY
     return RETRY
 
 
 class ExplainRequest(BaseModel):
     model_config = ConfigDict(extra='forbid')
-    book: str = Field(pattern=r'^[MFBKTG][0-9a-z]{11,13}$')
+    book: str = Field(pattern=r'^[MFBKTGO][0-9a-z]{11,13}$')
     number: int = Field(ge=1, le=45)
     # The learner's choice: a letter, or the typed parts "a|b|c" of an open question.
     answer: str = Field(default='', max_length=120)
@@ -148,6 +154,9 @@ def user_content(body, context):
 
 
 def system_prompt(context):
+    if 'essay' in context:
+        from services import certificate_essay
+        return certificate_essay.SYSTEM_PROMPT
     name = context['subject_name']
     prompt = SYSTEM_PROMPT.format(subject=name, style=STYLE.get(name, DEFAULT_STYLE))
     return prompt
@@ -191,6 +200,9 @@ def _clean(text):
 
 
 def validate(raw, context):
+    if 'essay' in context:
+        from services import certificate_essay
+        return certificate_essay.validate(raw, context)
     try:
         plan = json.loads(_tex_backslashes(raw.strip()))
     except (ValueError, TypeError):
@@ -235,6 +247,9 @@ def explain(context, provider):
             _cache[context['cache_key']] = hit
             while len(_cache) > 2000:
                 _cache.popitem(last=False)
+    if 'essay' in context:
+        from services import certificate_essay
+        return dict(certificate_essay.reply(context, hit), request_id=uuid4().hex)
     return dict(mode='generated_explanation', subject=context['subject'],
                 book=context['book'], number=context['number'],
                 request_id=uuid4().hex,

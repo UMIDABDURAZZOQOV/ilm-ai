@@ -24,6 +24,7 @@ from routers import skills, physics_preview, chemistry_preview, world_history_pr
 from services.study_help import HelpRequest
 from services.subject_tutor import ChatRequest
 from services.certificate_tutor import ExplainRequest as CertificateExplain
+from services.certificate_essay import EssayRequest as CertificateEssay
 from services.ai_answer_reports import AnswerReport, reportable, save as save_answer_report
 
 UID = Annotated[int, Depends(get_authenticated_user_id)]
@@ -166,15 +167,10 @@ def create_router(prefix, db_dependency):
         except TimeoutError:
             raise HTTPException(503, 'tutor_timeout') from None
 
-    @router.post('/certificate-explain')
-    async def certificate_explain(data: CertificateExplain, request: Request, db: DB, uid: UID):
-        """Ilmo solves one Milliy sertifikat question; signed-in learners only."""
+    async def certificate_reply(context, request, db, uid):
         from services import certificate_tutor, study_help as help_service
         import anyio
         from functools import partial
-        help_service.throttle(uid)
-        await _require_signed_in(db, uid)
-        context = certificate_tutor.context_for(data)
         await _thread(help_service.attach_provider_eligibility, db, uid, context)
         context['any_gemini_model'] = accepts_any_gemini(request)
         # Return the pooled connection before a slow (up to 58 s) Gemini call,
@@ -189,6 +185,23 @@ def create_router(prefix, db_dependency):
         except TimeoutError:
             raise HTTPException(503, 'tutor_timeout') from None
         return reportable(reply, uid, request.headers.get('x-ilm-ai-report'))
+
+    @router.post('/certificate-explain')
+    async def certificate_explain(data: CertificateExplain, request: Request, db: DB, uid: UID):
+        """Ilmo solves one Milliy sertifikat question; signed-in learners only."""
+        from services import certificate_tutor, study_help as help_service
+        help_service.throttle(uid)
+        await _require_signed_in(db, uid)
+        return await certificate_reply(certificate_tutor.context_for(data), request, db, uid)
+
+    @router.post('/certificate-essay')
+    async def certificate_essay(data: CertificateEssay, request: Request, db: DB, uid: UID):
+        """Ilmo marks the essay of an Ona tili mock; signed-in learners only."""
+        from services import certificate_essay as essay, study_help as help_service
+        help_service.throttle(uid)
+        await _require_signed_in(db, uid)
+        context = essay.context_for(data)
+        return essay.without_ai(data) or await certificate_reply(context, request, db, uid)
 
     @router.post('/study-help')
     async def study_help(data: HelpRequest, request: Request, db: DB, uid: UID):

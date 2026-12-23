@@ -40,7 +40,7 @@ def reportable(reply, uid, capability):
     if capability != "v1":
         return reply
     surface = reply.get("mode")
-    if surface != "generated_explanation" and not (
+    if surface not in ("generated_explanation", "generated_essay_review") and not (
         surface == "subject_chat" and reply.get("status") == "answered"
     ):
         return reply

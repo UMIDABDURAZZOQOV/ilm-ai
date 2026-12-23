@@ -173,6 +173,8 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
         return None
 
     def content_fields(self, content, context):
+        if 'essay' in context:  # services.certificate_essay: scores and paragraphs
+            return dict(content, language='uz', grounding='rubric_and_quotes_checked')
         if context.get('mode') == 'certificate':
             return dict(language='uz', grounding='checked_key_not_semantic_verification',
                         paragraphs=content)
