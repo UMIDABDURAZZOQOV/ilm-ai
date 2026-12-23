@@ -27,12 +27,14 @@ from services.study_help_provider import SelectorUnavailable
 DIRECTORY = Path(__file__).resolve().parents[1] / 'scripts/curriculum/certificate'
 LETTERS = 'ABCDEF'
 SLUGS = {'Matematika': 'matematika', 'Fizika': 'fizika', 'Biologiya': 'biologiya',
-         'Kimyo': 'kimyo', 'Tarix': 'tarix'}
+         'Kimyo': 'kimyo', 'Tarix': 'tarix', 'Geografiya': 'geografiya'}
 PART = 'abcdefgh'
 # How the solution is written: calculations for the sciences, facts for history.
 STYLE = {
     'Tarix': ("savolni bosqichma-bosqich tahlil qilib, tarixiy faktlar, sanalar va sabablar "
               "orqali nega aynan berilgan to'g'ri javob ekanini ko'rsating"),
+    'Geografiya': ("savolni bosqichma-bosqich tahlil qilib, xarita, jadval, hisob-kitob va geografik "
+                   "qonuniyatlar orqali nega aynan berilgan to'g'ri javob ekanini ko'rsating"),
 }
 DEFAULT_STYLE = "savolni bosqichma-bosqich yechib, nega aynan berilgan to'g'ri javob chiqishini ko'rsating"
 MAX_FIGURES = 2
@@ -67,7 +69,7 @@ def retry_instruction(context):
 
 class ExplainRequest(BaseModel):
     model_config = ConfigDict(extra='forbid')
-    book: str = Field(pattern=r'^[MFBKT][0-9a-z]{11,13}$')
+    book: str = Field(pattern=r'^[MFBKTG][0-9a-z]{11,13}$')
     number: int = Field(ge=1, le=45)
     # The learner's choice: a letter, or the typed parts "a|b|c" of an open question.
     answer: str = Field(default='', max_length=120)
