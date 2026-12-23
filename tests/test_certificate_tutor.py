@@ -28,13 +28,24 @@ def scored_choice(entry, n, item):
 
 def test_bank_covers_every_booklet_and_existing_figures():
     bank = ct.bank()
-    assert len(bank) >= 26
+    assert len(bank) >= 100
     for book, entry in bank.items():
         assert entry['subject'] in ct.SLUGS and len(entry['items']) in (35, 40, 43, 45)
         assert len(entry['key']) == 35
         for item in entry['items']:
             for name in item.get('f', []) + item.get('gf', []):
                 assert (ct.DIRECTORY / 'fig' / name).is_file(), name
+
+
+def test_every_question_with_a_key_can_be_explained():
+    # Newer booklet ids (Mil17..., Bm11..., T12...) are not the old hex form.
+    for book, entry in ct.bank().items():
+        for n, item in enumerate(entry['items'], 1):
+            request = ct.ExplainRequest(book=book, number=n)
+            scored = entry['key'][n - 1] in 'ABCDEF' if 'o' in item else (
+                len(item.get('k') or []) == max(1, len(item.get('p', []))))
+            if scored:
+                assert ct.context_for(request)['body']
 
 
 def test_context_uses_the_server_key_and_options_never_client_text():

@@ -67,7 +67,7 @@ def retry_instruction(context):
 
 class ExplainRequest(BaseModel):
     model_config = ConfigDict(extra='forbid')
-    book: str = Field(pattern=r'^[MFBKT][0-9a-f]{12}$')
+    book: str = Field(pattern=r'^[MFBKT][0-9a-z]{11,13}$')
     number: int = Field(ge=1, le=45)
     # The learner's choice: a letter, or the typed parts "a|b|c" of an open question.
     answer: str = Field(default='', max_length=120)
