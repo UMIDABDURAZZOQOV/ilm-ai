@@ -64,7 +64,7 @@ def sync_geografiya_release():
     if geografiya_runtime.release_enabled():
         from services.geografiya_curriculum import sources_document
         from services.geografiya_models import GeografiyaLesson, GeografiyaProgress
-        SUBJECTS['geografiya'] = ('Geografiya', 'География', 'Geography', '#2E9E6B', 'public')
+        SUBJECTS['geografiya'] = ('Geografiya', 'География', 'Geography', '#2E9E6B', 'map')
         ADAPTERS['geografiya'] = (geografiya_runtime, GeografiyaLesson, GeografiyaProgress, sources_document)
     else:
         SUBJECTS.pop('geografiya', None)
