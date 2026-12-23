@@ -50,6 +50,7 @@ DIRECT_OWNERS = {
     "uzbekistan_history_preview_progress": ("user_id",),
     "beta_test_identities": ("user_id",),
     "math_progress": ("user_id",),
+    "geografiya_progress": ("user_id",),
 }
 ANSWER_TABLES = (
     "curriculum_answers_v2",
@@ -57,6 +58,7 @@ ANSWER_TABLES = (
     "world_history_preview_answers",
     "uzbekistan_history_preview_answers",
     "math_answers",
+    "geografiya_answers",
 )
 USER_FILES = (
     "vectors",

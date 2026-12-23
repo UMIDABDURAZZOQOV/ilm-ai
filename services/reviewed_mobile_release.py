@@ -152,6 +152,13 @@ def _build_rows(keep):
         lessons[MathLesson] = {k: keep(v) for k, v in math_lessons.items()}
         del math_lessons
         questions[MathAssessment] = {k: keep(v) for k, v in math_questions.items()}
+    # Geografiya likewise (GEOGRAFIYA_RELEASE=true after its rows are imported).
+    from services import geografiya_runtime
+    if geografiya_runtime.release_enabled():
+        from services.geografiya_models import GeografiyaAssessment, GeografiyaBase, GeografiyaLesson
+
+        specs["geografiya"] = (GeografiyaBase, GeografiyaLesson, GeografiyaAssessment)
+        lessons[GeografiyaLesson], questions[GeografiyaAssessment] = geografiya_runtime.expected_rows(keep)
     return specs, lessons, questions
 
 
@@ -219,13 +226,18 @@ def _matches(instance, row):
 
 def additive_models():
     """Tables whose newer reviewed rows may be imported ahead of their code."""
-    from services import math_runtime
+    from services import math_runtime, geografiya_runtime
 
-    if not math_runtime.release_enabled():
-        return frozenset()
-    from services.math_models import MathAssessment, MathLesson
+    models = set()
+    if math_runtime.release_enabled():
+        from services.math_models import MathAssessment, MathLesson
 
-    return frozenset({MathLesson, MathAssessment})
+        models |= {MathLesson, MathAssessment}
+    if geografiya_runtime.release_enabled():
+        from services.geografiya_models import GeografiyaAssessment, GeografiyaLesson
+
+        models |= {GeografiyaLesson, GeografiyaAssessment}
+    return frozenset(models)
 
 
 def authorized(db, slug):

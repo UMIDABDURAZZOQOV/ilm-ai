@@ -55,6 +55,25 @@ def sync_math_release():
 sync_math_release()
 
 
+# Geografiya follows the same rule with GEOGRAFIYA_RELEASE.
+from services import geografiya_runtime
+
+
+def sync_geografiya_release():
+    """Add or remove Geografiya to match GEOGRAFIYA_RELEASE (read once at startup)."""
+    if geografiya_runtime.release_enabled():
+        from services.geografiya_curriculum import sources_document
+        from services.geografiya_models import GeografiyaLesson, GeografiyaProgress
+        SUBJECTS['geografiya'] = ('Geografiya', 'География', 'Geography', '#2E9E6B', 'public')
+        ADAPTERS['geografiya'] = (geografiya_runtime, GeografiyaLesson, GeografiyaProgress, sources_document)
+    else:
+        SUBJECTS.pop('geografiya', None)
+        ADAPTERS.pop('geografiya', None)
+
+
+sync_geografiya_release()
+
+
 def gate(db):
     url = db.get_bind().url
     owned = (url.get_backend_name() == 'sqlite' and 'beta_staging' in (url.database or '')) or (
