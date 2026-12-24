@@ -1,0 +1,880 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "ona-uz-g4-p4",
+  "chapter": {
+    "id": "ona-4-p4-ch01",
+    "order": 1,
+    "title": "Olmosh va fe’l"
+  },
+  "lessons": [
+    {
+      "key": "ona-4-p4-01-r1",
+      "sequence": 1,
+      "title": "Kishilik olmoshlari",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Kishilik olmoshlari",
+          "body": "**men, sen, u, biz, siz, ular** — kishilik olmoshlari. Ular **uch shaxsdan** biriga ishora qiladi: I — *men, biz*; II — *sen, siz*; III — *u, ular*.",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Kishilik olmoshlari uch shaxsdan biriga ishora qiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0ca532f6ed44ea5042af82b72b17094a6d5a822be79ef3ed55ceb5dbf3dac5c4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "men, sen + kelishik",
+          "body": "*men, sen* ga **-ning, -ni** qo‘shilsa, bitta **n tushadi**: **mening, meni, sening, seni**.",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "kishilik olmoshlaridagi bitta n tushib qoladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "003a1765dfdb3db9d4c8374862d34405a8f9a0abde7411194bb161e9cb0497b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "u + kelishik",
+          "body": "*u* ga **-ga, -da, -dan** qo‘shilsa, **n** qo‘shiladi: **unga, unda, undan**.",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "unga, unda, undan shaklida yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "79ad997ad18fa0db9a13976738457b83ea6ebae2204777c95fff9e2b86e8aeae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘g‘ri yozish",
+          "problem": "men + -ni = ?",
+          "steps": [
+            "Bitta n tushadi.",
+            "meni."
+          ],
+          "answer": "meni",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "mening, meni, sening, seni shaklida yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "003a1765dfdb3db9d4c8374862d34405a8f9a0abde7411194bb161e9cb0497b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p4-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi qatorda faqat kishilik olmoshlari?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kitob, qalam, men"
+            },
+            {
+              "id": "o2",
+              "label": "yaxshi, siz, bu"
+            },
+            {
+              "id": "o3",
+              "label": "biz, bordik, u"
+            },
+            {
+              "id": "o4",
+              "label": "men, sen, ular"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! men, sen, u, biz, siz, ular.",
+            "incorrect": "Yana bir bor qarang: men, sen, u, biz, siz, ular."
+          },
+          "solution": [
+            "men, sen, u, biz, siz, ular."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Kishilik olmoshlari: men, sen, u, biz, siz, ular"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "1662f2f187c7882a274e43f3160c07da4df4ac734f896c57abab87db9cb6ebb2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kishilik olmoshlari nechta shaxsga ishora qiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uchta"
+            },
+            {
+              "id": "o2",
+              "label": "ikkita"
+            },
+            {
+              "id": "o3",
+              "label": "oltita"
+            },
+            {
+              "id": "o4",
+              "label": "bitta"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uch shaxs.",
+            "incorrect": "Yana bir bor qarang: Uch shaxs."
+          },
+          "solution": [
+            "Uch shaxs."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Kishilik olmoshlari uch shaxsdan biriga ishora qiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "0ca532f6ed44ea5042af82b72b17094a6d5a822be79ef3ed55ceb5dbf3dac5c4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "menning"
+            },
+            {
+              "id": "o2",
+              "label": "meninig"
+            },
+            {
+              "id": "o3",
+              "label": "mening"
+            },
+            {
+              "id": "o4",
+              "label": "menig"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta n tushadi.",
+            "incorrect": "Yana bir bor qarang: Bitta n tushadi."
+          },
+          "solution": [
+            "Bitta n tushadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "mening, meni, sening, seni shaklida yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "003a1765dfdb3db9d4c8374862d34405a8f9a0abde7411194bb161e9cb0497b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "seni"
+            },
+            {
+              "id": "o2",
+              "label": "senni"
+            },
+            {
+              "id": "o3",
+              "label": "sen-ni"
+            },
+            {
+              "id": "o4",
+              "label": "sene"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta n tushadi.",
+            "incorrect": "Yana bir bor qarang: Bitta n tushadi."
+          },
+          "solution": [
+            "Bitta n tushadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "mening, meni, sening, seni shaklida yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "003a1765dfdb3db9d4c8374862d34405a8f9a0abde7411194bb161e9cb0497b7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-01-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "u + -ga = ?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uga"
+            },
+            {
+              "id": "o2",
+              "label": "unga"
+            },
+            {
+              "id": "o3",
+              "label": "uyga"
+            },
+            {
+              "id": "o4",
+              "label": "u-ga"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! n qo‘shiladi.",
+            "incorrect": "Yana bir bor qarang: n qo‘shiladi."
+          },
+          "solution": [
+            "n qo‘shiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "unga, unda, undan shaklida yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "79ad997ad18fa0db9a13976738457b83ea6ebae2204777c95fff9e2b86e8aeae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-01-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "u + -dan = ?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "udan"
+            },
+            {
+              "id": "o2",
+              "label": "undan"
+            },
+            {
+              "id": "o3",
+              "label": "uddan"
+            },
+            {
+              "id": "o4",
+              "label": "uydan"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! undan.",
+            "incorrect": "Yana bir bor qarang: undan."
+          },
+          "solution": [
+            "undan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "unga, unda, undan shaklida yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "79ad997ad18fa0db9a13976738457b83ea6ebae2204777c95fff9e2b86e8aeae"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p4",
+          "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+          "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            18
+          ],
+          "page_text_sha256": [
+            "1662f2f187c7882a274e43f3160c07da4df4ac734f896c57abab87db9cb6ebb2",
+            "0ca532f6ed44ea5042af82b72b17094a6d5a822be79ef3ed55ceb5dbf3dac5c4",
+            "003a1765dfdb3db9d4c8374862d34405a8f9a0abde7411194bb161e9cb0497b7",
+            "79ad997ad18fa0db9a13976738457b83ea6ebae2204777c95fff9e2b86e8aeae"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p4-02-r1",
+      "sequence": 2,
+      "title": "Fe’l: tuslanish, yasalish va imlo",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tuslanish",
+          "body": "Fe’lning **tuslovchi qo‘shimchalar** bilan qo‘llanishi — **tuslanish**: *bordim, bording, bordi*.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Fe‘llarning tuslovchi qo‘shimchalar bilan qo‘llanishi tuslanish deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "0d58248c3c7d005993abe5d5cdd5599109b68461cae7644bf627e7dc9a861e7c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Fe’l yasovchi qo‘shimchalar",
+          "body": "So‘z asosiga **-la, -lan, -sira, -lash** va boshqalar qo‘shilib fe’l yasaladi: *ish — ishla*, *suv — suvsira*.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "So‘z asosiga -la, -lan, -sira"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "d3f529c4c17e6d9a7ea3f1749a485886e99561eeb8af45f5261d25fb47c8fdb6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "-gan, -kan, -qan",
+          "body": "**-gan, -kan, -qan** — o‘tgan zamon qo‘shimchasi. **-k, -q** bilan tugagan fe’lga **-kan, -qan** qo‘shiladi: **kechikkan, boqqan**.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "-kan, -qan tarzida yoziladi: kechikkan, boqqan"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "f1fd84dae5bff7f130d7239e398dab60b69bd667d9b35219535e79a7e864b4b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘g‘ri yozish",
+          "problem": "ek + o‘tgan zamon qo‘shimchasi = ?",
+          "steps": [
+            "k bilan tugaydi.",
+            "-kan qo‘shiladi."
+          ],
+          "answer": "ekkan",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "-gan, -kan, qan o‘tgan zamon qo‘shimchalari bo‘lib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "a31cc7a5fef0b0290a7d6ae5ca05b2cfe9fe3d02b076939f6a933b96b015cf47"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p4-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Fe’lning tuslovchi qo‘shimchalar bilan qo‘llanishi nima deyiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tuslanish"
+            },
+            {
+              "id": "o2",
+              "label": "kelishik"
+            },
+            {
+              "id": "o3",
+              "label": "yasalish"
+            },
+            {
+              "id": "o4",
+              "label": "egalik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tuslanish.",
+            "incorrect": "Yana bir bor qarang: Tuslanish."
+          },
+          "solution": [
+            "Tuslanish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Fe‘llarning tuslovchi qo‘shimchalar bilan qo‘llanishi tuslanish deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "0d58248c3c7d005993abe5d5cdd5599109b68461cae7644bf627e7dc9a861e7c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-02-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kechikgan"
+            },
+            {
+              "id": "o2",
+              "label": "kechikan"
+            },
+            {
+              "id": "o3",
+              "label": "kechikkan"
+            },
+            {
+              "id": "o4",
+              "label": "kechiggan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! k → -kan.",
+            "incorrect": "Yana bir bor qarang: k → -kan."
+          },
+          "solution": [
+            "k → -kan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "-kan, -qan tarzida yoziladi: kechikkan, boqqan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "f1fd84dae5bff7f130d7239e398dab60b69bd667d9b35219535e79a7e864b4b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-02-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "boqgan"
+            },
+            {
+              "id": "o2",
+              "label": "boqan"
+            },
+            {
+              "id": "o3",
+              "label": "bog‘gan"
+            },
+            {
+              "id": "o4",
+              "label": "boqqan"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! q → -qan.",
+            "incorrect": "Yana bir bor qarang: q → -qan."
+          },
+          "solution": [
+            "q → -qan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "-kan, -qan tarzida yoziladi: kechikkan, boqqan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "f1fd84dae5bff7f130d7239e398dab60b69bd667d9b35219535e79a7e864b4b6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-02-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "-gan, -kan, -qan qanday qo‘shimcha?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "o‘tgan zamon"
+            },
+            {
+              "id": "o2",
+              "label": "ko‘plik"
+            },
+            {
+              "id": "o3",
+              "label": "kelishik"
+            },
+            {
+              "id": "o4",
+              "label": "egalik"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘tgan zamon.",
+            "incorrect": "Yana bir bor qarang: O‘tgan zamon."
+          },
+          "solution": [
+            "O‘tgan zamon."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "-gan, -kan, qan o‘tgan zamon qo‘shimchalari bo‘lib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "a31cc7a5fef0b0290a7d6ae5ca05b2cfe9fe3d02b076939f6a933b96b015cf47"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p4-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi qo‘shimcha fe’l yasaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-la"
+            },
+            {
+              "id": "o2",
+              "label": "-li"
+            },
+            {
+              "id": "o3",
+              "label": "-chi"
+            },
+            {
+              "id": "o4",
+              "label": "-ning"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! ish — ishla.",
+            "incorrect": "Yana bir bor qarang: ish — ishla."
+          },
+          "solution": [
+            "ish — ishla."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "So‘z asosiga -la, -lan, -sira"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p4",
+              "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+              "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "d3f529c4c17e6d9a7ea3f1749a485886e99561eeb8af45f5261d25fb47c8fdb6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p4",
+          "file_name": "4-sinf-ona-tili-4-qism-1.pdf",
+          "sha256": "cbafdc4cf842c0e11f3c692574632156c22306d3055d3ad8b3098f958a94ea2d",
+          "pdf_pages": [
+            38,
+            55,
+            59,
+            62
+          ],
+          "page_text_sha256": [
+            "0d58248c3c7d005993abe5d5cdd5599109b68461cae7644bf627e7dc9a861e7c",
+            "f1fd84dae5bff7f130d7239e398dab60b69bd667d9b35219535e79a7e864b4b6",
+            "d3f529c4c17e6d9a7ea3f1749a485886e99561eeb8af45f5261d25fb47c8fdb6",
+            "a31cc7a5fef0b0290a7d6ae5ca05b2cfe9fe3d02b076939f6a933b96b015cf47"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -74,6 +74,25 @@ def sync_geografiya_release():
 sync_geografiya_release()
 
 
+# Ona tili follows the same rule with ONA_TILI_RELEASE.
+from services import ona_tili_runtime
+
+
+def sync_ona_tili_release():
+    """Add or remove Ona tili to match ONA_TILI_RELEASE (read once at startup)."""
+    if ona_tili_runtime.release_enabled():
+        from services.ona_tili_curriculum import sources_document
+        from services.ona_tili_models import OnaTiliLesson, OnaTiliProgress
+        SUBJECTS['ona_tili'] = ('Ona tili', 'Родной язык', 'Native language', '#E0567A', 'menu_book')
+        ADAPTERS['ona_tili'] = (ona_tili_runtime, OnaTiliLesson, OnaTiliProgress, sources_document)
+    else:
+        SUBJECTS.pop('ona_tili', None)
+        ADAPTERS.pop('ona_tili', None)
+
+
+sync_ona_tili_release()
+
+
 def gate(db):
     url = db.get_bind().url
     owned = (url.get_backend_name() == 'sqlite' and 'beta_staging' in (url.database or '')) or (

@@ -1,0 +1,1012 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "ona-uz-g1-p2",
+  "chapter": {
+    "id": "ona-1-p2-ch01",
+    "order": 1,
+    "title": "Shaxs va narsa nomi, bosh harf"
+  },
+  "lessons": [
+    {
+      "key": "ona-1-p2-01-r1",
+      "sequence": 1,
+      "title": "Kim? Nima? Kimlar? Nimalar?",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Kim? Nima?",
+          "body": "**Shaxs** nomi — **Kim?** so‘rog‘iga javob bo‘ladi (*ona, o‘quvchi*). **Narsa** nomi — **Nima?** (*qalam, daraxt*).",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Shaxs nomini bildirgan so‘zlar Kim?"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "16e30bbe95472fa9d844cab1a33b755d2e88d4ab5ecec787161dd0efbd7a00ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Kimlar? Nimalar?",
+          "body": "Bittadan **ortiq** shaxs — **Kimlar?** (*quruvchilar*), narsa — **Nimalar?** (*yulduzlar*).",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "bittadan ortiq shaxs nomini bildirgan so‘zlar Kimlar?"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "7cd182232c970a7e8fecdae8a6a86db7fbd14e5048dca4b1be38ecc754789999"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "-lar qo‘shimchasi",
+          "body": "**-lar** — ko‘plik qo‘shimchasi: *qalam — qalamlar*, *bino — binolar*, *daraxt — daraxtlar*.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "qalam - qalamlar, bino - binolar"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "8c9ab89d64950f35b0ce9440038e7ee6f7bd7f3c8fe15a3e583068726a9a44af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "So‘roq berish",
+          "problem": "«quruvchilar» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "steps": [
+            "Quruvchi — shaxs.",
+            "-lar — bittadan ortiq."
+          ],
+          "answer": "Kimlar?",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "bittadan ortiq shaxs nomini bildirgan so‘zlar Kimlar?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "7cd182232c970a7e8fecdae8a6a86db7fbd14e5048dca4b1be38ecc754789999"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p2-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«o‘qituvchi» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nima?"
+            },
+            {
+              "id": "o2",
+              "label": "Kim?"
+            },
+            {
+              "id": "o3",
+              "label": "Qanday?"
+            },
+            {
+              "id": "o4",
+              "label": "Nechta?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shaxs — Kim?",
+            "incorrect": "Yana bir bor qarang: Shaxs — Kim?"
+          },
+          "solution": [
+            "Shaxs — Kim?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Shaxs nomini bildirgan so‘zlar Kim?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "16e30bbe95472fa9d844cab1a33b755d2e88d4ab5ecec787161dd0efbd7a00ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«qalam» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nima?"
+            },
+            {
+              "id": "o2",
+              "label": "Kim?"
+            },
+            {
+              "id": "o3",
+              "label": "Kimlar?"
+            },
+            {
+              "id": "o4",
+              "label": "Nima qildi?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Narsa — Nima?",
+            "incorrect": "Yana bir bor qarang: Narsa — Nima?"
+          },
+          "solution": [
+            "Narsa — Nima?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Shaxs nomini bildirgan so‘zlar Kim?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "16e30bbe95472fa9d844cab1a33b755d2e88d4ab5ecec787161dd0efbd7a00ac"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«yulduzlar» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kimlar?"
+            },
+            {
+              "id": "o2",
+              "label": "Kim?"
+            },
+            {
+              "id": "o3",
+              "label": "Nima?"
+            },
+            {
+              "id": "o4",
+              "label": "Nimalar?"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘p narsa — Nimalar?",
+            "incorrect": "Yana bir bor qarang: Ko‘p narsa — Nimalar?"
+          },
+          "solution": [
+            "Ko‘p narsa — Nimalar?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "bittadan ortiq shaxs nomini bildirgan so‘zlar Kimlar?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "7cd182232c970a7e8fecdae8a6a86db7fbd14e5048dca4b1be38ecc754789999"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«bolalar» so‘zi qaysi so‘roqqa javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nimalar?"
+            },
+            {
+              "id": "o2",
+              "label": "Kim?"
+            },
+            {
+              "id": "o3",
+              "label": "Kimlar?"
+            },
+            {
+              "id": "o4",
+              "label": "Qanday?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘p shaxs — Kimlar?",
+            "incorrect": "Yana bir bor qarang: Ko‘p shaxs — Kimlar?"
+          },
+          "solution": [
+            "Ko‘p shaxs — Kimlar?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "bittadan ortiq shaxs nomini bildirgan so‘zlar Kimlar?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "7cd182232c970a7e8fecdae8a6a86db7fbd14e5048dca4b1be38ecc754789999"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-01-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "-lar qo‘shimchasi qanday ma’no beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "birlik"
+            },
+            {
+              "id": "o2",
+              "label": "belgi"
+            },
+            {
+              "id": "o3",
+              "label": "ko‘plik"
+            },
+            {
+              "id": "o4",
+              "label": "harakat"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘plik.",
+            "incorrect": "Yana bir bor qarang: Ko‘plik."
+          },
+          "solution": [
+            "Ko‘plik."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "-lar qo‘shimcha hisoblanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "8c9ab89d64950f35b0ce9440038e7ee6f7bd7f3c8fe15a3e583068726a9a44af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-01-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«daraxt» so‘zining ko‘pligi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "daraxtta"
+            },
+            {
+              "id": "o2",
+              "label": "daraxtlar"
+            },
+            {
+              "id": "o3",
+              "label": "daraxtchi"
+            },
+            {
+              "id": "o4",
+              "label": "daraxtli"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -lar qo‘shiladi.",
+            "incorrect": "Yana bir bor qarang: -lar qo‘shiladi."
+          },
+          "solution": [
+            "-lar qo‘shiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "qalam - qalamlar, bino - binolar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "8c9ab89d64950f35b0ce9440038e7ee6f7bd7f3c8fe15a3e583068726a9a44af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p2",
+          "file_name": "1-sinf-ona-tili-2-qism.pdf",
+          "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+          "pdf_pages": [
+            6,
+            10,
+            14
+          ],
+          "page_text_sha256": [
+            "16e30bbe95472fa9d844cab1a33b755d2e88d4ab5ecec787161dd0efbd7a00ac",
+            "8c9ab89d64950f35b0ce9440038e7ee6f7bd7f3c8fe15a3e583068726a9a44af",
+            "7cd182232c970a7e8fecdae8a6a86db7fbd14e5048dca4b1be38ecc754789999"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-1-p2-02-r1",
+      "sequence": 2,
+      "title": "Bosh harf bilan yoziladigan so‘zlar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ism va familiya",
+          "body": "Kishilarning **ism va familiyalari** doim **bosh harf** bilan yoziladi. Qizlar familiyasi **-ova, -yeva**, o‘g‘il bolalarniki **-ov, -yev** bilan tugaydi: *Qodirova, Aliyeva, Qodirov, Aliyev*.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Kishilarga atab qo‘yilgan ism va familiyalar har doim bosh harf bilan yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "3462c8eca7c1638638b1f1406c69bd7253d1010215bd11290fd52f7eeb89a0af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Joy nomlari",
+          "body": "**Ko‘cha, qishloq, shahar, mamlakat, daryo, ko‘l, dengiz, tog‘** nomlari gapning qayerida bo‘lmasin **bosh harf** bilan yoziladi: *Toshkent, Chirchiq daryosi*.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "orol nomlari har doim gap boshida, o‘rtasida va oxirida bosh harf bilan yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "f7776e1e64f4aa3687837b5d4701ac9a69acf4d6d37ee2a75051f4f2c79f06e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hayvon laqabi",
+          "body": "Hayvonga qo‘yilgan **laqab** bosh harf bilan: *Malla*. Hayvon nomi esa **kichik** harf bilan: *mushuk*.",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Hayvon nomi kichik harf bilan yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "9d14f9712545f17b394f71a8f18a6cf6693edcc61f675ee5cb728ae1d70aca55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qo‘shnilarimiz",
+          "body": "O‘zbekiston **beshta** davlat bilan chegaradosh: *Qozog‘iston, Qirg‘iziston, Tojikiston, Turkmaniston, Afg‘oniston*.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Qozog‘iston, Qirg‘iziston, Tojikiston, Turkmaniston, Afg‘oniston"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "ff1c92c12447d4fc614f0000a9c637e4972f5c845c656c342429a87908f7b523"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bosh harfni qo‘yish",
+          "problem": "«mushugimning ismi malla» — qaysi so‘z bosh harf bilan yoziladi?",
+          "steps": [
+            "mushuk — hayvon nomi, kichik harf.",
+            "Malla — laqab."
+          ],
+          "answer": "Malla",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "hayvon nomi - mushuk, laqabi - Malla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "9d14f9712545f17b394f71a8f18a6cf6693edcc61f675ee5cb728ae1d70aca55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p2-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Kishining ismi qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kichik harf bilan"
+            },
+            {
+              "id": "o2",
+              "label": "faqat gap boshida bosh harf bilan"
+            },
+            {
+              "id": "o3",
+              "label": "qo‘shtirnoqda"
+            },
+            {
+              "id": "o4",
+              "label": "bosh harf bilan"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har doim bosh harf.",
+            "incorrect": "Yana bir bor qarang: Har doim bosh harf."
+          },
+          "solution": [
+            "Har doim bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Kishilarga atab qo‘yilgan ism va familiyalar har doim bosh harf bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "3462c8eca7c1638638b1f1406c69bd7253d1010215bd11290fd52f7eeb89a0af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-02-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi familiya qiz bolaniki?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Aliyev"
+            },
+            {
+              "id": "o2",
+              "label": "Qodirov"
+            },
+            {
+              "id": "o3",
+              "label": "Aliyeva"
+            },
+            {
+              "id": "o4",
+              "label": "Karimov"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -yeva, -ova — qizlar.",
+            "incorrect": "Yana bir bor qarang: -yeva, -ova — qizlar."
+          },
+          "solution": [
+            "-yeva, -ova — qizlar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Qodirova, Aliyeva, Qodirov, Aliyev"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-02-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi familiya o‘g‘il bolaniki?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qodirova"
+            },
+            {
+              "id": "o2",
+              "label": "Aliyeva"
+            },
+            {
+              "id": "o3",
+              "label": "Karimova"
+            },
+            {
+              "id": "o4",
+              "label": "Qodirov"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -ov, -yev — o‘g‘il bolalar.",
+            "incorrect": "Yana bir bor qarang: -ov, -yev — o‘g‘il bolalar."
+          },
+          "solution": [
+            "-ov, -yev — o‘g‘il bolalar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "o‘g‘il bolalar familiyasi -yev, -ov bilan yakunlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-02-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Biz Toshkentda yashaymiz."
+            },
+            {
+              "id": "o2",
+              "label": "Biz toshkentda yashaymiz."
+            },
+            {
+              "id": "o3",
+              "label": "biz Toshkentda yashaymiz."
+            },
+            {
+              "id": "o4",
+              "label": "Biz toshkentda Yashaymiz."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shahar nomi — bosh harf.",
+            "incorrect": "Yana bir bor qarang: Shahar nomi — bosh harf."
+          },
+          "solution": [
+            "Shahar nomi — bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "orol nomlari har doim gap boshida, o‘rtasida va oxirida bosh harf bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "f7776e1e64f4aa3687837b5d4701ac9a69acf4d6d37ee2a75051f4f2c79f06e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z bosh harf bilan yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "mushuk"
+            },
+            {
+              "id": "o2",
+              "label": "it"
+            },
+            {
+              "id": "o3",
+              "label": "Malla (mushukning laqabi)"
+            },
+            {
+              "id": "o4",
+              "label": "sigir"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Laqab — bosh harf.",
+            "incorrect": "Yana bir bor qarang: Laqab — bosh harf."
+          },
+          "solution": [
+            "Laqab — bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Hayvon nomi kichik harf bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "9d14f9712545f17b394f71a8f18a6cf6693edcc61f675ee5cb728ae1d70aca55"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-02-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "O‘zbekiston nechta davlat bilan chegaradosh?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uchta"
+            },
+            {
+              "id": "o2",
+              "label": "beshta"
+            },
+            {
+              "id": "o3",
+              "label": "ikkita"
+            },
+            {
+              "id": "o4",
+              "label": "o‘nta"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Beshta.",
+            "incorrect": "Yana bir bor qarang: Beshta."
+          },
+          "solution": [
+            "Beshta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "beshta davlat bilan chegaradosh"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "ff1c92c12447d4fc614f0000a9c637e4972f5c845c656c342429a87908f7b523"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-02-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi biri O‘zbekiston bilan chegaradosh davlat?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tojikiston"
+            },
+            {
+              "id": "o2",
+              "label": "Turkiya"
+            },
+            {
+              "id": "o3",
+              "label": "Xitoy"
+            },
+            {
+              "id": "o4",
+              "label": "Rossiya"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tojikiston.",
+            "incorrect": "Yana bir bor qarang: Tojikiston."
+          },
+          "solution": [
+            "Tojikiston."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "Qozog‘iston, Qirg‘iziston, Tojikiston, Turkmaniston, Afg‘oniston"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "ff1c92c12447d4fc614f0000a9c637e4972f5c845c656c342429a87908f7b523"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p2",
+          "file_name": "1-sinf-ona-tili-2-qism.pdf",
+          "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+          "pdf_pages": [
+            29,
+            32,
+            34,
+            38,
+            40
+          ],
+          "page_text_sha256": [
+            "3462c8eca7c1638638b1f1406c69bd7253d1010215bd11290fd52f7eeb89a0af",
+            "836fa1c4ce93bbe2bfc66f997375bc30b1922166e1af2d514d5e68fedbe0761f",
+            "f7776e1e64f4aa3687837b5d4701ac9a69acf4d6d37ee2a75051f4f2c79f06e4",
+            "ff1c92c12447d4fc614f0000a9c637e4972f5c845c656c342429a87908f7b523",
+            "9d14f9712545f17b394f71a8f18a6cf6693edcc61f675ee5cb728ae1d70aca55"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

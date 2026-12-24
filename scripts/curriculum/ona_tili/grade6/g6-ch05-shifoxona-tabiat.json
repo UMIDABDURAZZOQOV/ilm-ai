@@ -1,0 +1,2427 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 6,
+  "book_id": "ona-uz-g6-p1",
+  "chapter": {
+    "id": "ona-6-p1-ch05",
+    "order": 5,
+    "title": "Shifoxona va tabiat haqidagi matnlar"
+  },
+  "lessons": [
+    {
+      "key": "ona-6-p1-15-r1",
+      "sequence": 15,
+      "title": "Shifoxona atamalari va diagramma",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Atama va suhbat",
+          "body": "Pediatr bolalar shifokoridir. Suhbatda murojaatni salomlashishdan boshlab, savolga aniq va muloyim javob bering.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "bolalar shifokori"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Diagrammani o‘qing",
+          "body": "Diagramma izohi ustunlar nimani bildirishini aytadi: ko‘k — qon aylanishi, to‘q sariq — nafas olish, kulrang — ovqat hazm qilish kasalliklari. Toshkent, Jizzax va Sirdaryo guruhida ustunlar mos ravishda 40%, 40%, 50%. Ikki gapda qiyoslang.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Quyidagi diagrammada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Teng ustunlar",
+          "problem": "40%, 40%, 50% qatorida nimani kuzatamiz?",
+          "steps": [
+            "Avval teng qiymatlarni ajrating.",
+            "Uchinchisini ular bilan solishtiring."
+          ],
+          "answer": "Ko‘k va to‘q sariq teng. Kulrang ulardan 10 foiz bandi yuqori.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "grafik ko‘rinishdagi axborotlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "2122dd93f03733cf4fb363ed8a098021e0456fabbbbd961a6425758dfd7095a7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-6-p1-15-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Bolalar shifokori qanday ataladi?",
+          "answer": {
+            "type": "text",
+            "value": "pediatr"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Atama bolalar shifokorini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Atama bolalar shifokorini bildiradi."
+          },
+          "solution": [
+            "Atama bolalar shifokorini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "bolalar shifokori"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-15-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Suhbatga mos muloyim savol qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Sizni nima bezovta qilyapti?"
+            },
+            {
+              "id": "o2",
+              "label": "Nega jim turibsan?"
+            },
+            {
+              "id": "o3",
+              "label": "Tez gapir!"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sizlab berilgan savol hurmat ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Sizlab berilgan savol hurmat ifodalaydi."
+          },
+          "solution": [
+            "Sizlab berilgan savol hurmat ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "bolalar shifokori"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-15-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Berilgan uchlikda eng baland ustun qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kulrang"
+            },
+            {
+              "id": "o2",
+              "label": "Ko‘k"
+            },
+            {
+              "id": "o3",
+              "label": "To‘q sariq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! 50 soni 40 dan katta.",
+            "incorrect": "Yana bir bor qarang: 50 soni 40 dan katta."
+          },
+          "solution": [
+            "50 soni 40 dan katta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Quyidagi diagrammada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-15-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Diagramma izohi: ko‘k — qon aylanishi, to‘q sariq — nafas olish. To‘q sariq ustun qaysi guruhga tegishli?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nafas olish"
+            },
+            {
+              "id": "o2",
+              "label": "Qon aylanishi"
+            },
+            {
+              "id": "o3",
+              "label": "Ovqat hazm qilish"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Diagramma izohida ranglar guruhlarga biriktirilgan.",
+            "incorrect": "Yana bir bor qarang: Diagramma izohida ranglar guruhlarga biriktirilgan."
+          },
+          "solution": [
+            "Diagramma izohida ranglar guruhlarga biriktirilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Quyidagi diagrammada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-15-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Ko‘k ustun qiymatini foiz belgisi bilan yozing.",
+          "answer": {
+            "type": "text",
+            "value": "40%"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi qiymat 40 foiz.",
+            "incorrect": "Yana bir bor qarang: Birinchi qiymat 40 foiz."
+          },
+          "solution": [
+            "Birinchi qiymat 40 foiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Quyidagi diagrammada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g6-p1",
+          "file_name": "6-sinf-ona-tili-2.pdf",
+          "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+          "pdf_pages": [
+            25,
+            26
+          ],
+          "page_text_sha256": [
+            "2122dd93f03733cf4fb363ed8a098021e0456fabbbbd961a6425758dfd7095a7",
+            "38d2d974179c055a90b7a40bdccce2aa03f048d21f01c4a0792dfeb67fa46ac8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-6-p1-16-r1",
+      "sequence": 16,
+      "title": "“Amir” hikoyati va ko‘chma ma’no",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Qiyos",
+          "body": "Hikoyatda amir xalqni boshqaradi, tabib esa bemorga yo‘l ko‘rsatadi. “Tan amiri” birikmasida amir so‘zi ko‘chma ma’noda ishlatilgan.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "tabib tan amiridir"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "d5576479cea29c06d2593337c42e29b919ddad004ffe0ec76c149355246a198b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yozma munosabat",
+          "body": "Dangasalikni ko‘chma ma’noda “kasallik” deb olib, uni yengish haqida kichik matn yozing. Sherigingiz tavsiyasining foydali tomonini sabab bilan tushuntiring.",
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "dangasalik, yolg‘onchilik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "4e56495c082066cdafcdfe24eb99631dc4cbfdd14ea2d7fe352f64f6738a9a0f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Murojaatni ajrating",
+          "problem": "“Do‘stim ishni bugun boshla”ni tahrirlang.",
+          "steps": [
+            "So‘z kimga qaratilganini toping.",
+            "Boshdagi undalmadan keyin vergul qo‘ying."
+          ],
+          "answer": "Do‘stim, ishni bugun boshla.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Undalma so‘zlovchining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "c5310b6ab4b894dd028678a2c86146358979c809df7050ae8458df1fd5e55943"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-6-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "“Tan amiri” bilan kim nazarda tutilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bog‘bon"
+            },
+            {
+              "id": "o2",
+              "label": "Shoir"
+            },
+            {
+              "id": "o3",
+              "label": "Tabib"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ibn Sino tabib vazifasini amir ishiga qiyoslaydi.",
+            "incorrect": "Yana bir bor qarang: Ibn Sino tabib vazifasini amir ishiga qiyoslaydi."
+          },
+          "solution": [
+            "Ibn Sino tabib vazifasini amir ishiga qiyoslaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "tabib tan amiridir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "d5576479cea29c06d2593337c42e29b919ddad004ffe0ec76c149355246a198b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "“Ranjimoq”ning ma’nodoshi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Quvonmoq"
+            },
+            {
+              "id": "o2",
+              "label": "Dam olmoq"
+            },
+            {
+              "id": "o3",
+              "label": "Xafa bo‘lmoq"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ranjish ko‘ngil og‘rishini anglatadi.",
+            "incorrect": "Yana bir bor qarang: Ranjish ko‘ngil og‘rishini anglatadi."
+          },
+          "solution": [
+            "Ranjish ko‘ngil og‘rishini anglatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "kasal ranjimoq sog‘aymoq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "ade50ca40787a1285791463f13a0f150e03cb8383aa8db9bae5c2ddf0b2b3c18"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-16-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "“Kasal”ning ma’nodoshini belgilang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tabib"
+            },
+            {
+              "id": "o2",
+              "label": "Amir"
+            },
+            {
+              "id": "o3",
+              "label": "Bemor"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bemor va kasal holatni bir xil bildirishi mumkin.",
+            "incorrect": "Yana bir bor qarang: Bemor va kasal holatni bir xil bildirishi mumkin."
+          },
+          "solution": [
+            "Bemor va kasal holatni bir xil bildirishi mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "kasal ranjimoq sog‘aymoq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "ade50ca40787a1285791463f13a0f150e03cb8383aa8db9bae5c2ddf0b2b3c18"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "“Bolalar, navbatni saqlang”dagi undalmani yozing.",
+          "answer": {
+            "type": "text",
+            "value": "bolalar"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘z bolalarga qaratilgan.",
+            "incorrect": "Yana bir bor qarang: So‘z bolalarga qaratilgan."
+          },
+          "solution": [
+            "So‘z bolalarga qaratilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Undalma so‘zlovchining"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "c5310b6ab4b894dd028678a2c86146358979c809df7050ae8458df1fd5e55943"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Dangasalik haqida qaysi gap tavsiya beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Avval bir kichik vazifani bajaring."
+            },
+            {
+              "id": "o2",
+              "label": "Kun tugadi."
+            },
+            {
+              "id": "o3",
+              "label": "Daftar ochiq edi."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gapda bajarish mumkin bo‘lgan ish taklif etilgan.",
+            "incorrect": "Yana bir bor qarang: Gapda bajarish mumkin bo‘lgan ish taklif etilgan."
+          },
+          "solution": [
+            "Gapda bajarish mumkin bo‘lgan ish taklif etilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "dangasalik, yolg‘onchilik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "4e56495c082066cdafcdfe24eb99631dc4cbfdd14ea2d7fe352f64f6738a9a0f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g6-p1",
+          "file_name": "6-sinf-ona-tili-2.pdf",
+          "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+          "pdf_pages": [
+            27,
+            29,
+            31,
+            32
+          ],
+          "page_text_sha256": [
+            "d5576479cea29c06d2593337c42e29b919ddad004ffe0ec76c149355246a198b",
+            "ade50ca40787a1285791463f13a0f150e03cb8383aa8db9bae5c2ddf0b2b3c18",
+            "c5310b6ab4b894dd028678a2c86146358979c809df7050ae8458df1fd5e55943",
+            "4e56495c082066cdafcdfe24eb99631dc4cbfdd14ea2d7fe352f64f6738a9a0f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-6-p1-17-r1",
+      "sequence": 17,
+      "title": "Iqlim matnida atama va ishora",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ishora nimaga qaratilgan?",
+          "body": "Bu, shu, o‘sha kabi so‘zlar shaxs, narsa yoki avvalgi fikrni ko‘rsatadi. “Havo isidi. Bu holat kuzatildi”da bu so‘zi oldingi xabarga ishora qiladi.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "ko‘rsatish olmoshlari"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "bad11e3af2c40827aa8c223b2da4945c39096ca807fef0dd3c2c00f0d11e8260"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Atamalar daftari",
+          "body": "Ixtilof kelishmovchilikni, migratsiya aholining ko‘chishini bildiradi. Har biri bilan gap tuzing. Keyingi gapda oldingi fikrga “shu” bilan ishora qiling.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "ziddiyat, kelishmovchilik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "bc3ad77f26716578bc91cebd6138b1bc767dd2ec4260d5436c15ed08661afda5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Fikrni kuzating",
+          "problem": "“Bir nazariya ilgari surildi. Olimlar bu nazariyani tekshirdi.” Takrorni kamaytiring.",
+          "steps": [
+            "Nazariya avval tilga olingan.",
+            "Ikkinchi gapda uni olmosh bilan almashtiring."
+          ],
+          "answer": "Olimlar buni tekshirdi.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "bu nazariyaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "dfe38e19004065320026d21dcfa20eaacd71fea6dbd36c160455f09a7ebaec1b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-6-p1-17-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ko‘rsatish olmoshini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "o‘sha"
+            },
+            {
+              "id": "o2",
+              "label": "kim"
+            },
+            {
+              "id": "o3",
+              "label": "men"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘sha ma’lum narsa yoki fikrga ishora qiladi.",
+            "incorrect": "Yana bir bor qarang: O‘sha ma’lum narsa yoki fikrga ishora qiladi."
+          },
+          "solution": [
+            "O‘sha ma’lum narsa yoki fikrga ishora qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "ko‘rsatish olmoshlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "bad11e3af2c40827aa8c223b2da4945c39096ca807fef0dd3c2c00f0d11e8260"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-17-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ixtilofning ma’nodoshi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Hamkorlik"
+            },
+            {
+              "id": "o2",
+              "label": "Osudalik"
+            },
+            {
+              "id": "o3",
+              "label": "Ziddiyat"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ixtilof kelishmovchilikdir.",
+            "incorrect": "Yana bir bor qarang: Ixtilof kelishmovchilikdir."
+          },
+          "solution": [
+            "Ixtilof kelishmovchilikdir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "ziddiyat, kelishmovchilik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "bc3ad77f26716578bc91cebd6138b1bc767dd2ec4260d5436c15ed08661afda5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-17-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Aholi ko‘chishini ifodalovchi atamani yozing.",
+          "answer": {
+            "type": "text",
+            "value": "migratsiya"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Matnda ko‘chish jarayoni shunday nomlangan.",
+            "incorrect": "Yana bir bor qarang: Matnda ko‘chish jarayoni shunday nomlangan."
+          },
+          "solution": [
+            "Matnda ko‘chish jarayoni shunday nomlangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "ziddiyat, kelishmovchilik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "bc3ad77f26716578bc91cebd6138b1bc767dd2ec4260d5436c15ed08661afda5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-17-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "“Nam havo”dagi sifatni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "nam"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday havo degan so‘roqqa javob.",
+            "incorrect": "Yana bir bor qarang: Qanday havo degan so‘roqqa javob."
+          },
+          "solution": [
+            "Qanday havo degan so‘roqqa javob."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "zaharli gaz nam havo"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "27b7fa5b12fb647d40a7869ce807d67ad7698034a91dbe3800388ee311476ddb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-17-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "“Bu nazariya”da bu qanday vazifada?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Son bildiradi."
+            },
+            {
+              "id": "o2",
+              "label": "Harakat bildiradi."
+            },
+            {
+              "id": "o3",
+              "label": "Oldingi fikrni ko‘rsatadi."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olmosh ilgari aytilgan nazariyaga ishora qilmoqda.",
+            "incorrect": "Yana bir bor qarang: Olmosh ilgari aytilgan nazariyaga ishora qilmoqda."
+          },
+          "solution": [
+            "Olmosh ilgari aytilgan nazariyaga ishora qilmoqda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "bu nazariyaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "dfe38e19004065320026d21dcfa20eaacd71fea6dbd36c160455f09a7ebaec1b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g6-p1",
+          "file_name": "6-sinf-ona-tili-2.pdf",
+          "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+          "pdf_pages": [
+            33,
+            34,
+            35,
+            37
+          ],
+          "page_text_sha256": [
+            "bad11e3af2c40827aa8c223b2da4945c39096ca807fef0dd3c2c00f0d11e8260",
+            "27b7fa5b12fb647d40a7869ce807d67ad7698034a91dbe3800388ee311476ddb",
+            "dfe38e19004065320026d21dcfa20eaacd71fea6dbd36c160455f09a7ebaec1b",
+            "bc3ad77f26716578bc91cebd6138b1bc767dd2ec4260d5436c15ed08661afda5"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-6-p1-18-r1",
+      "sequence": 18,
+      "title": "Sabab va oqibatdan axborot matniga",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Sifat darajalari",
+          "body": "Yashil oddiy, yashilroq qiyosiy, yam-yashil orttirma, yashiltob ozaytirma darajadir. Belgi kuchiga qarab shakl tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "sifatlarni 4 xil daraja"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2344da429715cea9198f5bab2dd72b12ebcbf4ed1871e4fd573a3559bb4f0ba0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Juftlikda taqdimot",
+          "body": "«Suv isrof qilinsa, suv tanqisligi kuchayadi» fikrini sabab va oqibatga ajrating. Bir tavsiya yozib, sherigingiz bilan navbatma-navbat taqdim eting. Orol dengizi nomi imlosini tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Tavsiyalaringizni og‘zaki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2344da429715cea9198f5bab2dd72b12ebcbf4ed1871e4fd573a3559bb4f0ba0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Axborot yozish",
+          "problem": "“Tuproq namligi kamaydi. Qurg‘oqchilik xavfi ortdi”ni bog‘lang.",
+          "steps": [
+            "Birinchi hodisa sabab ekanini ko‘rsating.",
+            "Ikkinchisini oqibat sifatida yozing."
+          ],
+          "answer": "Tuproq namligi kamaygani uchun qurg‘oqchilik xavfi ortdi.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "SABABLAR OQIBATLAR"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "9c289da47e59acc3f940dad06ec7882ffe3500aa6fef17c5bd7cdd7a020907de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-6-p1-18-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qiyosiy darajani toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "past"
+            },
+            {
+              "id": "o2",
+              "label": "pastroq"
+            },
+            {
+              "id": "o3",
+              "label": "eng past"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -roq qiyoslashni bildiradi.",
+            "incorrect": "Yana bir bor qarang: -roq qiyoslashni bildiradi."
+          },
+          "solution": [
+            "-roq qiyoslashni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "sifatlarni 4 xil daraja"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2344da429715cea9198f5bab2dd72b12ebcbf4ed1871e4fd573a3559bb4f0ba0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-18-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ozaytirma darajani tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yam-yashil"
+            },
+            {
+              "id": "o2",
+              "label": "yashilroq"
+            },
+            {
+              "id": "o3",
+              "label": "yashiltob"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yashiltob biroz yashil tusni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Yashiltob biroz yashil tusni bildiradi."
+          },
+          "solution": [
+            "Yashiltob biroz yashil tusni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "sifatlarni 4 xil daraja"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2344da429715cea9198f5bab2dd72b12ebcbf4ed1871e4fd573a3559bb4f0ba0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-18-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "“Namlik kamaygani uchun xavf ortdi”da oqibat qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Xavf ortdi."
+            },
+            {
+              "id": "o2",
+              "label": "Namlik kamaydi."
+            },
+            {
+              "id": "o3",
+              "label": "Yomg‘ir yog‘di."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oqibat sababdan keyingi natijadir.",
+            "incorrect": "Yana bir bor qarang: Oqibat sababdan keyingi natijadir."
+          },
+          "solution": [
+            "Oqibat sababdan keyingi natijadir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "SABABLAR OQIBATLAR"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "9c289da47e59acc3f940dad06ec7882ffe3500aa6fef17c5bd7cdd7a020907de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-18-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Geografik nom qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "orol dengizi"
+            },
+            {
+              "id": "o2",
+              "label": "Orol dengizi"
+            },
+            {
+              "id": "o3",
+              "label": "Orol Dengizi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Atoqli qism bosh harf bilan yoziladi.",
+            "incorrect": "Yana bir bor qarang: Atoqli qism bosh harf bilan yoziladi."
+          },
+          "solution": [
+            "Atoqli qism bosh harf bilan yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Tavsiyalaringizni og‘zaki"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2344da429715cea9198f5bab2dd72b12ebcbf4ed1871e4fd573a3559bb4f0ba0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-18-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "“Yam-yashil” qaysi daraja?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Oddiy"
+            },
+            {
+              "id": "o2",
+              "label": "Orttirma"
+            },
+            {
+              "id": "o3",
+              "label": "Ozaytirma"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Belgining kuchli ekani ta’kidlangan.",
+            "incorrect": "Yana bir bor qarang: Belgining kuchli ekani ta’kidlangan."
+          },
+          "solution": [
+            "Belgining kuchli ekani ta’kidlangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "sifatlarni 4 xil daraja"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "2344da429715cea9198f5bab2dd72b12ebcbf4ed1871e4fd573a3559bb4f0ba0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g6-p1",
+          "file_name": "6-sinf-ona-tili-2.pdf",
+          "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+          "pdf_pages": [
+            38,
+            39
+          ],
+          "page_text_sha256": [
+            "9c289da47e59acc3f940dad06ec7882ffe3500aa6fef17c5bd7cdd7a020907de",
+            "2344da429715cea9198f5bab2dd72b12ebcbf4ed1871e4fd573a3559bb4f0ba0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-6-p1-19-r1",
+      "sequence": 19,
+      "title": "Resikling haqidagi maqola va fe’l shakllari",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Atamani tanitish",
+          "body": "Resikling maishiy chiqindilarni qayta ishlashdir. Maqola kirishida muammoni, asosiy qismida Xosening ekologik tashabbusi kabi misolni, yakunda xulosani bering.",
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "maishiy chiqindilarni qayta"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "c270d45c7e68a4126eada31f49959363fe045060ed378c03cddfecd657d18d34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Harakat va bajaruvchi",
+          "body": "“Men saraladim” o‘tgan zamon, birinchi shaxs birlik. “Biz saralayapmiz” hozirgi zamon, birinchi shaxs ko‘plik. O‘z loyihangiz haqida uch zamonda yozing.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "shaxs-son shakllari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "0b76ddde3f56af2e61d9fa025b1031cd82a147ae5e9250a43199f7c66ca9609e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sarlavhadan rejaga",
+          "problem": "“Qog‘ozning ikkinchi hayoti” maqolasini rejalang.",
+          "steps": [
+            "Avval ishlatilgan qog‘oz muammosini ayting.",
+            "Keyin jarayon va natijani ko‘rsating."
+          ],
+          "answer": "Chiqindi qog‘oz, uni qayta ishlash, yangi mahsulot.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "sarlavhalardan birini tanlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "cd2733f95d2b4a42d9670e13bfd1bdbe074fa4d436dd1c279011b0dcc81389d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-6-p1-19-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Maishiy chiqindilarni qayta ishlash atamasi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Resikling"
+            },
+            {
+              "id": "o2",
+              "label": "Migratsiya"
+            },
+            {
+              "id": "o3",
+              "label": "Intervyu"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Resikling qayta ishlash jarayonidir.",
+            "incorrect": "Yana bir bor qarang: Resikling qayta ishlash jarayonidir."
+          },
+          "solution": [
+            "Resikling qayta ishlash jarayonidir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "maishiy chiqindilarni qayta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "c270d45c7e68a4126eada31f49959363fe045060ed378c03cddfecd657d18d34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-19-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "“Biz gapirdik”dagi fe’l qaysi shaxsda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ikkinchi shaxs birlik"
+            },
+            {
+              "id": "o2",
+              "label": "Birinchi shaxs ko‘plik"
+            },
+            {
+              "id": "o3",
+              "label": "Uchinchi shaxs birlik"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Biz so‘zlovchi va boshqalarni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Biz so‘zlovchi va boshqalarni bildiradi."
+          },
+          "solution": [
+            "Biz so‘zlovchi va boshqalarni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "shaxs-son shakllari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "0b76ddde3f56af2e61d9fa025b1031cd82a147ae5e9250a43199f7c66ca9609e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-19-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "“Saralayapmiz” qaysi zamonda?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O‘tgan"
+            },
+            {
+              "id": "o2",
+              "label": "Hozirgi"
+            },
+            {
+              "id": "o3",
+              "label": "Kelasi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ish hozir davom etmoqda.",
+            "incorrect": "Yana bir bor qarang: Ish hozir davom etmoqda."
+          },
+          "solution": [
+            "Ish hozir davom etmoqda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "shaxs-son shakllari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "0b76ddde3f56af2e61d9fa025b1031cd82a147ae5e9250a43199f7c66ca9609e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-19-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "“Men o‘rgatdim”ni biz bilan ayting. Faqat fe’lni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "o‘rgatdik"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi shaxs ko‘plikda -k keladi.",
+            "incorrect": "Yana bir bor qarang: Birinchi shaxs ko‘plikda -k keladi."
+          },
+          "solution": [
+            "Birinchi shaxs ko‘plikda -k keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "shaxs-son shakllari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "0b76ddde3f56af2e61d9fa025b1031cd82a147ae5e9250a43199f7c66ca9609e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-19-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Maqola asosiy qismiga nima mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Faqat muallif ismi"
+            },
+            {
+              "id": "o2",
+              "label": "Faqat sarlavha"
+            },
+            {
+              "id": "o3",
+              "label": "Muammoni ochuvchi misol"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Misol mavzuni rivojlantiradi.",
+            "incorrect": "Yana bir bor qarang: Misol mavzuni rivojlantiradi."
+          },
+          "solution": [
+            "Misol mavzuni rivojlantiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "sarlavhalardan birini tanlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "cd2733f95d2b4a42d9670e13bfd1bdbe074fa4d436dd1c279011b0dcc81389d3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g6-p1",
+          "file_name": "6-sinf-ona-tili-2.pdf",
+          "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+          "pdf_pages": [
+            41,
+            42,
+            44
+          ],
+          "page_text_sha256": [
+            "c270d45c7e68a4126eada31f49959363fe045060ed378c03cddfecd657d18d34",
+            "cd2733f95d2b4a42d9670e13bfd1bdbe074fa4d436dd1c279011b0dcc81389d3",
+            "0b76ddde3f56af2e61d9fa025b1031cd82a147ae5e9250a43199f7c66ca9609e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-6-p1-20-r1",
+      "sequence": 20,
+      "title": "Qog‘ozdan mahsulotgacha loyiha rejasi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ketma-ketlik",
+          "body": "Jarayonni tushuntirishda avval, shundan so‘ng, nihoyat birliklarini ishlating. Matnda qog‘oz tozalanadi, aralashma filtrlanadi va yangi mahsulot olinadi.",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "elak orqali filtrlanadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "68b0fd2680a9594fe278fe5de9f2ada50d6c03d63fc3996d53d67a3d621ef38c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Loyiha taqdimoti",
+          "body": "Sinfda qog‘ozni alohida yig‘ish rejasini tuzing. Maqsad, zarur buyumlar, xarajat, ish tartibi va kutilgan foydani ajrating. Sherigingizga bir taklif bering.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Zarur resurslar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "6f1beea9de6156f8cd76ae96f09d579dda0c9ce1fded6e3ef571fc3f59a3aa1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kichik g‘oyani asoslash",
+          "problem": "Bitta quti qanday foyda beradi?",
+          "steps": [
+            "Keraksiz qog‘ozni boshqa chiqindidan ajrating.",
+            "Natijani ayting."
+          ],
+          "answer": "Belgilangan quti qog‘ozni qayta ishlash uchun alohida yig‘ishga yordam beradi.",
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "kichik g‘oyalari bilan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c2c199cd8a3115bb0be8a93d6092f7596171020b261c15839346a8521b20f797"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-6-p1-20-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Matnda aralashma nimadan o‘tkaziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Daftardan"
+            },
+            {
+              "id": "o2",
+              "label": "Qalamdan"
+            },
+            {
+              "id": "o3",
+              "label": "Elakdan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Elak orqali filtrlash tilga olingan.",
+            "incorrect": "Yana bir bor qarang: Elak orqali filtrlash tilga olingan."
+          },
+          "solution": [
+            "Elak orqali filtrlash tilga olingan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "elak orqali filtrlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "68b0fd2680a9594fe278fe5de9f2ada50d6c03d63fc3996d53d67a3d621ef38c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-20-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qayta ishlangan qog‘ozdan nima olinadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Shisha"
+            },
+            {
+              "id": "o2",
+              "label": "Temir"
+            },
+            {
+              "id": "o3",
+              "label": "Karton"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Karton ro‘yxatdagi mahsulotlardan biri.",
+            "incorrect": "Yana bir bor qarang: Karton ro‘yxatdagi mahsulotlardan biri."
+          },
+          "solution": [
+            "Karton ro‘yxatdagi mahsulotlardan biri."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "elak orqali filtrlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "68b0fd2680a9594fe278fe5de9f2ada50d6c03d63fc3996d53d67a3d621ef38c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-20-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qog‘oz yig‘ish qutisi rejaning qaysi bandiga kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Zarur resurslar"
+            },
+            {
+              "id": "o2",
+              "label": "Xulosa"
+            },
+            {
+              "id": "o3",
+              "label": "Maqol"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Quti ish uchun kerakli buyum.",
+            "incorrect": "Yana bir bor qarang: Quti ish uchun kerakli buyum."
+          },
+          "solution": [
+            "Quti ish uchun kerakli buyum."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Zarur resurslar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "6f1beea9de6156f8cd76ae96f09d579dda0c9ce1fded6e3ef571fc3f59a3aa1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-20-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "“Har juma qutini bo‘shatamiz” qaysi bandga mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ish jarayoniga"
+            },
+            {
+              "id": "o2",
+              "label": "Loyiha nomiga"
+            },
+            {
+              "id": "o3",
+              "label": "Atama izohiga"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ishning vaqti va tartibi aytilgan.",
+            "incorrect": "Yana bir bor qarang: Ishning vaqti va tartibi aytilgan."
+          },
+          "solution": [
+            "Ishning vaqti va tartibi aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "Zarur resurslar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "6f1beea9de6156f8cd76ae96f09d579dda0c9ce1fded6e3ef571fc3f59a3aa1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-20-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "G‘oyaga munosabatni qaysi gap asoslaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ha."
+            },
+            {
+              "id": "o2",
+              "label": "Balki."
+            },
+            {
+              "id": "o3",
+              "label": "Qo‘shilaman, chunki qog‘oz alohida yig‘iladi."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sabab fikrni dalillaydi.",
+            "incorrect": "Yana bir bor qarang: Sabab fikrni dalillaydi."
+          },
+          "solution": [
+            "Sabab fikrni dalillaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "kichik g‘oyalari bilan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "c2c199cd8a3115bb0be8a93d6092f7596171020b261c15839346a8521b20f797"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g6-p1",
+          "file_name": "6-sinf-ona-tili-2.pdf",
+          "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+          "pdf_pages": [
+            45,
+            46,
+            47
+          ],
+          "page_text_sha256": [
+            "c2c199cd8a3115bb0be8a93d6092f7596171020b261c15839346a8521b20f797",
+            "68b0fd2680a9594fe278fe5de9f2ada50d6c03d63fc3996d53d67a3d621ef38c",
+            "6f1beea9de6156f8cd76ae96f09d579dda0c9ce1fded6e3ef571fc3f59a3aa1d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-6-p1-21-r1",
+      "sequence": 21,
+      "title": "Tabiatni asrash haqidagi nutq",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Maqolni sharhlash",
+          "body": "“Birni kessang, o‘nni ek” tabiatdan olingan boylikni tiklashga undaydi. “Rejasiz ish qolipsiz g‘isht” esa oldindan o‘ylashni ta’kidlaydi.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Birni kessang, o‘nni ek"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "dbec48f33b20b6e36dc587a570bbe5d16192345836fbefa5a9c6b79785f43e4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Munosabat yozing",
+          "body": "Ko‘chada qog‘oz tashlab ketilganini tasavvur qiling. Kuzatuv, munosabat va taklifdan iborat uch gap yozing. Mos maqolni tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "tasvirlangan holatlarga munosabat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "6f1beea9de6156f8cd76ae96f09d579dda0c9ce1fded6e3ef571fc3f59a3aa1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki munosabat",
+          "problem": "Film tugagach, so‘zlovchi va sinfdoshlari o‘rtasida qanday farq bor?",
+          "steps": [
+            "Sinfdoshlar boshqa ishlarga kirishgan.",
+            "So‘zlovchi lavhani unutolmagan."
+          ],
+          "answer": "Bir voqea bolalarga turlicha davom etgan ta’sir ko‘rsatgan.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "O‘sha lavha xayolimdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "dbec48f33b20b6e36dc587a570bbe5d16192345836fbefa5a9c6b79785f43e4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-6-p1-21-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Daraxt ekish fikriga mos maqolni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Rejasiz ish qolipsiz g‘isht."
+            },
+            {
+              "id": "o2",
+              "label": "Birni kessang, o‘nni ek."
+            },
+            {
+              "id": "o3",
+              "label": "Til bilgan el biladi."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ekish orqali o‘rnini to‘ldirish aytiladi.",
+            "incorrect": "Yana bir bor qarang: Ekish orqali o‘rnini to‘ldirish aytiladi."
+          },
+          "solution": [
+            "Ekish orqali o‘rnini to‘ldirish aytiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Birni kessang, o‘nni ek"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "dbec48f33b20b6e36dc587a570bbe5d16192345836fbefa5a9c6b79785f43e4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-21-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "“Rejasiz ish” maqolida nima muhim?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tezroq unutish"
+            },
+            {
+              "id": "o2",
+              "label": "Oldindan rejalash"
+            },
+            {
+              "id": "o3",
+              "label": "Ko‘proq gapirish"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qolip va reja o‘xshatilgan.",
+            "incorrect": "Yana bir bor qarang: Qolip va reja o‘xshatilgan."
+          },
+          "solution": [
+            "Qolip va reja o‘xshatilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Birni kessang, o‘nni ek"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "dbec48f33b20b6e36dc587a570bbe5d16192345836fbefa5a9c6b79785f43e4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-21-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "“Lavha xayolimdan ketmaydi...” oxirida qanday belgi bor?",
+          "answer": {
+            "type": "text",
+            "value": "ko‘pnuqta"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! His va o‘y davom etishi anglashiladi.",
+            "incorrect": "Yana bir bor qarang: His va o‘y davom etishi anglashiladi."
+          },
+          "solution": [
+            "His va o‘y davom etishi anglashiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "O‘sha lavha xayolimdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "dbec48f33b20b6e36dc587a570bbe5d16192345836fbefa5a9c6b79785f43e4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-21-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Nutqdagi “lekin” nimani bog‘laydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bir xil sonlarni"
+            },
+            {
+              "id": "o2",
+              "label": "Ismlarni"
+            },
+            {
+              "id": "o3",
+              "label": "Zid fikrlarni"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Muallif o‘z munosabatini boshqalarnikiga qarshi qo‘yadi.",
+            "incorrect": "Yana bir bor qarang: Muallif o‘z munosabatini boshqalarnikiga qarshi qo‘yadi."
+          },
+          "solution": [
+            "Muallif o‘z munosabatini boshqalarnikiga qarshi qo‘yadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "O‘sha lavha xayolimdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "dbec48f33b20b6e36dc587a570bbe5d16192345836fbefa5a9c6b79785f43e4c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-6-p1-21-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi jumla taklif bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qog‘oz uchun quti qo‘yaylik."
+            },
+            {
+              "id": "o2",
+              "label": "Qog‘oz yerda edi."
+            },
+            {
+              "id": "o3",
+              "label": "Ko‘cha keng."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -aylik birgalikdagi ishga undaydi.",
+            "incorrect": "Yana bir bor qarang: -aylik birgalikdagi ishga undaydi."
+          },
+          "solution": [
+            "-aylik birgalikdagi ishga undaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "tasvirlangan holatlarga munosabat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g6-p1",
+              "file_name": "6-sinf-ona-tili-2.pdf",
+              "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "6f1beea9de6156f8cd76ae96f09d579dda0c9ce1fded6e3ef571fc3f59a3aa1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g6-p1",
+          "file_name": "6-sinf-ona-tili-2.pdf",
+          "sha256": "769630bf6a037a72596ca733c696aba1a3f62d5d651aca8a2e4f75507b744618",
+          "pdf_pages": [
+            47,
+            48
+          ],
+          "page_text_sha256": [
+            "6f1beea9de6156f8cd76ae96f09d579dda0c9ce1fded6e3ef571fc3f59a3aa1d",
+            "dbec48f33b20b6e36dc587a570bbe5d16192345836fbefa5a9c6b79785f43e4c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

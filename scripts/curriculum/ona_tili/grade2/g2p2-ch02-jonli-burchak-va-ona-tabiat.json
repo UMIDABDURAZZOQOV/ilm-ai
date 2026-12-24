@@ -1,0 +1,715 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 2,
+  "book_id": "ona-uz-g2-p2",
+  "chapter": {
+    "id": "ona-2-p2-ch02",
+    "order": 2,
+    "title": "Jonli burchak va ona tabiat"
+  },
+  "lessons": [
+    {
+      "key": "ona-2-p2-04-r1",
+      "sequence": 4,
+      "title": "Jonli burchak: yonma-yon bir xil undoshlarni ko‘chirish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Bir xil undoshlar",
+          "body": "So‘zni ko‘chirganda yonma-yon kelgan bir xil undoshlarning bittasi oldingi qatorda qoladi, ikkinchisi keyingi qatorga o‘tadi.",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "yonma-yon kelgan bir xil undoshlarning bittasi oldingi bo‘g‘inda qoldiriladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ko‘chirish namunalari",
+          "body": "Chaq-qon, ar-ra va say-yora so‘zlarida bir xil undoshlar ikki tomonga ajratilgan.",
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "chaq-qon, ar-ra, say-yora"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Maqoldagi so‘zni ko‘chirish",
+          "problem": "«O‘rdakka» so‘zini yonma-yon undoshlar orasidan ajrating.",
+          "steps": [
+            "So‘zda ikki k yonma-yon turibdi.",
+            "Birinchi k oldingi qatorda qoladi."
+          ],
+          "answer": "o‘rdak-ka",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Dunyoni suv bossa, o‘rdakka ne g‘am"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "84eb3015a7d303238faaf96d704c00234bfaebe4badfdf2b8f15dd464fa847fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p2-04-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Chaqqon» so‘zi qanday ko‘chiriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "cha-qqon"
+            },
+            {
+              "id": "o2",
+              "label": "chaq-qon"
+            },
+            {
+              "id": "o3",
+              "label": "chaqq-on"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki q ning bittasi oldingi qatorda qoladi.",
+            "incorrect": "Yana bir bor qarang: Ikki q ning bittasi oldingi qatorda qoladi."
+          },
+          "solution": [
+            "Ikki q ning bittasi oldingi qatorda qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "yonma-yon kelgan bir xil undoshlarning bittasi oldingi bo‘g‘inda qoldiriladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-04-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Ar-ra» shaklida ikkinchi r qayerda yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oldingi qatorda"
+            },
+            {
+              "id": "o2",
+              "label": "keyingi qatorda"
+            },
+            {
+              "id": "o3",
+              "label": "ikkala qatorda"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkinchi r keyingi qator boshida yoziladi.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi r keyingi qator boshida yoziladi."
+          },
+          "solution": [
+            "Ikkinchi r keyingi qator boshida yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "ikkinchisi keyingi bo‘g‘inga ko‘chiriladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-04-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Sayyora» so‘zi qanday ko‘chiriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sa-yyora"
+            },
+            {
+              "id": "o2",
+              "label": "sayy-ora"
+            },
+            {
+              "id": "o3",
+              "label": "say-yora"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki y ajratiladi.",
+            "incorrect": "Yana bir bor qarang: Ikki y ajratiladi."
+          },
+          "solution": [
+            "Ikki y ajratiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 53,
+              "quote": "chaq-qon, ar-ra, say-yora"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                53
+              ],
+              "page_text_sha256": [
+                "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-04-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bossa» so‘zini ikki s orasidan ajrating.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bo-ssa"
+            },
+            {
+              "id": "o2",
+              "label": "boss-a"
+            },
+            {
+              "id": "o3",
+              "label": "bos-sa"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir s oldingi qatorda qoladi.",
+            "incorrect": "Yana bir bor qarang: Bir s oldingi qatorda qoladi."
+          },
+          "solution": [
+            "Bir s oldingi qatorda qoladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "Dunyoni suv bossa, o‘rdakka ne g‘am"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "84eb3015a7d303238faaf96d704c00234bfaebe4badfdf2b8f15dd464fa847fe"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-04-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Hikoyadagi qaysi so‘zda ikki bir xil undosh yonma-yon?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ot"
+            },
+            {
+              "id": "o2",
+              "label": "katta"
+            },
+            {
+              "id": "o3",
+              "label": "ferma"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Katta so‘zida ikkita t yonma-yon.",
+            "incorrect": "Yana bir bor qarang: Katta so‘zida ikkita t yonma-yon."
+          },
+          "solution": [
+            "Katta so‘zida ikkita t yonma-yon."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "ikkitta bir xil undosh yonma-yon kelgan so‘zlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "9b794f22019315bfe502e17b36ee6a1adab032f0e228bd8a447944e078cdb1dd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p2",
+          "file_name": "2-sinf-ona-tili-2-qism.pdf",
+          "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+          "pdf_pages": [
+            50,
+            53,
+            55
+          ],
+          "page_text_sha256": [
+            "84eb3015a7d303238faaf96d704c00234bfaebe4badfdf2b8f15dd464fa847fe",
+            "2b614a34736665ef0405199ddab490bc239bc8dd67403f65a7d1df2ea3b6016d",
+            "9b794f22019315bfe502e17b36ee6a1adab032f0e228bd8a447944e078cdb1dd"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p2-05-r1",
+      "sequence": 5,
+      "title": "Ona tabiatni asraylik: so‘zlarni ma’nosiga ko‘ra ajratish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘z nimani bildiradi?",
+          "body": "So‘z shaxs yoki narsa nomini, harakatini, belgisini yoki sanog‘ini bildirishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "So‘zlar shaxs va narsa nomini, uning harakatini, belgisini, sanog‘ini bildiradi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Savollar bilan ajratamiz",
+          "body": "Nom uchun kim? yoki nima? deb so‘rang. Harakat uchun nima qildi?, belgi uchun qanday?, sanoq uchun nechta? deb so‘rang.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "qalam daftar kitob"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Gapdagi so‘zlarni ajratish",
+          "problem": "«Akmal chiroyli gul topdi.» Har bir so‘z nimani bildiradi?",
+          "steps": [
+            "Akmal — shaxs nomi, gul — narsa nomi.",
+            "Chiroyli — belgi, topdi — harakat."
+          ],
+          "answer": "Akmal — nom, chiroyli — belgi, gul — nom, topdi — harakat.",
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "juda ham chiroyli gul topdim"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "8aa33105cd8a431b126d9e2637fc1f9ed7d568087a496bc0e822172eec22f821"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p2-05-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Noyob lola» birikmasida qaysi so‘z belgini bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "noyob"
+            },
+            {
+              "id": "o2",
+              "label": "lola"
+            },
+            {
+              "id": "o3",
+              "label": "ikkalasi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday lola? Noyob lola.",
+            "incorrect": "Yana bir bor qarang: Qanday lola? Noyob lola."
+          },
+          "solution": [
+            "Qanday lola? Noyob lola."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "bu Nurota lolasi. U juda noyob hisoblanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "8aa33105cd8a431b126d9e2637fc1f9ed7d568087a496bc0e822172eec22f821"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-05-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z narsa nomini bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chiroyli"
+            },
+            {
+              "id": "o2",
+              "label": "yozdi"
+            },
+            {
+              "id": "o3",
+              "label": "daftar"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Daftar — nima? savoliga javob.",
+            "incorrect": "Yana bir bor qarang: Daftar — nima? savoliga javob."
+          },
+          "solution": [
+            "Daftar — nima? savoliga javob."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "qalam daftar kitob"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-05-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z harakatni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sariq"
+            },
+            {
+              "id": "o2",
+              "label": "beshta"
+            },
+            {
+              "id": "o3",
+              "label": "yugurdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima qildi? Yugurdi.",
+            "incorrect": "Yana bir bor qarang: Nima qildi? Yugurdi."
+          },
+          "solution": [
+            "Nima qildi? Yugurdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "yugurdi kuldi yozdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-05-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Uchta lola» birikmasida qaysi so‘z sanoqni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "lola"
+            },
+            {
+              "id": "o2",
+              "label": "ikkalasi"
+            },
+            {
+              "id": "o3",
+              "label": "uchta"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nechta lola? Uchta.",
+            "incorrect": "Yana bir bor qarang: Nechta lola? Uchta."
+          },
+          "solution": [
+            "Nechta lola? Uchta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "beshta uchta o‘nta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p2-05-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Chiroyli gul» birikmasidagi narsa nomini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "gul"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima? Gul.",
+            "incorrect": "Yana bir bor qarang: Nima? Gul."
+          },
+          "solution": [
+            "Nima? Gul."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "juda ham chiroyli gul topdim"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p2",
+              "file_name": "2-sinf-ona-tili-2-qism.pdf",
+              "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "8aa33105cd8a431b126d9e2637fc1f9ed7d568087a496bc0e822172eec22f821"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p2",
+          "file_name": "2-sinf-ona-tili-2-qism.pdf",
+          "sha256": "a623b8d1d20b0adcf4ed10b3be69f35b9f8f40a965346a8ce3733db62269ac22",
+          "pdf_pages": [
+            60,
+            64
+          ],
+          "page_text_sha256": [
+            "8aa33105cd8a431b126d9e2637fc1f9ed7d568087a496bc0e822172eec22f821",
+            "fe3f33cddd87161b6b20a933c4aa28c7226221ca84b20b6799b4002c9018c917"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 8,
+  "book_id": "ona-uz-g8-p1",
+  "chapter": {
+    "id": "ona-8-p1-ch16",
+    "order": 16,
+    "title": "Ikkinchi darajali bo‘laklar va insho"
+  },
+  "lessons": [
+    {
+      "key": "ona-8-p1-59-r1",
+      "sequence": 59,
+      "title": "Farobiy javobidagi to‘ldiruvchilar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Vazifaga qarang",
+          "body": "To‘ldiruvchi ish bog‘langan shaxs yoki narsani bildiradi. Hol harakatning payti, o‘rni yoki tarzini ko‘rsatishi mumkin. So‘roqni fe’ldan bering.",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "matndan to‘ldiruvchilarni aniqlang"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Farobiy javobi",
+          "body": "«Men o‘sha zamonda u bilan uchrashdim» gapida paytni va uchrashilgan kishini aniqlang. Farobiyning Arastuga munosabatini bir gapda izohlang.",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "u bilan uchrashganimda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki so‘roq",
+          "problem": "«Bir kuni Farobiydan so‘radilar»ni tahlil qiling.",
+          "steps": [
+            "Qachon? Bir kuni.",
+            "Kimdan? Farobiydan."
+          ],
+          "answer": "Bir kuni — payt holi, Farobiydan — vositali to‘ldiruvchi.",
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Bir kuni Farobiydan so‘radilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-8-p1-59-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Kimdan so‘radilar? Matndagi so‘zni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "Farobiydan"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shaxs chiqish kelishigida kelgan.",
+            "incorrect": "Yana bir bor qarang: Shaxs chiqish kelishigida kelgan."
+          },
+          "solution": [
+            "Shaxs chiqish kelishigida kelgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Bir kuni Farobiydan so‘radilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-59-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bir kuni qanday bo‘lak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ega"
+            },
+            {
+              "id": "o2",
+              "label": "kesim"
+            },
+            {
+              "id": "o3",
+              "label": "hol"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ish paytini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Ish paytini bildiradi."
+          },
+          "solution": [
+            "Ish paytini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "Bir kuni Farobiydan so‘radilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-59-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«U bilan uchrashdim»da u bilan qaysi so‘roqqa javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kim bilan"
+            },
+            {
+              "id": "o2",
+              "label": "qachon"
+            },
+            {
+              "id": "o3",
+              "label": "qancha"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchrashilgan kishi so‘raladi.",
+            "incorrect": "Yana bir bor qarang: Uchrashilgan kishi so‘raladi."
+          },
+          "solution": [
+            "Uchrashilgan kishi so‘raladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "u bilan uchrashganimda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-59-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«O‘sha zamonda» nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "shaxsni"
+            },
+            {
+              "id": "o2",
+              "label": "paytni"
+            },
+            {
+              "id": "o3",
+              "label": "predmetni"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qachon so‘rog‘i beriladi.",
+            "incorrect": "Yana bir bor qarang: Qachon so‘rog‘i beriladi."
+          },
+          "solution": [
+            "Qachon so‘rog‘i beriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "u bilan uchrashganimda"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-59-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Ustozni tingladim»da to‘ldiruvchini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "ustozni"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kimni tingladim? Ustozni.",
+            "incorrect": "Yana bir bor qarang: Kimni tingladim? Ustozni."
+          },
+          "solution": [
+            "Kimni tingladim? Ustozni."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 106,
+              "quote": "matndan to‘ldiruvchilarni aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                106
+              ],
+              "page_text_sha256": [
+                "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g8-p1",
+          "file_name": "ona_tili_8_uzb.pdf",
+          "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+          "pdf_pages": [
+            106
+          ],
+          "page_text_sha256": [
+            "4095b6f1c9bd4af2f59b2fe904da8a4396b80e3cd6b0be5c5b185418be7d073e"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-8-p1-60-r1",
+      "sequence": 60,
+      "title": "Do‘stga himmat haqida xomaki insho",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Xomaki nusxa",
+          "body": "Epigraf asosiy fikrga mos bo‘lsin. Rejada vaziyat, yordam va natijani belgilang. Har bandni dalilli xatboshiga aylantiring.",
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Mavzungizga mos epigraf tanlang"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yozma sinov",
+          "body": "Do‘stga himmat mavzusida uch bandli insho yozing. Do‘stingizga yordam bergan yoki undan ko‘mak olgan bir vaziyatni jonli bayon qiling.",
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Do‘stga himmat – oliy fazilat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mos hikmat",
+          "problem": "Kulfatda yordamga kelgan do‘st haqida qanday epigraf tanlaysiz?",
+          "steps": [
+            "Hikoyadagi sinov vaziyatini toping.",
+            "Do‘stlikni ta’kidlovchi maqol oling."
+          ],
+          "answer": "«Do‘st kulfatda sinaladi» voqea mazmuniga mos.",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Do‘st kulfatda sinaladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "34fa8a222ff628bc44e590a3583cdc7d6e3c19dab3e577608464683882a880fa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-8-p1-60-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Himmatga dalil qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Do‘stimni unutdim"
+            },
+            {
+              "id": "o2",
+              "label": "Daftar sotib oldim"
+            },
+            {
+              "id": "o3",
+              "label": "Do‘stimga darsni tushuntirdim"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yordam amalda ko‘rinadi.",
+            "incorrect": "Yana bir bor qarang: Yordam amalda ko‘rinadi."
+          },
+          "solution": [
+            "Yordam amalda ko‘rinadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Do‘stga himmat – oliy fazilat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-60-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Mavzuga mos hikmat qayerda epigraf bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘z orasida"
+            },
+            {
+              "id": "o2",
+              "label": "insho boshida"
+            },
+            {
+              "id": "o3",
+              "label": "reja raqamida"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Epigraf matnga yo‘nalish beradi.",
+            "incorrect": "Yana bir bor qarang: Epigraf matnga yo‘nalish beradi."
+          },
+          "solution": [
+            "Epigraf matnga yo‘nalish beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Mavzungizga mos epigraf tanlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-60-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Do‘st kulfatda ...» maqolini tugating.",
+          "answer": {
+            "type": "text",
+            "value": "sinaladi"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qiyinchilik chin do‘stni ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Qiyinchilik chin do‘stni ko‘rsatadi."
+          },
+          "solution": [
+            "Qiyinchilik chin do‘stni ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "Do‘st kulfatda sinaladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "34fa8a222ff628bc44e590a3583cdc7d6e3c19dab3e577608464683882a880fa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-60-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Voqeadan oldin nimani berish kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "vaziyatni"
+            },
+            {
+              "id": "o2",
+              "label": "oxirgi bahoni"
+            },
+            {
+              "id": "o3",
+              "label": "imlo ro‘yxatini"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yordam sababi tushuniladi.",
+            "incorrect": "Yana bir bor qarang: Yordam sababi tushuniladi."
+          },
+          "solution": [
+            "Yordam sababi tushuniladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Mavzungizga mos epigraf tanlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-60-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Xulosada nimani baholaysiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "varaq o‘lchamini"
+            },
+            {
+              "id": "o2",
+              "label": "harflar sonini"
+            },
+            {
+              "id": "o3",
+              "label": "yordamning ahamiyatini"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mazmun mavzuga qaytadi.",
+            "incorrect": "Yana bir bor qarang: Mazmun mavzuga qaytadi."
+          },
+          "solution": [
+            "Mazmun mavzuga qaytadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Do‘stga himmat – oliy fazilat"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g8-p1",
+          "file_name": "ona_tili_8_uzb.pdf",
+          "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+          "pdf_pages": [
+            107,
+            108
+          ],
+          "page_text_sha256": [
+            "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4",
+            "34fa8a222ff628bc44e590a3583cdc7d6e3c19dab3e577608464683882a880fa"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-8-p1-61-r1",
+      "sequence": 61,
+      "title": "Sher va sichqon dalili bilan inshoni tekshirish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tahrir bosqichlari",
+          "body": "Avval xulosani voqea bilan tekshiring. Keyin g‘aliz jumlalarni qayta tuzing. Xato yozilgan so‘zlarni imlo lug‘ati bilan solishtiring.",
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Imloviy xatolar ro‘yxatini tuzing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bayonni sinash",
+          "body": "Sher bilan sichqon voqeasini ikki gapda yozing. Yordam ikki tomondan bo‘lganini ko‘rsating. Inshongizdagi bir dalilni ham shunday tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "arqonni kemirib, sherni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Aniq xulosa",
+          "problem": "«Kuchlilar hech kimga muhtoj emas» fikrini masal tasdiqlaydimi?",
+          "steps": [
+            "Sherning tuzoqqa tushishini eslang.",
+            "Uni kim qutqarganini toping."
+          ],
+          "answer": "Yo‘q. Kuchli ham zaifning yordamiga muhtoj bo‘lishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "eng zaif kishilar yordamiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "34fa8a222ff628bc44e590a3583cdc7d6e3c19dab3e577608464683882a880fa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-8-p1-61-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Sherni kim qutqardi?",
+          "answer": {
+            "type": "text",
+            "value": "sichqon"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U arqonni kemirdi.",
+            "incorrect": "Yana bir bor qarang: U arqonni kemirdi."
+          },
+          "solution": [
+            "U arqonni kemirdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "arqonni kemirib, sherni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-61-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sichqon nima bilan yordam berdi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "arqonni kemirdi"
+            },
+            {
+              "id": "o2",
+              "label": "sherni yashirdi"
+            },
+            {
+              "id": "o3",
+              "label": "qafas yasadi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Arqon uzilishi ozodlik berdi.",
+            "incorrect": "Yana bir bor qarang: Arqon uzilishi ozodlik berdi."
+          },
+          "solution": [
+            "Arqon uzilishi ozodlik berdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "arqonni kemirib, sherni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-61-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Xulosaga zid fikr qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kuchli ham ojiz qoladi"
+            },
+            {
+              "id": "o2",
+              "label": "Kichik hech kimga yordam berolmaydi"
+            },
+            {
+              "id": "o3",
+              "label": "Yordam qaytadi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Voqea kichikning kuchini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Voqea kichikning kuchini ko‘rsatadi."
+          },
+          "solution": [
+            "Voqea kichikning kuchini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 108,
+              "quote": "eng zaif kishilar yordamiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                108
+              ],
+              "page_text_sha256": [
+                "34fa8a222ff628bc44e590a3583cdc7d6e3c19dab3e577608464683882a880fa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-61-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Do‘sd»ni tuzating.",
+          "answer": {
+            "type": "text",
+            "value": "do‘st"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘z oxirida t yoziladi.",
+            "incorrect": "Yana bir bor qarang: So‘z oxirida t yoziladi."
+          },
+          "solution": [
+            "So‘z oxirida t yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Imloviy xatolar ro‘yxatini tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-8-p1-61-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Yordam berishni amalga oshirdi»ni ixchamlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yordam kutdi"
+            },
+            {
+              "id": "o2",
+              "label": "Yordam so‘radi"
+            },
+            {
+              "id": "o3",
+              "label": "Yordam berdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bajaruvchi va harakat saqlandi.",
+            "incorrect": "Yana bir bor qarang: Bajaruvchi va harakat saqlandi."
+          },
+          "solution": [
+            "Bajaruvchi va harakat saqlandi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 107,
+              "quote": "Imloviy xatolar ro‘yxatini tuzing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g8-p1",
+              "file_name": "ona_tili_8_uzb.pdf",
+              "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+              "pdf_pages": [
+                107
+              ],
+              "page_text_sha256": [
+                "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g8-p1",
+          "file_name": "ona_tili_8_uzb.pdf",
+          "sha256": "44c4f07c2e3fe4c73fcea68aceebc1dad8d142a6f12c0d891da2d5d4629507b4",
+          "pdf_pages": [
+            107,
+            108
+          ],
+          "page_text_sha256": [
+            "ffe5c3e60a5ee26f271f812cd1a20565518c03e2885c324c7546342fa44949a4",
+            "34fa8a222ff628bc44e590a3583cdc7d6e3c19dab3e577608464683882a880fa"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

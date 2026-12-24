@@ -1,0 +1,1314 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "ona-uz-g4-p1",
+  "chapter": {
+    "id": "ona-4-p1-ch06",
+    "order": 6,
+    "title": "Egalik qo‘shimchalari va imlo"
+  },
+  "lessons": [
+    {
+      "key": "ona-4-p1-22-r1",
+      "sequence": 22,
+      "title": "Egalik qo‘shimchasi: narsa kimga tegishli?",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Egalik va shaxs",
+          "body": "Egalik qo‘shimchasi narsa kimga qarashli ekanini bildiradi. I shaxs so‘zlovchi, II shaxs tinglovchi, III shaxs suhbatda tilga olingan kishidir.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "qaysi shaxsga qarashli ekanini bildiradi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "b2ce317c067c968a8d5994c729279d4fd91322d7249186f6d3fa35d09dd64072"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Matnda egani toping",
+          "body": "Avval egalik qo‘shimchasini ajrating. Mening, sening yoki uning so‘zlaridan qaysi biri ma’noga mosligini tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Egalik qo‘shimchalari qo‘shilgan otlarni aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "f722dfb498f7056de1ce31f35c3160937984c5272d232b6501e083b375ec2936"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir ot, uch shaxs",
+          "problem": "«Maktabim», «maktabing», «maktabi» kimga tegishli?",
+          "steps": [
+            "-im — mening, -ing — sening.",
+            "-i — boshqa kishi yoki narsa haqida gapirganda."
+          ],
+          "answer": "I shaxs: maktabim; II shaxs: maktabing; III shaxs: maktabi.",
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "maktab maktabim maktabing maktabingiz maktabi maktablari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "b2ce317c067c968a8d5994c729279d4fd91322d7249186f6d3fa35d09dd64072"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-22-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Maktabim» so‘zida maktab kimga tegishli?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "menga"
+            },
+            {
+              "id": "o2",
+              "label": "senga"
+            },
+            {
+              "id": "o3",
+              "label": "unga"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -im so‘zlovchiga tegishli ekanini anglatadi.",
+            "incorrect": "Yana bir bor qarang: -im so‘zlovchiga tegishli ekanini anglatadi."
+          },
+          "solution": [
+            "-im so‘zlovchiga tegishli ekanini anglatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "maktab maktabim maktabing maktabingiz maktabi maktablari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "b2ce317c067c968a8d5994c729279d4fd91322d7249186f6d3fa35d09dd64072"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-22-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Sening maktab…» birikmasidagi to‘liq so‘zni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "maktabing"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -ing II shaxs birlik egalik qo‘shimchasi.",
+            "incorrect": "Yana bir bor qarang: -ing II shaxs birlik egalik qo‘shimchasi."
+          },
+          "solution": [
+            "-ing II shaxs birlik egalik qo‘shimchasi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "maktab maktabim maktabing maktabingiz maktabi maktablari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "b2ce317c067c968a8d5994c729279d4fd91322d7249186f6d3fa35d09dd64072"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-22-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Onam»da egalikni bildiruvchi qo‘shimcha qaysi?",
+          "answer": {
+            "type": "text",
+            "value": "-m"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ona unli bilan tugaydi va -m qo‘shiladi.",
+            "incorrect": "Yana bir bor qarang: Ona unli bilan tugaydi va -m qo‘shiladi."
+          },
+          "solution": [
+            "Ona unli bilan tugaydi va -m qo‘shiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Bizga non yopgan onam"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "f722dfb498f7056de1ce31f35c3160937984c5272d232b6501e083b375ec2936"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-22-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sayroqi qushidan»da qush kimga tegishli ekani qanday anglashiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-dan I shaxs egaligini bildiradi"
+            },
+            {
+              "id": "o2",
+              "label": "sayroqi II shaxs egaligini bildiradi"
+            },
+            {
+              "id": "o3",
+              "label": "-i III shaxs egaligini bildiradi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qush + -i + -dan so‘zida -i egalik, -dan esa bog‘lovchi.",
+            "incorrect": "Yana bir bor qarang: Qush + -i + -dan so‘zida -i egalik, -dan esa bog‘lovchi."
+          },
+          "solution": [
+            "Qush + -i + -dan so‘zida -i egalik, -dan esa bog‘lovchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Savdogar sayroqi qushidan ayrilganiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "f722dfb498f7056de1ce31f35c3160937984c5272d232b6501e083b375ec2936"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-22-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Salimjonning dada…» birikmasini to‘g‘ri yozing.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Salimjonning dadasi"
+            },
+            {
+              "id": "o2",
+              "label": "Salimjonning dadam"
+            },
+            {
+              "id": "o3",
+              "label": "Salimjonning dadang"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Dada + -si — u kishining dadasi.",
+            "incorrect": "Yana bir bor qarang: Dada + -si — u kishining dadasi."
+          },
+          "solution": [
+            "Dada + -si — u kishining dadasi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 78,
+              "quote": "Mehribon Salimjonning dada"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                78
+              ],
+              "page_text_sha256": [
+                "ade09f6b524cc248a94e24e90334fa016a26c0b81c77d02924db76421efe0a16"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            74,
+            76,
+            78
+          ],
+          "page_text_sha256": [
+            "b2ce317c067c968a8d5994c729279d4fd91322d7249186f6d3fa35d09dd64072",
+            "f722dfb498f7056de1ce31f35c3160937984c5272d232b6501e083b375ec2936",
+            "ade09f6b524cc248a94e24e90334fa016a26c0b81c77d02924db76421efe0a16"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p1-23-r1",
+      "sequence": 23,
+      "title": "Egalik qo‘shimchalarida birlik va ko‘plik shakllari",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘zlovchi va tinglovchi soni",
+          "body": "Mening yurtim I shaxs birlik, bizning yurtimiz I shaxs ko‘plik. Sening yurting II shaxs birlik; sizning yurtingiz ko‘plik yoki hurmat shaklida ishlatilishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "yurtim yurtimiz yurting yurtingiz yurti yurtlari"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "3f7cf5b6289abc13fc4361d24983cf5ffae55a2d955b07f45bced1ce7fc8de3d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Egalik va otning ko‘pligi",
+          "body": "Qo‘shimcha kimga tegishli ekanini bildirayotganini ajrating. Bizning uyimizda uy bitta bo‘lishi mumkin, -imiz esa uy bizga tegishli ekanini bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "egalik qo‘shimchalari ko‘plik ma‘nosini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "3f7cf5b6289abc13fc4361d24983cf5ffae55a2d955b07f45bced1ce7fc8de3d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bobolarimiz shakli",
+          "problem": "«Bizning bobolar…» birikmasini to‘ldiring.",
+          "steps": [
+            "Bobolar — boboning ko‘plik shakli.",
+            "-imiz egalikni so‘zlovchi guruhga bog‘laydi."
+          ],
+          "answer": "bizning bobolarimiz",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Bizning bobolar... kimlar bo‘lgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "b2024d8fc5a61ab9f1b1b46d75c6ffa070319b4d4ea8477c155f6713d594f420"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-23-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Yurtim»ni bizga tegishli qilib yozing.",
+          "answer": {
+            "type": "text",
+            "value": "yurtimiz"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -imiz I shaxs ko‘plik egaligini bildiradi.",
+            "incorrect": "Yana bir bor qarang: -imiz I shaxs ko‘plik egaligini bildiradi."
+          },
+          "solution": [
+            "-imiz I shaxs ko‘plik egaligini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "yurtim yurtimiz yurting yurtingiz yurti yurtlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "3f7cf5b6289abc13fc4361d24983cf5ffae55a2d955b07f45bced1ce7fc8de3d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-23-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bizning uyimiz» birikmasida -imiz nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uylar sonini"
+            },
+            {
+              "id": "o2",
+              "label": "uyning rangini"
+            },
+            {
+              "id": "o3",
+              "label": "uy bizga tegishli ekanini"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -imiz egalik shakli. Uy so‘zi birlikda.",
+            "incorrect": "Yana bir bor qarang: -imiz egalik shakli. Uy so‘zi birlikda."
+          },
+          "solution": [
+            "-imiz egalik shakli. Uy so‘zi birlikda."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "egalik qo‘shimchalari ko‘plik ma‘nosini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "3f7cf5b6289abc13fc4361d24983cf5ffae55a2d955b07f45bced1ce7fc8de3d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-23-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Sening yurting»dagi egalik shaxs va soni qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "I shaxs birlik"
+            },
+            {
+              "id": "o2",
+              "label": "II shaxs birlik"
+            },
+            {
+              "id": "o3",
+              "label": "III shaxs ko‘plik"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sening va -ing II shaxs birlikni ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Sening va -ing II shaxs birlikni ko‘rsatadi."
+          },
+          "solution": [
+            "Sening va -ing II shaxs birlikni ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "yurtim yurtimiz yurting yurtingiz yurti yurtlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "3f7cf5b6289abc13fc4361d24983cf5ffae55a2d955b07f45bced1ce7fc8de3d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-23-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Bizning bobolarimiz»da bobolar ko‘pligini qaysi qism belgilaydi?",
+          "answer": {
+            "type": "text",
+            "value": "-lar"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -lar otning ko‘pligini, -imiz kimga tegishliligini bildiradi.",
+            "incorrect": "Yana bir bor qarang: -lar otning ko‘pligini, -imiz kimga tegishliligini bildiradi."
+          },
+          "solution": [
+            "-lar otning ko‘pligini, -imiz kimga tegishliligini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Bizning bobolar... kimlar bo‘lgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "b2024d8fc5a61ab9f1b1b46d75c6ffa070319b4d4ea8477c155f6713d594f420"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-23-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Telefon» so‘zini «sizning»ga mos yozing.",
+          "answer": {
+            "type": "text",
+            "value": "telefoningiz"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Telefon undosh bilan tugaydi va -ingiz qo‘shiladi.",
+            "incorrect": "Yana bir bor qarang: Telefon undosh bilan tugaydi va -ingiz qo‘shiladi."
+          },
+          "solution": [
+            "Telefon undosh bilan tugaydi va -ingiz qo‘shiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "Velosiped, telefon, oyna so‘zlarini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "3f7cf5b6289abc13fc4361d24983cf5ffae55a2d955b07f45bced1ce7fc8de3d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            79,
+            80
+          ],
+          "page_text_sha256": [
+            "b2024d8fc5a61ab9f1b1b46d75c6ffa070319b4d4ea8477c155f6713d594f420",
+            "3f7cf5b6289abc13fc4361d24983cf5ffae55a2d955b07f45bced1ce7fc8de3d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p1-24-r1",
+      "sequence": 24,
+      "title": "Unli va undoshdan keyin egalik qo‘shimchasini tanlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Unlidan keyin",
+          "body": "Ona, oyna yoki vazifa kabi unli bilan tugagan otlarga -m, -ng, -si, -miz yoki -ngiz qo‘shiladi.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "unli tovushdan so‘ng: -m, -ng, -si, -miz, -ngiz, -lari"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Undoshdan keyin",
+          "body": "Vatan, kitob yoki xohish kabi undosh bilan tugagan otlarda -im, -ing, -i, -imiz yoki -ingiz shakllari keladi.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "undosh tovushdan so‘ng: -im, -ing, -i, -imiz, -ingiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikkita asosni taqqoslash",
+          "problem": "«Vazifa» va «xohish»ni mening so‘zimga moslang.",
+          "steps": [
+            "Vazifa a bilan tugaydi: vazifa + -m.",
+            "Xohish sh undoshi bilan tugaydi: xohish + -im."
+          ],
+          "answer": "mening vazifam, mening xohishim",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "xohishim II xohishing xohishingiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b4d9f9069a1db476e1c0da173cc0d06a5209c8d062f724fce8b4f7621153b35b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-24-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Mening Vatan…» birikmasini to‘ldiring.",
+          "answer": {
+            "type": "text",
+            "value": "Vatanim"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vatan n undoshi bilan tugaydi, -im keladi.",
+            "incorrect": "Yana bir bor qarang: Vatan n undoshi bilan tugaydi, -im keladi."
+          },
+          "solution": [
+            "Vatan n undoshi bilan tugaydi, -im keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "O‘zbekiston - mening Vatanim"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "51f99192cf4a97e21dfcf7af6aa19c2fa3f3cfd86c01ad15483527b0b0d0762f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-24-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Uning ashula…» birikmasida qaysi qo‘shimcha mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-si"
+            },
+            {
+              "id": "o2",
+              "label": "-i"
+            },
+            {
+              "id": "o3",
+              "label": "-m"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ashula unli bilan tugaydi, III shaxs shakli -si.",
+            "incorrect": "Yana bir bor qarang: Ashula unli bilan tugaydi, III shaxs shakli -si."
+          },
+          "solution": [
+            "Ashula unli bilan tugaydi, III shaxs shakli -si."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 84,
+              "quote": "boychechak haqidagi ashulasi yoqib qoldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                84
+              ],
+              "page_text_sha256": [
+                "7a9cd6b03bf615f484b945f4fe8e103de6f392d9f1b9924546568321c20f2264"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-24-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Bizning vazifa…» birikmasidagi to‘liq otni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "vazifamiz"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vazifa oxirida a unlisi bor, -miz qo‘shiladi.",
+            "incorrect": "Yana bir bor qarang: Vazifa oxirida a unlisi bor, -miz qo‘shiladi."
+          },
+          "solution": [
+            "Vazifa oxirida a unlisi bor, -miz qo‘shiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Birlik Ko‘plik 1 vazifamiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b4d9f9069a1db476e1c0da173cc0d06a5209c8d062f724fce8b4f7621153b35b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-24-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sening xohish…» shakli qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "xohishing"
+            },
+            {
+              "id": "o2",
+              "label": "xohishng"
+            },
+            {
+              "id": "o3",
+              "label": "xohishim"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xohish undosh bilan tugaydi, -ing qo‘shiladi.",
+            "incorrect": "Yana bir bor qarang: Xohish undosh bilan tugaydi, -ing qo‘shiladi."
+          },
+          "solution": [
+            "Xohish undosh bilan tugaydi, -ing qo‘shiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "xohishim II xohishing xohishingiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b4d9f9069a1db476e1c0da173cc0d06a5209c8d062f724fce8b4f7621153b35b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-24-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi juftlik to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "onaing, kitobng"
+            },
+            {
+              "id": "o2",
+              "label": "onas, kitobsi"
+            },
+            {
+              "id": "o3",
+              "label": "onang, kitobing"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ona unli bilan, kitob undosh bilan tugaydi.",
+            "incorrect": "Yana bir bor qarang: Ona unli bilan, kitob undosh bilan tugaydi."
+          },
+          "solution": [
+            "Ona unli bilan, kitob undosh bilan tugaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "unli tovushdan so‘ng: -m, -ng, -si, -miz, -ngiz, -lari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            83,
+            84,
+            85,
+            86
+          ],
+          "page_text_sha256": [
+            "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20",
+            "7a9cd6b03bf615f484b945f4fe8e103de6f392d9f1b9924546568321c20f2264",
+            "51f99192cf4a97e21dfcf7af6aa19c2fa3f3cfd86c01ad15483527b0b0d0762f",
+            "b4d9f9069a1db476e1c0da173cc0d06a5209c8d062f724fce8b4f7621153b35b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p1-25-r1",
+      "sequence": 25,
+      "title": "Egalik qo‘shilganda tovush almashishi va tushishi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Almashadigan tovush",
+          "body": "Ayrim otlarda egalik qo‘shilganda oxirgi k — g, q — g‘ ga aylanadi: teragi, qishlog‘i.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "oxirgi k, q undoshlari g va g‘ tarzida talaffuz qilinadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tushadigan tovush va istisno",
+          "body": "O‘rin — o‘rni, shahar — shahri shakllarida ikkinchi bo‘g‘indagi unli tushadi. Noki, idroki, huquqi shakllarida asos undoshi saqlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "i, a, u unlilari tushib qoladi: o‘rni, shahri kabi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki xil o‘zgarish",
+          "problem": "«Qishloq» va «shahar»ga III shaxs egalik qo‘shimchasini qo‘shing.",
+          "steps": [
+            "Qishloq oxiridagi q g‘ ga aylanadi.",
+            "Shahar so‘zining ikkinchi a unlisi tushadi."
+          ],
+          "answer": "qishlog‘i, shahri",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "teragi, qishlog‘i"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p1-25-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Terak»ka III shaxs egalik qo‘shimchasini qo‘shib yozing.",
+          "answer": {
+            "type": "text",
+            "value": "teragi"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Terak oxiridagi k g ga almashadi.",
+            "incorrect": "Yana bir bor qarang: Terak oxiridagi k g ga almashadi."
+          },
+          "solution": [
+            "Terak oxiridagi k g ga almashadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "teragi, qishlog‘i"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-25-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«O‘rin»ga III shaxs egalik qo‘shimchasini qo‘shing.",
+          "answer": {
+            "type": "text",
+            "value": "o‘rni"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkinchi bo‘g‘indagi i tushadi.",
+            "incorrect": "Yana bir bor qarang: Ikkinchi bo‘g‘indagi i tushadi."
+          },
+          "solution": [
+            "Ikkinchi bo‘g‘indagi i tushadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "i, a, u unlilari tushib qoladi: o‘rni, shahri kabi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-25-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Huquq»ning III shaxs egalikli shakli qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "huqug‘i"
+            },
+            {
+              "id": "o2",
+              "label": "huquqsi"
+            },
+            {
+              "id": "o3",
+              "label": "huquqi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Huquqi shaklida q saqlanadi.",
+            "incorrect": "Yana bir bor qarang: Huquqi shaklida q saqlanadi."
+          },
+          "solution": [
+            "Huquqi shaklida q saqlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "noki, idroki, huquqi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-25-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Po‘choq» so‘ziga -i qo‘shilganda qaysi shakl keladi?",
+          "answer": {
+            "type": "text",
+            "value": "po‘chog‘i"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oxirgi q g‘ ga aylanadi.",
+            "incorrect": "Yana bir bor qarang: Oxirgi q g‘ ga aylanadi."
+          },
+          "solution": [
+            "Oxirgi q g‘ ga aylanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "qattiq po‘chog‘i"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "b4d9f9069a1db476e1c0da173cc0d06a5209c8d062f724fce8b4f7621153b35b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p1-25-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi juftlikda asos undoshi saqlangan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nok — noki"
+            },
+            {
+              "id": "o2",
+              "label": "terak — teragi"
+            },
+            {
+              "id": "o3",
+              "label": "qishloq — qishlog‘i"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nokda k saqlanadi.",
+            "incorrect": "Yana bir bor qarang: Nokda k saqlanadi."
+          },
+          "solution": [
+            "Nokda k saqlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "noki, idroki, huquqi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p1",
+              "file_name": "4-sinf-ona-tili.pdf",
+              "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p1",
+          "file_name": "4-sinf-ona-tili.pdf",
+          "sha256": "ad5634fce09303477fde34b062b8db23084c842f5b5df2e29c3cdbacba55e123",
+          "pdf_pages": [
+            83,
+            86
+          ],
+          "page_text_sha256": [
+            "c3e8a50bae7d76c8a69f3bf8e08ed8cdb332424f504e3c7043a4eb39a2842e20",
+            "b4d9f9069a1db476e1c0da173cc0d06a5209c8d062f724fce8b4f7621153b35b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

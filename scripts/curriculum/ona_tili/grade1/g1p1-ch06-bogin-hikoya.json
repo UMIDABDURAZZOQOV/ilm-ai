@@ -1,0 +1,674 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "ona-uz-g1-p1",
+  "chapter": {
+    "id": "ona-1-p1-ch06",
+    "order": 6,
+    "title": "Bo‘g‘in va kichik hikoya"
+  },
+  "lessons": [
+    {
+      "key": "ona-1-p1-16-r1",
+      "sequence": 16,
+      "title": "Ikki yoki uch bo‘g‘in?",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Unlilarni sana",
+          "body": "Har bir bo‘g‘inda bitta unli tovush bo‘ladi. So‘zni sekin ayt. Unlilarni sana. Ov-qat ikki bo‘g‘in.",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "So‘zlarni bo‘g‘inlarga"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "6c29631c950864a011a7f6c74411a3922eaf82b8b4991ad1ee68f0fad28d9006"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki savat",
+          "body": "Ovqat, piyola, pichoq, o‘quvchi so‘zlarini ayt. Ikki bo‘g‘inlilarni birinchi, uch bo‘g‘inlilarni ikkinchi savatga yoz.",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ovqat, sinfdosh, koinot"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "6c29631c950864a011a7f6c74411a3922eaf82b8b4991ad1ee68f0fad28d9006"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bo‘g‘inlardan so‘z",
+          "problem": "Pi, yo, la ni birlashtir.",
+          "steps": [
+            "Avval pi-yo ni ayt.",
+            "Oxiriga la ni qo‘sh."
+          ],
+          "answer": "Piyola. Uch bo‘g‘in bor.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Bo‘g‘inlarni to‘g‘ri"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "e4056441508f88b15fd13258389bf36ebaf9b5f110201318561ca955c46fa8f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p1-16-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Ovqat nechta bo‘g‘in? Raqam yoz.",
+          "answer": {
+            "type": "text",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ov-qat.",
+            "incorrect": "Yana bir bor qarang: Ov-qat."
+          },
+          "solution": [
+            "Ov-qat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ovqat, sinfdosh, koinot"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "6c29631c950864a011a7f6c74411a3922eaf82b8b4991ad1ee68f0fad28d9006"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-16-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Uch bo‘g‘inli so‘zni top.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ovqat"
+            },
+            {
+              "id": "o2",
+              "label": "pichoq"
+            },
+            {
+              "id": "o3",
+              "label": "piyola"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Pi-yo-la.",
+            "incorrect": "Yana bir bor qarang: Pi-yo-la."
+          },
+          "solution": [
+            "Pi-yo-la."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ovqat, sinfdosh, koinot"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "6c29631c950864a011a7f6c74411a3922eaf82b8b4991ad1ee68f0fad28d9006"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-16-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Pichoqni bo‘g‘inlarga ajrat.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "pi-choq"
+            },
+            {
+              "id": "o2",
+              "label": "pich-oq"
+            },
+            {
+              "id": "o3",
+              "label": "p-i-choq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ch bir tovushni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Ch bir tovushni bildiradi."
+          },
+          "solution": [
+            "Ch bir tovushni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "So‘zlarni bo‘g‘inlarga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "6c29631c950864a011a7f6c74411a3922eaf82b8b4991ad1ee68f0fad28d9006"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-16-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "O‘, quv, chi bo‘g‘inlaridan so‘z yoz.",
+          "answer": {
+            "type": "text",
+            "value": "o‘quvchi"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bo‘g‘inlar ketma-ket qo‘shildi.",
+            "incorrect": "Yana bir bor qarang: Bo‘g‘inlar ketma-ket qo‘shildi."
+          },
+          "solution": [
+            "Bo‘g‘inlar ketma-ket qo‘shildi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Bo‘g‘inlarni to‘g‘ri"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "e4056441508f88b15fd13258389bf36ebaf9b5f110201318561ca955c46fa8f2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-16-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Har bo‘g‘inda nechta unli tovush bor? Raqam yoz.",
+          "answer": {
+            "type": "text",
+            "value": "1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bitta unli bo‘ladi.",
+            "incorrect": "Yana bir bor qarang: Bitta unli bo‘ladi."
+          },
+          "solution": [
+            "Bitta unli bo‘ladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "So‘zlarni bo‘g‘inlarga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "6c29631c950864a011a7f6c74411a3922eaf82b8b4991ad1ee68f0fad28d9006"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p1",
+          "file_name": "1-sinf-ona-tili.pdf",
+          "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+          "pdf_pages": [
+            63,
+            64
+          ],
+          "page_text_sha256": [
+            "6c29631c950864a011a7f6c74411a3922eaf82b8b4991ad1ee68f0fad28d9006",
+            "e4056441508f88b15fd13258389bf36ebaf9b5f110201318561ca955c46fa8f2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-1-p1-17-r1",
+      "sequence": 17,
+      "title": "Yosh bog‘bon haqida matn",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Gaplarni bog‘la",
+          "body": "Matnda gaplar bir mavzu haqida bo‘ladi. Avval nima bo‘lganini ayt. Keyin nima bo‘lganini yoz. Oxirida natijani ayt.",
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Matnni mazmuniga ko‘ra"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "332732b966211cb3310bd2f1a762006af9ebf985a2376f579a4e5961bd8a95b1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yosh bog‘bon",
+          "body": "Anvar nima ekdi? Uni qanday parvarish qildi? Natija qanday bo‘ldi? Har bir savolga bitta gap yoz. Matnga nom qo‘y.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Mehnatsevar Anvar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "693c134cb768ea333960a68f8dce4b937edd4bcfc971c65e1794e152b6ed0789"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Uch gap",
+          "problem": "Ko‘chat haqida kichik matn tuz.",
+          "steps": [
+            "Avval ekish va sug‘orishni ayt.",
+            "Oxirida natijani yoz."
+          ],
+          "answer": "Anvar ko‘chat ekdi. U ko‘chatni sug‘ordi. Ko‘chat barg yozdi.",
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Ko‘chat parvarishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "693c134cb768ea333960a68f8dce4b937edd4bcfc971c65e1794e152b6ed0789"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p1-17-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Kim ko‘chat ekdi?",
+          "answer": {
+            "type": "text",
+            "value": "Anvar"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rejada Anvar aytilgan.",
+            "incorrect": "Yana bir bor qarang: Rejada Anvar aytilgan."
+          },
+          "solution": [
+            "Rejada Anvar aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Mehnatsevar Anvar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "693c134cb768ea333960a68f8dce4b937edd4bcfc971c65e1794e152b6ed0789"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-17-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ko‘chatga nima berdi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "suv"
+            },
+            {
+              "id": "o2",
+              "label": "qalam"
+            },
+            {
+              "id": "o3",
+              "label": "kitob"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U ko‘chatni sug‘ordi.",
+            "incorrect": "Yana bir bor qarang: U ko‘chatni sug‘ordi."
+          },
+          "solution": [
+            "U ko‘chatni sug‘ordi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Ko‘chat parvarishi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "693c134cb768ea333960a68f8dce4b937edd4bcfc971c65e1794e152b6ed0789"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-17-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi ish avval bo‘ldi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "barg yozdi"
+            },
+            {
+              "id": "o2",
+              "label": "ekdi"
+            },
+            {
+              "id": "o3",
+              "label": "meva terdi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘chat avval ekiladi.",
+            "incorrect": "Yana bir bor qarang: Ko‘chat avval ekiladi."
+          },
+          "solution": [
+            "Ko‘chat avval ekiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Matnni mazmuniga ko‘ra"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "332732b966211cb3310bd2f1a762006af9ebf985a2376f579a4e5961bd8a95b1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-17-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Matnga mos nom qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qishki o‘yin"
+            },
+            {
+              "id": "o2",
+              "label": "Yosh bog‘bon"
+            },
+            {
+              "id": "o3",
+              "label": "Avtobus"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bola ko‘chat o‘stirdi.",
+            "incorrect": "Yana bir bor qarang: Bola ko‘chat o‘stirdi."
+          },
+          "solution": [
+            "Bola ko‘chat o‘stirdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 87,
+              "quote": "Mehnatsevar Anvar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                87
+              ],
+              "page_text_sha256": [
+                "693c134cb768ea333960a68f8dce4b937edd4bcfc971c65e1794e152b6ed0789"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-17-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«U ko‘chatni sug‘ordi» oxiriga qaysi belgi mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘roq"
+            },
+            {
+              "id": "o2",
+              "label": "vergul"
+            },
+            {
+              "id": "o3",
+              "label": "nuqta"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu xabar gap.",
+            "incorrect": "Yana bir bor qarang: Bu xabar gap."
+          },
+          "solution": [
+            "Bu xabar gap."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 86,
+              "quote": "Matnni mazmuniga ko‘ra"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                86
+              ],
+              "page_text_sha256": [
+                "332732b966211cb3310bd2f1a762006af9ebf985a2376f579a4e5961bd8a95b1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p1",
+          "file_name": "1-sinf-ona-tili.pdf",
+          "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+          "pdf_pages": [
+            86,
+            87
+          ],
+          "page_text_sha256": [
+            "332732b966211cb3310bd2f1a762006af9ebf985a2376f579a4e5961bd8a95b1",
+            "693c134cb768ea333960a68f8dce4b937edd4bcfc971c65e1794e152b6ed0789"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

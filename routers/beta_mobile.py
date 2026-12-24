@@ -70,6 +70,7 @@ SCHEMAS = dict(fizika=physics_preview, kimyo=chemistry_preview, jahon_tarixi=wor
 # Matematika answers are a choice_id or a typed value: the same request shapes.
 SCHEMAS['matematika'] = physics_preview
 SCHEMAS['geografiya'] = physics_preview
+SCHEMAS['ona_tili'] = physics_preview
 
 def beta_db(db: Session = Depends(get_db)):
     beta.gate(db)
@@ -389,7 +390,7 @@ def create_router(prefix, db_dependency):
 
     @router.post('/v2/{subject}/attempts/{sid}/review')
     def review(subject: str, sid: str, db: DB, uid: UID, data: dict = Body(...)):
-        """Missed-question review round; grades without recording (Matematika, Geografiya)."""
+        """Missed-question review round; grades without recording (Matematika, Geografiya, Ona tili)."""
         runtime = beta.adapter(db, subject)[0]
         if not hasattr(runtime, 'review'):
             raise HTTPException(404, 'review_not_available')

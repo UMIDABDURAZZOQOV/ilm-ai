@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "ona-uz-g1-p2",
+  "chapter": {
+    "id": "ona-1-p2-ch04",
+    "order": 4,
+    "title": "Shaxs va narsani takrorlash"
+  },
+  "lessons": [
+    {
+      "key": "ona-1-p2-09-r1",
+      "sequence": 9,
+      "title": "Kim va nima? To‘rt sehrli so‘z",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Savol ber",
+          "body": "Odamga kim, narsaga nima deb savol beramiz. Bola — kim? Piyola — nima? Bir necha odamni kimlar deb so‘raymiz.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "piyola, uzum, gul"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "a03049d830e969f535613e8ee677cb9fe6c58d63cde9b235270b97cf85a2675f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Odobli so‘z",
+          "body": "Assalom, marhamat, rahmat, sog‘ bo‘ling so‘zlarini ayt. Ertalab salomlashish va nonushtadan so‘ng rahmat aytishni mashq qil.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "To‘rttovi - to‘rt sehrgar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "45f8d0068af9bf84d795c04fc4de2650fcab250e6330c9c32501364fda40d332"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Nonushtada",
+          "problem": "«Umar onasiga rahmat aytdi» gapini o‘qi.",
+          "steps": [
+            "Kim rahmat aytdi? Umar.",
+            "Kimga aytdi? Onasiga."
+          ],
+          "answer": "Umar va ona shaxsni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "xushmuomalalikni ifodalovchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "ce4643b35720457f28a90593c86a8f3c53aa96ef6549818afd10dfa808708480"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p2-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Nutq nimalardan tuziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sonlardan"
+            },
+            {
+              "id": "o2",
+              "label": "ranglardan"
+            },
+            {
+              "id": "o3",
+              "label": "gaplardan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gaplar bilan fikr bildiramiz.",
+            "incorrect": "Yana bir bor qarang: Gaplar bilan fikr bildiramiz."
+          },
+          "solution": [
+            "Gaplar bilan fikr bildiramiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Nutq nimalardan tuziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "a03049d830e969f535613e8ee677cb9fe6c58d63cde9b235270b97cf85a2675f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Kim?» so‘rog‘iga javobni tanla.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "piyola"
+            },
+            {
+              "id": "o2",
+              "label": "tikuvchi"
+            },
+            {
+              "id": "o3",
+              "label": "uzum"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tikuvchi odam.",
+            "incorrect": "Yana bir bor qarang: Tikuvchi odam."
+          },
+          "solution": [
+            "Tikuvchi odam."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "piyola, uzum, gul"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "a03049d830e969f535613e8ee677cb9fe6c58d63cde9b235270b97cf85a2675f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Gul so‘ziga qaysi savol mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nima"
+            },
+            {
+              "id": "o2",
+              "label": "kim"
+            },
+            {
+              "id": "o3",
+              "label": "kimlar"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gul shaxs emas.",
+            "incorrect": "Yana bir bor qarang: Gul shaxs emas."
+          },
+          "solution": [
+            "Gul shaxs emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "piyola, uzum, gul"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "a03049d830e969f535613e8ee677cb9fe6c58d63cde9b235270b97cf85a2675f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-09-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yordam uchun nima deysan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kecha"
+            },
+            {
+              "id": "o2",
+              "label": "Kitob"
+            },
+            {
+              "id": "o3",
+              "label": "Rahmat"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rahmat minnatdorlikni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Rahmat minnatdorlikni bildiradi."
+          },
+          "solution": [
+            "Rahmat minnatdorlikni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "xushmuomalalikni ifodalovchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "ce4643b35720457f28a90593c86a8f3c53aa96ef6549818afd10dfa808708480"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p2-09-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«To‘rt sehrgar»da nechta odobli so‘z va ifoda bor? Raqam yoz.",
+          "answer": {
+            "type": "text",
+            "value": "4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! She’rda to‘rtta ifoda sanaladi.",
+            "incorrect": "Yana bir bor qarang: She’rda to‘rtta ifoda sanaladi."
+          },
+          "solution": [
+            "She’rda to‘rtta ifoda sanaladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "To‘rttovi - to‘rt sehrgar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p2",
+              "file_name": "1-sinf-ona-tili-2-qism.pdf",
+              "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "45f8d0068af9bf84d795c04fc4de2650fcab250e6330c9c32501364fda40d332"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p2",
+          "file_name": "1-sinf-ona-tili-2-qism.pdf",
+          "sha256": "31f82ade091cddb0239afe4cf91464e9173db2ea093792893433deb78cbb1578",
+          "pdf_pages": [
+            23,
+            25,
+            26
+          ],
+          "page_text_sha256": [
+            "a03049d830e969f535613e8ee677cb9fe6c58d63cde9b235270b97cf85a2675f",
+            "45f8d0068af9bf84d795c04fc4de2650fcab250e6330c9c32501364fda40d332",
+            "ce4643b35720457f28a90593c86a8f3c53aa96ef6549818afd10dfa808708480"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

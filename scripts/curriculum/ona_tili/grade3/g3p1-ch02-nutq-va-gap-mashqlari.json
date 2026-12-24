@@ -1,0 +1,1442 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p1",
+  "chapter": {
+    "id": "ona-3-p1-ch02",
+    "order": 2,
+    "title": "Nutq, gap turlari va tinish belgilari"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p1-05-r1",
+      "sequence": 5,
+      "title": "Nutq: tugallangan fikr va bog‘langan gaplar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tugallangan fikr",
+          "body": "Gap tugallangan fikrni bildiradi. So‘zlar ma’no jihatdan bog‘lanib, gap tuzadi.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Har bir gap biror tugallangan fikrni ifodalaydi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "d661019e922d376a146a6d2f0ec4b3e1b95133ca8a292e39b6657e58cfce5db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Hikoya tuzish",
+          "body": "Bir mavzuni tanlang. Har bir fikrni alohida gapda ayting. Gaplarni bir-biriga mazmunan bog‘lang.",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "mavzusida kichik hikoya tuzing va yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "d661019e922d376a146a6d2f0ec4b3e1b95133ca8a292e39b6657e58cfce5db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "So‘zlardan gap",
+          "problem": "«Bizning», «sport maydonchasi», «mahallamizda», «bor» so‘zlaridan gap tuzing.",
+          "steps": [
+            "Gap kimning mahallasi haqida ekanini aniqlaymiz.",
+            "Qayerda nima borligini ifodalaymiz."
+          ],
+          "answer": "Bizning mahallamizda sport maydonchasi bor.",
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Mahallamizda sport maydonchasi bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "3998ed4b80867a61033ca92c9d44f37a6536a7c812c6df7fff0b9fd4baaaa54a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p1-05-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi qatorda tugallangan fikr bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Futbol maydonida"
+            },
+            {
+              "id": "o2",
+              "label": "Mahallamizdagi katta"
+            },
+            {
+              "id": "o3",
+              "label": "Bolalar futbol o‘ynaydi."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi qatorda bolalar nima qilayotgani to‘liq aytilgan.",
+            "incorrect": "Yana bir bor qarang: Birinchi qatorda bolalar nima qilayotgani to‘liq aytilgan."
+          },
+          "solution": [
+            "Birinchi qatorda bolalar nima qilayotgani to‘liq aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Har bir gap biror tugallangan fikrni ifodalaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "d661019e922d376a146a6d2f0ec4b3e1b95133ca8a292e39b6657e58cfce5db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-05-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Mahallamizda sport maydonchasi bor.» gapidan keyin qaysi gap mos keladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Daraxt kuzda barg to‘kadi."
+            },
+            {
+              "id": "o2",
+              "label": "Choynak oshxonada turibdi."
+            },
+            {
+              "id": "o3",
+              "label": "U yerda futbol o‘ynaymiz."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! U yerda so‘zlari oldingi gapdagi maydonchaga ishora qiladi.",
+            "incorrect": "Yana bir bor qarang: U yerda so‘zlari oldingi gapdagi maydonchaga ishora qiladi."
+          },
+          "solution": [
+            "U yerda so‘zlari oldingi gapdagi maydonchaga ishora qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "U yerda o‘rtoqlarim bilan maza qilib futbol o‘ynaymiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "3998ed4b80867a61033ca92c9d44f37a6536a7c812c6df7fff0b9fd4baaaa54a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-05-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bizning oilamiz» mavzusiga qaysi gap mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Yer Quyosh atrofida aylanadi."
+            },
+            {
+              "id": "o2",
+              "label": "Do‘konda qalamlar sotiladi."
+            },
+            {
+              "id": "o3",
+              "label": "Dam olish kuni oilamiz bilan sayr qilamiz."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu gap oilaning birgalikdagi mashg‘ulotini tasvirlaydi.",
+            "incorrect": "Yana bir bor qarang: Bu gap oilaning birgalikdagi mashg‘ulotini tasvirlaydi."
+          },
+          "solution": [
+            "Bu gap oilaning birgalikdagi mashg‘ulotini tasvirlaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "mavzusida kichik hikoya tuzing va yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "d661019e922d376a146a6d2f0ec4b3e1b95133ca8a292e39b6657e58cfce5db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-05-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gapdagi so‘zlar mazmunan bog‘langan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Men sport maydonida qalam."
+            },
+            {
+              "id": "o2",
+              "label": "Men sport maydonida yugurdim."
+            },
+            {
+              "id": "o3",
+              "label": "Men maydonida va sport."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kim, qayerda va nima qilgani o‘zaro mos.",
+            "incorrect": "Yana bir bor qarang: Kim, qayerda va nima qilgani o‘zaro mos."
+          },
+          "solution": [
+            "Kim, qayerda va nima qilgani o‘zaro mos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Gapdagi so‘zlar ma‘no jihatdan bir-biriga bog‘liq bo‘ladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "d661019e922d376a146a6d2f0ec4b3e1b95133ca8a292e39b6657e58cfce5db1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-05-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Matnga sarlavha tanlashda nimaga qaraysiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Faqat birinchi so‘ziga"
+            },
+            {
+              "id": "o2",
+              "label": "Gaplarning uzunligiga"
+            },
+            {
+              "id": "o3",
+              "label": "Matnning asosiy mavzusiga"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sarlavha matnda nima haqida gap borishini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Sarlavha matnda nima haqida gap borishini bildiradi."
+          },
+          "solution": [
+            "Sarlavha matnda nima haqida gap borishini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Matnga sarlavha qo‘yib, ko‘chiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "3998ed4b80867a61033ca92c9d44f37a6536a7c812c6df7fff0b9fd4baaaa54a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p1",
+          "file_name": "3-sinf-ona-tili.pdf",
+          "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+          "pdf_pages": [
+            11,
+            12
+          ],
+          "page_text_sha256": [
+            "d661019e922d376a146a6d2f0ec4b3e1b95133ca8a292e39b6657e58cfce5db1",
+            "3998ed4b80867a61033ca92c9d44f37a6536a7c812c6df7fff0b9fd4baaaa54a"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p1-06-r1",
+      "sequence": 6,
+      "title": "Gap va uning turlari: maqsad va tinish belgisi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Gap qanday boshlanadi?",
+          "body": "Yozuvda gapning birinchi so‘zi bosh harfdan boshlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Yozuvda har bir gapning birinchi so‘zi bosh harf bilan boshlanadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "3189bec3c0cc43809c89adde28ebf83e765ac37da16ff7e9e0e9d812bc66c9f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gap nima maqsadda aytiladi?",
+          "body": "Darak gap xabar beradi. So‘roq gap savol beradi. Buyruq gap biror ishni bajarishni so‘raydi yoki buyuradi.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "darak, so‘roq va buyruq gaplardan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "d37f69f86208ac15f8bde00b1f4033e19a4525bc417f9ae362958deaf1a31c50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir mavzudagi uch gap",
+          "problem": "Kutubxona haqida xabar, savol va iltimos ayting.",
+          "steps": [
+            "Xabar bering, so‘ng savol tuzing.",
+            "Iltimos orqali bajariladigan ishni ayting."
+          ],
+          "answer": "Kutubxona ochiq. Kutubxona qachon yopiladi? Iltimos, kitobni qaytaring.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "darak, so‘roq va buyruq gaplardan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "d37f69f86208ac15f8bde00b1f4033e19a4525bc417f9ae362958deaf1a31c50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p1-06-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap xabar bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bugun kutubxona ochiq."
+            },
+            {
+              "id": "o2",
+              "label": "Kutubxona ochiqmi?"
+            },
+            {
+              "id": "o3",
+              "label": "Kitobni olib keling."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Darak gap kutubxonaning holati haqida xabar beradi.",
+            "incorrect": "Yana bir bor qarang: Darak gap kutubxonaning holati haqida xabar beradi."
+          },
+          "solution": [
+            "Darak gap kutubxonaning holati haqida xabar beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "darak, so‘roq va buyruq gaplardan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "d37f69f86208ac15f8bde00b1f4033e19a4525bc417f9ae362958deaf1a31c50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-06-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Uy vazifasini bajardingizmi» oxiriga qaysi belgi qo‘yiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "."
+            },
+            {
+              "id": "o2",
+              "label": "!"
+            },
+            {
+              "id": "o3",
+              "label": "?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gap savol berayotgani uchun so‘roq belgisi kerak.",
+            "incorrect": "Yana bir bor qarang: Gap savol berayotgani uchun so‘roq belgisi kerak."
+          },
+          "solution": [
+            "Gap savol berayotgani uchun so‘roq belgisi kerak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "nechta gapga so‘roq belgisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "3189bec3c0cc43809c89adde28ebf83e765ac37da16ff7e9e0e9d812bc66c9f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-06-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap biror ishni bajarishni so‘raydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Daftaringizni oching."
+            },
+            {
+              "id": "o2",
+              "label": "Daftarim shu yerda."
+            },
+            {
+              "id": "o3",
+              "label": "Daftar qayerda?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Oching — bajarish so‘ralgan ish.",
+            "incorrect": "Yana bir bor qarang: Oching — bajarish so‘ralgan ish."
+          },
+          "solution": [
+            "Oching — bajarish so‘ralgan ish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "darak, so‘roq va buyruq gaplardan foydalaning"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "d37f69f86208ac15f8bde00b1f4033e19a4525bc417f9ae362958deaf1a31c50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-06-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap to‘g‘ri boshlangan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gulrux Kitob o‘qidi."
+            },
+            {
+              "id": "o2",
+              "label": "gulrux kitob o‘qidi."
+            },
+            {
+              "id": "o3",
+              "label": "Gulrux kitob o‘qidi."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gap bosh harf bilan boshlanadi.",
+            "incorrect": "Yana bir bor qarang: Gap bosh harf bilan boshlanadi."
+          },
+          "solution": [
+            "Gap bosh harf bilan boshlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Yozuvda har bir gapning birinchi so‘zi bosh harf bilan boshlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "3189bec3c0cc43809c89adde28ebf83e765ac37da16ff7e9e0e9d812bc66c9f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-06-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Hikoya juda qiziq edi.» gapining oxirida nima bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "undov belgisi"
+            },
+            {
+              "id": "o2",
+              "label": "nuqta"
+            },
+            {
+              "id": "o3",
+              "label": "so‘roq belgisi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xabar mazmunidagi gap nuqta bilan tugagan.",
+            "incorrect": "Yana bir bor qarang: Xabar mazmunidagi gap nuqta bilan tugagan."
+          },
+          "solution": [
+            "Xabar mazmunidagi gap nuqta bilan tugagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Matnda nechta gapga nuqta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "3189bec3c0cc43809c89adde28ebf83e765ac37da16ff7e9e0e9d812bc66c9f7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p1",
+          "file_name": "3-sinf-ona-tili.pdf",
+          "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+          "pdf_pages": [
+            46,
+            47
+          ],
+          "page_text_sha256": [
+            "3189bec3c0cc43809c89adde28ebf83e765ac37da16ff7e9e0e9d812bc66c9f7",
+            "d37f69f86208ac15f8bde00b1f4033e19a4525bc417f9ae362958deaf1a31c50"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p1-07-r1",
+      "sequence": 7,
+      "title": "So‘roq gapni mustahkamlash: savol tuzish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ma’lumot so‘rash",
+          "body": "So‘roq gap javob kutadigan gapdir. Yozuvda uning oxiriga so‘roq belgisi qo‘yiladi.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Sizning kun tartibingiz qanday?"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "1a4967c9f0d799939d9d5964c00837a277101f00001e71db7482dc85aa511cdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Savolning maqsadi",
+          "body": "Nimani bilmoqchi bo‘lsangiz, o‘sha joyga mos so‘roq so‘zini qo‘ying. Vaqt uchun qachon?, narsa uchun nima?, belgi yoki usul uchun qanday? so‘raladi.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "foydali jihatlarini bilasiz?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "af9dc650b766b91c1d6041ddfedeb57caab1cb45dc0bc4d43b12350aa7ba0955"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tavsiyadan savol tuzish",
+          "problem": "«Kattalarga salom ber.» gapini so‘roq gapga aylantiring.",
+          "steps": [
+            "Kimga salom berishni so‘ramoqchimiz.",
+            "Kattalarga o‘rniga kimga so‘zini ishlatamiz."
+          ],
+          "answer": "Kimga salom berish kerak?",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Ularni so‘roq gaplarga aylantiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "4ad5af1809cd607e84b2902c7781b3c5c29f9d0e8699e6dae8aa25a24d89f63f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p1-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap kun tartibi haqida savol beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Men vaqtida uyg‘onaman."
+            },
+            {
+              "id": "o2",
+              "label": "Vaqtida uyg‘oning."
+            },
+            {
+              "id": "o3",
+              "label": "Kun tartibingiz qanday?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday so‘zi kun tartibi haqida ma’lumot so‘raydi.",
+            "incorrect": "Yana bir bor qarang: Qanday so‘zi kun tartibi haqida ma’lumot so‘raydi."
+          },
+          "solution": [
+            "Qanday so‘zi kun tartibi haqida ma’lumot so‘raydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Sizning kun tartibingiz qanday?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "1a4967c9f0d799939d9d5964c00837a277101f00001e71db7482dc85aa511cdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-07-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Badantarbiya vaqtini bilish uchun qaysi savolni berasiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kim badantarbiya qiladi?"
+            },
+            {
+              "id": "o2",
+              "label": "Nega badantarbiya qilasiz?"
+            },
+            {
+              "id": "o3",
+              "label": "Qachon badantarbiya qilasiz?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qachon savoli vaqtni so‘raydi.",
+            "incorrect": "Yana bir bor qarang: Qachon savoli vaqtni so‘raydi."
+          },
+          "solution": [
+            "Qachon savoli vaqtni so‘raydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Tongda jismoniy mashqlar uchun 10 daqiqa vaqt ajrating"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "4ad5af1809cd607e84b2902c7781b3c5c29f9d0e8699e6dae8aa25a24d89f63f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-07-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Kitobni qanday tanlaysiz» gapiga qaysi belgini qo‘yasiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "."
+            },
+            {
+              "id": "o2",
+              "label": "!"
+            },
+            {
+              "id": "o3",
+              "label": "?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gap kitob tanlash usulini so‘raydi.",
+            "incorrect": "Yana bir bor qarang: Gap kitob tanlash usulini so‘raydi."
+          },
+          "solution": [
+            "Gap kitob tanlash usulini so‘raydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "kitobni qanday qilib to‘g‘ri tanlash mumkin?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "d5aeefd7f2457976006117f6e6978a3a755f1e3c1b30ae5893a56fcd9053ca75"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-07-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Kitobni o‘qi.» gapini ma’nosiga mos savolga aylantiring.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qaysi kitobni o‘qish kerak?"
+            },
+            {
+              "id": "o2",
+              "label": "Kitob o‘qildi."
+            },
+            {
+              "id": "o3",
+              "label": "Kitobni tez o‘qi!"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Savol qaysi kitobni tanlashni aniqlaydi.",
+            "incorrect": "Yana bir bor qarang: Savol qaysi kitobni tanlashni aniqlaydi."
+          },
+          "solution": [
+            "Savol qaysi kitobni tanlashni aniqlaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "Avval qaysi kitobni o‘qish kerakligini-chi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "d5aeefd7f2457976006117f6e6978a3a755f1e3c1b30ae5893a56fcd9053ca75"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-07-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gapga «Ha, bilaman» deb javob bersa bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Badantarbiya qachon boshlanadi?"
+            },
+            {
+              "id": "o2",
+              "label": "Badantarbiya qilishni boshlang."
+            },
+            {
+              "id": "o3",
+              "label": "Badantarbiyaning foydasini bilasizmi?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bilasizmi? savoliga ha yoki yo‘q deb javob berish mumkin.",
+            "incorrect": "Yana bir bor qarang: Bilasizmi? savoliga ha yoki yo‘q deb javob berish mumkin."
+          },
+          "solution": [
+            "Bilasizmi? savoliga ha yoki yo‘q deb javob berish mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "juda zarur ekanini bilasizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "4ad5af1809cd607e84b2902c7781b3c5c29f9d0e8699e6dae8aa25a24d89f63f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p1",
+          "file_name": "3-sinf-ona-tili.pdf",
+          "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+          "pdf_pages": [
+            61,
+            62,
+            63,
+            65
+          ],
+          "page_text_sha256": [
+            "1a4967c9f0d799939d9d5964c00837a277101f00001e71db7482dc85aa511cdf",
+            "af9dc650b766b91c1d6041ddfedeb57caab1cb45dc0bc4d43b12350aa7ba0955",
+            "4ad5af1809cd607e84b2902c7781b3c5c29f9d0e8699e6dae8aa25a24d89f63f",
+            "d5aeefd7f2457976006117f6e6978a3a755f1e3c1b30ae5893a56fcd9053ca75"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p1-08-r1",
+      "sequence": 8,
+      "title": "His-hayajon gaplar: matnda undov belgisini tanlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Kuchli his",
+          "body": "Gap quvonch, hayrat yoki xavotir kabi kuchli his bilan aytilsa, oxiriga undov belgisi qo‘yiladi.",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Buni men qilaman! Men boraman!"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "41d9bd93f5d828f8583d8b7bf50b5cc4d1c0ade6e19629d439a9772a051956d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Matndagi belgilar",
+          "body": "Belgini gapning maqsadi va ohangiga qarab tanlang. Tinch xabar nuqta, savol so‘roq, kuchli his bilan aytilgan gap undov bilan tugashi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "Nima uchun oxirgi gapda undov belgisi qo‘yilganini tushuntiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "cd94950da4f21abd1ae080c2a1b734d7bae3c58f4248d4fef2fae6aa00f76ec0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir voqea, ikki ohang",
+          "problem": "«Bu Sharlotta» gapi hayrat bilan aytilgan bo‘lsa, qanday yoziladi?",
+          "steps": [
+            "Gapiruvchi Sharlottani ko‘rib hayron bo‘ldi.",
+            "Hayratni yozuvda undov bilan ko‘rsatamiz."
+          ],
+          "answer": "Bu Sharlotta!",
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Bu Sharlotta!"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "41d9bd93f5d828f8583d8b7bf50b5cc4d1c0ade6e19629d439a9772a051956d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p1-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Voy, qanday ajoyib sovg‘a» gapiga qaysi belgi mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "!"
+            },
+            {
+              "id": "o2",
+              "label": "?"
+            },
+            {
+              "id": "o3",
+              "label": ","
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kuchli quvonch undov belgisi bilan beriladi.",
+            "incorrect": "Yana bir bor qarang: Kuchli quvonch undov belgisi bilan beriladi."
+          },
+          "solution": [
+            "Kuchli quvonch undov belgisi bilan beriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Buni men qilaman! Men boraman!"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "41d9bd93f5d828f8583d8b7bf50b5cc4d1c0ade6e19629d439a9772a051956d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-08-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Nodira, kutubxonada shug‘ullanamizmi» gapining oxiriga nima qo‘yiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "?"
+            },
+            {
+              "id": "o2",
+              "label": "!"
+            },
+            {
+              "id": "o3",
+              "label": ","
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gapda birga shug‘ullanish haqida savol berilgan.",
+            "incorrect": "Yana bir bor qarang: Gapda birga shug‘ullanish haqida savol berilgan."
+          },
+          "solution": [
+            "Gapda birga shug‘ullanish haqida savol berilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "darsdan keyin kutubxonada shug‘ullanamizmi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "cd94950da4f21abd1ae080c2a1b734d7bae3c58f4248d4fef2fae6aa00f76ec0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-08-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap kuchli hayajon bilan aytilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kitob stol ustida."
+            },
+            {
+              "id": "o2",
+              "label": "Qarang, kitobimiz topildi!"
+            },
+            {
+              "id": "o3",
+              "label": "Kitob qayerda?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qarang va undov belgisi hayajonli ohangni ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Qarang va undov belgisi hayajonli ohangni ko‘rsatadi."
+          },
+          "solution": [
+            "Qarang va undov belgisi hayajonli ohangni ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Qandaydir ko‘ngilsiz hodisa ro‘y bergan!"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "41d9bd93f5d828f8583d8b7bf50b5cc4d1c0ade6e19629d439a9772a051956d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-08-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sharlotta yolg‘iz keldi» gapi tinch xabar bo‘lsa, qaysi belgi mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "?"
+            },
+            {
+              "id": "o2",
+              "label": "!"
+            },
+            {
+              "id": "o3",
+              "label": "."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sokin xabar nuqta bilan tugaydi.",
+            "incorrect": "Yana bir bor qarang: Sokin xabar nuqta bilan tugaydi."
+          },
+          "solution": [
+            "Sokin xabar nuqta bilan tugaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "U yolg‘iz kelgani aniq."
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "41d9bd93f5d828f8583d8b7bf50b5cc4d1c0ade6e19629d439a9772a051956d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p1-08-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Buni men qilaman!» gapidagi undov nimani ko‘rsatadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘zlovchi fikrini kuchli ohangda aytganini"
+            },
+            {
+              "id": "o2",
+              "label": "so‘zlovchi savol berganini"
+            },
+            {
+              "id": "o3",
+              "label": "gap hali tugamaganini"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Undov belgi gapning kuchli ohangini ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Undov belgi gapning kuchli ohangini ifodalaydi."
+          },
+          "solution": [
+            "Undov belgi gapning kuchli ohangini ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 69,
+              "quote": "Buni men qilaman! Men boraman!"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p1",
+              "file_name": "3-sinf-ona-tili.pdf",
+              "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+              "pdf_pages": [
+                69
+              ],
+              "page_text_sha256": [
+                "41d9bd93f5d828f8583d8b7bf50b5cc4d1c0ade6e19629d439a9772a051956d0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p1",
+          "file_name": "3-sinf-ona-tili.pdf",
+          "sha256": "82fbaff38b8a7b1a0246f53961d6df7ec555bb6b5570490d335cdce865e039fe",
+          "pdf_pages": [
+            69,
+            71
+          ],
+          "page_text_sha256": [
+            "41d9bd93f5d828f8583d8b7bf50b5cc4d1c0ade6e19629d439a9772a051956d0",
+            "cd94950da4f21abd1ae080c2a1b734d7bae3c58f4248d4fef2fae6aa00f76ec0"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

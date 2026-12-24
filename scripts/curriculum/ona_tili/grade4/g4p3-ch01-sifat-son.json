@@ -1,0 +1,876 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 4,
+  "book_id": "ona-uz-g4-p3",
+  "chapter": {
+    "id": "ona-4-p3-ch01",
+    "order": 1,
+    "title": "Sifat va son"
+  },
+  "lessons": [
+    {
+      "key": "ona-4-p3-01-r1",
+      "sequence": 1,
+      "title": "Sifat: yasalishi va imlosi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Sifat",
+          "body": "Shaxs-narsa **belgisini** bildirgan so‘z — **sifat** (Qanday? Qanaqa?).",
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Shaxs-narsa belgisini bildirgan so‘z sifat deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "7abfa67663e5e0a57bb130eecda6ff0ba5ed40a65198790a72278f6083fe49e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sifat yasovchi qo‘shimchalar",
+          "body": "**-li, -siz, -dor**: *bilim — bilimli o‘quvchi*, *shakar — shakarsiz qahva*, *pul — puldor inson*.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "bilim - bilimli o‘quvchi, shakar - shakarsiz qahva, pul - puldor inson"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "587e2b070a384c500b875164546bd2df9c5c801e14ab553e744b145fd3f4523d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Imlosi",
+          "body": "Belgini kuchaytiruvchi/ozaytiruvchi sifatlar: **chiziqcha** bilan — *to‘ppa-to‘g‘ri, sap-sariq*; **qo‘shib** — *oppoq, ko‘kimtir*; **ajratib** — *to‘q qizil, och pushti*.",
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Belgini kuchaytirib yoki ozaytirib ko‘rsatuvchi sifatlar"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "d58b0529d496e7e2006bbcea5e3c469021ef6ddf1b40d0be1d555776e3dc79f1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sifat yasash",
+          "problem": "«shakar» otidan «shakari yo‘q» ma’nosidagi sifat yasang.",
+          "steps": [
+            "Belgiga ega emaslik.",
+            "-siz qo‘shiladi."
+          ],
+          "answer": "shakarsiz",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "bilim - bilimli o‘quvchi, shakar - shakarsiz qahva, pul - puldor inson"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "587e2b070a384c500b875164546bd2df9c5c801e14ab553e744b145fd3f4523d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p3-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sifat nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harakatni"
+            },
+            {
+              "id": "o2",
+              "label": "sanoqni"
+            },
+            {
+              "id": "o3",
+              "label": "belgini"
+            },
+            {
+              "id": "o4",
+              "label": "shaxsni"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Belgi.",
+            "incorrect": "Yana bir bor qarang: Belgi."
+          },
+          "solution": [
+            "Belgi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Shaxs-narsa belgisini bildirgan so‘z sifat deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "7abfa67663e5e0a57bb130eecda6ff0ba5ed40a65198790a72278f6083fe49e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«bilimli» so‘zidagi yasovchi qo‘shimcha qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-im"
+            },
+            {
+              "id": "o2",
+              "label": "-lim"
+            },
+            {
+              "id": "o3",
+              "label": "-bil"
+            },
+            {
+              "id": "o4",
+              "label": "-li"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! bilim + -li.",
+            "incorrect": "Yana bir bor qarang: bilim + -li."
+          },
+          "solution": [
+            "bilim + -li."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "bilim - bilimli o‘quvchi, shakar - shakarsiz qahva, pul - puldor inson"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "587e2b070a384c500b875164546bd2df9c5c801e14ab553e744b145fd3f4523d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«puldor» so‘zi qanday hosil bo‘lgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "pu + ldor"
+            },
+            {
+              "id": "o2",
+              "label": "puld + or"
+            },
+            {
+              "id": "o3",
+              "label": "pul + -or"
+            },
+            {
+              "id": "o4",
+              "label": "pul + -dor"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -dor.",
+            "incorrect": "Yana bir bor qarang: -dor."
+          },
+          "solution": [
+            "-dor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "bilim - bilimli o‘quvchi, shakar - shakarsiz qahva, pul - puldor inson"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "587e2b070a384c500b875164546bd2df9c5c801e14ab553e744b145fd3f4523d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi sifat to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sapsariq"
+            },
+            {
+              "id": "o2",
+              "label": "sap sariq"
+            },
+            {
+              "id": "o3",
+              "label": "sap-sariq"
+            },
+            {
+              "id": "o4",
+              "label": "sab-sariq"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiziqcha bilan.",
+            "incorrect": "Yana bir bor qarang: Chiziqcha bilan."
+          },
+          "solution": [
+            "Chiziqcha bilan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "to‘ppa-to‘g‘ri, sap-sariq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "d58b0529d496e7e2006bbcea5e3c469021ef6ddf1b40d0be1d555776e3dc79f1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-01-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi sifat qo‘shib yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ko‘kimtir"
+            },
+            {
+              "id": "o2",
+              "label": "to‘q qizil"
+            },
+            {
+              "id": "o3",
+              "label": "och pushti"
+            },
+            {
+              "id": "o4",
+              "label": "sap-sariq"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! oppoq, ko‘kimtir.",
+            "incorrect": "Yana bir bor qarang: oppoq, ko‘kimtir."
+          },
+          "solution": [
+            "oppoq, ko‘kimtir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Qo‘shib yoziladi: oppoq, ko‘kimtir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "d58b0529d496e7e2006bbcea5e3c469021ef6ddf1b40d0be1d555776e3dc79f1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-01-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi sifat ajratib yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oppoq"
+            },
+            {
+              "id": "o2",
+              "label": "och pushti"
+            },
+            {
+              "id": "o3",
+              "label": "ko‘kimtir"
+            },
+            {
+              "id": "o4",
+              "label": "to‘ppa-to‘g‘ri"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! to‘q qizil, och pushti.",
+            "incorrect": "Yana bir bor qarang: to‘q qizil, och pushti."
+          },
+          "solution": [
+            "to‘q qizil, och pushti."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 54,
+              "quote": "Belgini kuchaytirib yoki ozaytirib ko‘rsatuvchi sifatlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                54
+              ],
+              "page_text_sha256": [
+                "d58b0529d496e7e2006bbcea5e3c469021ef6ddf1b40d0be1d555776e3dc79f1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p3",
+          "file_name": "4-sinf-ona-tili-3-qism.pdf",
+          "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+          "pdf_pages": [
+            11,
+            48,
+            54
+          ],
+          "page_text_sha256": [
+            "7abfa67663e5e0a57bb130eecda6ff0ba5ed40a65198790a72278f6083fe49e4",
+            "587e2b070a384c500b875164546bd2df9c5c801e14ab553e744b145fd3f4523d",
+            "d58b0529d496e7e2006bbcea5e3c469021ef6ddf1b40d0be1d555776e3dc79f1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-4-p3-02-r1",
+      "sequence": 2,
+      "title": "Son: tartib sonlar va ularning yozilishi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Son",
+          "body": "Shaxs va narsaning **sanog‘ini** bildirgan so‘z — **son**.",
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Shaxs va narsaning sanog‘ini bildirgan so‘zlar son deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "bf09143b05aa2fe6df145d8dfab49a40399599be193d1b749ea7ec4362ad34d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tartib son",
+          "body": "Sanoq songa **-inchi (-nchi)** qo‘shilsa — **tartib son**: *oltmish — oltmishinchi*, *yetti — yettinchi*.",
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Sanoq sonlarga -inchi (-nchi) qo‘shimchasini qo‘shish bilan tartib son hosil qilinadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "ea4e6ff5b58ddf36d31e526ec6bc5ecad34e41b3c3d715c97b00289fcd99f9b1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Raqam bilan yozish",
+          "body": "Tartib son **raqam** bilan yozilsa — **chiziqcha (-)**: *5-sinf*. **So‘z** bilan yozilsa — chiziqcha o‘rniga **-inchi**: *beshinchi sinf*.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tartib sonlar raqam bilan yozilganda (-) bilan yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "529cec513acf48db21f131cde6f2b191820c08305e29c84e961b78151414b1e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Raqam bilan yozish",
+          "problem": "«to‘rtinchi sinf» ni raqam bilan yozing.",
+          "steps": [
+            "Tartib son.",
+            "Raqamdan keyin chiziqcha."
+          ],
+          "answer": "4-sinf",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tartib sonlar raqam bilan yozilganda (-) bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "529cec513acf48db21f131cde6f2b191820c08305e29c84e961b78151414b1e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-4-p3-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Son nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sanoqni"
+            },
+            {
+              "id": "o2",
+              "label": "belgini"
+            },
+            {
+              "id": "o3",
+              "label": "harakatni"
+            },
+            {
+              "id": "o4",
+              "label": "nomni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sanoq.",
+            "incorrect": "Yana bir bor qarang: Sanoq."
+          },
+          "solution": [
+            "Sanoq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 66,
+              "quote": "Shaxs va narsaning sanog‘ini bildirgan so‘zlar son deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                66
+              ],
+              "page_text_sha256": [
+                "bf09143b05aa2fe6df145d8dfab49a40399599be193d1b749ea7ec4362ad34d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-02-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Tartib son qaysi qo‘shimcha bilan yasaladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-ta"
+            },
+            {
+              "id": "o2",
+              "label": "-inchi (-nchi)"
+            },
+            {
+              "id": "o3",
+              "label": "-lar"
+            },
+            {
+              "id": "o4",
+              "label": "-li"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -inchi.",
+            "incorrect": "Yana bir bor qarang: -inchi."
+          },
+          "solution": [
+            "-inchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Sanoq sonlarga -inchi (-nchi) qo‘shimchasini qo‘shish bilan tartib son hosil qilinadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "ea4e6ff5b58ddf36d31e526ec6bc5ecad34e41b3c3d715c97b00289fcd99f9b1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-02-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«oltmish» dan tartib son qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oltmishnchi"
+            },
+            {
+              "id": "o2",
+              "label": "oltmishta"
+            },
+            {
+              "id": "o3",
+              "label": "oltmishinchi"
+            },
+            {
+              "id": "o4",
+              "label": "oltmishlab"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -inchi.",
+            "incorrect": "Yana bir bor qarang: -inchi."
+          },
+          "solution": [
+            "-inchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 73,
+              "quote": "Sanoq sonlarga -inchi (-nchi) qo‘shimchasini qo‘shish bilan tartib son hosil qilinadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                73
+              ],
+              "page_text_sha256": [
+                "ea4e6ff5b58ddf36d31e526ec6bc5ecad34e41b3c3d715c97b00289fcd99f9b1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-02-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tartib son raqam bilan qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "5-sinf"
+            },
+            {
+              "id": "o2",
+              "label": "5 sinf"
+            },
+            {
+              "id": "o3",
+              "label": "5inchi sinf"
+            },
+            {
+              "id": "o4",
+              "label": "5-inchi sinf"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiziqcha bilan.",
+            "incorrect": "Yana bir bor qarang: Chiziqcha bilan."
+          },
+          "solution": [
+            "Chiziqcha bilan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Tartib sonlar raqam bilan yozilganda (-) bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "529cec513acf48db21f131cde6f2b191820c08305e29c84e961b78151414b1e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-4-p3-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tartib son so‘z bilan yozilganda chiziqcha o‘rniga nima qo‘shiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-ta"
+            },
+            {
+              "id": "o2",
+              "label": "nuqta"
+            },
+            {
+              "id": "o3",
+              "label": "hech narsa"
+            },
+            {
+              "id": "o4",
+              "label": "-inchi"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -inchi.",
+            "incorrect": "Yana bir bor qarang: -inchi."
+          },
+          "solution": [
+            "-inchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "chiziqcha o‘rniga -inchi qo‘shimchasi qo‘shiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g4-p3",
+              "file_name": "4-sinf-ona-tili-3-qism.pdf",
+              "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "529cec513acf48db21f131cde6f2b191820c08305e29c84e961b78151414b1e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g4-p3",
+          "file_name": "4-sinf-ona-tili-3-qism.pdf",
+          "sha256": "3c7673a628114068333b8ffb7511fb0558b2fed3e98e9f21d99d066a784dee87",
+          "pdf_pages": [
+            66,
+            73,
+            76
+          ],
+          "page_text_sha256": [
+            "bf09143b05aa2fe6df145d8dfab49a40399599be193d1b749ea7ec4362ad34d1",
+            "ea4e6ff5b58ddf36d31e526ec6bc5ecad34e41b3c3d715c97b00289fcd99f9b1",
+            "529cec513acf48db21f131cde6f2b191820c08305e29c84e961b78151414b1e4"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1390 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 11,
+  "book_id": "ona-uz-g11-p2",
+  "chapter": {
+    "id": "ona-11-p2-ch05",
+    "order": 5,
+    "title": "Ramz, murojaat va tarixiy lug‘at"
+  },
+  "lessons": [
+    {
+      "key": "ona-11-p2-09-r1",
+      "sequence": 9,
+      "title": "To‘ti hikoyatida so‘zsiz xabar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ramzni o‘qish",
+          "body": "Qahramon bir harakatni boshqacha maqsadda bajarishi mumkin. Ko‘rinish va natijani qiyoslang. To‘tilarning harakati qafasdagi qushga so‘zsiz maslahat bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "ramzlarining ma‘nosini"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "989b98c8df0b12b3679f02a13107de730ed2f6c12905cead9d3281b755f0b5c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ketma-ketlik",
+          "body": "Savdogar yetkazgan xabar, qushning harakati va natijani uch gapga jamlang. Qafas va parvozga ramziy izoh yozing.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "to‘ti darhol jonlanib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "a7f43fe6c53da489fc0cc21b8ec01df687ac3b9c4e882ae1f29526d397b86a50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ibora",
+          "problem": "«G‘isht qolipdan ko‘chgan» nimani bildiradi?",
+          "steps": [
+            "Savdogar xabarni yetkazib bo‘lgan.",
+            "Aytganini ortga qaytara olmaydi."
+          ],
+          "answer": "Ish bo‘lib o‘tgan, endi kech.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "g‘isht qolipdan ko‘chgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "a7f43fe6c53da489fc0cc21b8ec01df687ac3b9c4e882ae1f29526d397b86a50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-11-p2-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Savdogar nega pushaymon?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "manzilni unutdi"
+            },
+            {
+              "id": "o2",
+              "label": "yo‘ldan adashdi"
+            },
+            {
+              "id": "o3",
+              "label": "xabar yomon oqibat keltirdi deb o‘yladi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qushlar holatini noto‘g‘ri tushundi.",
+            "incorrect": "Yana bir bor qarang: Qushlar holatini noto‘g‘ri tushundi."
+          },
+          "solution": [
+            "Qushlar holatini noto‘g‘ri tushundi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "g‘isht qolipdan ko‘chgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "a7f43fe6c53da489fc0cc21b8ec01df687ac3b9c4e882ae1f29526d397b86a50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qafasdan chiqqach qush nima qildi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "uxladi"
+            },
+            {
+              "id": "o2",
+              "label": "uchdi"
+            },
+            {
+              "id": "o3",
+              "label": "yashirindi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! To‘ti jonlanib uchgan.",
+            "incorrect": "Yana bir bor qarang: To‘ti jonlanib uchgan."
+          },
+          "solution": [
+            "To‘ti jonlanib uchgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "to‘ti darhol jonlanib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "a7f43fe6c53da489fc0cc21b8ec01df687ac3b9c4e882ae1f29526d397b86a50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qafasga zid timsol qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "erkin parvoz"
+            },
+            {
+              "id": "o2",
+              "label": "yopiq eshik"
+            },
+            {
+              "id": "o3",
+              "label": "tor xona"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Parvoz ozodlikka ishora.",
+            "incorrect": "Yana bir bor qarang: Parvoz ozodlikka ishora."
+          },
+          "solution": [
+            "Parvoz ozodlikka ishora."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "ramzlarining ma‘nosini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "989b98c8df0b12b3679f02a13107de730ed2f6c12905cead9d3281b755f0b5c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-09-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Iboraga mos ixcham ifoda qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "hali erta"
+            },
+            {
+              "id": "o2",
+              "label": "endi kech"
+            },
+            {
+              "id": "o3",
+              "label": "tezroq kel"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Vaziyatni qaytarib bo‘lmaydi.",
+            "incorrect": "Yana bir bor qarang: Vaziyatni qaytarib bo‘lmaydi."
+          },
+          "solution": [
+            "Vaziyatni qaytarib bo‘lmaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "g‘isht qolipdan ko‘chgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "a7f43fe6c53da489fc0cc21b8ec01df687ac3b9c4e882ae1f29526d397b86a50"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-09-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Maslahat qanday yetkazildi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "maktub bilan"
+            },
+            {
+              "id": "o2",
+              "label": "qo‘shiq bilan"
+            },
+            {
+              "id": "o3",
+              "label": "harakat bilan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qush ko‘rgan usulga taqlid qiladi.",
+            "incorrect": "Yana bir bor qarang: Qush ko‘rgan usulga taqlid qiladi."
+          },
+          "solution": [
+            "Qush ko‘rgan usulga taqlid qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "ramzlarining ma‘nosini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "989b98c8df0b12b3679f02a13107de730ed2f6c12905cead9d3281b755f0b5c6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g11-p2",
+          "file_name": "ona_tili_2qism_11_uzb.pdf",
+          "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+          "pdf_pages": [
+            14,
+            15
+          ],
+          "page_text_sha256": [
+            "a7f43fe6c53da489fc0cc21b8ec01df687ac3b9c4e882ae1f29526d397b86a50",
+            "989b98c8df0b12b3679f02a13107de730ed2f6c12905cead9d3281b755f0b5c6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-11-p2-10-r1",
+      "sequence": 10,
+      "title": "Tabrik, hamdardlik va xayrlashuv",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Vaziyatga mos qolip",
+          "body": "Tabrikda quvonch sababi va ezgu tilak, hamdardlikda qayg‘uga sheriklik, xayrlashuvda suhbatni yakunlash maqsadi yetakchi.",
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Tabrik va hamdardlik"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "22b384fdfdaf75823d9bfabb4e16dd21d47116eefbc12a3b1ca9c7aa5a01bde1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Uch murojaat",
+          "body": "Ijodkorning yubileyiga tabrik, yaqiniga tasalli kerak bo‘lgan kishiga hamdardlik va eshittirish oxiriga xayrlashuv yozing. Ohang farqini izohlang.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "qalamining o‘tkirligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "6cf4cdeac2d806e5fb88b8afe1b8c0091b0aaaebc8ce44faf04fe9a67c536959"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Hamdardlik tili",
+          "problem": "Og‘ir kunni boshdan kechirayotgan kishiga nima yozasiz?",
+          "steps": [
+            "Hurmat bilan murojaat qiling.",
+            "Tantanali ifodadan saqlaning."
+          ],
+          "answer": "Hurmatli ustoz, qayg‘ungizga sherikmiz.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Boshingizga tushgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "3dfa2018f476f664b67784991bd95e74e082b325d61399d822d5381b591c90c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-11-p2-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Qalamining o‘tkirligi» kimga baho?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "duradgorga"
+            },
+            {
+              "id": "o2",
+              "label": "ijodkorga"
+            },
+            {
+              "id": "o3",
+              "label": "haydovchiga"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yozuvchilik mahorati aytilgan.",
+            "incorrect": "Yana bir bor qarang: Yozuvchilik mahorati aytilgan."
+          },
+          "solution": [
+            "Yozuvchilik mahorati aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "qalamining o‘tkirligi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "6cf4cdeac2d806e5fb88b8afe1b8c0091b0aaaebc8ce44faf04fe9a67c536959"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-10-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Qayg‘ungizga sherikmiz» qaysi nutq?",
+          "answer": {
+            "type": "text",
+            "value": "hamdardlik"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tasalli beriladi.",
+            "incorrect": "Yana bir bor qarang: Tasalli beriladi."
+          },
+          "solution": [
+            "Tasalli beriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Boshingizga tushgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "3dfa2018f476f664b67784991bd95e74e082b325d61399d822d5381b591c90c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yubileyga mos jumla qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ijodingizga ravnaq tilaymiz"
+            },
+            {
+              "id": "o2",
+              "label": "Qayg‘ungizga sherikmiz"
+            },
+            {
+              "id": "o3",
+              "label": "Xayrli tun"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Quvonchga tilak bildiriladi.",
+            "incorrect": "Yana bir bor qarang: Quvonchga tilak bildiriladi."
+          },
+          "solution": [
+            "Quvonchga tilak bildiriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Tabrik va hamdardlik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "22b384fdfdaf75823d9bfabb4e16dd21d47116eefbc12a3b1ca9c7aa5a01bde1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-10-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "«Xayrli tun, azizlar!»da undalmani yozing.",
+          "answer": {
+            "type": "text",
+            "value": "azizlar"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tinglovchiga murojaat qilingan.",
+            "incorrect": "Yana bir bor qarang: Tinglovchiga murojaat qilingan."
+          },
+          "solution": [
+            "Tinglovchiga murojaat qilingan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "Tabrik va hamdardlik"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "22b384fdfdaf75823d9bfabb4e16dd21d47116eefbc12a3b1ca9c7aa5a01bde1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ohangni tanlash mezoni nima?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harf soni"
+            },
+            {
+              "id": "o2",
+              "label": "qog‘oz rangi"
+            },
+            {
+              "id": "o3",
+              "label": "vaziyat"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nutq maqsadi vaziyatga bog‘liq.",
+            "incorrect": "Yana bir bor qarang: Nutq maqsadi vaziyatga bog‘liq."
+          },
+          "solution": [
+            "Nutq maqsadi vaziyatga bog‘liq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "Boshingizga tushgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "3dfa2018f476f664b67784991bd95e74e082b325d61399d822d5381b591c90c7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g11-p2",
+          "file_name": "ona_tili_2qism_11_uzb.pdf",
+          "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+          "pdf_pages": [
+            23,
+            24,
+            25
+          ],
+          "page_text_sha256": [
+            "6cf4cdeac2d806e5fb88b8afe1b8c0091b0aaaebc8ce44faf04fe9a67c536959",
+            "3dfa2018f476f664b67784991bd95e74e082b325d61399d822d5381b591c90c7",
+            "22b384fdfdaf75823d9bfabb4e16dd21d47116eefbc12a3b1ca9c7aa5a01bde1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-11-p2-11-r1",
+      "sequence": 11,
+      "title": "Mustahkamlash. Olmosh va nutq odobi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Matn ichidagi ishora",
+          "body": "«Meniki»ning ma’nosi avval aytilgan ot yordamida ochiladi. Qahramonning kesatiq yoki noroziligini anglash uchun oldingi va keyingi gaplarni birga o‘qing.",
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ajratilgan olmoshlar uslubiyatini"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "e66e95c8b1b79ec70ffe4a0b141d731fae6d6238de3d59053f59d8949ca31770"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Muloyim tahrir",
+          "body": "Qudalar suhbatida kim haqida so‘z ketayotganini toping. Kesatiqni betaraf jumlaga aylantiring. Murojaatni yoshi katta kishiga moslang.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "murojaat bilan bog‘liq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "5a5f8c0b2b3730b3db7aff60325a3618b085f4f44a965dd30497c21b9882e805"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Maqol mazmuni",
+          "problem": "«Ot tepkisini ot ko‘tarar»ni izohlang.",
+          "steps": [
+            "Ikki teng kuchni qiyoslang.",
+            "Odamlar munosabatiga ko‘chiring."
+          ],
+          "answer": "Og‘ir sinovga unga yarasha kuchi bor kishi bardosh beradi.",
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Berilgan iboralar va maqollar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4a725b2622cda1b65e27d34d64cac6acb301e9c33a60aeb4d69e8f6dc981a4c1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-11-p2-11-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Hammaning kelini ... meniki kitobga termiladi»da meniki kim?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kitob"
+            },
+            {
+              "id": "o2",
+              "label": "qo‘shni"
+            },
+            {
+              "id": "o3",
+              "label": "kelin"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avvalgi ot tiklanadi.",
+            "incorrect": "Yana bir bor qarang: Avvalgi ot tiklanadi."
+          },
+          "solution": [
+            "Avvalgi ot tiklanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ajratilgan olmoshlar uslubiyatini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "e66e95c8b1b79ec70ffe4a0b141d731fae6d6238de3d59053f59d8949ca31770"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-11-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Meniki» nimani anglatadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "paytni"
+            },
+            {
+              "id": "o2",
+              "label": "o‘rinni"
+            },
+            {
+              "id": "o3",
+              "label": "qarashlilikni"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘zlovchiga aloqadorlik bor.",
+            "incorrect": "Yana bir bor qarang: So‘zlovchiga aloqadorlik bor."
+          },
+          "solution": [
+            "So‘zlovchiga aloqadorlik bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ajratilgan olmoshlar uslubiyatini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "e66e95c8b1b79ec70ffe4a0b141d731fae6d6238de3d59053f59d8949ca31770"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-11-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Katta kishiga hurmat shakli qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sen"
+            },
+            {
+              "id": "o2",
+              "label": "siz"
+            },
+            {
+              "id": "o3",
+              "label": "men"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Siz ehtiromni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Siz ehtiromni bildiradi."
+          },
+          "solution": [
+            "Siz ehtiromni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "murojaat bilan bog‘liq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "5a5f8c0b2b3730b3db7aff60325a3618b085f4f44a965dd30497c21b9882e805"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-11-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Kesatiqni olib tashlagan ifoda qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Olima-da!"
+            },
+            {
+              "id": "o2",
+              "label": "U kitob o‘qiyapti"
+            },
+            {
+              "id": "o3",
+              "label": "Juda bilag‘on ekan-da!"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Fakt betaraf aytilgan.",
+            "incorrect": "Yana bir bor qarang: Fakt betaraf aytilgan."
+          },
+          "solution": [
+            "Fakt betaraf aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 42,
+              "quote": "Ajratilgan olmoshlar uslubiyatini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                42
+              ],
+              "page_text_sha256": [
+                "e66e95c8b1b79ec70ffe4a0b141d731fae6d6238de3d59053f59d8949ca31770"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-11-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Maqolda qaysi hayvon takrorlangan?",
+          "answer": {
+            "type": "text",
+            "value": "ot"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qiyos ot obrazi orqali berilgan.",
+            "incorrect": "Yana bir bor qarang: Qiyos ot obrazi orqali berilgan."
+          },
+          "solution": [
+            "Qiyos ot obrazi orqali berilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 43,
+              "quote": "Berilgan iboralar va maqollar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                43
+              ],
+              "page_text_sha256": [
+                "4a725b2622cda1b65e27d34d64cac6acb301e9c33a60aeb4d69e8f6dc981a4c1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g11-p2",
+          "file_name": "ona_tili_2qism_11_uzb.pdf",
+          "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+          "pdf_pages": [
+            42,
+            43,
+            44
+          ],
+          "page_text_sha256": [
+            "e66e95c8b1b79ec70ffe4a0b141d731fae6d6238de3d59053f59d8949ca31770",
+            "4a725b2622cda1b65e27d34d64cac6acb301e9c33a60aeb4d69e8f6dc981a4c1",
+            "5a5f8c0b2b3730b3db7aff60325a3618b085f4f44a965dd30497c21b9882e805"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-11-p2-12-r1",
+      "sequence": 12,
+      "title": "Mehrobdan chayon parchasining tarixiy tili",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ikki turdagi tahrir",
+          "body": "Eski grammatik shaklni hozirgi ko‘rinishga almashtirish bilan tarixiy atamani izohlashni farqlang. Xonlig‘i hozir xonligi shaklida, ulamo esa bilimdon olimlar ma’nosida qo‘llangan.",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "ko‘hna so‘zlarning bugungi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "28359cb1c5822e7c5ea4b107a5d3378373d5188417b11a4d03bed1b9552700af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Reja tuzing",
+          "body": "A. Qodiriy parchasidan voqea, istak va unga qarshilik bildirgan qismlarni toping. Sarlavha va uch bandli reja yozing. Ko‘chma ifodani betaraf so‘zga almashtiring.",
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Matnga sarlavha toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "28359cb1c5822e7c5ea4b107a5d3378373d5188417b11a4d03bed1b9552700af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Lug‘at tanlovi",
+          "problem": "«Ona maqomida»dagi maqom musiqa janrimi?",
+          "steps": [
+            "Yonidagi ona so‘zini kuzating.",
+            "O‘rin ma’nosini sinang."
+          ],
+          "answer": "Bu yerda maqom mavqe, o‘rin ma’nosida.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "kaniz, ulamo, maqom"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "066a198801bde09155e486eadc4a692418ad372d4ffd51b3fc054fb2f32cd9ea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-11-p2-12-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Xonlig‘i»ni hozirgi shaklda yozing.",
+          "answer": {
+            "type": "text",
+            "value": "xonligi"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Egalik shakli yangilanadi.",
+            "incorrect": "Yana bir bor qarang: Egalik shakli yangilanadi."
+          },
+          "solution": [
+            "Egalik shakli yangilanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "ko‘hna so‘zlarning bugungi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "28359cb1c5822e7c5ea4b107a5d3378373d5188417b11a4d03bed1b9552700af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-12-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ulamo kimlar?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "olimlar"
+            },
+            {
+              "id": "o2",
+              "label": "xizmatchilar"
+            },
+            {
+              "id": "o3",
+              "label": "elchilar"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bilimdon kishilar nazarda tutilgan.",
+            "incorrect": "Yana bir bor qarang: Bilimdon kishilar nazarda tutilgan."
+          },
+          "solution": [
+            "Bilimdon kishilar nazarda tutilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "kaniz, ulamo, maqom"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "066a198801bde09155e486eadc4a692418ad372d4ffd51b3fc054fb2f32cd9ea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-12-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Maqom bu parchada nima?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kuy"
+            },
+            {
+              "id": "o2",
+              "label": "tezlik"
+            },
+            {
+              "id": "o3",
+              "label": "mavqe"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shaxsning o‘rni bildirilgan.",
+            "incorrect": "Yana bir bor qarang: Shaxsning o‘rni bildirilgan."
+          },
+          "solution": [
+            "Shaxsning o‘rni bildirilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "kaniz, ulamo, maqom"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "066a198801bde09155e486eadc4a692418ad372d4ffd51b3fc054fb2f32cd9ea"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-12-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Ko‘ndalang kelmoq»ga yaqin ma’no qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qo‘llab-quvvatlamoq"
+            },
+            {
+              "id": "o2",
+              "label": "to‘siq bo‘lmoq"
+            },
+            {
+              "id": "o3",
+              "label": "quvonmoq"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Istakka qarshilik bor.",
+            "incorrect": "Yana bir bor qarang: Istakka qarshilik bor."
+          },
+          "solution": [
+            "Istakka qarshilik bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Matnga sarlavha toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "28359cb1c5822e7c5ea4b107a5d3378373d5188417b11a4d03bed1b9552700af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-11-p2-12-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Reja bandlarini nima belgilaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harf soni"
+            },
+            {
+              "id": "o2",
+              "label": "muqova"
+            },
+            {
+              "id": "o3",
+              "label": "voqea izchilligi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Har band mazmuniy bo‘lakdir.",
+            "incorrect": "Yana bir bor qarang: Har band mazmuniy bo‘lakdir."
+          },
+          "solution": [
+            "Har band mazmuniy bo‘lakdir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Matnga sarlavha toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g11-p2",
+              "file_name": "ona_tili_2qism_11_uzb.pdf",
+              "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "28359cb1c5822e7c5ea4b107a5d3378373d5188417b11a4d03bed1b9552700af"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g11-p2",
+          "file_name": "ona_tili_2qism_11_uzb.pdf",
+          "sha256": "ff59605347241940d78b7d46ab194aeac5004a416903f7019a510efcc8ab1fe6",
+          "pdf_pages": [
+            46,
+            47
+          ],
+          "page_text_sha256": [
+            "28359cb1c5822e7c5ea4b107a5d3378373d5188417b11a4d03bed1b9552700af",
+            "066a198801bde09155e486eadc4a692418ad372d4ffd51b3fc054fb2f32cd9ea"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

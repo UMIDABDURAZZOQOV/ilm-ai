@@ -1,0 +1,952 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 1,
+  "book_id": "ona-uz-g1-p1",
+  "chapter": {
+    "id": "ona-1-p1-ch04",
+    "order": 4,
+    "title": "So‘z, gap va tinish belgilari"
+  },
+  "lessons": [
+    {
+      "key": "ona-1-p1-09-r1",
+      "sequence": 9,
+      "title": "So‘z va gap",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘z",
+          "body": "So‘z — nimanidir **ifodalash** uchun xizmat qiladigan **eng kichik nutq vositasi**.",
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "eng kichik nutq vositasi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "6493df87c636805aabc9eead043fc23b276df6a46885b92cdc4ac794c6aa32a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Gap",
+          "body": "Gap **tugallangan fikr** bildiradi va **so‘zlardan** tuziladi. Gapdagi **birinchi so‘z bosh harf** bilan yoziladi: *Kitobdan yaxshi do‘st yo‘q.*",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Gapdagi birinchi so‘z bosh harf bilan yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "30a99504e5e334035d7ffd84ffbd81792a4057bb554dab0918372a9f701e2aad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Gap tuzish",
+          "problem": "So‘zlardan gap tuzing: do‘st, yaxshi, kitobdan, yo‘q.",
+          "steps": [
+            "Fikr tugallansin.",
+            "Birinchi so‘z — bosh harf bilan."
+          ],
+          "answer": "Kitobdan yaxshi do‘st yo‘q.",
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Kitobdan yaxshi do‘st yo‘q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "30a99504e5e334035d7ffd84ffbd81792a4057bb554dab0918372a9f701e2aad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p1-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Eng kichik nutq vositasi nima?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gap"
+            },
+            {
+              "id": "o2",
+              "label": "matn"
+            },
+            {
+              "id": "o3",
+              "label": "kitob"
+            },
+            {
+              "id": "o4",
+              "label": "so‘z"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘z.",
+            "incorrect": "Yana bir bor qarang: So‘z."
+          },
+          "solution": [
+            "So‘z."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 71,
+              "quote": "eng kichik nutq vositasi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                71
+              ],
+              "page_text_sha256": [
+                "6493df87c636805aabc9eead043fc23b276df6a46885b92cdc4ac794c6aa32a0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Gap nimadan tuziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘zlardan"
+            },
+            {
+              "id": "o2",
+              "label": "matnlardan"
+            },
+            {
+              "id": "o3",
+              "label": "rasmlardan"
+            },
+            {
+              "id": "o4",
+              "label": "raqamlardan"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘zlardan.",
+            "incorrect": "Yana bir bor qarang: So‘zlardan."
+          },
+          "solution": [
+            "So‘zlardan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Gap tugallangan fikrni bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "30a99504e5e334035d7ffd84ffbd81792a4057bb554dab0918372a9f701e2aad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Gapdagi birinchi so‘z qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bosh harf bilan"
+            },
+            {
+              "id": "o2",
+              "label": "kichik harf bilan"
+            },
+            {
+              "id": "o3",
+              "label": "qavs ichida"
+            },
+            {
+              "id": "o4",
+              "label": "chiziqcha bilan"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bosh harf.",
+            "incorrect": "Yana bir bor qarang: Bosh harf."
+          },
+          "solution": [
+            "Bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Gapdagi birinchi so‘z bosh harf bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "30a99504e5e334035d7ffd84ffbd81792a4057bb554dab0918372a9f701e2aad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-09-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kitobdan yaxshi do‘st yo‘q."
+            },
+            {
+              "id": "o2",
+              "label": "Kitobdan yaxshi do‘st yo‘q"
+            },
+            {
+              "id": "o3",
+              "label": "kitobdan Yaxshi do‘st yo‘q."
+            },
+            {
+              "id": "o4",
+              "label": "Kitobdan yaxshi do‘st yo‘q."
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bosh harf va nuqta.",
+            "incorrect": "Yana bir bor qarang: Bosh harf va nuqta."
+          },
+          "solution": [
+            "Bosh harf va nuqta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Kitobdan yaxshi do‘st yo‘q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "30a99504e5e334035d7ffd84ffbd81792a4057bb554dab0918372a9f701e2aad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-09-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi biri gap?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bog‘da"
+            },
+            {
+              "id": "o2",
+              "label": "bolalar"
+            },
+            {
+              "id": "o3",
+              "label": "o‘ynadi bog‘da"
+            },
+            {
+              "id": "o4",
+              "label": "Bolalar bog‘da o‘ynadi."
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tugallangan fikr.",
+            "incorrect": "Yana bir bor qarang: Tugallangan fikr."
+          },
+          "solution": [
+            "Tugallangan fikr."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 76,
+              "quote": "Gap tugallangan fikrni bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                76
+              ],
+              "page_text_sha256": [
+                "30a99504e5e334035d7ffd84ffbd81792a4057bb554dab0918372a9f701e2aad"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p1",
+          "file_name": "1-sinf-ona-tili.pdf",
+          "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+          "pdf_pages": [
+            71,
+            76
+          ],
+          "page_text_sha256": [
+            "6493df87c636805aabc9eead043fc23b276df6a46885b92cdc4ac794c6aa32a0",
+            "30a99504e5e334035d7ffd84ffbd81792a4057bb554dab0918372a9f701e2aad"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-1-p1-10-r1",
+      "sequence": 10,
+      "title": "Gap oxirida tinish belgilari. Matn",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Nuqta (.)",
+          "body": "**Xabar** bildirgan gap oxiriga **nuqta** qo‘yiladi: *Tong otdi.*",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Xabar, darak mazmunini bildirgan gaplar oxiriga nuqta"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "So‘roq belgisi (?)",
+          "body": "**So‘roq** bildirgan gap oxiriga **so‘roq belgisi**: *Tong otdimi?*",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "So‘roq mazmunini bildirgan gaplar oxiriga so‘roq belgisi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Undov belgisi (!)",
+          "body": "**His-hayajon** bildirgan gap oxiriga **undov belgisi**: *Tong otdi!*",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "His-hayajon mazmundagi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Vergul (,)",
+          "body": "Vergul — **eng qisqa to‘xtash** (pauza): *Bog‘da olma, shaftoli, uzum, nok pishdi.*",
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "eng qisqa (pauza) to‘xtashni bildiradi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "601b3c061dbd71b4799f998a2e97644d78dfecb11fb5afe028987089f74c4ca5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Matn",
+          "body": "Ertak, topishmoq, maqol, matal, hikoya va she’r — hammasi **matn**.",
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Barcha ertak, topishmoq, maqol, matal, hikoya va she‘rlar matn hisoblanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "a66b32089ff29b24eed49ba9a2267bac7f38658b33cd66d30e002a794c6b99a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Belgini tanlash",
+          "problem": "«Sen maktabga bording___» — oxiriga qaysi belgi?",
+          "steps": [
+            "Bu — savol.",
+            "So‘roq belgisi."
+          ],
+          "answer": "?",
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "So‘roq mazmunini bildirgan gaplar oxiriga so‘roq belgisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-1-p1-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Xabar bildirgan gap oxiriga nima qo‘yiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "so‘roq belgisi"
+            },
+            {
+              "id": "o2",
+              "label": "undov belgisi"
+            },
+            {
+              "id": "o3",
+              "label": "vergul"
+            },
+            {
+              "id": "o4",
+              "label": "nuqta"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nuqta.",
+            "incorrect": "Yana bir bor qarang: Nuqta."
+          },
+          "solution": [
+            "Nuqta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "Xabar, darak mazmunini bildirgan gaplar oxiriga nuqta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-10-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Tong otdimi» — oxiriga qaysi belgi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "."
+            },
+            {
+              "id": "o2",
+              "label": "?"
+            },
+            {
+              "id": "o3",
+              "label": "!"
+            },
+            {
+              "id": "o4",
+              "label": ","
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘roq.",
+            "incorrect": "Yana bir bor qarang: So‘roq."
+          },
+          "solution": [
+            "So‘roq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "So‘roq mazmunini bildirgan gaplar oxiriga so‘roq belgisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Hayajon bilan aytilgan gap oxiriga nima qo‘yiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nuqta"
+            },
+            {
+              "id": "o2",
+              "label": "vergul"
+            },
+            {
+              "id": "o3",
+              "label": "undov belgisi"
+            },
+            {
+              "id": "o4",
+              "label": "chiziqcha"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Undov.",
+            "incorrect": "Yana bir bor qarang: Undov."
+          },
+          "solution": [
+            "Undov."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 81,
+              "quote": "His-hayajon mazmundagi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                81
+              ],
+              "page_text_sha256": [
+                "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-10-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Vergul nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "eng qisqa to‘xtashni"
+            },
+            {
+              "id": "o2",
+              "label": "gap tugaganini"
+            },
+            {
+              "id": "o3",
+              "label": "savolni"
+            },
+            {
+              "id": "o4",
+              "label": "hayajonni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qisqa pauza.",
+            "incorrect": "Yana bir bor qarang: Qisqa pauza."
+          },
+          "solution": [
+            "Qisqa pauza."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "eng qisqa (pauza) to‘xtashni bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "601b3c061dbd71b4799f998a2e97644d78dfecb11fb5afe028987089f74c4ca5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bog‘da olma___ shaftoli___ uzum pishdi» — bo‘sh joylarga nima qo‘yiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nuqta"
+            },
+            {
+              "id": "o2",
+              "label": "so‘roq belgisi"
+            },
+            {
+              "id": "o3",
+              "label": "vergul"
+            },
+            {
+              "id": "o4",
+              "label": "undov belgisi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sanalganda vergul.",
+            "incorrect": "Yana bir bor qarang: Sanalganda vergul."
+          },
+          "solution": [
+            "Sanalganda vergul."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Bog‘da olma, shaftoli, uzum, nok pishdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "601b3c061dbd71b4799f998a2e97644d78dfecb11fb5afe028987089f74c4ca5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-10-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Gaplar bir-biridan qanday belgilar bilan ajratiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "faqat vergul"
+            },
+            {
+              "id": "o2",
+              "label": "nuqta, so‘roq yoki undov belgisi"
+            },
+            {
+              "id": "o3",
+              "label": "qavs"
+            },
+            {
+              "id": "o4",
+              "label": "tutuq belgisi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! . ? !",
+            "incorrect": "Yana bir bor qarang: . ? !"
+          },
+          "solution": [
+            ". ? !"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 83,
+              "quote": "Yozma nutqda bitta gap ikkinchi gapdan nuqta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                83
+              ],
+              "page_text_sha256": [
+                "601b3c061dbd71b4799f998a2e97644d78dfecb11fb5afe028987089f74c4ca5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-1-p1-10-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ertak va she’r nima hisoblanadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harf"
+            },
+            {
+              "id": "o2",
+              "label": "tovush"
+            },
+            {
+              "id": "o3",
+              "label": "matn"
+            },
+            {
+              "id": "o4",
+              "label": "bo‘g‘in"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Matn.",
+            "incorrect": "Yana bir bor qarang: Matn."
+          },
+          "solution": [
+            "Matn."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 85,
+              "quote": "Barcha ertak, topishmoq, maqol, matal, hikoya va she‘rlar matn hisoblanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g1-p1",
+              "file_name": "1-sinf-ona-tili.pdf",
+              "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+              "pdf_pages": [
+                85
+              ],
+              "page_text_sha256": [
+                "a66b32089ff29b24eed49ba9a2267bac7f38658b33cd66d30e002a794c6b99a8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g1-p1",
+          "file_name": "1-sinf-ona-tili.pdf",
+          "sha256": "d1ad7b8644eeff884f96f26a01a0a3d743424a11173c44ee21f36c6442f4d82c",
+          "pdf_pages": [
+            81,
+            83,
+            85
+          ],
+          "page_text_sha256": [
+            "53abf28aba9e3b2e727de57bbfe62d2b4438fe4300f4ed697546413042513781",
+            "601b3c061dbd71b4799f998a2e97644d78dfecb11fb5afe028987089f74c4ca5",
+            "a66b32089ff29b24eed49ba9a2267bac7f38658b33cd66d30e002a794c6b99a8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

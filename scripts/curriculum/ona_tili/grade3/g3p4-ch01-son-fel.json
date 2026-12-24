@@ -1,0 +1,930 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p4",
+  "chapter": {
+    "id": "ona-3-p4-ch01",
+    "order": 1,
+    "title": "Son va fe’l"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p4-01-r1",
+      "sequence": 1,
+      "title": "Son: sanoq va tartib sonlar, imlosi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Son",
+          "body": "Shaxs va narsaning **sanog‘ini** bildirgan so‘z — **son**. **Nechta? Qancha?**: *o‘nta daftar, bir piyola suv*.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Shaxs va narsaning sanog‘ini bildirgan so‘zlar son deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "9663dfac0a4ea6d3a30d8eaf6cd251fe2bb82f6fd87cd21a17cad17fca3d5c77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tartib son",
+          "body": "**Nechanchi?** — tartib son. Sanoq songa **-inchi (-nchi)** qo‘shiladi: *yetmish + inchi — yetmishinchi*, *ikki + nchi — ikkinchi*.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "To‘rtinchi, to‘qqizinchi sonlari tartib sonlardir"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sonlarning yozilishi",
+          "body": "Uch xil: **harf** bilan — *to‘rtinchi qavat*; **arab raqami** — *2003-yil 1-sentabr*; **rim raqami** — *VI sinf, XXI asr*.",
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Sonlar yozuvda uch xil ifodalanadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tartib son yasash",
+          "problem": "«yetti» sanoq sonidan tartib son yasang.",
+          "steps": [
+            "Unli bilan tugaydi.",
+            "-nchi qo‘shiladi."
+          ],
+          "answer": "yettinchi",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "yetti + nchi - yettinchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Son nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sanoqni"
+            },
+            {
+              "id": "o2",
+              "label": "belgini"
+            },
+            {
+              "id": "o3",
+              "label": "harakatni"
+            },
+            {
+              "id": "o4",
+              "label": "nomni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sanoq.",
+            "incorrect": "Yana bir bor qarang: Sanoq."
+          },
+          "solution": [
+            "Sanoq."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Shaxs va narsaning sanog‘ini bildirgan so‘zlar son deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "9663dfac0a4ea6d3a30d8eaf6cd251fe2bb82f6fd87cd21a17cad17fca3d5c77"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«to‘qqizinchi» qanday son?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sanoq son"
+            },
+            {
+              "id": "o2",
+              "label": "sifat"
+            },
+            {
+              "id": "o3",
+              "label": "ot"
+            },
+            {
+              "id": "o4",
+              "label": "tartib son"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nechanchi?",
+            "incorrect": "Yana bir bor qarang: Nechanchi?"
+          },
+          "solution": [
+            "Nechanchi?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "To‘rtinchi, to‘qqizinchi sonlari tartib sonlardir"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«ikki» sonidan tartib son qanday yasaladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ikkiinchi"
+            },
+            {
+              "id": "o2",
+              "label": "ikkita"
+            },
+            {
+              "id": "o3",
+              "label": "ikkilar"
+            },
+            {
+              "id": "o4",
+              "label": "ikkinchi"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -nchi.",
+            "incorrect": "Yana bir bor qarang: -nchi."
+          },
+          "solution": [
+            "-nchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "ikki + nchi - ikkinchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«yuz» sonidan tartib son qanday yasaladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yuznchi"
+            },
+            {
+              "id": "o2",
+              "label": "yuzinchi"
+            },
+            {
+              "id": "o3",
+              "label": "yuzta"
+            },
+            {
+              "id": "o4",
+              "label": "yuzlab"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Undoshdan keyin -inchi.",
+            "incorrect": "Yana bir bor qarang: Undoshdan keyin -inchi."
+          },
+          "solution": [
+            "Undoshdan keyin -inchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "yuz + inchi - yuzinchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-01-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«XXI asr» da son qanday yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "arab raqami bilan"
+            },
+            {
+              "id": "o2",
+              "label": "harf bilan"
+            },
+            {
+              "id": "o3",
+              "label": "rasm bilan"
+            },
+            {
+              "id": "o4",
+              "label": "rim raqami bilan"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rim raqami.",
+            "incorrect": "Yana bir bor qarang: Rim raqami."
+          },
+          "solution": [
+            "Rim raqami."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Rim raqamlari bilan: VI sinf, XXI asr"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-01-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sonlar yozuvda necha xil ifodalanadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bir xil"
+            },
+            {
+              "id": "o2",
+              "label": "uch xil"
+            },
+            {
+              "id": "o3",
+              "label": "ikki xil"
+            },
+            {
+              "id": "o4",
+              "label": "besh xil"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harf, arab, rim.",
+            "incorrect": "Yana bir bor qarang: Harf, arab, rim."
+          },
+          "solution": [
+            "Harf, arab, rim."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 23,
+              "quote": "Sonlar yozuvda uch xil ifodalanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                23
+              ],
+              "page_text_sha256": [
+                "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            10,
+            16,
+            23
+          ],
+          "page_text_sha256": [
+            "9663dfac0a4ea6d3a30d8eaf6cd251fe2bb82f6fd87cd21a17cad17fca3d5c77",
+            "0febe9bb838861f93c071de5e1a9f597182576de3d2556415b063f7f150a2af9",
+            "1781dbd017df77acb63bff05845237f52c84e4c1240cf5831739356cb27f5021"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-02-r1",
+      "sequence": 2,
+      "title": "Fe’l: bo‘lishli va bo‘lishsiz",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Fe’l",
+          "body": "Shaxs va narsaning **harakatini** bildirgan so‘z — **fe’l**: Nima qildi? Nima qilyapti? Nima qiladi?",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Shaxs va narsaning harakatini bildirgan so‘zlar fe‘ deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Bo‘lishli va bo‘lishsiz",
+          "body": "*Keldi, bordi* — harakat **bajarilgan** (**bo‘lishli**). *Kelmadi, bormadi* — **bajarilmagan** (**bo‘lishsiz**). Bo‘lishsiz fe’l **-ma** bilan yasaladi.",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kelmadi, bormadi, aytmadi kabi fe‘llar esa harakatning bajarilmaganini bildiradi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "-may deb yoziladi",
+          "body": "So‘zlashuvda [bormiyman] deyilsa ham, doim **-may** yoziladi: **bormayman, so‘zlayman, yozmayman**.",
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "bormiyman - bormayman"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "bb6ca3902f161fd9f7490dd9f8cbe28c8dd45c93661da7d6e41559e115119103"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bo‘lishsiz shakl",
+          "problem": "«aytdi» fe’lining bo‘lishsiz shakli?",
+          "steps": [
+            "-ma qo‘shiladi.",
+            "Harakat bajarilmagan."
+          ],
+          "answer": "aytmadi",
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kelmadi, bormadi, aytmadi kabi fe‘llar esa harakatning bajarilmaganini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Fe’l nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "belgini"
+            },
+            {
+              "id": "o2",
+              "label": "sanoqni"
+            },
+            {
+              "id": "o3",
+              "label": "harakatni"
+            },
+            {
+              "id": "o4",
+              "label": "nomni"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Harakat.",
+            "incorrect": "Yana bir bor qarang: Harakat."
+          },
+          "solution": [
+            "Harakat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Shaxs va narsaning harakatini bildirgan so‘zlar fe‘ deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-02-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«bordi» qanday fe’l?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bo‘lishsiz"
+            },
+            {
+              "id": "o2",
+              "label": "fe’l emas"
+            },
+            {
+              "id": "o3",
+              "label": "bo‘lishli"
+            },
+            {
+              "id": "o4",
+              "label": "son"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bajarilgan.",
+            "incorrect": "Yana bir bor qarang: Bajarilgan."
+          },
+          "solution": [
+            "Bajarilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Keldi, bordi, aytdi kabi fe‘llar harakatning bajarilganini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-02-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«kelmadi» qanday fe’l?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bo‘lishsiz"
+            },
+            {
+              "id": "o2",
+              "label": "bo‘lishli"
+            },
+            {
+              "id": "o3",
+              "label": "sifat"
+            },
+            {
+              "id": "o4",
+              "label": "ot"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bajarilmagan.",
+            "incorrect": "Yana bir bor qarang: Bajarilmagan."
+          },
+          "solution": [
+            "Bajarilmagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kelmadi, bormadi, aytmadi kabi fe‘llar esa harakatning bajarilmaganini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-02-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Bo‘lishsiz fe’l qaysi qo‘shimcha bilan yasaladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-lar"
+            },
+            {
+              "id": "o2",
+              "label": "-chi"
+            },
+            {
+              "id": "o3",
+              "label": "-ma"
+            },
+            {
+              "id": "o4",
+              "label": "-li"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -ma.",
+            "incorrect": "Yana bir bor qarang: -ma."
+          },
+          "solution": [
+            "-ma."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 55,
+              "quote": "Kelmadi, bormadi, aytmadi kabi fe‘llar esa harakatning bajarilmaganini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                55
+              ],
+              "page_text_sha256": [
+                "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yozmiyman"
+            },
+            {
+              "id": "o2",
+              "label": "yozmayman"
+            },
+            {
+              "id": "o3",
+              "label": "yozmeyman"
+            },
+            {
+              "id": "o4",
+              "label": "yozmayiman"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Doim -may.",
+            "incorrect": "Yana bir bor qarang: Doim -may."
+          },
+          "solution": [
+            "Doim -may."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "yozmiyman - yozmayman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "bb6ca3902f161fd9f7490dd9f8cbe28c8dd45c93661da7d6e41559e115119103"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-02-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bormayman"
+            },
+            {
+              "id": "o2",
+              "label": "bormiyman"
+            },
+            {
+              "id": "o3",
+              "label": "bormaymen"
+            },
+            {
+              "id": "o4",
+              "label": "bormeyman"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Doim -may.",
+            "incorrect": "Yana bir bor qarang: Doim -may."
+          },
+          "solution": [
+            "Doim -may."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 49,
+              "quote": "bormiyman - bormayman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                49
+              ],
+              "page_text_sha256": [
+                "bb6ca3902f161fd9f7490dd9f8cbe28c8dd45c93661da7d6e41559e115119103"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            30,
+            49,
+            55
+          ],
+          "page_text_sha256": [
+            "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d",
+            "bb6ca3902f161fd9f7490dd9f8cbe28c8dd45c93661da7d6e41559e115119103",
+            "44f29e1c140819c8b5d587c8f5fc2f9887b16ce68910be5a84de01b61d3cc7d1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

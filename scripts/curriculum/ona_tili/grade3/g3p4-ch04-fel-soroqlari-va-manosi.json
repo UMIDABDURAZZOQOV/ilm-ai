@@ -1,0 +1,1800 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p4",
+  "chapter": {
+    "id": "ona-3-p4-ch04",
+    "order": 4,
+    "title": "Fe’lning so‘roqlari va ma’nosi"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p4-10-r1",
+      "sequence": 10,
+      "title": "Fe’lni harakat va so‘roq orqali topish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Harakatni ifodalovchi so‘z",
+          "body": "Fe’l shaxs yoki narsaning harakatini bildiradi. Topish uchun nima qildi?, nima qilyapti? yoki nima qiladi? deb so‘rang.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Shaxs va narsaning harakatini bildirgan so‘zlar"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Matnda fe’lni aniqlash",
+          "body": "Gap kim yoki nima haqida ekanini toping. Shu shaxs yoki narsaning harakati aytilgan joyga savol bering.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "ularga so‘roq bering. Bahodir biroz turgach"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "437ed71f64a42af6f32620961fbdcb03e6be3c3d85d86bc2ce3b2613d7114f91"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Gapni tahlil qilish",
+          "problem": "«Bahodir so‘z boshladi.» Harakatni toping.",
+          "steps": [
+            "Bahodir — gapda tilga olingan shaxs.",
+            "Bahodir nima qildi? So‘z boshladi."
+          ],
+          "answer": "boshladi — fe’l",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Bahodir biroz turgach, so‘z boshladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "437ed71f64a42af6f32620961fbdcb03e6be3c3d85d86bc2ce3b2613d7114f91"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bolaning oyog‘i sinibdi» gapida fe’l qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oyog‘i"
+            },
+            {
+              "id": "o2",
+              "label": "bolaning"
+            },
+            {
+              "id": "o3",
+              "label": "sinibdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima qildi? Sinibdi.",
+            "incorrect": "Yana bir bor qarang: Nima qildi? Sinibdi."
+          },
+          "solution": [
+            "Nima qildi? Sinibdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Yiqilib tushib, oyog‘i sinibdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "437ed71f64a42af6f32620961fbdcb03e6be3c3d85d86bc2ce3b2613d7114f91"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-10-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z harakatni bildirdi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "daftar"
+            },
+            {
+              "id": "o2",
+              "label": "chiroyli"
+            },
+            {
+              "id": "o3",
+              "label": "yozdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yozdi fe’l, u nima qildi? so‘rog‘iga javob.",
+            "incorrect": "Yana bir bor qarang: Yozdi fe’l, u nima qildi? so‘rog‘iga javob."
+          },
+          "solution": [
+            "Yozdi fe’l, u nima qildi? so‘rog‘iga javob."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Shaxs va narsaning harakatini bildirgan so‘zlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bolalar o‘ynayapti» gapidagi fe’lga qaysi so‘roq mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nima qildi?"
+            },
+            {
+              "id": "o2",
+              "label": "nechta?"
+            },
+            {
+              "id": "o3",
+              "label": "nima qilyapti?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ynayapti ayni paytdagi harakat.",
+            "incorrect": "Yana bir bor qarang: O‘ynayapti ayni paytdagi harakat."
+          },
+          "solution": [
+            "O‘ynayapti ayni paytdagi harakat."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Nima qildi? Nima qilyapti? Nima qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-10-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«U har kuni kitob o‘qiydi» gapidagi fe’l qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "o‘qiydi"
+            },
+            {
+              "id": "o2",
+              "label": "kitob"
+            },
+            {
+              "id": "o3",
+              "label": "har kuni"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘qiydi harakatni ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: O‘qiydi harakatni ifodalaydi."
+          },
+          "solution": [
+            "O‘qiydi harakatni ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Nima qildi? Nima qilyapti? Nima qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bola sog‘aydi» gapida «sog‘aydi»ning ma’nosiga qaysi fe’l yaqin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "zoriqdi"
+            },
+            {
+              "id": "o2",
+              "label": "tuzaldi"
+            },
+            {
+              "id": "o3",
+              "label": "yiqildi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sog‘aydi va tuzaldi salomatlik yaxshilanganini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Sog‘aydi va tuzaldi salomatlik yaxshilanganini bildiradi."
+          },
+          "solution": [
+            "Sog‘aydi va tuzaldi salomatlik yaxshilanganini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "sog‘aymoq so‘ziga yaqin ma‘noli fe‘l berilgan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "4c9f560c1ef19e26e8569d6c55ef2b5e1fd690a1e91482cff934acb3b0a31761"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            29,
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "437ed71f64a42af6f32620961fbdcb03e6be3c3d85d86bc2ce3b2613d7114f91",
+            "52848a0ecb1b273a848d627de076c77a19ae04dd78ec0f395479f9aa057f048d",
+            "4c9f560c1ef19e26e8569d6c55ef2b5e1fd690a1e91482cff934acb3b0a31761"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-11-r1",
+      "sequence": 11,
+      "title": "Fe’lning so‘roqlari: bo‘lib o‘tgan, davom etayotgan va odatiy ish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Mos so‘roqni tanlash",
+          "body": "Nima qildi? tugallangan ishga, nima qilyapti? davom etayotgan ishga, nima qiladi? esa odatiy yoki keyingi ishga mos kelishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Nima qildi? Nima qilyapti? Nima qiladi?"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "224564fc3ae6c51751058f7b063ab66e4d0a916c5254f781df9c2ff0edd2f783"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Matndan namuna oling",
+          "body": "Har fe’l uchun shu gapga mos so‘roq yozing. Bir xil ish boshqa shaklda yozilsa, so‘roq ham o‘zgaradi.",
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Matnni o‘qing va husnixat asosida ko‘chirib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "6826a10ed6762c594eb76f4c346dd488dc3c614908c2ae14e45bd2a1d5083907"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir harakat, uch shakl",
+          "problem": "«Kuyladi», «kuylayapti», «kuylaydi»ga mos so‘roqlarni toping.",
+          "steps": [
+            "Kuyladi — harakat bajarilgan.",
+            "Kuylayapti — hozir davom etmoqda. Kuylaydi — odatiy yoki keyingi ish."
+          ],
+          "answer": "nima qildi? — kuyladi; nima qilyapti? — kuylayapti; nima qiladi? — kuylaydi",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "yog‘di kuylayapti o‘ylaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "224564fc3ae6c51751058f7b063ab66e4d0a916c5254f781df9c2ff0edd2f783"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-11-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Jasurbek nonushtasini yo‘qotib qo‘ydi» gapida kesimning so‘rog‘i qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nima qildi?"
+            },
+            {
+              "id": "o2",
+              "label": "nima qilyapti?"
+            },
+            {
+              "id": "o3",
+              "label": "nima qiladi?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yo‘qotib qo‘ydi — bo‘lib o‘tgan ish.",
+            "incorrect": "Yana bir bor qarang: Yo‘qotib qo‘ydi — bo‘lib o‘tgan ish."
+          },
+          "solution": [
+            "Yo‘qotib qo‘ydi — bo‘lib o‘tgan ish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 32,
+              "quote": "Jasurbek maktabda nonushtasini yo‘qotib qo‘ydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                32
+              ],
+              "page_text_sha256": [
+                "f56570edb5949e19edb943dd65ba29ed35d900828c3ead25a33aebdb066a22e1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-11-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z nima qilyapti? so‘rog‘iga javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yog‘di"
+            },
+            {
+              "id": "o2",
+              "label": "kuylayapti"
+            },
+            {
+              "id": "o3",
+              "label": "o‘ylaydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kuylayapti — hozirgi ish.",
+            "incorrect": "Yana bir bor qarang: Kuylayapti — hozirgi ish."
+          },
+          "solution": [
+            "Kuylayapti — hozirgi ish."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "yog‘di kuylayapti o‘ylaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "224564fc3ae6c51751058f7b063ab66e4d0a916c5254f781df9c2ff0edd2f783"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-11-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«O‘ylaydi» fe’liga qaysi so‘roq mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nima qildi?"
+            },
+            {
+              "id": "o2",
+              "label": "kim?"
+            },
+            {
+              "id": "o3",
+              "label": "nima qiladi?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ylaydi nima qiladi? so‘rog‘iga javob beradi.",
+            "incorrect": "Yana bir bor qarang: O‘ylaydi nima qiladi? so‘rog‘iga javob beradi."
+          },
+          "solution": [
+            "O‘ylaydi nima qiladi? so‘rog‘iga javob beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "yog‘di kuylayapti o‘ylaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "224564fc3ae6c51751058f7b063ab66e4d0a916c5254f781df9c2ff0edd2f783"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-11-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Hozir she’r o‘qiyapman» gapida fe’lga qanday savol berasiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nima qilyapman?"
+            },
+            {
+              "id": "o2",
+              "label": "nima qildim?"
+            },
+            {
+              "id": "o3",
+              "label": "nima qilaman?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hozir va o‘qiyapman davom etayotgan harakatni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Hozir va o‘qiyapman davom etayotgan harakatni bildiradi."
+          },
+          "solution": [
+            "Hozir va o‘qiyapman davom etayotgan harakatni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Nima qildi? Nima qilyapti? Nima qiladi?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "224564fc3ae6c51751058f7b063ab66e4d0a916c5254f781df9c2ff0edd2f783"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-11-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sport zalida musobaqalar o‘tkaziladi» gapida fe’l qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "musobaqalar"
+            },
+            {
+              "id": "o2",
+              "label": "sport"
+            },
+            {
+              "id": "o3",
+              "label": "o‘tkaziladi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Musobaqalar nima qilinadi? O‘tkaziladi.",
+            "incorrect": "Yana bir bor qarang: Musobaqalar nima qilinadi? O‘tkaziladi."
+          },
+          "solution": [
+            "Musobaqalar nima qilinadi? O‘tkaziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "sport zalida musobaqalar o‘tkaziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "6826a10ed6762c594eb76f4c346dd488dc3c614908c2ae14e45bd2a1d5083907"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            32,
+            33,
+            34
+          ],
+          "page_text_sha256": [
+            "f56570edb5949e19edb943dd65ba29ed35d900828c3ead25a33aebdb066a22e1",
+            "6826a10ed6762c594eb76f4c346dd488dc3c614908c2ae14e45bd2a1d5083907",
+            "224564fc3ae6c51751058f7b063ab66e4d0a916c5254f781df9c2ff0edd2f783"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-12-r1",
+      "sequence": 12,
+      "title": "Yaqin ma’noli fe’llarni ma’noni saqlab almashtirish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ma’nodosh yoki yaqin fe’llar",
+          "body": "Bir-biriga yaqin ishni bildirgan fe’llar gapda o‘rin almashishi mumkin. Almashtirgandan keyin asosiy fikr o‘zgarmaganini tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Tuzgan gaplaringizdagi fe‘llarga yaqin ma‘noli fe‘llar toping"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "f1cf8a0e3368f044a29aba739d526e706d43e77dd4207b2d226a06b1162475de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Boshqa turkumlardan ajrating",
+          "body": "Avval harakat bildirgan so‘zlarni toping. So‘ng ularga yaqin harakatni bildiradigan fe’l tanlang.",
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "bildirgan sozlarni ajratib, yaqin ma‘noii fe‘llar bilan birga yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "57d75ed264d14162e300c195936d65fb6e086c3f36eb4c07083fd8e9bc0c84d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bitta gapning ikki shakli",
+          "problem": "«Odiljon gullarni yoqtiradi» gapini asosiy ma’noni saqlab o‘zgartiring.",
+          "steps": [
+            "Yoqtiradi ishning qandayligini emas, munosabatni ifodalaydi.",
+            "Yaxshi ko‘radi yaqin ma’no beradi."
+          ],
+          "answer": "Odiljon gullarni yaxshi ko‘radi.",
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Odiljon gullarni yoqtiradi (yaxshi ko‘radi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "f1cf8a0e3368f044a29aba739d526e706d43e77dd4207b2d226a06b1162475de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-12-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Yoqtiradi»ga yaqin fe’l qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yo‘qotadi"
+            },
+            {
+              "id": "o2",
+              "label": "hisoblaydi"
+            },
+            {
+              "id": "o3",
+              "label": "yaxshi ko‘radi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yoqtiradi va yaxshi ko‘radi yaqin munosabatni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Yoqtiradi va yaxshi ko‘radi yaqin munosabatni bildiradi."
+          },
+          "solution": [
+            "Yoqtiradi va yaxshi ko‘radi yaqin munosabatni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Odiljon gullarni yoqtiradi (yaxshi ko‘radi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "f1cf8a0e3368f044a29aba739d526e706d43e77dd4207b2d226a06b1162475de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-12-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Gullarni parvarishlaydi»ga qaysi ifoda yaqin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gullarni uzadi"
+            },
+            {
+              "id": "o2",
+              "label": "gullarni sanaydi"
+            },
+            {
+              "id": "o3",
+              "label": "gullarga qaraydi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gullarga qarash ularni parvarish qilish ma’nosida.",
+            "incorrect": "Yana bir bor qarang: Gullarga qarash ularni parvarish qilish ma’nosida."
+          },
+          "solution": [
+            "Gullarga qarash ularni parvarish qilish ma’nosida."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "parvarishlaydi (qaraydi, o‘stiradi)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "f1cf8a0e3368f044a29aba739d526e706d43e77dd4207b2d226a06b1162475de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-12-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z fe’l?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qizil"
+            },
+            {
+              "id": "o2",
+              "label": "uxladi"
+            },
+            {
+              "id": "o3",
+              "label": "daftar"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uxladi harakat yoki holatni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Uxladi harakat yoki holatni bildiradi."
+          },
+          "solution": [
+            "Uxladi harakat yoki holatni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "Yugurdi, o‘qidi, uxladi, dam oldi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "57d75ed264d14162e300c195936d65fb6e086c3f36eb4c07083fd8e9bc0c84d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-12-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Quvondi»ga yaqin ma’noli fe’l qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "xafa bo‘ldi"
+            },
+            {
+              "id": "o2",
+              "label": "o‘qib chiqdi"
+            },
+            {
+              "id": "o3",
+              "label": "xursand bo‘ldi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Quvondi va xursand bo‘ldi yaqin hisni ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: Quvondi va xursand bo‘ldi yaqin hisni ifodalaydi."
+          },
+          "solution": [
+            "Quvondi va xursand bo‘ldi yaqin hisni ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 36,
+              "quote": "ellik, quvondi, ko‘rdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                36
+              ],
+              "page_text_sha256": [
+                "57d75ed264d14162e300c195936d65fb6e086c3f36eb4c07083fd8e9bc0c84d1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-12-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yaqin fe’l tanlagach, nimani tekshirasiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gapning asosiy fikri saqlanganini"
+            },
+            {
+              "id": "o2",
+              "label": "fe’lning harflari soni o‘zgarmaganini"
+            },
+            {
+              "id": "o3",
+              "label": "fe’l otga aylanganini"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yaqin fe’l gapning ma’nosiga mos bo‘lishi kerak.",
+            "incorrect": "Yana bir bor qarang: Yaqin fe’l gapning ma’nosiga mos bo‘lishi kerak."
+          },
+          "solution": [
+            "Yaqin fe’l gapning ma’nosiga mos bo‘lishi kerak."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 35,
+              "quote": "Tuzgan gaplaringizdagi fe‘llarga yaqin ma‘noli fe‘llar toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                35
+              ],
+              "page_text_sha256": [
+                "f1cf8a0e3368f044a29aba739d526e706d43e77dd4207b2d226a06b1162475de"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            35,
+            36
+          ],
+          "page_text_sha256": [
+            "f1cf8a0e3368f044a29aba739d526e706d43e77dd4207b2d226a06b1162475de",
+            "57d75ed264d14162e300c195936d65fb6e086c3f36eb4c07083fd8e9bc0c84d1"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-13-r1",
+      "sequence": 13,
+      "title": "Ijodkorlik soati: qadrli ustozga xat",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Xat tuzilishi",
+          "body": "Ustozga hurmat bilan murojaat qiling. Nega xat yozayotganingizni va nimadan minnatdor ekaningizni ayting.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "ustozingizni xursand qilish uchun xat yoki tabriknoma yoza olasizmi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "6cbe13ceacff5757cefc69666d65a568b6dae74f757421838e0720dba739865d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Yozing va tekshiring",
+          "body": "Ustozingiz ko‘rsatgan bitta yordam haqida ikki gap yozing. Ustozni tasvirlagan sifatni va uning ishini bildirgan fe’lni belgilang.",
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "5 ta fe‘l so‘z turkumiga oid so‘z"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "38728377da59d3eccd72a2e59bfc105daa6d668223c5ee1d360db8ebbb917bb2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Minnatdorlik bildirish",
+          "problem": "Ustozingizga darsda yordam bergani uchun qisqa xat yozing.",
+          "steps": [
+            "Murojaat bilan boshlang.",
+            "Aniq yordamni ayting va rahmat bildiring."
+          ],
+          "answer": "Hurmatli ustozim! Bugun qiyin topshiriqni misol bilan tushuntirdingiz. Yordamingiz uchun rahmat. Hurmat bilan, Kamol.",
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Hurmatli ustozim! Sizni tez-tez eslab turaman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "6cbe13ceacff5757cefc69666d65a568b6dae74f757421838e0720dba739865d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-13-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ustozga yozilgan xatni nima bilan boshlash mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ha, kitob stolda."
+            },
+            {
+              "id": "o2",
+              "label": "Hurmatli ustozim!"
+            },
+            {
+              "id": "o3",
+              "label": "Masala javobi yetti."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Murojaat xat kimga yozilganini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Murojaat xat kimga yozilganini ko‘rsatadi."
+          },
+          "solution": [
+            "Murojaat xat kimga yozilganini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "Hurmatli ustozim! Sizni tez-tez eslab turaman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "6cbe13ceacff5757cefc69666d65a568b6dae74f757421838e0720dba739865d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-13-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap minnatdorlik sababini aniq aytadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Topshiriqni tushuntirganingiz uchun rahmat."
+            },
+            {
+              "id": "o2",
+              "label": "Havo bugun salqin."
+            },
+            {
+              "id": "o3",
+              "label": "Yangi daftar oldim."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yordamning qaysi turi uchun rahmat aytilgani ma’lum.",
+            "incorrect": "Yana bir bor qarang: Yordamning qaysi turi uchun rahmat aytilgani ma’lum."
+          },
+          "solution": [
+            "Yordamning qaysi turi uchun rahmat aytilgani ma’lum."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "ustozingizni xursand qilish uchun xat yoki tabriknoma yoza olasizmi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "6cbe13ceacff5757cefc69666d65a568b6dae74f757421838e0720dba739865d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-13-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Mehribon ustoz masalani tushuntirdi» gapidagi fe’lni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tushuntirdi"
+            },
+            {
+              "id": "o2",
+              "label": "mehribon"
+            },
+            {
+              "id": "o3",
+              "label": "ustoz"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima qildi? Tushuntirdi.",
+            "incorrect": "Yana bir bor qarang: Nima qildi? Tushuntirdi."
+          },
+          "solution": [
+            "Nima qildi? Tushuntirdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "5 ta fe‘l so‘z turkumiga oid so‘z"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "38728377da59d3eccd72a2e59bfc105daa6d668223c5ee1d360db8ebbb917bb2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-13-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Mehribon ustoz» birikmasida sifat qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ustoz"
+            },
+            {
+              "id": "o2",
+              "label": "ikkalasi"
+            },
+            {
+              "id": "o3",
+              "label": "mehribon"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Mehribon ustozning xislatini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Mehribon ustozning xislatini bildiradi."
+          },
+          "solution": [
+            "Mehribon ustozning xislatini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 38,
+              "quote": "5 ta sifat so‘z turkumiga oid so‘z"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                38
+              ],
+              "page_text_sha256": [
+                "38728377da59d3eccd72a2e59bfc105daa6d668223c5ee1d360db8ebbb917bb2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-13-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Xatga qaysi yakun mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Hurmat bilan, Dilnoza."
+            },
+            {
+              "id": "o2",
+              "label": "Kitob stol ustida."
+            },
+            {
+              "id": "o3",
+              "label": "Nima qilyapti?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xat oxirida yozuvchi o‘z ismini qo‘yadi.",
+            "incorrect": "Yana bir bor qarang: Xat oxirida yozuvchi o‘z ismini qo‘yadi."
+          },
+          "solution": [
+            "Xat oxirida yozuvchi o‘z ismini qo‘yadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 37,
+              "quote": "ustozingizni xursand qilish uchun xat yoki tabriknoma yoza olasizmi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                37
+              ],
+              "page_text_sha256": [
+                "6cbe13ceacff5757cefc69666d65a568b6dae74f757421838e0720dba739865d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            37,
+            38
+          ],
+          "page_text_sha256": [
+            "6cbe13ceacff5757cefc69666d65a568b6dae74f757421838e0720dba739865d",
+            "38728377da59d3eccd72a2e59bfc105daa6d668223c5ee1d360db8ebbb917bb2"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p4-14-r1",
+      "sequence": 14,
+      "title": "Gapga mos fe’l tanlash: odam, jonivor va narsa harakati",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Gapdagi ishga e’tibor bering",
+          "body": "Fe’lni tanlashdan oldin ishni kim yoki nima bajarishini va qanday vaziyat tasvirlanganini o‘qing.",
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "qaysi fe‘llar gap mazmuniga mos kelishini aniqlab"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "db590eb116893a89fafae37b0b463e1b641264de6e3119d00645d29c40e80ad5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Aniq fe’l ishlating",
+          "body": "Jonivor harakatiga mos fe’l tanlang. Qush shoxga qo‘nadi, tovuq don cho‘qiydi.",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "qaysi fe‘llar jonivorlar harakatiga mos kelishini aniqlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "2115115ab77ec7a446e584609ab50db813fe2ff4801b1aca968ab1e5d805b068"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Qushning harakati",
+          "problem": "«Qush shoxga …» gapini qo‘ndi, kuyladi, cho‘qidi so‘zlaridan biri bilan to‘ldiring.",
+          "steps": [
+            "Shoxga yo‘nalishni bildiradi.",
+            "Qo‘ndi qush uchishdan to‘xtab shoxga tushganini aytadi."
+          ],
+          "answer": "Qush shoxga qo‘ndi.",
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Qushlar simyog‘ochga (qo‘ndi, o‘tirdi)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "2115115ab77ec7a446e584609ab50db813fe2ff4801b1aca968ab1e5d805b068"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p4-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Tovuq donni …» gapini qaysi fe’l to‘ldiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chopdi"
+            },
+            {
+              "id": "o2",
+              "label": "cho‘qidi"
+            },
+            {
+              "id": "o3",
+              "label": "qo‘ndi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Cho‘qidi donni tumshug‘i bilan olganini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Cho‘qidi donni tumshug‘i bilan olganini bildiradi."
+          },
+          "solution": [
+            "Cho‘qidi donni tumshug‘i bilan olganini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "qaysi fe‘llar jonivorlar harakatiga mos kelishini aniqlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "2115115ab77ec7a446e584609ab50db813fe2ff4801b1aca968ab1e5d805b068"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-14-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi fe’l poyezdning bekatdan jo‘nashini bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "mo‘raladi"
+            },
+            {
+              "id": "o2",
+              "label": "uyg‘ondi"
+            },
+            {
+              "id": "o3",
+              "label": "ketdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Poyezd ketdi — bekatdan jo‘nab chiqdi.",
+            "incorrect": "Yana bir bor qarang: Poyezd ketdi — bekatdan jo‘nab chiqdi."
+          },
+          "solution": [
+            "Poyezd ketdi — bekatdan jo‘nab chiqdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Poyezd soat 10 da"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "a6a4d8b9d428dc1837b8f3e9372192e6b504f489277202ac76eb481043da9d1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-14-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Munira barvaqt … va yuzini yuvdi» gapida nima qilgani aytilishi mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qo‘ndi"
+            },
+            {
+              "id": "o2",
+              "label": "uyg‘ondi"
+            },
+            {
+              "id": "o3",
+              "label": "cho‘qidi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uyg‘ondi ertalab uyqudan turganini anglatadi.",
+            "incorrect": "Yana bir bor qarang: Uyg‘ondi ertalab uyqudan turganini anglatadi."
+          },
+          "solution": [
+            "Uyg‘ondi ertalab uyqudan turganini anglatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 39,
+              "quote": "Munira barvaqt"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                39
+              ],
+              "page_text_sha256": [
+                "db590eb116893a89fafae37b0b463e1b641264de6e3119d00645d29c40e80ad5"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-14-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Men onamga uy ishlarida …» gapiga qaysi fe’l mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "quvlayman"
+            },
+            {
+              "id": "o2",
+              "label": "yashiraman"
+            },
+            {
+              "id": "o3",
+              "label": "yordamlashaman"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yordamlashaman uy ishlarini birga bajarishni anglatadi.",
+            "incorrect": "Yana bir bor qarang: Yordamlashaman uy ishlarini birga bajarishni anglatadi."
+          },
+          "solution": [
+            "Yordamlashaman uy ishlarini birga bajarishni anglatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 41,
+              "quote": "Men uy ishlarida onamga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                41
+              ],
+              "page_text_sha256": [
+                "a6a4d8b9d428dc1837b8f3e9372192e6b504f489277202ac76eb481043da9d1d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p4-14-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi juftlikda fe’l ega bildirgan narsaga mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Daftar don cho‘qidi."
+            },
+            {
+              "id": "o2",
+              "label": "Qalam uyg‘ondi."
+            },
+            {
+              "id": "o3",
+              "label": "Olapar mo‘raladi."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olapar jonivor bo‘lib, uychasidan mo‘ralashi mumkin.",
+            "incorrect": "Yana bir bor qarang: Olapar jonivor bo‘lib, uychasidan mo‘ralashi mumkin."
+          },
+          "solution": [
+            "Olapar jonivor bo‘lib, uychasidan mo‘ralashi mumkin."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 40,
+              "quote": "Olapar uychasidan (qarayapti, mo‘ralayapti)"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p4",
+              "file_name": "3-sinf-ona-tili-4-qism.pdf",
+              "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+              "pdf_pages": [
+                40
+              ],
+              "page_text_sha256": [
+                "2115115ab77ec7a446e584609ab50db813fe2ff4801b1aca968ab1e5d805b068"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p4",
+          "file_name": "3-sinf-ona-tili-4-qism.pdf",
+          "sha256": "26efc6dfd434085504ec8ac6f01dc132b2c2a9431c966b83e27140a80893a9d0",
+          "pdf_pages": [
+            39,
+            40,
+            41
+          ],
+          "page_text_sha256": [
+            "db590eb116893a89fafae37b0b463e1b641264de6e3119d00645d29c40e80ad5",
+            "2115115ab77ec7a446e584609ab50db813fe2ff4801b1aca968ab1e5d805b068",
+            "a6a4d8b9d428dc1837b8f3e9372192e6b504f489277202ac76eb481043da9d1d"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+"""Ona tili 10-sinf, VII bob: Fan va texnologiyalar (PDF 109–130)."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from lessonspec import ch, card, ex, finish, lesson, rule, start, txt  # noqa: E402
+
+start("ona-uz-g10-p1", 7, "Fan va texnologiyalar", "grade10/g10-ch07-fan-texnologiya.json", first=15)
+
+# 15 ─ Minbarda nutq; zamon va nisbat qo‘shimchalari
+lesson(
+    "Minbarda nutq, zamon va nisbat qo‘shimchalari",
+    cards=[
+        rule("Minbarda nutq so‘zlash",
+             "Nutq — matnni **yodaki aytish emas**. Mazmunga mos **kiyinish**; yuz, qo‘l **ishoralari**, ovoz "
+             "**balandligi** va ohang ta’sirni oshiradi. Ilmiy davrada **qog‘ozdan o‘qish** — mas’uliyat belgisi. "
+             "**Ismlar** to‘g‘ri talaffuz qilinadi.",
+             115, "Nutq so‘zlash og‘zaki matnni shunchaki yodaki aytib berish yoki o‘qib berish emas"),
+        rule("Zamon ma’nosi matndan",
+             "Zamon qo‘shimchalari bor, lekin **qaysi zamon** ekani **matndan** bilinadi: *Endi nima qildik?* "
+             "(-di → kelasi), *Indinga qishloqqa ketyapmiz* (-yap → kelasi).",
+             123, "qaysi zamonni ifodalab kelgani faqat matndan anglashiladi"),
+        rule("Zamon shakllari uslubiyati",
+             "Hozirgi zamonda **-yap** — eng faol; **-moqda, -yotir** — badiiy nutqqa xos. Kelasi zamonning "
+             "**-gay, -ajak, -gu, -ur** shakllari faqat **badiiy** uslubda.",
+             123, "Kelasi zamonning -gay, -ajak, -gu, -ur shakllari ham faqat badiiy uslubda qo‘llanadi"),
+        rule("Nisbat xatolari",
+             "1) **Majhul** nisbatdagi fe’l **-ni** li so‘z bilan bog‘lanmaydi: ~~Kitobni o‘qiladi~~ → **Kitob o‘qiladi**. "
+             "2) Ortiqcha nisbat: ~~qo‘llaniladi, aytilinadi~~ → **qo‘llanadi, aytiladi**.",
+             127, "Majhul nisbat shaklidagi fe‘l -ni qo‘shimchali so‘zlar bilan bog‘lana olmaydi"),
+    ],
+    examples=[
+        ex("Xatoni tuzatish",
+           "«Kitobni o‘tirib o‘qiladi» gapini tuzating.",
+           ["o‘qiladi — majhul nisbat.", "Majhul fe’l -ni olgan so‘zni boshqarmaydi."],
+           "Kitob o‘tirib o‘qiladi", 127, "Kitob o‘tirib o‘qiladi deyish to‘g‘ri"),
+        ex("Zamonni aniqlash",
+           "«Indinga qishloqqa ketyapmiz» — fe’l qaysi zamonni bildiradi?",
+           ["Shakl: -yap (hozirgi zamon).", "«Indinga» — kelajak."],
+           "kelasi zamon", 123, "Indinga qishloqqa ketyapmiz"),
+    ],
+    qs=[
+        ch("Nutq so‘zlash nima emas?",
+           ["matnni shunchaki yodaki aytib berish", "fikrni ta’sirli yetkazish", "tinglovchiga murojaat",
+            "ovoz va ishoradan foydalanish"],
+           ["Yodaki aytish emas."],
+           115, "Nutq so‘zlash og‘zaki matnni shunchaki yodaki aytib berish yoki o‘qib berish emas"),
+        ch("Ilmiy, xalqaro davralarda matnni qog‘ozdan o‘qish qanday qaraladi?",
+           ["mas’uliyat belgisi", "uyat", "taqiqlangan", "hurmatsizlik"],
+           ["Mas’uliyat belgisi."],
+           115, "Ilmiy, xalqaro davralarda matnni qog‘ozdan o‘qib berish mas‘uliyat belgisi sifatida qaraladi"),
+        ch("Nutqda nimalarni to‘g‘ri talaffuz qilish juda muhim?",
+           ["ismlar, tashkilot nomlari", "faqat bog‘lovchilar", "faqat sonlar", "undovlar"],
+           ["Ismlar va nomlar."],
+           115, "ismlar, tashkilot nomlari kabilarning to‘g‘ri talaffuz etilishi juda muhim"),
+        ch("Fe’l qaysi zamonni ifodalagani qayerdan bilinadi?",
+           ["matndan", "faqat qo‘shimchadan", "urg‘udan", "bilinmaydi"],
+           ["Matndan."],
+           123, "qaysi zamonni ifodalab kelgani faqat matndan anglashiladi"),
+        ch("«Endi nima qildik?» gapida -di qaysi zamon ma’nosida?",
+           ["kelasi zamon", "o‘tgan zamon", "hozirgi zamon", "zamonsiz"],
+           ["Kelasi zamon ma’nosida."],
+           123, "o‘tgan zamon qo‘shimchasi -di kelasi zamon ma‘nosi uchun xizmat qilyapti"),
+        ch("Hozirgi zamonning eng faol qo‘shimchasi qaysi?",
+           ["-yap", "-moqda", "-yotir", "-ajak"],
+           ["-yap."],
+           123, "-yap eng faol, ommabop qo‘shimcha bo‘lgani holda"),
+        ch("-moqda, -yotir qanday nutqqa xos?",
+           ["badiiy", "so‘zlashuv", "rasmiy", "ilmiy"],
+           ["Badiiy nutqqa."],
+           123, "-moqda, -yotir badiiy nutqqa xos shakllar sanaladi"),
+        ch("-gay, -ajak shakllari qaysi uslubda qo‘llanadi?",
+           ["faqat badiiy", "rasmiy", "ilmiy", "so‘zlashuv"],
+           ["Faqat badiiy."],
+           123, "Kelasi zamonning -gay, -ajak, -gu, -ur shakllari ham faqat badiiy uslubda qo‘llanadi"),
+        ch("Qaysi gap to‘g‘ri?",
+           ["Kitob o‘tirib o‘qiladi.", "Kitobni o‘tirib o‘qiladi.", "Kitobni o‘tirib o‘qilinadi.",
+            "Kitob o‘tirib o‘qilinadi."],
+           ["Majhul fe’l + -ni yo‘q."],
+           127, "Kitob o‘tirib o‘qiladi deyish to‘g‘ri"),
+        ch("Qaysi shakl to‘g‘ri?",
+           ["qo‘llanadi", "qo‘llaniladi", "qo‘llanilinadi", "qo‘llantiriladi"],
+           ["Ortiqcha nisbatsiz."],
+           127, "Qo‘llaniladi, aytilinadi kabi shakllarda ham uslubiy xato bor"),
+    ],
+)
+
+# 16 ─ Qo‘shib, ajratib, chiziqcha bilan yozish
+lesson(
+    "Qo‘shib, ajratib va chiziqcha bilan yozish",
+    cards=[
+        rule("Qo‘shib yoziladi",
+             "**Qo‘shma ot va sifatlar**: *karnaygul, ochko‘z*. Ravishlar *birpas, birmuncha, ozmuncha, biroz*. "
+             "Takror taqlid so‘zdan yasalganlar: *sharshara, pirpira*.",
+             129, "Qo‘shma ot va sifatlar qo‘shib yoziladi: karnaygul, ochko‘z"),
+        rule("Ajratib yoziladi",
+             "**Qo‘shma ravish, son, fe’l, olmosh**: *har kuni, o‘n olti, olib keldi, hech kim*. O‘rtasida **-dan** "
+             "bo‘lgan takror: *kundan kun*. Juft so‘zda **-u/-yu** bo‘lsa: *yosh-u keksa, ota-yu ona*.",
+             129, "Qo‘shma ravish, son, fe‘l va olmoshlar ajratib yoziladi"),
+        rule("Chiziqcha bilan yoziladi",
+             "**Juft, takror, yarim takror** so‘zlar: *hali-beri, xola-xola, qip-qizil*. Ayrim **yuklamalar** va "
+             "**-la, -chun**: *aytdim-ku, sen-chi, meni-ya, sen-la, sen-chun*.",
+             129, "Juft, takror va yarim takror so‘zlar chiziqcha bilan yoziladi"),
+        rule("Qisqartma va son",
+             "Qo‘shimcha **qisqartmaga qo‘shib**, **sondan ajratib** yoziladi: *O‘zMUga, 8 ga*.",
+             129, "Qo‘shimchalar qisqartma so‘zlarga qo‘shib, sonlardan esa ajratib yoziladi"),
+        card("Til sandig‘i: Birpas",
+             "**Pas** — tarixda «kechaning sakkizdan biri». *Birpas* — bir qisqa vaqt.",
+             130, "birpas so‘zidagi pas qismi tilimiz tarixida"),
+    ],
+    examples=[
+        ex("Qo‘shma fe’l",
+           "«olib keldi» qanday yoziladi?",
+           ["Qo‘shma fe’l.", "Qo‘shma fe’llar ajratib yoziladi."],
+           "ajratib: olib keldi", 129, "har kuni, o‘n olti, olib keldi, hech kim"),
+        ex("Yuklama",
+           "sen + chi = ?",
+           ["-chi — yuklama.", "Chiziqcha bilan yoziladi."],
+           "sen-chi", 129, "sen-chi, meni-ya, sen-la, sen-chun"),
+    ],
+    qs=[
+        ch("Qaysi so‘z qo‘shib yoziladi?",
+           ["karnaygul", "har kuni", "o‘n olti", "hech kim"],
+           ["Qo‘shma ot."],
+           129, "Qo‘shma ot va sifatlar qo‘shib yoziladi: karnaygul, ochko‘z"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["hech kim", "hechkim", "hech-kim", "hechkimm"],
+           ["Qo‘shma olmosh ajratib."],
+           129, "har kuni, o‘n olti, olib keldi, hech kim"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["birpas", "bir pas", "bir-pas", "birr pas"],
+           ["Qo‘shib yoziladi."],
+           129, "Birpas, birmuncha, ozmuncha, biroz ravishlari qo‘shib yoziladi"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["qip-qizil", "qipqizil", "qip qizil", "qip-qip-qizil"],
+           ["Yarim takror — chiziqcha."],
+           129, "hali-beri, xola-xola, qip-qi"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["kundan kun", "kundan-kun", "kundankun", "kun-dan-kun"],
+           ["-dan li takror ajratib."],
+           129, "O‘rtasida -dan bo‘lgan takror so‘zlar ajratib yoziladi: kundan kun"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["yosh-u keksa", "yoshu-keksa", "yoshukeksa", "yosh-u-keksa"],
+           ["-u dan keyin ajratib."],
+           129, "yosh-u keksa, ota-yu ona"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["aytdim-ku", "aytdimku", "aytdim ku", "aytdim-ku-"],
+           ["-ku — chiziqcha bilan."],
+           129, "Ayrim yuklama qo‘shimchalar va -la, -chun ko‘makchilari chiziqcha bilan yoziladi"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["8 ga", "8ga", "8-ga", "8- ga"],
+           ["Sondan ajratib."],
+           129, "sonlardan esa ajratib yoziladi: O‘zMUga, 8 ga"),
+        ch("Qaysi to‘g‘ri yozilgan?",
+           ["O‘zMUga", "O‘zMU ga", "O‘zMU-ga", "O‘zmuga"],
+           ["Qisqartmaga qo‘shib."],
+           129, "Qo‘shimchalar qisqartma so‘zlarga qo‘shib, sonlardan esa ajratib yoziladi"),
+        ch("Qaysi so‘z qo‘shib yoziladi?",
+           ["sharshara", "hali-beri", "ota-yu ona", "sen-la"],
+           ["Takror taqlid + qo‘shimcha."],
+           129, "sharshara, pirpira"),
+    ],
+)
+
+sys.exit(finish())

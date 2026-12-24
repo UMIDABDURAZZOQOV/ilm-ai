@@ -1,0 +1,1981 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 2,
+  "book_id": "ona-uz-g2-p1",
+  "chapter": {
+    "id": "ona-2-p1-ch03",
+    "order": 3,
+    "title": "Suhbatda tovush va harflar"
+  },
+  "lessons": [
+    {
+      "key": "ona-2-p1-06-r1",
+      "sequence": 6,
+      "title": "O‘zbekistonni xaritadan topamiz",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ayting va yozing",
+          "body": "Nutq tovushlarini aytamiz va eshitamiz. Harflarni yozamiz va o‘qiymiz. O‘zbekiston so‘zining boshida o‘ tovushi eshitiladi.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "nutq tovushlari deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "ec890381b17594d60557a025976e48df252ba17311d09f606696fbdefab62635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Xarita yonida",
+          "body": "Yurtingiz nomini ayting. Davlat haqida ikkita gap yozing. Birinchi so‘zdagi unli tovushni talaffuz qiling.",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "dunyo xaritasiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "2927085bbfcd0f957f0c991dc101f6ea3f98a663c4028d0ca14c58c4c531e7df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Birinchi tovush",
+          "problem": "«Davlat» so‘zi qanday boshlanadi?",
+          "steps": [
+            "So‘zni sekin ayting.",
+            "Birinchi tovushga quloq soling."
+          ],
+          "answer": "D tovushi bilan.",
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Davlatning o‘z aholisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "2927085bbfcd0f957f0c991dc101f6ea3f98a663c4028d0ca14c58c4c531e7df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p1-06-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Matnda nima kuzatilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "xarita"
+            },
+            {
+              "id": "o2",
+              "label": "soat"
+            },
+            {
+              "id": "o3",
+              "label": "deraza"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xaritada davlatlar ko‘rsatiladi.",
+            "incorrect": "Yana bir bor qarang: Xaritada davlatlar ko‘rsatiladi."
+          },
+          "solution": [
+            "Xaritada davlatlar ko‘rsatiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "dunyo xaritasiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "2927085bbfcd0f957f0c991dc101f6ea3f98a663c4028d0ca14c58c4c531e7df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-06-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "«Aholi» qaysi unli bilan boshlanadi?",
+          "answer": {
+            "type": "text",
+            "value": "a"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval a aytiladi.",
+            "incorrect": "Yana bir bor qarang: Avval a aytiladi."
+          },
+          "solution": [
+            "Avval a aytiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Davlatning o‘z aholisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "2927085bbfcd0f957f0c991dc101f6ea3f98a663c4028d0ca14c58c4c531e7df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-06-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "O‘zbekiston so‘zidagi birinchi harfni tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "O"
+            },
+            {
+              "id": "o2",
+              "label": "U"
+            },
+            {
+              "id": "o3",
+              "label": "O‘"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘ bilan yozamiz.",
+            "incorrect": "Yana bir bor qarang: O‘ bilan yozamiz."
+          },
+          "solution": [
+            "O‘ bilan yozamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "nutq tovushlari deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "ec890381b17594d60557a025976e48df252ba17311d09f606696fbdefab62635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-06-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Nimani eshitamiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harfni"
+            },
+            {
+              "id": "o2",
+              "label": "tovushni"
+            },
+            {
+              "id": "o3",
+              "label": "satrni"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tovush quloqqa eshitiladi.",
+            "incorrect": "Yana bir bor qarang: Tovush quloqqa eshitiladi."
+          },
+          "solution": [
+            "Tovush quloqqa eshitiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "nutq tovushlari deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "ec890381b17594d60557a025976e48df252ba17311d09f606696fbdefab62635"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-06-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Matnga ko‘ra davlatda kimlar yashaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "faqat qushlar"
+            },
+            {
+              "id": "o2",
+              "label": "faqat baliqlar"
+            },
+            {
+              "id": "o3",
+              "label": "odamlar"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Aholi odamlar degani.",
+            "incorrect": "Yana bir bor qarang: Aholi odamlar degani."
+          },
+          "solution": [
+            "Aholi odamlar degani."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 6,
+              "quote": "Davlatning o‘z aholisi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                6
+              ],
+              "page_text_sha256": [
+                "2927085bbfcd0f957f0c991dc101f6ea3f98a663c4028d0ca14c58c4c531e7df"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p1",
+          "file_name": "2-sinf-ona-tili.pdf",
+          "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+          "pdf_pages": [
+            6,
+            9
+          ],
+          "page_text_sha256": [
+            "2927085bbfcd0f957f0c991dc101f6ea3f98a663c4028d0ca14c58c4c531e7df",
+            "ec890381b17594d60557a025976e48df252ba17311d09f606696fbdefab62635"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p1-07-r1",
+      "sequence": 7,
+      "title": "Mehmon kutamiz",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ovoz va unli",
+          "body": "Unli tovush aytilganda havo erkin o‘tadi. Mehmon so‘zida e va o unlilari bor.",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "oltita unli tovush bor"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "ad51b8003610282a122a7bb9a1808fa92f177eb2649ebfdb4466a7919bd01022"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Suhbat",
+          "body": "Mehmonni kutib oling. Uni choyga taklif eting. Javobida rahmat eshiting. Taklifdagi unlilarni sanang.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Har bir mehmon"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "8f608eb785d625a039d4ea4ad36e9a4cebdbefe3b00ed346243f8f07470a893a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Choy",
+          "problem": "Choy so‘zida qaysi unli bor?",
+          "steps": [
+            "Ch va y ni ajrating.",
+            "O qoladi."
+          ],
+          "answer": "Bitta unli bor. U o.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "menga choy uzatdilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "8f608eb785d625a039d4ea4ad36e9a4cebdbefe3b00ed346243f8f07470a893a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p1-07-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Mehmonga nima uzatildi?",
+          "answer": {
+            "type": "text",
+            "value": "choy"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Matnda choy aytilgan.",
+            "incorrect": "Yana bir bor qarang: Matnda choy aytilgan."
+          },
+          "solution": [
+            "Matnda choy aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "menga choy uzatdilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "8f608eb785d625a039d4ea4ad36e9a4cebdbefe3b00ed346243f8f07470a893a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-07-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Taklifga mos so‘z qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "marhamat"
+            },
+            {
+              "id": "o2",
+              "label": "kecha"
+            },
+            {
+              "id": "o3",
+              "label": "salomlashdi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Marhamat bilan taklif qilamiz.",
+            "incorrect": "Yana bir bor qarang: Marhamat bilan taklif qilamiz."
+          },
+          "solution": [
+            "Marhamat bilan taklif qilamiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Har bir mehmon"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "8f608eb785d625a039d4ea4ad36e9a4cebdbefe3b00ed346243f8f07470a893a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-07-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Mehmon so‘zida nechta unli bor?",
+          "answer": {
+            "type": "text",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! E va o.",
+            "incorrect": "Yana bir bor qarang: E va o."
+          },
+          "solution": [
+            "E va o."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "oltita unli tovush bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "ad51b8003610282a122a7bb9a1808fa92f177eb2649ebfdb4466a7919bd01022"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-07-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "O‘zbek tilida nechta unli tovush bor? Raqam yozing.",
+          "answer": {
+            "type": "text",
+            "value": "6"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! A, e, i, o, u, o‘.",
+            "incorrect": "Yana bir bor qarang: A, e, i, o, u, o‘."
+          },
+          "solution": [
+            "A, e, i, o, u, o‘."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "oltita unli tovush bor"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "ad51b8003610282a122a7bb9a1808fa92f177eb2649ebfdb4466a7919bd01022"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-07-r1:q5",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Choy so‘zidagi unlini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "o"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ch va y undosh.",
+            "incorrect": "Yana bir bor qarang: Ch va y undosh."
+          },
+          "solution": [
+            "Ch va y undosh."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "menga choy uzatdilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "8f608eb785d625a039d4ea4ad36e9a4cebdbefe3b00ed346243f8f07470a893a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p1",
+          "file_name": "2-sinf-ona-tili.pdf",
+          "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+          "pdf_pages": [
+            17,
+            20
+          ],
+          "page_text_sha256": [
+            "8f608eb785d625a039d4ea4ad36e9a4cebdbefe3b00ed346243f8f07470a893a",
+            "ad51b8003610282a122a7bb9a1808fa92f177eb2649ebfdb4466a7919bd01022"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p1-08-r1",
+      "sequence": 8,
+      "title": "Samarqandga sayohat",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Undosh tovush",
+          "body": "Undosh aytganda havo to‘siqqa uchraydi. Samarqand so‘zini ayting. Boshidagi s undosh.",
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Kichik tajriba o‘tkazing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3d54c97ad3546c5fc2bd66cd1fe1ca3442bba819311d86256a6cd2102ddf25b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sayohat savoli",
+          "body": "Samarqand haqida bir savol bering. Javobda qadimiy va go‘zal so‘zlarini ishlating. Ikkala so‘zning bosh undoshini ayting.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Samarqand qanday joy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "e8aa2da64563710e5846c06341c577b3eaf3c8a9632613288af04d17d048bca4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Shahar belgilari",
+          "problem": "«Go‘zal shahar»dagi so‘zlar qaysi undoshlardan boshlanadi?",
+          "steps": [
+            "Go‘zalni sekin ayting.",
+            "Shahar boshidagi ikki harfni birga o‘qing."
+          ],
+          "answer": "G va sh.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "go‘zal va qadimiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "e8aa2da64563710e5846c06341c577b3eaf3c8a9632613288af04d17d048bca4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p1-08-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Matndagi shahar nomini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "Samarqand"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hikoyada shu shahar tasvirlangan.",
+            "incorrect": "Yana bir bor qarang: Hikoyada shu shahar tasvirlangan."
+          },
+          "solution": [
+            "Hikoyada shu shahar tasvirlangan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "go‘zal va qadimiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "e8aa2da64563710e5846c06341c577b3eaf3c8a9632613288af04d17d048bca4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-08-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Samarqandning birinchi undoshini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "s"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! So‘z s bilan boshlanadi.",
+            "incorrect": "Yana bir bor qarang: So‘z s bilan boshlanadi."
+          },
+          "solution": [
+            "So‘z s bilan boshlanadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Kichik tajriba o‘tkazing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3d54c97ad3546c5fc2bd66cd1fe1ca3442bba819311d86256a6cd2102ddf25b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-08-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qadimiy so‘zining birinchi harfi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "q"
+            },
+            {
+              "id": "o2",
+              "label": "k"
+            },
+            {
+              "id": "o3",
+              "label": "g"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qadimiy q bilan yoziladi.",
+            "incorrect": "Yana bir bor qarang: Qadimiy q bilan yoziladi."
+          },
+          "solution": [
+            "Qadimiy q bilan yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "go‘zal va qadimiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "e8aa2da64563710e5846c06341c577b3eaf3c8a9632613288af04d17d048bca4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-08-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi gap savol?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Shahar go‘zal."
+            },
+            {
+              "id": "o2",
+              "label": "Samarqand qanday joy?"
+            },
+            {
+              "id": "o3",
+              "label": "Biz bordik."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday deb so‘ralgan.",
+            "incorrect": "Yana bir bor qarang: Qanday deb so‘ralgan."
+          },
+          "solution": [
+            "Qanday deb so‘ralgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "Samarqand qanday joy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "e8aa2da64563710e5846c06341c577b3eaf3c8a9632613288af04d17d048bca4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-08-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Undosh talaffuzida nima bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "faqat ovoz eshitiladi"
+            },
+            {
+              "id": "o2",
+              "label": "havo to‘siqqa uchraydi"
+            },
+            {
+              "id": "o3",
+              "label": "havo erkin chiqadi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Undoshda to‘siq bor.",
+            "incorrect": "Yana bir bor qarang: Undoshda to‘siq bor."
+          },
+          "solution": [
+            "Undoshda to‘siq bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 34,
+              "quote": "Kichik tajriba o‘tkazing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                34
+              ],
+              "page_text_sha256": [
+                "3d54c97ad3546c5fc2bd66cd1fe1ca3442bba819311d86256a6cd2102ddf25b3"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p1",
+          "file_name": "2-sinf-ona-tili.pdf",
+          "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+          "pdf_pages": [
+            31,
+            34
+          ],
+          "page_text_sha256": [
+            "e8aa2da64563710e5846c06341c577b3eaf3c8a9632613288af04d17d048bca4",
+            "3d54c97ad3546c5fc2bd66cd1fe1ca3442bba819311d86256a6cd2102ddf25b3"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p1-09-r1",
+      "sequence": 9,
+      "title": "Allomalar nomida jarangli va jarangsiz undoshlar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ovozga quloq tuting",
+          "body": "B aytilganda ovoz ham, shovqin ham eshitiladi. P aytilganda faqat shovqin eshitiladi. B jarangli, p jarangsiz.",
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "jarangli va jarangsiz"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "d801b569787ba1a0693e769c2fd107369ad41e5bcdf644e5fc27e22d2211b3a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Olimlar yurti",
+          "body": "Matndan ikki olim ismini yozing. Ular haqida nimani bilishni istashingizni savol shaklida ayting. Sino va Beruniy boshidagi tovushlarni qiyoslang.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ibn Sino, Al-Xorazmiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "29d6b4d5f7bdae3fe86ab05cf45d2e82e6a28ff4eba656532a987bac76230030"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "B va s",
+          "problem": "Beruniy va Sino boshidagi undoshlar qanday?",
+          "steps": [
+            "B ni ayting. Ovoz bor.",
+            "S ni ayting. Shovqin eshitiladi."
+          ],
+          "answer": "B jarangli, s jarangsiz.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Abu Rayhon Beruniy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "29d6b4d5f7bdae3fe86ab05cf45d2e82e6a28ff4eba656532a987bac76230030"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p1-09-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Beruniy qaysi undosh bilan boshlanadi?",
+          "answer": {
+            "type": "text",
+            "value": "b"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval b keladi.",
+            "incorrect": "Yana bir bor qarang: Avval b keladi."
+          },
+          "solution": [
+            "Avval b keladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Abu Rayhon Beruniy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "29d6b4d5f7bdae3fe86ab05cf45d2e82e6a28ff4eba656532a987bac76230030"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sino boshidagi tovush qanday?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "jarangli"
+            },
+            {
+              "id": "o2",
+              "label": "jarangsiz"
+            },
+            {
+              "id": "o3",
+              "label": "unli"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! S jarangsiz.",
+            "incorrect": "Yana bir bor qarang: S jarangsiz."
+          },
+          "solution": [
+            "S jarangsiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ibn Sino, Al-Xorazmiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "29d6b4d5f7bdae3fe86ab05cf45d2e82e6a28ff4eba656532a987bac76230030"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-09-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "B ning jarangsiz juftini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "p"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! B va p juft.",
+            "incorrect": "Yana bir bor qarang: B va p juft."
+          },
+          "solution": [
+            "B va p juft."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "jarangli va jarangsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "d801b569787ba1a0693e769c2fd107369ad41e5bcdf644e5fc27e22d2211b3a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-09-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi undoshda ovoz ham bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "t"
+            },
+            {
+              "id": "o2",
+              "label": "d"
+            },
+            {
+              "id": "o3",
+              "label": "k"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! D jarangli.",
+            "incorrect": "Yana bir bor qarang: D jarangli."
+          },
+          "solution": [
+            "D jarangli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 50,
+              "quote": "jarangli va jarangsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                50
+              ],
+              "page_text_sha256": [
+                "d801b569787ba1a0693e769c2fd107369ad41e5bcdf644e5fc27e22d2211b3a6"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-09-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Olim nomini tanlang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Samarqand"
+            },
+            {
+              "id": "o2",
+              "label": "mahalla"
+            },
+            {
+              "id": "o3",
+              "label": "Ibn Sino"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ibn Sino alloma.",
+            "incorrect": "Yana bir bor qarang: Ibn Sino alloma."
+          },
+          "solution": [
+            "Ibn Sino alloma."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Ibn Sino, Al-Xorazmiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "29d6b4d5f7bdae3fe86ab05cf45d2e82e6a28ff4eba656532a987bac76230030"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p1",
+          "file_name": "2-sinf-ona-tili.pdf",
+          "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+          "pdf_pages": [
+            48,
+            50
+          ],
+          "page_text_sha256": [
+            "29d6b4d5f7bdae3fe86ab05cf45d2e82e6a28ff4eba656532a987bac76230030",
+            "d801b569787ba1a0693e769c2fd107369ad41e5bcdf644e5fc27e22d2211b3a6"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p1-10-r1",
+      "sequence": 10,
+      "title": "Dasturxon odobi va so‘z imlosi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Talaffuz va yozuv",
+          "body": "Jo‘ja va jurnal boshidagi tovushni tinglang. Biroz farqli eshitilsa ham, ikkalasi j harfi bilan yoziladi. Hurmat h bilan, xushmuomala x bilan boshlanadi.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "J harfi ikki xil"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "e3b2149506a8f335c57bba7a16697791b2ae98c9ebd2ee47629a4b81a1d7922c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Odob haqida gapiring",
+          "body": "Ovqat payti qanday odoblarga amal qilasiz? Javobingizga hurmat so‘zini qo‘shing. Keyin kattalarga bitta muloyim savol yozing.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Ovqatlanishda ham odob"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "89110398534f8da2cf28fd82cdad894ad0a4db66420f992eec55fccf905d0b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "So‘zni tekshirish",
+          "problem": "«Bobojon» so‘zidagi j ni toping.",
+          "steps": [
+            "Bobo va jon qismlarini ayting.",
+            "Jonning boshiga qarang."
+          ],
+          "answer": "J harfi jon qismida.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "ovqatni shoshmasdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "89110398534f8da2cf28fd82cdad894ad0a4db66420f992eec55fccf905d0b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p1-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Bobo qanday ovqatlanishni aytgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "shoshmasdan"
+            },
+            {
+              "id": "o2",
+              "label": "yugurib"
+            },
+            {
+              "id": "o3",
+              "label": "shoshilib"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Odob bilan yeyish aytilgan.",
+            "incorrect": "Yana bir bor qarang: Odob bilan yeyish aytilgan."
+          },
+          "solution": [
+            "Odob bilan yeyish aytilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "ovqatni shoshmasdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "89110398534f8da2cf28fd82cdad894ad0a4db66420f992eec55fccf905d0b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-10-r1:q2",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Jurnal boshidagi harfni yozing.",
+          "answer": {
+            "type": "text",
+            "value": "j"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! J bilan yoziladi.",
+            "incorrect": "Yana bir bor qarang: J bilan yoziladi."
+          },
+          "solution": [
+            "J bilan yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "J harfi ikki xil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "e3b2149506a8f335c57bba7a16697791b2ae98c9ebd2ee47629a4b81a1d7922c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z h bilan boshlanadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "xat"
+            },
+            {
+              "id": "o2",
+              "label": "xabar"
+            },
+            {
+              "id": "o3",
+              "label": "hurmat"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hurmatning bosh harfi h.",
+            "incorrect": "Yana bir bor qarang: Hurmatning bosh harfi h."
+          },
+          "solution": [
+            "Hurmatning bosh harfi h."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "J harfi ikki xil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "e3b2149506a8f335c57bba7a16697791b2ae98c9ebd2ee47629a4b81a1d7922c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-10-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«...ushmuomala»ga nima qo‘shiladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "h"
+            },
+            {
+              "id": "o2",
+              "label": "j"
+            },
+            {
+              "id": "o3",
+              "label": "x"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Xushmuomala x bilan yoziladi.",
+            "incorrect": "Yana bir bor qarang: Xushmuomala x bilan yoziladi."
+          },
+          "solution": [
+            "Xushmuomala x bilan yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "J harfi ikki xil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "e3b2149506a8f335c57bba7a16697791b2ae98c9ebd2ee47629a4b81a1d7922c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Savol oxiridagi belgi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "nuqta"
+            },
+            {
+              "id": "o2",
+              "label": "so‘roq"
+            },
+            {
+              "id": "o3",
+              "label": "vergul"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Javob kutiladi.",
+            "incorrect": "Yana bir bor qarang: Javob kutiladi."
+          },
+          "solution": [
+            "Javob kutiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "Ovqatlanishda ham odob"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "89110398534f8da2cf28fd82cdad894ad0a4db66420f992eec55fccf905d0b33"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p1",
+          "file_name": "2-sinf-ona-tili.pdf",
+          "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+          "pdf_pages": [
+            61,
+            64
+          ],
+          "page_text_sha256": [
+            "89110398534f8da2cf28fd82cdad894ad0a4db66420f992eec55fccf905d0b33",
+            "e3b2149506a8f335c57bba7a16697791b2ae98c9ebd2ee47629a4b81a1d7922c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-2-p1-11-r1",
+      "sequence": 11,
+      "title": "Mahallamdagi qo‘shnilar",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ikki harfni birga o‘qing",
+          "body": "Sh, ch va ng ikki harf orqali bir tovushni bildirishi mumkin. Qo‘shni so‘zida sh birga o‘qiladi.",
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Harf birikmalari va bo‘g‘inlarni"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "e413236a02fef4b6d0ba6452cad7dd1ef3c9b3be62d2c88200f51ca03f9fe26f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mahalla haqida",
+          "body": "Qo‘shningiz bilan salomlashishni mashq qiling. Ko‘cha, qo‘shni va tong so‘zlari bilan kichik hikoya tuzing.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Mening mahallam"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c725daeeca2c59e15161b6f910a924b745b45b92053e2bc32a49ee8a7be0205"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "So‘zlarni qiyoslang",
+          "problem": "Qo‘shni va ko‘cha ichidagi birikmalarni toping.",
+          "steps": [
+            "Qo‘sh-ni deb ayting.",
+            "Ko‘-cha deb ayting."
+          ],
+          "answer": "Qo‘shni ichida sh, ko‘cha ichida ch.",
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "faqat yon qo‘shnimiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c725daeeca2c59e15161b6f910a924b745b45b92053e2bc32a49ee8a7be0205"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-2-p1-11-r1:q1",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Qo‘shni so‘zidagi harf birikmasini yozing.",
+          "answer": {
+            "type": "text",
+            "value": "sh"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sh birga o‘qiladi.",
+            "incorrect": "Yana bir bor qarang: Sh birga o‘qiladi."
+          },
+          "solution": [
+            "Sh birga o‘qiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "faqat yon qo‘shnimiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c725daeeca2c59e15161b6f910a924b745b45b92053e2bc32a49ee8a7be0205"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-11-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ko‘cha ichidagi birikma qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sh"
+            },
+            {
+              "id": "o2",
+              "label": "ch"
+            },
+            {
+              "id": "o3",
+              "label": "ng"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘-cha.",
+            "incorrect": "Yana bir bor qarang: Ko‘-cha."
+          },
+          "solution": [
+            "Ko‘-cha."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "Mening mahallam"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c725daeeca2c59e15161b6f910a924b745b45b92053e2bc32a49ee8a7be0205"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-11-r1:q3",
+          "phase": "guided",
+          "kind": "text",
+          "prompt": "Tong oxiridagi birikmani yozing.",
+          "answer": {
+            "type": "text",
+            "value": "ng"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ng bitta tovush.",
+            "incorrect": "Yana bir bor qarang: Ng bitta tovush."
+          },
+          "solution": [
+            "Ng bitta tovush."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Harf birikmalari va bo‘g‘inlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "e413236a02fef4b6d0ba6452cad7dd1ef3c9b3be62d2c88200f51ca03f9fe26f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-11-r1:q4",
+          "phase": "independent",
+          "kind": "text",
+          "prompt": "Sh nechta harfdan tuzilgan?",
+          "answer": {
+            "type": "text",
+            "value": "2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! S va h.",
+            "incorrect": "Yana bir bor qarang: S va h."
+          },
+          "solution": [
+            "S va h."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 79,
+              "quote": "Harf birikmalari va bo‘g‘inlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                79
+              ],
+              "page_text_sha256": [
+                "e413236a02fef4b6d0ba6452cad7dd1ef3c9b3be62d2c88200f51ca03f9fe26f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-2-p1-11-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Katta qo‘shniga qaysi gap mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Assalomu alaykum!"
+            },
+            {
+              "id": "o2",
+              "label": "Tez yur!"
+            },
+            {
+              "id": "o3",
+              "label": "Bu kim?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Salom hurmatni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Salom hurmatni bildiradi."
+          },
+          "solution": [
+            "Salom hurmatni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 77,
+              "quote": "faqat yon qo‘shnimiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g2-p1",
+              "file_name": "2-sinf-ona-tili.pdf",
+              "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+              "pdf_pages": [
+                77
+              ],
+              "page_text_sha256": [
+                "4c725daeeca2c59e15161b6f910a924b745b45b92053e2bc32a49ee8a7be0205"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g2-p1",
+          "file_name": "2-sinf-ona-tili.pdf",
+          "sha256": "bf00c2ae7e7758a261f65ff1b24d463b33792f0852717e73376695c1b43514d8",
+          "pdf_pages": [
+            77,
+            79
+          ],
+          "page_text_sha256": [
+            "4c725daeeca2c59e15161b6f910a924b745b45b92053e2bc32a49ee8a7be0205",
+            "e413236a02fef4b6d0ba6452cad7dd1ef3c9b3be62d2c88200f51ca03f9fe26f"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

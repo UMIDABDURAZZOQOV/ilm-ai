@@ -1,0 +1,2878 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p3",
+  "chapter": {
+    "id": "ona-3-p3-ch02",
+    "order": 2,
+    "title": "Takrorlash, so‘z turkumlari va otlarning ma’no turlari"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p3-03-r1",
+      "sequence": 3,
+      "title": "Chorakni takrorlash: asos, yasovchi va bog‘lovchi qo‘shimcha",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘zni qismlarga ajratish",
+          "body": "Asos so‘zning ma’nosini olib yuradi. Yasovchi qo‘shimcha yangi so‘z yasaydi. Bog‘lovchi qo‘shimcha so‘zlarni gapda bog‘laydi.",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "zararsiz, zararli - asosdosh so‘zlar"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "bd2e8291e6a8cc751ad2bb516dca7866d17181759f823d9d5f6d88f8b6a52dc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Tahlil jadvali",
+          "body": "Har bir so‘z uchun asos va qo‘shimchalarni yozing. Har qo‘shimchaning vazifasini tekshiring.",
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Jadvalni so‘z yasovchi qo‘shimchalarga mos so‘zlar topib to‘ldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "70604eab3e40d90f9fecc3bce885d380a75e898fb72e0aa7ea5b36ccf8b6df6c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir so‘zda ikki qo‘shimcha",
+          "problem": "«Sirdoshga» so‘zini tahlil qiling.",
+          "steps": [
+            "Sir — asos, -dosh yangi ma’noli sirdosh so‘zini yasaydi.",
+            "-ga sirdosh so‘zini gapdagi boshqa so‘zga bog‘laydi."
+          ],
+          "answer": "sir + -dosh + -ga",
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "ijodkorning, sirdoshga, odobsizdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "bd2e8291e6a8cc751ad2bb516dca7866d17181759f823d9d5f6d88f8b6a52dc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-03-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Zararli» so‘zining asosi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-li"
+            },
+            {
+              "id": "o2",
+              "label": "zarar"
+            },
+            {
+              "id": "o3",
+              "label": "zararl"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Zararli va zararsiz so‘zlarida zarar umumiy.",
+            "incorrect": "Yana bir bor qarang: Zararli va zararsiz so‘zlarida zarar umumiy."
+          },
+          "solution": [
+            "Zararli va zararsiz so‘zlarida zarar umumiy."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "zararsiz, zararli - asosdosh so‘zlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "bd2e8291e6a8cc751ad2bb516dca7866d17181759f823d9d5f6d88f8b6a52dc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-03-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Zararsiz» so‘zida yangi ma’no yasagan qo‘shimcha qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-da"
+            },
+            {
+              "id": "o2",
+              "label": "-siz"
+            },
+            {
+              "id": "o3",
+              "label": "-ning"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Zararsiz so‘zi zarar yo‘qligini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Zararsiz so‘zi zarar yo‘qligini bildiradi."
+          },
+          "solution": [
+            "Zararsiz so‘zi zarar yo‘qligini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "zararsiz, zararli - asosdosh so‘zlar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "bd2e8291e6a8cc751ad2bb516dca7866d17181759f823d9d5f6d88f8b6a52dc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-03-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Derazadan qaradi» birikmasida bog‘lovchi qo‘shimcha qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-chi"
+            },
+            {
+              "id": "o2",
+              "label": "-dosh"
+            },
+            {
+              "id": "o3",
+              "label": "-dan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -dan qayerdan qaraganini ifodalaydi.",
+            "incorrect": "Yana bir bor qarang: -dan qayerdan qaraganini ifodalaydi."
+          },
+          "solution": [
+            "-dan qayerdan qaraganini ifodalaydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "odobsizdan, sholikordan, derazadan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "bd2e8291e6a8cc751ad2bb516dca7866d17181759f823d9d5f6d88f8b6a52dc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-03-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi juftlikda -chi yangi shaxs nomini yasagan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gul — gulchi"
+            },
+            {
+              "id": "o2",
+              "label": "gul — gulga"
+            },
+            {
+              "id": "o3",
+              "label": "gul — guldan"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gulchi gul bilan shug‘ullanadigan kishini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Gulchi gul bilan shug‘ullanadigan kishini bildiradi."
+          },
+          "solution": [
+            "Gulchi gul bilan shug‘ullanadigan kishini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 7,
+              "quote": "Jadvalni so‘z yasovchi qo‘shimchalarga mos so‘zlar topib to‘ldiring"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                7
+              ],
+              "page_text_sha256": [
+                "70604eab3e40d90f9fecc3bce885d380a75e898fb72e0aa7ea5b36ccf8b6df6c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-03-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Ijodkorning asari» birikmasidagi -ning qanday vazifada?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ijod so‘zidan yangi kasb nomini yasaydi"
+            },
+            {
+              "id": "o2",
+              "label": "ijodkorni asar so‘ziga bog‘laydi"
+            },
+            {
+              "id": "o3",
+              "label": "asarning rangini bildiradi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -ning asar kimga tegishli ekanini bildiradi.",
+            "incorrect": "Yana bir bor qarang: -ning asar kimga tegishli ekanini bildiradi."
+          },
+          "solution": [
+            "-ning asar kimga tegishli ekanini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 8,
+              "quote": "ijodkorning, sirdoshga, odobsizdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                8
+              ],
+              "page_text_sha256": [
+                "bd2e8291e6a8cc751ad2bb516dca7866d17181759f823d9d5f6d88f8b6a52dc8"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "page_text_sha256": [
+            "70604eab3e40d90f9fecc3bce885d380a75e898fb72e0aa7ea5b36ccf8b6df6c",
+            "bd2e8291e6a8cc751ad2bb516dca7866d17181759f823d9d5f6d88f8b6a52dc8"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-04-r1",
+      "sequence": 4,
+      "title": "So‘z turkumlari: ma’no va so‘roq orqali ajratish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "To‘rt turkum",
+          "body": "Ot shaxs yoki narsani, sifat belgini, son sanoq yoki tartibni, fe’l harakatni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Ot, sifat, son, fe‘l - so‘z turkumlaridir"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "0659e2496c1831f47bc2cc7930ce2dc4ace9f1c1ba16a06a3ed37dd9f7ab11e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Matnda sinang",
+          "body": "So‘zga gap ichida savol bering. Kim? va nima? otga, qanday? sifatga, nechta? songa, nima qildi? fe’lga yordam beradi.",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Shaxs-narsaning belgi, sanog‘i va harakatini bildirgan so‘zlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "5fe3514781c2ddd992a0abd3e1f375076edb836c6d8ea425ff326367df02e3fd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "To‘rt so‘zni tahlil qilish",
+          "problem": "«To‘rtta chaqqon bola yugurdi» gapidagi so‘zlarni turkumga ajrating.",
+          "steps": [
+            "Kim? Bola. Qanday? Chaqqon.",
+            "Nechta? To‘rtta. Nima qildi? Yugurdi."
+          ],
+          "answer": "to‘rtta — son, chaqqon — sifat, bola — ot, yugurdi — fe’l",
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Cholning to‘rtta o‘g‘li ham otalari kabi saxiy"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "5fe3514781c2ddd992a0abd3e1f375076edb836c6d8ea425ff326367df02e3fd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-04-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Tog‘ga qalin qor yog‘di» gapida sifat qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qor"
+            },
+            {
+              "id": "o2",
+              "label": "yog‘di"
+            },
+            {
+              "id": "o3",
+              "label": "qalin"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday qor? Qalin qor.",
+            "incorrect": "Yana bir bor qarang: Qanday qor? Qalin qor."
+          },
+          "solution": [
+            "Qanday qor? Qalin qor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 10,
+              "quote": "Tog‘ga qalin qor yog‘gan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                10
+              ],
+              "page_text_sha256": [
+                "0659e2496c1831f47bc2cc7930ce2dc4ace9f1c1ba16a06a3ed37dd9f7ab11e4"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-04-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Javlon va Salim qorbobo yasashdi» gapidagi harakatni toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Salim"
+            },
+            {
+              "id": "o2",
+              "label": "qorbobo"
+            },
+            {
+              "id": "o3",
+              "label": "yasashdi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima qilishdi? Yasashdi.",
+            "incorrect": "Yana bir bor qarang: Nima qilishdi? Yasashdi."
+          },
+          "solution": [
+            "Nima qilishdi? Yasashdi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "Javlon va Salim qorbobo yasashdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "0be60cdf782b3ec8b6b2a8219b3b008fa83c94e70c3be9118e5a9a98d48f8404"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-04-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Yettita echki bolasi» iborasidagi «yettita» qaysi turkumga kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "son"
+            },
+            {
+              "id": "o2",
+              "label": "ot"
+            },
+            {
+              "id": "o3",
+              "label": "sifat"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yettita nechta? savoliga javob beradi.",
+            "incorrect": "Yana bir bor qarang: Yettita nechta? savoliga javob beradi."
+          },
+          "solution": [
+            "Yettita nechta? savoliga javob beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 9,
+              "quote": "Echki bolalari yettita bo‘lib"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                9
+              ],
+              "page_text_sha256": [
+                "5fe3514781c2ddd992a0abd3e1f375076edb836c6d8ea425ff326367df02e3fd"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-04-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z shaxs nomini bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Imron"
+            },
+            {
+              "id": "o2",
+              "label": "orasta"
+            },
+            {
+              "id": "o3",
+              "label": "to‘rtta"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Imron kishining ismi, ya’ni ot.",
+            "incorrect": "Yana bir bor qarang: Imron kishining ismi, ya’ni ot."
+          },
+          "solution": [
+            "Imron kishining ismi, ya’ni ot."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 12,
+              "quote": "Belgini bildirgan so‘zlar: orasta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                12
+              ],
+              "page_text_sha256": [
+                "cbb580a00d6ff30d5b93623660b3180d3ca99020711f26ea75e7e963123937bc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-04-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Orasta bola» birikmasida «orasta»ga qaysi savol beriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qanday?"
+            },
+            {
+              "id": "o2",
+              "label": "kim?"
+            },
+            {
+              "id": "o3",
+              "label": "nechta?"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Orasta bolaning belgisini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Orasta bolaning belgisini bildiradi."
+          },
+          "solution": [
+            "Orasta bolaning belgisini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 11,
+              "quote": "orasta va tartibli bola"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                11
+              ],
+              "page_text_sha256": [
+                "0be60cdf782b3ec8b6b2a8219b3b008fa83c94e70c3be9118e5a9a98d48f8404"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "page_text_sha256": [
+            "5fe3514781c2ddd992a0abd3e1f375076edb836c6d8ea425ff326367df02e3fd",
+            "0659e2496c1831f47bc2cc7930ce2dc4ace9f1c1ba16a06a3ed37dd9f7ab11e4",
+            "0be60cdf782b3ec8b6b2a8219b3b008fa83c94e70c3be9118e5a9a98d48f8404",
+            "cbb580a00d6ff30d5b93623660b3180d3ca99020711f26ea75e7e963123937bc"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-05-r1",
+      "sequence": 5,
+      "title": "So‘z turkumlari: to‘rt turkumni hikoyada ishlatish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "So‘z tanlash",
+          "body": "Kichik hikoyada kim yoki nima qatnashganini ot bilan ifodalang. Belgisini sifat, sonini son, ishini fe’l bilan tasvirlang.",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "belgisini, sanog‘ini va harakatini bildirgan so‘zlar ishtirok etsin"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "f9f67d97fe81d863c8ea0054209ac566cc9cd1a7a92deff3339b7be83fb61005"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Qisqa yozma mashq",
+          "body": "Tasavvur qiling: maktab hovlisiga ikki qush qo‘ndi. Sarlavha va ikki gap yozing. Matningizdan ot, sifat, son va fe’lga bittadan misol toping.",
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "So‘roqlar yordamida ot, sifat, son, fe‘llarni aniqlab"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "515298b5e28f5368dbdab243fff68bd81c20492f560fe59c38c790aab26a524c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Hikoya uchun namuna",
+          "problem": "Ikki qush va hovli haqida gaplar tuzing.",
+          "steps": [
+            "Qush — ot, ikkita — son.",
+            "Kichkina — sifat, qo‘ndi — fe’l."
+          ],
+          "answer": "Hovlidagi qushlar. Ikkita kichkina qush hovliga qo‘ndi. Ular don cho‘qidi.",
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "hikoya tuzing va unga sarlavha toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "f9f67d97fe81d863c8ea0054209ac566cc9cd1a7a92deff3339b7be83fb61005"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-05-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gapda ot, sifat, son va fe’lning barchasi bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ikkita kichkina qush qo‘ndi."
+            },
+            {
+              "id": "o2",
+              "label": "Qush hovliga qo‘ndi."
+            },
+            {
+              "id": "o3",
+              "label": "Kichkina qush qo‘ndi."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkita — son, kichkina — sifat, qush — ot, qo‘ndi — fe’l.",
+            "incorrect": "Yana bir bor qarang: Ikkita — son, kichkina — sifat, qush — ot, qo‘ndi — fe’l."
+          },
+          "solution": [
+            "Ikkita — son, kichkina — sifat, qush — ot, qo‘ndi — fe’l."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "belgisini, sanog‘ini va harakatini bildirgan so‘zlar ishtirok etsin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "f9f67d97fe81d863c8ea0054209ac566cc9cd1a7a92deff3339b7be83fb61005"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-05-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ot, sifat, son va fe’l so‘zlarini alohida ustunlarga yozyapsiz. «Sakkizta» qaysi ustunga tushadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "son"
+            },
+            {
+              "id": "o2",
+              "label": "sifat"
+            },
+            {
+              "id": "o3",
+              "label": "fe’l"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nechta? Sakkizta.",
+            "incorrect": "Yana bir bor qarang: Nechta? Sakkizta."
+          },
+          "solution": [
+            "Nechta? Sakkizta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "qo‘lqop, sakkizta, o‘n, qora"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "515298b5e28f5368dbdab243fff68bd81c20492f560fe59c38c790aab26a524c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-05-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Qora qo‘lqop» birikmasida qaysi so‘z ot?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qora"
+            },
+            {
+              "id": "o2",
+              "label": "ikkalasi"
+            },
+            {
+              "id": "o3",
+              "label": "qo‘lqop"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qo‘lqop narsa nomi, qora uning belgisi.",
+            "incorrect": "Yana bir bor qarang: Qo‘lqop narsa nomi, qora uning belgisi."
+          },
+          "solution": [
+            "Qo‘lqop narsa nomi, qora uning belgisi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "qo‘lqop, sakkizta, o‘n, qora"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "515298b5e28f5368dbdab243fff68bd81c20492f560fe59c38c790aab26a524c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-05-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bola qo‘lqop kiydi» gapidagi fe’l qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bola"
+            },
+            {
+              "id": "o2",
+              "label": "kiydi"
+            },
+            {
+              "id": "o3",
+              "label": "qo‘lqop"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kiydi nima qildi? savoliga javob beradi.",
+            "incorrect": "Yana bir bor qarang: Kiydi nima qildi? savoliga javob beradi."
+          },
+          "solution": [
+            "Kiydi nima qildi? savoliga javob beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 14,
+              "quote": "o‘qituvchi, kiydi, qo‘lqop"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                14
+              ],
+              "page_text_sha256": [
+                "515298b5e28f5368dbdab243fff68bd81c20492f560fe59c38c790aab26a524c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-05-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ikki qush hovliga qo‘ngani haqida yozilgan matnga qaysi sarlavha mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Mening daftarim"
+            },
+            {
+              "id": "o2",
+              "label": "Hovlidagi qushlar"
+            },
+            {
+              "id": "o3",
+              "label": "Maktab musobaqasi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sarlavha matnning kim yoki nima haqida ekanini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Sarlavha matnning kim yoki nima haqida ekanini ko‘rsatadi."
+          },
+          "solution": [
+            "Sarlavha matnning kim yoki nima haqida ekanini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 13,
+              "quote": "hikoya tuzing va unga sarlavha toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                13
+              ],
+              "page_text_sha256": [
+                "f9f67d97fe81d863c8ea0054209ac566cc9cd1a7a92deff3339b7be83fb61005"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            13,
+            14
+          ],
+          "page_text_sha256": [
+            "f9f67d97fe81d863c8ea0054209ac566cc9cd1a7a92deff3339b7be83fb61005",
+            "515298b5e28f5368dbdab243fff68bd81c20492f560fe59c38c790aab26a524c"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-06-r1",
+      "sequence": 6,
+      "title": "Otlarning ma’no turlari: shaxs, narsa va tabiat",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Otga so‘roq berish",
+          "body": "Shaxs nomlari kim? yoki kimlar? so‘rog‘iga javob beradi. Buyum, o‘simlik, hayvon va tabiat hodisalariga nima? yoki nimalar? so‘raladi.",
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Shaxs: Kim? Chegarachi, ... Narsa: Nima? Qo‘shiq"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "aae5b04f9d616e17fdcc65be89b70ef5ed432e9ae8429a534da795daa6cf2f9b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Otlarni guruhga yig‘ish",
+          "body": "Otlarni ma’nosiga qarab guruhlarga yozing: shaxslar, hayvonlar, buyumlar yoki tabiat hodisalari.",
+          "evidence": [
+            {
+              "pdf_page": 18,
+              "quote": "Har bir so‘z guruhiga o‘zingiz yana uchtadan so‘z yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                18
+              ],
+              "page_text_sha256": [
+                "6f4705cbdd56210adb4a29b89a20d0627ffddd94025271da4b8cc56453dfd903"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bir gapdagi ikki ot",
+          "problem": "«Shifokor bemorni davolaydi» gapida shaxslarni bildiruvchi otlarni toping.",
+          "steps": [
+            "Kim davolaydi? Shifokor.",
+            "Kimni davolaydi? Bemorni."
+          ],
+          "answer": "shifokor, bemor",
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "el xizmatida, bemorlarni davolaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "875985fba9c5f6c0a3b2da430d5e53f698d16251d77e35794d94ad1bdc873d54"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-06-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi otga kim? deb so‘raladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "qo‘shiq"
+            },
+            {
+              "id": "o2",
+              "label": "chegarachi"
+            },
+            {
+              "id": "o3",
+              "label": "yomg‘ir"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chegarachi kishi nomini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Chegarachi kishi nomini bildiradi."
+          },
+          "solution": [
+            "Chegarachi kishi nomini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 17,
+              "quote": "Shaxs: Kim? Chegarachi, ... Narsa: Nima? Qo‘shiq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                17
+              ],
+              "page_text_sha256": [
+                "aae5b04f9d616e17fdcc65be89b70ef5ed432e9ae8429a534da795daa6cf2f9b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-06-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Qor» va «muz» qaysi guruhga mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "tabiatga oid narsalar"
+            },
+            {
+              "id": "o2",
+              "label": "kasb egalari"
+            },
+            {
+              "id": "o3",
+              "label": "o‘quv qurollari"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qor va muz tabiatda uchraydi.",
+            "incorrect": "Yana bir bor qarang: Qor va muz tabiatda uchraydi."
+          },
+          "solution": [
+            "Qor va muz tabiatda uchraydi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 19,
+              "quote": "Yaralganman qor, muzdan"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                19
+              ],
+              "page_text_sha256": [
+                "d4a214b29a5b673ab857bdf25eacb2b0ac206a13f17b059c76c68dc922451530"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-06-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Rubob chaldi Ravshanjon» gapida narsa nomi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ravshanjon"
+            },
+            {
+              "id": "o2",
+              "label": "rubob"
+            },
+            {
+              "id": "o3",
+              "label": "chaldi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Rubob — cholg‘u asbobi.",
+            "incorrect": "Yana bir bor qarang: Rubob — cholg‘u asbobi."
+          },
+          "solution": [
+            "Rubob — cholg‘u asbobi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 15,
+              "quote": "Rubob chaldi Ravshanjon"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                15
+              ],
+              "page_text_sha256": [
+                "cfaff13e8611f37a9ddb5d7de13c2a2613dfb082c47c80e993401b9f31a66fd0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-06-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi qatorda faqat kishi nomini bildirgan otlar bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yozuvchi, stul, bobo"
+            },
+            {
+              "id": "o2",
+              "label": "ona, quyosh, kuchuk"
+            },
+            {
+              "id": "o3",
+              "label": "yozuvchi, ona, bobo"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yozuvchi, ona va bobo shaxsni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Yozuvchi, ona va bobo shaxsni bildiradi."
+          },
+          "solution": [
+            "Yozuvchi, ona va bobo shaxsni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "bo‘yoq, bobo, gul, globus, uchuvchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "4a9b31af4528025f69b4a01bfcde8059886d9de16ba66ed5c29e1e027ddda620"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-06-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«… qattiq esib hamma yoqni to‘zitdi.» Gapga qaysi tabiat hodisasi mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Shamol"
+            },
+            {
+              "id": "o2",
+              "label": "Shifokor"
+            },
+            {
+              "id": "o3",
+              "label": "Stul"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shamol esadi; u tabiat hodisasidir.",
+            "incorrect": "Yana bir bor qarang: Shamol esadi; u tabiat hodisasidir."
+          },
+          "solution": [
+            "Shamol esadi; u tabiat hodisasidir."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 20,
+              "quote": "qattiq esib hamma yoqni to‘zitdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                20
+              ],
+              "page_text_sha256": [
+                "875985fba9c5f6c0a3b2da430d5e53f698d16251d77e35794d94ad1bdc873d54"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "page_text_sha256": [
+            "cfaff13e8611f37a9ddb5d7de13c2a2613dfb082c47c80e993401b9f31a66fd0",
+            "4a9b31af4528025f69b4a01bfcde8059886d9de16ba66ed5c29e1e027ddda620",
+            "aae5b04f9d616e17fdcc65be89b70ef5ed432e9ae8429a534da795daa6cf2f9b",
+            "6f4705cbdd56210adb4a29b89a20d0627ffddd94025271da4b8cc56453dfd903",
+            "d4a214b29a5b673ab857bdf25eacb2b0ac206a13f17b059c76c68dc922451530",
+            "875985fba9c5f6c0a3b2da430d5e53f698d16251d77e35794d94ad1bdc873d54"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-07-r1",
+      "sequence": 7,
+      "title": "Ijodkorlik soati: «Mening yutuqlarim»",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Kategoriyaga nom bering",
+          "body": "Bir guruhdagi narsalarning umumiy nomini toping. Masalan, sabzi, karam va qovoq — sabzavotlar.",
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "Har bir qatordagi rasmlarga umumiy nom bering"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "1cde6a90c0f04bb1baaac3f83c3f60dd464c803d868066aeb221ddc4ebac4523"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘zingiz haqida yozing",
+          "body": "Qaysi ishni bajara olishingizni yozing. Uni qachon yoki qanday mashq bilan o‘rganganingizni ayting. Uch gaplik matnga sarlavha qo‘ying.",
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "mavzusida kichik matn yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "25015608e9e86db303db77b5354cf15f58b243a22f53128c9f2456806dd974ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yutuqni aniq tasvirlash",
+          "problem": "Shaxmat o‘rganish haqidagi ikki gapni yozing.",
+          "steps": [
+            "Nimani bajara olishingizni ayting.",
+            "Natijaga qanday erishganingizni yozing."
+          ],
+          "answer": "Men shaxmat o‘ynay olaman. Bir oy davomida har kuni bir mashq bajardim.",
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Men shaxmat o‘ynay olaman. Bu - mening yutug‘im"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "25015608e9e86db303db77b5354cf15f58b243a22f53128c9f2456806dd974ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-07-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sabzi, karam va qovoqqa qanday umumiy nom berish mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "mevalar"
+            },
+            {
+              "id": "o2",
+              "label": "sabzavotlar"
+            },
+            {
+              "id": "o3",
+              "label": "o‘quv qurollari"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Uchovlon sabzavotlar guruhiga kiradi.",
+            "incorrect": "Yana bir bor qarang: Uchovlon sabzavotlar guruhiga kiradi."
+          },
+          "solution": [
+            "Uchovlon sabzavotlar guruhiga kiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 21,
+              "quote": "ro‘zg‘or uchun sabzavotlar sotib oldilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                21
+              ],
+              "page_text_sha256": [
+                "1cde6a90c0f04bb1baaac3f83c3f60dd464c803d868066aeb221ddc4ebac4523"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-07-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi jumla yutuqni aniq ko‘rsatadi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Men ish qildim."
+            },
+            {
+              "id": "o2",
+              "label": "Men shaxmatda ot qanday yurishini o‘rgandim."
+            },
+            {
+              "id": "o3",
+              "label": "Menga ko‘p narsa yoqadi."
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi gap aynan qaysi ko‘nikma o‘zlashtirilganini aytadi.",
+            "incorrect": "Yana bir bor qarang: Birinchi gap aynan qaysi ko‘nikma o‘zlashtirilganini aytadi."
+          },
+          "solution": [
+            "Birinchi gap aynan qaysi ko‘nikma o‘zlashtirilganini aytadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "Men shaxmat o‘ynay olaman. Bu - mening yutug‘im"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "25015608e9e86db303db77b5354cf15f58b243a22f53128c9f2456806dd974ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-07-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Yutuqqa yetish usulini qaysi gap ifodalaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Har kuni bitta shaxmat mashqini bajardim."
+            },
+            {
+              "id": "o2",
+              "label": "Shaxmat donalari oq va qora."
+            },
+            {
+              "id": "o3",
+              "label": "Mening ismim Kamol."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu gap natija uchun nima qilinganini tushuntiradi.",
+            "incorrect": "Yana bir bor qarang: Bu gap natija uchun nima qilinganini tushuntiradi."
+          },
+          "solution": [
+            "Bu gap natija uchun nima qilinganini tushuntiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "mavzusida kichik matn yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "25015608e9e86db303db77b5354cf15f58b243a22f53128c9f2456806dd974ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-07-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Men bir haftada o‘rgandim» gapida vaqtni qaysi so‘zlar bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bir haftada"
+            },
+            {
+              "id": "o2",
+              "label": "o‘rgandim"
+            },
+            {
+              "id": "o3",
+              "label": "men"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bir haftada qachon yoki qancha vaqtda? savoliga javob beradi.",
+            "incorrect": "Yana bir bor qarang: Bir haftada qachon yoki qancha vaqtda? savoliga javob beradi."
+          },
+          "solution": [
+            "Bir haftada qachon yoki qancha vaqtda? savoliga javob beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "bir haftada erishganman"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "25015608e9e86db303db77b5354cf15f58b243a22f53128c9f2456806dd974ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-07-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Yutuqlar haqida yozilgan matnga nima mos sarlavha bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Oshxonadagi buyumlar"
+            },
+            {
+              "id": "o2",
+              "label": "Mening yutuqlarim"
+            },
+            {
+              "id": "o3",
+              "label": "Yil fasllari"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sarlavha matnning mavzusini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Sarlavha matnning mavzusini bildiradi."
+          },
+          "solution": [
+            "Sarlavha matnning mavzusini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 22,
+              "quote": "mavzusida kichik matn yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                22
+              ],
+              "page_text_sha256": [
+                "25015608e9e86db303db77b5354cf15f58b243a22f53128c9f2456806dd974ba"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            21,
+            22
+          ],
+          "page_text_sha256": [
+            "1cde6a90c0f04bb1baaac3f83c3f60dd464c803d868066aeb221ddc4ebac4523",
+            "25015608e9e86db303db77b5354cf15f58b243a22f53128c9f2456806dd974ba"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-08-r1",
+      "sequence": 8,
+      "title": "Otlarni guruhlash: o‘simliklar, buyumlar va tabiat hodisalari",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ma’no guruhlari",
+          "body": "Hamma otga bir xil kichik guruh mos kelmaydi. Jo‘xori don, olma meva, lola gul bo‘lsa ham, barchasi o‘simlikka oid.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "So‘zlarni quyidagi guruhlarga ajratib yozing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "4238fe1b0618539be9dd78940f2edc8318efa1e4efa36ad52b3e6f1930540a94"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "So‘roq va guruh",
+          "body": "Avval otga savol bering. Keyin nima turga mansub ekanini aniqlang: o‘simlikmi, o‘quv qurolimi yoki tabiat hodisasimi?",
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Kim? Nima? so‘roqlariga javob bo‘lgan so‘zlarni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "5ed53d496f46b999059d8b89376dc9f922aa2825772f4606fdcf285667943f49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Jadval namunasi",
+          "problem": "«Jo‘xori, behi, lola, shaftoli»ni uch guruhga ayiring.",
+          "steps": [
+            "Jo‘xori — don, lola — gul.",
+            "Behi va shaftoli — mevalar."
+          ],
+          "answer": "Don: jo‘xori. Meva: behi va shaftoli. Gul: lola.",
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "jo‘xori, olma, behi, boychechak, lola, shaftoli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "4238fe1b0618539be9dd78940f2edc8318efa1e4efa36ad52b3e6f1930540a94"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-08-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi qatorda faqat mevalar bor?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "jo‘xori, olma, lola"
+            },
+            {
+              "id": "o2",
+              "label": "mosh, atirgul, uzum"
+            },
+            {
+              "id": "o3",
+              "label": "olma, uzum, banan"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Olma, uzum va banan meva nomlari.",
+            "incorrect": "Yana bir bor qarang: Olma, uzum va banan meva nomlari."
+          },
+          "solution": [
+            "Olma, uzum va banan meva nomlari."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "uzum, banan, mosh, atirgul"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "4238fe1b0618539be9dd78940f2edc8318efa1e4efa36ad52b3e6f1930540a94"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-08-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Atirgul» qaysi guruhga kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "mevalar"
+            },
+            {
+              "id": "o2",
+              "label": "gullar"
+            },
+            {
+              "id": "o3",
+              "label": "donlar"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Atirgul — gul nomi.",
+            "incorrect": "Yana bir bor qarang: Atirgul — gul nomi."
+          },
+          "solution": [
+            "Atirgul — gul nomi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 24,
+              "quote": "So‘zlarni quyidagi guruhlarga ajratib yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                24
+              ],
+              "page_text_sha256": [
+                "4238fe1b0618539be9dd78940f2edc8318efa1e4efa36ad52b3e6f1930540a94"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-08-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Chaqmoq chaqib, yomg‘ir sharros quydi» gapida hodisa nomlarini toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chaqib va quydi"
+            },
+            {
+              "id": "o2",
+              "label": "chaqmoq va yomg‘ir"
+            },
+            {
+              "id": "o3",
+              "label": "sharros va quydi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chaqmoq va yomg‘ir tabiat hodisalarini bildirgan otlar.",
+            "incorrect": "Yana bir bor qarang: Chaqmoq va yomg‘ir tabiat hodisalarini bildirgan otlar."
+          },
+          "solution": [
+            "Chaqmoq va yomg‘ir tabiat hodisalarini bildirgan otlar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Chaqmoq chaqib, yomg‘ir sharros quydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "5ed53d496f46b999059d8b89376dc9f922aa2825772f4606fdcf285667943f49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-08-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Archa» so‘ziga qaysi savol beriladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kim?"
+            },
+            {
+              "id": "o2",
+              "label": "nima?"
+            },
+            {
+              "id": "o3",
+              "label": "qanday?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Archa daraxt nomini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Archa daraxt nomini bildiradi."
+          },
+          "solution": [
+            "Archa daraxt nomini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 26,
+              "quote": "Archa qishning qahratoniga bardosh beradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                26
+              ],
+              "page_text_sha256": [
+                "5ed53d496f46b999059d8b89376dc9f922aa2825772f4606fdcf285667943f49"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-08-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi ot maktabda foydalaniladigan buyum nomi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "daftar"
+            },
+            {
+              "id": "o2",
+              "label": "laylak"
+            },
+            {
+              "id": "o3",
+              "label": "kamalak"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Daftar o‘quv quroli.",
+            "incorrect": "Yana bir bor qarang: Daftar o‘quv quroli."
+          },
+          "solution": [
+            "Daftar o‘quv quroli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 25,
+              "quote": "o‘quv qurollari nomlari"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                25
+              ],
+              "page_text_sha256": [
+                "d63d30d8b6228599c8c4618c3aa2ffc227d07d42d31a3213c58918042e532099"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            24,
+            25,
+            26
+          ],
+          "page_text_sha256": [
+            "4238fe1b0618539be9dd78940f2edc8318efa1e4efa36ad52b3e6f1930540a94",
+            "d63d30d8b6228599c8c4618c3aa2ffc227d07d42d31a3213c58918042e532099",
+            "5ed53d496f46b999059d8b89376dc9f922aa2825772f4606fdcf285667943f49"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-09-r1",
+      "sequence": 9,
+      "title": "Ertakni yakunlash: kim? va nima? so‘roqlari",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Qahramon va narsa nomi",
+          "body": "Odamni bildirgan otga kim? deb so‘raymiz. Hayvon, buyum va joy nomini bildirgan otga nima? deb so‘raladi.",
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Kim? Nima? so‘roqlariga javob bo‘lgan so‘zlarni yozing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "fc7f09900d75f7805e652d12b7f4062f5658896d3fb0f4138ed6246a43309d34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ertakka yangi yakun",
+          "body": "Qahramonlar oldidagi muammoni toping. Ular nima qilganini va voqea qanday tugaganini ikki gapda yozing.",
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "siz o‘z talqiningizda yakunlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "e8d6351d4b47ddf2b62d3f8405d79d2817555fa04c61fda9e256eb554274ff4f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Do‘stlik g‘olib bo‘ldi",
+          "problem": "Quyonlar bayramga tayyorlanmoqda. Tulki va bo‘ri ularga xalal bermoqchi. Ertakni o‘zingizcha yakunlang.",
+          "steps": [
+            "Muammodan keyin qahramonlarning hamkorligini tasvirlang.",
+            "Oxirgi gap voqea qanday tugaganini aytsin."
+          ],
+          "answer": "Hayvonlar quyonlarga yordamga keldi. Ular birgalikda bayramni tinch kutib oldilar.",
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "o‘rmondagi hayvonlar o‘zaro maslahatlashdilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "a9ce6baad4843fecf6ccfc7c6759bbdb6b73f22e9743e79e475019f1599dd7dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-09-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Tulki chuqurga tushdi» gapida qaysi so‘z hayvon nomi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chuqurga"
+            },
+            {
+              "id": "o2",
+              "label": "tushdi"
+            },
+            {
+              "id": "o3",
+              "label": "tulki"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tulki hayvonni bildirgan ot.",
+            "incorrect": "Yana bir bor qarang: Tulki hayvonni bildirgan ot."
+          },
+          "solution": [
+            "Tulki hayvonni bildirgan ot."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "Bo‘ri bilan tulki yo‘lda kelayotib chuqurga tushib ketishdi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "a9ce6baad4843fecf6ccfc7c6759bbdb6b73f22e9743e79e475019f1599dd7dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-09-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi ot kim? so‘rog‘iga javob beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "quyon"
+            },
+            {
+              "id": "o2",
+              "label": "o‘rmon"
+            },
+            {
+              "id": "o3",
+              "label": "o‘rmonchi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! O‘rmonchi kishi nomini bildiradi.",
+            "incorrect": "Yana bir bor qarang: O‘rmonchi kishi nomini bildiradi."
+          },
+          "solution": [
+            "O‘rmonchi kishi nomini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "Kim? Nima? so‘roqlariga javob bo‘lgan so‘zlarni yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "fc7f09900d75f7805e652d12b7f4062f5658896d3fb0f4138ed6246a43309d34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-09-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Chumoli topilmani olib ketdi» gapida nimani? savoliga qaysi so‘z javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chumoli"
+            },
+            {
+              "id": "o2",
+              "label": "topilmani"
+            },
+            {
+              "id": "o3",
+              "label": "ketdi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chumoli nimani olib ketdi? Topilmani.",
+            "incorrect": "Yana bir bor qarang: Chumoli nimani olib ketdi? Topilmani."
+          },
+          "solution": [
+            "Chumoli nimani olib ketdi? Topilmani."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 29,
+              "quote": "zil-zambil topilmani bir amallab yelkasiga"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                29
+              ],
+              "page_text_sha256": [
+                "fc7f09900d75f7805e652d12b7f4062f5658896d3fb0f4138ed6246a43309d34"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-09-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ertakni davom ettirishda qaysi gap avvalgi voqeaga mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ustoz daftarlarni tekshirdi."
+            },
+            {
+              "id": "o2",
+              "label": "Poyezd bekatdan jo‘nadi."
+            },
+            {
+              "id": "o3",
+              "label": "Hayvonlar quyonlarga yordam berishga kelishdilar."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Birinchi gap o‘rmondagi qahramonlarning ishini davom ettiradi.",
+            "incorrect": "Yana bir bor qarang: Birinchi gap o‘rmondagi qahramonlarning ishini davom ettiradi."
+          },
+          "solution": [
+            "Birinchi gap o‘rmondagi qahramonlarning ishini davom ettiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 28,
+              "quote": "o‘rmondagi hayvonlar o‘zaro maslahatlashdilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                28
+              ],
+              "page_text_sha256": [
+                "a9ce6baad4843fecf6ccfc7c6759bbdb6b73f22e9743e79e475019f1599dd7dc"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-09-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Ertak yakunida qaysi savolga javob berish kerak?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Matnda nechta undosh bor?"
+            },
+            {
+              "id": "o2",
+              "label": "Muallifning ruchkasi qanday rangda?"
+            },
+            {
+              "id": "o3",
+              "label": "Muammo qanday hal bo‘ldi?"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Yakun voqeaning natijasini ko‘rsatadi.",
+            "incorrect": "Yana bir bor qarang: Yakun voqeaning natijasini ko‘rsatadi."
+          },
+          "solution": [
+            "Yakun voqeaning natijasini ko‘rsatadi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 27,
+              "quote": "siz o‘z talqiningizda yakunlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                27
+              ],
+              "page_text_sha256": [
+                "e8d6351d4b47ddf2b62d3f8405d79d2817555fa04c61fda9e256eb554274ff4f"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            27,
+            28,
+            29
+          ],
+          "page_text_sha256": [
+            "e8d6351d4b47ddf2b62d3f8405d79d2817555fa04c61fda9e256eb554274ff4f",
+            "a9ce6baad4843fecf6ccfc7c6759bbdb6b73f22e9743e79e475019f1599dd7dc",
+            "fc7f09900d75f7805e652d12b7f4062f5658896d3fb0f4138ed6246a43309d34"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-10-r1",
+      "sequence": 10,
+      "title": "Ijodkorlik soati: «Men tabiatni asrashga mas’ulman»",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Gapda otlardan foydalaning",
+          "body": "Shaxs va narsa nomlarini tanlang. Ularni bir-biriga mazmunan bog‘lab gap tuzing.",
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "mazmun jihatidan bog‘lab, bitta gap tuzing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "74ec08da52084802cf67869a0d9c4f93e7a0129cbe5701a004c9af4e1e2ca43d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ikki ustunli reja",
+          "body": "Hayvonlarga qanday yordam berishingizni va yashil tabiatga qanday g‘amxo‘rlik qilishingizni alohida yozing. Rejadan kichik matn tuzing, otlarni belgilang.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "hayvonlar va yashil tabiatga qanday mehribonlik va yaxshilik qilishingiz mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "9ef41e0e9aaccf7f8acca1b2b0c729fc237bb5c213546ac360cd9559196f6b59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Rejadan matnga",
+          "problem": "Qushlar va daraxtlarga ikki xil g‘amxo‘rlik haqida yozing.",
+          "steps": [
+            "Hayvonlar ustuniga qushlarga don berishni yozing.",
+            "Yashil tabiat ustuniga nihollarni sug‘orishni yozing."
+          ],
+          "answer": "Men qushlar uchun don qo‘yaman. Sinfdoshlarim bilan nihollarni sug‘oraman.",
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "hayvonlar va yashil tabiatga qanday mehribonlik va yaxshilik qilishingiz mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "9ef41e0e9aaccf7f8acca1b2b0c729fc237bb5c213546ac360cd9559196f6b59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-10-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi ish hayvonlarga yordam ustuniga yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Niholni sug‘oraman."
+            },
+            {
+              "id": "o2",
+              "label": "Gulzorni yumshataman."
+            },
+            {
+              "id": "o3",
+              "label": "Qushlarga suv qo‘yaman."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Suv qushlarga g‘amxo‘rlik misoli.",
+            "incorrect": "Yana bir bor qarang: Suv qushlarga g‘amxo‘rlik misoli."
+          },
+          "solution": [
+            "Suv qushlarga g‘amxo‘rlik misoli."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "hayvonlar va yashil tabiatga qanday mehribonlik va yaxshilik qilishingiz mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "9ef41e0e9aaccf7f8acca1b2b0c729fc237bb5c213546ac360cd9559196f6b59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-10-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap yashil tabiatga g‘amxo‘rlikni bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nihol yonidagi chiqindini yig‘aman."
+            },
+            {
+              "id": "o2",
+              "label": "Qushlarga don beraman."
+            },
+            {
+              "id": "o3",
+              "label": "Mushukka suv quyaman."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nihol yashil tabiatga kiradi.",
+            "incorrect": "Yana bir bor qarang: Nihol yashil tabiatga kiradi."
+          },
+          "solution": [
+            "Nihol yashil tabiatga kiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "hayvonlar va yashil tabiatga qanday mehribonlik va yaxshilik qilishingiz mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "9ef41e0e9aaccf7f8acca1b2b0c729fc237bb5c213546ac360cd9559196f6b59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-10-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Bolalar qushlarga don sepdi» gapida kimlar? so‘rog‘iga qaysi so‘z javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bolalar"
+            },
+            {
+              "id": "o2",
+              "label": "qushlarga"
+            },
+            {
+              "id": "o3",
+              "label": "don"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bolalar — shaxslarni bildirgan ot.",
+            "incorrect": "Yana bir bor qarang: Bolalar — shaxslarni bildirgan ot."
+          },
+          "solution": [
+            "Bolalar — shaxslarni bildirgan ot."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Namuna: Kim? Bola"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "74ec08da52084802cf67869a0d9c4f93e7a0129cbe5701a004c9af4e1e2ca43d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-10-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bola nihol ekdi» gapida nima? so‘rog‘iga javob bo‘ladigan so‘z qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bola"
+            },
+            {
+              "id": "o2",
+              "label": "ekdi"
+            },
+            {
+              "id": "o3",
+              "label": "nihol"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nihol — o‘simlik nomi.",
+            "incorrect": "Yana bir bor qarang: Nihol — o‘simlik nomi."
+          },
+          "solution": [
+            "Nihol — o‘simlik nomi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 30,
+              "quote": "Nima? Qorparcha"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                30
+              ],
+              "page_text_sha256": [
+                "74ec08da52084802cf67869a0d9c4f93e7a0129cbe5701a004c9af4e1e2ca43d"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-10-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Reja asosida matn yozganingizdan keyin nimani aniqlaysiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Faqat gaplardagi vergullarni."
+            },
+            {
+              "id": "o2",
+              "label": "Har bir so‘zning birinchi harfini."
+            },
+            {
+              "id": "o3",
+              "label": "Kim? va nima? so‘rog‘iga javob bo‘lgan so‘zlarni."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Otlar kim? va nima? so‘roqlari orqali topiladi.",
+            "incorrect": "Yana bir bor qarang: Otlar kim? va nima? so‘roqlari orqali topiladi."
+          },
+          "solution": [
+            "Otlar kim? va nima? so‘roqlari orqali topiladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 31,
+              "quote": "so‘roqlariga javob bo‘ladigan so‘zlarni aniqlang"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                31
+              ],
+              "page_text_sha256": [
+                "9ef41e0e9aaccf7f8acca1b2b0c729fc237bb5c213546ac360cd9559196f6b59"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            30,
+            31
+          ],
+          "page_text_sha256": [
+            "74ec08da52084802cf67869a0d9c4f93e7a0129cbe5701a004c9af4e1e2ca43d",
+            "9ef41e0e9aaccf7f8acca1b2b0c729fc237bb5c213546ac360cd9559196f6b59"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

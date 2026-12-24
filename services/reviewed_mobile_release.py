@@ -159,6 +159,13 @@ def _build_rows(keep):
 
         specs["geografiya"] = (GeografiyaBase, GeografiyaLesson, GeografiyaAssessment)
         lessons[GeografiyaLesson], questions[GeografiyaAssessment] = geografiya_runtime.expected_rows(keep)
+    # Ona tili likewise (ONA_TILI_RELEASE=true after its rows are imported).
+    from services import ona_tili_runtime
+    if ona_tili_runtime.release_enabled():
+        from services.ona_tili_models import OnaTiliAssessment, OnaTiliBase, OnaTiliLesson
+
+        specs["ona_tili"] = (OnaTiliBase, OnaTiliLesson, OnaTiliAssessment)
+        lessons[OnaTiliLesson], questions[OnaTiliAssessment] = ona_tili_runtime.expected_rows(keep)
     return specs, lessons, questions
 
 
@@ -226,7 +233,7 @@ def _matches(instance, row):
 
 def additive_models():
     """Tables whose newer reviewed rows may be imported ahead of their code."""
-    from services import math_runtime, geografiya_runtime
+    from services import geografiya_runtime, math_runtime, ona_tili_runtime
 
     models = set()
     if math_runtime.release_enabled():
@@ -237,6 +244,10 @@ def additive_models():
         from services.geografiya_models import GeografiyaAssessment, GeografiyaLesson
 
         models |= {GeografiyaLesson, GeografiyaAssessment}
+    if ona_tili_runtime.release_enabled():
+        from services.ona_tili_models import OnaTiliAssessment, OnaTiliLesson
+
+        models |= {OnaTiliLesson, OnaTiliAssessment}
     return frozenset(models)
 
 

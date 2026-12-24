@@ -1,0 +1,165 @@
+"""Ona tili 10-sinf, VIII bob: Boy bo‘lsam (PDF 131–148)."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from lessonspec import ch, card, ex, finish, lesson, rule, start, txt  # noqa: E402
+
+start("ona-uz-g10-p1", 8, "Boy bo‘lsam", "grade10/g10-ch08-boy-bolsam.json", first=17)
+
+# 17 ─ Matn maqsadi, varvarizm va vulgarizm, mustaqil nutq
+lesson(
+    "Matn maqsadi, varvarizm va vulgarizm, mustaqil nutq",
+    cards=[
+        rule("Matn maqsadini aniqlash",
+             "Muallif g‘oyasini topish uchun matn **qismlari**, so‘zlar va **ramzlar** mazmuni to‘g‘ri tushunilishi, "
+             "muallifning **yashash makoni va vaqti** ham hisobga olinishi kerak.",
+             137, "Matnning maqsadini aniqlash juda murakkab jarayon"),
+        rule("Varvarizm",
+             "Tilda **tarjimasi bo‘la turib**, o‘rinsiz ishlatiladigan chet so‘z: *znachit, tak* (demak), *ostanovka* "
+             "(bekat), *svet* (chiroq); *yes* (ha), *vau* (qoyil).",
+             137, "biror tilda tarjimasi bo‘la turib, o‘rinsiz ishlatiladigan so‘zlar guruhidir"),
+        rule("Vulgarizm",
+             "**So‘kish, qarg‘ash** ma’nosidagi so‘zlar: *yer yutkur, oqpadar*. Adabiy nutqda ishlatilmaydi.",
+             137, "Tilda so‘kish, qarg‘ash ma‘nolarini ifodalaydigan so‘zlar vulgarizmlar deb ataladi"),
+        rule("Mustaqil nutq",
+             "So‘zlovchi muayyan mavzu bo‘yicha **o‘z shaxsiy fikr-mulohazalarini** bayon etishi. Uning tartibi "
+             "taqdimot va chiqishlarni samarali qiladi.",
+             140, "So‘zlovchi muayyan mavzu yuzasidan o‘zining shaxsiy fikr-mulohazalarini"),
+        card("Subyektiv munosabat shakllari",
+             "**-jon, -xon, -oy, -bek, -toy, -cha, -gina** — hurmat, ta’kid, **kesatiq** beradi: *Ukaxon, yo‘lni "
+             "ko‘rsatib yuboring* (hurmat); *Ukaginam, qachon odam bo‘lsan!* (kesatiq).",
+             145, "subyektiv munosabatni ifodalovchi qo‘shimchalar"),
+    ],
+    examples=[
+        ex("Varvarizmni almashtirish",
+           "«Ostanovkada kutib turaman» — adabiy tilda?",
+           ["ostanovka — ruscha varvarizm.", "O‘zbekcha muqobili: bekat."],
+           "Bekatda kutib turaman", 137, "ostanovka (bekat)"),
+        ex("Munosabatni aniqlash",
+           "«Ukaginam, qachon odam bo‘lsan!» gapida -gina nima beradi?",
+           ["Odatda erkalash qo‘shimchasi.", "Bu yerda gina-kesatiq ohangi bor."],
+           "kesatiq", 145, "Ukaginam, qachon odam bo‘lsan"),
+    ],
+    qs=[
+        ch("Varvarizm nima?",
+           ["tarjimasi bor bo‘la turib o‘rinsiz ishlatiladigan chet so‘z", "so‘kish so‘zi", "sheva so‘zi",
+            "eskirgan so‘z"],
+           ["Keraksiz chet so‘z."],
+           137, "biror tilda tarjimasi bo‘la turib, o‘rinsiz ishlatiladigan so‘zlar guruhidir"),
+        ch("Vulgarizm nima?",
+           ["so‘kish, qarg‘ash ma’nosidagi so‘z", "chet so‘z", "ilmiy atama", "arxaik so‘z"],
+           ["So‘kish so‘zlari."],
+           137, "Tilda so‘kish, qarg‘ash ma‘nolarini ifodalaydigan so‘zlar vulgarizmlar deb ataladi"),
+        ch("«Znachit» varvarizmining o‘zbekcha muqobili?",
+           ["demak", "bekat", "chiroq", "ha"],
+           ["Demak."],
+           137, "znachit (demak), tak (demak)"),
+        ch("«Svet» varvarizmining o‘zbekcha muqobili?",
+           ["chiroq", "bekat", "demak", "qoyil"],
+           ["Chiroq."],
+           137, "ostanovka (bekat), svet (chiroq)"),
+        ch("«Vau» so‘zining o‘zbekcha muqobili?",
+           ["qoyil", "ha", "demak", "salom"],
+           ["Qoyil."],
+           137, "yes (ha), vau (qoyil) kabi inglizcha so‘zlar"),
+        ch("Matn maqsadini aniqlashda yana nima muhim?",
+           ["muallifning yashash makoni va vaqti", "kitob narxi", "sahifalar soni", "shrift"],
+           ["Makon va vaqt."],
+           137, "matn tuzuvchining yashash makoni va vaqti ham bunda muhim hisoblanadi"),
+        ch("Mustaqil nutq nima?",
+           ["o‘z shaxsiy fikr-mulohazasini bayon etish", "matnni yodlab aytish", "birovning gapini ko‘chirish",
+            "savolga ha/yo‘q deb javob"],
+           ["Shaxsiy fikr bayoni."],
+           140, "So‘zlovchi muayyan mavzu yuzasidan o‘zining shaxsiy fikr-mulohazalarini"),
+        ch("Qaysi qo‘shimcha subyektiv munosabat ifodalaydi?",
+           ["-xon", "-lar", "-ning", "-di"],
+           ["-jon, -xon, -oy, -gina…"],
+           145, "-jon, -xon, -oy, -bek, -toy, -cha, -gina kabi subyektiv munosabatni ifodalovchi qo‘shimchalar"),
+        ch("«Ukaxon, menga yo‘lni ko‘rsatib yuboring» gapida -xon nima beradi?",
+           ["hurmat", "kesatiq", "ko‘plik", "inkor"],
+           ["Hurmat."],
+           145, "Ukaxon, menga to‘g‘ri yo‘nalishni ko‘rsatib yuboring"),
+        ch("Subyektiv shakllar qanday ma’nolarni yuklaydi?",
+           ["hurmat, ta’kid, kesatiq", "faqat ko‘plik", "faqat zamon", "kelishik"],
+           ["Hurmat, ta’kid, kesatiq."],
+           145, "birliklarga hurmat, ta‘kid, kesatiq kabi turli ma‘nolarni yuklaydi"),
+    ],
+)
+
+# 18 ─ Yozma matn tuzilishi; nuqta, so‘roq, undov
+lesson(
+    "Yozma matn tuzilishi; nuqta, so‘roq va undov",
+    cards=[
+        rule("Yozma matn qismlari",
+             "Yozma matn **uch qism**: kirish, asosiy qism, xulosa. **Kirish** — mavzuga aloqador holatlar, uning "
+             "**ahamiyati, zarurati**; to‘g‘ri kirish matnni tushunishni osonlashtiradi.",
+             145, "Yozma matn odatda uch qismga ajratiladi: kirish, asosiy qism, xulosa"),
+        rule("Asosiy qism",
+             "Avval **fikrlarni rejalashtirish**, boshi va oxirini belgilash; ta’sirchanlik uchun **faktlar, "
+             "sitatalar, maqollar, iboralar** to‘plash.",
+             146, "mavzuga doir faktlar, sitatalar, maqollar, iboralarni to‘plash lozim"),
+        rule("Nuqta, so‘roq, undov",
+             "**Darak va buyruq** gapdan keyin — **nuqta**; **so‘roq** gapdan keyin — **so‘roq**; his-hayajonli gapdan "
+             "keyin — **undov**. Nuqta yana: ism qisqartmasidan keyin (*A. Qodiriy*), sanadagi raqamlardan keyin.",
+             148, "so‘roq mazmunli gaplardan so‘ng so‘roq va his-hayajon bilan aytilgan gaplardan so‘ng undov belgisi qo‘yiladi"),
+        rule("Maxsus holatlar",
+             "Hayajonli **so‘roq** gap → **?!**; **ritorik** so‘roq → **!**; o‘ta kuchli hayajon → **!!!**. "
+             "Noaniq so‘zdan keyin **(?)**, ta’kidlangan so‘zdan keyin **(!)**.",
+             148, "His-hayajon bilan aytilgan so‘roq gaplardan so‘ng so‘roq va undov ketma-ket qo‘yiladi"),
+    ],
+    examples=[
+        ex("Belgini tanlash",
+           "«Nahotki shu ishni sen qilgan bo‘lsang» (hayajon bilan so‘raladi). Oxiriga qaysi belgi?",
+           ["Gap — so‘roq.", "Kuchli his-hayajon bor."],
+           "?!", 148, "His-hayajon bilan aytilgan so‘roq gaplardan so‘ng so‘roq va undov ketma-ket qo‘yiladi"),
+        ex("Asosiy qismga tayyorlanish",
+           "«Boy bo‘lsam!» matnining asosiy qismiga nimalar to‘planadi?",
+           ["Reja tuziladi.", "Faktlar, maqollar, iboralar yig‘iladi."],
+           "reja, faktlar, maqol va iboralar", 146, "avvalo, fiklarni rejalashtirib olish"),
+    ],
+    qs=[
+        ch("Yozma matn odatda nechta qismga ajratiladi?",
+           ["uch", "ikki", "to‘rt", "besh"],
+           ["Kirish, asosiy qism, xulosa."],
+           145, "Yozma matn odatda uch qismga ajratiladi"),
+        ch("Kirish qismida nima bayon etiladi?",
+           ["mavzuga aloqador holatlar, ahamiyati, zarurati", "faqat xulosa", "faqat iqtibos", "muallif tarjimai holi"],
+           ["Mavzu ahamiyati va zarurati."],
+           145, "mavzuga aloqador bo‘lgan, qiyoslangan holatlar, uning ahamiyatliligi, zarurati bayon etiladi"),
+        ch("To‘g‘ri kirish nimaga yordam beradi?",
+           ["matnni tushunishni osonlashtiradi", "matnni uzaytiradi", "imloni tuzatadi", "hech narsaga"],
+           ["Tushunishni osonlashtiradi."],
+           145, "Matn kirish qismini to‘g‘ri shakllantirish uning tushunilishini osonlashtiradi"),
+        ch("Asosiy qismni yozishdan oldin avvalo nima qilinadi?",
+           ["fikrlar rejalashtiriladi", "xulosa yoziladi", "sarlavha o‘chiriladi", "hech narsa"],
+           ["Reja tuziladi."],
+           146, "avvalo, fiklarni rejalashtirib olish"),
+        ch("Buyruq gapdan keyin odatda qaysi belgi qo‘yiladi?",
+           ["nuqta", "so‘roq", "vergul", "ikki nuqta"],
+           ["Darak va buyruq — nuqta."],
+           148, "O‘zbek adabiy tilida tugallangan ohang bilan aytilgan gaplardan so‘ng nuqta, undov, so‘roq belgisi"),
+        ch("Ritorik so‘roq gapdan keyin qaysi belgi qo‘yiladi?",
+           ["undov", "so‘roq", "nuqta", "ko‘p nuqta"],
+           ["Undov."],
+           148, "ritorik so‘roq gaplardan so‘ng esa undov qo‘yiladi"),
+        ch("Fikr o‘ta kuchli hayajon bilan aytilsa, nechta undov qo‘yiladi?",
+           ["uchta", "bitta", "ikkita", "to‘rtta"],
+           ["Uchta."],
+           148, "Fikr o‘ta kuchli his-hayajon bilan aytilsa, ketma-ket uchta undov qo‘yiladi"),
+        ch("Mujmal, tushunarsiz so‘zdan keyin nima qo‘yiladi?",
+           ["qavs ichida so‘roq", "qavs ichida undov", "nuqta", "tire"],
+           ["(?)"],
+           148, "undan so‘ng qavs ichida so‘roq qo‘yiladi"),
+        ch("Alohida ta’kidlangan so‘zdan keyin nima qo‘yiladi?",
+           ["qavs ichida undov", "qavs ichida so‘roq", "vergul", "ikki nuqta"],
+           ["(!)"],
+           148, "ajratib ko‘rsatilgan so‘zlardan keyin esa qavs ichida undov qo‘yiladi"),
+        ch("Ism qisqartirilganda birinchi harfdan keyin qaysi belgi qo‘yiladi?",
+           ["nuqta", "vergul", "tire", "hech qanday"],
+           ["A. Qodiriy."],
+           148, "Ismi, otasining ismi qisqartirilganda, ularning birinchi harfidan so‘ng"),
+    ],
+)
+
+sys.exit(finish())

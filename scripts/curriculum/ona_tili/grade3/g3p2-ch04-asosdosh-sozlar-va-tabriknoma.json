@@ -1,0 +1,1808 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p2",
+  "chapter": {
+    "id": "ona-3-p2-ch04",
+    "order": 4,
+    "title": "Asosdosh so‘zlar va tabriknoma"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p2-12-r1",
+      "sequence": 12,
+      "title": "Asos va asosdosh so‘zlar: so‘z oilalarini tuzish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Umumiy asos",
+          "body": "Asosdosh so‘zlarda bir xil ma’no bilan bog‘langan umumiy qism bor. Shu qism asos bo‘ladi.",
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Asosdosh so‘zlar uchun umumiy bo‘lgan qism asos deb nomlanadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b025757bc068b02017582b964544a9c1ae4d6a6ca20136ac14edb9d6aa5498b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ma’no bo‘yicha guruhlash",
+          "body": "Avval bir-biriga ma’nosi yaqin so‘zlarni to‘plang. So‘ng ularda umumiy bo‘lgan qismni belgilang.",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan so‘zlarni mazmunan mos"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sut so‘zining oilasi",
+          "problem": "«Sutchi, sutli, sutsiz, zargar» qatoridan sutga asosdosh so‘zlarni tanlang.",
+          "steps": [
+            "Sutchi sut bilan ishlaydigan shaxsni, sutli va sutsiz tarkibda sut bor yoki yo‘qligini bildiradi.",
+            "Zargar esa zar bilan bog‘liq."
+          ],
+          "answer": "sutchi, sutli, sutsiz",
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "sutchi, sutli, sutsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-12-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Sutchi» va «sutli» so‘zlarining umumiy qismi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sutl"
+            },
+            {
+              "id": "o2",
+              "label": "sut"
+            },
+            {
+              "id": "o3",
+              "label": "chi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikki so‘zda ham sut asosi bor.",
+            "incorrect": "Yana bir bor qarang: Ikki so‘zda ham sut asosi bor."
+          },
+          "solution": [
+            "Ikki so‘zda ham sut asosi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "sutchi, sutli, sutsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-12-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Zargar» qaysi guruhga kiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "pul, pulli, pulsiz"
+            },
+            {
+              "id": "o2",
+              "label": "zar, zarli, zarsiz"
+            },
+            {
+              "id": "o3",
+              "label": "sut, sutli, sutsiz"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Zargar so‘zining asosi zar.",
+            "incorrect": "Yana bir bor qarang: Zargar so‘zining asosi zar."
+          },
+          "solution": [
+            "Zargar so‘zining asosi zar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Zar, zargar, zarli, zarsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-12-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Pulli» va «pulsiz» nimasi bilan asosdosh?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ikkalasi ham pul asosidan yasalgan"
+            },
+            {
+              "id": "o2",
+              "label": "ikkalasi bir xil narsani bildiradi"
+            },
+            {
+              "id": "o3",
+              "label": "ikkalasida bir xil qo‘shimcha bor"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qo‘shimchalar boshqa, ammo asos bitta.",
+            "incorrect": "Yana bir bor qarang: Qo‘shimchalar boshqa, ammo asos bitta."
+          },
+          "solution": [
+            "Qo‘shimchalar boshqa, ammo asos bitta."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Pul, pulli, pulsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-12-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z «sutchi»ga asosdosh emas?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sutsiz"
+            },
+            {
+              "id": "o2",
+              "label": "sutli"
+            },
+            {
+              "id": "o3",
+              "label": "suvli"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Suvli so‘zining asosi suv.",
+            "incorrect": "Yana bir bor qarang: Suvli so‘zining asosi suv."
+          },
+          "solution": [
+            "Suvli so‘zining asosi suv."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Berilgan so‘zlarni mazmunan mos"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-12-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Bog‘bon» va «bog‘ga» so‘zlarida qaysi qism umumiy?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "bon"
+            },
+            {
+              "id": "o2",
+              "label": "ga"
+            },
+            {
+              "id": "o3",
+              "label": "bog‘"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bog‘ — har ikkala so‘zning asosi.",
+            "incorrect": "Yana bir bor qarang: Bog‘ — har ikkala so‘zning asosi."
+          },
+          "solution": [
+            "Bog‘ — har ikkala so‘zning asosi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 46,
+              "quote": "Bog‘bon o‘quvchilarni bog‘ga taklif qildi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                46
+              ],
+              "page_text_sha256": [
+                "4af4696232a21e7bbd4a5d7b68d45892dff446812a1c8763b0f53c0c27f49b32"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            44,
+            46,
+            48
+          ],
+          "page_text_sha256": [
+            "b025757bc068b02017582b964544a9c1ae4d6a6ca20136ac14edb9d6aa5498b2",
+            "4af4696232a21e7bbd4a5d7b68d45892dff446812a1c8763b0f53c0c27f49b32",
+            "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p2-13-r1",
+      "sequence": 13,
+      "title": "Asosdosh so‘zlar: jadvaldagi xatolarni tuzatish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Yozilishi bir xil asos",
+          "body": "Asosdosh so‘zlarda asos bir xil yoziladi. Boshqa qismlari ularning ma’nosiga o‘zgarish kiritishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Tushirib qoldirilgan asoslarni toping va yozing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "de4df15c1d05cfc40727dec907725b3919f0b1c41a3b48ceba599f4ea8b1e7a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "O‘xshash yozuvning o‘zi yetmaydi",
+          "body": "Ikki so‘zning boshi o‘xshasa, ma’nosini ham tekshiring. O‘xshash harflar tasodifan kelishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "ko‘prik so‘zi asosdosh so‘z emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "4cbf28142b349547bb354ee3a92e9406e82ef46583b98fd516a1ea0ce5cdd574"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Yolg‘on fikrni tuzatish",
+          "problem": "«Ko‘p va ko‘prik asosdosh» fikrini tekshiring.",
+          "steps": [
+            "So‘zlar boshidagi harflar o‘xshaydi.",
+            "Ko‘p miqdorni, ko‘prik o‘tish uchun qurilgan inshootni bildiradi."
+          ],
+          "answer": "Ko‘p va ko‘prik asosdosh so‘zlar emas.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "ko‘prik so‘zi asosdosh so‘z emas"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "4cbf28142b349547bb354ee3a92e9406e82ef46583b98fd516a1ea0ce5cdd574"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-13-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi fikr to‘g‘ri?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Asosdosh so‘zlarda ma’no jihatdan umumiy asos bor."
+            },
+            {
+              "id": "o2",
+              "label": "Asosdosh so‘zlarda ma’no mutlaqo boshqa bo‘ladi."
+            },
+            {
+              "id": "o3",
+              "label": "Birinchi harfi bir xil so‘zlarning hammasi asosdosh."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Shakl bilan birga ma’no ham tekshiriladi.",
+            "incorrect": "Yana bir bor qarang: Shakl bilan birga ma’no ham tekshiriladi."
+          },
+          "solution": [
+            "Shakl bilan birga ma’no ham tekshiriladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 44,
+              "quote": "Asosdosh so‘zlar uchun umumiy bo‘lgan qism asos deb nomlanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                44
+              ],
+              "page_text_sha256": [
+                "b025757bc068b02017582b964544a9c1ae4d6a6ca20136ac14edb9d6aa5498b2"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-13-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Gulli», «gulsiz», «gulladi» so‘zlarining asosini toping.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gul"
+            },
+            {
+              "id": "o2",
+              "label": "gull"
+            },
+            {
+              "id": "o3",
+              "label": "li"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gul uchalasiga umumiy qism.",
+            "incorrect": "Yana bir bor qarang: Gul uchalasiga umumiy qism."
+          },
+          "solution": [
+            "Gul uchalasiga umumiy qism."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Tushirib qoldirilgan asoslarni toping va yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "de4df15c1d05cfc40727dec907725b3919f0b1c41a3b48ceba599f4ea8b1e7a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-13-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Gulchi, gulzor, ko‘prik» qatoridagi ortiqcha so‘z qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gulchi"
+            },
+            {
+              "id": "o2",
+              "label": "gulzor"
+            },
+            {
+              "id": "o3",
+              "label": "ko‘prik"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ko‘prik gul asosidan yasalmagan.",
+            "incorrect": "Yana bir bor qarang: Ko‘prik gul asosidan yasalmagan."
+          },
+          "solution": [
+            "Ko‘prik gul asosidan yasalmagan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 51,
+              "quote": "Tushirib qoldirilgan asoslarni toping va yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                51
+              ],
+              "page_text_sha256": [
+                "de4df15c1d05cfc40727dec907725b3919f0b1c41a3b48ceba599f4ea8b1e7a1"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-13-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«…li» va «…siz» shakllariga bir xil asos qo‘yib, pul bilan bog‘liq ikki so‘z yasang.",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sut"
+            },
+            {
+              "id": "o2",
+              "label": "zar"
+            },
+            {
+              "id": "o3",
+              "label": "pul"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Pulli va pulsiz so‘zlarining asosi pul.",
+            "incorrect": "Yana bir bor qarang: Pulli va pulsiz so‘zlarining asosi pul."
+          },
+          "solution": [
+            "Pulli va pulsiz so‘zlarining asosi pul."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 48,
+              "quote": "Pul, pulli, pulsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                48
+              ],
+              "page_text_sha256": [
+                "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-13-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi qatorda ikkala so‘z bir xil asosga ega?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "sinf, temirchi"
+            },
+            {
+              "id": "o2",
+              "label": "temir, temirchi"
+            },
+            {
+              "id": "o3",
+              "label": "xatarsiz, kuchli"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Temirchi so‘zi temirdan yasalgan.",
+            "incorrect": "Yana bir bor qarang: Temirchi so‘zi temirdan yasalgan."
+          },
+          "solution": [
+            "Temirchi so‘zi temirdan yasalgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 45,
+              "quote": "Bog‘bon - Kim? Temirchi - Kim?"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                45
+              ],
+              "page_text_sha256": [
+                "828961dafd9e3c3fb7038c8a26c3617ea37825c2faf981c19737f2f22bdbc60a"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            44,
+            45,
+            48,
+            51,
+            62
+          ],
+          "page_text_sha256": [
+            "b025757bc068b02017582b964544a9c1ae4d6a6ca20136ac14edb9d6aa5498b2",
+            "828961dafd9e3c3fb7038c8a26c3617ea37825c2faf981c19737f2f22bdbc60a",
+            "2c839abc2282d41573f776c0e2d9d41a44e5423f2267699e478d9309c0652ca7",
+            "de4df15c1d05cfc40727dec907725b3919f0b1c41a3b48ceba599f4ea8b1e7a1",
+            "4cbf28142b349547bb354ee3a92e9406e82ef46583b98fd516a1ea0ce5cdd574"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p2-14-r1",
+      "sequence": 14,
+      "title": "Yasovchi qo‘shimcha: matndan asos va yasovchini ajratish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Yangi ma’no",
+          "body": "Yasovchi qo‘shimcha asosga qo‘shilib yangi ma’noli so‘z yasaydi. Masalan, do‘st va do‘stsiz boshqa-boshqa ma’noni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "inson ham do‘stsiz yashay olmaydi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "f5df5b649f11e1019694424a62ef8e321d90205915d29dc376fb629ee0880028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Matnda tahlil qilish",
+          "body": "So‘zning yangi ma’nosi qaysi asosga bog‘langanini aniqlang. So‘ng yangi ma’no yasagan qo‘shimchani ajrating.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "Har bir so‘zning asosi va so‘z yasovchi qo‘shimchasini toping"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "057607eeac940d22d9feb721943dcdaf06d3b93b03d60714695c80bd4564630c"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Asos va yasovchini ajratish",
+          "problem": "«Qush qanotsiz yashay olmaydi» gapidagi yasama so‘zni tahlil qiling.",
+          "steps": [
+            "Qanot — asos.",
+            "Yo‘qlik ma’nosini -siz qo‘shimchasi hosil qiladi."
+          ],
+          "answer": "qanot + -siz",
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "qush qanotsiz yashay olmaganidek"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "f5df5b649f11e1019694424a62ef8e321d90205915d29dc376fb629ee0880028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-14-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Suvsiz» so‘zining asosi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "suvs"
+            },
+            {
+              "id": "o2",
+              "label": "siz"
+            },
+            {
+              "id": "o3",
+              "label": "suv"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Suvsiz — suvi yo‘q degani. Umumiy asos suv.",
+            "incorrect": "Yana bir bor qarang: Suvsiz — suvi yo‘q degani. Umumiy asos suv."
+          },
+          "solution": [
+            "Suvsiz — suvi yo‘q degani. Umumiy asos suv."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "Baliq suvsiz, qush qanotsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "f5df5b649f11e1019694424a62ef8e321d90205915d29dc376fb629ee0880028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-14-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Do‘stsiz» so‘zining yasovchisi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-siz"
+            },
+            {
+              "id": "o2",
+              "label": "-ga"
+            },
+            {
+              "id": "o3",
+              "label": "-dosh"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Bu yerda -siz do‘st yo‘qligini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Bu yerda -siz do‘st yo‘qligini bildiradi."
+          },
+          "solution": [
+            "Bu yerda -siz do‘st yo‘qligini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "inson ham do‘stsiz yashay olmaydi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "f5df5b649f11e1019694424a62ef8e321d90205915d29dc376fb629ee0880028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-14-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Sababchi» so‘zini qanday tahlil qilamiz?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "saba + -bchi"
+            },
+            {
+              "id": "o2",
+              "label": "sabab + -chi"
+            },
+            {
+              "id": "o3",
+              "label": "sababch + -i"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sabab — asos, -chi — yasovchi.",
+            "incorrect": "Yana bir bor qarang: Sabab — asos, -chi — yasovchi."
+          },
+          "solution": [
+            "Sabab — asos, -chi — yasovchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "kasallikning paydo bo‘lishiga ham sababchi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "c25bf3c0dae28987873b731d4fdfa23c90fa13f3d877ae0b18089cb68aa89270"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-14-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Eng yaqin do‘stim» haqida yozilgan matnda qaysi juftlikni asosdosh deb belgilash mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yaqin, do‘st"
+            },
+            {
+              "id": "o2",
+              "label": "do‘st, do‘stsiz"
+            },
+            {
+              "id": "o3",
+              "label": "do‘st, sirdosh"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Do‘st ikkala so‘zga umumiy asos.",
+            "incorrect": "Yana bir bor qarang: Do‘st ikkala so‘zga umumiy asos."
+          },
+          "solution": [
+            "Do‘st ikkala so‘zga umumiy asos."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 60,
+              "quote": "Tuzgan matningizdagi asos va asosdosh so‘zlarni"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                60
+              ],
+              "page_text_sha256": [
+                "99298fa85eab201331a6cc7066c73d9059ebd697b2dcb70010e848aaa170b788"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-14-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Sirdosh» so‘zidagi -dosh qanday vazifa bajaradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "yangi ma’noli so‘z yasaydi"
+            },
+            {
+              "id": "o2",
+              "label": "harakatning joyini bildiradi"
+            },
+            {
+              "id": "o3",
+              "label": "harakatning yo‘nalishini bildiradi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Sirdosh sirni baham ko‘radigan kishini bildiradi.",
+            "incorrect": "Yana bir bor qarang: Sirdosh sirni baham ko‘radigan kishini bildiradi."
+          },
+          "solution": [
+            "Sirdosh sirni baham ko‘radigan kishini bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 59,
+              "quote": "do‘st deb atalmish sirdosh, hamdard"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                59
+              ],
+              "page_text_sha256": [
+                "f5df5b649f11e1019694424a62ef8e321d90205915d29dc376fb629ee0880028"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            57,
+            58,
+            59,
+            60
+          ],
+          "page_text_sha256": [
+            "057607eeac940d22d9feb721943dcdaf06d3b93b03d60714695c80bd4564630c",
+            "c25bf3c0dae28987873b731d4fdfa23c90fa13f3d877ae0b18089cb68aa89270",
+            "f5df5b649f11e1019694424a62ef8e321d90205915d29dc376fb629ee0880028",
+            "99298fa85eab201331a6cc7066c73d9059ebd697b2dcb70010e848aaa170b788"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p2-15-r1",
+      "sequence": 15,
+      "title": "Yasovchi qo‘shimcha: bir xil yasovchili so‘zlarni guruhlash",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Guruhning belgisi",
+          "body": "Turli asoslardan yasalgan so‘zlar bir xil yasovchiga ega bo‘lishi mumkin: ilmli va nurli so‘zlarida -li bir xil.",
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "So‘z yasovchi qo‘shimchasi bir xil bo‘lgan so‘zlarni guruhlarga ajratib yozing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "5c43d9738ce1ef193986b195e1daff972747d27df49d39c46532a8b5a499c7aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Asosdosh va bir xil yasovchili so‘zlarni farqlang",
+          "body": "Asosdosh so‘zlarda asos bitta. Bir xil yasovchili so‘zlarda qo‘shimcha bitta, asoslari boshqa bo‘lishi mumkin.",
+          "evidence": [
+            {
+              "pdf_page": 62,
+              "quote": "o‘g‘il bolalarga asosdosh so‘z aytadilar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                62
+              ],
+              "page_text_sha256": [
+                "4cbf28142b349547bb354ee3a92e9406e82ef46583b98fd516a1ea0ce5cdd574"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ikki xil guruh",
+          "problem": "«Ovchi, ovsiz, aqlli, ilmli» so‘zlarini solishtiring.",
+          "steps": [
+            "Ovchi va ovsiz bir asosdan yasalgan.",
+            "Aqlli va ilmli bir xil -li yasovchisini olgan."
+          ],
+          "answer": "Asosdosh: ovchi, ovsiz. Bir xil yasovchili: aqlli, ilmli.",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ovsiz aqlli besh nurli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "1e4a87c71b340c8c50c625016b8a3362ab978bbfe6f75428a709e3ad4c1d69ca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-15-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Ixtiyorsiz» va «mashaqqatsiz»da qaysi yasovchi takrorlangan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-siz"
+            },
+            {
+              "id": "o2",
+              "label": "-li"
+            },
+            {
+              "id": "o3",
+              "label": "-chi"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ikkala so‘z ham -siz bilan yasalgan.",
+            "incorrect": "Yana bir bor qarang: Ikkala so‘z ham -siz bilan yasalgan."
+          },
+          "solution": [
+            "Ikkala so‘z ham -siz bilan yasalgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 61,
+              "quote": "ixtiyorsiz, mashaqqatsiz"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                61
+              ],
+              "page_text_sha256": [
+                "5c43d9738ce1ef193986b195e1daff972747d27df49d39c46532a8b5a499c7aa"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-15-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi juftlikda -li qo‘shimchasi bir xil?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "aqlli, nurli"
+            },
+            {
+              "id": "o2",
+              "label": "ovchi, ovsiz"
+            },
+            {
+              "id": "o3",
+              "label": "oqla, ishla"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Aqlli va nurli so‘zlarida -li bor.",
+            "incorrect": "Yana bir bor qarang: Aqlli va nurli so‘zlarida -li bor."
+          },
+          "solution": [
+            "Aqlli va nurli so‘zlarida -li bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ovsiz aqlli besh nurli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "1e4a87c71b340c8c50c625016b8a3362ab978bbfe6f75428a709e3ad4c1d69ca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-15-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«Ishla, gulla» juftligining umumiy yasovchisi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-li"
+            },
+            {
+              "id": "o2",
+              "label": "-la"
+            },
+            {
+              "id": "o3",
+              "label": "-chi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ish + -la, gul + -la.",
+            "incorrect": "Yana bir bor qarang: Ish + -la, gul + -la."
+          },
+          "solution": [
+            "Ish + -la, gul + -la."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ishla ovchi gulla"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "1e4a87c71b340c8c50c625016b8a3362ab978bbfe6f75428a709e3ad4c1d69ca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-15-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Ovchi» va «ovsiz» qanday bog‘langan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "asosi bir xil, yasovchisi boshqa"
+            },
+            {
+              "id": "o2",
+              "label": "asosi boshqa, yasovchisi bir xil"
+            },
+            {
+              "id": "o3",
+              "label": "asosi va yasovchisi bir xil"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ov — umumiy asos. -chi va -siz — ikki xil yasovchi.",
+            "incorrect": "Yana bir bor qarang: Ov — umumiy asos. -chi va -siz — ikki xil yasovchi."
+          },
+          "solution": [
+            "Ov — umumiy asos. -chi va -siz — ikki xil yasovchi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "ovsiz aqlli besh nurli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "1e4a87c71b340c8c50c625016b8a3362ab978bbfe6f75428a709e3ad4c1d69ca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-15-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "-li guruhi uchun yana qaysi so‘z mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "oqla"
+            },
+            {
+              "id": "o2",
+              "label": "ilmli"
+            },
+            {
+              "id": "o3",
+              "label": "ovchi"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ilmli so‘zining oxirida -li yasovchisi bor.",
+            "incorrect": "Yana bir bor qarang: Ilmli so‘zining oxirida -li yasovchisi bor."
+          },
+          "solution": [
+            "Ilmli so‘zining oxirida -li yasovchisi bor."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "urdi oqla ilmli"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "1e4a87c71b340c8c50c625016b8a3362ab978bbfe6f75428a709e3ad4c1d69ca"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            61,
+            62,
+            63
+          ],
+          "page_text_sha256": [
+            "5c43d9738ce1ef193986b195e1daff972747d27df49d39c46532a8b5a499c7aa",
+            "4cbf28142b349547bb354ee3a92e9406e82ef46583b98fd516a1ea0ce5cdd574",
+            "1e4a87c71b340c8c50c625016b8a3362ab978bbfe6f75428a709e3ad4c1d69ca"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p2-16-r1",
+      "sequence": 16,
+      "title": "Ijodkorlik soati: tabriknoma yozish",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Tabriknoma tuzilishi",
+          "body": "Salom va murojaat bilan boshlang. Qaysi voqea munosabati bilan tabriklayotganingizni ayting. Samimiy tilak yozing.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "do‘stingizga yoki tanishingizga tabriknoma yozing"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Mustaqil topshiriq",
+          "body": "Kimga tabriknoma yozishingizni tanlang. Salom, tabrik va tilakni yozing. Oxirida ismingizni qo‘yib, ixcham matnni qayta o‘qing.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Assalomu alaykum, aziz ustozim!"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ustozga tabrik",
+          "problem": "Ustozingizga tug‘ilgan kuni uchun tabriknoma yozing.",
+          "steps": [
+            "Hurmat bilan salom bering.",
+            "Tabrik sababini va ikkita tilakni ayting."
+          ],
+          "answer": "Assalomu alaykum, aziz ustozim! Tug‘ilgan kuningiz muborak! Sizga sog‘lik va quvonch tilayman. Hurmat bilan, Dilnoza.",
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Assalomu alaykum, aziz ustozim!"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p2-16-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ustozga tabriknomani qanday boshlash mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kitobni kecha oldim."
+            },
+            {
+              "id": "o2",
+              "label": "Bugun yomg‘ir yog‘di."
+            },
+            {
+              "id": "o3",
+              "label": "Assalomu alaykum, aziz ustozim!"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Salom va murojaat tabriknomani boshlab beradi.",
+            "incorrect": "Yana bir bor qarang: Salom va murojaat tabriknomani boshlab beradi."
+          },
+          "solution": [
+            "Salom va murojaat tabriknomani boshlab beradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "Assalomu alaykum, aziz ustozim!"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-16-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi gap tabrik sababini aniq bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tug‘ilgan kuningiz bilan tabriklayman!"
+            },
+            {
+              "id": "o2",
+              "label": "Sizga bir xat yozdim."
+            },
+            {
+              "id": "o3",
+              "label": "Yutuqlar haqida o‘yladim."
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gap qaysi voqea bilan tabriklayotganimizni bildiradi.",
+            "incorrect": "Yana bir bor qarang: Gap qaysi voqea bilan tabriklayotganimizni bildiradi."
+          },
+          "solution": [
+            "Gap qaysi voqea bilan tabriklayotganimizni bildiradi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "do‘stingizga yoki tanishingizga tabriknoma yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-16-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi jumla tilak bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Men kitobni oldim."
+            },
+            {
+              "id": "o2",
+              "label": "Ustozimiz dars o‘tdilar."
+            },
+            {
+              "id": "o3",
+              "label": "Sizga sog‘lik va quvonch tilayman."
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Tilakda boshqaga yaxshi narsa istaymiz.",
+            "incorrect": "Yana bir bor qarang: Tilakda boshqaga yaxshi narsa istaymiz."
+          },
+          "solution": [
+            "Tilakda boshqaga yaxshi narsa istaymiz."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "do‘stingizga yoki tanishingizga tabriknoma yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-16-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Tabriknoma uchun qaysi tartib mos?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "imzo, tilak, tabrik, salom"
+            },
+            {
+              "id": "o2",
+              "label": "tilak, imzo, salom, tabrik"
+            },
+            {
+              "id": "o3",
+              "label": "salom, tabrik, tilak, imzo"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Avval murojaat, so‘ng tabrik va tilak yoziladi.",
+            "incorrect": "Yana bir bor qarang: Avval murojaat, so‘ng tabrik va tilak yoziladi."
+          },
+          "solution": [
+            "Avval murojaat, so‘ng tabrik va tilak yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 64,
+              "quote": "do‘stingizga yoki tanishingizga tabriknoma yozing"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                64
+              ],
+              "page_text_sha256": [
+                "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p2-16-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "«Gulli tabriknoma»dagi «gulli» so‘zining asosi qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "gull"
+            },
+            {
+              "id": "o2",
+              "label": "gul"
+            },
+            {
+              "id": "o3",
+              "label": "li"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Gul asosiga -li qo‘shilgan.",
+            "incorrect": "Yana bir bor qarang: Gul asosiga -li qo‘shilgan."
+          },
+          "solution": [
+            "Gul asosiga -li qo‘shilgan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 65,
+              "quote": "asos va asosdosh so‘zlar bo‘lishi mumkin"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p2",
+              "file_name": "3-sinf-ona-tili-2-qism.pdf",
+              "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+              "pdf_pages": [
+                65
+              ],
+              "page_text_sha256": [
+                "e508f61cc719d4c91dd0a2c02d7708c5527679d38978c64624b635a6576a6a78"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p2",
+          "file_name": "3-sinf-ona-tili-2-qism.pdf",
+          "sha256": "9af3b3a657ddf13872eccd99aea6ebc78291fda287d4dfeb0c9042697438bb06",
+          "pdf_pages": [
+            64,
+            65
+          ],
+          "page_text_sha256": [
+            "7833756a4c4f8237062cbcbc3795ac94c989173cbe4358730b9ded5759f373c0",
+            "e508f61cc719d4c91dd0a2c02d7708c5527679d38978c64624b635a6576a6a78"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}

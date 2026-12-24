@@ -1,0 +1,990 @@
+{
+  "schema_version": 1,
+  "subject": "ona_tili",
+  "language": "uz",
+  "grade": 3,
+  "book_id": "ona-uz-g3-p3",
+  "chapter": {
+    "id": "ona-3-p3-ch01",
+    "order": 1,
+    "title": "Ot va sifat"
+  },
+  "lessons": [
+    {
+      "key": "ona-3-p3-01-r1",
+      "sequence": 1,
+      "title": "Ot: birlik, ko‘plik va yasalishi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Ot",
+          "body": "**Kim? Nima?** so‘rog‘iga javob bo‘lgan so‘zlar — **ot**: *tikuvchi, qalam, ota, randa, maktab*. Hayvonlarga qo‘yilgan **nomlar** bosh harf bilan yoziladi.",
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Tikuvchi, qalam, ota, randa, maktab kabi so‘zlar ot hisoblanadi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "4a9b31af4528025f69b4a01bfcde8059886d9de16ba66ed5c29e1e027ddda620"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Birlik va ko‘plik",
+          "body": "Otlar **birlik** (*o‘quvchi* — Kim?) va **ko‘plik** (*o‘quvchilar* — Kimlar?) shaklida keladi. **-lar** birlikdan ko‘plik hosil qiladi.",
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "-lar qo‘shimchasi birlikdagi otdan ko‘plikdagi otni hosil qiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "27ee185ce5d7ea01f621db263adc54f0f60b8e6bfe09d5fd7899da9c3d5c3464"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Ot yasovchi qo‘shimchalar",
+          "body": "**-chi, -kor, -dosh, -zor, -loq** va boshqalar ot yasaydi: *baliqchi, paxtakor, sinfdosh, olmazor, o‘tloq*.",
+          "evidence": [
+            {
+              "pdf_page": 57,
+              "quote": "-chi, -kor, -dosh, -zor, -loq qo‘shimchalaridan mosini qo‘shib"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                57
+              ],
+              "page_text_sha256": [
+                "0a4e45470581ba26ce7c3245014edcc755b801afaf2a1574819f1bf3250c3906"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ot yasash",
+          "problem": "«olma» so‘ziga -zor qo‘shing. Qanday so‘z hosil bo‘ladi?",
+          "steps": [
+            "olma + -zor.",
+            "Olma daraxtlari ko‘p joy."
+          ],
+          "answer": "olmazor",
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "-chi, -zor, -dosh, -kor, -k, -q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "03184535b25f3840defbf1fac0d8474e0b9ca9f545acf2c88fe2f401b7880105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-01-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ot qaysi so‘roqlarga javob bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Qanday?"
+            },
+            {
+              "id": "o2",
+              "label": "Nima qildi?"
+            },
+            {
+              "id": "o3",
+              "label": "Nechta?"
+            },
+            {
+              "id": "o4",
+              "label": "Kim? Nima?"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kim? Nima?",
+            "incorrect": "Yana bir bor qarang: Kim? Nima?"
+          },
+          "solution": [
+            "Kim? Nima?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Tikuvchi, qalam, ota, randa, maktab kabi so‘zlar ot hisoblanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "4a9b31af4528025f69b4a01bfcde8059886d9de16ba66ed5c29e1e027ddda620"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-01-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Qaysi so‘z ot?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "chiroyli"
+            },
+            {
+              "id": "o2",
+              "label": "yugurdi"
+            },
+            {
+              "id": "o3",
+              "label": "beshta"
+            },
+            {
+              "id": "o4",
+              "label": "randa"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Nima? — randa.",
+            "incorrect": "Yana bir bor qarang: Nima? — randa."
+          },
+          "solution": [
+            "Nima? — randa."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 16,
+              "quote": "Tikuvchi, qalam, ota, randa, maktab kabi so‘zlar ot hisoblanadi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                16
+              ],
+              "page_text_sha256": [
+                "4a9b31af4528025f69b4a01bfcde8059886d9de16ba66ed5c29e1e027ddda620"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-01-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Ko‘plikdagi shaxs oti qaysi so‘roqqa javob?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Kim?"
+            },
+            {
+              "id": "o2",
+              "label": "Kimlar?"
+            },
+            {
+              "id": "o3",
+              "label": "Nima?"
+            },
+            {
+              "id": "o4",
+              "label": "Qanday?"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Kimlar?",
+            "incorrect": "Yana bir bor qarang: Kimlar?"
+          },
+          "solution": [
+            "Kimlar?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "-lar qo‘shimchasi birlikdagi otdan ko‘plikdagi otni hosil qiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "27ee185ce5d7ea01f621db263adc54f0f60b8e6bfe09d5fd7899da9c3d5c3464"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-01-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Birlikdan ko‘plik qaysi qo‘shimcha bilan hosil bo‘ladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-lar"
+            },
+            {
+              "id": "o2",
+              "label": "-chi"
+            },
+            {
+              "id": "o3",
+              "label": "-li"
+            },
+            {
+              "id": "o4",
+              "label": "-siz"
+            }
+          ],
+          "answer": {
+            "choice": "o1"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! -lar.",
+            "incorrect": "Yana bir bor qarang: -lar."
+          },
+          "solution": [
+            "-lar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 47,
+              "quote": "-lar qo‘shimchasi birlikdagi otdan ko‘plikdagi otni hosil qiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                47
+              ],
+              "page_text_sha256": [
+                "27ee185ce5d7ea01f621db263adc54f0f60b8e6bfe09d5fd7899da9c3d5c3464"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-01-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi qo‘shimcha ot yasaydi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "-lar"
+            },
+            {
+              "id": "o2",
+              "label": "-ning"
+            },
+            {
+              "id": "o3",
+              "label": "-dosh"
+            },
+            {
+              "id": "o4",
+              "label": "-ga"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! sinf — sinfdosh.",
+            "incorrect": "Yana bir bor qarang: sinf — sinfdosh."
+          },
+          "solution": [
+            "sinf — sinfdosh."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 58,
+              "quote": "-chi, -zor, -dosh, -kor, -k, -q"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                58
+              ],
+              "page_text_sha256": [
+                "03184535b25f3840defbf1fac0d8474e0b9ca9f545acf2c88fe2f401b7880105"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-01-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Itning laqabi qanday yoziladi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kichik harf bilan"
+            },
+            {
+              "id": "o2",
+              "label": "qo‘shtirnoqda"
+            },
+            {
+              "id": "o3",
+              "label": "bosh harf bilan"
+            },
+            {
+              "id": "o4",
+              "label": "qavsda"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Hayvon nomi — bosh harf.",
+            "incorrect": "Yana bir bor qarang: Hayvon nomi — bosh harf."
+          },
+          "solution": [
+            "Hayvon nomi — bosh harf."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 33,
+              "quote": "Hayvon va parrandalarga qo‘yilgan nomlar bosh harf bilan yoziladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                33
+              ],
+              "page_text_sha256": [
+                "613144471c41a689b59ddc8aa064676ed52cfde7d8a17d331fed7071085fd524"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            16,
+            33,
+            47,
+            57,
+            58
+          ],
+          "page_text_sha256": [
+            "4a9b31af4528025f69b4a01bfcde8059886d9de16ba66ed5c29e1e027ddda620",
+            "613144471c41a689b59ddc8aa064676ed52cfde7d8a17d331fed7071085fd524",
+            "27ee185ce5d7ea01f621db263adc54f0f60b8e6bfe09d5fd7899da9c3d5c3464",
+            "0a4e45470581ba26ce7c3245014edcc755b801afaf2a1574819f1bf3250c3906",
+            "03184535b25f3840defbf1fac0d8474e0b9ca9f545acf2c88fe2f401b7880105"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    },
+    {
+      "key": "ona-3-p3-02-r1",
+      "sequence": 2,
+      "title": "Sifat: ma’nosi, yasalishi va yozilishi",
+      "xp_reward": 20,
+      "cards": [
+        {
+          "title": "Sifat",
+          "body": "Shaxs-narsa **belgisini** bildirgan so‘z — **sifat** (Qanday? Qanaqa?). Otga bog‘lanadi: *oq kema, katta ko‘cha, yashil bog‘lar*. **Rang, maza, shakl, hajm**, xususiyatni bildiradi.",
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Shaxs-narsa belgisini bildirgan so‘zlar sifat deyiladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "4f91003eaa9f7e089043d02e2468302d1481211a723458157382c77aae0fcfdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "-li, -dor, -siz",
+          "body": "**-li, -dor** — belgiga **ega**: *mevali, guldor*. **-siz** — belgiga **ega emas**: *nursiz*.",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "-li, -dor qo‘shimchalari yordamida hosil qilingan sifatlar belgiga egalik ma‘nosini"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "0ed8a30860f5e727798e871582e80744d885946b3a5e3349fdce3df1c31993eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "title": "Sifatlarning yozilishi",
+          "body": "Uch xil: **chiziqcha** bilan — *to‘ppa-to‘g‘ri, kap-katta*; **qo‘shib** — *oppoq*; **ajratib** — *to‘q qizil, tim qora*.",
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Sifatlar uch xil yoziladi"
+            }
+          ],
+          "rule": true,
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "711a3628ff1de6fbbbdd65303c17bc0ff471cdc6ce1a4ecd359d51b07280262b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sifat yasash",
+          "problem": "«gul» otidan belgiga ega ekanini bildiruvchi sifat yasang.",
+          "steps": [
+            "-dor qo‘shamiz.",
+            "Gulli, gul bor."
+          ],
+          "answer": "guldor",
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "-li, -dor qo‘shimchalari yordamida hosil qilingan sifatlar belgiga egalik ma‘nosini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "0ed8a30860f5e727798e871582e80744d885946b3a5e3349fdce3df1c31993eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "key": "ona-3-p3-02-r1:q1",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "Sifat nimani bildiradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "harakatni"
+            },
+            {
+              "id": "o2",
+              "label": "shaxs-narsa belgisini"
+            },
+            {
+              "id": "o3",
+              "label": "sanoqni"
+            },
+            {
+              "id": "o4",
+              "label": "nomni"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Belgi.",
+            "incorrect": "Yana bir bor qarang: Belgi."
+          },
+          "solution": [
+            "Belgi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "Shaxs-narsa belgisini bildirgan so‘zlar sifat deyiladi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "4f91003eaa9f7e089043d02e2468302d1481211a723458157382c77aae0fcfdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-02-r1:q2",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "«katta ko‘cha» birikmasida sifat qaysi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "ko‘cha"
+            },
+            {
+              "id": "o2",
+              "label": "ikkalasi"
+            },
+            {
+              "id": "o3",
+              "label": "katta"
+            },
+            {
+              "id": "o4",
+              "label": "hech qaysi"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qanday ko‘cha?",
+            "incorrect": "Yana bir bor qarang: Qanday ko‘cha?"
+          },
+          "solution": [
+            "Qanday ko‘cha?"
+          ],
+          "evidence": [
+            {
+              "pdf_page": 63,
+              "quote": "oq kema, katta ko‘cha, yashil bog‘lar"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                63
+              ],
+              "page_text_sha256": [
+                "4f91003eaa9f7e089043d02e2468302d1481211a723458157382c77aae0fcfdf"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-02-r1:q3",
+          "phase": "guided",
+          "kind": "choice",
+          "prompt": "-siz qo‘shimchali sifat qanday ma’no beradi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "belgiga egalik"
+            },
+            {
+              "id": "o2",
+              "label": "belgiga ega emaslik"
+            },
+            {
+              "id": "o3",
+              "label": "ko‘plik"
+            },
+            {
+              "id": "o4",
+              "label": "harakat"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ega emas.",
+            "incorrect": "Yana bir bor qarang: Ega emas."
+          },
+          "solution": [
+            "Ega emas."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 80,
+              "quote": "-siz qo‘shimchasi yordamida yasalgan sifatlar esa belgiga ega emaslik ma‘nosini bildiradi"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                80
+              ],
+              "page_text_sha256": [
+                "0ed8a30860f5e727798e871582e80744d885946b3a5e3349fdce3df1c31993eb"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-02-r1:q4",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi sifat to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "op-poq"
+            },
+            {
+              "id": "o2",
+              "label": "op poq"
+            },
+            {
+              "id": "o3",
+              "label": "opoq"
+            },
+            {
+              "id": "o4",
+              "label": "oppoq"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Qo‘shib yoziladi.",
+            "incorrect": "Yana bir bor qarang: Qo‘shib yoziladi."
+          },
+          "solution": [
+            "Qo‘shib yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Qo‘shib yoziladi: oppoq"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "711a3628ff1de6fbbbdd65303c17bc0ff471cdc6ce1a4ecd359d51b07280262b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-02-r1:q5",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi sifat to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "kapkatta"
+            },
+            {
+              "id": "o2",
+              "label": "kap katta"
+            },
+            {
+              "id": "o3",
+              "label": "kapatta"
+            },
+            {
+              "id": "o4",
+              "label": "kap-katta"
+            }
+          ],
+          "answer": {
+            "choice": "o4"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Chiziqcha bilan.",
+            "incorrect": "Yana bir bor qarang: Chiziqcha bilan."
+          },
+          "solution": [
+            "Chiziqcha bilan."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Chiziqcha bilan yoziladi: to‘ppa-to‘g‘ri, kap-katta"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "711a3628ff1de6fbbbdd65303c17bc0ff471cdc6ce1a4ecd359d51b07280262b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-02-r1:q6",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Qaysi sifat to‘g‘ri yozilgan?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "to‘qqizil"
+            },
+            {
+              "id": "o2",
+              "label": "to‘q qizil"
+            },
+            {
+              "id": "o3",
+              "label": "to‘q-qizil"
+            },
+            {
+              "id": "o4",
+              "label": "toq qizil"
+            }
+          ],
+          "answer": {
+            "choice": "o2"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Ajratib yoziladi.",
+            "incorrect": "Yana bir bor qarang: Ajratib yoziladi."
+          },
+          "solution": [
+            "Ajratib yoziladi."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 94,
+              "quote": "Ajratib yoziladi: to‘q qizil, tim qora, to‘q yashil"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                94
+              ],
+              "page_text_sha256": [
+                "711a3628ff1de6fbbbdd65303c17bc0ff471cdc6ce1a4ecd359d51b07280262b"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        },
+        {
+          "key": "ona-3-p3-02-r1:q7",
+          "phase": "independent",
+          "kind": "choice",
+          "prompt": "Sifat nimalarni bildirishi mumkin?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "faqat harakat"
+            },
+            {
+              "id": "o2",
+              "label": "faqat ism"
+            },
+            {
+              "id": "o3",
+              "label": "rang, maza, shakl, hajm"
+            },
+            {
+              "id": "o4",
+              "label": "faqat son"
+            }
+          ],
+          "answer": {
+            "choice": "o3"
+          },
+          "feedback": {
+            "correct": "To‘g‘ri! Belgilar.",
+            "incorrect": "Yana bir bor qarang: Belgilar."
+          },
+          "solution": [
+            "Belgilar."
+          ],
+          "evidence": [
+            {
+              "pdf_page": 74,
+              "quote": "Sifatlar shaxs va narsaning rangini, mazasini, shaklini, hajmini"
+            }
+          ],
+          "source_refs": [
+            {
+              "book_id": "ona-uz-g3-p3",
+              "file_name": "3-sinf-ona-tili-3-qism.pdf",
+              "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+              "pdf_pages": [
+                74
+              ],
+              "page_text_sha256": [
+                "e488eae2807cb2e8f7ba0994748eb8cf1a209cb24419b2787e273d51d7997d89"
+              ],
+              "verification": "pdf_text_quote_checked"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "book_id": "ona-uz-g3-p3",
+          "file_name": "3-sinf-ona-tili-3-qism.pdf",
+          "sha256": "691d507ab05c0161f3d6b113633a58b76921efb1975bbabab115661b4cc718b8",
+          "pdf_pages": [
+            63,
+            74,
+            80,
+            94
+          ],
+          "page_text_sha256": [
+            "4f91003eaa9f7e089043d02e2468302d1481211a723458157382c77aae0fcfdf",
+            "e488eae2807cb2e8f7ba0994748eb8cf1a209cb24419b2787e273d51d7997d89",
+            "0ed8a30860f5e727798e871582e80744d885946b3a5e3349fdce3df1c31993eb",
+            "711a3628ff1de6fbbbdd65303c17bc0ff471cdc6ce1a4ecd359d51b07280262b"
+          ],
+          "verification": "pdf_text_quote_checked"
+        }
+      ]
+    }
+  ]
+}
