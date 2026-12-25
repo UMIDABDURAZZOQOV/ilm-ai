@@ -61,75 +61,121 @@ class TestDefaultPrimary:
             assert ai_router.LLM_PRIMARY not in ("xkiro", "gemini")
 
 
-class TestRouteExplanation:
-    def test_xkiro_primary_succeeds(self):
-        mock_result = {"text": "izoh"}
-        with patch.object(ai_router, "LLM_PRIMARY", "xkiro"), \
-             patch.object(ai_router, "_cb_is_open", return_value=False), \
-             patch.object(ai_router, "_call_xkiro", return_value=mock_result) as mx:
-            result = ai_router.route_explanation({"subject": "fizika"})
+class TestRouteExplain:
+    def test_gemini_primary_succeeds(self):
+        mock_result = {"text": "gemini izoh"}
+        fb = MagicMock()
+        fb.explain.return_value = mock_result
+        with patch.object(ai_router, "LLM_PRIMARY", "gemini"):
+            result = ai_router.route_explain({"subject": "kimyo"}, fallback_provider=fb)
             assert result == mock_result
-            mx.assert_called_once()
+            fb.explain.assert_called_once()
+            assert ai_router.get_metrics()["primary_successes"] == 1
+
+    def test_gemini_primary_fails_xkiro_fallback(self):
+        mock_result = {"text": "xkiro izoh"}
+        fb = MagicMock()
+        fb.explain.return_value = None
+        xk = MagicMock()
+        xk.explain.return_value = mock_result
+        with patch.object(ai_router, "LLM_PRIMARY", "gemini"), \
+             patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
+            result = ai_router.route_explain({"subject": "kimyo"}, fallback_provider=fb)
+            assert result == mock_result
+            assert ai_router.get_metrics()["fallback_successes"] == 1
+
+    def test_xkiro_primary_succeeds(self):
+        mock_result = {"text": "xkiro izoh"}
+        xk = MagicMock()
+        xk.explain.return_value = mock_result
+        fb = MagicMock()
+        with patch.object(ai_router, "LLM_PRIMARY", "xkiro"), \
+             patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
+            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+            assert result == mock_result
+            xk.explain.assert_called_once()
+            fb.explain.assert_not_called()
             assert ai_router.get_metrics()["primary_successes"] == 1
 
     def test_xkiro_fails_gemini_fallback(self):
         mock_result = {"text": "gemini izoh"}
+        xk = MagicMock()
+        xk.explain.return_value = None
+        fb = MagicMock()
+        fb.explain.return_value = mock_result
         with patch.object(ai_router, "LLM_PRIMARY", "xkiro"), \
-             patch.object(ai_router, "_cb_is_open", return_value=False), \
-             patch.object(ai_router, "_call_xkiro", return_value=None), \
-             patch.object(ai_router, "_call_gemini", return_value=mock_result) as mg:
-            result = ai_router.route_explanation({"subject": "fizika"})
+             patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
+            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
             assert result == mock_result
-            mg.assert_called_once()
+            fb.explain.assert_called_once()
             assert ai_router.get_metrics()["fallback_successes"] == 1
             assert ai_router.get_metrics()["primary_errors"] == 1
 
     def test_both_fail_returns_none(self):
+        xk = MagicMock()
+        xk.explain.return_value = None
+        fb = MagicMock()
+        fb.explain.return_value = None
         with patch.object(ai_router, "LLM_PRIMARY", "xkiro"), \
-             patch.object(ai_router, "_cb_is_open", return_value=False), \
-             patch.object(ai_router, "_call_xkiro", return_value=None), \
-             patch.object(ai_router, "_call_gemini", return_value=None):
-            result = ai_router.route_explanation({"subject": "fizika"})
+             patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
+            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
             assert result is None
             assert ai_router.get_metrics()["reviewed_fallbacks"] == 1
 
     def test_circuit_breaker_skips_primary(self):
         mock_result = {"text": "gemini"}
+        xk = MagicMock()
+        fb = MagicMock()
+        fb.explain.return_value = mock_result
         with patch.object(ai_router, "LLM_PRIMARY", "xkiro"), \
              patch.object(ai_router, "_cb_is_open", return_value=True), \
-             patch.object(ai_router, "_call_xkiro") as mx, \
-             patch.object(ai_router, "_call_gemini", return_value=mock_result):
-            result = ai_router.route_explanation({"subject": "fizika"})
+             patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
+            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
             assert result == mock_result
-            mx.assert_not_called()
+            xk.explain.assert_not_called()
 
-    def test_gemini_primary_succeeds(self):
-        mock_result = {"text": "gemini"}
-        with patch.object(ai_router, "LLM_PRIMARY", "gemini"), \
-             patch.object(ai_router, "_call_gemini", return_value=mock_result) as mg:
-            result = ai_router.route_explanation({"subject": "kimyo"})
+    def test_no_fallback_provider_returns_none(self):
+        with patch.object(ai_router, "LLM_PRIMARY", "gemini"):
+            result = ai_router.route_explain({"subject": "kimyo"}, fallback_provider=None)
+            assert result is None
+            assert ai_router.get_metrics()["reviewed_fallbacks"] == 1
+
+
+class TestRouteChat:
+    def test_gemini_primary_chat(self):
+        mock_result = {"status": "answered", "paragraphs": []}
+        fb = MagicMock()
+        fb.chat.return_value = mock_result
+        with patch.object(ai_router, "LLM_PRIMARY", "gemini"):
+            result = ai_router.route_chat({"subject": "kimyo"}, fallback_provider=fb)
             assert result == mock_result
-            mg.assert_called_once()
+            fb.chat.assert_called_once()
             assert ai_router.get_metrics()["primary_successes"] == 1
 
-    def test_gemini_primary_fails_xkiro_fallback(self):
-        mock_result = {"text": "xkiro"}
-        with patch.object(ai_router, "LLM_PRIMARY", "gemini"), \
-             patch.object(ai_router, "_call_gemini", return_value=None), \
-             patch.object(ai_router, "_call_xkiro", return_value=mock_result) as mx:
-            result = ai_router.route_explanation({"subject": "kimyo"})
+    def test_xkiro_primary_chat_with_fallback(self):
+        mock_result = {"status": "answered", "paragraphs": []}
+        xk = MagicMock()
+        xk.chat.return_value = None
+        fb = MagicMock()
+        fb.chat.return_value = mock_result
+        with patch.object(ai_router, "LLM_PRIMARY", "xkiro"), \
+             patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
+            result = ai_router.route_chat({"subject": "kimyo"}, fallback_provider=fb)
             assert result == mock_result
-            mx.assert_called_once()
             assert ai_router.get_metrics()["fallback_successes"] == 1
 
 
-class TestCallXkiroUnconfigured:
-    def test_returns_none_without_config(self):
-        with patch.object(ai_router, "XKIRO_BASE_URL", None), \
-             patch.object(ai_router, "XKIRO_API_KEY", None):
-            assert ai_router._call_xkiro({}) is None
+class TestCallProvider:
+    def test_returns_none_for_none_provider(self):
+        assert ai_router._call_provider(None, {}) is None
 
-    def test_returns_none_with_empty_url(self):
-        with patch.object(ai_router, "XKIRO_BASE_URL", ""), \
-             patch.object(ai_router, "XKIRO_API_KEY", "key"):
-            assert ai_router._call_xkiro({}) is None
+    def test_returns_none_when_method_missing(self):
+        p = MagicMock(spec=[])
+        assert ai_router._call_provider(p, {}, "explain") is None
+
+    def test_returns_none_on_exception(self):
+        p = MagicMock()
+        p.explain.side_effect = RuntimeError("fail")
+        p.provider_name = "test"
+        p.explanation_model = "m"
+        assert ai_router._call_provider(p, {}, "explain") is None

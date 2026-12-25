@@ -566,10 +566,13 @@ def respond(row, data, context):
             status = 'audience_unavailable'
         elif callable(getattr(provider, 'chat', None)):
             try:
-                generation = provider.chat(context)
+                from services import ai_router
+                generation = ai_router.route_chat(context, fallback_provider=provider)
+                if generation is None:
+                    raise RuntimeError('no_provider')
                 status = generation['status']
             except Exception:
-                pass  # Never log raw questions, credentials or provider bodies.
+                pass
         reply = dict(mode='subject_chat', subject=data.subject, grade=data.grade,
                      conversation_id=data.conversation_id, request_id=data.request_id,
                      status=status, message=MESSAGES.get(status), generation=generation,

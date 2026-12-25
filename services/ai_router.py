@@ -5,6 +5,9 @@ import time
 
 logger = logging.getLogger(__name__)
 
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
+
 LLM_PRIMARY = (os.environ.get("LLM_PRIMARY") or "gemini").strip().lower()
 XKIRO_BASE_URL = os.environ.get("XKIRO_BASE_URL", "").strip() or None
 XKIRO_API_KEY = os.environ.get("XKIRO_API_KEY", "").strip() or None
@@ -23,6 +26,9 @@ _metrics = {
     "reviewed_fallbacks": 0,
     "primary_errors": 0,
 }
+
+_xkiro_provider = None
+_xkiro_init_attempted = False
 
 
 def _cb_is_open():
@@ -55,24 +61,32 @@ def get_metrics():
 
 
 def reset_state():
-    global _cb_failures, _cb_opened_at
+    global _cb_failures, _cb_opened_at, _xkiro_provider, _xkiro_init_attempted
     with _lock:
         _cb_failures = 0
         _cb_opened_at = 0.0
         for k in _metrics:
             _metrics[k] = 0
+        _xkiro_provider = None
+        _xkiro_init_attempted = False
 
 
 def _log_provider(provider_name, model):
     logger.info("ai_router provider=%s model=%s", provider_name, model)
 
 
-def _call_xkiro(context):
+def _get_xkiro_provider():
+    global _xkiro_provider, _xkiro_init_attempted
+    if _xkiro_provider is not None:
+        return _xkiro_provider
+    if _xkiro_init_attempted:
+        return None
+    _xkiro_init_attempted = True
     if not XKIRO_BASE_URL or not XKIRO_API_KEY:
         return None
-    from services.gemini_explanations import GeminiExplanationProvider
     try:
-        provider = GeminiExplanationProvider.__new__(GeminiExplanationProvider)
+        from services.gemini_explanations import GeminiExplanationProvider
+        provider = GeminiExplanationProvider(XKIRO_API_KEY, usage="internal_evaluation")
         provider.provider_name = "xkiro"
         provider.explanation_model = XKIRO_MODEL
         provider.fallback_models = (XKIRO_MODEL,)
@@ -80,7 +94,6 @@ def _call_xkiro(context):
         provider.model_overrides = {}
         provider.busy_retry_delay = 1.5
         provider.explanation_url = XKIRO_BASE_URL
-        provider.capabilities = frozenset({"reviewed-text-v2"})
         provider.read_timeout_seconds = XKIRO_TIMEOUT_SECONDS
         provider.request_options = dict(
             reasoning_effort="none",
@@ -88,76 +101,51 @@ def _call_xkiro(context):
             stream=False,
             response_format={"type": "json_object"},
         )
-        provider.system_suffix = GeminiExplanationProvider.system_suffix
-        provider._api_key = XKIRO_API_KEY
-        provider._usage = "internal_evaluation"
         provider.minimum_age = 1
         provider.owner_accepted_mixed_audience = True
-        provider._lock = threading.Lock()
-        provider._slots = threading.BoundedSemaphore(2)
-        provider._failures = 0
-        provider._circuit_until = 0.0
-        provider._half_open = False
-        provider._clock = time.monotonic
-        result = provider.explain(context)
-        _log_provider("xkiro", XKIRO_MODEL)
-        return result
-    except Exception as exc:
-        logger.debug("xkiro call failed: %s", type(exc).__name__)
+        _xkiro_provider = provider
+        return provider
+    except Exception:
+        logger.debug("xkiro provider init failed")
         return None
 
 
-def _call_gemini(context):
-    from services.gemini_explanations import GeminiExplanationProvider, from_reviewed_config
-    secret_path = os.environ.get("GEMINI_HOSTED_CONFIG", "")
-    if secret_path and os.path.isfile(secret_path):
-        import json
-        try:
-            data = json.loads(open(secret_path, encoding="utf-8-sig").read())
-            provider = from_reviewed_config(data)
-            result = provider.explain(context)
-            _log_provider("gemini", provider.explanation_model)
-            return result
-        except Exception as exc:
-            logger.debug("gemini config call failed: %s", type(exc).__name__)
-            return None
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip() or None
-    if not api_key:
+def _call_provider(provider, context, method_name="explain"):
+    if provider is None:
         return None
     try:
-        provider = GeminiExplanationProvider(api_key, usage="internal_evaluation")
-        provider.minimum_age = 1
-        provider.owner_accepted_mixed_audience = True
-        result = provider.explain(context)
-        _log_provider("gemini", provider.explanation_model)
+        method = getattr(provider, method_name, None)
+        if method is None:
+            return None
+        result = method(context)
+        _log_provider(getattr(provider, "provider_name", "unknown"), getattr(provider, "explanation_model", "unknown"))
         return result
-    except Exception as exc:
-        logger.debug("gemini call failed: %s", type(exc).__name__)
+    except Exception:
         return None
 
 
-def route_explanation(context):
+def route_explain(context, fallback_provider=None):
     primary = LLM_PRIMARY if LLM_PRIMARY in ("xkiro", "gemini") else "gemini"
 
-    if primary == "xkiro" and not _cb_is_open():
-        result = _call_xkiro(context)
-        if result is not None:
-            _record_success()
-            with _lock:
-                _metrics["primary_successes"] += 1
-            return result
-        _record_failure()
-        with _lock:
-            _metrics["primary_errors"] += 1
-
     if primary == "xkiro":
-        result = _call_gemini(context)
+        if not _cb_is_open():
+            xkiro = _get_xkiro_provider()
+            result = _call_provider(xkiro, context, "explain")
+            if result is not None:
+                _record_success()
+                with _lock:
+                    _metrics["primary_successes"] += 1
+                return result
+            _record_failure()
+            with _lock:
+                _metrics["primary_errors"] += 1
+        result = _call_provider(fallback_provider, context, "explain")
         if result is not None:
             with _lock:
                 _metrics["fallback_successes"] += 1
             return result
-    elif primary == "gemini":
-        result = _call_gemini(context)
+    else:
+        result = _call_provider(fallback_provider, context, "explain")
         if result is not None:
             _record_success()
             with _lock:
@@ -166,7 +154,50 @@ def route_explanation(context):
         _record_failure()
         with _lock:
             _metrics["primary_errors"] += 1
-        result = _call_xkiro(context)
+        xkiro = _get_xkiro_provider()
+        result = _call_provider(xkiro, context, "explain")
+        if result is not None:
+            with _lock:
+                _metrics["fallback_successes"] += 1
+            return result
+
+    with _lock:
+        _metrics["reviewed_fallbacks"] += 1
+    return None
+
+
+def route_chat(context, fallback_provider=None):
+    primary = LLM_PRIMARY if LLM_PRIMARY in ("xkiro", "gemini") else "gemini"
+
+    if primary == "xkiro":
+        if not _cb_is_open():
+            xkiro = _get_xkiro_provider()
+            result = _call_provider(xkiro, context, "chat")
+            if result is not None:
+                _record_success()
+                with _lock:
+                    _metrics["primary_successes"] += 1
+                return result
+            _record_failure()
+            with _lock:
+                _metrics["primary_errors"] += 1
+        result = _call_provider(fallback_provider, context, "chat")
+        if result is not None:
+            with _lock:
+                _metrics["fallback_successes"] += 1
+            return result
+    else:
+        result = _call_provider(fallback_provider, context, "chat")
+        if result is not None:
+            _record_success()
+            with _lock:
+                _metrics["primary_successes"] += 1
+            return result
+        _record_failure()
+        with _lock:
+            _metrics["primary_errors"] += 1
+        xkiro = _get_xkiro_provider()
+        result = _call_provider(xkiro, context, "chat")
         if result is not None:
             with _lock:
                 _metrics["fallback_successes"] += 1

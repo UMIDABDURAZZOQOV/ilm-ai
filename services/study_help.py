@@ -312,13 +312,15 @@ def respond(context, data, allow_generation=False):
             status = 'audience_unavailable'
         else:
             try:
-                generation = _provider.explain(context)
+                from services import ai_router
+                generation = ai_router.route_explain(context, fallback_provider=_provider)
+                if generation is None:
+                    raise RuntimeError('no_provider')
                 return dict(public_context, provider_status='generated', generation=generation,
                             attempt_id=data.attempt_id, question_key=data.question_key,
                             mode='generated_explanation', content_language='uz',
                             scope='current_reviewed_lesson', internet_enabled=False)
             except Exception:
-                # No provider exception/envelope/reasoning/credential is public.
                 status = 'unavailable'
         evidence = context['evidence']
     else:
