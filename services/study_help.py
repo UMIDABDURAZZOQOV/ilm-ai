@@ -327,7 +327,12 @@ def respond(context, data, allow_generation=False, user_id=None):
         evidence = context['evidence']
     else:
         evidence, status = select_evidence(context, data.message, data.language)
-    return dict(public_context, evidence=evidence, provider_status=status,
+    reply = dict(public_context, evidence=evidence, provider_status=status,
                 attempt_id=data.attempt_id, question_key=data.question_key,
                 mode='reviewed_evidence', content_language='uz',
                 scope='current_reviewed_lesson', internet_enabled=False)
+    if status == 'daily_limit':
+        # Normal reply shape with a friendly Uzbek message, never an HTTP error.
+        reply['message'] = ('Bugun AI yordamidan yetarlicha foydalandingiz. '
+                            'Javoblaringiz saqlanib turibdi — ertaga yana davom etamiz!')
+    return reply
