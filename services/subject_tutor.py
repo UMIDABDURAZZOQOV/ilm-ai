@@ -565,14 +565,10 @@ def respond(row, data, context):
         if provider is not None and context.get('external_ai_eligible') is not True:
             status = 'audience_unavailable'
         elif callable(getattr(provider, 'chat', None)):
-            try:
-                from services import ai_router
-                generation = ai_router.route_chat(context, fallback_provider=provider)
-                if generation is None:
-                    raise RuntimeError('no_provider')
+            from services import ai_router
+            generation = ai_router.route_chat(context, fallback_provider=provider)
+            if generation is not None:
                 status = generation['status']
-            except Exception:
-                pass
         reply = dict(mode='subject_chat', subject=data.subject, grade=data.grade,
                      conversation_id=data.conversation_id, request_id=data.request_id,
                      status=status, message=MESSAGES.get(status), generation=generation,
