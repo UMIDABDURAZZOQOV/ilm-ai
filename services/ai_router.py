@@ -191,7 +191,12 @@ def _get_xkiro_provider():
         provider.open_fallback_models = ()
         provider.model_overrides = {}
         provider.busy_retry_delay = 1.5
-        provider.explanation_url = XKIRO_BASE_URL
+        # XKIRO_BASE_URL may be given as the API root; the provider posts to
+        # explanation_url verbatim, so normalize to the chat endpoint.
+        base_url = XKIRO_BASE_URL.rstrip("/")
+        if not base_url.endswith("/chat/completions"):
+            base_url += "/chat/completions"
+        provider.explanation_url = base_url
         provider.read_timeout_seconds = XKIRO_TIMEOUT_SECONDS
         provider.request_options = dict(
             reasoning_effort="none",

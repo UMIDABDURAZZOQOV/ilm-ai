@@ -301,6 +301,19 @@ class TestXkiroProviderConfig:
         assert provider is not None
         assert provider.usage == "authorized_hosted_application"
 
+    def test_base_url_gets_chat_completions_suffix(self, monkeypatch):
+        monkeypatch.setattr(ai_router, "XKIRO_BASE_URL", "https://api.xkiro.com/v1/")
+        monkeypatch.setattr(ai_router, "XKIRO_API_KEY", "synthetic-test-key")
+        provider = ai_router._get_xkiro_provider()
+        assert provider.explanation_url == "https://api.xkiro.com/v1/chat/completions"
+
+    def test_full_endpoint_url_is_kept(self, monkeypatch):
+        url = "https://api.xkiro.com/v1/chat/completions"
+        monkeypatch.setattr(ai_router, "XKIRO_BASE_URL", url)
+        monkeypatch.setattr(ai_router, "XKIRO_API_KEY", "synthetic-test-key")
+        provider = ai_router._get_xkiro_provider()
+        assert provider.explanation_url == url
+
     def test_trial_gate_is_not_consulted(self, monkeypatch):
         provider = self._build(monkeypatch)
         assert provider is not None
