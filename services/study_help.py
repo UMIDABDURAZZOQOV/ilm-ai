@@ -297,7 +297,7 @@ def reviewed_fallback(context, data, status='unavailable'):
                 scope='current_reviewed_lesson', internet_enabled=False)
 
 
-def respond(context, data, allow_generation=False):
+def respond(context, data, allow_generation=False, user_id=None):
     if not context['source_refs'] or not context['evidence']:
         raise HTTPException(409, 'study_help_reviewed_evidence_missing')
     public_context = {k:v for k,v in context.items() if k != 'external_ai_eligible'}
@@ -312,14 +312,18 @@ def respond(context, data, allow_generation=False):
             status = 'audience_unavailable'
         else:
             from services import ai_router
-            generation = ai_router.route_explain(context, fallback_provider=_provider)
-            if generation is not None:
+            generation = ai_router.route_explain(context, fallback_provider=_provider,
+                                                 user_id=user_id)
+            if generation is ai_router.DAILY_LIMIT:
+                status = 'daily_limit'
+            elif generation is not None:
                 return dict(public_context, provider_status='generated', generation=generation,
                             attempt_id=data.attempt_id, question_key=data.question_key,
                             mode='generated_explanation', content_language='uz',
                             scope='current_reviewed_lesson', internet_enabled=False)
-            # No provider exception/envelope/reasoning/credential is public.
-            status = 'unavailable'
+            else:
+                # No provider exception/envelope/reasoning/credential is public.
+                status = 'unavailable'
         evidence = context['evidence']
     else:
         evidence, status = select_evidence(context, data.message, data.language)

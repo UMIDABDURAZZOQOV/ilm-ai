@@ -3,6 +3,7 @@
 This is separate from the legacy services.gemini OpenAI compatibility wrapper.
 No key pool, automatic billing activation, or production opt-in is implicit.
 """
+import os
 import re
 
 from services.nvidia_explanations import NvidiaExplanationProvider
@@ -67,7 +68,12 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
         if context.get('mode') == 'subject_chat':
             # Short conversational turns leave time for a bounded format repair.
             # Truncated output still fails closed; no deadline is extended.
-            return dict(self.request_options, max_tokens=1200)
+            # AI_CHAT_MAX_TOKENS caps the per-turn output budget (default 1200).
+            try:
+                chat_tokens = int(os.environ.get('AI_CHAT_MAX_TOKENS', '1200'))
+            except (TypeError, ValueError):
+                chat_tokens = 1200
+            return dict(self.request_options, max_tokens=max(256, chat_tokens))
         return super().generation_options(context)
 
     def slots_for(self, context):
