@@ -288,3 +288,27 @@ class TestCallProvider:
         p.provider_name = "test"
         p.explanation_model = "m"
         assert ai_router._call_provider(p, {}, "explain") is None
+
+
+class TestXkiroProviderConfig:
+    def _build(self, monkeypatch):
+        monkeypatch.setattr(ai_router, "XKIRO_BASE_URL", "https://xkiro.example/v1")
+        monkeypatch.setattr(ai_router, "XKIRO_API_KEY", "synthetic-test-key")
+        return ai_router._get_xkiro_provider()
+
+    def test_usage_is_authorized_hosted_application(self, monkeypatch):
+        provider = self._build(monkeypatch)
+        assert provider is not None
+        assert provider.usage == "authorized_hosted_application"
+
+    def test_trial_gate_is_not_consulted(self, monkeypatch):
+        provider = self._build(monkeypatch)
+        assert provider is not None
+        from services.study_help_provider import SelectorUnavailable
+        with patch("services.nvidia_study_help.trial_allowed",
+                   side_effect=AssertionError("trial gate must not run")):
+            # An empty context fails payload validation before any network
+            # call; reaching SelectorUnavailable proves the internal_evaluation
+            # trial_allowed() branch was skipped for this usage value.
+            with pytest.raises(SelectorUnavailable):
+                provider.explain({})

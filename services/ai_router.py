@@ -184,7 +184,7 @@ def _get_xkiro_provider():
         return None
     try:
         from services.gemini_explanations import GeminiExplanationProvider
-        provider = GeminiExplanationProvider(XKIRO_API_KEY, usage="internal_evaluation")
+        provider = GeminiExplanationProvider(XKIRO_API_KEY, usage="authorized_hosted_application")
         provider.provider_name = "xkiro"
         provider.explanation_model = XKIRO_MODEL
         provider.fallback_models = (XKIRO_MODEL,)
