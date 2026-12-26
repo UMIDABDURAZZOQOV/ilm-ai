@@ -130,7 +130,7 @@ class TestCacheStore:
         from sqlalchemy import create_engine
         from sqlalchemy.orm import sessionmaker
         from services import db as db_module
-        from services import models  # noqa: F401 - registers tables on Base
+        from services import ai_cache_models  # noqa: F401 - registers tables on Base
         from services.db import Base
         engine = create_engine(f"sqlite:///{tmp_path / 'cache.db'}")
         Base.metadata.create_all(engine)
@@ -148,7 +148,7 @@ class TestCacheStore:
         ai_cache.get(key)
         db = store()
         try:
-            from services.models import AIExplanationCache
+            from services.ai_cache_models import AIExplanationCache
             assert db.get(AIExplanationCache, key).hits == 2
         finally:
             db.close()

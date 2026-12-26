@@ -67,7 +67,7 @@ def get(key):
         return None
     try:
         from services.db import SessionLocal
-        from services.models import AIExplanationCache
+        from services.ai_cache_models import AIExplanationCache
         db = SessionLocal()
         try:
             row = db.get(AIExplanationCache, key)
@@ -89,7 +89,7 @@ def put(key, provider, model, raw):
         return False
     try:
         from services.db import SessionLocal
-        from services.models import AIExplanationCache
+        from services.ai_cache_models import AIExplanationCache
         db = SessionLocal()
         try:
             row = db.get(AIExplanationCache, key)
@@ -112,7 +112,7 @@ def delete(key):
         return
     try:
         from services.db import SessionLocal
-        from services.models import AIExplanationCache
+        from services.ai_cache_models import AIExplanationCache
         db = SessionLocal()
         try:
             row = db.get(AIExplanationCache, key)

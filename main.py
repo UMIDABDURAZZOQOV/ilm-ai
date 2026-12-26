@@ -15,10 +15,6 @@ from services.scheduler import start_scheduler, stop_scheduler
 from services import telegram_webhook
 
 init_monitoring()
-# HTTP client libraries log the full request URL (which can carry a query
-# token) at INFO/DEBUG. Only warnings and errors are kept.
-logging.getLogger("httpx").setLevel(logging.WARNING)
-logging.getLogger("httpcore").setLevel(logging.WARNING)
 from services.access_log_redaction import install_auth_access_redaction
 install_auth_access_redaction()
 
