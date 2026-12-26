@@ -170,6 +170,65 @@ class NvidiaExplanationProvider(EvidenceSelector):
         # One operator-authorized key. No cross-account quota rotation.
         super().__init__([key], self.explanation_model, **kwargs)
         self.usage = usage
+        # Aggregate counters only; prompt/response text never lands here.
+        self.token_usage = {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0}
+
+    def _cache_eligible(self, context):
+        # Only the non-personalized post-answer lesson explanation is shared.
+        # Chat history, certificates and essay marking stay per-request.
+        return (context.get("mode") is None and "essay" not in context
+                and isinstance(context.get("question"), str)
+                and bool(context["question"].strip()))
+
+    def _cache_read(self, context, body):
+        from services import ai_cache
+        if not self._cache_eligible(context):
+            return None
+        key = ai_cache.make_key(context, self.provider_name, self.explanation_model,
+                                getattr(context, "any_gemini_model", None) is True)
+        if key is None:
+            return None
+        row = ai_cache.get(key)
+        if row is None:
+            return None
+        try:
+            # A cached answer still passes the same grounding validator as a
+            # fresh provider response before it can reach a learner.
+            content = self.validate_content(row["raw"], context)
+        except SelectorUnavailable:
+            ai_cache.delete(key)
+            return None
+        return self._result_for(body, context, row["raw"], row["model"], content)
+
+    def _cache_write(self, context, raw, model):
+        from services import ai_cache
+        if not self._cache_eligible(context):
+            return
+        key = ai_cache.make_key(context, self.provider_name, self.explanation_model,
+                                getattr(context, "any_gemini_model", None) is True)
+        if key is not None:
+            ai_cache.put(key, self.provider_name, model, raw)
+
+    def _record_usage(self, envelope):
+        usage = envelope.get("usage") if isinstance(envelope, dict) else None
+        if not isinstance(usage, dict):
+            return
+        prompt = usage.get("prompt_tokens")
+        completion = usage.get("completion_tokens")
+        with self._lock:
+            self.token_usage["calls"] += 1
+            if isinstance(prompt, int) and not isinstance(prompt, bool):
+                self.token_usage["prompt_tokens"] += prompt
+            if isinstance(completion, int) and not isinstance(completion, bool):
+                self.token_usage["completion_tokens"] += completion
+
+    def _result_for(self, body, context, raw, model, content):
+        return {"provider": self.provider_name, "model": model,
+                "usage": self.usage,
+                "request_id": uuid4().hex, "http_status": 200,
+                "request_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
+                "response_sha256": hashlib.sha256(raw.encode("utf-8")).hexdigest(),
+                **self.content_fields(content, context)}
 
     def explain(self, context):
         if self.usage == 'internal_evaluation':
@@ -177,6 +236,9 @@ class NvidiaExplanationProvider(EvidenceSelector):
             if not trial_allowed():
                 raise SelectorUnavailable
         body = self.prepare_payload(context)
+        cached = self._cache_read(context, body)
+        if cached is not None:
+            return cached
         slots = self.slots_for(context)
         if not slots.acquire(blocking=False):
             raise SelectorUnavailable
@@ -370,12 +432,9 @@ class NvidiaExplanationProvider(EvidenceSelector):
                         payload['messages'][0]['content'] += instruction
                         continue
                     raise
-                return {"provider": self.provider_name, "model": model,
-                        "usage": self.usage,
-                        "request_id": uuid4().hex, "http_status": 200,
-                        "request_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
-                        "response_sha256": hashlib.sha256(message["content"].encode("utf-8")).hexdigest(),
-                        **self.content_fields(content, context)}
+                self._record_usage(envelope)
+                self._cache_write(context, message["content"], model)
+                return self._result_for(body, context, message["content"], model, content)
             except requests.Timeout:
                 logger.warning('study_help_provider_failure provider=%s stage=timeout', self.provider_name)
                 # A transient timeout can recover on the same key. Use only
