@@ -5,9 +5,6 @@ import time
 
 logger = logging.getLogger(__name__)
 
-logging.getLogger("httpx").setLevel(logging.WARNING)
-logging.getLogger("httpcore").setLevel(logging.WARNING)
-
 LLM_PRIMARY = (os.environ.get("LLM_PRIMARY") or "gemini").strip().lower()
 XKIRO_BASE_URL = os.environ.get("XKIRO_BASE_URL", "").strip() or None
 XKIRO_API_KEY = os.environ.get("XKIRO_API_KEY", "").strip() or None
@@ -101,6 +98,9 @@ def _get_xkiro_provider():
             stream=False,
             response_format={"type": "json_object"},
         )
+        # TODO(owner decision): minimum_age=1 and owner_accepted_mixed_audience
+        # mark this provider as usable for the mixed-age audience. Confirm the
+        # xKiro terms allow under-18 learners before enabling in production.
         provider.minimum_age = 1
         provider.owner_accepted_mixed_audience = True
         _xkiro_provider = provider
@@ -111,6 +111,11 @@ def _get_xkiro_provider():
 
 
 def _call_provider(provider, context, method_name="explain"):
+    """Call a provider's validated entry point; never leak prompt or key.
+
+    Only the exception class and an upstream HTTP status are logged. The
+    prompt, evidence, learner data and the API key never reach the log.
+    """
     if provider is None:
         return None
     try:
@@ -118,9 +123,17 @@ def _call_provider(provider, context, method_name="explain"):
         if method is None:
             return None
         result = method(context)
-        _log_provider(getattr(provider, "provider_name", "unknown"), getattr(provider, "explanation_model", "unknown"))
+        _log_provider(getattr(provider, "provider_name", "unknown"),
+                      getattr(provider, "explanation_model", "unknown"))
         return result
-    except Exception:
+    except Exception as exc:
+        status = getattr(exc, "status_code", None)
+        if status is None:
+            response = getattr(exc, "response", None)
+            status = getattr(response, "status_code", None)
+        logger.warning("ai_router_provider_failure provider=%s stage=%s status=%s",
+                       getattr(provider, "provider_name", "unknown"),
+                       type(exc).__name__, status if status is not None else "-")
         return None
 
 
