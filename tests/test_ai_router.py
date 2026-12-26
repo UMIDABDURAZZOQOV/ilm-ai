@@ -230,18 +230,40 @@ class TestRouteExplain:
         fb.explain.assert_not_called()
         assert ai_router.get_metrics()["fallback_successes"] == 1
 
-    def test_all_breakers_open_returns_none(self, monkeypatch):
+    def test_all_breakers_open_still_tries_chain_in_order(self, monkeypatch):
+        monkeypatch.setattr(ai_router, "LLM_CHAIN", "xkiro,gemini")
+        mock_result = {"text": "gemini"}
+        xk = MagicMock()
+        xk.provider_name = "xkiro"
+        xk.explain.return_value = None
+        fb = MagicMock()
+        fb.explain.return_value = mock_result
+        for name in ("xkiro", "gemini"):
+            for _ in range(ai_router.CB_FAILURE_THRESHOLD):
+                ai_router._breaker(name).failure()
+        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
+            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+        assert result == mock_result
+        xk.explain.assert_called_once()
+        fb.explain.assert_called_once()
+
+    def test_all_breakers_open_returns_none_when_all_fail(self, monkeypatch):
         monkeypatch.setattr(ai_router, "LLM_CHAIN", "xkiro,gemini")
         xk = MagicMock()
+        xk.provider_name = "xkiro"
+        xk.explain.return_value = None
         fb = MagicMock()
+        fb.explain.return_value = None
         for name in ("xkiro", "gemini"):
             for _ in range(ai_router.CB_FAILURE_THRESHOLD):
                 ai_router._breaker(name).failure()
         with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
             result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
         assert result is None
-        xk.explain.assert_not_called()
-        fb.explain.assert_not_called()
+        # All breakers open still probes the chain in order (see the sibling
+        # test); only genuinely failing providers yield the reviewed fallback.
+        xk.explain.assert_called_once()
+        fb.explain.assert_called_once()
         assert ai_router.get_metrics()["reviewed_fallbacks"] == 1
 
     def test_no_fallback_provider_returns_none(self):

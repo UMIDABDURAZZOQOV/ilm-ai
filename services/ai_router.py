@@ -255,9 +255,12 @@ def _route(context, method_name, fallback_provider, user_id=None):
     if daily_limit_exceeded(user_id):
         return DAILY_LIMIT
     names = _chain_names()
+    # If every breaker is open the chain is tried anyway, in order: a stale
+    # breaker must never turn a recoverable provider into a hard outage.
+    all_open = all(_breaker(name).is_open() for name in names)
     for index, name in enumerate(names):
         breaker = _breaker(name)
-        if breaker.is_open():
+        if breaker.is_open() and not all_open:
             continue
         provider = _provider_for(name, fallback_provider)
         _register_provider(provider, name)
