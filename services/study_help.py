@@ -3,6 +3,7 @@
 Provider credentials are explicit private server configuration, never environment
 fallbacks, mobile configuration, prompts, logs or public response fields.
 """
+import logging
 import threading
 import time
 
@@ -297,7 +298,25 @@ def reviewed_fallback(context, data, status='unavailable'):
                 scope='current_reviewed_lesson', internet_enabled=False)
 
 
+def _respond_log_reason(status):
+    """Closed reason code for the study_help status log line."""
+    if status == 'audience_unavailable':
+        return 'audience'
+    if status == 'daily_limit':
+        return 'daily_limit'
+    if status == 'unavailable':
+        return 'router_none'
+    return '-'
+
+
+def _log_respond(status, started):
+    logging.getLogger(__name__).info(
+        'study_help status=%s reason=%s ms=%d', status,
+        _respond_log_reason(status), int((time.monotonic() - started) * 1000))
+
+
 def respond(context, data, allow_generation=False, user_id=None):
+    started = time.monotonic()
     if not context['source_refs'] or not context['evidence']:
         raise HTTPException(409, 'study_help_reviewed_evidence_missing')
     public_context = {k:v for k,v in context.items() if k != 'external_ai_eligible'}
@@ -317,6 +336,7 @@ def respond(context, data, allow_generation=False, user_id=None):
             if generation is ai_router.DAILY_LIMIT:
                 status = 'daily_limit'
             elif generation is not None:
+                _log_respond('generated', started)
                 return dict(public_context, provider_status='generated', generation=generation,
                             attempt_id=data.attempt_id, question_key=data.question_key,
                             mode='generated_explanation', content_language='uz',
@@ -335,4 +355,5 @@ def respond(context, data, allow_generation=False, user_id=None):
         # Normal reply shape with a friendly Uzbek message, never an HTTP error.
         reply['message'] = ('Bugun AI yordamidan yetarlicha foydalandingiz. '
                             'Javoblaringiz saqlanib turibdi — ertaga yana davom etamiz!')
+    _log_respond(status, started)
     return reply

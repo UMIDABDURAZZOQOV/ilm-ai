@@ -237,9 +237,10 @@ def _call_provider(provider, context, method_name="explain"):
         if status is None:
             response = getattr(exc, "response", None)
             status = getattr(response, "status_code", None)
-        logger.warning("ai_router_provider_failure provider=%s stage=%s status=%s",
+        logger.warning("ai_router_provider_failure provider=%s stage=%s status=%s key#%s",
                        getattr(provider, "provider_name", "unknown"),
-                       type(exc).__name__, status if status is not None else "-")
+                       type(exc).__name__, status if status is not None else "-",
+                       getattr(exc, "key_index", "-"))
         return None
 
 

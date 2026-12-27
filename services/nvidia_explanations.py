@@ -22,6 +22,30 @@ from services.study_help_provider import EvidenceSelector, SelectorUnavailable, 
 logger = logging.getLogger(__name__)
 
 
+def _retry_after_header(value):
+    """Parse a Retry-After header (seconds or HTTP-date); junk means 60 s."""
+    from types import SimpleNamespace
+    return _retry_after(SimpleNamespace(
+        response=SimpleNamespace(headers={'retry-after': value})))
+
+
+def _unavailable_exc(key_number, orig=None, logged=False):
+    """SelectorUnavailable carrying only closed diagnostic attributes.
+
+    key_number is the 1-based credential index used in logs, never the key.
+    """
+    exc = SelectorUnavailable()
+    if key_number:
+        exc.key_index = key_number
+    if orig is not None:
+        reason = getattr(orig, 'validator_reason', None)
+        if reason is not None:
+            exc.validator_reason = reason
+    if logged:
+        exc.logged = True
+    return exc
+
+
 def _json(raw):
     def pairs(items):
         result = {}
@@ -173,6 +197,30 @@ class NvidiaExplanationProvider(EvidenceSelector):
         # Aggregate counters only; prompt/response text never lands here.
         self.token_usage = {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0}
 
+    # Per-request key hooks. Single-key providers keep the historical
+    # behavior: one key per transport attempt and provider-wide pauses.
+    def _key_attempt_limit(self):
+        return 1
+
+    def _request_key(self, tried):
+        return 0 if self._keys and 0 not in tried else None
+
+    def _key_http_result(self, index, status, retry):
+        with self._lock:
+            if status == 401:
+                self._disabled.add(index)
+            elif status in {402, 403}:
+                self._quota_exhausted = True
+            elif status == 429 or retry:
+                self._paused_until = max(self._paused_until, self._clock() + max(
+                    60, _retry_after_header(retry)))
+
+    def _key_rotate(self, index, status):
+        return False
+
+    def _key_success(self, index):
+        pass
+
     def _cache_eligible(self, context):
         # Only the non-personalized post-answer lesson explanation is shared.
         # Chat history, certificates and essay marking stay per-request.
@@ -254,12 +302,17 @@ class NvidiaExplanationProvider(EvidenceSelector):
                     probe = True
             try:
                 result = self._generate(body, context)
-            except Exception:
+            except Exception as orig:
                 with self._lock:
                     self._failures += 1
                     if self._failures >= 3:
                         self._circuit_until = self._clock() + 30
-                raise SelectorUnavailable from None
+                exc = SelectorUnavailable()
+                for attr in ('key_index', 'validator_reason'):
+                    value = getattr(orig, attr, None)
+                    if value is not None:
+                        setattr(exc, attr, value)
+                raise exc from None
             with self._lock:
                 self._failures = 0
                 self._circuit_until = 0.0
@@ -361,51 +414,104 @@ class NvidiaExplanationProvider(EvidenceSelector):
                 # Reserve a real second-attempt window rather than letting the
                 # first read consume almost the entire 16-second budget.
                 read_timeout = min(read_timeout, remaining / 2)
-            # Reserve the same key each time; local minute/day quota is shared
-            # across explain calls and retries, never an independent key pool.
+            # Reserve admission once per attempt; local minute/day quota is
+            # shared across explain calls and retries, never an independent
+            # key pool. Key choice and per-key cooldowns live in the hooks.
             self._reserve(set())
             stage = 'transport'
+            key_index = None
+            advance = False
             try:
-                with requests.Session() as session:
-                    session.trust_env = False
-                    with session.post(self.explanation_url, json=request,
-                                      headers={"Authorization": "Bearer " + self._keys[0]},
-                                      timeout=(connect_timeout, read_timeout),
-                                      allow_redirects=False, stream=True) as response:
-                        status = response.status_code
-                        if status != 200:
-                            logger.warning('study_help_provider_response provider=%s status=%d', self.provider_name, status)
-                            retry = response.headers.get("Retry-After") or response.headers.get("retry-after")
-                            if attempt == 0 and 500 <= status <= 599 and fallbacks:
-                                # A busy primary model ("high demand") is not
-                                # a provider-wide pause; try the fallback model.
-                                # Only retrying the same busy model needs a pause.
-                                fallback = True
-                                if fallbacks[0] == self.explanation_model:
-                                    time.sleep(max(0.0, min(self.busy_retry_delay,
-                                                            deadline - time.monotonic() - 6)))
-                                continue
-                            with self._lock:
-                                if status == 401:
-                                    self._disabled.add(0)
-                                elif status in {402, 403}:
-                                    self._quota_exhausted = True
-                                elif status == 429 or retry:
-                                    from types import SimpleNamespace
-                                    self._paused_until = max(self._paused_until, self._clock() + max(
-                                        60, _retry_after(SimpleNamespace(response=response))))
-                            if attempt == 0 and 500 <= status <= 599 and not retry:
-                                fallback = True
-                                continue
-                            raise SelectorUnavailable
-                        chunks, size = [], 0
-                        stage = 'response_body'
-                        for chunk in response.iter_content(chunk_size=4096):
-                            size += len(chunk)
-                            if size > 32768 or time.monotonic() > deadline:
-                                raise SelectorUnavailable
-                            chunks.append(chunk)
-                        envelope = _json(b"".join(chunks))
+                envelope = None
+                tried_keys = set()
+                while envelope is None and not advance:
+                    key_index = self._request_key(tried_keys)
+                    if (key_index is None
+                            or len(tried_keys) >= self._key_attempt_limit()):
+                        raise SelectorUnavailable
+                    tried_keys.add(key_index)
+                    try:
+                        with requests.Session() as session:
+                            session.trust_env = False
+                            with session.post(self.explanation_url, json=request,
+                                              headers={"Authorization": "Bearer " + self._keys[key_index]},
+                                              timeout=(connect_timeout, read_timeout),
+                                              allow_redirects=False, stream=True) as response:
+                                status = response.status_code
+                                if status != 200:
+                                    logger.warning('study_help_provider_response provider=%s status=%d key#%d',
+                                                   self.provider_name, status, key_index + 1)
+                                    retry = response.headers.get("Retry-After") or response.headers.get("retry-after")
+                                    rotates = self._key_rotate(key_index, status)
+                                    if (not rotates and attempt == 0
+                                            and 500 <= status <= 599 and fallbacks):
+                                        # A busy primary model ("high demand") is not
+                                        # a provider-wide pause; try the fallback model.
+                                        # Only retrying the same busy model needs a pause.
+                                        # This path records no pause, exactly as before.
+                                        fallback = True
+                                        if fallbacks[0] == self.explanation_model:
+                                            time.sleep(max(0.0, min(self.busy_retry_delay,
+                                                                    deadline - time.monotonic() - 6)))
+                                        advance = True
+                                        break
+                                    self._key_http_result(key_index, status, retry)
+                                    if (rotates
+                                            and len(tried_keys) < self._key_attempt_limit()
+                                            and time.monotonic() < deadline):
+                                        continue
+                                    if attempt == 0 and 500 <= status <= 599 and fallbacks:
+                                        fallback = True
+                                        if fallbacks[0] == self.explanation_model:
+                                            time.sleep(max(0.0, min(self.busy_retry_delay,
+                                                                    deadline - time.monotonic() - 6)))
+                                        advance = True
+                                        break
+                                    if attempt == 0 and 500 <= status <= 599 and not retry:
+                                        fallback = True
+                                        advance = True
+                                        break
+                                    raise SelectorUnavailable
+                                chunks, size = [], 0
+                                stage = 'response_body'
+                                for chunk in response.iter_content(chunk_size=4096):
+                                    size += len(chunk)
+                                    if size > 32768 or time.monotonic() > deadline:
+                                        raise SelectorUnavailable
+                                    chunks.append(chunk)
+                                envelope = _json(b"".join(chunks))
+                        self._key_success(key_index)
+                    except requests.Timeout:
+                        logger.warning('study_help_provider_failure provider=%s stage=timeout key#%d',
+                                       self.provider_name, key_index + 1)
+                        # A transient timeout may move to the next credential
+                        # without cooling it; only the key bound and the
+                        # remaining total budget apply.
+                        if (self._key_rotate(key_index, 'timeout')
+                                and len(tried_keys) < self._key_attempt_limit()
+                                and time.monotonic() < deadline):
+                            continue
+                        if attempt == 0 and deadline - time.monotonic() >= 3:
+                            fallback = True
+                            advance = True
+                            break
+                        raise _unavailable_exc(key_index + 1, logged=True) from None
+                    except requests.ConnectionError:
+                        logger.warning('study_help_provider_failure provider=%s stage=connection key#%d',
+                                       self.provider_name, key_index + 1)
+                        if (self._key_rotate(key_index, 'connection')
+                                and len(tried_keys) < self._key_attempt_limit()
+                                and time.monotonic() < deadline):
+                            continue
+                        if attempt == 0:
+                            fallback = True
+                            advance = True
+                            break
+                        raise _unavailable_exc(key_index + 1, logged=True) from None
+                if advance:
+                    continue
+                if envelope is None:
+                    raise SelectorUnavailable
                 stage = 'envelope'
                 if not isinstance(envelope, dict) or envelope.get("error") or (
                         not self.model_matches(envelope.get("model"), model)):
@@ -436,22 +542,32 @@ class NvidiaExplanationProvider(EvidenceSelector):
                 self._cache_write(context, message["content"], model)
                 return self._result_for(body, context, message["content"], model, content)
             except requests.Timeout:
-                logger.warning('study_help_provider_failure provider=%s stage=timeout', self.provider_name)
+                logger.warning('study_help_provider_failure provider=%s stage=timeout key#%d',
+                               self.provider_name,
+                               key_index + 1 if key_index is not None else 0)
                 # A transient timeout can recover on the same key. Use only
                 # the existing second attempt and remaining total budget.
                 if attempt == 0 and deadline - time.monotonic() >= 3:
                     fallback = True
                     continue
-                raise SelectorUnavailable from None
+                raise _unavailable_exc(key_index + 1 if key_index is not None else None) from None
             except requests.ConnectionError:
-                logger.warning('study_help_provider_failure provider=%s stage=connection', self.provider_name)
+                logger.warning('study_help_provider_failure provider=%s stage=connection key#%d',
+                               self.provider_name,
+                               key_index + 1 if key_index is not None else 0)
                 if attempt == 0:
                     fallback = True
                     continue
-                raise SelectorUnavailable from None
-            except Exception:
+                raise _unavailable_exc(key_index + 1 if key_index is not None else None) from None
+            except Exception as orig:
                 # Never log exception text, headers, URLs, prompts, learner
                 # identifiers or provider bodies; only closed stage constants.
-                logger.warning('study_help_provider_failure provider=%s stage=%s', self.provider_name, stage)
-                raise SelectorUnavailable from None
+                if not getattr(orig, 'logged', False):
+                    logger.warning('study_help_provider_failure provider=%s stage=%s key#%d',
+                                   self.provider_name, stage,
+                                   getattr(orig, 'key_index', None)
+                                   or (key_index + 1 if key_index is not None else 0))
+                number = (getattr(orig, 'key_index', None)
+                          or (key_index + 1 if key_index is not None else None))
+                raise _unavailable_exc(number, orig) from None
         raise SelectorUnavailable
