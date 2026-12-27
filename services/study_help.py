@@ -297,7 +297,7 @@ def reviewed_fallback(context, data, status='unavailable'):
                 scope='current_reviewed_lesson', internet_enabled=False)
 
 
-def respond(context, data, allow_generation=False):
+def respond(context, data, allow_generation=False, user_id=None):
     if not context['source_refs'] or not context['evidence']:
         raise HTTPException(409, 'study_help_reviewed_evidence_missing')
     public_context = {k:v for k,v in context.items() if k != 'external_ai_eligible'}
@@ -311,19 +311,28 @@ def respond(context, data, allow_generation=False):
         elif context.get('external_ai_eligible') is not True:
             status = 'audience_unavailable'
         else:
-            try:
-                generation = _provider.explain(context)
+            from services import ai_router
+            generation = ai_router.route_explain(context, fallback_provider=_provider,
+                                                 user_id=user_id)
+            if generation is ai_router.DAILY_LIMIT:
+                status = 'daily_limit'
+            elif generation is not None:
                 return dict(public_context, provider_status='generated', generation=generation,
                             attempt_id=data.attempt_id, question_key=data.question_key,
                             mode='generated_explanation', content_language='uz',
                             scope='current_reviewed_lesson', internet_enabled=False)
-            except Exception:
+            else:
                 # No provider exception/envelope/reasoning/credential is public.
                 status = 'unavailable'
         evidence = context['evidence']
     else:
         evidence, status = select_evidence(context, data.message, data.language)
-    return dict(public_context, evidence=evidence, provider_status=status,
+    reply = dict(public_context, evidence=evidence, provider_status=status,
                 attempt_id=data.attempt_id, question_key=data.question_key,
                 mode='reviewed_evidence', content_language='uz',
                 scope='current_reviewed_lesson', internet_enabled=False)
+    if status == 'daily_limit':
+        # Normal reply shape with a friendly Uzbek message, never an HTTP error.
+        reply['message'] = ('Bugun AI yordamidan yetarlicha foydalandingiz. '
+                            'Javoblaringiz saqlanib turibdi — ertaga yana davom etamiz!')
+    return reply

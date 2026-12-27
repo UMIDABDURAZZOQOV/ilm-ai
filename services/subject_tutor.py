@@ -10,6 +10,7 @@ import hashlib
 from functools import lru_cache
 import math
 import logging
+import os
 import re
 import threading
 import time
@@ -373,10 +374,20 @@ def quote_options(evidence):
 def provider_payload(context):
     if context.get('external_ai_eligible') is not True:
         raise SelectorUnavailable
+    # AI_CHAT_HISTORY_LIMIT bounds how many stored turns are sent upstream
+    # (default 6, the previous fixed window). Retrieval still sees the same
+    # bounded history; only the provider payload shrinks when lowered.
+    try:
+        history_limit = int(os.environ.get('AI_CHAT_HISTORY_LIMIT', '6'))
+    except (TypeError, ValueError):
+        history_limit = 6
+    history = context.get('history') or []
+    if history_limit > 0:
+        history = history[-history_limit:]
     payload = dict(subject=context['subject'], grade=context['grade'],
                    message=sanitized(context['message']),
                    history=[dict(role=turn['role'], text=sanitized(turn['text']))
-                            for turn in context['history']])
+                            for turn in history])
     if context.get('checked_question'):
         payload['checked_question'] = context['checked_question']
     payload['evidence'] = [dict({k:e[k] for k in ('id','text','title')},
@@ -555,6 +566,7 @@ MESSAGES = {
     'clarify': 'Qaysi tushuncha yoki qadam tushunarsiz bo‘ldi? Bir oz aniqroq yozing, birga ko‘rib chiqamiz.',
     'unavailable': 'Hozir AI javobini olishning iloji bo‘lmadi. Savolingiz saqlanib turibdi — qayta urinishingiz mumkin.',
     'audience_unavailable': 'Bu akkaunt uchun AI suhbat hozircha yoqilmagan. Darsdagi tekshirilgan tushuntirishlardan foydalanishingiz mumkin.',
+    'daily_limit': 'Bugun AI yordamidan yetarlicha foydalandingiz. Javoblaringiz saqlanib turibdi — ertaga yana davom etamiz!',
 }
 
 
@@ -565,18 +577,20 @@ def respond(row, data, context):
         if provider is not None and context.get('external_ai_eligible') is not True:
             status = 'audience_unavailable'
         elif callable(getattr(provider, 'chat', None)):
-            try:
-                generation = provider.chat(context)
+            from services import ai_router
+            generation = ai_router.route_chat(context, fallback_provider=provider,
+                                              user_id=row.owner)
+            if generation is ai_router.DAILY_LIMIT:
+                status = 'daily_limit'
+            elif generation is not None:
                 status = generation['status']
-            except Exception:
-                pass  # Never log raw questions, credentials or provider bodies.
         reply = dict(mode='subject_chat', subject=data.subject, grade=data.grade,
                      conversation_id=data.conversation_id, request_id=data.request_id,
                      status=status, message=MESSAGES.get(status), generation=generation,
-                     paragraphs=generation['paragraphs'] if generation else [],
+                     paragraphs=generation['paragraphs'] if isinstance(generation, dict) else [],
                      evidence=context['evidence'] if status=='answered' else [])
         with _lock:
-            if status not in {'unavailable','audience_unavailable'}:
+            if status not in {'unavailable','audience_unavailable','daily_limit'}:
                 text = '\n\n'.join(p['text'] for p in reply['paragraphs']) or reply['message']
                 row.history = (row.history + [dict(role='user',text=context['message']),
                                               dict(role='assistant',text=sanitized(text))])[-6:]
