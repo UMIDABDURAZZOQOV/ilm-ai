@@ -234,12 +234,12 @@ def create_router(prefix, db_dependency):
             try:
                 with anyio.fail_after(EXPLANATION_RESPONSE_DEADLINE_SECONDS):
                     reply = await anyio.to_thread.run_sync(
-                        partial(help_service.respond, context, data, True),
+                        partial(help_service.respond, context, data, True, uid),
                         abandon_on_cancel=True)
                 return reportable(reply, uid, request.headers.get('x-ilm-ai-report'))
             except TimeoutError:
                 return help_service.reviewed_fallback(context, data)
-        return await run_in_threadpool(help_service.respond, context, data)
+        return await run_in_threadpool(help_service.respond, context, data, False, uid)
 
 
     @router.get('/skills/subjects')
