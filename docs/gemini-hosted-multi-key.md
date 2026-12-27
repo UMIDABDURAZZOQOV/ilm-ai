@@ -39,5 +39,5 @@ Hosted Gemini provayderi endi `api_keys` ro'yxatini qo'llab-quvvatlaydi
 ## Eslatmalar
 
 - Kalitlarni hech qachon repoga, chatga, logga yozmang.
-- `xKiro` env zanjiri (`LLM_CHAIN`) alohida; bu config faqat hosted
+- `LLM_CHAIN`/`LLM_PRIMARY` env zanjiri alohida; bu config faqat hosted
   Gemini/OpenAI-compatible reviewed provider yo'lini boshqaradi.

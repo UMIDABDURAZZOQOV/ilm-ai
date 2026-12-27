@@ -43,7 +43,7 @@ class TestMakeKey:
         key = ai_cache.make_key(context(), "gemini", "model-a")
         assert key == ai_cache.make_key(context(), "gemini", "model-a")
         assert key != ai_cache.make_key(context(question="Boshqa savol"), "gemini", "model-a")
-        assert key != ai_cache.make_key(context(), "xkiro", "model-a")
+        assert key != ai_cache.make_key(context(), "secondary", "model-a")
         assert key != ai_cache.make_key(context(), "gemini", "model-b")
         changed = context()
         changed["evidence"] = [dict(id="e1", kind="cards", text="O'zgargan dalil.")]

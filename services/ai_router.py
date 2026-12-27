@@ -7,13 +7,9 @@ from datetime import datetime, timezone
 logger = logging.getLogger(__name__)
 
 LLM_PRIMARY = (os.environ.get("LLM_PRIMARY") or "gemini").strip().lower()
-# Ordered provider chain, e.g. LLM_CHAIN="xkiro,gemini". Empty means derive a
-# two-entry chain from LLM_PRIMARY so existing deployments keep their behavior.
+# Ordered provider chain, e.g. LLM_CHAIN="gemini,openai". Empty means the
+# single hosted reviewed provider; unknown names are skipped with a warning.
 LLM_CHAIN = (os.environ.get("LLM_CHAIN") or "").strip()
-XKIRO_BASE_URL = os.environ.get("XKIRO_BASE_URL", "").strip() or None
-XKIRO_API_KEY = os.environ.get("XKIRO_API_KEY", "").strip() or None
-XKIRO_MODEL = os.environ.get("XKIRO_MODEL", "").strip() or "qwen3.8-max"
-XKIRO_TIMEOUT_SECONDS = int(os.environ.get("XKIRO_TIMEOUT_SECONDS", "12"))
 
 CB_FAILURE_THRESHOLD = 3
 CB_COOLDOWN_SECONDS = 600
@@ -32,15 +28,17 @@ _metrics = {
     "provider_errors": {},
 }
 
-_xkiro_provider = None
-_xkiro_init_attempted = False
-
 # Per-provider circuit breakers and the provider objects seen at call time
 # (used only for aggregate token counters; never logged with content).
 _breakers = {}
 _providers = {}
 # user_id -> [utc day, generation count]
 _daily_usage = {}
+
+# Chain entries that resolve to a real provider today. Unknown names are
+# skipped with a one-time warning so a stale env var never breaks startup.
+_KNOWN_PROVIDERS = frozenset({"gemini"})
+_warned_unknown = set()
 
 
 def _env_int(name, default):
@@ -112,33 +110,6 @@ def _breaker(name):
     return _breakers.setdefault(name, _ProviderBreaker())
 
 
-def _chain_names():
-    names = [n.strip().lower() for n in LLM_CHAIN.split(",") if n.strip()]
-    if not names:
-        primary = LLM_PRIMARY if LLM_PRIMARY in ("xkiro", "gemini") else "gemini"
-        names = [primary, "xkiro" if primary == "gemini" else "gemini"]
-    seen = []
-    for name in names:
-        if name not in seen:
-            seen.append(name)
-    return seen
-
-
-def _provider_for(name, fallback_provider):
-    """Resolve a chain entry to a provider object.
-
-    'gemini' is the hosted reviewed provider passed in by the caller (it may
-    be the Gemini, OpenAI or another reviewed adapter). 'xkiro' is the
-    OpenAI-compatible secondary built from XKIRO_* env vars. Adding a third
-    provider later means one factory branch here plus its env config.
-    """
-    if name == "xkiro":
-        return _get_xkiro_provider()
-    if name == "gemini":
-        return fallback_provider
-    return None
-
-
 def get_metrics():
     with _lock:
         metrics = dict(_metrics)
@@ -155,7 +126,6 @@ def get_metrics():
 
 
 def reset_state():
-    global _xkiro_provider, _xkiro_init_attempted
     with _lock:
         for key in _metrics:
             if key == "provider_errors":
@@ -165,55 +135,49 @@ def reset_state():
         _breakers.clear()
         _providers.clear()
         _daily_usage.clear()
-        _xkiro_provider = None
-        _xkiro_init_attempted = False
+        _warned_unknown.clear()
 
 
 def _log_provider(provider_name, model):
     logger.info("ai_router provider=%s model=%s", provider_name, model)
 
 
-def _get_xkiro_provider():
-    global _xkiro_provider, _xkiro_init_attempted
-    if _xkiro_provider is not None:
-        return _xkiro_provider
-    if _xkiro_init_attempted:
-        return None
-    _xkiro_init_attempted = True
-    if not XKIRO_BASE_URL or not XKIRO_API_KEY:
-        return None
-    try:
-        from services.gemini_explanations import GeminiExplanationProvider
-        provider = GeminiExplanationProvider(XKIRO_API_KEY, usage="authorized_hosted_application")
-        provider.provider_name = "xkiro"
-        provider.explanation_model = XKIRO_MODEL
-        provider.fallback_models = (XKIRO_MODEL,)
-        provider.open_fallback_models = ()
-        provider.model_overrides = {}
-        provider.busy_retry_delay = 1.5
-        # XKIRO_BASE_URL may be given as the API root; the provider posts to
-        # explanation_url verbatim, so normalize to the chat endpoint.
-        base_url = XKIRO_BASE_URL.rstrip("/")
-        if not base_url.endswith("/chat/completions"):
-            base_url += "/chat/completions"
-        provider.explanation_url = base_url
-        provider.read_timeout_seconds = XKIRO_TIMEOUT_SECONDS
-        provider.request_options = dict(
-            reasoning_effort="none",
-            max_tokens=2000,
-            stream=False,
-            response_format={"type": "json_object"},
-        )
-        # TODO(owner decision): minimum_age=1 and owner_accepted_mixed_audience
-        # mark this provider as usable for the mixed-age audience. Confirm the
-        # xKiro terms allow under-18 learners before enabling in production.
-        provider.minimum_age = 1
-        provider.owner_accepted_mixed_audience = True
-        _xkiro_provider = provider
-        return provider
-    except Exception:
-        logger.debug("xkiro provider init failed")
-        return None
+def _warn_unknown_provider(name):
+    with _lock:
+        if name not in _warned_unknown:
+            _warned_unknown.add(name)
+            logger.warning("ai_router_unknown_provider name=%s", name)
+
+
+def _chain_names():
+    names = [n.strip().lower() for n in LLM_CHAIN.split(",") if n.strip()]
+    if not names:
+        if LLM_PRIMARY in _KNOWN_PROVIDERS:
+            names = [LLM_PRIMARY]
+        else:
+            _warn_unknown_provider(LLM_PRIMARY)
+            names = ["gemini"]
+    seen = []
+    for name in names:
+        if name not in _KNOWN_PROVIDERS:
+            _warn_unknown_provider(name)
+            continue
+        if name not in seen:
+            seen.append(name)
+    return seen or ["gemini"]
+
+
+def _provider_for(name, fallback_provider):
+    """Resolve a chain entry to a provider object.
+
+    'gemini' is the hosted reviewed provider passed in by the caller (it may
+    be the Gemini, OpenAI or another reviewed adapter). Unknown chain names
+    are filtered by _chain_names; a future provider adds one factory branch
+    here plus its own env config.
+    """
+    if name == "gemini":
+        return fallback_provider
+    return None
 
 
 def _call_provider(provider, context, method_name="explain"):

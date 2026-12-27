@@ -1,5 +1,6 @@
+import logging
 import time
-from unittest.mock import patch, MagicMock
+from unittest.mock import MagicMock
 
 import pytest
 
@@ -15,9 +16,20 @@ def _clean_router_state(monkeypatch):
     ai_router.reset_state()
 
 
+def _chain(monkeypatch, *providers):
+    """Register synthetic providers under generic chain names."""
+    names = [f"p{i}" for i in range(len(providers))]
+    monkeypatch.setattr(ai_router, "LLM_CHAIN", ",".join(names))
+    monkeypatch.setattr(ai_router, "_KNOWN_PROVIDERS", frozenset(names))
+    table = dict(zip(names, providers))
+    monkeypatch.setattr(ai_router, "_provider_for",
+                        lambda name, fallback: table.get(name))
+    return names
+
+
 class TestProviderBreakers:
     def test_each_provider_has_own_breaker(self):
-        x = ai_router._breaker("xkiro")
+        x = ai_router._breaker("secondary")
         g = ai_router._breaker("gemini")
         assert x is not g
         for _ in range(ai_router.CB_FAILURE_THRESHOLD):
@@ -72,21 +84,28 @@ class TestMetrics:
 
 
 class TestChainOrder:
-    def test_default_chain_follows_llm_primary(self):
-        assert ai_router._chain_names() == ["gemini", "xkiro"]
+    def test_default_chain_is_gemini_only(self):
+        assert ai_router._chain_names() == ["gemini"]
 
-    def test_llm_primary_xkiro_orders_xkiro_first(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_PRIMARY", "xkiro")
-        assert ai_router._chain_names() == ["xkiro", "gemini"]
+    def test_unknown_primary_falls_back_to_gemini_with_warning(self, monkeypatch, caplog):
+        monkeypatch.setattr(ai_router, "LLM_PRIMARY", "retired-provider")
+        with caplog.at_level(logging.WARNING):
+            assert ai_router._chain_names() == ["gemini"]
+        assert "ai_router_unknown_provider" in caplog.text
 
-    def test_explicit_chain_wins_over_primary(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_CHAIN", "xkiro,gemini")
-        monkeypatch.setattr(ai_router, "LLM_PRIMARY", "gemini")
-        assert ai_router._chain_names() == ["xkiro", "gemini"]
+    def test_explicit_chain_dedupes_known_entries(self, monkeypatch):
+        monkeypatch.setattr(ai_router, "LLM_CHAIN", "gemini,gemini")
+        assert ai_router._chain_names() == ["gemini"]
 
-    def test_chain_dedupes_and_keeps_unknown_entries(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_CHAIN", "xkiro, xkiro, openrouter,gemini")
-        assert ai_router._chain_names() == ["xkiro", "openrouter", "gemini"]
+    def test_unknown_chain_entries_skipped_with_warning(self, monkeypatch, caplog):
+        monkeypatch.setattr(ai_router, "LLM_CHAIN", "retired,gemini,also-retired")
+        with caplog.at_level(logging.WARNING):
+            assert ai_router._chain_names() == ["gemini"]
+        assert caplog.text.count("ai_router_unknown_provider") == 2
+
+    def test_all_unknown_chain_still_returns_gemini(self, monkeypatch):
+        monkeypatch.setattr(ai_router, "LLM_CHAIN", "retired")
+        assert ai_router._chain_names() == ["gemini"]
 
 
 class TestDailyLimit:
@@ -147,123 +166,126 @@ class TestRouteExplain:
         fb.explain.assert_called_once()
         assert ai_router.get_metrics()["primary_successes"] == 1
 
-    def test_gemini_primary_fails_xkiro_fallback(self):
-        mock_result = {"text": "xkiro izoh"}
-        fb = MagicMock()
-        fb.explain.return_value = None
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.explain.return_value = mock_result
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "kimyo"}, fallback_provider=fb)
+    def test_primary_fails_secondary_fallback(self, monkeypatch):
+        mock_result = {"text": "secondary izoh"}
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = None
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = mock_result
+        _chain(monkeypatch, p0, p1)
+        result = ai_router.route_explain({"subject": "kimyo"}, fallback_provider=None)
         assert result == mock_result
         assert ai_router.get_metrics()["fallback_successes"] == 1
 
-    def test_xkiro_primary_succeeds(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_PRIMARY", "xkiro")
-        mock_result = {"text": "xkiro izoh"}
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.explain.return_value = mock_result
-        fb = MagicMock()
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+    def test_secondary_primary_succeeds(self, monkeypatch):
+        mock_result = {"text": "primary izoh"}
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = mock_result
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = {"text": "never"}
+        _chain(monkeypatch, p0, p1)
+        result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=None)
         assert result == mock_result
-        xk.explain.assert_called_once()
-        fb.explain.assert_not_called()
+        p0.explain.assert_called_once()
+        p1.explain.assert_not_called()
         assert ai_router.get_metrics()["primary_successes"] == 1
 
-    def test_xkiro_fails_gemini_fallback(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_PRIMARY", "xkiro")
-        mock_result = {"text": "gemini izoh"}
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.explain.return_value = None
-        fb = MagicMock()
-        fb.explain.return_value = mock_result
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+    def test_primary_fails_secondary_succeeds_metrics(self, monkeypatch):
+        mock_result = {"text": "secondary izoh"}
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = None
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = mock_result
+        _chain(monkeypatch, p0, p1)
+        result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=None)
         assert result == mock_result
-        fb.explain.assert_called_once()
+        p1.explain.assert_called_once()
         assert ai_router.get_metrics()["fallback_successes"] == 1
         assert ai_router.get_metrics()["primary_errors"] == 1
 
     def test_both_fail_returns_none(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_PRIMARY", "xkiro")
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.explain.return_value = None
-        fb = MagicMock()
-        fb.explain.return_value = None
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = None
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = None
+        _chain(monkeypatch, p0, p1)
+        result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=None)
         assert result is None
         assert ai_router.get_metrics()["reviewed_fallbacks"] == 1
 
     def test_open_breaker_skips_provider(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_CHAIN", "xkiro,gemini")
-        mock_result = {"text": "gemini"}
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        fb = MagicMock()
-        fb.explain.return_value = mock_result
+        mock_result = {"text": "secondary"}
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = {"text": "never"}
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = mock_result
+        _chain(monkeypatch, p0, p1)
         for _ in range(ai_router.CB_FAILURE_THRESHOLD):
-            ai_router._breaker("xkiro").failure()
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+            ai_router._breaker("p0").failure()
+        result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=None)
         assert result == mock_result
-        xk.explain.assert_not_called()
+        p0.explain.assert_not_called()
 
-    def test_gemini_breaker_does_not_block_xkiro(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_CHAIN", "gemini,xkiro")
-        mock_result = {"text": "xkiro izoh"}
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.explain.return_value = mock_result
-        fb = MagicMock()
-        fb.explain.return_value = None
+    def test_secondary_breaker_does_not_block_primary(self, monkeypatch):
+        mock_result = {"text": "primary izoh"}
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = mock_result
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = None
+        _chain(monkeypatch, p0, p1)
         for _ in range(ai_router.CB_FAILURE_THRESHOLD):
-            ai_router._breaker("gemini").failure()
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+            ai_router._breaker("p1").failure()
+        result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=None)
         assert result == mock_result
-        fb.explain.assert_not_called()
-        assert ai_router.get_metrics()["fallback_successes"] == 1
+        p1.explain.assert_not_called()
+        assert ai_router.get_metrics()["primary_successes"] == 1
 
     def test_all_breakers_open_still_tries_chain_in_order(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_CHAIN", "xkiro,gemini")
-        mock_result = {"text": "gemini"}
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.explain.return_value = None
-        fb = MagicMock()
-        fb.explain.return_value = mock_result
-        for name in ("xkiro", "gemini"):
+        mock_result = {"text": "secondary"}
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = None
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = mock_result
+        _chain(monkeypatch, p0, p1)
+        for name in ("p0", "p1"):
             for _ in range(ai_router.CB_FAILURE_THRESHOLD):
                 ai_router._breaker(name).failure()
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+        result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=None)
         assert result == mock_result
-        xk.explain.assert_called_once()
-        fb.explain.assert_called_once()
+        p0.explain.assert_called_once()
+        p1.explain.assert_called_once()
 
     def test_all_breakers_open_returns_none_when_all_fail(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_CHAIN", "xkiro,gemini")
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.explain.return_value = None
-        fb = MagicMock()
-        fb.explain.return_value = None
-        for name in ("xkiro", "gemini"):
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.explain.return_value = None
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.explain.return_value = None
+        _chain(monkeypatch, p0, p1)
+        for name in ("p0", "p1"):
             for _ in range(ai_router.CB_FAILURE_THRESHOLD):
                 ai_router._breaker(name).failure()
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=fb)
+        result = ai_router.route_explain({"subject": "fizika"}, fallback_provider=None)
         assert result is None
         # All breakers open still probes the chain in order (see the sibling
         # test); only genuinely failing providers yield the reviewed fallback.
-        xk.explain.assert_called_once()
-        fb.explain.assert_called_once()
+        p0.explain.assert_called_once()
+        p1.explain.assert_called_once()
         assert ai_router.get_metrics()["reviewed_fallbacks"] == 1
 
     def test_no_fallback_provider_returns_none(self):
@@ -282,16 +304,16 @@ class TestRouteChat:
         fb.chat.assert_called_once()
         assert ai_router.get_metrics()["primary_successes"] == 1
 
-    def test_xkiro_primary_chat_with_fallback(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "LLM_PRIMARY", "xkiro")
+    def test_secondary_fallback_chat(self, monkeypatch):
         mock_result = {"status": "answered", "paragraphs": []}
-        xk = MagicMock()
-        xk.provider_name = "xkiro"
-        xk.chat.return_value = None
-        fb = MagicMock()
-        fb.chat.return_value = mock_result
-        with patch.object(ai_router, "_get_xkiro_provider", return_value=xk):
-            result = ai_router.route_chat({"subject": "kimyo"}, fallback_provider=fb)
+        p0 = MagicMock()
+        p0.provider_name = "p0"
+        p0.chat.return_value = None
+        p1 = MagicMock()
+        p1.provider_name = "p1"
+        p1.chat.return_value = mock_result
+        _chain(monkeypatch, p0, p1)
+        result = ai_router.route_chat({"subject": "kimyo"}, fallback_provider=None)
         assert result == mock_result
         assert ai_router.get_metrics()["fallback_successes"] == 1
 
@@ -310,40 +332,3 @@ class TestCallProvider:
         p.provider_name = "test"
         p.explanation_model = "m"
         assert ai_router._call_provider(p, {}, "explain") is None
-
-
-class TestXkiroProviderConfig:
-    def _build(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "XKIRO_BASE_URL", "https://xkiro.example/v1")
-        monkeypatch.setattr(ai_router, "XKIRO_API_KEY", "synthetic-test-key")
-        return ai_router._get_xkiro_provider()
-
-    def test_usage_is_authorized_hosted_application(self, monkeypatch):
-        provider = self._build(monkeypatch)
-        assert provider is not None
-        assert provider.usage == "authorized_hosted_application"
-
-    def test_base_url_gets_chat_completions_suffix(self, monkeypatch):
-        monkeypatch.setattr(ai_router, "XKIRO_BASE_URL", "https://api.xkiro.com/v1/")
-        monkeypatch.setattr(ai_router, "XKIRO_API_KEY", "synthetic-test-key")
-        provider = ai_router._get_xkiro_provider()
-        assert provider.explanation_url == "https://api.xkiro.com/v1/chat/completions"
-
-    def test_full_endpoint_url_is_kept(self, monkeypatch):
-        url = "https://api.xkiro.com/v1/chat/completions"
-        monkeypatch.setattr(ai_router, "XKIRO_BASE_URL", url)
-        monkeypatch.setattr(ai_router, "XKIRO_API_KEY", "synthetic-test-key")
-        provider = ai_router._get_xkiro_provider()
-        assert provider.explanation_url == url
-
-    def test_trial_gate_is_not_consulted(self, monkeypatch):
-        provider = self._build(monkeypatch)
-        assert provider is not None
-        from services.study_help_provider import SelectorUnavailable
-        with patch("services.nvidia_study_help.trial_allowed",
-                   side_effect=AssertionError("trial gate must not run")):
-            # An empty context fails payload validation before any network
-            # call; reaching SelectorUnavailable proves the internal_evaluation
-            # trial_allowed() branch was skipped for this usage value.
-            with pytest.raises(SelectorUnavailable):
-                provider.explain({})

@@ -304,6 +304,42 @@ def load_dotenv_key(path):
     return values
 
 
+def _openai_compatible_provider(name):
+    """Evaluation-only OpenAI-compatible provider built from env vars.
+
+    This mirrors the retired ai_router factory so the benchmark can still
+    compare a candidate endpoint against the hosted reviewed provider. It is
+    never imported by production code.
+    """
+    prefix = name.upper()
+    base_url = os.environ.get(f"{prefix}_BASE_URL", "").strip()
+    api_key = os.environ.get(f"{prefix}_API_KEY", "").strip()
+    if not base_url or not api_key:
+        return None
+    from services.gemini_explanations import GeminiExplanationProvider
+    provider = GeminiExplanationProvider(api_key, usage="authorized_hosted_application")
+    provider.provider_name = name
+    provider.explanation_model = os.environ.get(f"{prefix}_MODEL", "").strip() or "qwen3.8-max"
+    provider.fallback_models = (provider.explanation_model,)
+    provider.open_fallback_models = ()
+    provider.model_overrides = {}
+    provider.busy_retry_delay = 1.5
+    url = base_url.rstrip("/")
+    if not url.endswith("/chat/completions"):
+        url += "/chat/completions"
+    provider.explanation_url = url
+    try:
+        provider.read_timeout_seconds = int(os.environ.get(f"{prefix}_TIMEOUT_SECONDS", "12"))
+    except (TypeError, ValueError):
+        pass
+    provider.request_options = dict(
+        reasoning_effort="none", max_tokens=2000, stream=False,
+        response_format={"type": "json_object"})
+    provider.minimum_age = 1
+    provider.owner_accepted_mixed_audience = True
+    return provider
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--xkiro-env", required=True)
@@ -336,8 +372,7 @@ def main():
     records = []
     aborted = False
 
-    from services import ai_router
-    xkiro = ai_router._get_xkiro_provider()
+    xkiro = _openai_compatible_provider("xkiro")
     if xkiro is None:
         sys.exit("xKiro provider failed to initialize")
     recs, aborted = run_provider("xkiro", xkiro, jobs, http_log)
