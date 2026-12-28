@@ -6,7 +6,9 @@ No key pool, automatic billing activation, or production opt-in is implicit.
 import os
 import re
 
-from services.nvidia_explanations import NvidiaExplanationProvider
+from services.nvidia_explanations import (
+    NvidiaExplanationProvider, _retry_after_header,
+)
 
 
 GEMINI_MODEL = 'gemini-3.1-flash-lite'
@@ -32,6 +34,97 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
     # with finish_reason=length; "none" disables thinking for this model.
     open_fallback_models = ('gemini-2.5-flash',)
     model_overrides = {'gemini-2.5-flash': {'reasoning_effort': 'none'}}
+
+    def __init__(self, keys, *, usage='authorized_hosted_application', **kwargs):
+        # One string keeps the historical single-key behavior; a list is an
+        # operator-reviewed credential pool rotated inside each request.
+        if isinstance(keys, str):
+            keys = [keys]
+        keys = list(keys)
+        if not keys or not all(isinstance(k, str) and k for k in keys):
+            raise ValueError('at least one api key is required')
+        super().__init__(keys[0], usage=usage, **kwargs)
+        self._keys = tuple(keys)
+        # Per-process key state; a restart simply starts every key healthy.
+        self._key_states = [{'disabled': False, 'cooldown_until': 0.0}
+                            for _ in keys]
+        self._key_cursor = 0
+
+    # Multi-key rotation. Per-key cooldowns replace the provider-wide pause:
+    # one exhausted credential must not bench the whole pool, and a single
+    # 5xx/timeout never cools a key down.
+    def _key_attempt_limit(self):
+        return min(3, len(self._keys))
+
+    def _request_key(self, tried):
+        now = self._clock()
+        with self._lock:
+            states = self._key_states
+            ready = {i for i in range(len(states))
+                     if i not in tried and not states[i]['disabled']
+                     and states[i]['cooldown_until'] <= now}
+            if ready:
+                for offset in range(len(states)):
+                    index = (self._key_cursor + offset) % len(states)
+                    if index in ready:
+                        self._key_cursor = (index + 1) % len(states)
+                        return index
+            cooling = [i for i in range(len(states))
+                       if i not in tried and not states[i]['disabled']
+                       and states[i]['cooldown_until'] > now]
+            # With several credentials, probe the earliest-recovering one so a
+            # full cooldown never becomes a hard outage. A lone cooling key
+            # keeps its pause instead of being hammered on every request.
+            if cooling and sum(not s['disabled'] for s in states) > 1:
+                return min(cooling, key=lambda i: states[i]['cooldown_until'])
+            return None
+
+    def _key_http_result(self, index, status, retry):
+        if len(self._keys) == 1:
+            # Single-key configs (including the OpenAI adapter) keep the
+            # original provider-wide pause/disable semantics exactly.
+            return super()._key_http_result(index, status, retry)
+        if status == 402:
+            # Billing-level refusal stays provider-wide, as before.
+            with self._lock:
+                self._quota_exhausted = True
+            return
+        cooldown = 0.0
+        if status == 429:
+            cooldown = self._key_cooldown_seconds()
+            if retry:
+                cooldown = max(cooldown, _retry_after_header(retry))
+        disable = status in (401, 403)
+        if not cooldown and not disable:
+            return  # 5xx and other statuses never cool a key down
+        with self._lock:
+            state = self._key_states[index]
+            if disable:
+                state['disabled'] = True
+            else:
+                state['cooldown_until'] = max(
+                    state['cooldown_until'], self._clock() + cooldown)
+
+    def _key_rotate(self, index, status):
+        if len(self._keys) == 1:
+            return super()._key_rotate(index, status)
+        if status in (401, 403, 429):
+            return True
+        if isinstance(status, int) and 500 <= status <= 599:
+            return True
+        return status in ('timeout', 'connection')
+
+    def _key_success(self, index):
+        # A working credential is healthy again even inside its cooldown.
+        with self._lock:
+            self._key_states[index]['cooldown_until'] = 0.0
+
+    @staticmethod
+    def _key_cooldown_seconds():
+        try:
+            return max(1, int(os.environ.get('GEMINI_KEY_COOLDOWN_SECONDS', '3600')))
+        except (TypeError, ValueError):
+            return 3600
 
     def fallback_models_for(self, context):
         if context.get('any_gemini_model') is True:
@@ -191,32 +284,49 @@ class GeminiExplanationProvider(NvidiaExplanationProvider):
         return super().content_fields(content, context)
 
 
+def _config_api_keys(data, base_fields):
+    """Exactly one of api_key or api_keys is allowed; never both."""
+    # Both standard and authorization keys exist. Syntax is not proof
+    # of validity, free-tier eligibility or audience authorization.
+    pattern = r'(?:AIza|AQ\.)[A-Za-z0-9_.-]{16,500}'
+    fields = set(data)
+    if fields == base_fields | {'api_key'}:
+        value = data.get('api_key')
+        if isinstance(value, str) and re.fullmatch(pattern, value):
+            return [value]
+    elif fields == base_fields | {'api_keys'}:
+        value = data.get('api_keys')
+        if (isinstance(value, list) and 1 <= len(value) <= 8
+                and all(isinstance(k, str) and re.fullmatch(pattern, k)
+                        for k in value)
+                and len(set(value)) == len(value)):
+            return list(value)
+    raise ValueError('invalid_private_explanation_config')
+
+
 def from_reviewed_config(data):
     usage = data.get('usage')
     review_field = ('trial_review_reference' if usage == 'internal_evaluation'
                     else 'hosted_use_review_reference')
-    fields = {'provider', 'model', 'api_key', 'usage', 'audience', 'free_only',
-              review_field, 'audience_review_reference',
-              'data_processing_review_reference', 'free_plan_review_reference'}
-    if (set(data) != fields or data.get('provider') != 'gemini_explanation'
+    base_fields = {'provider', 'model', 'usage', 'audience', 'free_only',
+                   review_field, 'audience_review_reference',
+                   'data_processing_review_reference', 'free_plan_review_reference'}
+    keys = _config_api_keys(data, base_fields)
+    if (data.get('provider') != 'gemini_explanation'
             or data.get('model') != GEMINI_MODEL
             or usage not in {'internal_evaluation', 'authorized_hosted_application'}
-            or data.get('audience') not in AUDIENCES or data.get('free_only') is not True
-            or not isinstance(data.get('api_key'), str)
-            # Both standard and authorization keys exist. Syntax is not proof
-            # of validity, free-tier eligibility or audience authorization.
-            or not re.fullmatch(r'(?:AIza|AQ\.)[A-Za-z0-9_.-]{16,500}', data['api_key'])):
+            or data.get('audience') not in AUDIENCES or data.get('free_only') is not True):
         raise ValueError('invalid_private_explanation_config')
     if usage == 'internal_evaluation':
         from services.nvidia_study_help import trial_allowed
         if not trial_allowed():
             raise ValueError('internal_explanation_evaluation_only')
-    for name in fields:
+    for name in base_fields:
         if name.endswith('_reference') and (
                 not isinstance(data[name], str) or not data[name].strip()
                 or len(data[name]) > 500):
             raise ValueError('invalid_private_explanation_config')
-    provider = GeminiExplanationProvider(data['api_key'], usage=usage)
+    provider = GeminiExplanationProvider(keys, usage=usage)
     if data['audience'] == OWNER_ACCEPTED_AUDIENCE:
         if usage != 'authorized_hosted_application':
             raise ValueError('invalid_private_explanation_config')

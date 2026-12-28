@@ -536,11 +536,20 @@ def grounding_reason(raw, context):
         return 'invalid_shape'
 
 
+# Thread-local diagnostic only: the grounding reason of the latest validator
+# rejection on THIS thread, so respond() can log why a chat stayed unavailable.
+# Never carries learner text, evidence or credentials.
+_tls = threading.local()
+
+
 def validate_reply(raw, context):
     try:
         return _validate_reply(raw, context)
-    except SelectorUnavailable:
-        logging.getLogger(__name__).warning('subject_tutor_rejected reason=%s', grounding_reason(raw, context))
+    except SelectorUnavailable as exc:
+        reason = grounding_reason(raw, context)
+        logging.getLogger(__name__).warning('subject_tutor_rejected reason=%s', reason)
+        _tls.last_rejection_reason = reason
+        exc.validator_reason = reason
         raise
 
 
@@ -570,10 +579,26 @@ MESSAGES = {
 }
 
 
+def _chat_log_reason(status, provider):
+    """Closed reason code for the subject_chat status log line."""
+    if status == 'audience_unavailable':
+        return 'audience'
+    if status == 'daily_limit':
+        return 'daily_limit'
+    if status != 'unavailable':
+        return '-'
+    if provider is None or not callable(getattr(provider, 'chat', None)):
+        return 'provider_none'
+    reason = getattr(_tls, 'last_rejection_reason', None)
+    return 'rejected:' + reason if reason else 'router_none'
+
+
 def respond(row, data, context):
+    started = time.monotonic()
     try:
         provider = study_help._provider
         status, generation = 'unavailable', None
+        _tls.last_rejection_reason = None
         if provider is not None and context.get('external_ai_eligible') is not True:
             status = 'audience_unavailable'
         elif callable(getattr(provider, 'chat', None)):
@@ -597,6 +622,10 @@ def respond(row, data, context):
                 row.replies[data.request_id] = (context['message'],reply)
                 while len(row.replies) > 4:
                     row.replies.popitem(last=False)
+        logging.getLogger(__name__).info(
+            'subject_chat status=%s reason=%s ms=%d', status,
+            _chat_log_reason(status, provider),
+            int((time.monotonic() - started) * 1000))
         return reply
     finally:
         release(row)

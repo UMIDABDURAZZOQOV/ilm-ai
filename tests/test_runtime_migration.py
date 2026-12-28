@@ -263,3 +263,15 @@ def assert_production_entrypoint_contract(engine, uid):
         if previous is not None:
             sys.modules["main"] = previous
         patch.undo()
+
+
+def test_alembic_env_keeps_existing_loggers_enabled():
+    """fileConfig must not disable loggers owned by the host process.
+
+    Regression: alembic/env.py ran fileConfig with the default
+    disable_existing_loggers=True, which silently set logger.disabled=True on
+    every application logger (e.g. services.subject_tutor) for the rest of a
+    pytest session, emptying later caplog assertions.
+    """
+    source = (Path(__file__).resolve().parents[1] / "alembic" / "env.py").read_text(encoding="utf-8")
+    assert "disable_existing_loggers=False" in source

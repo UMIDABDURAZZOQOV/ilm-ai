@@ -21,8 +21,10 @@ load_dotenv()
 # access to the values within the .ini file in use.
 config = context.config
 
-# Interpret the config file for Python logging.
-fileConfig(config.config_file_name)
+# Interpret the config file for Python logging. Keep existing application
+# loggers enabled: migrations may run inside a larger process (pytest, the
+# app itself) whose logging must not be silently disabled.
+fileConfig(config.config_file_name, disable_existing_loggers=False)
 
 # Provide the metadata for 'autogenerate'
 target_metadata = [Base.metadata, AssessmentBase.metadata, ChemistryBase.metadata,
